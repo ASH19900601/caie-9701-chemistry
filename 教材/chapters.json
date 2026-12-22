@@ -1,0 +1,298 @@
+[
+  {
+    "file": "00_front.pdf",
+    "title": "前言和目录",
+    "first_pdf_index": 0,
+    "last_pdf_index": 12,
+    "printed_from": null,
+    "printed_to": null
+  },
+  {
+    "file": "01_p001-013.pdf",
+    "title": "Atomic structure",
+    "first_pdf_index": 13,
+    "last_pdf_index": 25,
+    "printed_from": 1,
+    "printed_to": 13
+  },
+  {
+    "file": "02_p014-035.pdf",
+    "title": "Electrons in atoms",
+    "first_pdf_index": 26,
+    "last_pdf_index": 47,
+    "printed_from": 14,
+    "printed_to": 35
+  },
+  {
+    "file": "03_p036-073.pdf",
+    "title": "Atoms molecules and stoichiometry",
+    "first_pdf_index": 48,
+    "last_pdf_index": 85,
+    "printed_from": 36,
+    "printed_to": 73
+  },
+  {
+    "file": "04_p074-108.pdf",
+    "title": "Chemical bonding",
+    "first_pdf_index": 86,
+    "last_pdf_index": 120,
+    "printed_from": 74,
+    "printed_to": 108
+  },
+  {
+    "file": "05_p109-132.pdf",
+    "title": "States of matter",
+    "first_pdf_index": 121,
+    "last_pdf_index": 144,
+    "printed_from": 109,
+    "printed_to": 132
+  },
+  {
+    "file": "06_p133-152.pdf",
+    "title": "Enthalpy changes",
+    "first_pdf_index": 145,
+    "last_pdf_index": 164,
+    "printed_from": 133,
+    "printed_to": 152
+  },
+  {
+    "file": "07_p153-168.pdf",
+    "title": "Redox reactions",
+    "first_pdf_index": 165,
+    "last_pdf_index": 180,
+    "printed_from": 153,
+    "printed_to": 168
+  },
+  {
+    "file": "08_p169-207.pdf",
+    "title": "Equilibria",
+    "first_pdf_index": 181,
+    "last_pdf_index": 219,
+    "printed_from": 169,
+    "printed_to": 207
+  },
+  {
+    "file": "09_p208-224.pdf",
+    "title": "Rates of reaction",
+    "first_pdf_index": 220,
+    "last_pdf_index": 236,
+    "printed_from": 208,
+    "printed_to": 224
+  },
+  {
+    "file": "10_p225-246.pdf",
+    "title": "Periodicity",
+    "first_pdf_index": 237,
+    "last_pdf_index": 258,
+    "printed_from": 225,
+    "printed_to": 246
+  },
+  {
+    "file": "11_p247-259.pdf",
+    "title": "Group 2",
+    "first_pdf_index": 259,
+    "last_pdf_index": 271,
+    "printed_from": 247,
+    "printed_to": 259
+  },
+  {
+    "file": "12_p260-271.pdf",
+    "title": "Group 17",
+    "first_pdf_index": 272,
+    "last_pdf_index": 283,
+    "printed_from": 260,
+    "printed_to": 271
+  },
+  {
+    "file": "13_p272-280.pdf",
+    "title": "Nitrogen",
+    "first_pdf_index": 284,
+    "last_pdf_index": 292,
+    "printed_from": 272,
+    "printed_to": 280
+  },
+  {
+    "file": "14_p281-302.pdf",
+    "title": "Introduction to organic chemistry",
+    "first_pdf_index": 293,
+    "last_pdf_index": 314,
+    "printed_from": 281,
+    "printed_to": 302
+  },
+  {
+    "file": "15_p303-323.pdf",
+    "title": "Hydrocarbons",
+    "first_pdf_index": 315,
+    "last_pdf_index": 335,
+    "printed_from": 303,
+    "printed_to": 323
+  },
+  {
+    "file": "16_p324-334.pdf",
+    "title": "Halogenoalkanes",
+    "first_pdf_index": 336,
+    "last_pdf_index": 346,
+    "printed_from": 324,
+    "printed_to": 334
+  },
+  {
+    "file": "17_p335-349.pdf",
+    "title": "Alcohols esters and carboxylic acids",
+    "first_pdf_index": 347,
+    "last_pdf_index": 361,
+    "printed_from": 335,
+    "printed_to": 349
+  },
+  {
+    "file": "18_p350-366.pdf",
+    "title": "Carbonyl compounds",
+    "first_pdf_index": 362,
+    "last_pdf_index": 378,
+    "printed_from": 350,
+    "printed_to": 366
+  },
+  {
+    "file": "19_p367-379.pdf",
+    "title": "Practical skills 1",
+    "first_pdf_index": 379,
+    "last_pdf_index": 391,
+    "printed_from": 367,
+    "printed_to": 379
+  },
+  {
+    "file": "20_p380-401.pdf",
+    "title": "Lattice energy",
+    "first_pdf_index": 392,
+    "last_pdf_index": 413,
+    "printed_from": 380,
+    "printed_to": 401
+  },
+  {
+    "file": "21_p402-437.pdf",
+    "title": "Electrochemistry",
+    "first_pdf_index": 414,
+    "last_pdf_index": 449,
+    "printed_from": 402,
+    "printed_to": 437
+  },
+  {
+    "file": "22_p438-462.pdf",
+    "title": "Further aspects of equilibria",
+    "first_pdf_index": 450,
+    "last_pdf_index": 474,
+    "printed_from": 438,
+    "printed_to": 462
+  },
+  {
+    "file": "23_p463-491.pdf",
+    "title": "Reaction kinetics",
+    "first_pdf_index": 475,
+    "last_pdf_index": 503,
+    "printed_from": 463,
+    "printed_to": 491
+  },
+  {
+    "file": "24_p492-515.pdf",
+    "title": "Entropy and Gibbs free energy",
+    "first_pdf_index": 504,
+    "last_pdf_index": 527,
+    "printed_from": 492,
+    "printed_to": 515
+  },
+  {
+    "file": "25_p516-539.pdf",
+    "title": "Transition elements",
+    "first_pdf_index": 528,
+    "last_pdf_index": 551,
+    "printed_from": 516,
+    "printed_to": 539
+  },
+  {
+    "file": "26_p540-556.pdf",
+    "title": "Benzene and its compounds",
+    "first_pdf_index": 552,
+    "last_pdf_index": 568,
+    "printed_from": 540,
+    "printed_to": 556
+  },
+  {
+    "file": "27_p557-568.pdf",
+    "title": "Carboxylic acids and their derivatives",
+    "first_pdf_index": 569,
+    "last_pdf_index": 580,
+    "printed_from": 557,
+    "printed_to": 568
+  },
+  {
+    "file": "28_p569-584.pdf",
+    "title": "Organic nitrogen compounds",
+    "first_pdf_index": 581,
+    "last_pdf_index": 596,
+    "printed_from": 569,
+    "printed_to": 584
+  },
+  {
+    "file": "29_p585-599.pdf",
+    "title": "Polymerisation",
+    "first_pdf_index": 597,
+    "last_pdf_index": 611,
+    "printed_from": 585,
+    "printed_to": 599
+  },
+  {
+    "file": "30_p600-609.pdf",
+    "title": "Organic synthesis",
+    "first_pdf_index": 612,
+    "last_pdf_index": 621,
+    "printed_from": 600,
+    "printed_to": 609
+  },
+  {
+    "file": "31_p610-630.pdf",
+    "title": "Analytical chemistry",
+    "first_pdf_index": 622,
+    "last_pdf_index": 642,
+    "printed_from": 610,
+    "printed_to": 630
+  },
+  {
+    "file": "32_p631-640.pdf",
+    "title": "Practical skills 2",
+    "first_pdf_index": 643,
+    "last_pdf_index": 652,
+    "printed_from": 631,
+    "printed_to": 640
+  },
+  {
+    "file": "33_p641-644.pdf",
+    "title": "Appendices",
+    "first_pdf_index": 653,
+    "last_pdf_index": 656,
+    "printed_from": 641,
+    "printed_to": 644
+  },
+  {
+    "file": "34_p645-654.pdf",
+    "title": "Glossary",
+    "first_pdf_index": 657,
+    "last_pdf_index": 666,
+    "printed_from": 645,
+    "printed_to": 654
+  },
+  {
+    "file": "35_p655-662.pdf",
+    "title": "Index",
+    "first_pdf_index": 667,
+    "last_pdf_index": 674,
+    "printed_from": 655,
+    "printed_to": 662
+  },
+  {
+    "file": "36_p663-664.pdf",
+    "title": "Acknowledgements",
+    "first_pdf_index": 675,
+    "last_pdf_index": 676,
+    "printed_from": 663,
+    "printed_to": 664
+  }
+]
