@@ -1,0 +1,791 @@
+9701/11 M/J 2023  |  P1  |  40 marks on QP
+QP  pdf/9701_s23_qp_11.pdf
+MS  pdf/9701_s23_ms_11.pdf
+题卷与 MS 由 PDF 文本层转写。结构式、弯箭头、上下标、分式、图谱及表格位置请核对页图。
+页码从 1 开始。页图路径相对索引根目录。〔数字〕为 MS 分值栏，题面分数保留原印刷值。
+
+────────────────────────────────────────────────────────────────────
+s23_11/Q1  |  9701/11 M/J 2023 Q1  |  1 分
+考纲  1.1
+考法  相差六质子结合原子大小判位置
+
+[QP 2]
+1 Element X has six more protons than element Y.
+Which statement must be correct?
+A Atoms of element Y are smaller than atoms of element X.
+B Element X has a full shell of electrons.
+C Element X and element Y are in the same group.
+D Element X and element Y are in the same period.
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s23_11/qp02.png  pages/s23_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s23_11/Q2  |  9701/11 M/J 2023 Q2  |  1 分
+考纲  3.3
+考法  钙离子小于钡金属键较强
+
+[QP 2]
+2 Which statement explains why calcium has a higher melting point than barium?
+A Calcium cations are smaller than barium cations and have a stronger attraction to the
+delocalised electrons.
+B The structure of calcium is partly giant molecular.
+C There are more delocalised electrons in calcium than in barium as it has a lower ionisation
+energy.
+D There is greater repulsion between barium atoms as they have more complete electron
+shells than calcium atoms.
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s23_11/qp02.png  pages/s23_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s23_11/Q3  |  9701/11 M/J 2023 Q3  |  1 分
+考纲  9.1
+考法  钾氯原子及其离子半径比较
+
+[QP 2]
+3 Three statements about potassium and chlorine and their ions are listed.
+1 The atomic radius of a potassium atom is greater than the atomic radius of a chlorine
+atom.
+2 The first ionisation energy of potassium is greater than the first ionisation energy of
+chlorine.
+3 The ionic radius of a potassium ion is greater than the ionic radius of a chloride ion.
+Which statements are correct?
+A 1 only B 2 only C 1 and 3 D 2 and 3
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s23_11/qp02.png  pages/s23_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s23_11/Q4  |  9701/11 M/J 2023 Q4  |  1 分
+考纲  7.1
+考法  氢碘体系两边系数相等常数无单位
+
+[QP 2]
+4 For which equilibrium do both of the equilibrium constants Kc and Kp have no units?
+A H₂(g) + I₂(g) ⇋ 2HI(g)
+B N₂(g) + 3H₂(g) ⇋ 2NH₃(g)
+C N₂O₄(g) ⇋ 2NO₂(g)
+D SO₂(g) + O₂(g) ⇋ SO₃(g)
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s23_11/qp02.png  pages/s23_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s23_11/Q5  |  9701/11 M/J 2023 Q5  |  1 分
+考纲  5.2
+考法  电石遇水由生成焓求反应热
+
+[QP 3]
+5 Calcium carbide, CaC , reacts with water, as shown. The data below the equation show, in kJ mol⁻¹,
+2
+the standard enthalpies of formation of the compounds involved.
+CaC₂(s) + H₂O(l) → CaO(s) + C₂H₂(g)
+–60 –286 –635 +228
+What is the standard enthalpy change of the reaction shown?
+A –753kJmol⁻¹
+B –61kJmol⁻¹
+C +61kJmol⁻¹
+D +753kJmol⁻¹
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s23_11/qp03.png  pages/s23_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s23_11/Q6  |  9701/11 M/J 2023 Q6  |  1 分
+考纲  4.2
+考法  氯化钠晶格两种离子配位数均六
+
+[QP 3]
+6 In the sodium chloride lattice the number of chloride ions that surround each sodium ion is called
+the coordination number of the sodium ions.
+What are the coordination numbers of the sodium ions and the chloride ions in the sodium chloride
+lattice?
+coordination number coordination number
+of sodium ions of chloride ions
+A 4 6
+B 6 4
+C 6 6
+D 8 6
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s23_11/qp03.png  pages/s23_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s23_11/Q7  |  9701/11 M/J 2023 Q7  |  1 分
+考纲  3.5
+考法  组氨酸环碳氨基氮饱和碳键角
+
+[QP 4]
+7 Histidine is an amino acid.
+histidine
+H H 2 H
+1 H N O
+C
+H
+N C C C C
+3
+C N H H O H
+H
+What are the approximate bond angles 1, 2, and 3?
+1 2 3
+A 109.5° 107° 90°
+B 120° 107° 109.5°
+C 120° 120° 90°
+D 120° 120° 109.5°
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s23_11/qp04.png  pages/s23_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s23_11/Q8  |  9701/11 M/J 2023 Q8  |  1 分
+考纲  12.1
+考法  接触法五氧化二钒加快速率
+
+[QP 4]
+8 The Contact process takes place at a pressure between 100000Pa and 200000Pa. A catalyst is
+used.
+Which statement is correct?
+A A V₂O₅ catalyst is added to increase the equilibrium yield of the reaction.
+B Changes in pressure have no effect on the position of equilibrium.
+C The equilibrium yield of the reaction is very high under the conditions used.
+D An iron catalyst is added to increase the rate of reaction.
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s23_11/qp04.png  pages/s23_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s23_11/Q9  |  9701/11 M/J 2023 Q9  |  1 分
+考纲  6.1
+考法  溴与碱及含氧溴盐价变辨歧化
+
+[QP 5]
+9 Bromine reacts with aqueous sodium hydroxide at 25 °C.
+reaction 1 Br₂(aq) + 2NaOH(aq) → NaBr(aq) + NaOBr(aq) + H₂O(l)
+The NaOBr formed is unstable at 25 °C and reacts further.
+reaction 2 3NaOBr(aq) → 2NaBr(aq) + NaBrO₃(aq)
+Which reactions are disproportionations?
+A both reaction 1 and reaction 2
+B neither reaction 1 nor reaction 2
+C reaction 1 only
+D reaction 2 only
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s23_11/qp05.png  pages/s23_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s23_11/Q10  |  9701/11 M/J 2023 Q10  |  1 分
+考纲  2.1
+考法  区分氯同位素质量与加权原子量
+
+[QP 5]
+10 Which statement is correct?
+A The relative atomic mass of a ³⁵Cl atom is 35.5.
+B The relative formula mass of CaCO₃ is 100.1.
+C The relative isotopic mass of a ²⁴Mg atom is 24.3.
+D The relative molecular mass of O₂ is 16.0.
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s23_11/qp05.png  pages/s23_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s23_11/Q11  |  9701/11 M/J 2023 Q11  |  1 分
+考纲  8.1
+考法  碘与丙酮浓度增大碰撞频率增加
+
+[QP 5]
+11 Iodine and propanone react according to the following equation.
+I₂(aq) + CH₃COCH₃(aq) → CH₃COCH₂I(aq) + HI(aq)
+If the concentration of propanone is increased, keeping the total reaction volume constant, the
+initial rate of the reaction also increases.
+What could be the reason for this?
+A A greater proportion of collisions are successful at the higher concentration.
+B The particles are further apart at the higher concentration.
+C The particles have more energy at the higher concentration.
+D There are more collisions per second between particles at the higher concentration.
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s23_11/qp05.png  pages/s23_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s23_11/Q12  |  9701/11 M/J 2023 Q12  |  1 分
+考纲  1.4
+考法  连续电离能突跃定位十四族
+
+[QP 6]
+12 Four successive ionisation energies (IE) of element E are shown.
+Element E is in Period 3 of the Periodic Table.
+fifth IE sixth IE seventh IE eighth IE
+/kJmol⁻¹ /kJmol⁻¹ /kJmol⁻¹ /kJmol⁻¹
+16000 20000 24000 29000
+In which group of the Periodic Table is E?
+A 14 B 15 C 16 D 17
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s23_11/qp06.png  pages/s23_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s23_11/Q13  |  9701/11 M/J 2023 Q13  |  1 分
+考纲  4.1
+考法  由反应量及温压求产气体积
+
+[QP 6]
+13 In this question you should assume that the gas formed behaves as an ideal gas.
+A 1.7g sample of Mg reacts with 50.0cm³ of 2.2moldm⁻³ HCl at 303K and 110400Pa.
+Which volume of gas is produced, measured under these conditions?
+A 1.3dm³ B 1.6dm³ C 2.5dm³ D 5.0dm³
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s23_11/qp06.png  pages/s23_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s23_11/Q14  |  9701/11 M/J 2023 Q14  |  1 分
+考纲  6.1
+考法  二氧化氯歧化两盐等物质的量
+
+[QP 6]
+14 Chlorine dioxide, ClO₂, reacts with aqueous sodium hydroxide to produce water and a mixture of
+two sodium salts, NaClO₂ and NaClO₃.
+What is the mole ratio of NaClO₂ to NaClO₃ in the product mixture?
+A 1:2 B 3:5 C 1:1 D 5:3
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s23_11/qp06.png  pages/s23_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s23_11/Q15  |  9701/11 M/J 2023 Q15  |  1 分
+考纲  8.2
+考法  升温最概然能量及高能分子变化
+
+[QP 6]
+15 The temperature of a sample of an inert gas is increased.
+What effect does this have on the number of molecules with the most probable energy and on the
+number of molecules with higher energy?
+number of molecules with the number of molecules with
+most probable energy higher energy
+A decreases decreases
+B decreases increases
+C increases decreases
+D increases increases
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s23_11/qp06.png  pages/s23_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s23_11/Q16  |  9701/11 M/J 2023 Q16  |  1 分
+考纲  10.1
+考法  比较热分解失重率选硝酸镁
+
+[QP 7]
+16 For which compound is there the greatest percentage loss of mass on strong heating?
+A anhydrous calcium carbonate
+B anhydrous calcium nitrate
+C anhydrous magnesium carbonate
+D anhydrous magnesium nitrate
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s23_11/qp07.png  pages/s23_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s23_11/Q17  |  9701/11 M/J 2023 Q17  |  1 分
+考纲  11.3
+考法  碘离子还原性强使硫酸深度还原
+
+[QP 7]
+17 The solids sodium chloride and sodium iodide both react with concentrated sulfuric acid at room
+temperature.
+With NaCl, the products are NaHSO₄ and HCl.
+With NaI, the products are NaHSO₄, HI, I₂, SO₂, H₂O, S and H₂S.
+What is the explanation for this difference in products?
+A Chloride ions will displace iodine from the solution.
+B Hydrogen chloride is more volatile than hydrogen iodide.
+C Iodide ions are better reducing agents than chloride ions.
+D Sulfuric acid is able to act as a dehydrating agent with NaI.
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s23_11/qp07.png  pages/s23_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s23_11/Q18  |  9701/11 M/J 2023 Q18  |  1 分
+考纲  9.2
+考法  二氧化硅高熔点且与热碱反应
+
+[QP 7]
+18 SiO₂ has a melting point of 1713 °C. It reacts with hot NaOH(aq) to form sodium silicate, Na₂SiO₃,
+and water.
+No reaction occurs when SiO₂ is added to hot H₂SO₄(aq).
+What can be deduced from this information?
+chemical structure
+behaviour of SiO₂ of SiO₂
+A amphoteric giant
+B amphoteric simple
+C acidic giant
+D acidic simple
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s23_11/qp07.png  pages/s23_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s23_11/Q19  |  9701/11 M/J 2023 Q19  |  1 分
+考纲  9.2
+考法  半径定位镁氧化物加水弱碱性
+
+[QP 8]
+19 Element X has the second largest atomic radius in its period. An atom of X has three occupied
+electron shells only.
+The oxide of X is shaken with water.
+What could be the pH of the resulting solution?
+A 5 B 7 C 9 D 14
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s23_11/qp08.png  pages/s23_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s23_11/Q20  |  9701/11 M/J 2023 Q20  |  1 分
+考纲  12.1
+考法  二氧化氮成酸雨侵蚀大理石
+
+[QP 8]
+20 Which emission from an internal combustion engine contributes to the erosion of marble statues?
+A carbon monoxide
+B nitrogen
+C nitrogen dioxide
+D unburnt hydrocarbons
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s23_11/qp08.png  pages/s23_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s23_11/Q21  |  9701/11 M/J 2023 Q21  |  1 分
+考纲  9.1
+考法  连续元素熔点曲线定位钠
+
+[QP 8]
+21 The diagram shows the melting points of eight elements with consecutive atomic numbers.
+Which element could be sodium?
+D
+melting
+point/K
+C
+A
+B
+atomic number
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s23_11/qp08.png  pages/s23_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s23_11/Q22  |  9701/11 M/J 2023 Q22  |  1 分
+考纲  11.1
+考法  卤间化合物沸点兼顾偶极色散
+
+[QP 9]
+22 The boiling points of Br₂, ICl and IBr are given in the table.
+Br₂ ICl IBr
+boiling point/°C 59 97 116
+Which row explains:
+• why the boiling point of ICl is greater than Br₂
+• why the boiling point of IBr is greater than ICl?
+boiling point of ICl is boiling point of IBr is
+greater than Br₂ greater than ICl
+A ICl has stronger instantaneous IBr has stronger instantaneous
+dipole-induced dipoles dipole-induced dipoles
+B ICl has permanent dipoles IBr has stronger instantaneous
+dipole-induced dipoles
+C ICl has stronger instantaneous IBr has stronger
+dipole-induced dipoles permanent dipoles
+D ICl has permanent dipoles IBr has stronger
+permanent dipoles
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s23_11/qp09.png  pages/s23_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s23_11/Q23  |  9701/11 M/J 2023 Q23  |  1 分
+考纲  10.1
+考法  硫酸根先沉锶氢氧根先沉镁
+
+[QP 9]
+23 A solution contains both Mg²⁺(aq) and Sr²⁺(aq) at the same concentration.
+The solution is divided into two equal portions. Aqueous sodium hydroxide is added dropwise to
+one portion. Dilute sulfuric acid is added dropwise to the other portion.
+Which row is correct?
+precipitate seen first precipitate seen first
+when NaOH(aq) is added when H₂SO₄(aq) is added
+A magnesium hydroxide magnesium sulfate
+B magnesium hydroxide strontium sulfate
+C strontium hydroxide magnesium sulfate
+D strontium hydroxide strontium sulfate
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s23_11/qp09.png  pages/s23_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s23_11/Q24  |  9701/11 M/J 2023 Q24  |  1 分
+考纲  13.4
+考法  五元环叔醇按取代位置和手性计数
+
+[QP 10]
+24 Structural isomerism and stereoisomerism should be considered when answering this question.
+If a molecule contains two non-identical chiral carbon atoms, four optical isomers exist.
+How many isomers are there with:
+• molecular formula C₇H₁₄O and
+• a five-membered ring and
+• a tertiary alcohol group?
+A 4 B 5 C 9 D 13
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s23_11/qp10.png  pages/s23_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s23_11/Q25  |  9701/11 M/J 2023 Q25  |  1 分
+考纲  16.1 · 13.4
+考法  对称仲醇脱水得顺反戊烯
+
+[QP 10]
+25 Which reagent will react with pentan-3-ol to give a mixture of stereoisomers?
+A acidified potassium dichromate
+B concentrated sulfuric acid
+C ethanoic acid in the presence of a little concentrated H₂SO₄
+D hydrogen chloride
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s23_11/qp10.png  pages/s23_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s23_11/Q26  |  9701/11 M/J 2023 Q26  |  1 分
+考纲  2.4
+考法  三碳化合物按耗氧反推丙醇
+
+[QP 10]
+26 An organic molecule W contains 3 carbon atoms. It requires 4.5 molecules of oxygen for complete
+combustion.
+What could W be?
+A propane
+B propanoic acid
+C propanone
+D propan-1-ol
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s23_11/qp10.png  pages/s23_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s23_11/Q27  |  9701/11 M/J 2023 Q27  |  1 分
+考纲  14.1
+考法  丁烷氯代有引发传递终止
+
+[QP 10]
+27 Which equation represents a reaction that proceeds through initiation, propagation and termination
+steps?
+A C₄H₁₀ + Cl 2 → C₄H₉Cl + HCl
+B C₅H₁₁Br + NaOH → C₅H₁₁OH + NaBr
+C C₆H₁₂ + H₂O → C₆H₁₃OH
+D C₆H₁₃CHO + HCN → C₆H₁₃CH(OH)CN
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s23_11/qp10.png  pages/s23_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s23_11/Q28  |  9701/11 M/J 2023 Q28  |  1 分
+考纲  13.4
+考法  氢质量分数结合加成性计烯烃异构
+
+[QP 11]
+28 Structural isomerism and stereoisomerism should be considered when answering this question.
+A set of isomeric hydrocarbons
+• all contain 14.3% by mass of hydrogen
+• all react with bromine by addition, 0.280 g of each hydrocarbon reacting with 0.799 g of
+bromine.
+What is the maximum number of isomeric compounds in the set?
+A 1 B 3 C 4 D 5
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s23_11/qp11.png  pages/s23_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s23_11/Q29  |  9701/11 M/J 2023 Q29  |  1 分
+考纲  15.1
+考法  溴乙烷制乙烯用乙醇碱消去
+
+[QP 11]
+29 Which row describes the solvent used and type of reaction occurring when bromoethane reacts
+with NaOH to form ethene?
+solvent type of reaction
+A ethanol elimination
+B ethanol substitution
+C water elimination
+D water substitution
+
+[P1 官方答案 · MS 3]
+A
+
+页图  pages/s23_11/qp11.png  pages/s23_11/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s23_11/Q30  |  9701/11 M/J 2023 Q30  |  1 分
+考纲  13.2
+考法  丙烯及三碳产物辨反应类型
+
+[QP 11]
+30 Which row describes the type of reaction that occurs when propan-1-ol reacts to form the named
+carbon-containing product?
+carbon-containing product type of reaction
+A 1-chloropropane addition to propan-1-ol
+B carbon monoxide complete combustion of propan-1-ol
+C propene dehydration of propan-1-ol
+D propanal reduction of propan-1-ol
+
+[P1 官方答案 · MS 3]
+C
+
+页图  pages/s23_11/qp11.png  pages/s23_11/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s23_11/Q31  |  9701/11 M/J 2023 Q31  |  1 分
+考纲  15.1
+考法  叔氯代烷水解经碳正离子
+
+[QP 11]
+31 Which statement describes what happens when 2-chloro-2-methylpropane is warmed with
+NaOH(aq)?
+A This secondary halogenoalkane reacts by a mixture of an SN1 and an SN2 mechanism.
+B This secondary halogenoalkane reacts only by an SN2 mechanism.
+C This tertiary halogenoalkane reacts mostly by an SN1 mechanism.
+D This tertiary halogenoalkane does not react with hydroxide ions under these conditions.
+
+[P1 官方答案 · MS 3]
+C
+
+页图  pages/s23_11/qp11.png  pages/s23_11/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s23_11/Q32  |  9701/11 M/J 2023 Q32  |  1 分
+考纲  13.4 · 16.1
+考法  五碳仲醇按链及羟基位置得三种
+
+[QP 12]
+32 How many structurally isomeric secondary alcohols are there with the molecular formula C₅H₁₂O?
+A 1 B 2 C 3 D 4
+
+[P1 官方答案 · MS 3]
+C
+
+页图  pages/s23_11/qp12.png  pages/s23_11/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s23_11/Q33  |  9701/11 M/J 2023 Q33  |  1 分
+考纲  17.1
+考法  二硝基苯肼确认醛酮羰基
+
+[QP 12]
+33 Which reagent:
+• can confirm the presence of a carbonyl group in an organic compound
+• does not distinguish between aldehydes and ketones?
+A acidified K₂Cr₂O₇
+B 2,4-DNPH reagent
+C Fehling’s reagent
+D LiAlH₄
+
+[P1 官方答案 · MS 3]
+B
+
+页图  pages/s23_11/qp12.png  pages/s23_11/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s23_11/Q34  |  9701/11 M/J 2023 Q34  |  1 分
+考纲  17.1 · 13.4
+考法  碘仿阳性兼无手性选羟基甲基酮
+
+[QP 12]
+34 Which compound gives a positive test with alkaline aqueous iodine and does not show optical
+isomerism?
+A CH₃COCH₂CH₂OH
+B CH₃CH₂CH(OH)CHO
+C CH₃COCH(OH)CH₃
+D (CH₃)₂C(OH)CHO
+
+[P1 官方答案 · MS 3]
+A
+
+页图  pages/s23_11/qp12.png  pages/s23_11/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s23_11/Q35  |  9701/11 M/J 2023 Q35  |  1 分
+考纲  17.1
+考法  银氨只氧化醛硼氢化钠还原醛酮
+
+[QP 13]
+35 Two samples of compound X were treated separately with different reagents which were added in
+excess.
+The products of these two reactions are shown.
+OH O
+OH
+reaction 1
+OH O O
+O
+compound X OH OH
+reaction 2
+OH
+Which reagents could be used for reaction 1 and reaction 2?
+reaction 1 reaction 2
+A hot acidified sodium dichromate VI Na
+B hot acidified sodium dichromate VI NaBH₄
+C Tollens’ reagent followed by HCl(aq) Na
+D Tollens’ reagent followed by HCl(aq) NaBH₄
+
+[P1 官方答案 · MS 3]
+D
+
+页图  pages/s23_11/qp13.png  pages/s23_11/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s23_11/Q36  |  9701/11 M/J 2023 Q36  |  1 分
+考纲  18.1
+考法  丁酸钠酸化制丁酸碳数不变
+
+[QP 13]
+36 Which method could produce butanoic acid?
+A an acid–base reaction involving CH₃CH₂CH₂CO₂Na
+B the hydrolysis of CH₃CH₂CH₂CH₂CN
+C the acidic hydrolysis of CH₃CH₂COOCH₂CH₂CH₃
+D the oxidation of CH₃CH₂CH₂OH
+
+[P1 官方答案 · MS 3]
+A
+
+页图  pages/s23_11/qp13.png  pages/s23_11/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s23_11/Q37  |  9701/11 M/J 2023 Q37  |  1 分
+考纲  18.2 · 18.1
+考法  酯水解酸端还原后须与醇端相同
+
+[QP 14]
+37 Which ester may be hydrolysed to produce two products, one of which may be reduced to the
+other?
+A CH₃CH₂CO₂CH₃
+B CH₃CH(CH₃)CO₂CH₂CH(CH₃)₂
+C CH₃CH₂CO₂CH(CH₃)₂
+D (CH₃)₂CHCO₂CH(CH₃)₂
+
+[P1 官方答案 · MS 3]
+B
+
+页图  pages/s23_11/qp14.png  pages/s23_11/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s23_11/Q38  |  9701/11 M/J 2023 Q38  |  1 分
+考纲  18.2
+考法  三酯分辨两个乙酸端一个丙酸端
+
+[QP 14]
+38 Two compounds, X and Y, are mixed and a little concentrated H₂SO₄ is added.
+Ester Z is found in the resulting mixture of products.
+ester Z
+O
+O
+O O
+O O
+Which two compounds could be X and Y?
+X Y
+A CH₃CH₂OH CH(CO₂H)₃
+B CH₃CH₂OH CH₃CO₂CH₂CH(OH)CH₂OCOCH₂CH₃
+C CH₃CO₂H CH₃CH₂CO₂CH₂CH(OH)CH₂OH
+D CH₃CO₂H CH₂(OH)CH(OH)CH₂(OH)
+
+[P1 官方答案 · MS 3]
+C
+
+页图  pages/s23_11/qp14.png  pages/s23_11/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s23_11/Q39  |  9701/11 M/J 2023 Q39  |  1 分
+考纲  20.1
+考法  主链保留双键反推丁二烯
+
+[QP 14]
+39 The diagram shows a section of a polymer molecule.
+–CH₂–CH=CH–CH₂–CH₂–CH=CH–CH₂–
+Which monomer will produce this polymer?
+A CH₂=CH₂
+B CH₃CH=CH₂
+C CH₃CH=CHCH₃
+D CH₂=CH–CH=CH₂
+
+[P1 官方答案 · MS 3]
+D
+
+页图  pages/s23_11/qp14.png  pages/s23_11/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s23_11/Q40  |  9701/11 M/J 2023 Q40  |  1 分
+考纲  22.2
+考法  溴双同位素按丰度推质谱峰比
+
+[QP 15]
+40 There are two naturally occuring isotopes of bromine. One isotope has 44 neutrons. The other
+isotope has 46 neutrons.
+Ignoring fragments, how many peaks are there in the mass spectrum of tribromomethane, ¹²C¹HBr ?
+3
+A 2 B 3 C 4 D 6
+
+[P1 官方答案 · MS 3]
+C
+
+页图  pages/s23_11/qp15.png  pages/s23_11/ms03.png

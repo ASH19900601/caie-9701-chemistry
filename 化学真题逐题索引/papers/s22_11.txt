@@ -1,0 +1,772 @@
+9701/11 M/J 2022  |  P1  |  40 marks on QP
+QP  pdf/9701_s22_qp_11.pdf
+MS  pdf/9701_s22_ms_11.pdf
+题卷与 MS 由 PDF 文本层转写。结构式、弯箭头、上下标、分式、图谱及表格位置请核对页图。
+页码从 1 开始。页图路径相对索引根目录。〔数字〕为 MS 分值栏，题面分数保留原印刷值。
+
+────────────────────────────────────────────────────────────────────
+s22_11/Q1  |  9701/11 M/J 2022 Q1  |  1 分
+考纲  1.3
+考法  第三层哑铃形价轨道定位氯
+
+[QP 2]
+1 Which atom has its outermost electron in an orbital of the shape shown, with principal quantum
+number 3?
+A sodium
+B chlorine
+C calcium
+D bromine
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s22_11/qp02.png  pages/s22_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s22_11/Q2  |  9701/11 M/J 2022 Q2  |  1 分
+考纲  1.1
+考法  氢氧根十电子与氖相同
+
+[QP 2]
+2 Which atom has the same number of electrons as the hydroxide ion, OH⁻?
+A F B Ne C Na D Mg
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s22_11/qp02.png  pages/s22_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s22_11/Q3  |  9701/11 M/J 2022 Q3  |  1 分
+考纲  2.4
+考法  等质量金属比较每克反应量
+
+[QP 2]
+3 In separate experiments, 5.0g samples of each of four s-block metals are added to an excess of
+water. The gas evolved is collected and its volume measured under the same conditions of
+temperature and pressure for each sample.
+Which metal produces the largest volume of gas?
+A calcium
+B potassium
+C rubidium
+D strontium
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s22_11/qp02.png  pages/s22_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s22_11/Q4  |  9701/11 M/J 2022 Q4  |  1 分
+考纲  6.1
+考法  铜与浓硝酸反应生成二氧化氮
+
+[QP 2]
+4 A student reacts 1mol of copper with concentrated nitric acid to produce 1mol of
+copper(II) nitrate, 2mol of water and substance X. No other product is formed.
+Substance X does not contain copper or hydrogen.
+What could be substance X?
+A N2 B N2O C NO D NO2
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s22_11/qp02.png  pages/s22_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s22_11/Q5  |  9701/11 M/J 2022 Q5  |  1 分
+考纲  3.5
+考法  六氟化硫有对位三原子共线
+
+[QP 2]
+5 In which structure are three atoms bonded together in a straight line?
+A poly(ethene), ] ( CH₂CH₂ )n
+B propane, C3H8
+C silicon tetrachloride, SiCl4
+D sulfur hexafluoride, SF6
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s22_11/qp02.png  pages/s22_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s22_11/Q6  |  9701/11 M/J 2022 Q6  |  1 分
+考纲  3.4
+考法  氯化铝二聚体桥氯成配位键
+
+[QP 3]
+6 Which statement about aluminium chloride is correct?
+A Aluminium chloride has a much higher melting point than magnesium chloride due to the
+small size of the aluminium ion.
+B Anhydrous aluminium chloride reacts vigorously with water to form a solution with a pH
+greater than 7.
+C Each Al2Cl6 molecule found in aluminium chloride vapour contains two coordinate bonds.
+D The bonding between aluminium and chlorine is strongly ionic due to the large difference in
+electronegativity.
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s22_11/qp03.png  pages/s22_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s22_11/Q7  |  9701/11 M/J 2022 Q7  |  1 分
+考纲  4.1
+考法  黑火药产气代状态方程注意单位
+
+[QP 3]
+7 ‘Black powder’ is a mixture of potassium nitrate, carbon and sulfur. The mixture reacts as shown.
+4KNO3(s) + 7C(s) + S(s) → 3CO2(g) + 3CO(g) + 2N2(g) + K2S(s) + K2CO3(s)
+A sealed tube containing black powder has a volume of 10.0cm³. When all of the black powder
+reacts, the reaction causes a pressure of 2 × 10⁶Pa and a temperature of 2500K.
+The volume of the K2CO3 and K2S produced can be ignored.
+How many moles of KNO3 are contained in the sealed tube?
+A 4.81 × 10⁻⁴ B 9.63 × 10⁻⁴ C 1.93 × 10⁻³ D 9.63 × 10⁻¹
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s22_11/qp03.png  pages/s22_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s22_11/Q8  |  9701/11 M/J 2022 Q8  |  1 分
+考纲  3.6
+考法  氢键与偶极作用比较同类物沸点
+
+[QP 3]
+8 For which pair is the boiling point of the first compound higher than the boiling point of the
+second compound?
+A CH3CH2OH and CH3CH2SH
+B CH3CO2CH3 and CH3CH2CO2H
+C CH3OCH3 and CH3CH2OH
+D CH3CH2CHO and CH3CH2CO2H
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s22_11/qp03.png  pages/s22_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s22_11/Q9  |  9701/11 M/J 2022 Q9  |  1 分
+考纲  5.2
+考法  生成焓按水和二氧化碳系数加和
+
+[QP 3]
+9 The equation for an enthalpy change is shown. The enthalpy change is Q.
+Q
+2C(s) + 3H2(g) + 3.5O2(g) 2CO2(g) + 3H2O(l)
+What is the correct expression to calculate Q?
+A 2 × [CO2(g)] – 3 × [H2(g)]
+B 3 × [H2O(g)] + 2 × [CO2(g)]
+C 2 × [CO2(g)] – 3 × [H2(g)]
+D 3 × [H2O(l)] + 2 × [CO2(g)]
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s22_11/qp03.png  pages/s22_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s22_11/Q10  |  9701/11 M/J 2022 Q10  |  1 分
+考纲  5.1
+考法  中和反应图焓变按每摩尔水折半
+
+[QP 4]
+10 A reaction pathway diagram for the reaction of aqueous sodium hydroxide and dilute sulfuric acid
+is shown.
+2NaOH + H₂SO₄ y
+energy
+x
+Na₂SO₄ + 2H₂O
+progress of reaction
+What is the value of the enthalpy change of neutralisation, ΔHneut?
+x (x − y)
+A x B x – y C D
+2 2
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s22_11/qp04.png  pages/s22_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s22_11/Q11  |  9701/11 M/J 2022 Q11  |  1 分
+考纲  2.4
+考法  氨催化氧化四摩尔耗五摩尔氧
+
+[QP 4]
+11 A student reacts 4mol of ammonia with oxygen to produce an oxide of nitrogen and water only.
+Each nitrogen atom increases its oxidation state by 5 in the reaction.
+How many moles of oxygen gas react with 4mol of ammonia in this reaction?
+A 4mol B 5mol C 7mol D 10mol
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s22_11/qp04.png  pages/s22_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s22_11/Q12  |  9701/11 M/J 2022 Q12  |  1 分
+考纲  6.1
+考法  次氯酸根中氯为正一价
+
+[QP 4]
+12 In the treatment of domestic water supplies, chlorine is added to water to kill bacteria. Some ClO⁻
+ions are formed.
+What is the change in oxidation number of chlorine when forming the ClO⁻ ion from aqueous
+chlorine?
+A –1 B 0 C +1 D +2
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s22_11/qp04.png  pages/s22_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s22_11/Q13  |  9701/11 M/J 2022 Q13  |  1 分
+考纲  7.1
+考法  酯化乙醇混水影响平衡酯产量
+
+[QP 5]
+13 Ethanoic acid is mixed with ethanol.
+The ethanol is contaminated with a small amount of methanol.
+The following equilibria are established.
+CH3CO2H(l) + CH3CH2OH(l) CH3CO2CH2CH3(l) + H2O(l) Kc = K1
+CH3CO2H(l) + CH3OH(l) CH3CO2CH3(l) + H2O(l) Kc = K2
+Which statement about the equilibrium mixture is correct?
+A Only ethyl ethanoate will be formed because there is much more ethanol present than
+methanol.
+[CH₃CO₂CH₂CH₃] K₁
+B In this mixture = .
+[CH₃CO₂CH₃] K₂
+C Adding water to the mixture will alter the mole ratio of the two esters.
+D Adding methyl ethanoate to the mixture will increase the number of moles of ethyl ethanoate.
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s22_11/qp05.png  pages/s22_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s22_11/Q14  |  9701/11 M/J 2022 Q14  |  1 分
+考纲  7.1
+考法  接触法区分反应速率与平衡产率
+
+[QP 5]
+14 SO3 is manufactured from SO2 and O2 in the Contact process.
+The reaction is exothermic.
+Which row shows the effect on the equilibrium yield obtained in the Contact process of increasing
+the temperature and of adding a vanadium(V) oxide catalyst?
+increasing the temperature adding vanadium(V) oxide
+as catalyst
+A equilibrium yield decreases equilibrium yield increases
+B equilibrium yield decreases equilibrium yield unchanged
+C equilibrium yield increases equilibrium yield unchanged
+D equilibrium yield increases equilibrium yield increases
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s22_11/qp05.png  pages/s22_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s22_11/Q15  |  9701/11 M/J 2022 Q15  |  1 分
+考纲  8.2
+考法  恒温分布不变比较越过能垒比例
+
+[QP 6]
+15 The Boltzmann distribution for a gas at a constant temperature of 50°C is shown.
+number of
+molecules, n
+0
+0 X Y Z
+molecular energy
+If the temperature of the gas is reduced by 10°C, the graph changes shape.
+What happens to the values of n for the molecular energies X, Y and Z?
+X Y Z
+A higher lower higher
+B higher lower lower
+C lower higher lower
+D lower lower lower
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s22_11/qp06.png  pages/s22_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s22_11/Q16  |  9701/11 M/J 2022 Q16  |  1 分
+考纲  2.4
+考法  碳酸钠遇酸先判限量再算气量
+
+[QP 6]
+16 A 3.0g sample of Na2CO3 powder is stirred into 50cm³ of 1.0moldm⁻³ HCl. The volume of CO2
+produced is 600cm³.
+Na2CO3(s) + 2HCl(aq) → 2NaCl(aq) + CO2(g) + H2O(l)
+[Mr: Na2CO3, 106.0]
+Which volume of CO2 is produced if 1.0g of Na2CO3 powder is stirred into 50cm³ of
+1.0moldm⁻³ HCl under the same conditions?
+A 600cm³ B 452cm³ C 226cm³ D 200cm³
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s22_11/qp06.png  pages/s22_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s22_11/Q17  |  9701/11 M/J 2022 Q17  |  1 分
+考纲  11.3
+考法  碘化物使浓硫酸中硫最低至负二
+
+[QP 6]
+17 Solid sodium iodide reacts with concentrated sulfuric acid to form more than one product that
+contains sulfur.
+What is the lowest oxidation number of sulfur in these products?
+A –2 B 0 C +4 D +6
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s22_11/qp06.png  pages/s22_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s22_11/Q18  |  9701/11 M/J 2022 Q18  |  1 分
+考纲  9.2
+考法  铝及其氯化物入水性质辨析
+
+[QP 7]
+18 Which statement for the element in Period 3 and Group 13 of the Periodic Table is correct?
+A It has the highest melting point of the elements in its period.
+B It has exactly one electron in its shell with principal quantum number 3.
+C It forms an oxide that reacts with aqueous sodium hydroxide.
+D It forms a chloride that dissolves in water to give a neutral solution.
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s22_11/qp07.png  pages/s22_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s22_11/Q19  |  9701/11 M/J 2022 Q19  |  1 分
+考纲  9.2
+考法  等摩尔钠镁铝反应计量逐项比较
+
+[QP 7]
+19 A student reacts 0.100mol of each of sodium, magnesium and phosphorus atoms separately with
+an excess of oxygen.
+Which rows are correct?
+oxide mass of oxide
+formed/g
+1 sodium 3.10
+2 magnesium 4.03
+3 phosphorus 7.10
+A 1, 2 and 3 B 1 and 2 only C 1 and 3 only D 2 and 3 only
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s22_11/qp07.png  pages/s22_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s22_11/Q20  |  9701/11 M/J 2022 Q20  |  1 分
+考纲  10.1
+考法  利用硫酸钡难溶分离混合碳酸盐
+
+[QP 7]
+20 A mixture contains magnesium carbonate and barium carbonate only. A sample of the mixture is
+dissolved in nitric acid to produce a solution.
+How could this solution be processed into a magnesium compound and a separate barium
+compound?
+A Add HCl(aq), filter off the solid barium chloride.
+B Add HCl(aq), filter off the solid magnesium chloride.
+C Add H2SO4(aq), filter off the solid barium sulfate.
+D Add H2SO4(aq), filter off the solid magnesium sulfate.
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s22_11/qp07.png  pages/s22_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s22_11/Q21  |  9701/11 M/J 2022 Q21  |  1 分
+考纲  10.1
+考法  硝酸镁热解氧气助燃棕气显酸
+
+[QP 8]
+21 A sample of magnesium nitrate is heated in the apparatus shown.
+magnesium gas collected
+nitrate
+trough
+water
+heat
+The pH of the solution in the trough is measured.
+The gas collected is tested with a glowing splint.
+What are the results?
+pH of solution splint test
+in trough
+A 8 relights
+B 2 relights
+C 8 extinguished
+D 2 extinguished
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s22_11/qp08.png  pages/s22_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s22_11/Q22  |  9701/11 M/J 2022 Q22  |  1 分
+考纲  12.1
+考法  由铵根氯离子检验推氯化铵
+
+[QP 8]
+22 The results of tests performed on a white crystalline solid, X, are given in the table.
+reagent and conditions observation
+X is gently heated X sublimes
+X is shaken with H2O a colourless solution, Y, forms
+Y is warmed with NaOH(aq) a gas is given off
+AgNO3(aq) is added to Y a white precipitate, Z, forms
+Z is shaken with NH3(aq) a colourless solution forms
+What is the identity of X?
+A aluminium bromide
+B aluminium chloride
+C ammonium bromide
+D ammonium chloride
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s22_11/qp08.png  pages/s22_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s22_11/Q23  |  9701/11 M/J 2022 Q23  |  1 分
+考纲  9.2
+考法  硅与过量氯生成分子型易水解氯化物
+
+[QP 9]
+23 Silicon is heated in an excess of chlorine, producing compound J.
+An excess of water is added to the sample of J produced.
+Which row is correct?
+Is HCl produced
+structure of J when water is
+added to J?
+A giant molecular no
+B giant molecular yes
+C simple molecular no
+D simple molecular yes
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s22_11/qp09.png  pages/s22_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s22_11/Q24  |  9701/11 M/J 2022 Q24  |  1 分
+考纲  2.4
+考法  尾气一氧化碳还原一氧化氮算产量
+
+[QP 9]
+24 In a catalytic converter, 5.6g of carbon monoxide react with an excess of nitrogen monoxide.
+What is produced in this reaction?
+A 2.4g of C and 6.0g of NO2
+B 2.4g of C and 9.2g of NO2
+C 8.8g of CO2 and 1.4g of N2
+D 8.8g of CO2 and 2.8g of N2
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s22_11/qp09.png  pages/s22_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s22_11/Q25  |  9701/11 M/J 2022 Q25  |  1 分
+考纲  11.3
+考法  卤盐与浓硫酸生成酸性气体
+
+[QP 9]
+25 Which reaction mixture produces an acidic gas?
+A aqueous ammonium nitrate and solid calcium oxide
+B calcium and aqueous hydrochloric acid
+C potassium chloride and concentrated sulfuric acid
+D sodium oxide and water
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s22_11/qp09.png  pages/s22_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s22_11/Q26  |  9701/11 M/J 2022 Q26  |  1 分
+考纲  21.1 · 16.1 · 15.1 · 19.2
+考法  乙醇转卤代烷再氰根取代增碳
+
+[QP 10]
+26 Ethanol can be used to make propanenitrile in two steps.
+X Y
+CH3CH2OH CH3CH2Br CH3CH2CN
+What types of reaction are X and Y?
+X Y
+A free-radical substitution electrophilic substitution
+B free-radical substitution nucleophilic substitution
+C nucleophilic substitution nucleophilic substitution
+D nucleophilic substitution electrophilic substitution
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s22_11/qp10.png  pages/s22_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s22_11/Q27  |  9701/11 M/J 2022 Q27  |  1 分
+考纲  17.1 · 13.4
+考法  非对称酮还原形成对映醇
+
+[QP 10]
+27 Which compound will react with LiAlH4 to form two optical isomers?
+A CH3CH2COCH3
+B CH3CH2CH2CHO
+C CH3CH2COCH2CH3
+D CH3CH(CH3)CH2CO2H
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s22_11/qp10.png  pages/s22_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s22_11/Q28  |  9701/11 M/J 2022 Q28  |  1 分
+考纲  13.4 · 18.2
+考法  四碳酯分配酸醇两端计支链
+
+[QP 10]
+28 How many esters have the molecular formula C4H8O2?
+A 2 B 3 C 4 D 5
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s22_11/qp10.png  pages/s22_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s22_11/Q29  |  9701/11 M/J 2022 Q29  |  1 分
+考纲  14.1
+考法  尾气一氧化碳还原氮氧化物
+
+[QP 10]
+29 Carbon monoxide, CO, nitrogen dioxide, NO2, and sulfur dioxide, SO2, are all atmospheric
+pollutants.
+Which reaction occurs in the atmosphere?
+A CO is spontaneously oxidised to CO2.
+B NO2 is reduced to NO by SO2.
+C NO2 is reduced to NO by CO.
+D SO2 is oxidised to SO3 by CO2.
+
+[P1 官方答案 · MS 3]
+B
+
+页图  pages/s22_11/qp10.png  pages/s22_11/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s22_11/Q30  |  9701/11 M/J 2022 Q30  |  1 分
+考纲  14.1
+考法  辛烯热裂化可得烷烃烯烃及二烯
+
+[QP 11]
+30 Oct-1-ene, CH3(CH2)5CH=CH2, can be thermally cracked.
+Which of the compounds W, X, Y and Z can be obtained by thermally cracking oct-1-ene?
+W X Y Z
+CH2=CH2 CH3CH=CH2 CH3CH2CH3 CH2=CHCH=CH2
+A W, X, Y and Z
+B W, X and Y only
+C W, X and Z only
+D W and X only
+
+[P1 官方答案 · MS 3]
+A
+
+页图  pages/s22_11/qp11.png  pages/s22_11/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s22_11/Q31  |  9701/11 M/J 2022 Q31  |  1 分
+考纲  15.1 · 13.4
+考法  溴戊烷消去内烯计顺反异构
+
+[QP 11]
+31 Structural isomerism and stereoisomerism should be taken into account when answering this
+question.
+How many isomeric alkenes with formula C5H8 are present in the mixture produced when
+1,4-dibromopentane is reacted with NaOH in ethanol?
+A 1 B 2 C 3 D 4
+
+[P1 官方答案 · MS 3]
+C
+
+页图  pages/s22_11/qp11.png  pages/s22_11/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s22_11/Q32  |  9701/11 M/J 2022 Q32  |  1 分
+考纲  15.1
+考法  碳碘键最弱最先析银盐
+
+[QP 11]
+32 The presence of a halogen in an organic compound may be detected by warming the organic
+compound with aqueous silver nitrate.
+Which compound would be the quickest to produce a precipitate?
+A B C D
+Cl F F Cl
+Cl Cl F Br
+Cl F I F
+
+[P1 官方答案 · MS 3]
+C
+
+页图  pages/s22_11/qp11.png  pages/s22_11/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s22_11/Q33  |  9701/11 M/J 2022 Q33  |  1 分
+考纲  2.4
+考法  戊醇燃烧按碳数换二氧化碳体积
+
+[QP 11]
+33 17.6g of pentan-1-ol is completely combusted.
+Which volume of gaseous products is formed when measured at s.t.p.?
+A 22.4dm³ B 24.0dm³ C 49.3dm³ D 52.8dm³
+
+[P1 官方答案 · MS 3]
+A
+
+页图  pages/s22_11/qp11.png  pages/s22_11/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s22_11/Q34  |  9701/11 M/J 2022 Q34  |  1 分
+考纲  16.1
+考法  烯醇与五氯化磷取代羟基保留双键
+
+[QP 12]
+34 Crotyl alcohol, CH3CH=CHCH2OH, is a colourless liquid which is used as a solvent.
+Crotyl alcohol will react separately with Br2, K2Cr2O7/H⁺, conc. KMnO4/H⁺ and PCl5 under
+suitable conditions.
+Which row is correct?
+reactant conditions main product
+A Br2 room temperature CH3CH=CHCH2Br
+B K2Cr2O7/H⁺ heat under reflux CH3CH=CHCHO
+C conc. KMnO4/H⁺ heat under reflux CH3CH=CHCO2H
+D PCl5 room temperature CH3CH=CHCH2Cl
+
+[P1 官方答案 · MS 3]
+D
+
+页图  pages/s22_11/qp12.png  pages/s22_11/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s22_11/Q35  |  9701/11 M/J 2022 Q35  |  1 分
+考纲  17.1 · 16.1
+考法  碘仿和羰基检验区分叔醇与丁酮
+
+[QP 12]
+35 The skeletal formulae of two organic compounds are shown.
+Which reagents can be used to distinguish these two compounds?
+1 alkaline I2(aq)
+2 acidified K2Cr2O7
+3 2,4-dinitrophenylhydrazine (2,4-DNPH reagent)
+A 1, 2 and 3 B 1 and 3 only C 2 and 3 only D 2 only
+
+[P1 官方答案 · MS 3]
+B
+
+页图  pages/s22_11/qp12.png  pages/s22_11/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s22_11/Q36  |  9701/11 M/J 2022 Q36  |  1 分
+考纲  17.1 · 19.2
+考法  氰醇产物对称性反推丙酮
+
+[QP 12]
+36 A carbonyl compound, X, reacts with HCN in the presence of NaCN to make a compound with
+Mr 85. Compound X does not react with Fehling’s reagent.
+What is compound X?
+A butanal
+B butanone
+C propanal
+D propanone
+
+[P1 官方答案 · MS 3]
+D
+
+页图  pages/s22_11/qp12.png  pages/s22_11/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s22_11/Q37  |  9701/11 M/J 2022 Q37  |  1 分
+考纲  18.2
+考法  由2-丁醇及乙酸反推酯结构
+
+[QP 13]
+37 Which compound produces butan-2-ol and ethanoic acid on hydrolysis?
+A CH3CO2CH(CH3)2
+B CH3CO2CH(CH3)CH2CH3
+C CH3CH(CH3)CO2CH2CH3
+D CH3CH2CO2CH(CH3)CH2CH3
+
+[P1 官方答案 · MS 3]
+B
+
+页图  pages/s22_11/qp13.png  pages/s22_11/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s22_11/Q38  |  9701/11 M/J 2022 Q38  |  1 分
+考纲  18.1 · 16.1
+考法  乳酸羟基羧基区分耗钠耗碱量
+
+[QP 13]
+38 Two 1g samples of Y are reacted separately and completely with sodium and with
+sodium carbonate. The volumes of the gases produced are collected and measured.
+relative volumes of gases
+with Na with Na2CO3
+Y 2 1
+What could Y be?
+A CH3CH(OH)CH2OH
+B CH3CH(OH)CO2H
+C CH3COCH2OH
+D CH3COCO2H
+
+[P1 官方答案 · MS 3]
+B
+
+页图  pages/s22_11/qp13.png  pages/s22_11/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s22_11/Q39  |  9701/11 M/J 2022 Q39  |  1 分
+考纲  20.1
+考法  扣丙烯片段由残余双键还原共轭二烯
+
+[QP 13]
+39 The diagram shows a section of an addition polymer formed from two different monomers.
+One of the monomers is propene.
+What is the other monomer?
+A B C D
+
+[P1 官方答案 · MS 3]
+D
+
+页图  pages/s22_11/qp13.png  pages/s22_11/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s22_11/Q40  |  9701/11 M/J 2022 Q40  |  1 分
+考纲  22.1 · 22.2
+考法  红外识别官能团与质谱测质量分工
+
+[QP 14]
+40 A scientist chooses either infrared spectroscopy or mass spectrometry to find a particular piece of
+information.
+In which row has the best choice been made?
+target information analytic method used
+A identities of functional groups in an organic compound infrared spectroscopy
+B identities of functional groups in an organic compound mass spectrometry
+C values of successive ionisation energies of Na infrared spectroscopy
+D values of successive ionisation energies of Na mass spectrometry
+
+[P1 官方答案 · MS 3]
+A
+
+页图  pages/s22_11/qp14.png  pages/s22_11/ms03.png

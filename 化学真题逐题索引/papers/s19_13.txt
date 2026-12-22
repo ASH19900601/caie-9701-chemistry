@@ -1,0 +1,835 @@
+9701/13 M/J 2019  |  P1  |  40 marks on QP
+QP  pdf/9701_s19_qp_13.pdf
+MS  pdf/9701_s19_ms_13.pdf
+题卷与 MS 由 PDF 文本层转写。结构式、弯箭头、上下标、分式、图谱及表格位置请核对页图。
+页码从 1 开始。页图路径相对索引根目录。〔数字〕为 MS 分值栏，题面分数保留原印刷值。
+
+────────────────────────────────────────────────────────────────────
+s19_13/Q1  |  9701/13 M/J 2019 Q1  |  1 分
+考纲  6.1
+考法  锰氮分别定价求和注意羟胺氮负一
+
+[QP 2]
+1 Manganese and nitrogen can show a range of different oxidation states.
+Calculate the sum of the oxidation states of Mn and N in each row of the table.
+In which row is this sum the smallest?
+manganese-containing nitrogen-containing
+species species
+A MnCl4 N2
+B MnCO3 NO2⁻
+C K2MnO4 NH4⁺
+D Mn(OH)3 NH2OH
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s19_13/qp02.png  pages/s19_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s19_13/Q2  |  9701/13 M/J 2019 Q2  |  1 分
+考纲  22.2
+考法  铜金合金仅用两铜峰丰度归一化
+
+[QP 3]
+2 The mass spectrum of an alloy of copper and gold is shown.
+60 56.36
+50
+40
+percentage
+abundance 30
+25.14
+20 18.50
+10
+0
+6365 197
+m/e
+Which expression can be used to calculate the relative atomic mass, Ar, of copper present in this
+sample?
+(56.36 × 63)+(25.14 × 65)
+A
+(56.36 +25.14 +18.50)
+(56.36 × 63)+(25.14 × 65)+(18.50 × 197)
+B
+(56.36 +25.14 +18.50)
+(56.36 × 63)+(25.14 × 65)
+C
+(56.36 +25.14)
+(56.36 × 63)+(25.14 × 65)
+D
+(63+65)
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s19_13/qp03.png  pages/s19_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s19_13/Q3  |  9701/13 M/J 2019 Q3  |  1 分
+考纲  1.3
+考法  磷原子半满p亚层三未成对电子
+
+[QP 3]
+3 Which atom has exactly three unpaired electrons?
+A an isolated gaseous aluminium atom
+B an isolated gaseous carbon atom
+C an isolated gaseous chromium atom
+D an isolated gaseous phosphorus atom
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s19_13/qp03.png  pages/s19_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s19_13/Q4  |  9701/13 M/J 2019 Q4  |  1 分
+考纲  4.2
+考法  根据白色固体性质识别巨型离子晶格
+
+[QP 4]
+4 Element W is in period three of the Periodic Table and has a solid, white oxide, X. X is thermally
+stable and has a very high melting point.
+X is slightly soluble in water.
+Which row describes the structure and bonding of X?
+structure bonding
+A giant covalent
+three dimensional lattice
+B strong double bonds covalent
+within small molecules
+C giant ionic
+three dimensional lattice
+D strong ionic bonds ionic
+within small molecules
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s19_13/qp04.png  pages/s19_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s19_13/Q5  |  9701/13 M/J 2019 Q5  |  1 分
+考纲  3.6
+考法  氟甲烷与乙烷等电子但有永久偶极
+
+[QP 4]
+5 Ethane, CH3CH3, and fluoromethane, CH3F, have the same number of electrons in their
+molecules.
+Their boiling points are given.
+CH3CH3 184.5K
+CH3F 194.7K
+What is responsible for this difference in boiling points?
+A CH3F has a larger Mr than CH3CH3.
+B CH3F has a permanent dipole, CH3CH3 does not.
+C CH3F has a strong C–F bond, CH3CH3 does not.
+D Hydrogen bonding occurs in CH3F, but not in CH3CH3.
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s19_13/qp04.png  pages/s19_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s19_13/Q6  |  9701/13 M/J 2019 Q6  |  1 分
+考纲  8.2
+考法  吸热正焓与逆反应活化能同号
+
+[QP 5]
+6 The reaction pathway diagram for a chemical reaction is shown.
+energy
+progress of reaction
+Which statement is correct?
+A The activation energy of the forward reaction and the enthalpy change of the backward
+reaction have the same sign.
+B The activation energy of the forward reaction is more than twice the enthalpy change of the
+backward reaction and opposite in sign.
+C The enthalpy change of the forward reaction and the activation energy of the backward
+reaction have the same sign.
+D The enthalpy change of the forward reaction is more than twice the activation energy of the
+backward reaction.
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s19_13/qp05.png  pages/s19_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s19_13/Q7  |  9701/13 M/J 2019 Q7  |  1 分
+考纲  4.1
+考法  分子间作用弱有利接近理想气体
+
+[QP 5]
+7 What changes in conditions or molecular properties make it more likely that gases approach ideal
+behaviour?
+A higher pressure
+B lower temperature
+C more polar molecules
+D weaker intermolecular forces
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s19_13/qp05.png  pages/s19_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s19_13/Q8  |  9701/13 M/J 2019 Q8  |  1 分
+考纲  6.1
+考法  重铬酸根氧化三乙醇成醛净耗八质子
+
+[QP 5]
+8 Ethanol can be oxidised to ethanal by dilute acidified dichromate(VI) ions.
+The oxidation reaction equation is C2H5OH → C2H4O + 2H⁺ + 2e⁻.
+The reduction reaction equation is Cr2O7²⁻ + 14H⁺ + 6e⁻ → 2Cr³⁺ + 7H2O.
+Which equation is correct?
+A Cr2O7²⁻ + 8H⁺ + 3C2H5OH → 2Cr³⁺ + 7H2O + 3C2H4O
+B Cr2O7²⁻ + 12H⁺ + C2H5OH → 2Cr³⁺ + 7H2O + C2H4O
+C Cr2O7²⁻ + 12H⁺ + 3C2H5OH → 2Cr³⁺ + 6H2O + 3C2H4O
+D Cr2O7²⁻ + 14H⁺ + 3C2H5OH → 2Cr³⁺ + 6H2O + 3C2H4O
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s19_13/qp05.png  pages/s19_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s19_13/Q9  |  9701/13 M/J 2019 Q9  |  1 分
+考纲  7.1
+考法  碘氧化亚铁平衡式碘分子取一次方
+
+[QP 6]
+9 What is the correct expression for Kc for the reaction shown?
+I2(aq) + 2Fe²⁺(aq) 2I⁻(aq) + 2Fe³⁺(aq)
+[2I⁻][2Fe³⁺] [I⁻]²[Fe³⁺]² [I₂][2Fe²⁺] [I₂][Fe²⁺]²
+A ₂+ B ₂+ ₂ C − ₃+ D − ₂ ₃+ ₂
+[I₂][2Fe ] [I₂][Fe ] [2I ][2Fe ] [I ] [Fe ]
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s19_13/qp06.png  pages/s19_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s19_13/Q10  |  9701/13 M/J 2019 Q10  |  1 分
+考纲  7.1
+考法  由温压影响推放热且气体物质的量减少
+
+[QP 6]
+10 X and Y react together to form Z in a reversible reaction.
+The equilibrium yield of Z is lower at higher temperature.
+The equilibrium yield of Z is lower at lower pressure.
+Which equation could represent this reaction?
+A X(g) + Y(g) Z(g) ∆H = –100kJmol⁻¹
+B X(g) + Y(g) Z(g) ∆H = +100kJmol⁻¹
+C X(s) + Y(g) 2Z(g) ∆H = –100kJmol⁻¹
+D X(s) + Y(g) 2Z(g) ∆H = +100kJmol⁻¹
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s19_13/qp06.png  pages/s19_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s19_13/Q11  |  9701/13 M/J 2019 Q11  |  1 分
+考纲  8.1
+考法  从产气曲线斜率和终值反推盐酸用量
+
+[QP 6]
+11 The volume of carbon dioxide collected by reacting 0.100mol of magnesium carbonate with
+50.0cm³ of 1.00moldm⁻³ sulfuric acid is measured against time. The volume produced is plotted
+against time and the line labelled P on the graph is obtained.
+Q
+volume of
+CO₂/cm³ P
+0
+0 time/s
+The experiment is repeated using 0.100mol of the same magnesium carbonate, and a different
+sample of acid. All other conditions remain the same. Plotting these results gives the line labelled
+Q.
+Which sample of acid could give the line labelled Q?
+A 100cm³ of 0.500moldm⁻³ sulfuric acid
+B 100cm³ of 1.00moldm⁻³ sulfuric acid
+C 200cm³ of 0.500moldm⁻³ hydrochloric acid
+D 200cm³ of 1.00moldm⁻³ hydrochloric acid
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s19_13/qp06.png  pages/s19_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s19_13/Q12  |  9701/13 M/J 2019 Q12  |  1 分
+考纲  9.1
+考法  钠与硫成离子后半径大小反转
+
+[QP 7]
+12 Sodium and sulfur react together to form sodium sulfide, Na2S.
+How do the atomic radius and ionic radius of sodium compare with those of sulfur?
+atomic radius ionic radius
+A sodium < sulfur sodium > sulfur
+B sodium < sulfur sodium < sulfur
+C sodium > sulfur sodium > sulfur
+D sodium > sulfur sodium < sulfur
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s19_13/qp07.png  pages/s19_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s19_13/Q13  |  9701/13 M/J 2019 Q13  |  1 分
+考纲  9.1
+考法  钠至氯电负性曲线持续上升
+
+[QP 7]
+13 Which graph represents the variation in electronegativity for Period 3 elements?
+A B
+electronegativity electronegativity
+Na Mg Al Si P S Cl Na Mg Al Si P S Cl
+element element
+C D
+electronegativity electronegativity
+Na Mg Al Si P S Cl Na Mg Al Si P S Cl
+element element
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s19_13/qp07.png  pages/s19_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s19_13/Q14  |  9701/13 M/J 2019 Q14  |  1 分
+考纲  10.1
+考法  碳酸钡镁加酸放气后加碱只沉镁
+
+[QP 8]
+14 Dilute hydrochloric acid is added to solid barium carbonate and solid magnesium carbonate in
+separate test-tubes.
+Dilute sodium hydroxide is added to 0.1moldm⁻³ barium chloride and 0.1moldm⁻³ magnesium
+chloride in separate test-tubes.
+Which row is correct?
+BaCO3(s) BaCl2(aq) MgCO3(s) MgCl2(aq)
++ HCl(aq) + NaOH(aq) + HCl(aq) + NaOH(aq)
+A no change white ppt no change no change
+B effervescence no change effervescence no change
+C effervescence no change effervescence white ppt
+D effervescence white ppt effervescence white ppt
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s19_13/qp08.png  pages/s19_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s19_13/Q15  |  9701/13 M/J 2019 Q15  |  1 分
+考纲  10.1
+考法  河水碳酸根加石灰水生成碳酸钙
+
+[QP 8]
+15 River water in an agricultural area contains NH4⁺, CO3²⁻, HCO3⁻, Cl⁻ and NO3⁻ ions. In a water
+treatment plant, this water is treated by adding a calculated quantity of calcium hydroxide.
+What is precipitated from the river water when calcium hydroxide is added?
+A CaCl2 B CaCO3 C Ca(NO3)2 D NH4OH
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s19_13/qp08.png  pages/s19_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s19_13/Q16  |  9701/13 M/J 2019 Q16  |  1 分
+考纲  11.3
+考法  碘离子比氯离子更能还原浓硫酸
+
+[QP 8]
+16 The solids sodium chloride and sodium iodide both react with concentrated sulfuric acid at room
+temperature.
+With NaCl, the products are NaHSO4 and HCl.
+With NaI, the products are NaHSO4, HI, I2, SO2, H2O, S and H2S.
+What is the explanation for this difference in products?
+A Chloride ions will displace iodine from solution.
+B Hydrogen chloride is more volatile than hydrogen iodide.
+C Iodide ions are better reducing agents than chloride ions.
+D Sulfuric acid is able to act as a dehydrating agent with NaI.
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s19_13/qp08.png  pages/s19_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s19_13/Q17  |  9701/13 M/J 2019 Q17  |  1 分
+考纲  11.3
+考法  银盐溶稀氨推氯化钙再求式量
+
+[QP 8]
+17 An aqueous solution of a calcium compound is treated with a mixture of dilute aqueous nitric acid
+and aqueous silver nitrate. The resulting white precipitate dissolves when dilute aqueous
+ammonia is added.
+What is the relative molecular mass, Mr, of the calcium compound?
+A 54.0 B 75.6 C 111.1 D 199.9
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s19_13/qp08.png  pages/s19_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s19_13/Q18  |  9701/13 M/J 2019 Q18  |  1 分
+考纲  12.1
+考法  铵离子遇氢氧根放氨
+
+[QP 9]
+18 Which statement about the ammonium ion is correct?
+A It can act as a Brønsted-Lowry base.
+B It can react with OH⁻ to give ammonia.
+C It is pyramidal with bond angles of 107°.
+D The nitrogen atom is sp² hybridised.
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s19_13/qp09.png  pages/s19_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s19_13/Q19  |  9701/13 M/J 2019 Q19  |  1 分
+考纲  12.1
+考法  尾气一氧化碳还原一氧化氮产氮气质量
+
+[QP 9]
+19 In a catalytic converter 5.6g of carbon monoxide reacts with an excess of nitrogen monoxide.
+What is produced in this reaction?
+A 2.4g of C and 6.0g of NO2
+B 2.4g of C and 9.2g of NO2
+C 8.8g of CO2 and 1.4g of N2
+D 8.8g of CO2 and 2.8g of N2
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s19_13/qp09.png  pages/s19_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s19_13/Q20  |  9701/13 M/J 2019 Q20  |  1 分
+考纲  15.1
+考法  伯氯代烷碘取代保留原支链位置
+
+[QP 9]
+20 The Finkelstein reaction occurs when NaI in propanone reacts with a chloroalkane or
+bromoalkane. The halogen is directly replaced by I. The reaction only works for primary
+halogenoalkanes.
+Which halogenoalkane produces compound X?
+X
+I
+A (CH3)2CHCH(CH3)CH2CH2Br
+B (CH3)2CHCH(CH3)CH2Br
+C (CH3)2CHCH2CH2CH(CH3)Cl
+D (CH3)2CHCH2CH(CH3)CH2Cl
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s19_13/qp09.png  pages/s19_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s19_13/Q21  |  9701/13 M/J 2019 Q21  |  1 分
+考纲  13.1
+考法  环二酮二醇补氢后最简式为CHO
+
+[QP 9]
+21 The diagram shows the skeletal formula of compound Y.
+Y
+OH O
+O OH
+What is the empirical formula of Y?
+A CHO B CH2O2 C C2HO2 D C4H4O4
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s19_13/qp09.png  pages/s19_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s19_13/Q22  |  9701/13 M/J 2019 Q22  |  1 分
+考纲  20.1
+考法  聚合链每碳均带甲基反推2-丁烯
+
+[QP 10]
+22 In polymer Z every carbon atom in the polymer chain is bonded to one hydrogen atom and one
+methyl group.
+Which alkene could be polymerised to make polymer Z?
+A but-1-ene
+B but-2-ene
+C methylpropene
+D propene
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s19_13/qp10.png  pages/s19_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s19_13/Q23  |  9701/13 M/J 2019 Q23  |  1 分
+考纲  14.2
+考法  双键一端无氢另一端有氢氧化得酮和酸
+
+[QP 10]
+23 Which compound would produce a carboxylic acid and a ketone when treated with hot,
+concentrated acidified manganate(VII) ions?
+A B C D
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s19_13/qp10.png  pages/s19_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s19_13/Q24  |  9701/13 M/J 2019 Q24  |  1 分
+考纲  15.1
+考法  邻二溴己烷水解羟基不得移位
+
+[QP 10]
+24 Water is added to a sample of 2,3-dibromohexane.
+Some of the 2,3-dibromohexane undergoes complete hydrolysis and some of it undergoes partial
+hydrolysis.
+What is not present in the mixture of products?
+A CH3CH(OH)CHBrCH2CH2CH3
+B CH3CH(OH)CH(OH)CH2CH2CH3
+C CH3CH2CH(OH)CH(OH)CH2CH3
+D CH3CH2CH2CH(OH)CHBrCH3
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s19_13/qp10.png  pages/s19_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s19_13/Q25  |  9701/13 M/J 2019 Q25  |  1 分
+考纲  15.1
+考法  相邻烷基供电子稳定单分子取代中间体
+
+[QP 10]
+25 Which statement about the mechanism of an SN1 reaction of a halogenoalkane is correct?
+A A nucleophile is substituted by an electrophile.
+B One intermediate is formed from two reacting molecules.
+C The intermediate is stabilised by adjacent alkyl groups.
+D The intermediate is uncharged.
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s19_13/qp10.png  pages/s19_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s19_13/Q26  |  9701/13 M/J 2019 Q26  |  1 分
+考纲  16.1 · 13.4
+考法  直链己醇脱水两位置均计顺反
+
+[QP 11]
+26 Structural isomerism and stereoisomerism should be considered when answering this question.
+Which isomer of C6H13OH gives the greatest number of different alkenes when it is dehydrated?
+A B
+CH₃
+CH₃ CH CH CH₂OH CH₃ CH₂ CH₂ CH CH₂ CH₃
+CH₃ OH
+C D
+CH₃ CH₃
+CH₃ CH₂ C CH₂ CH₃ CH₃ C CH₂ CH₂OH
+OH CH₃
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s19_13/qp11.png  pages/s19_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s19_13/Q27  |  9701/13 M/J 2019 Q27  |  1 分
+考纲  17.1
+考法  羰基阳性斐林阴性识别丙酮
+
+[QP 11]
+27 Compound Q reacts with 2,4-dinitrophenylhydrazine to give a precipitate.
+Compound Q does not produce a precipitate when warmed with Fehling’s solution.
+What could be the identity of compound Q?
+A CH3COCH3
+B CH2(OH)CH2CH3
+C CH3CH2CO2H
+D CH3CH2CHO
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s19_13/qp11.png  pages/s19_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s19_13/Q28  |  9701/13 M/J 2019 Q28  |  1 分
+考纲  13.4 · 17.1 · 19.2
+考法  五碳醛四种酮三种均能加氰
+
+[QP 11]
+28 Structural isomerism only should be considered when answering this question.
+A set of isomeric compounds, with molecular formula C5H10O, all react in a 1:1 ratio with an
+excess of HCN by nucleophilic addition.
+How many isomeric compounds are in the set?
+A 5 B 6 C 7 D 8
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s19_13/qp11.png  pages/s19_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s19_13/Q29  |  9701/13 M/J 2019 Q29  |  1 分
+考纲  18.2
+考法  丙酸甲酯按酰基和烷氧基拆酸醇
+
+[QP 11]
+29 Which pair of substances could react to give the ester CH3CH2CO2CH3?
+A ethanol and ethanoic acid
+B methanol and ethanoic acid
+C methanol and propanoic acid
+D propan-1-ol and methanoic acid
+
+[P1 官方答案 · MS 3]
+C
+
+页图  pages/s19_13/qp11.png  pages/s19_13/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s19_13/Q30  |  9701/13 M/J 2019 Q30  |  1 分
+考纲  18.2
+考法  含环多氧结构定位甲酸酯酸解得甲酸
+
+[QP 12]
+30 An ester is shown.
+O
+O O
+H
+O
+What is the structure of the carboxylic acid that would be obtained by acid hydrolysis of the ester
+linkage?
+A B
+O O OH O
+O
+H OH HO O
+C D
+O O
+O O
+O O O
+OH
+HO
+O
+
+[P1 官方答案 · MS 3]
+A
+
+页图  pages/s19_13/qp12.png  pages/s19_13/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s19_13/Q31  |  9701/13 M/J 2019 Q31  |  1 分
+考纲  1.1
+考法  铋核子数二百零九核外八十三电子
+
+[共用条件 · QP 13]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 13]
+31 Which deductions about the ²⁰⁹₈₃Bi atom are correct?
+1 It has 83 electrons.
+2 It has 126 nucleons.
+3 It has 83 neutrons.
+
+[P1 官方答案 · MS 3]
+D
+
+页图  pages/s19_13/qp13.png  pages/s19_13/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s19_13/Q32  |  9701/13 M/J 2019 Q32  |  1 分
+考纲  1.2
+考法  氯同位素核子数不同化学性质相同
+
+[共用条件 · QP 13]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 13]
+32 Which statements are correct when referring to the two common isotopes of chlorine?
+1 The isotopes have different masses.
+2 The isotopes have different numbers of nucleons.
+3 The isotopes have the same chemical reactions.
+
+[P1 官方答案 · MS 3]
+A
+
+页图  pages/s19_13/qp13.png  pages/s19_13/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s19_13/Q33  |  9701/13 M/J 2019 Q33  |  1 分
+考纲  X
+考法  燃烧水合放热但溶解可吸热
+
+[共用条件 · QP 13]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 13]
+33 For which enthalpy changes is the value of ∆H always negative?
+1 combustion
+2 hydration
+3 solution
+
+[P1 官方答案 · MS 3]
+B
+
+页图  pages/s19_13/qp13.png  pages/s19_13/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s19_13/Q34  |  9701/13 M/J 2019 Q34  |  1 分
+考纲  8.2
+考法  阴影区间读能量比例宽低峰温度高
+
+[共用条件 · QP 14]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 14]
+34 The diagram shows the Boltzmann distribution of molecular energies in one mole of a gas at two
+temperatures, T1 and T2.
+T₁
+T₂
+proportion of
+molecules
+with energy E
+00
+E₁ E₂
+molecular energy, E
+Which statements are correct?
+1 The shaded area represents the proportion of molecules with energies between E1 and E2 at
+temperature T2.
+2 No particles have zero energy at either temperature.
+3 T2 is a higher temperature than T1.
+
+[P1 官方答案 · MS 3]
+A
+
+页图  pages/s19_13/qp14.png  pages/s19_13/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s19_13/Q35  |  9701/13 M/J 2019 Q35  |  1 分
+考纲  11.2
+考法  氯气置换溴化钠同时生成氯化钠
+
+[共用条件 · QP 14]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 14]
+35 Which statements about sodium chloride are correct?
+1 It is a product of the reaction between chlorine and cold aqueous sodium hydroxide.
+2 It is a product of the reaction between chlorine and hot aqueous sodium hydroxide.
+3 It is a product of the reaction between chlorine and aqueous sodium bromide.
+
+[P1 官方答案 · MS 3]
+A
+
+页图  pages/s19_13/qp14.png  pages/s19_13/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s19_13/Q36  |  9701/13 M/J 2019 Q36  |  1 分
+考纲  12.1
+考法  二氧化硫与二氧化氮溶水均降低酸碱值
+
+[共用条件 · QP 14]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 14]
+36 Which gases will dissolve in water causing a lowering of the pH?
+1 ammonia
+2 sulfur dioxide
+3 nitrogen dioxide
+
+[P1 官方答案 · MS 3]
+C
+
+页图  pages/s19_13/qp14.png  pages/s19_13/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s19_13/Q37  |  9701/13 M/J 2019 Q37  |  1 分
+考纲  13.4
+考法  多羟基醛和取代环醇含手性中心
+
+[共用条件 · QP 14]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 15]
+37 Which compounds have optical isomers?
+1 2 3
+H O
+C CH³
+H C OH O O
+H C OH OH HO C CH CH C OH
+H C OH CH
+CH₃ CH₃
+H C OH
+H
+
+[P1 官方答案 · MS 3]
+B
+
+页图  pages/s19_13/qp14.png  pages/s19_13/qp15.png  pages/s19_13/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s19_13/Q38  |  9701/13 M/J 2019 Q38  |  1 分
+考纲  14.2
+考法  乙烯加溴由亲电进攻启动键角缩小
+
+[共用条件 · QP 14]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 15]
+38 Bromine reacts with ethene in an addition reaction.
+Which statements about this reaction are correct?
+1 It is the basis of a test for unsaturation in alkenes.
+2 It leads to an increase in each of the H–C–H bond angles.
+3 A nucleophile attacks the C=C bond in ethene.
+
+[P1 官方答案 · MS 3]
+D
+
+页图  pages/s19_13/qp14.png  pages/s19_13/qp15.png  pages/s19_13/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s19_13/Q39  |  9701/13 M/J 2019 Q39  |  1 分
+考纲  16.1 · 18.1
+考法  羧酸伯醇仲醇均与钠放氢
+
+[共用条件 · QP 14]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 15]
+39 An unknown organic compound Z reacts with sodium to give a combustible gas as one product.
+Z does not give a yellow precipitate with alkaline aqueous iodine.
+What is a possible identity of Z?
+1 ethanoic acid
+2 pentan-3-ol
+3 propan-1-ol
+
+[P1 官方答案 · MS 3]
+A
+
+页图  pages/s19_13/qp14.png  pages/s19_13/qp15.png  pages/s19_13/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s19_13/Q40  |  9701/13 M/J 2019 Q40  |  1 分
+考纲  22.1 · 13.4 · 18.2
+考法  羰基碳氧单键共存无羟基峰筛五碳酯
+
+[共用条件 · QP 14]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 15]
+40 An organic molecule X has a molecular formula of C5H10O2. Its infra-red spectrum has a strong
+peak at 1250cm⁻¹, a strong peak at 1720cm⁻¹ but no strong peak above 3100cm⁻¹.
+What could X be?
+1 ethyl propanoate
+2 methyl butanoate
+3 1-hydroxypentan-3-one
+
+[P1 官方答案 · MS 3]
+B
+
+页图  pages/s19_13/qp14.png  pages/s19_13/qp15.png  pages/s19_13/ms03.png

@@ -1,0 +1,937 @@
+9701/23 O/N 2018  |  P2  |  60 marks on QP
+QP  pdf/9701_w18_qp_23.pdf
+MS  pdf/9701_w18_ms_23.pdf
+题卷与 MS 由 PDF 文本层转写。结构式、弯箭头、上下标、分式、图谱及表格位置请核对页图。
+页码从 1 开始。页图路径相对索引根目录。〔数字〕为 MS 分值栏，题面分数保留原印刷值。
+
+────────────────────────────────────────────────────────────────────
+w18_23/Q1(a)(i)  |  9701/23 O/N 2018 Q1(a)(i)  |  1 分
+考纲  1.3
+考法  亚铁离子排布先去四层电子
+同题  w18_21/Q1(a)(i)
+
+[共用条件 · QP 2]
+1 Iron pyrite, FeS₂, has a yellow colour that makes it look like gold metal. The compound contains the
+ions Fe²⁺ and S₂²⁻.
+
+[QP 2]
+(a) (i) Give the full electronic configuration of Fe²⁺.
+1s² … [1]
+
+[P2 评分标准 · MS 4]
+1(a)(i) 1s² 2s² 2p⁶ 3s² 3p⁶ 3d⁶ (4s⁰) 〔1〕
+
+页图  pages/w18_23/qp02.png  pages/w18_23/ms04.png
+
+────────────────────────────────────────────────────────────────────
+w18_23/Q1(a)(ii)  |  9701/23 O/N 2018 Q1(a)(ii)  |  1 分
+考纲  6.1
+考法  黄铁矿中硫平均氧化数为负一
+同题  w18_21/Q1(a)(ii)
+
+[共用条件 · QP 2]
+1 Iron pyrite, FeS₂, has a yellow colour that makes it look like gold metal. The compound contains the
+ions Fe²⁺ and S₂²⁻.
+
+[QP 2]
+(ii) Calculate the oxidation number of sulfur in the S₂²⁻ ion.
+Assume that each sulfur atom in the ion has the same oxidation number.
+oxidation number of sulfur in the S₂²⁻ ion = … [1]
+
+[P2 评分标准 · MS 4]
+1(a)(ii) –1 〔1〕
+
+页图  pages/w18_23/qp02.png  pages/w18_23/ms04.png
+
+────────────────────────────────────────────────────────────────────
+w18_23/Q1(b)  |  9701/23 O/N 2018 Q1(b)  |  2 分
+考纲  3.3
+考法  金正离子与离域电子间静电吸引
+同题  w18_21/Q1(b)
+
+[共用条件 · QP 2]
+1 Iron pyrite, FeS₂, has a yellow colour that makes it look like gold metal. The compound contains the
+ions Fe²⁺ and S₂²⁻.
+
+[QP 2]
+(b) Describe the metallic bonding in gold.
+… [2]
+
+[P2 评分标准 · MS 4]
+1(b) M1 attraction/hold 〔2〕
+M2 positive ions / cations AND delocalised electrons (may be seen in a labelled diagram)
+
+页图  pages/w18_23/qp02.png  pages/w18_23/ms04.png
+
+────────────────────────────────────────────────────────────────────
+w18_23/Q1(c)(i)  |  9701/23 O/N 2018 Q1(c)(i)  |  2 分
+考纲  12.1
+考法  黄铁矿焙烧排硫氧化物致酸雨
+同题  w18_21/Q1(c)(i)
+
+[共用条件 · QP 2]
+1 Iron pyrite, FeS₂, has a yellow colour that makes it look like gold metal. The compound contains the
+ions Fe²⁺ and S₂²⁻.
+(c) Iron pyrite is often called fool’s gold because of its appearance. Impure samples of iron pyrite
+often contain a small amount of gold.
+The gold can be obtained from impure iron pyrite. The impure iron pyrite is roasted in oxygen,
+to produce iron(III) oxide and sulfur dioxide. Gold does not react with oxygen.
+
+[QP 2]
+(i) The sulfur dioxide produced during roasting would cause environmental consequences if
+released into the atmosphere.
+State and explain one of these environmental consequences.
+… [2]
+
+[P2 评分标准 · MS 4]
+1(c)(i) M1 acid rain 〔2〕
+M2
+• destroys / damages / weathers / erodes / buildings / statues
+• kills/harms fish / coral / plants / crops / trees / deforestation
+• leaches salts / ions (aluminium) from soil (into rivers / lakes)
+• leaches away soil nutrients
+• breathing difficulties
+• lowers pH / increases acidity of soil / rivers / oceans / seas
+
+页图  pages/w18_23/qp02.png  pages/w18_23/ms04.png
+
+────────────────────────────────────────────────────────────────────
+w18_23/Q1(c)(ii)  |  9701/23 O/N 2018 Q1(c)(ii)  |  2 分
+考纲  2.4
+考法  四份黄铁矿焙烧耗十一氧放八二氧化硫
+同题  w18_21/Q1(c)(ii)
+
+[共用条件 · QP 2]
+1 Iron pyrite, FeS₂, has a yellow colour that makes it look like gold metal. The compound contains the
+ions Fe²⁺ and S₂²⁻.
+(c) Iron pyrite is often called fool’s gold because of its appearance. Impure samples of iron pyrite
+often contain a small amount of gold.
+The gold can be obtained from impure iron pyrite. The impure iron pyrite is roasted in oxygen,
+to produce iron(III) oxide and sulfur dioxide. Gold does not react with oxygen.
+
+[QP 3]
+(ii) Complete the equation to show the roasting of iron pyrite in oxygen.
+4FeS₂ + … → 2Fe₂O₃ + …
+[2]
+
+[P2 评分标准 · MS 4]
+1(c)(ii) balanced equation with 11O2 and 8SO2 〔2〕
+M1: O2 and SO2
+M2: 11 and 8
+
+页图  pages/w18_23/qp02.png  pages/w18_23/qp03.png  pages/w18_23/ms04.png
+
+────────────────────────────────────────────────────────────────────
+w18_23/Q1(c)(iii)  |  9701/23 O/N 2018 Q1(c)(iii)  |  2 分
+考纲  2.4
+考法  氧化铁物质的量乘二再乘黄铁矿式量
+同题  w18_21/Q1(c)(iii)
+
+[共用条件 · QP 2]
+1 Iron pyrite, FeS₂, has a yellow colour that makes it look like gold metal. The compound contains the
+ions Fe²⁺ and S₂²⁻.
+(c) Iron pyrite is often called fool’s gold because of its appearance. Impure samples of iron pyrite
+often contain a small amount of gold.
+The gold can be obtained from impure iron pyrite. The impure iron pyrite is roasted in oxygen,
+to produce iron(III) oxide and sulfur dioxide. Gold does not react with oxygen.
+
+[QP 3]
+(iii) A sample of impure iron pyrite was roasted in oxygen. The composition of the mixture of
+solid products is shown.
+solid product mass / g
+Fe₂O₃ 33.18
+Au 0.37
+Calculate the mass of FeS₂ present in the sample of impure iron pyrite.
+Assume that all the FeS₂ was converted to Fe₂O₃ during the roasting process.
+(Mr: FeS₂, 120.0; Fe₂O₃, 159.6)
+mass of FeS₂ = … g [2]
+
+[P2 评分标准 · MS 4]
+1(c)(iii) M1 is for process of calculating number of moles of Fe2O3 〔2〕
+33.18 ÷ 159.6 (= 0.2079 mol)
+M2 for correct use of stoichiometry and 120.0 with candidate’s M1
+M2 (0.2079) × 4 / 2 × 120.0 = 49.89 (g)
+
+页图  pages/w18_23/qp02.png  pages/w18_23/qp03.png  pages/w18_23/ms04.png
+
+────────────────────────────────────────────────────────────────────
+w18_23/Q1(c)(iv)  |  9701/23 O/N 2018 Q1(c)(iv)  |  1 分
+考纲  2.4
+考法  金质量除金与反推黄铁矿质量之和
+同题  w18_21/Q1(c)(iv)
+
+[共用条件 · QP 2]
+1 Iron pyrite, FeS₂, has a yellow colour that makes it look like gold metal. The compound contains the
+ions Fe²⁺ and S₂²⁻.
+(c) Iron pyrite is often called fool’s gold because of its appearance. Impure samples of iron pyrite
+often contain a small amount of gold.
+The gold can be obtained from impure iron pyrite. The impure iron pyrite is roasted in oxygen,
+to produce iron(III) oxide and sulfur dioxide. Gold does not react with oxygen.
+
+[QP 3]
+(iv) Use your answer to (iii) to calculate the percentage by mass of gold in this sample of
+impure iron pyrite. Assume that gold is the only impurity in this sample of impure iron pyrite.
+Give your answer to two significant figures.
+(If you were unable to calculate an answer to (iii), use 55.00 g as the mass of FeS₂ in this
+calculation. This is not the correct answer.)
+percentage by mass of gold = … % [1]
+
+[P2 评分标准 · MS 4]
+1(c)(iv) (0.37/(0.37+49.89)) = 0.74 〔1〕
+
+页图  pages/w18_23/qp02.png  pages/w18_23/qp03.png  pages/w18_23/ms04.png
+
+────────────────────────────────────────────────────────────────────
+w18_23/Q2(a)(i)  |  9701/23 O/N 2018 Q2(a)(i)  |  2 分
+考纲  12.1
+考法  氮非极性且三键强反应活化能高
+同题  w18_21/Q2(a)(i)
+
+[共用条件 · QP 4]
+2 (a) Nitrogen, N₂, is an inert gas that makes up 78% of the Earth’s atmosphere.
+
+[QP 4]
+(i) Explain why nitrogen is inert.
+… [2]
+
+[P2 评分标准 · MS 5]
+2(a)(i) 1 mark for each bullet, max 2 〔2〕
+• triple bond
+• non-polar / no dipole
+• needs a lot of energy to break / strong
+
+页图  pages/w18_23/qp04.png  pages/w18_23/ms05.png
+
+────────────────────────────────────────────────────────────────────
+w18_23/Q2(a)(ii)  |  9701/23 O/N 2018 Q2(a)(ii)  |  1 分
+考纲  3.7
+考法  氮分子点叉图三对共用每氮留一孤对
+同题  w18_21/Q2(a)(ii)
+
+[共用条件 · QP 4]
+2 (a) Nitrogen, N₂, is an inert gas that makes up 78% of the Earth’s atmosphere.
+
+[QP 4]
+(ii) Draw a ‘dot-and-cross’ diagram of a nitrogen molecule. Show outer electrons only.
+[1]
+
+[P2 评分标准 · MS 5]
+2(a)(ii) 〔1〕
+6 e⁻ between atoms AND two electrons on each N atom
+
+页图  pages/w18_23/qp04.png  pages/w18_23/ms05.png
+
+────────────────────────────────────────────────────────────────────
+w18_23/Q2(b)(i)  |  9701/23 O/N 2018 Q2(b)(i)  |  1 分
+考纲  12.1
+考法  闪电供足能量使氮氧发生反应
+同题  w18_21/Q2(b)(i)
+
+[共用条件 · QP 4]
+(b) Nitrogen, N₂, and oxygen, O₂, react together in the air during lightning strikes to form nitrogen
+monoxide, NO.
+
+[QP 4]
+(i) Explain why the reaction of N₂ and O₂ occurs during lightning strikes.
+… [1]
+
+[P2 评分标准 · MS 5]
+2(b)(i) (lightning) provides the (high) activation energy 〔1〕
+
+页图  pages/w18_23/qp04.png  pages/w18_23/ms05.png
+
+────────────────────────────────────────────────────────────────────
+w18_23/Q2(b)(ii)  |  9701/23 O/N 2018 Q2(b)(ii)  |  2 分
+考纲  12.1
+考法  一氧化氮氧化后再与水氧反应成硝酸
+同题  w18_21/Q2(b)(ii)
+
+[共用条件 · QP 4]
+(b) Nitrogen, N₂, and oxygen, O₂, react together in the air during lightning strikes to form nitrogen
+monoxide, NO.
+
+[QP 4]
+(ii) Write two equations to suggest how the NO formed reacts further to create nitric acid,
+HNO₃.
+1 …
+2 …
+[2]
+
+[P2 评分标准 · MS 5]
+2(b)(ii) M1 NO + ½ O2 → NO2 〔2〕
+M2 2NO2 + H2O + ½ O2 → 2HNO3
+
+页图  pages/w18_23/qp04.png  pages/w18_23/ms05.png
+
+────────────────────────────────────────────────────────────────────
+w18_23/Q2(c)  |  9701/23 O/N 2018 Q2(c)  |  3 分
+考纲  X
+考法  硝酸盐肥料流失导致水体缺氧
+同题  w18_21/Q2(c)
+
+[QP 5]
+(c) Nitrate fertilisers are used to provide nitrogen for plant growth. Uncontrolled use of these can
+cause a reduction in animal and plant life in natural water supplies.
+Explain how uncontrolled use of nitrate fertilisers can cause this problem.
+… [3]
+
+[P2 评分标准 · MS 5]
+2(c) M1 〔3〕
+fertiliser / nitrates dissolve in (river / ground water)
+OR
+fertiliser / nitrates are washed / leached out / flows into (river/groundwater)
+M2 algal bloom / promote algal growth / explosion of plant growth
+AND
+sunlight is blocked out (preventing photosynthesis) / plants can no longer carry out photosynthesis (and die)
+AND
+bacteria break down or decay dead organisms / plants / algae
+M3 drop in oxygen (concentration)
+
+页图  pages/w18_23/qp05.png  pages/w18_23/ms05.png
+
+────────────────────────────────────────────────────────────────────
+w18_23/Q2(d)(i)  |  9701/23 O/N 2018 Q2(d)(i)  |  1 分
+考纲  10.1
+考法  熟石灰中和酸性土壤提高酸碱度
+同题  w18_21/Q2(d)(i)
+
+[共用条件 · QP 5]
+(d) Some soils have compounds such as ammonium nitrate, calcium carbonate and calcium
+hydroxide added to them.
+
+[QP 5]
+(i) Suggest why calcium hydroxide is added to some soils.
+… [1]
+
+[P2 评分标准 · MS 5]
+2(d)(i) to increase / raise pH 〔1〕
+
+页图  pages/w18_23/qp05.png  pages/w18_23/ms05.png
+
+────────────────────────────────────────────────────────────────────
+w18_23/Q2(d)(ii)  |  9701/23 O/N 2018 Q2(d)(ii)  |  2 分
+考纲  12.1
+考法  铵盐遇熟石灰释放氨的原因
+同题  w18_21/Q2(d)(ii)
+
+[共用条件 · QP 5]
+(d) Some soils have compounds such as ammonium nitrate, calcium carbonate and calcium
+hydroxide added to them.
+
+[QP 5]
+(ii) When calcium hydroxide reacts with compounds containing the ammonium ion, NH₄⁺, a
+gas is produced.
+State the identity of this gas and explain why the reaction occurs.
+gas …
+explanation …
+[2]
+
+[P2 评分标准 · MS 5]
+2(d)(ii) M1 ammonia / NH3 〔2〕
+M2 displaces NH3
+
+页图  pages/w18_23/qp05.png  pages/w18_23/ms05.png
+
+────────────────────────────────────────────────────────────────────
+w18_23/Q2(d)(iii)  |  9701/23 O/N 2018 Q2(d)(iii)  |  2 分
+考纲  10.1
+考法  碳酸钙遇硝酸冒泡固体逐渐溶解
+同题  w18_21/Q2(d)(iii)
+
+[共用条件 · QP 5]
+(d) Some soils have compounds such as ammonium nitrate, calcium carbonate and calcium
+hydroxide added to them.
+
+[QP 5]
+(iii) Another fertiliser, calcium ammonium nitrate, is formed when solid calcium carbonate is
+added to a mixture of aqueous ammonium nitrate and dilute nitric acid.
+Suggest what would be observed in this reaction.
+… [2]
+
+[P2 评分标准 · MS 6]
+2(d)(iii) M1 effervescence / fizzing / bubbling 〔2〕
+M2 solid disappears
+
+页图  pages/w18_23/qp05.png  pages/w18_23/ms06.png
+
+────────────────────────────────────────────────────────────────────
+w18_23/Q2(d)(iv)  |  9701/23 O/N 2018 Q2(d)(iv)  |  1 分
+考纲  10.1
+考法  两份硝酸钙分解成两份氧化钙及两种气体
+同题  w18_21/Q2(d)(iv)
+
+[共用条件 · QP 5]
+(d) Some soils have compounds such as ammonium nitrate, calcium carbonate and calcium
+hydroxide added to them.
+
+[QP 5]
+(iv) Calcium nitrate decomposes at a higher temperature than calcium ammonium nitrate.
+Write an equation for the thermal decomposition of calcium nitrate.
+… [1]
+
+[P2 评分标准 · MS 6]
+2(d)(iv) 2Ca(NO3)2 → 2CaO + 4NO2 + O2 〔1〕
+
+页图  pages/w18_23/qp05.png  pages/w18_23/ms06.png
+
+────────────────────────────────────────────────────────────────────
+w18_23/Q3(a)(i)  |  9701/23 O/N 2018 Q3(a)(i)  |  2 分
+考纲  4.1
+考法  挥发性与分子逸入气相
+同题  w18_21/Q3(a)(i)
+
+[共用条件 · QP 6]
+3 Trihalomethanes are organic molecules in which three of the hydrogen atoms of methane are
+replaced by halogen atoms, for example CHCl₃.
+(a) CHCl₃ is a colourless liquid with a high vapour pressure.
+
+[QP 6]
+(i) Explain what is meant by high vapour pressure.
+… [2]
+
+[P2 评分标准 · MS 6]
+3(a)(i) M1 gas / vapour (particles / molecules) in equilibrium (with liquid / solid) 〔2〕
+M2 greater proportion of gas (particles) than liquid (particles) (in comparison to a liquid of lower vapour pressure)
+
+页图  pages/w18_23/qp06.png  pages/w18_23/ms06.png
+
+────────────────────────────────────────────────────────────────────
+w18_23/Q3(a)(ii)  |  9701/23 O/N 2018 Q3(a)(ii)  |  3 分
+考纲  5.2
+考法  由卤代甲烷生成焓反算未知焓
+同题  w18_21/Q3(a)(ii)
+
+[共用条件 · QP 6]
+3 Trihalomethanes are organic molecules in which three of the hydrogen atoms of methane are
+replaced by halogen atoms, for example CHCl₃.
+(a) CHCl₃ is a colourless liquid with a high vapour pressure.
+
+[QP 6]
+(ii) An important reaction of CHCl₃(g) is the manufacture of CHCl F₂(g), using the following
+reversible reaction.
+CHCl₃(g) + 2HF(g) CHCl F₂(g) + 2HCl (g)
+Use the data to calculate the enthalpy change of reaction, ΔHr , for the formation of
+CHCl F₂(g) as shown in the equation.
+compound enthalpy change of
+formation, ΔHf / kJ mol⁻¹
+CHCl₃(g) –103.2
+CHCl F₂(g) – 482.2
+HF(g) –273.3
+HCl (g) –92.3
+enthalpy change of reaction, ΔHr = … kJ mol⁻¹ [3]
+
+[P2 评分标准 · MS 6]
+3(a)(ii) –17.(0) (kJ mol⁻¹) 999 〔3〕
+M1 ∆Hr = x(–482.2) + y(–92.3) – v(–103.2) – w(–273.3) where x y v and w are integers ⩾1 (ignore stoichiometry)
+M2 use of correct stoichiometry where x = 1 y = 2 v = 1 and w = 2
+
+页图  pages/w18_23/qp06.png  pages/w18_23/ms06.png
+
+────────────────────────────────────────────────────────────────────
+w18_23/Q3(a)(iii)  |  9701/23 O/N 2018 Q3(a)(iii)  |  3 分
+考纲  8.3
+考法  根据催化剂与反应物相态分类
+同题  w18_21/Q3(a)(iii)
+
+[共用条件 · QP 6]
+3 Trihalomethanes are organic molecules in which three of the hydrogen atoms of methane are
+replaced by halogen atoms, for example CHCl₃.
+(a) CHCl₃ is a colourless liquid with a high vapour pressure.
+
+[QP 7]
+(iii) The reaction in (ii) is carried out using a heterogeneous catalyst.
+Explain fully the meaning of the terms heterogeneous and catalyst.
+heterogeneous …
+catalyst …
+[3]
+
+[P2 评分标准 · MS 6]
+3(a)(iii) M1 in a different phase / state from reactants 〔3〕
+M2 a substance that speeds up a (chemical) reaction
+M3 catalyst is regenerated / not used up / undergoes temporary chemical change / recovered unchanged
+
+页图  pages/w18_23/qp06.png  pages/w18_23/qp07.png  pages/w18_23/ms06.png
+
+────────────────────────────────────────────────────────────────────
+w18_23/Q3(b)(i)  |  9701/23 O/N 2018 Q3(b)(i)  |  1 分
+考纲  X
+考法  人类活动增加温室气体使温室效应增强
+同题  w18_21/Q3(b)(i)
+
+[共用条件 · QP 6, 7]
+3 Trihalomethanes are organic molecules in which three of the hydrogen atoms of methane are
+replaced by halogen atoms, for example CHCl₃.
+(b) CHCl F₂ was used as an alternative to chlorofluorocarbons (CFCs). CHCl F₂ should no longer
+be used because it was found to contribute to the enhanced greenhouse effect.
+
+[QP 7]
+(i) Give the meaning of the term enhanced greenhouse effect.
+… [1]
+
+[P2 评分标准 · MS 6]
+3(b)(i) Human activity creates / additional / more/increase / thicker layer in greenhouse gas(es) / CHClF2 〔1〕
+OR
+Human activity has an impact on climate change / temperature at earth’s surface / temperature of sea
+
+页图  pages/w18_23/qp06.png  pages/w18_23/qp07.png  pages/w18_23/ms06.png
+
+────────────────────────────────────────────────────────────────────
+w18_23/Q3(b)(ii)  |  9701/23 O/N 2018 Q3(b)(ii)  |  2 分
+考纲  X
+考法  制冷剂吸收红外线使大气保留更多热量
+同题  w18_21/Q3(b)(ii)
+
+[共用条件 · QP 6, 7]
+3 Trihalomethanes are organic molecules in which three of the hydrogen atoms of methane are
+replaced by halogen atoms, for example CHCl₃.
+(b) CHCl F₂ was used as an alternative to chlorofluorocarbons (CFCs). CHCl F₂ should no longer
+be used because it was found to contribute to the enhanced greenhouse effect.
+
+[QP 7]
+(ii) Explain how CHCl F₂(g) may contribute to this effect.
+… [2]
+
+[P2 评分标准 · MS 6]
+3(b)(ii) M1 traps (more)heat 〔2〕
+M2 (in the atmosphere leading to) greater global warming or wtte
+
+页图  pages/w18_23/qp06.png  pages/w18_23/qp07.png  pages/w18_23/ms06.png
+
+────────────────────────────────────────────────────────────────────
+w18_23/Q3(b)(iii)  |  9701/23 O/N 2018 Q3(b)(iii)  |  1 分
+考纲  15.1
+考法  含氯制冷剂另一环境后果为臭氧层变薄
+同题  w18_21/Q3(b)(iii)
+
+[共用条件 · QP 6, 7]
+3 Trihalomethanes are organic molecules in which three of the hydrogen atoms of methane are
+replaced by halogen atoms, for example CHCl₃.
+(b) CHCl F₂ was used as an alternative to chlorofluorocarbons (CFCs). CHCl F₂ should no longer
+be used because it was found to contribute to the enhanced greenhouse effect.
+
+[QP 7]
+(iii) Suggest another environmental problem associated with the use of CHCl F₂.
+… [1]
+
+[P2 评分标准 · MS 6]
+3(b)(iii) ozone depletion / thinning 〔1〕
+
+页图  pages/w18_23/qp06.png  pages/w18_23/qp07.png  pages/w18_23/ms06.png
+
+────────────────────────────────────────────────────────────────────
+w18_23/Q3(c)(i)  |  9701/23 O/N 2018 Q3(c)(i)  |  1 分
+考纲  20.1
+考法  四氟乙烯通过双键发生加聚
+同题  w18_21/Q3(c)(i)
+
+[共用条件 · QP 6, 8]
+3 Trihalomethanes are organic molecules in which three of the hydrogen atoms of methane are
+replaced by halogen atoms, for example CHCl₃.
+(c) CHCl F₂ is also used to produce the monomer tetrafluoroethene, C₂F₄.
+This monomer can be used to produce poly(tetrafluoroethene), PTFE.
+
+[QP 8]
+(i) State the type of polymerisation that occurs during the production of PTFE.
+… [1]
+
+[P2 评分标准 · MS 6]
+3(c)(i) addition 〔1〕
+
+页图  pages/w18_23/qp06.png  pages/w18_23/qp08.png  pages/w18_23/ms06.png
+
+────────────────────────────────────────────────────────────────────
+w18_23/Q3(c)(ii)  |  9701/23 O/N 2018 Q3(c)(ii)  |  1 分
+考纲  20.1
+考法  聚四氟乙烯重复单元两碳各连两个氟
+同题  w18_21/Q3(c)(ii)
+
+[共用条件 · QP 6, 8]
+3 Trihalomethanes are organic molecules in which three of the hydrogen atoms of methane are
+replaced by halogen atoms, for example CHCl₃.
+(c) CHCl F₂ is also used to produce the monomer tetrafluoroethene, C₂F₄.
+This monomer can be used to produce poly(tetrafluoroethene), PTFE.
+
+[QP 8]
+(ii) Draw the repeat unit of PTFE.
+[1]
+
+[P2 评分标准 · MS 7]
+3(c)(ii) 〔1〕
+[答案为图示，见下方 MS 页图。]
+
+页图  pages/w18_23/qp06.png  pages/w18_23/qp08.png  pages/w18_23/ms07.png
+
+────────────────────────────────────────────────────────────────────
+w18_23/Q3(c)(iii)  |  9701/23 O/N 2018 Q3(c)(iii)  |  1 分
+考纲  20.1
+考法  聚四氟乙烯化学惰性强符合使用需求
+同题  w18_21/Q3(c)(iii)
+
+[共用条件 · QP 6, 8]
+3 Trihalomethanes are organic molecules in which three of the hydrogen atoms of methane are
+replaced by halogen atoms, for example CHCl₃.
+(c) CHCl F₂ is also used to produce the monomer tetrafluoroethene, C₂F₄.
+This monomer can be used to produce poly(tetrafluoroethene), PTFE.
+
+[QP 8]
+(iii) Suggest why PTFE is used as a coating for cooking pans.
+… [1]
+
+[P2 评分标准 · MS 7]
+3(c)(iii) molecule unreactive / inert 〔1〕
+
+页图  pages/w18_23/qp06.png  pages/w18_23/qp08.png  pages/w18_23/ms07.png
+
+────────────────────────────────────────────────────────────────────
+w18_23/Q3(c)(iv)  |  9701/23 O/N 2018 Q3(c)(iv)  |  2 分
+考纲  20.1
+考法  难生物降解且焚烧会产生有害物
+同题  w18_21/Q3(c)(iv)
+
+[共用条件 · QP 6, 8]
+3 Trihalomethanes are organic molecules in which three of the hydrogen atoms of methane are
+replaced by halogen atoms, for example CHCl₃.
+(c) CHCl F₂ is also used to produce the monomer tetrafluoroethene, C₂F₄.
+This monomer can be used to produce poly(tetrafluoroethene), PTFE.
+
+[QP 8, 9]
+(iv) Waste disposal can cause litter problems.
+State two other difficulties associated with the disposal of PTFE.
+1 …
+2 …
+[2]
+Question 4 starts on the next page.
+
+[P2 评分标准 · MS 7]
+3(c)(iv) non-biodegradable 〔2〕
+creates toxic / harmful gases / HF / CO2 / CO if burnt
+
+页图  pages/w18_23/qp06.png  pages/w18_23/qp08.png  pages/w18_23/qp09.png  pages/w18_23/ms07.png
+
+────────────────────────────────────────────────────────────────────
+w18_23/Q4(a)  |  9701/23 O/N 2018 Q4(a)  |  4 分
+考纲  18.1 · 16.1
+考法  羟基乙酸遇碳酸盐和氧化剂现象
+同题  w18_21/Q4(a)
+
+[共用条件 · QP 10]
+4 The structure of glycolic acid is shown.
+H O
+H C C OH
+OH
+glycolic acid
+
+[QP 10]
+(a) Complete the table to show what you would observe when an aqueous solution of glycolic acid
+is added separately to each of the reagents. If a reaction occurs, state the functional group of
+glycolic acid that is responsible for the reaction.
+does a
+reagent observation with glycolic acid reaction functional group
+occur? 3/7
+Na₂CO₃(aq)
+2,4-DNPH
+acidified Cr₂O₇²⁻
+[4]
+
+[P2 评分标准 · MS 7]
+4(a) 〔4〕
+reagent observation with does a functional
+glycolic reaction group
+acid occur?
+9 / ×
+Na2CO3(aq) effervescence / 9 COOH /
+fizzing / bubbling carboxylic acid
+2,4–DNPH no visible × (no group
+reaction owtte required)
+acidified orange to 9 –OH / alcohol
+Cr2O7²⁻ green
+1 mark for each in column 2 (obs)
+1 mark for COOH and OH
+
+页图  pages/w18_23/qp10.png  pages/w18_23/ms07.png
+
+────────────────────────────────────────────────────────────────────
+w18_23/Q4(b)(i)  |  9701/23 O/N 2018 Q4(b)(i)  |  1 分
+考纲  17.1 · 19.2
+考法  HCHO与HCN加成得到HOCH₂C≡N，腈碳是新增加的一碳。
+同题  w18_21/Q4(b)(i)
+
+[共用条件 · QP 10]
+4 The structure of glycolic acid is shown.
+H O
+H C C OH
+OH
+glycolic acid
+(b) Two reaction sequences to make glycolic acid are shown.
+HCN and NaCN
+sequence A HCHO X CH₂(OH)CO₂H
+reaction 1 reaction 2
+Br₂
+sequence B CH₃CO₂H CH₂BrCO₂H CH₂(OH)CO₂H
+reaction 3 reaction 4
+
+[QP 10]
+(i) Draw the structure of X.
+[1]
+
+[P2 评分标准 · MS 8]
+4(b)(i) 〔1〕
+[答案为图示，见下方 MS 页图。]
+
+页图  pages/w18_23/qp10.png  pages/w18_23/ms08.png
+
+────────────────────────────────────────────────────────────────────
+w18_23/Q4(b)(ii)  |  9701/23 O/N 2018 Q4(b)(ii)  |  1 分
+考纲  19.2
+考法  用盐酸或硫酸水解羟基乙腈
+同题  w18_21/Q4(b)(ii)
+
+[共用条件 · QP 10]
+4 The structure of glycolic acid is shown.
+H O
+H C C OH
+OH
+glycolic acid
+(b) Two reaction sequences to make glycolic acid are shown.
+HCN and NaCN
+sequence A HCHO X CH₂(OH)CO₂H
+reaction 1 reaction 2
+Br₂
+sequence B CH₃CO₂H CH₂BrCO₂H CH₂(OH)CO₂H
+reaction 3 reaction 4
+
+[QP 11]
+(ii) Name the reagent for reaction 2.
+… [1]
+
+[P2 评分标准 · MS 8]
+4(b)(ii) hydrochloric / sulfuric / nitric / phosphoric acid 〔1〕
+
+页图  pages/w18_23/qp10.png  pages/w18_23/qp11.png  pages/w18_23/ms08.png
+
+────────────────────────────────────────────────────────────────────
+w18_23/Q4(b)(iii)  |  9701/23 O/N 2018 Q4(b)(iii)  |  1 分
+考纲  14.1
+考法  乙酸甲基氢被溴取代属自由基取代
+同题  w18_21/Q4(b)(iii)
+
+[共用条件 · QP 10]
+4 The structure of glycolic acid is shown.
+H O
+H C C OH
+OH
+glycolic acid
+(b) Two reaction sequences to make glycolic acid are shown.
+HCN and NaCN
+sequence A HCHO X CH₂(OH)CO₂H
+reaction 1 reaction 2
+Br₂
+sequence B CH₃CO₂H CH₂BrCO₂H CH₂(OH)CO₂H
+reaction 3 reaction 4
+
+[QP 11]
+(iii) Name the mechanism of reaction 3.
+… [1]
+
+[P2 评分标准 · MS 8]
+4(b)(iii) free-radical substitution 〔1〕
+
+页图  pages/w18_23/qp10.png  pages/w18_23/qp11.png  pages/w18_23/ms08.png
+
+────────────────────────────────────────────────────────────────────
+w18_23/Q4(b)(iv)  |  9701/23 O/N 2018 Q4(b)(iv)  |  1 分
+考纲  14.1
+考法  紫外照射使溴分子均裂引发取代
+同题  w18_21/Q4(b)(iv)
+
+[共用条件 · QP 10]
+4 The structure of glycolic acid is shown.
+H O
+H C C OH
+OH
+glycolic acid
+(b) Two reaction sequences to make glycolic acid are shown.
+HCN and NaCN
+sequence A HCHO X CH₂(OH)CO₂H
+reaction 1 reaction 2
+Br₂
+sequence B CH₃CO₂H CH₂BrCO₂H CH₂(OH)CO₂H
+reaction 3 reaction 4
+
+[QP 11]
+(iv) Suggest the essential condition for reaction 3.
+… [1]
+
+[P2 评分标准 · MS 8]
+4(b)(iv) UV (light) / sunlight 〔1〕
+
+页图  pages/w18_23/qp10.png  pages/w18_23/qp11.png  pages/w18_23/ms08.png
+
+────────────────────────────────────────────────────────────────────
+w18_23/Q4(b)(v)  |  9701/23 O/N 2018 Q4(b)(v)  |  2 分
+考纲  15.1
+考法  溴乙酸双分子取代弯箭与偶极
+同题  w18_21/Q4(b)(v)
+
+[共用条件 · QP 10]
+4 The structure of glycolic acid is shown.
+H O
+H C C OH
+OH
+glycolic acid
+(b) Two reaction sequences to make glycolic acid are shown.
+HCN and NaCN
+sequence A HCHO X CH₂(OH)CO₂H
+reaction 1 reaction 2
+Br₂
+sequence B CH₃CO₂H CH₂BrCO₂H CH₂(OH)CO₂H
+reaction 3 reaction 4
+
+[QP 11]
+(v) Reaction 4 occurs via an SN2 mechanism.
+Complete the diagram for the mechanism for reaction 4.
+Include all relevant charges, partial charges, curly arrows and lone pairs.
+H O H O
+H C C OH H C C OH
+Br OH
+⁻OH
+[2]
+
+[P2 评分标准 · MS 8]
+4(b)(v) 〔2〕
+M1 lone pair on ⁻OH AND curly arrow from lone pair to C of C—Br
+M2 correct dipole on C—Br AND curly arrow from bond to Br
+
+页图  pages/w18_23/qp10.png  pages/w18_23/qp11.png  pages/w18_23/ms08.png
+
+────────────────────────────────────────────────────────────────────
+w18_23/Q4(c)(i)  |  9701/23 O/N 2018 Q4(c)(i)  |  1 分
+考纲  17.1
+考法  硼氢化钠作还原剂保留羧基
+同题  w18_21/Q4(c)(i)
+
+[共用条件 · QP 10, 11]
+4 The structure of glycolic acid is shown.
+H O
+H C C OH
+OH
+glycolic acid
+(c) Glycolic acid can also be made by reacting glyoxylic acid with NaBH₄.
+H O H O
+NaBH₄
+C C H C C OH
+O OH OH
+glyoxylic acid glycolic acid
+
+[QP 11]
+(i) State the role of NaBH₄ in this reaction.
+… [1]
+
+[P2 评分标准 · MS 8]
+4(c)(i) reducing agent / reductant 〔1〕
+
+页图  pages/w18_23/qp10.png  pages/w18_23/qp11.png  pages/w18_23/ms08.png
+
+────────────────────────────────────────────────────────────────────
+w18_23/Q4(c)(ii)  |  9701/23 O/N 2018 Q4(c)(ii)  |  2 分
+考纲  17.1
+考法  乙醛酸到羟基乙酸还原需两个氢
+同题  w18_21/Q4(c)(ii)
+
+[共用条件 · QP 10, 11]
+4 The structure of glycolic acid is shown.
+H O
+H C C OH
+OH
+glycolic acid
+(c) Glycolic acid can also be made by reacting glyoxylic acid with NaBH₄.
+H O H O
+NaBH₄
+C C H C C OH
+O OH OH
+glyoxylic acid glycolic acid
+
+[QP 11]
+(ii) Write an equation for this reaction using molecular formulae.
+Use [H] to represent NaBH₄.
+… [2]
+
+[P2 评分标准 · MS 8]
+4(c)(ii) C2H2O3 + 2[H] → C2H4O3 〔2〕
+M1 for correct molecular formulae C2H2O3 and C2H4O3
+M2 for balancing
+
+页图  pages/w18_23/qp10.png  pages/w18_23/qp11.png  pages/w18_23/ms08.png
+
+────────────────────────────────────────────────────────────────────
+w18_23/Q4(d)(i)  |  9701/23 O/N 2018 Q4(d)(i)  |  2 分
+考纲  22.1
+考法  从羟基宽峰消失和酯羰基判断反应
+同题  w18_21/Q4(d)(i)
+
+[共用条件 · QP 10, 12]
+4 The structure of glycolic acid is shown.
+H O
+H C C OH
+OH
+glycolic acid
+(d) When glycolic acid is heated in the presence of a sulfuric acid catalyst, a new compound, Y,
+C₄H₄O₄, is formed.
+The equation for the reaction is given.
+2CH₂(OH)CO₂H → C₄H₄O₄ + 2H₂O
+glycolic acid Y
+
+[QP 12]
+(i) The infra-red spectrum of Y is shown.
+100
+transmittance
+50
+0
+4000 3000 2000 1500 1000 500
+wavenumber/cm⁻¹
+State how this spectrum differs from an infra-red spectrum of glycolic acid. Explain your
+answer with particular reference to the peaks within the range 1500 – 4000 cm⁻¹.
+… [2]
+
+[P2 评分标准 · MS 9]
+4(d)(i) EITHER 〔2〕
+Glycolic acid would have:
+M1 2500–3000 due to RCO₂−H
+M2 range within 3200–3650 due to RO–H
+OR
+Spectrum Y would NOT have:
+M1 2500–3000 due to RCO₂−H
+M2 range within 3200–3650 due to RO–H
+
+页图  pages/w18_23/qp10.png  pages/w18_23/qp12.png  pages/w18_23/ms09.png
+
+────────────────────────────────────────────────────────────────────
+w18_23/Q4(d)(ii)  |  9701/23 O/N 2018 Q4(d)(ii)  |  2 分
+考纲  18.2
+考法  两分子羟基乙酸失两水画环状二酯
+同题  w18_21/Q4(d)(ii)
+
+[共用条件 · QP 10, 12]
+4 The structure of glycolic acid is shown.
+H O
+H C C OH
+OH
+glycolic acid
+(d) When glycolic acid is heated in the presence of a sulfuric acid catalyst, a new compound, Y,
+C₄H₄O₄, is formed.
+The equation for the reaction is given.
+2CH₂(OH)CO₂H → C₄H₄O₄ + 2H₂O
+glycolic acid Y
+
+[QP 12]
+(ii) Suggest a structure for Y.
+[2]
+
+[P2 评分标准 · MS 9]
+4(d)(ii) O 〔2〕
+O O
+O
+M1 ANY ester group AND valid C4H4O4 molecule
+M2 correct cyclic structure
+
+页图  pages/w18_23/qp10.png  pages/w18_23/qp12.png  pages/w18_23/ms09.png

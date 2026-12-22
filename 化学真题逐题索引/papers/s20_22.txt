@@ -1,0 +1,930 @@
+9701/22 M/J 2020  |  P2  |  60 marks on QP
+QP  pdf/9701_s20_qp_22.pdf
+MS  pdf/9701_s20_ms_22.pdf
+题卷与 MS 由 PDF 文本层转写。结构式、弯箭头、上下标、分式、图谱及表格位置请核对页图。
+页码从 1 开始。页图路径相对索引根目录。〔数字〕为 MS 分值栏，题面分数保留原印刷值。
+
+────────────────────────────────────────────────────────────────────
+s20_22/Q1(a)  |  9701/22 M/J 2020 Q1(a)  |  2 分
+考纲  2.1
+考法  相对原子质量以平均原子质量除碳12原子质量的十二分之一
+
+[共用条件 · QP 2]
+1 Gallium is an element in Group 13.
+A sample of gallium is analysed using a mass spectrometer. The mass spectrum produced is
+shown.
+60.11%
+39.89%
+% relative
+abundance
+mass 69 71
+
+[QP 2]
+(a) Explain what is meant by the term relative atomic mass.
+… [2]
+
+[P2 评分标准 · MS 6]
+1(a) EITHER 〔2〕
+M1 (weighted) average/mean mass of the isotope(s)/an atom(s)
+M2 relative to 1/12 of the mass (of an atom) of ¹²C (where an atom of ¹²C is exactly12).
+OR
+M1 mass of one mol of atoms
+M2 relative / compared to 1/12 (the mass) of 1 mol of C-12 OR
+in which one mol C-12 (atom) has a mass of (exactly) 12 g
+
+页图  pages/s20_22/qp02.png  pages/s20_22/ms06.png
+
+────────────────────────────────────────────────────────────────────
+s20_22/Q1(b)  |  9701/22 M/J 2020 Q1(b)  |  2 分
+考纲  22.2
+考法  镓69占60.11%与镓71加权得69.80
+
+[共用条件 · QP 2]
+1 Gallium is an element in Group 13.
+A sample of gallium is analysed using a mass spectrometer. The mass spectrum produced is
+shown.
+60.11%
+39.89%
+% relative
+abundance
+mass 69 71
+
+[QP 2]
+(b) Calculate the relative atomic mass of gallium in this sample. Give your answer to 4 significant
+figures.
+Show your working.
+relative atomic mass = … [2]
+
+[P2 评分标准 · MS 6]
+1(b) M1 60.11/100 x 69 + 39.89/100x71 〔2〕
+M2 69.80
+
+页图  pages/s20_22/qp02.png  pages/s20_22/ms06.png
+
+────────────────────────────────────────────────────────────────────
+s20_22/Q1(c)  |  9701/22 M/J 2020 Q1(c)  |  3 分
+考纲  1.1
+考法  核素表由质量数换算粒子数
+
+[共用条件 · QP 2]
+1 Gallium is an element in Group 13.
+A sample of gallium is analysed using a mass spectrometer. The mass spectrum produced is
+shown.
+60.11%
+39.89%
+% relative
+abundance
+mass 69 71
+
+[QP 2]
+(c) Complete the table which describes a gaseous atom of gallium.
+nucleon total number type of orbital which
+isotope number of electrons in contains the electron in
+lowest energy level the highest energy level
+⁷¹Ga
+[3]
+
+[P2 评分标准 · MS 6]
+1(c) isotope nucleon total number of electrons in lowest type of orbital contains the electron in 〔3〕
+number energy level the highest energy level
+⁷¹Ga M1 71 M2 2 M3 p (-orbital)
+
+页图  pages/s20_22/qp02.png  pages/s20_22/ms06.png
+
+────────────────────────────────────────────────────────────────────
+s20_22/Q1(d)  |  9701/22 M/J 2020 Q1(d)  |  2 分
+考纲  3.5
+考法  镓卤化物平面三角形及键角
+
+[共用条件 · QP 2]
+1 Gallium is an element in Group 13.
+A sample of gallium is analysed using a mass spectrometer. The mass spectrum produced is
+shown.
+60.11%
+39.89%
+% relative
+abundance
+mass 69 71
+
+[QP 3]
+(d) When gallium is heated in excess chlorine, gallium trichloride, GaCl₃, is made.
+Draw the shape of the gallium trichloride molecule and suggest the Cl –Ga–Cl bond angle.
+shape of molecule
+bond angle …
+[2]
+
+[P2 评分标准 · MS 6]
+1(d) M1 shape 〔2〕
+M2 bond angle 120(°)
+
+页图  pages/s20_22/qp02.png  pages/s20_22/qp03.png  pages/s20_22/ms06.png
+
+────────────────────────────────────────────────────────────────────
+s20_22/Q1(e)(i)  |  9701/22 M/J 2020 Q1(e)(i)  |  1 分
+考纲  9.3
+考法  氧化镓与六份盐酸生成两GaCl₃和三水
+
+[共用条件 · QP 2, 3]
+1 Gallium is an element in Group 13.
+A sample of gallium is analysed using a mass spectrometer. The mass spectrum produced is
+shown.
+60.11%
+39.89%
+% relative
+abundance
+mass 69 71
+(e) Gallium oxide, Ga₂O₃, and aluminium oxide react in the same way with HCl (aq) and with
+NaOH(aq).
+
+[QP 3]
+(i) Suggest the equation for the reaction between Ga₂O₃ and HCl (aq).
+… [1]
+
+[P2 评分标准 · MS 6]
+1(e)(i) Ga2O3+ 6HCl → 2GaCl3 + 3H2O 〔1〕
+
+页图  pages/s20_22/qp02.png  pages/s20_22/qp03.png  pages/s20_22/ms06.png
+
+────────────────────────────────────────────────────────────────────
+s20_22/Q1(e)(ii)  |  9701/22 M/J 2020 Q1(e)(ii)  |  2 分
+考纲  9.3
+考法  氧化镓与两烧碱三水生成两份NaGa(OH)₄
+
+[共用条件 · QP 2, 3]
+1 Gallium is an element in Group 13.
+A sample of gallium is analysed using a mass spectrometer. The mass spectrum produced is
+shown.
+60.11%
+39.89%
+% relative
+abundance
+mass 69 71
+(e) Gallium oxide, Ga₂O₃, and aluminium oxide react in the same way with HCl (aq) and with
+NaOH(aq).
+
+[QP 3]
+(ii) Suggest an equation for the reaction between gallium oxide and NaOH(aq).
+… [2]
+
+[P2 评分标准 · MS 7]
+1(e)(ii) M1 Identity of correct gallium containing product 〔2〕
+NaGa(OH)4 OR NaGaO2
+M2 correctly balanced equation for reaction of Ga2O3 with NaOH(aq)
+EITHER
+Ga2O3+ 2NaOH + 3H2O → 2NaGa(OH)4
+OR
+Ga2O3+ 2NaOH → 2NaGaO2 + H2O
+
+页图  pages/s20_22/qp02.png  pages/s20_22/qp03.png  pages/s20_22/ms07.png
+
+────────────────────────────────────────────────────────────────────
+s20_22/Q2(a)  |  9701/22 M/J 2020 Q2(a)  |  1 分
+考纲  12.1
+考法  氨氧化生成一氧化氮方程
+
+[共用条件 · QP 4]
+2 Nitric acid can be made in a 3-stage process.
+Stage 1 Ammonia is oxidised by oxygen from the air, to form nitrogen monoxide and water. This
+reaction is carried out at 10–13 atmospheres pressure and 900 °C in the presence of a
+platinum catalyst.
+Stage 2 Nitrogen monoxide reacts with more oxygen to form nitrogen dioxide.
+2NO + O₂ 2NO₂ ∆H = –114 kJ mol⁻¹
+Stage 3 Nitrogen dioxide reacts with water to make nitric acid and nitrogen monoxide.
+3NO₂ + H₂O → 2HNO₃ + NO
+
+[QP 4]
+(a) Write an equation to show the reaction occurring in stage 1.
+… [1]
+
+[P2 评分标准 · MS 7]
+2(a) 4NH3 + 5O2 → 4NO + 6H2O 〔1〕
+
+页图  pages/s20_22/qp04.png  pages/s20_22/ms07.png
+
+────────────────────────────────────────────────────────────────────
+s20_22/Q2(b)  |  9701/22 M/J 2020 Q2(b)  |  1 分
+考纲  3.7
+考法  氨点叉图保留氮上孤对
+
+[共用条件 · QP 4]
+2 Nitric acid can be made in a 3-stage process.
+Stage 1 Ammonia is oxidised by oxygen from the air, to form nitrogen monoxide and water. This
+reaction is carried out at 10–13 atmospheres pressure and 900 °C in the presence of a
+platinum catalyst.
+Stage 2 Nitrogen monoxide reacts with more oxygen to form nitrogen dioxide.
+2NO + O₂ 2NO₂ ∆H = –114 kJ mol⁻¹
+Stage 3 Nitrogen dioxide reacts with water to make nitric acid and nitrogen monoxide.
+3NO₂ + H₂O → 2HNO₃ + NO
+
+[QP 4]
+(b) Draw a ‘dot-and-cross’ diagram to show the arrangement of outer electrons in a molecule of
+ammonia.
+[1]
+
+[P2 评分标准 · MS 7]
+2(b) xx 〔1〕
+H x N x H
+x
+H
+
+页图  pages/s20_22/qp04.png  pages/s20_22/ms07.png
+
+────────────────────────────────────────────────────────────────────
+s20_22/Q2(c)(i)  |  9701/22 M/J 2020 Q2(c)(i)  |  2 分
+考纲  6.1
+考法  二氧化氮硝酸一氧化氮中氮分别正四正五正二
+
+[共用条件 · QP 4]
+2 Nitric acid can be made in a 3-stage process.
+Stage 1 Ammonia is oxidised by oxygen from the air, to form nitrogen monoxide and water. This
+reaction is carried out at 10–13 atmospheres pressure and 900 °C in the presence of a
+platinum catalyst.
+Stage 2 Nitrogen monoxide reacts with more oxygen to form nitrogen dioxide.
+2NO + O₂ 2NO₂ ∆H = –114 kJ mol⁻¹
+Stage 3 Nitrogen dioxide reacts with water to make nitric acid and nitrogen monoxide.
+3NO₂ + H₂O → 2HNO₃ + NO
+
+[QP 4]
+(c) (i) In the boxes, give the oxidation numbers of nitrogen in the nitrogen-containing species for
+the reaction in stage 3.
+3NO₂ + H₂O → 2HNO₃ + NO
+[2]
+
+[P2 评分标准 · MS 7]
+2(c)(i) 3NO2 + H2O → 2HNO3 + NO 〔2〕
+(+)4 (+)5 (+)2
+3 correct oxidation numbers – 2 marks
+2 correct oxidation numbers – 1 mark
+
+页图  pages/s20_22/qp04.png  pages/s20_22/ms07.png
+
+────────────────────────────────────────────────────────────────────
+s20_22/Q2(c)(ii)  |  9701/22 M/J 2020 Q2(c)(ii)  |  2 分
+考纲  6.1
+考法  相同正四价氮同时升价和降价属歧化
+
+[共用条件 · QP 4]
+2 Nitric acid can be made in a 3-stage process.
+Stage 1 Ammonia is oxidised by oxygen from the air, to form nitrogen monoxide and water. This
+reaction is carried out at 10–13 atmospheres pressure and 900 °C in the presence of a
+platinum catalyst.
+Stage 2 Nitrogen monoxide reacts with more oxygen to form nitrogen dioxide.
+2NO + O₂ 2NO₂ ∆H = –114 kJ mol⁻¹
+Stage 3 Nitrogen dioxide reacts with water to make nitric acid and nitrogen monoxide.
+3NO₂ + H₂O → 2HNO₃ + NO
+
+[QP 4]
+(ii) Explain why the reaction in stage 3 is described as a disproportionation reaction.
+Include reference to transfer of electrons in your answer.
+… [2]
+
+[P2 评分标准 · MS 7]
+2(c)(ii) relates the term disproportionation to the reaction described
+M1 nitrogen /N (in nitrogen dioxide) is both gaining electrons and losing electrons during the reaction
+M2 refer to relevant transfer of electrons when NO2 reacts to form HNO3 and NO
+NO2 to HNO3 involves loss of electron(s)
+AND
+NO2 to NO involves gain of electron(s)
+
+页图  pages/s20_22/qp04.png  pages/s20_22/ms07.png
+
+────────────────────────────────────────────────────────────────────
+s20_22/Q2(d)  |  9701/22 M/J 2020 Q2(d)  |  2 分
+考纲  12.1
+考法  一氧化氮在空气中氧化后与水成酸引发酸雨
+
+[共用条件 · QP 4]
+2 Nitric acid can be made in a 3-stage process.
+Stage 1 Ammonia is oxidised by oxygen from the air, to form nitrogen monoxide and water. This
+reaction is carried out at 10–13 atmospheres pressure and 900 °C in the presence of a
+platinum catalyst.
+Stage 2 Nitrogen monoxide reacts with more oxygen to form nitrogen dioxide.
+2NO + O₂ 2NO₂ ∆H = –114 kJ mol⁻¹
+Stage 3 Nitrogen dioxide reacts with water to make nitric acid and nitrogen monoxide.
+3NO₂ + H₂O → 2HNO₃ + NO
+
+[QP 5]
+(d) The release of nitrogen monoxide into the atmosphere causes atmospheric pollution.
+State and explain the effect of nitrogen monoxide gas in contact with moist air.
+… [2]
+
+[P2 评分标准 · MS 8]
+2(d) M1 state the effect of NO gas on contact with moist air 〔2〕
+NO reacts with water OR NO reacts with oxygen and water.
+M2 consequence of M1 in terms of atmospheric pollution
+causing acid rain OR photochemical smog / ground level ozone OR destroy ozone layer
+
+页图  pages/s20_22/qp04.png  pages/s20_22/qp05.png  pages/s20_22/ms08.png
+
+────────────────────────────────────────────────────────────────────
+s20_22/Q2(e)  |  9701/22 M/J 2020 Q2(e)  |  3 分
+考纲  2.4
+考法  由硝铵吨数按三比二折算气体体积
+
+[共用条件 · QP 4]
+2 Nitric acid can be made in a 3-stage process.
+Stage 1 Ammonia is oxidised by oxygen from the air, to form nitrogen monoxide and water. This
+reaction is carried out at 10–13 atmospheres pressure and 900 °C in the presence of a
+platinum catalyst.
+Stage 2 Nitrogen monoxide reacts with more oxygen to form nitrogen dioxide.
+2NO + O₂ 2NO₂ ∆H = –114 kJ mol⁻¹
+Stage 3 Nitrogen dioxide reacts with water to make nitric acid and nitrogen monoxide.
+3NO₂ + H₂O → 2HNO₃ + NO
+
+[QP 5]
+(e) The nitric acid made in stage 3 can then be reacted with ammonia to form ammonium nitrate.
+Stage 3 3NO₂ + H₂O → 2HNO₃ + NO
+NH₃ + HNO₃ → NH₄NO₃
+Calculate the volume of nitrogen dioxide, measured at room temperature and pressure,
+required to make 40 tonnes of ammonium nitrate.
+[1 tonne = 1000 kg]
+Show your working.
+volume of nitrogen dioxide = … [3]
+
+[P2 评分标准 · MS 8]
+2(e) M1 number of mol in sample of NH4NO3 〔3〕
+40t NH4NO3 = 500 000 mol ammonium nitrate
+M2 ratio of mol NO2: NH4NO3
+3/2 mol NO2 :1 mol NH4NO3
+M3 volume of no mol NO2 at rtp using 1 mol = 24dm³
+18 000 000 dm³ of NO2
+
+页图  pages/s20_22/qp04.png  pages/s20_22/qp05.png  pages/s20_22/ms08.png
+
+────────────────────────────────────────────────────────────────────
+s20_22/Q2(f)  |  9701/22 M/J 2020 Q2(f)  |  1 分
+考纲  12.1
+考法  硝酸铵可用作含氮肥料
+
+[共用条件 · QP 4]
+2 Nitric acid can be made in a 3-stage process.
+Stage 1 Ammonia is oxidised by oxygen from the air, to form nitrogen monoxide and water. This
+reaction is carried out at 10–13 atmospheres pressure and 900 °C in the presence of a
+platinum catalyst.
+Stage 2 Nitrogen monoxide reacts with more oxygen to form nitrogen dioxide.
+2NO + O₂ 2NO₂ ∆H = –114 kJ mol⁻¹
+Stage 3 Nitrogen dioxide reacts with water to make nitric acid and nitrogen monoxide.
+3NO₂ + H₂O → 2HNO₃ + NO
+
+[QP 5]
+(f) State one use of ammonium nitrate.
+… [1]
+
+[P2 评分标准 · MS 8]
+2(f) fertiliser 〔1〕
+
+页图  pages/s20_22/qp04.png  pages/s20_22/qp05.png  pages/s20_22/ms08.png
+
+────────────────────────────────────────────────────────────────────
+s20_22/Q3(a)  |  9701/22 M/J 2020 Q3(a)  |  1 分
+考纲  13.2
+考法  蔗糖加水裂解反应类型
+
+[共用条件 · QP 6]
+3 Sucrose, C₁₂H₂₂O₁₁, reacts with water to form glucose and fructose in reaction A.
+glucose fructose
+O H O CH₂OH
+C C
+H C OH HO C H
+C₁₂H₂₂O₁₁ + H₂O → HO C H + H C OH
+H C OH H C OH
+H C OH CH₂OH
+CH₂OH
+reaction A
+
+[QP 6]
+(a) Suggest a name for this type of reaction.
+… [1]
+
+[P2 评分标准 · MS 8]
+3(a) hydrolysis 〔1〕
+
+页图  pages/s20_22/qp06.png  pages/s20_22/ms08.png
+
+────────────────────────────────────────────────────────────────────
+s20_22/Q3(b)  |  9701/22 M/J 2020 Q3(b)  |  2 分
+考纲  13.4
+考法  葡萄糖果糖同式不同连接
+
+[共用条件 · QP 6]
+3 Sucrose, C₁₂H₂₂O₁₁, reacts with water to form glucose and fructose in reaction A.
+glucose fructose
+O H O CH₂OH
+C C
+H C OH HO C H
+C₁₂H₂₂O₁₁ + H₂O → HO C H + H C OH
+H C OH H C OH
+H C OH CH₂OH
+CH₂OH
+reaction A
+
+[QP 6]
+(b) Explain in detail, why glucose and fructose are a pair of structural isomers. Your answer should
+refer specifically to these two molecules.
+… [2]
+
+[P2 评分标准 · MS 8]
+3(b) M1 both have molecular formula - C6H12O6 〔2〕
+M2 idea that in glucose and fructose there are the same number and type of atoms present but the atoms are arranged in a
+different order ie one has a carbonyl group at the end of the chain/molecule and the other has a carbonyl group in the
+middle of the chain/molecule
+
+页图  pages/s20_22/qp06.png  pages/s20_22/ms08.png
+
+────────────────────────────────────────────────────────────────────
+s20_22/Q3(c)(i)  |  9701/22 M/J 2020 Q3(c)(i)  |  1 分
+考纲  8.3
+考法  无酶反应活化能须高于29千焦每摩尔
+
+[共用条件 · QP 6]
+3 Sucrose, C₁₂H₂₂O₁₁, reacts with water to form glucose and fructose in reaction A.
+glucose fructose
+O H O CH₂OH
+C C
+H C OH HO C H
+C₁₂H₂₂O₁₁ + H₂O → HO C H + H C OH
+H C OH H C OH
+H C OH CH₂OH
+CH₂OH
+reaction A
+(c) Reaction A occurs faster in the presence of an enzyme. This is reaction B.
+
+[QP 6]
+(i) The activation energy for reaction B is +29 kJ mol⁻¹.
+Predict a value for the activation energy of reaction A.
+… [1]
+
+[P2 评分标准 · MS 8]
+3(c)(i) value for the activation energy for the reaction A (no enzyme) compared to reaction B (with enzyme) 〔1〕
+value / range of values that are more (+) 29 kJ mol⁻¹
+
+页图  pages/s20_22/qp06.png  pages/s20_22/ms08.png
+
+────────────────────────────────────────────────────────────────────
+s20_22/Q3(c)(ii)  |  9701/22 M/J 2020 Q3(c)(ii)  |  1 分
+考纲  8.3
+考法  酶不改变反应焓仍为负14千焦每摩尔
+
+[共用条件 · QP 6]
+3 Sucrose, C₁₂H₂₂O₁₁, reacts with water to form glucose and fructose in reaction A.
+glucose fructose
+O H O CH₂OH
+C C
+H C OH HO C H
+C₁₂H₂₂O₁₁ + H₂O → HO C H + H C OH
+H C OH H C OH
+H C OH CH₂OH
+CH₂OH
+reaction A
+(c) Reaction A occurs faster in the presence of an enzyme. This is reaction B.
+
+[QP 6]
+(ii) The enthalpy change for reaction A is –14 kJ mol⁻¹.
+Predict a value for the enthalpy change for reaction B.
+… [1]
+
+[P2 评分标准 · MS 8]
+3(c)(ii) value for the enthalpy change for reaction A (no enzyme) compared to reaction B (with enzyme) 〔1〕
+-14 kJ mol⁻¹
+
+页图  pages/s20_22/qp06.png  pages/s20_22/ms08.png
+
+────────────────────────────────────────────────────────────────────
+s20_22/Q3(c)(iii)  |  9701/22 M/J 2020 Q3(c)(iii)  |  2 分
+考纲  8.2
+考法  能量图峰高于起点29，终点低于起点14
+
+[共用条件 · QP 6]
+3 Sucrose, C₁₂H₂₂O₁₁, reacts with water to form glucose and fructose in reaction A.
+glucose fructose
+O H O CH₂OH
+C C
+H C OH HO C H
+C₁₂H₂₂O₁₁ + H₂O → HO C H + H C OH
+H C OH H C OH
+H C OH CH₂OH
+CH₂OH
+reaction A
+(c) Reaction A occurs faster in the presence of an enzyme. This is reaction B.
+
+[QP 7]
+(iii) Sketch a labelled energy level diagram for reaction B. Use relevant values from (c)(i) and
+(c)(ii).
+energy
+/kJmol⁻¹
+progress of reaction
+[2]
+
+[P2 评分标准 · MS 9]
+3(c)(iii) M1 show the energy of the reactants > products AND label ∆H using the predicted value given in (ii) 〔2〕
+M2 show activation energy ‘hump’ AND label using the value given in (i)
+
+页图  pages/s20_22/qp06.png  pages/s20_22/qp07.png  pages/s20_22/ms09.png
+
+────────────────────────────────────────────────────────────────────
+s20_22/Q3(d)(i)  |  9701/22 M/J 2020 Q3(d)(i)  |  2 分
+考纲  5.1
+考法  蔗糖燃烧焓按一摩尔在过量氧中完全燃烧定义
+
+[共用条件 · QP 6, 7]
+3 Sucrose, C₁₂H₂₂O₁₁, reacts with water to form glucose and fructose in reaction A.
+glucose fructose
+O H O CH₂OH
+C C
+H C OH HO C H
+C₁₂H₂₂O₁₁ + H₂O → HO C H + H C OH
+H C OH H C OH
+H C OH CH₂OH
+CH₂OH
+reaction A
+(d) 1.00 g of sucrose, C₁₂H₂₂O₁₁, is completely combusted. The heat energy produced is used to
+increase the temperature of 250 g of water inside a calorimeter from 25.0 °C to 40.7 °C.
+These data can be used to calculate the enthalpy change of combustion of sucrose.
+
+[QP 7]
+(i) Explain what is meant by the term enthalpy change of combustion of sucrose.
+… [2]
+
+[P2 评分标准 · MS 9]
+3(d)(i) M1 (enthalpy change) when 1 mole of sucrose 〔2〕
+M2 burns/combusts/reacts in excess air/oxygen
+OR
+completely burns/combusts/reacts in air/oxygen
+
+页图  pages/s20_22/qp06.png  pages/s20_22/qp07.png  pages/s20_22/ms09.png
+
+────────────────────────────────────────────────────────────────────
+s20_22/Q3(d)(ii)  |  9701/22 M/J 2020 Q3(d)(ii)  |  3 分
+考纲  5.1
+考法  水250克升温15.7度，按每克乘342得负5610千焦每摩尔
+
+[共用条件 · QP 6, 7]
+3 Sucrose, C₁₂H₂₂O₁₁, reacts with water to form glucose and fructose in reaction A.
+glucose fructose
+O H O CH₂OH
+C C
+H C OH HO C H
+C₁₂H₂₂O₁₁ + H₂O → HO C H + H C OH
+H C OH H C OH
+H C OH CH₂OH
+CH₂OH
+reaction A
+(d) 1.00 g of sucrose, C₁₂H₂₂O₁₁, is completely combusted. The heat energy produced is used to
+increase the temperature of 250 g of water inside a calorimeter from 25.0 °C to 40.7 °C.
+These data can be used to calculate the enthalpy change of combustion of sucrose.
+
+[QP 7]
+(ii) Use the Data Booklet to calculate the enthalpy change, in kJ mol⁻¹, for the combustion of
+sucrose.
+Assume that all of the heat energy produced is transferred to the water.
+Show your working.
+enthalpy change of combustion of sucrose = … kJ mol⁻¹
+[3]
+
+[P2 评分标准 · MS 9]
+3(d)(ii) M1 for finding amount of energy released per gram of sucrose using ∆H /Q = mc∆T OR ∆H = – mc∆T 〔3〕
+= (-)250x4.18x(40.7-25) = (-)16406.5 J per gram OR(-)16.4065 kJ / g
+M2 for finding amount (mol) sucrose in1g = 1/342 mol
+M3 = M1 / (M2x1000)
+∆H = - 5610 kJ mol⁻¹ (3 sig figs) OR -5611 kJ mol⁻¹ (4 sig figs)
+
+页图  pages/s20_22/qp06.png  pages/s20_22/qp07.png  pages/s20_22/ms09.png
+
+────────────────────────────────────────────────────────────────────
+s20_22/Q4(a)(i)  |  9701/22 M/J 2020 Q4(a)(i)  |  1 分
+考纲  11.3
+考法  从银盐乳白色判断卤素X为溴
+
+[共用条件 · QP 8]
+4 (a) An unlabelled bottle contains a straight-chain halogenoalkane, Q. The molecular formula of Q
+is C₅H₁₁X, where X is a halogen; bromine, chlorine or iodine.
+A test is carried out to identify the halogen present in Q.
+A sample of Q is added to NaOH(aq) and warmed. Dilute nitric acid is then added followed by
+a few drops of aqueous silver nitrate. A cream precipitate is observed.
+
+[QP 8]
+(i) Suggest the identity of X.
+… [1]
+
+[P2 评分标准 · MS 9]
+4(a)(i) Bromine / Br 〔1〕
+
+页图  pages/s20_22/qp08.png  pages/s20_22/ms09.png
+
+────────────────────────────────────────────────────────────────────
+s20_22/Q4(a)(ii)  |  9701/22 M/J 2020 Q4(a)(ii)  |  1 分
+考纲  11.3
+考法  银离子与溴离子一比一生成固态AgBr
+
+[共用条件 · QP 8]
+4 (a) An unlabelled bottle contains a straight-chain halogenoalkane, Q. The molecular formula of Q
+is C₅H₁₁X, where X is a halogen; bromine, chlorine or iodine.
+A test is carried out to identify the halogen present in Q.
+A sample of Q is added to NaOH(aq) and warmed. Dilute nitric acid is then added followed by
+a few drops of aqueous silver nitrate. A cream precipitate is observed.
+
+[QP 8]
+(ii) Write an ionic equation to describe the formation of the cream precipitate. Include state
+symbols.
+… [1]
+
+[P2 评分标准 · MS 9]
+4(a)(ii) Ag⁺(aq) + X⁻(aq) → AgX(s) OR Ag⁺(aq) + Br⁻(aq) → AgBr(s) 〔1〕
+
+页图  pages/s20_22/qp08.png  pages/s20_22/ms09.png
+
+────────────────────────────────────────────────────────────────────
+s20_22/Q4(a)(iii)  |  9701/22 M/J 2020 Q4(a)(iii)  |  2 分
+考纲  11.3
+考法  加浓氨水溶解乳白沉淀确认溴化银
+
+[共用条件 · QP 8]
+4 (a) An unlabelled bottle contains a straight-chain halogenoalkane, Q. The molecular formula of Q
+is C₅H₁₁X, where X is a halogen; bromine, chlorine or iodine.
+A test is carried out to identify the halogen present in Q.
+A sample of Q is added to NaOH(aq) and warmed. Dilute nitric acid is then added followed by
+a few drops of aqueous silver nitrate. A cream precipitate is observed.
+
+[QP 8]
+(iii) Describe a further test which would confirm the identity of X.
+test …
+expected result …
+[2]
+
+[P2 评分标准 · MS 9]
+4(a)(iii) M1 reagent 〔2〕
+Add (aqueous) ammonia
+M2 expected result
+EITHER (Dilute ammonia) – partial amount precipitate dissolves OR not much precipitate dissolves
+OR add concentrated ammonia – precipitate dissolves
+
+页图  pages/s20_22/qp08.png  pages/s20_22/ms09.png
+
+────────────────────────────────────────────────────────────────────
+s20_22/Q4(b)(i)  |  9701/22 M/J 2020 Q4(b)(i)  |  1 分
+考纲  15.1
+考法  直链五碳伯卤代物写CH₃(CH₂)₄Br
+
+[共用条件 · QP 8]
+(b) The reaction of Q with NaOH(aq) tends to proceed via an SN2 mechanism.
+
+[QP 8]
+(i) Suggest the structural formula of the straight-chain halogenoalkane Q.
+[1]
+
+[P2 评分标准 · MS 10]
+4(b)(i) CH3CH2CH2CH2CH2Br 〔1〕
+
+页图  pages/s20_22/qp08.png  pages/s20_22/ms10.png
+
+────────────────────────────────────────────────────────────────────
+s20_22/Q4(b)(ii)  |  9701/22 M/J 2020 Q4(b)(ii)  |  2 分
+考纲  15.1
+考法  伯正离子仅一个烷基稳定作用弱，故走SN2
+
+[共用条件 · QP 8]
+(b) The reaction of Q with NaOH(aq) tends to proceed via an SN2 mechanism.
+
+[QP 8]
+(ii) Explain why the reaction tends to proceed via an S N2 mechanism rather than an SN1
+mechanism.
+… [2]
+
+[P2 评分标准 · MS 10]
+4(b)(i) M1 primary/ 1o (carbo)cation formed is not very stable 〔2〕
+M2 EITHER (as) only one alkyl group exerting an inductive effect
+OR only one alkyl group so the charge is (more) localised on the C+
+
+页图  pages/s20_22/qp08.png  pages/s20_22/ms10.png
+
+────────────────────────────────────────────────────────────────────
+s20_22/Q4(c)(i)  |  9701/22 M/J 2020 Q4(c)(i)  |  1 分
+考纲  15.1
+考法  氯代烷脱去氯化氢生成烯烃属消去
+
+[共用条件 · QP 9]
+(c) Two different halogenoalkanes, P and R, both with the molecular formula C₄H₉Cl, are separately
+dissolved in ethanol and heated under reflux with sodium hydroxide.
+The major organic product of each of these reactions is methylpropene.
+
+[QP 9]
+(i) Name the type of reaction occurring.
+… [1]
+
+[P2 评分标准 · MS 10]
+4(c)(i) elimination 〔1〕
+
+页图  pages/s20_22/qp09.png  pages/s20_22/ms10.png
+
+────────────────────────────────────────────────────────────────────
+s20_22/Q4(c)(ii)  |  9701/22 M/J 2020 Q4(c)(ii)  |  1 分
+考纲  15.1
+考法  C₄H₉Cl加NaOH生成C₄H₈、NaCl和水
+
+[共用条件 · QP 9]
+(c) Two different halogenoalkanes, P and R, both with the molecular formula C₄H₉Cl, are separately
+dissolved in ethanol and heated under reflux with sodium hydroxide.
+The major organic product of each of these reactions is methylpropene.
+
+[QP 9]
+(ii) Write an equation, using molecular formulae, to represent the reaction occurring.
+… [1]
+
+[P2 评分标准 · MS 10]
+4(c)(ii) C4H9Cl + NaOH → C4H8 + NaCl + H2O 〔1〕
+
+页图  pages/s20_22/qp09.png  pages/s20_22/ms10.png
+
+────────────────────────────────────────────────────────────────────
+s20_22/Q4(c)(iii)  |  9701/22 M/J 2020 Q4(c)(iii)  |  1 分
+考纲  13.1
+考法  甲基丙烯键线式中心烯碳接两甲基
+
+[共用条件 · QP 9]
+(c) Two different halogenoalkanes, P and R, both with the molecular formula C₄H₉Cl, are separately
+dissolved in ethanol and heated under reflux with sodium hydroxide.
+The major organic product of each of these reactions is methylpropene.
+
+[QP 9]
+(iii) Draw the skeletal formula of methylpropene.
+[1]
+
+[P2 评分标准 · MS 10]
+4(c)(iii) 〔1〕
+ONLY
+
+页图  pages/s20_22/qp09.png  pages/s20_22/ms10.png
+
+────────────────────────────────────────────────────────────────────
+s20_22/Q4(c)(iv)  |  9701/22 M/J 2020 Q4(c)(iv)  |  2 分
+考纲  15.1
+考法  逆推2-甲基丙烷的1-氯及2-氯代物
+
+[共用条件 · QP 9]
+(c) Two different halogenoalkanes, P and R, both with the molecular formula C₄H₉Cl, are separately
+dissolved in ethanol and heated under reflux with sodium hydroxide.
+The major organic product of each of these reactions is methylpropene.
+
+[QP 9]
+(iv) Give the names of P and R.
+… [2]
+
+[P2 评分标准 · MS 10]
+4(c)(iv) M1 2-chloro(-2-)methylpropane 〔2〕
+M2 1-chloro(-2-)methylpropane
+ALLOW in any order
+
+页图  pages/s20_22/qp09.png  pages/s20_22/ms10.png
+
+────────────────────────────────────────────────────────────────────
+s20_22/Q5(a)  |  9701/22 M/J 2020 Q5(a)  |  6 分
+考纲  14.2 · 15.1 · 16.1
+考法  乙烯转化为醛和胺的机理条件
+
+[共用条件 · QP 10]
+5 The reaction sequence shows how ethene, C₂H₄, can be converted into other organic molecules.
+C₂H₄
+reaction 1
+reaction 5
+OH Cl
+reaction 2 reaction 6
+O NH₂
+reaction 3
+HO
+N
+reaction 4
+heat with dilute acid
+W
+
+[QP 10]
+(a) Complete the table to give
+●● the name of the reaction mechanisms of reactions 1 and 6
+●● the reagents and conditions required for reactions 1, 2 and 6.
+reaction name of name of reagents
+mechanism and conditions
+1
+2
+6
+[6]
+
+[P2 评分标准 · MS 11]
+5(a) Rxn. name of mechanism Name of reagents and conditions 〔6〕
+1 M1 electrophilic M2 steam AND
+addition concentrated phosphoric acid (catalyst)
+2 M3 & M4 Two marks for name of reagent and
+both conditions.
+One mark for name of reagent and one
+conditions
+acidified potassium dichromate ((VI))
+condition 1 warm
+condition 2 distil NOT reflux
+6 M5 nucleophilic M6
+substitution ammonia (alcoholic) AND
+heat in a sealed tube / heat under pressure
+
+页图  pages/s20_22/qp10.png  pages/s20_22/ms11.png
+
+────────────────────────────────────────────────────────────────────
+s20_22/Q5(b)(i)  |  9701/22 M/J 2020 Q5(b)(i)  |  3 分
+考纲  17.1
+考法  氰根碳进攻乙醛羰基，π电子移向氧再接受质子
+
+[共用条件 · QP 10, 11]
+5 The reaction sequence shows how ethene, C₂H₄, can be converted into other organic molecules.
+C₂H₄
+reaction 1
+reaction 5
+OH Cl
+reaction 2 reaction 6
+O NH₂
+reaction 3
+HO
+N
+reaction 4
+heat with dilute acid
+W
+(b) In reaction 3 the organic molecule reacts with HCN and a KCN catalyst.
+
+[QP 11]
+(i) Complete the diagram to show the mechanism of the reaction occurring.
+Include all relevant dipoles, lone pairs and curly arrows in your answer.
+H H H
+–
+C O H₃C C O H₃C C OH
+H₃C CN CN
+C – H
+C
+N C –
+N
+N
+[3]
+
+[P2 评分标准 · MS 11]
+5(b)(i) mechanism for ethanal and HCN using CN⁻ (from KCN)as the catalyst 〔3〕
+M1arrow from lone pair of electrons on :CN⁻ to C of C=O
+M2 correct dipole on Cδ+=Oδ- AND arrow from the double bond to or beyond the O of C=O
+M3 arrow from lone pair of electrons on O of intermediate to H of HCN AND arrow from H-C bond to C of H-C≡N
+
+页图  pages/s20_22/qp10.png  pages/s20_22/qp11.png  pages/s20_22/ms11.png
+
+────────────────────────────────────────────────────────────────────
+s20_22/Q5(b)(ii)  |  9701/22 M/J 2020 Q5(b)(ii)  |  2 分
+考纲  19.2
+考法  羟腈产物含腈基和仲醇羟基
+
+[共用条件 · QP 10, 11]
+5 The reaction sequence shows how ethene, C₂H₄, can be converted into other organic molecules.
+C₂H₄
+reaction 1
+reaction 5
+OH Cl
+reaction 2 reaction 6
+O NH₂
+reaction 3
+HO
+N
+reaction 4
+heat with dilute acid
+W
+(b) In reaction 3 the organic molecule reacts with HCN and a KCN catalyst.
+
+[QP 11]
+(ii) Name the functional groups present in the product of reaction 3.
+… [2]
+
+[P2 评分标准 · MS 12]
+5(b)(ii) ALLOW in any order 〔2〕
+M1 nitrile
+M2 (secondary) alcohol
+
+页图  pages/s20_22/qp10.png  pages/s20_22/qp11.png  pages/s20_22/ms12.png
+
+────────────────────────────────────────────────────────────────────
+s20_22/Q5(c)  |  9701/22 M/J 2020 Q5(c)  |  1 分
+考纲  19.2
+考法  羟基腈稀酸加热转羟基酸
+
+[共用条件 · QP 10]
+5 The reaction sequence shows how ethene, C₂H₄, can be converted into other organic molecules.
+C₂H₄
+reaction 1
+reaction 5
+OH Cl
+reaction 2 reaction 6
+O NH₂
+reaction 3
+HO
+N
+reaction 4
+heat with dilute acid
+W
+
+[QP 11]
+(c) Draw the structure of the organic molecule W formed in reaction 4.
+[1]
+
+[P2 评分标准 · MS 12]
+5(b)(iii) 〔1〕
+ALLOW any unambiguous structure
+
+页图  pages/s20_22/qp10.png  pages/s20_22/qp11.png  pages/s20_22/ms12.png

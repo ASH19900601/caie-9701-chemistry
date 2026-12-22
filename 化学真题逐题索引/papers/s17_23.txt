@@ -1,0 +1,875 @@
+9701/23 M/J 2017  |  P2  |  60 marks on QP
+QP  pdf/9701_s17_qp_23.pdf
+MS  pdf/9701_s17_ms_23.pdf
+题卷与 MS 由 PDF 文本层转写。结构式、弯箭头、上下标、分式、图谱及表格位置请核对页图。
+页码从 1 开始。页图路径相对索引根目录。〔数字〕为 MS 分值栏，题面分数保留原印刷值。
+
+────────────────────────────────────────────────────────────────────
+s17_23/Q1(a)  |  9701/23 M/J 2017 Q1(a)  |  2 分
+考纲  13.4
+考法  结构异构体定义须注明连接不同
+
+[共用条件 · QP 2]
+1 Combustion data can be used to calculate the empirical formula, molecular formula and relative
+molecular mass of many organic compounds. Combustion data cannot distinguish between different
+structural isomers.
+
+[QP 2]
+(a) Define the term structural isomers.
+… [2]
+
+[P2 评分标准 · MS 2]
+1(a) (molecules/isomers with) the same molecular formula/same number of atoms of each element 〔1〕
+different structural/displayed formulae/different arrangement of bonds 〔1〕
+
+页图  pages/s17_23/qp02.png  pages/s17_23/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s17_23/Q1(b)(i)  |  9701/23 M/J 2017 Q1(b)(i)  |  1 分
+考纲  2.4
+考法  碱吸收体积差比原烃体积得四碳
+
+[共用条件 · QP 2]
+1 Combustion data can be used to calculate the empirical formula, molecular formula and relative
+molecular mass of many organic compounds. Combustion data cannot distinguish between different
+structural isomers.
+(b) P is a hydrocarbon, CxHy. A gaseous sample of P occupied a volume of 25 cm³ at 37 °C and
+100 kPa.
+The sample was completely burned in 200 cm³ of oxygen (an excess).
+The final volume, measured under the same conditions as the gaseous sample (so that the
+water produced is liquid and its volume can be ignored), was 150 cm³.
+Treating the remaining gaseous mixture with concentrated alkali, to absorb carbon dioxide,
+decreased the volume to 50 cm³.
+The equation for the complete combustion of P can be represented as shown.
+y y
+CxHy + (x + )O₂ → xCO₂ + H₂O
+4 2
+
+[QP 2]
+(i) Use the data given to calculate the value of x.
+x = … [1]
+y
+
+[P2 评分标准 · MS 2]
+1(b)(i) 4 〔1〕
+
+页图  pages/s17_23/qp02.png  pages/s17_23/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s17_23/Q1(b)(ii)  |  9701/23 M/J 2017 Q1(b)(ii)  |  1 分
+考纲  2.4
+考法  初始氧减剩余氧再除原烃体积得六
+
+[共用条件 · QP 2]
+1 Combustion data can be used to calculate the empirical formula, molecular formula and relative
+molecular mass of many organic compounds. Combustion data cannot distinguish between different
+structural isomers.
+(b) P is a hydrocarbon, CxHy. A gaseous sample of P occupied a volume of 25 cm³ at 37 °C and
+100 kPa.
+The sample was completely burned in 200 cm³ of oxygen (an excess).
+The final volume, measured under the same conditions as the gaseous sample (so that the
+water produced is liquid and its volume can be ignored), was 150 cm³.
+Treating the remaining gaseous mixture with concentrated alkali, to absorb carbon dioxide,
+decreased the volume to 50 cm³.
+The equation for the complete combustion of P can be represented as shown.
+y y
+CxHy + (x + )O₂ → xCO₂ + H₂O
+4 2
+
+[QP 2, 3]
+(ii) Use the data given to calculate the value of (x + ).
+4
+y
+(x + ) = … [1]
+4
+If you were unable to calculate values in (b)(i) and (b)(ii) then use the data in this box for the
+remaining parts of this question. These are not the correct values.
+y
+x = 6 (x + ) = 9
+4
+
+[P2 评分标准 · MS 2]
+1(b)(ii) 6 〔1〕
+
+页图  pages/s17_23/qp02.png  pages/s17_23/qp03.png  pages/s17_23/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s17_23/Q1(b)(iii)  |  9701/23 M/J 2017 Q1(b)(iii)  |  2 分
+考纲  2.3
+考法  由耗氧系数求八氢实验式约为CH₂
+
+[共用条件 · QP 2]
+1 Combustion data can be used to calculate the empirical formula, molecular formula and relative
+molecular mass of many organic compounds. Combustion data cannot distinguish between different
+structural isomers.
+(b) P is a hydrocarbon, CxHy. A gaseous sample of P occupied a volume of 25 cm³ at 37 °C and
+100 kPa.
+The sample was completely burned in 200 cm³ of oxygen (an excess).
+The final volume, measured under the same conditions as the gaseous sample (so that the
+water produced is liquid and its volume can be ignored), was 150 cm³.
+Treating the remaining gaseous mixture with concentrated alkali, to absorb carbon dioxide,
+decreased the volume to 50 cm³.
+The equation for the complete combustion of P can be represented as shown.
+y y
+CxHy + (x + )O₂ → xCO₂ + H₂O
+4 2
+
+[QP 3]
+(iii) Give the molecular formula and the empirical formula of P.
+molecular formula of P …
+empirical formula of P …
+[2]
+
+[P2 评分标准 · MS 2]
+1(b)(iii) molecular=C4H8 〔1〕
+empirical=CH2 〔1〕
+using alternative supplied data
+molecular=C6H12
+empirical=CH2
+
+页图  pages/s17_23/qp02.png  pages/s17_23/qp03.png  pages/s17_23/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s17_23/Q1(b)(iv)  |  9701/23 M/J 2017 Q1(b)(iv)  |  2 分
+考纲  13.4
+考法  不分支丁烯位置异构键线式
+
+[共用条件 · QP 2]
+1 Combustion data can be used to calculate the empirical formula, molecular formula and relative
+molecular mass of many organic compounds. Combustion data cannot distinguish between different
+structural isomers.
+(b) P is a hydrocarbon, CxHy. A gaseous sample of P occupied a volume of 25 cm³ at 37 °C and
+100 kPa.
+The sample was completely burned in 200 cm³ of oxygen (an excess).
+The final volume, measured under the same conditions as the gaseous sample (so that the
+water produced is liquid and its volume can be ignored), was 150 cm³.
+Treating the remaining gaseous mixture with concentrated alkali, to absorb carbon dioxide,
+decreased the volume to 50 cm³.
+The equation for the complete combustion of P can be represented as shown.
+y y
+CxHy + (x + )O₂ → xCO₂ + H₂O
+4 2
+
+[QP 3]
+(iv) P is unbranched.
+Give the skeletal formulae for two possible structures of P that are positional isomers of
+each other.
+[2]
+
+[P2 评分标准 · MS 3]
+1(b)(iv) 〔1〕
+〔1〕
+alternative using supplied data: any two
+
+页图  pages/s17_23/qp02.png  pages/s17_23/qp03.png  pages/s17_23/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s17_23/Q1(b)(v)  |  9701/23 M/J 2017 Q1(b)(v)  |  3 分
+考纲  4.1
+考法  状态方程求烃质量保留三位有效数字
+
+[共用条件 · QP 2]
+1 Combustion data can be used to calculate the empirical formula, molecular formula and relative
+molecular mass of many organic compounds. Combustion data cannot distinguish between different
+structural isomers.
+(b) P is a hydrocarbon, CxHy. A gaseous sample of P occupied a volume of 25 cm³ at 37 °C and
+100 kPa.
+The sample was completely burned in 200 cm³ of oxygen (an excess).
+The final volume, measured under the same conditions as the gaseous sample (so that the
+water produced is liquid and its volume can be ignored), was 150 cm³.
+Treating the remaining gaseous mixture with concentrated alkali, to absorb carbon dioxide,
+decreased the volume to 50 cm³.
+The equation for the complete combustion of P can be represented as shown.
+y y
+CxHy + (x + )O₂ → xCO₂ + H₂O
+4 2
+
+[QP 3]
+(v) Use the general gas equation to calculate the mass of P present in the original 25 cm³
+gaseous sample, which was measured at 37 °C and 100 kPa.
+Give your answer to three significant figures.
+mass = … g [3]
+
+[P2 评分标准 · MS 3]
+1(b)(v) correct conversions of data to SI/consistent units 〔1〕
+P=100000; V=25×10⁻⁶; T=310
+calculation of n (=pV/RT) 〔1〕
+100×10³ ×25×10⁻⁶
+n =
+8.31 310×
+calculation of mass m (=n×Mr) AND answer correct to 3sf 〔1〕
+m=9.705×10⁻⁴×56=0.0543(g)
+Alternative answer for using C6H12:
+m=9.705×10⁻⁴×84=0.0815(g)
+
+页图  pages/s17_23/qp02.png  pages/s17_23/qp03.png  pages/s17_23/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s17_23/Q2(a)(i)  |  9701/23 M/J 2017 Q2(a)(i)  |  2 分
+考纲  11.1
+考法  区分氯黄绿气溴红棕液碘灰黑固体
+
+[共用条件 · QP 4]
+2 The halogens, chlorine, bromine and iodine, and their compounds, show a variety of similarities
+and trends in their physical and chemical properties.
+
+[QP 4]
+(a) (i) Give the colours and states of chlorine, bromine and iodine at room temperature and
+pressure.
+halogen colour state
+chlorine
+bromine
+iodine
+[2]
+
+[P2 评分标准 · MS 4]
+2(a)(i) halogen colour state 〔2〕
+chlorine yellow/green gas
+bromine red/brown/orange liquid
+iodine grey/black solid
+
+页图  pages/s17_23/qp04.png  pages/s17_23/ms04.png
+
+────────────────────────────────────────────────────────────────────
+s17_23/Q2(a)(ii)  |  9701/23 M/J 2017 Q2(a)(ii)  |  2 分
+考纲  11.1
+考法  电子数递增色散力增强挥发性下降
+
+[共用条件 · QP 4]
+2 The halogens, chlorine, bromine and iodine, and their compounds, show a variety of similarities
+and trends in their physical and chemical properties.
+
+[QP 4]
+(ii) The halogens become less volatile down the group.
+Explain this trend in volatility.
+… [2]
+
+[P2 评分标准 · MS 4]
+2(a)(ii) increasing number of electrons 〔1〕
+(gives) increasing strength of van der Waals’/id-id forces/London/dispersion forces 〔1〕
+
+页图  pages/s17_23/qp04.png  pages/s17_23/ms04.png
+
+────────────────────────────────────────────────────────────────────
+s17_23/Q2(b)  |  9701/23 M/J 2017 Q2(b)  |  3 分
+考纲  11.2
+考法  族内卤素得电子氧化能力递减
+
+[共用条件 · QP 4]
+2 The halogens, chlorine, bromine and iodine, and their compounds, show a variety of similarities
+and trends in their physical and chemical properties.
+
+[QP 4]
+(b) The halogens are oxidising agents.
+State and explain the trend in oxidising power of the halogens.
+… [3]
+
+[P2 评分标准 · MS 4]
+2(b) oxidising power decreases down the group. ora 〔1〕
+ability to accept electrons decreases (down the group) ora 〔1〕
+because (outer shell experiences) more shielding 〔1〕
+OR
+increased distance from nucleus (to outer shell) (outweighs the increasing nuclear charge down the group) ora
+
+页图  pages/s17_23/qp04.png  pages/s17_23/ms04.png
+
+────────────────────────────────────────────────────────────────────
+s17_23/Q2(c)(i)  |  9701/23 M/J 2017 Q2(c)(i)  |  2 分
+考纲  11.3
+考法  氯化钠遇浓硫酸白雾溴化钠另现棕色
+
+[共用条件 · QP 4]
+2 The halogens, chlorine, bromine and iodine, and their compounds, show a variety of similarities
+and trends in their physical and chemical properties.
+(c) Concentrated sulfuric acid reacts with solid sodium halides.
+
+[QP 4]
+(i) State any observations that would be made on addition of concentrated sulfuric acid to
+● solid sodium chloride, …
+● solid sodium iodide. …
+[2]
+
+[P2 评分标准 · MS 4]
+2(c)(i) solid sodium chloride: steamy/misty/white fumes 〔1〕
+solid sodium iodide: purple fumes
+〔1〕
+
+页图  pages/s17_23/qp04.png  pages/s17_23/ms04.png
+
+────────────────────────────────────────────────────────────────────
+s17_23/Q2(c)(ii)  |  9701/23 M/J 2017 Q2(c)(ii)  |  2 分
+考纲  11.3
+考法  溴离子还原性较强浓硫酸可将其氧化
+
+[共用条件 · QP 4]
+2 The halogens, chlorine, bromine and iodine, and their compounds, show a variety of similarities
+and trends in their physical and chemical properties.
+(c) Concentrated sulfuric acid reacts with solid sodium halides.
+
+[QP 5]
+(ii) Give reasons for the difference in the observations in (i).
+… [2]
+
+[P2 评分标准 · MS 4]
+2(c)(ii) (conc sulfuric) not powerful enough oxidising agent (to oxidise chloride) 〔1〕
+OR
+chloride not powerful enough reducing agent (to reduce sulfuric acid)
+iodide reduces sulfuric acid 〔1〕
+OR
+iodide/I⁻ is oxidised
+OR
+sulfuric acid oxidises iodide
+
+页图  pages/s17_23/qp04.png  pages/s17_23/qp05.png  pages/s17_23/ms04.png
+
+────────────────────────────────────────────────────────────────────
+s17_23/Q2(c)(iii)  |  9701/23 M/J 2017 Q2(c)(iii)  |  2 分
+考纲  11.3
+考法  溴化钠与浓硫酸生成溴和二氧化硫配平
+
+[共用条件 · QP 4]
+2 The halogens, chlorine, bromine and iodine, and their compounds, show a variety of similarities
+and trends in their physical and chemical properties.
+(c) Concentrated sulfuric acid reacts with solid sodium halides.
+
+[QP 5]
+(iii) The addition of concentrated sulfuric acid to solid sodium bromide, NaBr, produces brown
+fumes and an acidic gas that decolourises acidified potassium manganate(VII) solution.
+This acidic gas is a significant contributor to acid rain.
+Write the equation for the reaction of concentrated sulfuric acid with sodium bromide.
+… [2]
+
+[P2 评分标准 · MS 5]
+2(c)(iii) 2NaBr+2H2SO4→Br2+SO2+Na2SO4+2H2O 〔2〕
+OR
+NaBr+H2SO4→ NaHSO4+HBr AND 2HBr+H2SO4→ Br2+SO2+2H2O
+OR
+2NaBr+H2SO4→ Na2SO4+2HBr AND 2HBr+H2SO4→ Br2+SO2+2H2O
+
+页图  pages/s17_23/qp04.png  pages/s17_23/qp05.png  pages/s17_23/ms05.png
+
+────────────────────────────────────────────────────────────────────
+s17_23/Q2(d)(i)  |  9701/23 M/J 2017 Q2(d)(i)  |  1 分
+考纲  11.3
+考法  加过量银离子同时沉淀氯离子与碘离子
+
+[共用条件 · QP 4, 5]
+2 The halogens, chlorine, bromine and iodine, and their compounds, show a variety of similarities
+and trends in their physical and chemical properties.
+(d) An aqueous solution, Z, contains a mixture of sodium chloride and sodium iodide.
+
+[QP 5]
+(i) Excess aqueous silver nitrate is added to Z in a test-tube. A yellow precipitate forms.
+Explain the colour of this precipitate.
+… [1]
+
+[P2 评分标准 · MS 5]
+2(d)(i) AgI (and AgCl solid)/silver ions reacting with iodide ions 〔1〕
+
+页图  pages/s17_23/qp04.png  pages/s17_23/qp05.png  pages/s17_23/ms05.png
+
+────────────────────────────────────────────────────────────────────
+s17_23/Q2(d)(ii)  |  9701/23 M/J 2017 Q2(d)(ii)  |  1 分
+考纲  11.3
+考法  氨水溶解氯化银留下黄色碘化银
+
+[共用条件 · QP 4, 5]
+2 The halogens, chlorine, bromine and iodine, and their compounds, show a variety of similarities
+and trends in their physical and chemical properties.
+(d) An aqueous solution, Z, contains a mixture of sodium chloride and sodium iodide.
+
+[QP 5]
+(ii) Aqueous ammonia is then added to the test-tube in (i). The mass of precipitate decreases.
+Explain this observation.
+… [1]
+
+[P2 评分标准 · MS 5]
+2(d)(ii) AgCl (precipitate) dissolves (in ammonia) owtte 〔1〕
+
+页图  pages/s17_23/qp04.png  pages/s17_23/qp05.png  pages/s17_23/ms05.png
+
+────────────────────────────────────────────────────────────────────
+s17_23/Q3(a)(i)  |  9701/23 M/J 2017 Q3(a)(i)  |  2 分
+考纲  5.1
+考法  生成焓按元素生成一摩尔指定物质计
+
+[共用条件 · QP 6]
+3 Sulfur trioxide, SO₃, is manufactured from sulfur dioxide and oxygen by the Contact process.
+2SO₂(g) + O₂(g) 2SO₃(g) ΔH = –196.0 kJ mol⁻¹
+(a) The enthalpy change of formation of SO₂, ΔHf SO₂(g), is –296.8 kJ mol⁻¹.
+
+[QP 6]
+(i) Define the term enthalpy change of formation.
+… [2]
+
+[P2 评分标准 · MS 5]
+3(a)(i) (enthalpy/energy change) when one mole of a compound is formed 〔1〕
+from its elements in their standard states/standard conditions 〔1〕
+
+页图  pages/s17_23/qp06.png  pages/s17_23/ms05.png
+
+────────────────────────────────────────────────────────────────────
+s17_23/Q3(a)(ii)  |  9701/23 M/J 2017 Q3(a)(ii)  |  2 分
+考纲  5.2
+考法  三氧化硫生成焓减二氧化硫生成焓计系数
+
+[共用条件 · QP 6]
+3 Sulfur trioxide, SO₃, is manufactured from sulfur dioxide and oxygen by the Contact process.
+2SO₂(g) + O₂(g) 2SO₃(g) ΔH = –196.0 kJ mol⁻¹
+(a) The enthalpy change of formation of SO₂, ΔHf SO₂(g), is –296.8 kJ mol⁻¹.
+
+[QP 6]
+(ii) Use the data to calculate the enthalpy change of formation of SO₃(g).
+ΔHf SO₃(g) = … kJ mol⁻¹ [2]
+
+[P2 评分标准 · MS 5]
+3(a)(ii) (∆Hr= ∑∆Hf products–Σ∆Hf reactants) 〔1〕
+–196=2∆Hf SO3–(2× −296.8)
+2∆Hf SO3=–196+(2× −296.8)=–789.6
+∆Hf SO3=–394.8 (kJmol⁻¹) 〔1〕
+
+页图  pages/s17_23/qp06.png  pages/s17_23/ms05.png
+
+────────────────────────────────────────────────────────────────────
+s17_23/Q3(b)(i)  |  9701/23 M/J 2017 Q3(b)(i)  |  1 分
+考纲  8.3
+考法  未催化活化能标在催化阈值右侧
+
+[共用条件 · QP 6]
+3 Sulfur trioxide, SO₃, is manufactured from sulfur dioxide and oxygen by the Contact process.
+2SO₂(g) + O₂(g) 2SO₃(g) ΔH = –196.0 kJ mol⁻¹
+(b) The Contact process is usually carried out at a temperature of approximately 700 K, a pressure
+of approximately 150 kPa and in the presence of a vanadium(V) oxide catalyst, V₂O₅.
+The Boltzmann distribution for a mixture of SO₂ and O₂ at 700 K is shown.
+Eacat represents the activation energy for the reaction in the presence of the catalyst.
+proportion
+of molecules
+with a given
+energy
+Eacat
+molecular energy
+
+[QP 6]
+(i) Add a labelled mark, Eauncat, to the diagram to indicate the activation energy in the absence
+of the catalyst. [1]
+
+[P2 评分标准 · MS 5]
+3(b)(i) Mark to right of original Ea 〔1〕
+
+页图  pages/s17_23/qp06.png  pages/s17_23/ms05.png
+
+────────────────────────────────────────────────────────────────────
+s17_23/Q3(b)(ii)  |  9701/23 M/J 2017 Q3(b)(ii)  |  2 分
+考纲  8.3
+考法  催化提供较低能垒路径提高有效碰撞率
+
+[共用条件 · QP 6]
+3 Sulfur trioxide, SO₃, is manufactured from sulfur dioxide and oxygen by the Contact process.
+2SO₂(g) + O₂(g) 2SO₃(g) ΔH = –196.0 kJ mol⁻¹
+(b) The Contact process is usually carried out at a temperature of approximately 700 K, a pressure
+of approximately 150 kPa and in the presence of a vanadium(V) oxide catalyst, V₂O₅.
+The Boltzmann distribution for a mixture of SO₂ and O₂ at 700 K is shown.
+Eacat represents the activation energy for the reaction in the presence of the catalyst.
+proportion
+of molecules
+with a given
+energy
+Eacat
+molecular energy
+
+[QP 7]
+(ii) State the benefit of using a catalyst in this reaction. Explain how it achieves this effect.
+… [2]
+
+[P2 评分标准 · MS 6]
+3(b)(ii) 2 marks for any two points: 〔2〕
+• Benefit of using a catalyst in terms of increasing rate or economic benefit i.e. (less heat required)
+• Creates alternative pathway with lower Ea
+• More molecules with E>Ea
+
+页图  pages/s17_23/qp06.png  pages/s17_23/qp07.png  pages/s17_23/ms06.png
+
+────────────────────────────────────────────────────────────────────
+s17_23/Q3(b)(iii)  |  9701/23 M/J 2017 Q3(b)(iii)  |  4 分
+考纲  8.1 · 7.1
+考法  加压碰撞更频且平衡偏向气体少的一侧
+
+[共用条件 · QP 6]
+3 Sulfur trioxide, SO₃, is manufactured from sulfur dioxide and oxygen by the Contact process.
+2SO₂(g) + O₂(g) 2SO₃(g) ΔH = –196.0 kJ mol⁻¹
+(b) The Contact process is usually carried out at a temperature of approximately 700 K, a pressure
+of approximately 150 kPa and in the presence of a vanadium(V) oxide catalyst, V₂O₅.
+The Boltzmann distribution for a mixture of SO₂ and O₂ at 700 K is shown.
+Eacat represents the activation energy for the reaction in the presence of the catalyst.
+proportion
+of molecules
+with a given
+energy
+Eacat
+molecular energy
+
+[QP 7]
+(iii) State and explain how an increase in pressure would affect both the rate of reaction and
+the yield of SO₃ in the Contact process.
+rate …
+yield …
+[4]
+
+[P2 评分标准 · MS 6]
+3(b)(iii) (rate) increases AND correct explanation in terms of ‘more collisions’ 〔1〕
+more successful collisions per unit time/higher chance of successful collisions per unit time/higher proportion of 〔1〕
+successful collisions per unit time
+(yield) increases and shifts equilibrium to the right/in the forward direction/towards SO3/towards the product/in 〔1〕
+exothermic direction
+to oppose the change or oppose the increase in pressure/fewer molecules on RHS so eqm moves to right (to oppose 〔1〕
+change)
+
+页图  pages/s17_23/qp06.png  pages/s17_23/qp07.png  pages/s17_23/ms06.png
+
+────────────────────────────────────────────────────────────────────
+s17_23/Q3(c)(i)  |  9701/23 M/J 2017 Q3(c)(i)  |  1 分
+考纲  7.1
+考法  由耗氧量两倍求三氧化硫量及剩余反应物
+
+[共用条件 · QP 6, 8]
+3 Sulfur trioxide, SO₃, is manufactured from sulfur dioxide and oxygen by the Contact process.
+2SO₂(g) + O₂(g) 2SO₃(g) ΔH = –196.0 kJ mol⁻¹
+(c) At a pressure of 1.50 × 10⁵ Pa, 1.00 mol of sulfur dioxide gas, SO₂, was mixed with 1.00 mol of
+oxygen gas, O₂. The final equilibrium mixture formed was found to contain 0.505 mol of O₂.
+2SO₂(g) + O₂(g) 2SO₃(g)
+
+[QP 8]
+(i) Calculate the amount, in mol, of SO₂ and SO₃ in the equilibrium mixture.
+SO₂ = … mol
+SO₃ = … mol
+[1]
+
+[P2 评分标准 · MS 6]
+3(c)(i) SO2=0.01 (mol) 〔1〕
+AND
+SO3=0.99 (mol)
+
+页图  pages/s17_23/qp06.png  pages/s17_23/qp08.png  pages/s17_23/ms06.png
+
+────────────────────────────────────────────────────────────────────
+s17_23/Q3(c)(ii)  |  9701/23 M/J 2017 Q3(c)(ii)  |  2 分
+考纲  7.1
+考法  氧平衡量除总量再乘总压得分压
+
+[共用条件 · QP 6, 8]
+3 Sulfur trioxide, SO₃, is manufactured from sulfur dioxide and oxygen by the Contact process.
+2SO₂(g) + O₂(g) 2SO₃(g) ΔH = –196.0 kJ mol⁻¹
+(c) At a pressure of 1.50 × 10⁵ Pa, 1.00 mol of sulfur dioxide gas, SO₂, was mixed with 1.00 mol of
+oxygen gas, O₂. The final equilibrium mixture formed was found to contain 0.505 mol of O₂.
+2SO₂(g) + O₂(g) 2SO₃(g)
+
+[QP 8]
+(ii) Calculate the partial pressure of oxygen gas, pO₂, in the equilibrium mixture.
+pO₂ = … Pa [2]
+
+[P2 评分标准 · MS 6]
+3(c)(ii) nTOT =1.505 〔1〕
+pO2=1.50×10⁵×(0.505/1.505)=5.03×10⁴ (Pa) 〔1〕
+
+页图  pages/s17_23/qp06.png  pages/s17_23/qp08.png  pages/s17_23/ms06.png
+
+────────────────────────────────────────────────────────────────────
+s17_23/Q3(d)(i)  |  9701/23 M/J 2017 Q3(d)(i)  |  1 分
+考纲  7.1
+考法  两种硫氧化物取分压平方氧为一次
+
+[共用条件 · QP 6, 9]
+3 Sulfur trioxide, SO₃, is manufactured from sulfur dioxide and oxygen by the Contact process.
+2SO₂(g) + O₂(g) 2SO₃(g) ΔH = –196.0 kJ mol⁻¹
+(d) In another equilibrium mixture formed from different starting amounts of SO₂ and O₂, the partial
+pressures of SO₂, O₂ and SO₃ were as shown.
+pSO₂ = 8.42 × 10² Pa
+pO₂ = 6.00 × 10⁴ Pa
+pSO₃ = 9.10 × 10⁴ Pa
+
+[QP 9]
+(i) Write the expression for the equilibrium constant, Kp, for the production of SO₃ from SO₂
+and O₂.
+Kp =
+[1]
+
+[P2 评分标准 · MS 6]
+3(d)(i) ₂ 〔1〕
+(Kp =) pSO3
+× ₂
+pO2 pSO2
+
+页图  pages/s17_23/qp06.png  pages/s17_23/qp09.png  pages/s17_23/ms06.png
+
+────────────────────────────────────────────────────────────────────
+s17_23/Q3(d)(ii)  |  9701/23 M/J 2017 Q3(d)(ii)  |  2 分
+考纲  7.1
+考法  代帕为单位的分压得常数单位帕的负一次方
+
+[共用条件 · QP 6, 9]
+3 Sulfur trioxide, SO₃, is manufactured from sulfur dioxide and oxygen by the Contact process.
+2SO₂(g) + O₂(g) 2SO₃(g) ΔH = –196.0 kJ mol⁻¹
+(d) In another equilibrium mixture formed from different starting amounts of SO₂ and O₂, the partial
+pressures of SO₂, O₂ and SO₃ were as shown.
+pSO₂ = 8.42 × 10² Pa
+pO₂ = 6.00 × 10⁴ Pa
+pSO₃ = 9.10 × 10⁴ Pa
+
+[QP 9]
+(ii) Calculate the value of Kp for this reaction and state the units.
+Kp = …
+units = …
+[2]
+
+[P2 评分标准 · MS 6]
+3(d)(ii) 0.1946737305 〔1〕
+Pa⁻¹ 〔1〕
+
+页图  pages/s17_23/qp06.png  pages/s17_23/qp09.png  pages/s17_23/ms06.png
+
+────────────────────────────────────────────────────────────────────
+s17_23/Q4(a)  |  9701/23 M/J 2017 Q4(a)  |  1 分
+考纲  14.1
+考法  长链烃制小烯烃过程名称
+
+[共用条件 · QP 10]
+4 A, B and C all have the formula C₄H₈. They all decolourise bromine and are structural isomers of
+each other.
+
+[QP 10]
+(a) State the name of the process by which A, B and C could be obtained from C₁₀H₂₂.
+… [1]
+
+[P2 评分标准 · MS 7]
+4(a) cracking 〔1〕
+
+页图  pages/s17_23/qp10.png  pages/s17_23/ms07.png
+
+────────────────────────────────────────────────────────────────────
+s17_23/Q4(b)  |  9701/23 M/J 2017 Q4(b)  |  1 分
+考纲  13.4
+考法  枚举直链两种双键位置和支链烯烃
+
+[共用条件 · QP 10]
+4 A, B and C all have the formula C₄H₈. They all decolourise bromine and are structural isomers of
+each other.
+
+[QP 10]
+(b) Draw the structures of these three structural isomers.
+[1]
+
+[P2 评分标准 · MS 7]
+4(b) In any order 〔1〕
+CH2=CHCH2CH3/CH2CHCH2CH3/CH2CHC2H5
+AND
+CH3CH=CHCH3 /CH3CHCHCH3
+AND
+(CH3)2C=CH2/(CH3)2CCH2
+
+页图  pages/s17_23/qp10.png  pages/s17_23/ms07.png
+
+────────────────────────────────────────────────────────────────────
+s17_23/Q4(c)(i)  |  9701/23 M/J 2017 Q4(c)(i)  |  2 分
+考纲  13.4
+考法  连接相同双键两侧空间排列不同
+
+[共用条件 · QP 10]
+4 A, B and C all have the formula C₄H₈. They all decolourise bromine and are structural isomers of
+each other.
+(c) Only A shows geometrical isomerism.
+
+[QP 10]
+(i) Explain the meaning of the term geometrical isomerism.
+… [2]
+
+[P2 评分标准 · MS 7]
+4(c)(i) (different) molecules with the same (molecular and) structural formula 〔1〕
+(due to) different arrangement in space caused by C=C/double bond 〔1〕
+
+页图  pages/s17_23/qp10.png  pages/s17_23/ms07.png
+
+────────────────────────────────────────────────────────────────────
+s17_23/Q4(c)(ii)  |  9701/23 M/J 2017 Q4(c)(ii)  |  4 分
+考纲  14.2
+考法  丁烯加溴化氢画中间体与弯箭
+
+[共用条件 · QP 10]
+4 A, B and C all have the formula C₄H₈. They all decolourise bromine and are structural isomers of
+each other.
+(c) Only A shows geometrical isomerism.
+
+[QP 10]
+(ii) Draw the displayed formula of A and use it to show the mechanism of the reaction of A
+with HBr. Include all necessary charges, dipoles, lone pairs and curly arrows.
+[4]
+
+[P2 评分标准 · MS 7]
+4(c)(ii) H H H H
+H₃C C C CH₃ H₃C C+ C CH₃
+H
+-
+Hδ+ Br
+Brδ−
+arrow from the C=C double bond drawn to the H 〔1〕
+dipole on H–Br in correct orientation AND arrow from the H-Br bond to the Brδ⁻ 〔1〕
+correct carbocation from the structure with C=C drawn 〔1〕
+Br ⁻ with lone pair, negative charge AND arrow from lone pair to the positively charged carbon atom of intermediate 〔1〕
+
+页图  pages/s17_23/qp10.png  pages/s17_23/ms07.png
+
+────────────────────────────────────────────────────────────────────
+s17_23/Q4(d)(i)  |  9701/23 M/J 2017 Q4(d)(i)  |  1 分
+考纲  13.4
+考法  手性中心为连四种不同基团的四面体原子
+
+[共用条件 · QP 10, 11]
+4 A, B and C all have the formula C₄H₈. They all decolourise bromine and are structural isomers of
+each other.
+(d) B does not show geometrical isomerism.
+B reacts with HBr to form a mixture of two structural isomers, X and Y.
+X (has a chiral centre and is produced in higher yield than Y)
+B + HBr
+Y (does not have a chiral centre)
+
+[QP 11]
+(i) State the meaning of the term chiral centre.
+… [1]
+
+[P2 评分标准 · MS 8]
+4(d)(i) a (tetrahedral) atom with four different groups/atoms/substituents attached 〔1〕
+OR
+a carbon (atom) with four different groups/atoms/substituents attached
+
+页图  pages/s17_23/qp10.png  pages/s17_23/qp11.png  pages/s17_23/ms08.png
+
+────────────────────────────────────────────────────────────────────
+s17_23/Q4(d)(ii)  |  9701/23 M/J 2017 Q4(d)(ii)  |  1 分
+考纲  13.1
+考法  无顺反的直链四碳烯命名为一丁烯
+
+[共用条件 · QP 10, 11]
+4 A, B and C all have the formula C₄H₈. They all decolourise bromine and are structural isomers of
+each other.
+(d) B does not show geometrical isomerism.
+B reacts with HBr to form a mixture of two structural isomers, X and Y.
+X (has a chiral centre and is produced in higher yield than Y)
+B + HBr
+Y (does not have a chiral centre)
+
+[QP 11]
+(ii) Name B.
+… [1]
+
+[P2 评分标准 · MS 8]
+4(d)(ii) but–1–ene 〔1〕
+
+页图  pages/s17_23/qp10.png  pages/s17_23/qp11.png  pages/s17_23/ms08.png
+
+────────────────────────────────────────────────────────────────────
+s17_23/Q4(d)(iii)  |  9701/23 M/J 2017 Q4(d)(iii)  |  2 分
+考纲  13.4
+考法  溴代物手性碳连氢溴乙基甲基画镜像
+
+[共用条件 · QP 10, 11]
+4 A, B and C all have the formula C₄H₈. They all decolourise bromine and are structural isomers of
+each other.
+(d) B does not show geometrical isomerism.
+B reacts with HBr to form a mixture of two structural isomers, X and Y.
+X (has a chiral centre and is produced in higher yield than Y)
+B + HBr
+Y (does not have a chiral centre)
+
+[QP 11]
+(iii) X exists as a pair of optical isomers.
+Draw these isomers using the conventional three-dimensional representation.
+[2]
+
+[P2 评分标准 · MS 8]
+4(d)(iii) H₂CCH₃ H₃CCH₂ 〔1〕
+C C
+CH₃ H₃C
+Br H H Br
+One 3D structure of 2–bromobutane which must have 2 bonds shown the same and two different, i.e. three bond types
+altogether, e.g. two solid lines, one wedge and one dash. If two bonds are drawn in the plane of the paper, i.e. single
+solid lines, they must not be at 180 degrees to each other.
+Second structure either mirror of first OR all bonds drawn the same with position of two groups swapped. 〔1〕
+
+页图  pages/s17_23/qp10.png  pages/s17_23/qp11.png  pages/s17_23/ms08.png
+
+────────────────────────────────────────────────────────────────────
+s17_23/Q4(d)(iv)  |  9701/23 M/J 2017 Q4(d)(iv)  |  2 分
+考纲  14.2
+考法  平面碳正离子两面受进攻
+
+[共用条件 · QP 10, 11]
+4 A, B and C all have the formula C₄H₈. They all decolourise bromine and are structural isomers of
+each other.
+(d) B does not show geometrical isomerism.
+B reacts with HBr to form a mixture of two structural isomers, X and Y.
+X (has a chiral centre and is produced in higher yield than Y)
+B + HBr
+Y (does not have a chiral centre)
+
+[QP 11]
+(iv) Explain why X is produced in higher yield than Y.
+… [2]
+
+[P2 评分标准 · MS 8]
+4(d)(iv) intermediate/(secondary carbo) cation from X is more stable ora 〔1〕
+OR
+charge density of C⁺ (of the intermediate of X) is reduced
+(due to) electron-releasing character/(positive) inductive effect of alkyl groups/ 〔1〕
+/due to electron releasing alkyl group
+
+页图  pages/s17_23/qp10.png  pages/s17_23/qp11.png  pages/s17_23/ms08.png
+
+────────────────────────────────────────────────────────────────────
+s17_23/Q4(e)(i)  |  9701/23 M/J 2017 Q4(e)(i)  |  1 分
+考纲  13.1
+考法  四碳支链烯烃命名为甲基丙烯
+
+[共用条件 · QP 10, 12]
+4 A, B and C all have the formula C₄H₈. They all decolourise bromine and are structural isomers of
+each other.
+(e) C does not show geometrical isomerism.
+C reacts with HBr to form a mixture of two structural isomers, neither of which has a chiral
+centre.
+
+[QP 12]
+(i) Name C.
+… [1]
+
+[P2 评分标准 · MS 8]
+4(e)(i) (2–)methylpropene/(2–)methylprop–1–ene 〔1〕
+
+页图  pages/s17_23/qp10.png  pages/s17_23/qp12.png  pages/s17_23/ms08.png
+
+────────────────────────────────────────────────────────────────────
+s17_23/Q4(e)(ii)  |  9701/23 M/J 2017 Q4(e)(ii)  |  2 分
+考纲  14.2
+考法  按甲基丙烯加成方向画溴代物全部键
+
+[共用条件 · QP 10, 12]
+4 A, B and C all have the formula C₄H₈. They all decolourise bromine and are structural isomers of
+each other.
+(e) C does not show geometrical isomerism.
+C reacts with HBr to form a mixture of two structural isomers, neither of which has a chiral
+centre.
+
+[QP 12]
+(ii) Draw the displayed formula of each of the structural isomers produced by the reaction of
+C with HBr.
+[2]
+
+[P2 评分标准 · MS 8]
+4(e)(ii) H H H 〔2〕
+H H H
+H C C C
+H H C
+C H H H H
+H C
+C H
+Br H C
+H H Br
+
+页图  pages/s17_23/qp10.png  pages/s17_23/qp12.png  pages/s17_23/ms08.png

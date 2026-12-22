@@ -1,0 +1,871 @@
+9701/13 M/J 2025  |  P1  |  40 marks on QP
+QP  pdf/9701_s25_qp_13.pdf
+MS  pdf/9701_s25_ms_13.pdf
+题卷与 MS 由 PDF 文本层转写。结构式、弯箭头、上下标、分式、图谱及表格位置请核对页图。
+页码从 1 开始。页图路径相对索引根目录。〔数字〕为 MS 分值栏，题面分数保留原印刷值。
+
+────────────────────────────────────────────────────────────────────
+s25_13/Q1  |  9701/13 M/J 2025 Q1  |  1 分
+考纲  1.3
+考法  钠各层球形轨道合计五个电子
+
+[QP 2]
+1 Which isolated gaseous atom has a total of five electrons occupying spherically shaped orbitals?
+A sodium
+B fluorine
+C boron
+D potassium
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s25_13/qp02.png  pages/s25_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s25_13/Q2  |  9701/13 M/J 2025 Q2  |  1 分
+考纲  5.1
+考法  区分反应历程图焓与浓度时间图
+
+[QP 3]
+2 Diagram 1 shows the reaction pathway for a reaction.
+Diagram 2 shows a graph of concentration of reactant against time for the same reaction.
+diagram 1 diagram 2
+enthalpy EA concentration
+reactants
+products
+reaction progress time
+Which diagrams, drawn to the same scale, show the effect of increased temperature on this
+reaction?
+A enthalpy EA concentration
+reactants
+products
+reaction progress time
+EA
+B enthalpy reactants concentration
+products
+reaction progress time
+C enthalpy EA concentration
+reactants
+products
+reaction progress time
+EA
+D enthalpy reactants concentration
+products
+reaction progress time
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s25_13/qp03.png  pages/s25_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s25_13/Q3  |  9701/13 M/J 2025 Q3  |  1 分
+考纲  7.2
+考法  胺与酸反应找发生质子转移的步骤
+
+[QP 4]
+3 The equation shows the overall reaction between an amine and an acid chloride.
+2CH3CH2NH2 + CH3CH2COCl → CH3CH2CONHCH2CH3 + CH3CH2NH3Cl
+The four steps in the mechanism are as follows.
+H
+H₂NCH₂CH₃
+H N⁺ CH₂CH₃
+1 CH₃CH₂C Cl →
+CH₃CH₂C Cl
+O –
+O
+H
+H
+H N⁺ CH₂CH₃
+2 → CH₃CH₂C N⁺ CH₂CH₃ + Cl⁻
+CH₃CH₂C Cl
+O H
+O⁻
+H Cl⁻
+CH₃CH₂C N CH₂CH₃ + HCl
+3 CH₃CH₂C N⁺ CH₂CH₃ →
+O H
+O H
+H Cl
+4 CH₃CH₂NH₂ → CH₃CH₂NH₃Cl
+Which steps are Brønsted–Lowry acid–base reactions?
+A 1 and 3 B 3 and 4 C 3 only D 4 only
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s25_13/qp04.png  pages/s25_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s25_13/Q4  |  9701/13 M/J 2025 Q4  |  1 分
+考纲  2.3
+考法  铬化合物由计量关系定三氧化二铬
+
+[QP 4]
+4 Chromium is present in compound X.
+● Two moles of compound X react with exactly 3 moles of silicon.
+● The only products of this reaction are 4 moles of chromium and 3 moles of a silicon
+compound in which the oxidation state of the silicon is +4.
+● Chromium and silicon are the only elements that change their oxidation states in this
+reaction.
+What could be the identity of compound X?
+A Cr2O3 B Cr2H6 C Cr2H4 D Cr2O4
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s25_13/qp04.png  pages/s25_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s25_13/Q5  |  9701/13 M/J 2025 Q5  |  1 分
+考纲  7.1
+考法  平衡常数代入余量反求未知浓度
+
+[QP 5]
+5 The reversible reaction shown is in equilibrium at a temperature of 450°C.
+H2 + I2 2HI ΔH = –9.5kJmol⁻¹
+The table shows the equilibrium concentrations in the reaction mixture.
+H2 I2 HI
+1.02moldm⁻³ 0.02moldm⁻³ 0.98moldm⁻³
+The temperature of the reaction mixture is increased at constant volume.
+The concentration of one of the components falls to 0.80moldm⁻³ at equilibrium under these
+conditions.
+What is the concentration of H2 in the new equilibrium mixture?
+A 0.80moldm⁻³
+B 0.93moldm⁻³
+C 1.11moldm⁻³
+D 1.20moldm⁻³
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s25_13/qp05.png  pages/s25_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s25_13/Q6  |  9701/13 M/J 2025 Q6  |  1 分
+考纲  5.2
+考法  氨催化氧化制硝酸用生成焓求热
+
+[QP 5]
+6 The first stage in the industrial production of nitric acid from ammonia can be represented by the
+following equation.
+4NH3(g) + 5O2(g) 4NO(g) + 6H2O(g)
+Using the following standard enthalpy change of formation data, what is the value of the standard
+enthalpy change, ΔHo, for this reaction?
+compound
+NH3(g) –46.1
+NO(g) +90.3
+H2O(g) –241.8
+A +905.2kJmol⁻¹
+B –105.4kJmol⁻¹
+C –905.2kJmol⁻¹
+D –1274.0kJmol⁻¹
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s25_13/qp05.png  pages/s25_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s25_13/Q7  |  9701/13 M/J 2025 Q7  |  1 分
+考纲  8.2
+考法  升温改变峰催化降低活化能位置
+
+[QP 6]
+7 The gaseous compound Z decomposes on heating.
+In the diagram, Boltzmann distributions for Z at two different temperatures, P and Q, are shown.
+The lines X and Y indicate activation energies for the decomposition of Z with and without a
+catalyst.
+P
+X Y
+number of
+molecules
+Q
+0
+0 molecular energy
+Which curve and which line describe the decomposition of Z at a higher temperature and with a
+catalyst present?
+higher catalyst
+temperature present
+A P X
+B P Y
+C Q X
+D Q Y
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s25_13/qp06.png  pages/s25_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s25_13/Q8  |  9701/13 M/J 2025 Q8  |  1 分
+考纲  13.3
+考法  六元糖环只有单键且不共面
+
+[QP 6]
+8 The structure of a molecule found in food is shown.
+CH₂OH
+O
+OH
+OH OH
+OH
+Four statements about the molecule are listed.
+1 This molecule contains only σ bonds.
+2 This molecule contains both σ and π bonds.
+3 The six-membered ring is planar.
+4 The six-membered ring is non-planar.
+Which two statements are correct?
+A 1 and 3 B 1 and 4 C 2 and 3 D 2 and 4
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s25_13/qp06.png  pages/s25_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s25_13/Q9  |  9701/13 M/J 2025 Q9  |  1 分
+考纲  4.2
+考法  二氧化硅熔化需破坏共价键
+
+[QP 7]
+9 In which substance are covalent bonds broken as it melts?
+A silicon(IV) oxide
+B ice
+C iodine
+D ethanol
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s25_13/qp07.png  pages/s25_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s25_13/Q10  |  9701/13 M/J 2025 Q10  |  1 分
+考纲  1.4
+考法  钠第二电离须从内层移走电子
+
+[QP 7]
+10 Why is the second ionisation energy of sodium larger than the second ionisation energy of
+magnesium?
+A The attraction between the nucleus and the outer electron is greater in Na⁺ than in Mg⁺.
+B The nuclear charge of Na⁺ is greater than that of Mg⁺.
+C The outer electron of Na⁺ is more shielded than the outer electron of Mg⁺.
+D The outer electron of Na is in the same orbital as the outer electron of Mg.
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s25_13/qp07.png  pages/s25_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s25_13/Q11  |  9701/13 M/J 2025 Q11  |  1 分
+考纲  3.4
+考法  氨硼配位前后氮硼键角分别比较
+
+[QP 7]
+11 BF3 reacts with NH3 to form a single compound with a simple molecular structure.
+BF3 + NH3 → F3B–NH3
+Which row describes how the bond angles change during the reaction?
+F–B–F bond angle H–N–H bond angle
+A decreases decreases
+B decreases increases
+C increases decreases
+D increases increases
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s25_13/qp07.png  pages/s25_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s25_13/Q12  |  9701/13 M/J 2025 Q12  |  1 分
+考纲  5.1
+考法  合成氨反应焓须按限量氢气折算
+
+[QP 7]
+12 The equation for the reaction of nitrogen with hydrogen is shown.
+N2(g) + 3H2(g) 2NH3(g) = –92.2kJmol⁻¹
+Which statement is correct?
+A is measured at 298°C.
+B is measured at 101kPa.
+C represents the standard enthalpy change for the formation of ammonia gas.
+D represents the enthalpy change when 1.0mol of N2(g) reacts with 1.0mol of H2(g).
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s25_13/qp07.png  pages/s25_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s25_13/Q13  |  9701/13 M/J 2025 Q13  |  1 分
+考纲  2.4
+考法  过氧化氢由放氧量反算原浓度
+
+[QP 8]
+13 Hydrogen peroxide, H2O2, decomposes into water and oxygen when a suitable catalyst is added.
+20.0cm³ of aqueous hydrogen peroxide decomposes to produce 600cm³ of oxygen at room
+conditions.
+What is the concentration of the aqueous hydrogen peroxide?
+A 5.00moldm⁻³
+B 2.50moldm⁻³
+C 1.25moldm⁻³
+D 0.625moldm⁻³
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s25_13/qp08.png  pages/s25_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s25_13/Q14  |  9701/13 M/J 2025 Q14  |  1 分
+考纲  4.1
+考法  蒸气摩尔质量按绝对温度及体积换算
+
+[QP 8]
+14 When 0.15g of an organic compound is vaporised, it occupies a volume of 65.0cm³ at 405K and
+1.00 × 10⁵Pa.
+Using the expression pV = nRT, which expression should be used to calculate the relative
+molecular mass, Mr, of the compound?
+0.15 × 65 × 10⁻⁶ × 1 × 10⁵
+A
+8.31 × 405
+B 0.15 × 8.31 × 405
+1 × 10⁵ × 65 × 10⁻³
+0.15 × 65 × 10⁻³ × 1 × 10⁵
+C
+8.31 × 405
+D 0.15 × 8.31 × 405
+1 × 10⁵ × 65 × 10⁻⁶
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s25_13/qp08.png  pages/s25_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s25_13/Q15  |  9701/13 M/J 2025 Q15  |  1 分
+考纲  2.4
+考法  洗衣粉碳酸氢钠由反应量求质量分数
+
+[QP 8]
+15 A washing powder contains sodium hydrogencarbonate, NaHCO3, as one of the ingredients.
+In a titration, a solution containing 1.00g of this washing powder requires 7.15cm³ of
+0.100moldm⁻³ sulfuric acid for complete reaction. The sodium hydrogencarbonate is the only
+ingredient that reacts with the acid.
+What is the percentage by mass of sodium hydrogencarbonate in the washing powder?
+A 3.0% B 6.0% C 12.0% D 24.0%
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s25_13/qp08.png  pages/s25_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s25_13/Q16  |  9701/13 M/J 2025 Q16  |  1 分
+考纲  12.1
+考法  含氮化合物转化流程辨氧化物和盐
+
+[QP 9]
+16 The flow chart shows some reactions of nitrogen compounds.
+acid alkali
+gas 1 salt 1 salt 2 + other products
+Which row identifies gas 1 and salt 2?
+gas 1 salt 2
+A ammonia ammonium nitrate
+B ammonia sodium nitrate
+C nitrogen dioxide ammonium nitrate
+D nitrogen dioxide sodium nitrate
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s25_13/qp09.png  pages/s25_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s25_13/Q17  |  9701/13 M/J 2025 Q17  |  1 分
+考纲  11.3
+考法  硝酸银沉淀按溶氨性质选择试剂
+
+[QP 9]
+17 Mixing aqueous silver nitrate and aqueous sodium chloride produces a precipitate.
+Addition of which reagent to the mixture gives a colourless solution?
+A aqueous ammonia
+B aqueous potassium iodide
+C dilute hydrochloric acid
+D dilute nitric acid
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s25_13/qp09.png  pages/s25_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s25_13/Q18  |  9701/13 M/J 2025 Q18  |  1 分
+考纲  10.1
+考法  钡锶及其氧化物与水比较产物
+
+[QP 9]
+18 Which statement is correct?
+A Barium oxide reacts with water at room temperature to form barium hydroxide and hydrogen.
+B Calcium oxide does not react with water at room temperature.
+C Magnesium hydroxide reacts with steam to form magnesium oxide and hydrogen.
+D Strontium oxide reacts with water at room temperature to form strontium hydroxide only.
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s25_13/qp09.png  pages/s25_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s25_13/Q19  |  9701/13 M/J 2025 Q19  |  1 分
+考纲  11.2
+考法  卤素分子内键与卤化氢键强度区分
+
+[QP 9]
+19 Which statement about the properties of halogens and hydrogen halides is correct?
+A A chloride ion is a stronger reducing agent than an iodide ion.
+B Chlorine is more volatile than bromine because chlorine has stronger intermolecular forces.
+C Hydrogen bromide is more thermally stable than hydrogen iodide because it has a stronger
+covalent bond.
+D Iodine is less reactive than bromine because iodine has weaker covalent bonds.
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s25_13/qp09.png  pages/s25_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s25_13/Q20  |  9701/13 M/J 2025 Q20  |  1 分
+考纲  9.1
+考法  横跨第三周期性质趋势注意例外
+
+[QP 10]
+20 Three statements about the chemical periodicity of Period 3 oxides are listed.
+1 The maximum oxidation state of the Period 3 elements in their oxides increases
+from sodium to phosphorus, then decreases from phosphorus to sulfur.
+2 The oxides from sodium to aluminium dissolve in water without hydrolysis; from
+silicon to sulfur they are hydrolysed by water.
+3 The structure and bonding changes from giant ionic to giant covalent to simple
+molecular.
+Which statements are correct?
+A 1, 2 and 3 B 1 only C 2 and 3 only D 3 only
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s25_13/qp10.png  pages/s25_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s25_13/Q21  |  9701/13 M/J 2025 Q21  |  1 分
+考纲  14.1
+考法  电子点叉图识别参与光化学烟雾分子
+
+[QP 10]
+21 Which dot-and-cross diagrams represent molecules that can react with unburned hydrocarbons
+to form peroxyacetyl nitrate, PAN, a component of photochemical smog?
+1 2
+3 4
+A 1 and 3 B 1 and 4 C 2 and 3 D 2 and 4
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s25_13/qp10.png  pages/s25_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s25_13/Q22  |  9701/13 M/J 2025 Q22  |  1 分
+考纲  9.1
+考法  三元素组合同时比较多项物性极值
+
+[QP 10]
+22 Which set of three elements contains a single element that has both the highest melting point
+and the lowest electrical conductivity of the three elements in the set?
+A magnesium, aluminium and silicon
+B aluminium, silicon and phosphorus
+C sodium, magnesium and aluminium
+D silicon, phosphorus and chlorine
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s25_13/qp10.png  pages/s25_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s25_13/Q23  |  9701/13 M/J 2025 Q23  |  1 分
+考纲  1.1
+考法  钠离子氖氟离子等电子半径递增
+
+[QP 11]
+23 In which row do the particles increase in size?
+smallest largest
+A N O F
+B N³⁻ O²⁻ F⁻
+C Na⁺ Mg²⁺ Al³⁺
+D Na⁺ Ne F⁻
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s25_13/qp11.png  pages/s25_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s25_13/Q24  |  9701/13 M/J 2025 Q24  |  1 分
+考纲  10.1
+考法  族内趋势定位锶再求硝酸锶式量
+
+[QP 11]
+24 W, X, Y and Z are Group 2 elements barium, calcium, magnesium and strontium but not in that
+order.
+W reacts faster with dilute hydrochloric acid than Y.
+The hydroxide of X is less soluble in water than the hydroxide of W.
+The sulfate of Y is the most soluble of the sulfates of W, X, Y and Z.
+The carbonate of Z decomposes more slowly than the carbonate of W at the same temperature.
+What is the Mr of the nitrate of W?
+A 148.3 B 164.1 C 211.6 D 261.3
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s25_13/qp11.png  pages/s25_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s25_13/Q25  |  9701/13 M/J 2025 Q25  |  1 分
+考纲  20.1
+考法  两种重复单元拆回戊烯和丁烯
+
+[QP 11]
+25 Polymer J has repeat unit –[CH(C2H5)CH(CH3)]–.
+Polymer K has repeat unit –[CH(CH3)CH(CH3)]–.
+Which row is correct?
+monomer from monomer from
+which polymer J which polymer K
+is produced is produced
+A pent-1-ene but-1-ene
+B pent-1-ene but-2-ene
+C pent-2-ene but-1-ene
+D pent-2-ene but-2-ene
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s25_13/qp11.png  pages/s25_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s25_13/Q26  |  9701/13 M/J 2025 Q26  |  1 分
+考纲  19.2 · 2.4
+考法  乙腈过量稀碱水解按八成产率计算乙酸钠质量
+
+[QP 11]
+26 0.200mol ethanenitrile reacts with an excess of dilute sodium hydroxide. The reaction produces
+organic compound S and ammonia gas only.
+The reaction has an 80.0% yield.
+Which mass of S is produced?
+A 9.60g B 13.1g C 15.4g D 16.4g
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s25_13/qp11.png  pages/s25_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s25_13/Q27  |  9701/13 M/J 2025 Q27  |  1 分
+考纲  18.1
+考法  丁烯二酸过量碱成二价阴离子保留烯键
+
+[QP 12]
+27 The structure of butenedioic acid is shown.
+butenedioic acid
+O
+HO
+OH
+O
+When an excess of NaOH(aq) is added to butenedioic acid, which organic product is formed?
+A B
+O OH O
+⁻O HO
+O⁻ OH
+O O
+C D
+OH O O
+HO ⁻O
+OH OH
+O OH O
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s25_13/qp12.png  pages/s25_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s25_13/Q28  |  9701/13 M/J 2025 Q28  |  1 分
+考纲  18.2
+考法  四酯皂化再酸化合并重复甲酸产物
+
+[QP 12]
+28 Four organic compounds are shown.
+O
+O O
+O
+O
+O O O
+A mixture of these four compounds reacts with hot aqueous sodium hydroxide.
+The products of this reaction are acidified.
+Which organic acids are present in the products?
+A butanoic, ethanoic and propanoic acids
+B butanoic, ethanoic and methanoic acids
+C ethanoic, 3-methylbutanoic and propanoic acids
+D methanoic, 3-methylbutanoic and propanoic acids
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s25_13/qp12.png  pages/s25_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s25_13/Q29  |  9701/13 M/J 2025 Q29  |  1 分
+考纲  17.1 · 19.2
+考法  乙醛加氰化氢经氧负离子中间体
+
+[QP 13]
+29 Ethanal reacts with KCN dissolved in liquid HCN. This reaction involves the formation of an
+intermediate.
+Which statement is correct?
+A HCN does not have any lone pairs of electrons and so CN⁻ is the catalyst.
+B The Oδ⁻ of C=O attacks K⁺ in a nucleophilic attack.
+C A proton from HCN is transferred to the intermediate.
+D The reaction is a nucleophilic substitution.
+
+[P1 官方答案 · MS 3]
+C
+
+页图  pages/s25_13/qp13.png  pages/s25_13/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s25_13/Q30  |  9701/13 M/J 2025 Q30  |  1 分
+考纲  17.1
+考法  丙酮还原羰基生成异丙醇
+
+[QP 13]
+30 What is formed when propanone is heated under reflux with a solution of NaBH4?
+A propan-2-ol
+B propan-1-ol
+C propanal
+D propane
+
+[P1 官方答案 · MS 3]
+A
+
+页图  pages/s25_13/qp13.png  pages/s25_13/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s25_13/Q31  |  9701/13 M/J 2025 Q31  |  1 分
+考纲  16.1
+考法  植物醇中叔醇不能使重铬酸盐变绿
+
+[QP 13]
+31 The compounds shown are all produced by plants.
+Each compound is warmed with acidified K2Cr2O7.
+Which compound will give a different observation to the other three?
+A B C D
+OH
+OH
+OH OH
+
+[P1 官方答案 · MS 3]
+D
+
+页图  pages/s25_13/qp13.png  pages/s25_13/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s25_13/Q32  |  9701/13 M/J 2025 Q32  |  1 分
+考纲  13.4 · 16.1
+考法  碘仿阳性异构体计入对映体
+
+[QP 13]
+32 Structural and stereoisomerism should be considered when answering this question.
+How many alcohols with the molecular formula C5H12O give a yellow precipitate with alkaline
+I2(aq)?
+A 2 B 3 C 4 D 5
+
+[P1 官方答案 · MS 3]
+C
+
+页图  pages/s25_13/qp13.png  pages/s25_13/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s25_13/Q33  |  9701/13 M/J 2025 Q33  |  1 分
+考纲  19.1 · 15.1
+考法  碘乙烷与过量氨亲核取代成乙胺
+
+[QP 14]
+33 An amine is produced in the following reaction.
+C2H5I + 2NH3 → C2H5NH2 + NH4I
+What is the mechanism?
+A electrophilic addition
+B free-radical substitution
+C nucleophilic addition
+D nucleophilic substitution
+
+[P1 官方答案 · MS 3]
+D
+
+页图  pages/s25_13/qp14.png  pages/s25_13/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s25_13/Q34  |  9701/13 M/J 2025 Q34  |  1 分
+考纲  19.2 · 15.1
+考法  卤代烷伸长碳链用醇溶氰根
+
+[QP 14]
+34 The reaction shown can be used to lengthen a carbon chain.
+CH3CH2CH2Br + CN⁻ → CH3CH2CH2CN + Br⁻
+Which row shows the correct reagent and conditions for this reaction?
+reagent conditions
+A KCN heat under reflux in dilute sulfuric acid
+B KCN heat under reflux in ethanol
+C HCN heat under reflux in dilute sulfuric acid
+D HCN heat under reflux in ethanol
+
+[P1 官方答案 · MS 3]
+B
+
+页图  pages/s25_13/qp14.png  pages/s25_13/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s25_13/Q35  |  9701/13 M/J 2025 Q35  |  1 分
+考纲  14.2
+考法  环己烯冷稀成二醇热浓断环成二酸
+
+[QP 15]
+35 Which row shows the products formed when cyclohexene reacts with acidified KMnO4 under
+different conditions?
+product formed on reaction with product formed on reaction with
+cold, dilute acidified KMnO4 hot, concentrated acidified KMnO4
+OH O
+A HO
+OH
+OH O
+O OH
+B HO
+OH
+O OH
+O O
+C H
+H
+O O
+O O
+D H
+H
+O O
+
+[P1 官方答案 · MS 3]
+A
+
+页图  pages/s25_13/qp15.png  pages/s25_13/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s25_13/Q36  |  9701/13 M/J 2025 Q36  |  1 分
+考纲  14.1
+考法  两步各消耗生成一自由基均属传递
+
+[QP 15]
+36 Two steps in the free-radical substitution reaction between methane and chlorine are shown.
+step 1 CH3• + Cl2 → CH3Cl + Cl•
+step 2 CH3Cl + Cl• → CH2Cl• + HCl
+Which statement is correct?
+A Step 1 is initiation and step 2 is propagation.
+B Step 1 is propagation and step 2 is termination.
+C Step 1 is initiation and step 2 is termination.
+D Both steps are propagation.
+
+[P1 官方答案 · MS 3]
+D
+
+页图  pages/s25_13/qp15.png  pages/s25_13/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s25_13/Q37  |  9701/13 M/J 2025 Q37  |  1 分
+考纲  13.4 · 17.1
+考法  顺反条件与斐林阳性同时筛选烯醛
+
+[QP 16]
+37 Compound P displays cis/trans isomerism and gives a red-brown precipitate with Fehling’s
+solution.
+What is P?
+A B C D
+H CH₂CHO H COCH₃ H CH₃ CH₃ H
+C C C C C C C C
+H CH₃ CH₃ H H CHO H CHO
+
+[P1 官方答案 · MS 3]
+D
+
+页图  pages/s25_13/qp16.png  pages/s25_13/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s25_13/Q38  |  9701/13 M/J 2025 Q38  |  1 分
+考纲  13.4
+考法  果糖末端羟甲基两个氢排除手性
+
+[QP 16]
+38 Fructose is a sugar with more than one chiral centre. The fructose molecule is shown with X, Y
+and Z indicating three carbon atoms.
+fructose
+OH
+H C H
+X C O
+HO C H
+H C OH
+Y H C OH
+H C H
+Z OH
+Which carbon atoms are chiral centres?
+A X, Y and Z B X and Y only C X only D Y only
+
+[P1 官方答案 · MS 3]
+B
+
+页图  pages/s25_13/qp16.png  pages/s25_13/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s25_13/Q39  |  9701/13 M/J 2025 Q39  |  1 分
+考纲  2.3 · 18.2
+考法  实验式含一氧仍可倍增对应酯
+
+[QP 16]
+39 An organic compound, T, contains only one functional group.
+Compound T has the empirical formula C2H4O.
+Some functional groups are listed.
+1 alcohol
+2 aldehyde
+3 ester
+4 ketone
+Which functional groups are possible for compound T?
+A 1 and 3 B 1 and 4 C 2 and 3 D 2 and 4
+
+[P1 官方答案 · MS 3]
+C
+
+页图  pages/s25_13/qp16.png  pages/s25_13/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s25_13/Q40  |  9701/13 M/J 2025 Q40  |  1 分
+考纲  22.2
+考法  相邻峰比定两碳碎片三十一辨甲酸甲酯
+
+[QP 17]
+40 The mass spectrum of an organic compound has the following features.
+● The molecular ion peak is at m/e = 60. This peak has a relative intensity = 100.
+● There is a peak at m/e = 61, which has a relative intensity = 2.2.
+● There is no fragment peak at m/e = 17.
+● There is a fragment peak at m/e = 31.
+What could be the identity of the organic compound?
+A methyl methanoate, HCOOCH3
+B methoxyethane, CH3OC2H5
+C ethanoic acid, CH3COOH
+D propan-2-ol, CH3CH(OH)CH3
+
+[P1 官方答案 · MS 3]
+A
+
+页图  pages/s25_13/qp17.png  pages/s25_13/ms03.png

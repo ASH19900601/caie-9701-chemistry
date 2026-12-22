@@ -1,0 +1,664 @@
+9701/22 M/J 2015  |  P2  |  60 marks on QP
+QP  pdf/9701_s15_qp_22.pdf
+MS  pdf/9701_s15_ms_22.pdf
+题卷与 MS 由 PDF 文本层转写。结构式、弯箭头、上下标、分式、图谱及表格位置请核对页图。
+页码从 1 开始。页图路径相对索引根目录。〔数字〕为 MS 分值栏，题面分数保留原印刷值。
+
+────────────────────────────────────────────────────────────────────
+s15_22/Q1(a)  |  9701/22 M/J 2015 Q1(a)  |  3 分
+考纲  1.1
+考法  粒子名称及相对质量电荷填表
+
+[QP 2]
+1 (a) Chemists recognise that atoms are made of three types of particle.
+Complete the following table with their names and properties.
+name of particle relative mass relative charge
++1
+1/1836
+[3]
+
+[P2 评分标准 · MS 2]
+1 (a) name of particle relative mass relative charge
+proton 1 +1 [1]
+electron 1/1836 –1 [1]
+neutron 1 0 [1] [3]
+
+页图  pages/s15_22/qp02.png  pages/s15_22/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s15_22/Q1(b)(i)  |  9701/22 M/J 2015 Q1(b)(i)  |  2 分
+考纲  2.1
+考法  单个同位素原子质量以碳十二的十二分之一为基准
+
+[共用条件 · QP 2]
+(b) Most elements exist naturally as a mixture of isotopes, each with their own relative isotopic
+mass. The mass spectrum of an element reveals the abundances of these isotopes, which can
+be used to calculate the relative atomic mass of the element.
+Magnesium has three stable isotopes. Information about two of these isotopes is given.
+isotope relative percentage
+isotopic mass abundance
+²⁴Mg 24.0 79.0
+²⁶Mg 26.0 11.0
+
+[QP 2]
+(i) Define the term relative isotopic mass.
+… [2]
+
+[P2 评分标准 · MS 2]
+(b) (i) Mass of an atom(s) [1]
+relative to 1/12th (the mass) of (an atom of) carbon-12
+OR [1] [2]
+relative to carbon-12 which is (exactly) 12
+
+页图  pages/s15_22/qp02.png  pages/s15_22/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s15_22/Q1(b)(ii)  |  9701/22 M/J 2015 Q1(b)(ii)  |  3 分
+考纲  1.2
+考法  补出镁第三同位素丰度百分之十再解质量
+
+[共用条件 · QP 2]
+(b) Most elements exist naturally as a mixture of isotopes, each with their own relative isotopic
+mass. The mass spectrum of an element reveals the abundances of these isotopes, which can
+be used to calculate the relative atomic mass of the element.
+Magnesium has three stable isotopes. Information about two of these isotopes is given.
+isotope relative percentage
+isotopic mass abundance
+²⁴Mg 24.0 79.0
+²⁶Mg 26.0 11.0
+
+[QP 2]
+(ii) The relative atomic mass of magnesium is 24.3.
+Calculate the percentage abundance and hence the relative isotopic mass of the third
+isotope of magnesium. Give your answer to three signifi cant figures
+percentage abundance = …
+isotopic mass = …
+[3]
+
+[P2 评分标准 · MS 2]
+(ii) % of third isotope = 10 [1]
+(24×79)+(26×11.0)+10x [1]
+=24.3
+100
+10x = 248
+x = 24.8 (3s.f.) [1] [3]
+
+页图  pages/s15_22/qp02.png  pages/s15_22/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s15_22/Q1(c)(i)  |  9701/22 M/J 2015 Q1(c)(i)  |  2 分
+考纲  6.1
+考法  熔融氯化镁两极得失电子配平
+
+[共用条件 · QP 3]
+(c) Magnesium can be produced by electrolysis of magnesium chloride in a molten mixture of
+salts.
+
+[QP 3]
+(i) Give equations for the anode and cathode reactions during the electrolysis of molten
+magnesium chloride, MgCl₂.
+anode …
+cathode …
+[2]
+The electrolysis is carried out under an atmosphere of hydrogen chloride gas to convert any
+magnesium oxide impurity into magnesium chloride.
+
+[P2 评分标准 · MS 2]
+(c) (i) anode 2Cl ⁻ → Cl2 + 2e⁻ [1]
+cathode Mg²⁺ + 2e⁻ → Mg [1] [2]
+
+页图  pages/s15_22/qp03.png  pages/s15_22/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s15_22/Q1(c)(ii)  |  9701/22 M/J 2015 Q1(c)(ii)  |  2 分
+考纲  2.3
+考法  各元素质量除原子量求碱式盐组成
+
+[共用条件 · QP 3]
+(c) Magnesium can be produced by electrolysis of magnesium chloride in a molten mixture of
+salts.
+
+[QP 3]
+(ii) An investigation of the reaction between magnesium oxide and hydrogen chloride
+gas showed that an intermediate product was formed with the composition by mass
+Mg, 31.65%; O, 20.84%; H, 1.31% and Cl, 46.20%.
+Calculate the empirical formula of this intermediate compound.
+empirical formula … [2]
+
+[P2 评分标准 · MS 2]
+(ii) Mg O H Cl
+31.65 20.84 1.31 46.2
+[1]
+24.3 16 1 35.5
+1.30 1.30 1.31 1.30 = 1:1:1:1
+MgOHCl [1] [2]
+
+页图  pages/s15_22/qp03.png  pages/s15_22/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s15_22/Q1(d)(i)  |  9701/22 M/J 2015 Q1(d)(i)  |  2 分
+考纲  9.2
+考法  区分钠铝硫氧化物酸碱性及两端键型
+
+[共用条件 · QP 3]
+(d) The acid/base behaviour of the oxides in the third period varies across the period.
+
+[QP 3]
+(i) Describe this behaviour and explain it with reference to the structure and bonding of
+sodium oxide, Na₂O, aluminium oxide, Al₂O₃, and sulfur trioxide, SO₃.
+… [2]
+
+[P2 评分标准 · MS 2]
+(d) (i) Na2O basic/alkaline; Al2O3 amphoteric/acidic and basic; SO3 acidic [1]
+Na2O (giant) ionic AND SO3 (simple/molecular) covalent [1] [2]
+
+页图  pages/s15_22/qp03.png  pages/s15_22/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s15_22/Q1(d)(ii)  |  9701/22 M/J 2015 Q1(d)(ii)  |  4 分
+考纲  9.2
+考法  氧化铝与盐酸及氢氧化钠都要写方程
+
+[共用条件 · QP 3]
+(d) The acid/base behaviour of the oxides in the third period varies across the period.
+
+[QP 3]
+(ii) Write equations for reactions of these three oxides with hydrochloric acid and/or sodium
+hydroxide as appropriate.
+… [4]
+
+[P2 评分标准 · MS 2, 3]
+(ii) Na2O + 2HCl → 2NaCl + H2O [1]
+Al2O3 + 6HCl → 2AlCl3 + 3H2O [1]
+Al2O3 + 2NaOH + 7H2O → 2NaAl(OH)4(H2O)2 OR [1]
+Al2O3 + 2NaOH + 3H2O → 2NaAl(OH)4 OR
+Al2O3 + 2NaOH → 2NaAlO2 + H2O OR
+Al2O3 + 2OH‒ + 7H2O → 2[Al(OH)4(H2O)2]‒ OR
+Al2O3 + 2OH‒ + 3H2O → 2[Al(OH)4]‒OR
+Al2O3 + 2OH⁻ → 2AlO2⁻ + H2O
+SO3 + NaOH → NaHSO4 OR
+SO3 + 2NaOH → Na2SO4 + H2O
+[1] [4]
+[18]
+
+页图  pages/s15_22/qp03.png  pages/s15_22/ms02.png  pages/s15_22/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s15_22/Q2(a)(i)  |  9701/22 M/J 2015 Q2(a)(i)  |  2 分
+考纲  6.1
+考法  焙烧两份硫化铅耗三份氧气
+
+[共用条件 · QP 4]
+2 Sulfuric acid is an important chemical with a variety of uses.
+It is manufactured by the Contact process, the first stage of which involves the conversion of sulfur
+or a sulfi de ore, such as galena, PbS, into sulfur dioxide, SO₂.
+
+[QP 4]
+(a) (i) Write an equation for the reaction between galena and oxygen to form sulfur dioxide and
+lead(II) oxide.
+… [2]
+
+[P2 评分标准 · MS 3]
+2 (a) (i) 2PbS + 3O2 → 2PbO + 2SO2
+reagents and formulae [1]
+balancing [1] [2]
+
+页图  pages/s15_22/qp04.png  pages/s15_22/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s15_22/Q2(a)(ii)  |  9701/22 M/J 2015 Q2(a)(ii)  |  2 分
+考纲  6.1
+考法  硫从负二升至正四氧从零降至负二
+
+[共用条件 · QP 4]
+2 Sulfuric acid is an important chemical with a variety of uses.
+It is manufactured by the Contact process, the first stage of which involves the conversion of sulfur
+or a sulfi de ore, such as galena, PbS, into sulfur dioxide, SO₂.
+
+[QP 4]
+(ii) Identify the oxidation number changes that take place during this reaction.
+… [2]
+
+[P2 评分标准 · MS 3]
+(ii) S (is oxidised) –2 to (+)4 [1]
+O (is reduced) 0 to –2 [1] [2]
+
+页图  pages/s15_22/qp04.png  pages/s15_22/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s15_22/Q2(b)(i)  |  9701/22 M/J 2015 Q2(b)(i)  |  3 分
+考纲  7.1 · 8.1
+考法  接触法升温加快速率但降低放热反应产率
+
+[共用条件 · QP 4]
+2 Sulfuric acid is an important chemical with a variety of uses.
+It is manufactured by the Contact process, the first stage of which involves the conversion of sulfur
+or a sulfi de ore, such as galena, PbS, into sulfur dioxide, SO₂.
+(b) The second stage of the Contact process involves the production of sulfur trioxide, SO₃, from
+sulfur dioxide.
+2SO₂(g) + O₂(g) 2SO₃(g) ∆H = –197 kJ mol⁻¹
+
+[QP 4]
+(i) State the temperature usually chosen for this conversion and explain this in terms of
+reaction rates and Le Chatelier’s principle.
+temperature …
+explanation …
+… [3]
+
+[P2 评分标准 · MS 3]
+(b) (i) T = 400 – 600°C (chosen as a compromise because) [1]
+High T increases rate ora [1]
+High T decreases yield/moves eqm left/makes less SO3 as forward [1] [3]
+reaction exothermic ora
+
+页图  pages/s15_22/qp04.png  pages/s15_22/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s15_22/Q2(b)(ii)  |  9701/22 M/J 2015 Q2(b)(ii)  |  3 分
+考纲  7.1 · 8.1
+考法  加压增碰撞及产率但须考虑压缩成本
+
+[共用条件 · QP 4]
+2 Sulfuric acid is an important chemical with a variety of uses.
+It is manufactured by the Contact process, the first stage of which involves the conversion of sulfur
+or a sulfi de ore, such as galena, PbS, into sulfur dioxide, SO₂.
+(b) The second stage of the Contact process involves the production of sulfur trioxide, SO₃, from
+sulfur dioxide.
+2SO₂(g) + O₂(g) 2SO₃(g) ∆H = –197 kJ mol⁻¹
+
+[QP 4]
+(ii) State and explain the pressure conditions that would give the best rate and best yield of
+sulfur trioxide. Explain why these conditions are not actually used.
+… [3]
+
+[P2 评分标准 · MS 3]
+(ii) High pressure increases rate as collision frequency increases ora [1]
+High pressure moves eqm right/favours forward reaction as more moles on [1]
+left ora
+Uneconomic to use high pressures/high yield at low pressure [1] [3]
+
+页图  pages/s15_22/qp04.png  pages/s15_22/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s15_22/Q2(c)(i)  |  9701/22 M/J 2015 Q2(c)(i)  |  1 分
+考纲  X
+考法  三氧化硫直接溶水强放热形成酸雾
+
+[共用条件 · QP 4]
+2 Sulfuric acid is an important chemical with a variety of uses.
+It is manufactured by the Contact process, the first stage of which involves the conversion of sulfur
+or a sulfi de ore, such as galena, PbS, into sulfur dioxide, SO₂.
+(c) In the third stage of the process the sulfur trioxide is dissolved in 98% sulfuric acid followed by
+carefully controlled addition of water.
+
+[QP 4]
+(i) Explain why the sulfur trioxide is not dissolved directly in water to produce sulfuric acid.
+… [1]
+
+[P2 评分标准 · MS 3]
+(c) (i) Reaction (too) exothermic/acid spray produced [1] [1]
+
+页图  pages/s15_22/qp04.png  pages/s15_22/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s15_22/Q2(c)(ii)  |  9701/22 M/J 2015 Q2(c)(ii)  |  2 分
+考纲  X
+考法  写先制焦硫酸再加水生成两份硫酸
+
+[共用条件 · QP 4]
+2 Sulfuric acid is an important chemical with a variety of uses.
+It is manufactured by the Contact process, the first stage of which involves the conversion of sulfur
+or a sulfi de ore, such as galena, PbS, into sulfur dioxide, SO₂.
+(c) In the third stage of the process the sulfur trioxide is dissolved in 98% sulfuric acid followed by
+carefully controlled addition of water.
+
+[QP 5]
+(ii) Write equations for the reaction of sulfur trioxide with sulfuric acid and for the subsequent
+reaction with water.
+… [2]
+
+[P2 评分标准 · MS 3]
+(ii) SO3 + H2SO4 → H2S2O7 [1]
+H2S2O7 + H2O → 2H2SO4 [1] [2]
+
+页图  pages/s15_22/qp04.png  pages/s15_22/qp05.png  pages/s15_22/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s15_22/Q2(d)  |  9701/22 M/J 2015 Q2(d)  |  2 分
+考纲  X
+考法  二氧化硫防腐的还原或抗菌作用
+
+[共用条件 · QP 4]
+2 Sulfuric acid is an important chemical with a variety of uses.
+It is manufactured by the Contact process, the first stage of which involves the conversion of sulfur
+or a sulfi de ore, such as galena, PbS, into sulfur dioxide, SO₂.
+
+[QP 5]
+(d) Explain why sulfur dioxide is used as an additive in some foods and wines.
+… [2]
+
+[P2 评分标准 · MS 3]
+(d) Preservative owtte [1]
+antimicrobial/antioxidant/reducing agent [1] [2]
+
+页图  pages/s15_22/qp04.png  pages/s15_22/qp05.png  pages/s15_22/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s15_22/Q2(e)(i)  |  9701/22 M/J 2015 Q2(e)(i)  |  1 分
+考纲  2.4
+考法  酒样滴定体积除千乘浓度求二氧化硫量
+
+[共用条件 · QP 4, 5]
+2 Sulfuric acid is an important chemical with a variety of uses.
+It is manufactured by the Contact process, the first stage of which involves the conversion of sulfur
+or a sulfi de ore, such as galena, PbS, into sulfur dioxide, SO₂.
+(e) The sulfur dioxide content of wine is most commonly measured by the Ripper Method which
+involves titration with iodine in the presence of starch as an indicator.
+SO₂(aq) + I₂(aq) + 2H₂O(l) → 2I ⁻(aq) + SO₄²⁻(aq) + 4H⁺(aq)
+A 50.0 cm³ sample of wine required 12.35 cm³ of 0.010 mol dm⁻³ I₂(aq) for complete reaction
+with the SO₂.
+
+[QP 5]
+(i) How many moles of SO₂ are present in 50.0 cm³ of wine?
+moles of SO₂ in 50.0 cm³ = … [1]
+
+[P2 评分标准 · MS 3]
+(e) (i) 12.35 × 0.01/1000 = 1.235 × 10⁻⁴ [1] [1]
+
+页图  pages/s15_22/qp04.png  pages/s15_22/qp05.png  pages/s15_22/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s15_22/Q2(e)(ii)  |  9701/22 M/J 2015 Q2(e)(ii)  |  1 分
+考纲  2.4
+考法  五十毫升酒样推一升物质的量须乘二十
+
+[共用条件 · QP 4, 5]
+2 Sulfuric acid is an important chemical with a variety of uses.
+It is manufactured by the Contact process, the first stage of which involves the conversion of sulfur
+or a sulfi de ore, such as galena, PbS, into sulfur dioxide, SO₂.
+(e) The sulfur dioxide content of wine is most commonly measured by the Ripper Method which
+involves titration with iodine in the presence of starch as an indicator.
+SO₂(aq) + I₂(aq) + 2H₂O(l) → 2I ⁻(aq) + SO₄²⁻(aq) + 4H⁺(aq)
+A 50.0 cm³ sample of wine required 12.35 cm³ of 0.010 mol dm⁻³ I₂(aq) for complete reaction
+with the SO₂.
+
+[QP 5]
+(ii) How many moles of SO₂ are present in 1 dm³ of wine?
+moles of SO₂ in 1 dm³ = … [1]
+
+[P2 评分标准 · MS 3]
+(ii) 1.235 × 10⁻⁴ × 1000/50 = 2.47 × 10⁻³ [1] [1]
+
+页图  pages/s15_22/qp04.png  pages/s15_22/qp05.png  pages/s15_22/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s15_22/Q2(e)(iii)  |  9701/22 M/J 2015 Q2(e)(iii)  |  1 分
+考纲  2.4
+考法  乘摩尔质量再克转毫克保留三位有效数字
+
+[共用条件 · QP 4, 5]
+2 Sulfuric acid is an important chemical with a variety of uses.
+It is manufactured by the Contact process, the first stage of which involves the conversion of sulfur
+or a sulfi de ore, such as galena, PbS, into sulfur dioxide, SO₂.
+(e) The sulfur dioxide content of wine is most commonly measured by the Ripper Method which
+involves titration with iodine in the presence of starch as an indicator.
+SO₂(aq) + I₂(aq) + 2H₂O(l) → 2I ⁻(aq) + SO₄²⁻(aq) + 4H⁺(aq)
+A 50.0 cm³ sample of wine required 12.35 cm³ of 0.010 mol dm⁻³ I₂(aq) for complete reaction
+with the SO₂.
+
+[QP 5]
+(iii) How many milligrams, mg, of SO₂ are present in 1 dm³ of wine? Give your answer to three
+signifi cant figures. (1 g = 1000 mg)
+mass of SO₂ in 1 dm³ = … mg [1]
+
+[P2 评分标准 · MS 3]
+(iii) 2.47 × 10⁻³ × 64.1 = 0.158327g = 158 (3 sf only) [1] [1]
+[18]
+
+页图  pages/s15_22/qp04.png  pages/s15_22/qp05.png  pages/s15_22/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s15_22/Q3(a)(i)  |  9701/22 M/J 2015 Q3(a)(i)  |  3 分
+考纲  5.1
+考法  乙烷氯代断键减成键求反应焓
+
+[共用条件 · QP 6]
+3 Ethane reacts with chlorine to form chloroethane.
+C₂H₆(g) + Cl₂(g) → C₂H₅Cl (g) + HCl (g)
+
+[QP 6]
+(a) (i) Use bond energies from the Data Booklet to calculate the enthalpy change for this reaction.
+Include a sign in your answer.
+enthalpy change = … kJ mol⁻¹ [3]
+
+[P2 评分标准 · MS 3]
+3 (a) (i) Bond breaking = Cl-Cl = 242
+C-H = 410 = 652kJ [1]
+Bond forming = C-Cl = 340
+H-Cl = 431 = 771kJ [1]
+Enthalpy change = 652 – 771 = –119 [1] [3]
+
+页图  pages/s15_22/qp06.png  pages/s15_22/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s15_22/Q3(a)(ii)  |  9701/22 M/J 2015 Q3(a)(ii)  |  1 分
+考纲  14.1
+考法  光照使氯分子均裂引发反应
+
+[共用条件 · QP 6]
+3 Ethane reacts with chlorine to form chloroethane.
+C₂H₆(g) + Cl₂(g) → C₂H₅Cl (g) + HCl (g)
+
+[QP 6]
+(ii) State the conditions needed for this reaction to occur.
+… [1]
+
+[P2 评分标准 · MS 3]
+(ii) UV/High T/sunlight [1] [1]
+
+页图  pages/s15_22/qp06.png  pages/s15_22/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s15_22/Q3(a)(iii)  |  9701/22 M/J 2015 Q3(a)(iii)  |  5 分
+考纲  14.1
+考法  写两步链传递及两乙基自由基终止得丁烷
+
+[共用条件 · QP 6]
+3 Ethane reacts with chlorine to form chloroethane.
+C₂H₆(g) + Cl₂(g) → C₂H₅Cl (g) + HCl (g)
+
+[QP 6]
+(iii) Use a series of equations to describe the mechanism of this reaction including the names
+of each stage and an indication of how butane can be produced as a minor by-product.
+… [5]
+
+[P2 评分标准 · MS 4]
+(iii) Initiation
+Cl2 → 2Cl• [1]
+Propagation
+C2H6 + Cl• → •C2H5 + HCl [1]
+•C2H5 + Cl2 → C2H5Cl + Cl• [1]
+Termination
+•C2H5 + •C2H5 → C4H10 [1]
+All three names correctly assigned [1] [5]
+
+页图  pages/s15_22/qp06.png  pages/s15_22/ms04.png
+
+────────────────────────────────────────────────────────────────────
+s15_22/Q3(b)(i)  |  9701/22 M/J 2015 Q3(b)(i)  |  1 分
+考纲  15.1
+考法  氯乙烷消去氯化氢得乙烯
+
+[共用条件 · QP 6]
+3 Ethane reacts with chlorine to form chloroethane.
+C₂H₆(g) + Cl₂(g) → C₂H₅Cl (g) + HCl (g)
+(b) Chloroethane can be converted back into ethane by a two-stage process via an intermediate
+compound, X.
+reaction 1 reaction 2
+C₂H₅Cl X C₂H₆
+
+[QP 6]
+(i) Give the name of X.
+… [1]
+
+[P2 评分标准 · MS 4]
+(b) (i) ethene [1] [1]
+
+页图  pages/s15_22/qp06.png  pages/s15_22/ms04.png
+
+────────────────────────────────────────────────────────────────────
+s15_22/Q3(b)(ii)  |  9701/22 M/J 2015 Q3(b)(ii)  |  2 分
+考纲  15.1
+考法  选氢氧化钾乙醇溶液加热消去
+
+[共用条件 · QP 6]
+3 Ethane reacts with chlorine to form chloroethane.
+C₂H₆(g) + Cl₂(g) → C₂H₅Cl (g) + HCl (g)
+(b) Chloroethane can be converted back into ethane by a two-stage process via an intermediate
+compound, X.
+reaction 1 reaction 2
+C₂H₅Cl X C₂H₆
+
+[QP 6]
+(ii) Suggest the reagent and conditions needed for reaction 1.
+… [2]
+
+[P2 评分标准 · MS 4]
+(ii) KOH/NaOH [1]
+ethanolic AND heat/reflux [1] [2]
+
+页图  pages/s15_22/qp06.png  pages/s15_22/ms04.png
+
+────────────────────────────────────────────────────────────────────
+s15_22/Q3(b)(iii)  |  9701/22 M/J 2015 Q3(b)(iii)  |  1 分
+考纲  14.2
+考法  乙烯催化加氢的试剂与催化剂
+
+[共用条件 · QP 6]
+3 Ethane reacts with chlorine to form chloroethane.
+C₂H₆(g) + Cl₂(g) → C₂H₅Cl (g) + HCl (g)
+(b) Chloroethane can be converted back into ethane by a two-stage process via an intermediate
+compound, X.
+reaction 1 reaction 2
+C₂H₅Cl X C₂H₆
+
+[QP 6]
+(iii) Suggest the reagent and conditions needed for reaction 2.
+… [1]
+
+[P2 评分标准 · MS 4]
+(iii) H2 AND Pt or Ni (catalyst) [1] [1]
+[13]
+
+页图  pages/s15_22/qp06.png  pages/s15_22/ms04.png
+
+────────────────────────────────────────────────────────────────────
+s15_22/Q4(a)(i)  |  9701/22 M/J 2015 Q4(a)(i)  |  4 分
+考纲  13.4
+考法  保留末端醛基枚举四种五碳醛碳架
+
+[共用条件 · QP 7]
+4 There are seven structural isomers with the molecular formula C₅H₁₀O that are carbonyl
+compounds. Four of these are aldehydes.
+These four aldehydes, A, B, C and D, have the following properties.
+● Aldehyde A has a straight chain while B, C and D are branched.
+● Aldehyde B is the only one of the four isomers with a chiral centre and it exists as a pair of
+optical isomers.
+● Aldehyde C has two methyl groups in its structure but D has three.
+
+[QP 7]
+(a) (i) Give the structure of each of the four isomers.
+A B
+C D
+[4]
+
+[P2 评分标准 · MS 4]
+4 (a) (i) A = CH3CH2CH2CH2CHO [1]
+B = CH3CH2CH(CH3)CHO [1]
+C = (CH3)2CHCH2CHO [1]
+D = (CH3)3CCHO [1] [4]
+
+页图  pages/s15_22/qp07.png  pages/s15_22/ms04.png
+
+────────────────────────────────────────────────────────────────────
+s15_22/Q4(a)(ii)  |  9701/22 M/J 2015 Q4(a)(ii)  |  2 分
+考纲  13.4
+考法  2-甲基丁醛的二号碳用楔线画镜像
+
+[共用条件 · QP 7]
+4 There are seven structural isomers with the molecular formula C₅H₁₀O that are carbonyl
+compounds. Four of these are aldehydes.
+These four aldehydes, A, B, C and D, have the following properties.
+● Aldehyde A has a straight chain while B, C and D are branched.
+● Aldehyde B is the only one of the four isomers with a chiral centre and it exists as a pair of
+optical isomers.
+● Aldehyde C has two methyl groups in its structure but D has three.
+
+[QP 7]
+(ii) Draw the three-dimensional structures of the two optical isomers of B.
+[2]
+
+[P2 评分标准 · MS 4]
+(ii) CH₃ CH₃
+HC CH [1+1] [2]
+H₃CCH₂ H2 H2 CH₂CH₃
+CHO OHC
+
+页图  pages/s15_22/qp07.png  pages/s15_22/ms04.png
+
+────────────────────────────────────────────────────────────────────
+s15_22/Q4(b)(i)  |  9701/22 M/J 2015 Q4(b)(i)  |  3 分
+考纲  17.1
+考法  银氨试剂温热醛出银镜而酮不变
+
+[共用条件 · QP 7]
+4 There are seven structural isomers with the molecular formula C₅H₁₀O that are carbonyl
+compounds. Four of these are aldehydes.
+These four aldehydes, A, B, C and D, have the following properties.
+● Aldehyde A has a straight chain while B, C and D are branched.
+● Aldehyde B is the only one of the four isomers with a chiral centre and it exists as a pair of
+optical isomers.
+● Aldehyde C has two methyl groups in its structure but D has three.
+
+[QP 8]
+(b) (i) Describe a chemical test that would allow you to distinguish between any of the four
+isomers A to D and any of the other three structural isomers of C₅H₁₀O, that are carbonyl
+compounds.
+In your answer you should describe any necessary reagents and conditions as well as
+explaining what you would see in each case.
+… [3]
+
+[P2 评分标准 · MS 4]
+(b) (i) Fehling’s/Benedict’s OR Tollens’ OR dichromate OR manganate [1]
+Warm/heat [1]
+Fehling’s/Benedict’s =(Brick)-red ppt
+Tollens’ = silver/mirror OR grey/black precipitate
+Dichromate = orange to green with the aldehyde/A-D [1]
+Manganate = purple to colourless [3]
+
+页图  pages/s15_22/qp07.png  pages/s15_22/qp08.png  pages/s15_22/ms04.png
+
+────────────────────────────────────────────────────────────────────
+s15_22/Q4(b)(ii)  |  9701/22 M/J 2015 Q4(b)(ii)  |  2 分
+考纲  17.1
+考法  醛酮加二硝基苯肼均析黄橙色沉淀
+
+[共用条件 · QP 7]
+4 There are seven structural isomers with the molecular formula C₅H₁₀O that are carbonyl
+compounds. Four of these are aldehydes.
+These four aldehydes, A, B, C and D, have the following properties.
+● Aldehyde A has a straight chain while B, C and D are branched.
+● Aldehyde B is the only one of the four isomers with a chiral centre and it exists as a pair of
+optical isomers.
+● Aldehyde C has two methyl groups in its structure but D has three.
+
+[QP 8]
+(ii) Describe a test that would give the same result with all seven carbonyl isomers of C₅H₁₀O.
+… [2]
+
+[P2 评分标准 · MS 4]
+(ii) (2,4-)DNP(H)/Brady’s reagent [1]
+Orange/yellow/red-orange/yellow-orange ppt [1] [2]
+[11]
+
+页图  pages/s15_22/qp07.png  pages/s15_22/qp08.png  pages/s15_22/ms04.png

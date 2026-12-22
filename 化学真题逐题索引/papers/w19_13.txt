@@ -1,0 +1,873 @@
+9701/13 O/N 2019  |  P1  |  40 marks on QP
+QP  pdf/9701_w19_qp_13.pdf
+MS  pdf/9701_w19_ms_13.pdf
+题卷与 MS 由 PDF 文本层转写。结构式、弯箭头、上下标、分式、图谱及表格位置请核对页图。
+页码从 1 开始。页图路径相对索引根目录。〔数字〕为 MS 分值栏，题面分数保留原印刷值。
+
+────────────────────────────────────────────────────────────────────
+w19_13/Q1  |  9701/13 O/N 2019 Q1  |  1 分
+考纲  8.3
+考法  催化剂降低能垒但峰位峰高不变
+同题  w19_11/Q1
+
+[QP 2]
+1 The diagram shows the Boltzmann distribution of energies in a gas. The gas undergoes a
+reaction with an activation energy, Ea. The peak of the distribution is labelled P.
+P
+proportion of
+molecules with
+energy E
+0
+0 Ea
+molecular energy, E
+If the same reaction is carried out in the presence of a catalyst, which statement is correct?
+A The peak P is at a lower height and the position of Ea moves to the left.
+B The peak P is at a lower height and the position of Ea moves to the right.
+C The peak P remains at the same height and the position of Ea moves to the left.
+D The peak P remains at the same height and the position of Ea moves to the right.
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/w19_13/qp02.png  pages/w19_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w19_13/Q2  |  9701/13 O/N 2019 Q2  |  1 分
+考纲  2.2
+考法  一摩尔金刚石碳原子质量换算克拉
+同题  w19_11/Q2
+
+[QP 2]
+2 Diamond is a pure form of carbon. The mass of a diamond can be measured in carats. One carat
+is 0.200g of carbon.
+Which expression gives the number of carats that contain 6.02 × 10²³ carbon atoms?
+A 0.200 × 12.0
+B 0.200
+12.0
+C 12.0
+0.200
+D 0.200 × 12.0
+6.02×10²³
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/w19_13/qp02.png  pages/w19_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w19_13/Q3  |  9701/13 O/N 2019 Q3  |  1 分
+考纲  3.5
+考法  氨孤对排斥使键角小于正四面体
+同题  w19_11/Q3
+
+[QP 2]
+3 Which molecule or ion contains the smallest bond angle?
+A C2H4 B CH3COCH3 C NH4⁺ D NH3
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/w19_13/qp02.png  pages/w19_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w19_13/Q4  |  9701/13 O/N 2019 Q4  |  1 分
+考纲  13.3
+考法  乙烯乙醇乙醛乙酸逐分子计σ键奇偶
+同题  w19_11/Q4
+
+[QP 3]
+4 Four compounds are shown.
+C2H4 C2H5OH CH3CHO CH3CO2H
+How many of these compounds have an odd number of σ bonds?
+A 1 B 2 C 3 D 4
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/w19_13/qp03.png  pages/w19_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w19_13/Q5  |  9701/13 O/N 2019 Q5  |  1 分
+考纲  3.6
+考法  乙醇可形成氢键沸点高于醛和醚
+同题  w19_11/Q5
+
+[QP 3]
+5 Ethanal, CH3CHO, ethanol, C2H5OH, and methoxymethane, CH3OCH3, are three organic
+compounds.
+Which compound has the highest boiling point and what is the interaction that causes this boiling
+point to be the highest?
+highest boiling point interaction
+A methoxymethane permanent dipole-dipole forces
+B ethanal hydrogen bonds
+C ethanol hydrogen bonds
+D ethanal permanent dipole-dipole forces
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/w19_13/qp03.png  pages/w19_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w19_13/Q6  |  9701/13 O/N 2019 Q6  |  1 分
+考纲  6.1
+考法  硫化氢负二价亚硫酸与二氧化硫同价
+同题  w19_11/Q6
+
+[QP 3]
+6 What is the oxidation number of sulfur in each species?
+H2S SO2 H2SO3
+A –2 +4 +4
+B –2 +4 +6
+C +2 –4 +4
+D +2 –4 +6
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/w19_13/qp03.png  pages/w19_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w19_13/Q7  |  9701/13 O/N 2019 Q7  |  1 分
+考纲  5.2
+考法  肼反应焓由生成焓求注意水为气态
+同题  w19_11/Q7
+
+[QP 4]
+7 The following data are needed for this question.
+(N2H4(l)) = 50.6kJmol⁻¹
+(N2O4(g)) = 9.2kJmol⁻¹
+(H2O(g)) = –241.8kJmol⁻¹
+Hydrazine, N2H4(l), reacts with dinitrogen tetraoxide, N2O4(g), to form nitrogen gas and water
+vapour.
+2N2H4(l) + N2O4(g) → 3N2(g) + 4H2O(g)
+What is the enthalpy change for this reaction?
+A –1077.6kJmol⁻¹
+B –856.8kJmol⁻¹
+C –301.6kJmol⁻¹
+D –182.0kJmol⁻¹
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/w19_13/qp04.png  pages/w19_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w19_13/Q8  |  9701/13 O/N 2019 Q8  |  1 分
+考纲  5.1
+考法  钠燃烧生成一摩尔氧化钠符合生成焓
+同题  w19_11/Q8
+
+[QP 4]
+8 Sodium burns in oxygen giving out heat energy and forming the compound Na2O. The equation
+for this reaction is shown.
+2Na(s) + ½O₂(g) → Na2O(s)
+Which statement about the reaction is correct?
+A ∆Ho for the reaction is equal to twice the bond energy of the Na–O bond.
+B ∆Ho for the reaction is positive.
+C The equation represents the standard enthalpy change of combustion of sodium.
+D The equation represents the standard enthalpy change of formation of sodium oxide.
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/w19_13/qp04.png  pages/w19_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w19_13/Q9  |  9701/13 O/N 2019 Q9  |  1 分
+考纲  6.1
+考法  含氯含锰离子按电子及电荷守恒配平
+同题  w19_11/Q9
+
+[QP 4]
+9 In the chemical equation, w, x, y and z are all whole numbers.
+wClO3⁻ + xMnO4⁻ + yH⁺ → wClO4⁻ + xMnO2 + zH2O
+When the equation is balanced, what are w, x and y?
+w x y
+A 1 1 2
+B 2 2 2
+C 2 3 8
+D 3 2 2
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/w19_13/qp04.png  pages/w19_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w19_13/Q10  |  9701/13 O/N 2019 Q10  |  1 分
+考纲  7.1
+考法  正逆速率从不同初值趋于相等
+同题  w19_11/Q10
+
+[QP 5]
+10 Two compounds X and Y react to produce compound Z. The reaction is reversible.
+X + Y Z
+When X and Y are mixed together in a closed system a dynamic equilibrium is gradually
+established.
+Which graph could represent the change in the rates of the forward and reverse reactions over
+time?
+A B
+key
+rate of
+forward
+rate rate reaction
+rate of
+reverse
+reaction
+0 time 0 time
+C D
+rate rate
+0 time 0 time
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/w19_13/qp05.png  pages/w19_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w19_13/Q11  |  9701/13 O/N 2019 Q11  |  1 分
+考纲  7.1
+考法  接触法由平衡浓度开平方求三氧化硫
+同题  w19_11/Q11
+
+[QP 5]
+11 The reaction between sulfur dioxide and oxygen is reversible.
+2SO2(g) + O2(g) 2SO3(g) Kc = 280mol⁻¹dm³ at 1000K
+In an equilibrium mixture at 1000K the sulfur dioxide concentration is 0.200moldm⁻³ and the
+oxygen concentration is 0.100moldm⁻³.
+What is the sulfur trioxide concentration?
+A 1.058moldm⁻³
+B 1.120moldm⁻³
+C 2.366moldm⁻³
+D 5.600moldm⁻³
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/w19_13/qp05.png  pages/w19_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w19_13/Q12  |  9701/13 O/N 2019 Q12  |  1 分
+考纲  9.2
+考法  氧化镁入水使溶液碱性增强
+同题  w19_11/Q12
+
+[QP 6]
+12 Which oxide will cause an increase in pH when added to water?
+A MgO B Al2O3 C SiO2 D SO2
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/w19_13/qp06.png  pages/w19_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w19_13/Q13  |  9701/13 O/N 2019 Q13  |  1 分
+考纲  9.1
+考法  硅磷硫连续三元素由熔点落差定位
+同题  w19_11/Q13
+
+[QP 6]
+13 X, Y and Z are consecutive elements in Period 3 of the Periodic Table. Element Y has the highest
+first ionisation energy and the lowest melting point of these three elements.
+What are the identities of X, Y and Z?
+X Y Z
+A Na Mg Al
+B Mg Al Si
+C Al Si P
+D Si P S
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/w19_13/qp06.png  pages/w19_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w19_13/Q14  |  9701/13 O/N 2019 Q14  |  1 分
+考纲  10.1
+考法  五克硝酸盐热解按气体失重推钙
+同题  w19_11/Q14
+
+[QP 6]
+14 A 5.00g sample of an anhydrous Group 2 metal nitrate loses 3.29g in mass when heated
+strongly.
+Which metal is present?
+A magnesium
+B calcium
+C strontium
+D barium
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/w19_13/qp06.png  pages/w19_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w19_13/Q15  |  9701/13 O/N 2019 Q15  |  1 分
+考纲  10.1
+考法  加硫酸根多沉钡加氢氧根多沉镁
+同题  w19_11/Q15
+
+[QP 6]
+15 Solutions P and Q each contain a different Group 2 ion at the same concentration. One contains
+Mg²⁺, the other contains Ba²⁺. Tests are carried out on separate 5cm³ samples of P and Q.
+test 1: add 1cm³ of 0.1moldm⁻³ Na2SO4(aq)
+test 2: add 1cm³ of 0.1moldm⁻³ NaOH(aq)
+What are the results of these tests?
+results in test 1 results in test 2
+A more precipitate with Ba²⁺ more precipitate with Ba²⁺
+B more precipitate with Ba²⁺ more precipitate with Mg²⁺
+C more precipitate with Mg²⁺ more precipitate with Ba²⁺
+D more precipitate with Mg²⁺ more precipitate with Mg²⁺
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/w19_13/qp06.png  pages/w19_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w19_13/Q16  |  9701/13 O/N 2019 Q16  |  1 分
+考纲  11.1
+考法  溴瞬时偶极作用更强挥发性低
+同题  w19_11/Q16
+
+[QP 7]
+16 Chlorine and bromine have different volatilities.
+Which row identifies the more volatile of the two elements, and gives the correct explanation?
+identity of the explanation for the
+more volatile element difference in volatility
+A bromine instantaneous dipole-induced dipole forces
+are greater in bromine than they are in chlorine
+B bromine instantaneous dipole-induced dipole forces
+are greater in chlorine than they are in bromine
+C chlorine instantaneous dipole-induced dipole forces
+are greater in bromine than they are in chlorine
+D chlorine instantaneous dipole-induced dipole forces
+are greater in chlorine than they are in bromine
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/w19_13/qp07.png  pages/w19_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w19_13/Q17  |  9701/13 O/N 2019 Q17  |  1 分
+考纲  11.3
+考法  类比卤化银推叠氮银溶于氨
+同题  w19_11/Q17
+
+[QP 7]
+17 Sodium azide, NaN3, is dissolved in water. Acidified silver nitrate is added to the solution and a
+white precipitate forms. Aqueous ammonia is then added to the white precipitate.
+The azide ion, N3⁻, has similar chemical properties to the Cl⁻ ion.
+Which row of the table can be predicted from this information?
+formula of observation on adding
+white precipitate aqueous ammonia
+A AgN3 colourless solution formed
+B AgN3 precipitate remains
+C Ag3N colourless solution formed
+D Ag3N precipitate remains
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/w19_13/qp07.png  pages/w19_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w19_13/Q18  |  9701/13 O/N 2019 Q18  |  1 分
+考纲  12.1
+考法  硫酸铵与烧碱加热属质子转移
+同题  w19_11/Q18
+
+[QP 7]
+18 Which type of reaction occurs when solid ammonium sulfate is heated with an excess of sodium
+hydroxide solution?
+A acid-base
+B precipitation
+C redox
+D thermal decomposition
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/w19_13/qp07.png  pages/w19_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w19_13/Q19  |  9701/13 O/N 2019 Q19  |  1 分
+考纲  12.1
+考法  催化转化器可去除尾气二氧化氮
+同题  w19_11/Q19
+
+[QP 8]
+19 Catalytic converters are fitted in the exhaust systems of many cars.
+Which gas:
+● causes acid rain if it is released into the air
+● is removed from car exhaust fumes by a catalytic converter?
+A carbon dioxide
+B carbon monoxide
+C hydrocarbon vapour
+D nitrogen dioxide
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/w19_13/qp08.png  pages/w19_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w19_13/Q20  |  9701/13 O/N 2019 Q20  |  1 分
+考纲  13.4 · 14.2
+考法  三氯乙烯加溴形成手性碳
+同题  w19_11/Q20
+
+[QP 8]
+20 Which substance reacts with trichloroethene to give a chiral product?
+A Br2 B HCl C NaCN D NaOH
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/w19_13/qp08.png  pages/w19_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w19_13/Q21  |  9701/13 O/N 2019 Q21  |  1 分
+考纲  14.1
+考法  饱和烷烃典型反应自由基取代
+同题  w19_11/Q21
+
+[QP 8]
+21 Alkanes are saturated hydrocarbons.
+Which type of reaction are alkanes most likely to undergo?
+A electrophilic addition
+B electrophilic substitution
+C free radical substitution
+D nucleophilic addition
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/w19_13/qp08.png  pages/w19_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w19_13/Q22  |  9701/13 O/N 2019 Q22  |  1 分
+考纲  14.2
+考法  单一酮酸产物逆向闭环定位五元环双键
+同题  w19_11/Q22
+
+[QP 8]
+22 An alkene reacts with hot, concentrated, acidified potassium manganate(VII) to produce a single
+organic product as shown.
+hot, concentrated, O O
+acidified KMnO₄(aq)
+alkene OH
+What is the structure of the alkene?
+A B C D
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/w19_13/qp08.png  pages/w19_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w19_13/Q23  |  9701/13 O/N 2019 Q23  |  1 分
+考纲  15.1
+考法  叔溴代烷水解双峰谷底为正离子
+同题  w19_11/Q23
+
+[QP 9]
+23 A tertiary bromoalkane, indicated here by C–Br, reacts with aqueous NaOH. The mechanism
+has the reaction pathway shown.
+X
+C–Br + OH Y
+energy
+C–OH + Br
+progress of reaction
+Which point in the diagram is correctly identified?
+A X is C+
+–
+B X is HO C Br
+C Y is C+
+–
+D Y is HO C Br
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/w19_13/qp09.png  pages/w19_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w19_13/Q24  |  9701/13 O/N 2019 Q24  |  1 分
+考纲  15.1
+考法  溴乙烷较氯乙烷亲核水解更快
+同题  w19_11/Q24
+
+[QP 9]
+24 Bromoethane and chloroethane are added separately to water. Hydrolysis reactions occur.
+Which compound hydrolyses more rapidly and what is the mechanism?
+compound that mechanism
+hydrolyses more rapidly
+A bromoethane electrophilic substitution
+B bromoethane nucleophilic substitution
+C chloroethane electrophilic substitution
+D chloroethane nucleophilic substitution
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/w19_13/qp09.png  pages/w19_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w19_13/Q25  |  9701/13 O/N 2019 Q25  |  1 分
+考纲  16.1
+考法  氧化产物组成和分子量逆推正丁醇
+同题  w19_11/Q25
+
+[QP 10]
+25 Alcohol X is oxidised to form compound Y.
+The composition of Y is 54.54% carbon, 36.36% oxygen and 9.10% hydrogen. The Mr of Y is
+88.0.
+What could be the structure of alcohol X?
+A CH3CH2CH(OH)CH3
+B CH3CH2CH2CH2CH2OH
+C CH3CH2CH2CH2OH
+D CH3CH2CH(OH)CH2CH3
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/w19_13/qp10.png  pages/w19_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w19_13/Q26  |  9701/13 O/N 2019 Q26  |  1 分
+考纲  17.1
+考法  过量硼氢化钠还原醛酮保留双键
+同题  w19_11/Q26
+
+[QP 10]
+26 The diagram shows the structure of compound Z.
+Z
+O O
+What is the product of the reaction between compound Z and an excess of NaBH4?
+A B C D
+OH OH OH OH O O O OH
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/w19_13/qp10.png  pages/w19_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w19_13/Q27  |  9701/13 O/N 2019 Q27  |  1 分
+考纲  17.1
+考法  羰基和碘仿阳性结合醛检验锁定乙醛
+同题  w19_11/Q27
+
+[QP 10]
+27 Compound Q shows the following reactions.
+● It gives an orange precipitate with 2,4-dinitrophenylhydrazine.
+● It gives a red-brown precipitate with Fehling’s reagent.
+● It gives a pale yellow precipitate with alkaline aqueous iodine.
+What could be the identity of Q?
+A ethanal
+B propan-2-ol
+C propanal
+D propanone
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/w19_13/qp10.png  pages/w19_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w19_13/Q28  |  9701/13 O/N 2019 Q28  |  1 分
+考纲  18.1
+考法  酒石酸还原成多元醇后不再中和烧碱
+同题  w19_11/Q28
+
+[QP 11]
+28 Tartaric acid, HO2CCH(OH)CH(OH)CO2H, is found in many plants.
+A sample of tartaric acid reacts with an excess of LiAlH4 to form the organic product J.
+What happens when NaOH(aq) is added to separate samples of tartaric acid and J?
+A Both tartaric acid and J react.
+B Only tartaric acid reacts.
+C Only J reacts.
+D Neither tartaric acid nor J react.
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/w19_13/qp11.png  pages/w19_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w19_13/Q29  |  9701/13 O/N 2019 Q29  |  1 分
+考纲  18.2
+考法  不饱和羟基酸成五元内酯保留双键
+同题  w19_11/Q29
+
+[QP 11]
+29 When CH2(OH)CH=CHCO2H is warmed with a little concentrated sulfuric acid, a cyclic compound
+is formed.
+What is the skeletal formula of the cyclic compound?
+A B C D
+O O
+O O O O
+O
+O O
+
+[P1 官方答案 · MS 3]
+C
+
+页图  pages/w19_13/qp11.png  pages/w19_13/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w19_13/Q30  |  9701/13 O/N 2019 Q30  |  1 分
+考纲  22.1
+考法  宽羟基峰且无羰基吸收选异丙醇
+同题  w19_11/Q30
+
+[QP 12]
+30 The infra-red spectrum of compound P is shown.
+100
+transmittance
+/% 50
+0
+4000 3000 2000 1500 1000 500
+wavenumber/cm⁻¹
+What could be compound P?
+A methyl ethanoate
+B propanal
+C propanoic acid
+D propan-2-ol
+
+[P1 官方答案 · MS 3]
+D
+
+页图  pages/w19_13/qp12.png  pages/w19_13/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w19_13/Q31  |  9701/13 O/N 2019 Q31  |  1 分
+考纲  1.2
+考法  锗七十与锌六十八中子数相同
+同题  w19_11/Q31
+
+[共用条件 · QP 13]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 13]
+31 A particular atom of germanium, Ge, has a nucleon number of 70.
+Which statements about a ⁷⁰₃₂Ge atom are correct?
+1 It has the same number of electrons as a ⁷⁹₃₄Se²⁺ ion.
+2 It has the same number of neutrons as an atom of ⁶⁸₃₀Zn.
+3 It has half as many protons as an atom of ¹⁶⁰₆₄Gd.
+
+[P1 官方答案 · MS 3]
+A
+
+页图  pages/w19_13/qp13.png  pages/w19_13/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w19_13/Q32  |  9701/13 O/N 2019 Q32  |  1 分
+考纲  1.4
+考法  氯比硫核电荷大第一电离能更高
+同题  w19_11/Q32
+
+[共用条件 · QP 13]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 13]
+32 The first ionisation energy of chlorine is greater than that of sulfur.
+Which factors contribute to this?
+1 Chlorine has more protons in its nucleus than sulfur does.
+2 Chlorine has greater electron shielding than sulfur does.
+3 The covalent bonds in chlorine molecules are stronger than those in sulfur molecules.
+
+[P1 官方答案 · MS 3]
+D
+
+页图  pages/w19_13/qp13.png  pages/w19_13/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w19_13/Q33  |  9701/13 O/N 2019 Q33  |  1 分
+考纲  3.6
+考法  混合后分子间作用增强放热蒸气压下降
+同题  w19_11/Q33
+
+[共用条件 · QP 14]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 14]
+33 Liquids X and Y do not react with one another. They have identical boiling points.
+When a particular volume of X is shaken with a similar volume of Y, they form a liquid mixture Z.
+The average intermolecular forces in liquid Z are stronger than the average of the forces in X and
+the forces in Y.
+Which deductions from this information are correct?
+1 The mixing of X and Y is exothermic.
+2 The vapour pressure of liquid Z will be less than that of either liquid X or liquid Y at the same
+temperature.
+3 The boiling point of liquid Z will be lower than that of either liquid X or liquid Y at the same
+pressure.
+
+[P1 官方答案 · MS 3]
+B
+
+页图  pages/w19_13/qp14.png  pages/w19_13/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w19_13/Q34  |  9701/13 O/N 2019 Q34  |  1 分
+考纲  8.1
+考法  降压或换催化剂均能减小产物曲线斜率
+同题  w19_11/Q34
+
+[共用条件 · QP 14]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 14]
+34 The stoichiometry of a catalysed reaction is shown by the equation below.
+P(g) + Q(g) R(g) + S(l)
+Two experiments are carried out in which the amount of R is measured. The results are shown in
+the diagram.
+experiment 1
+amount experiment 2
+of R
+00
+time
+Which changes in the conditions could explain the results shown?
+1 A lower pressure was used in experiment 2.
+2 A different catalyst was used in experiment 2.
+3 Product S was continuously removed from the reaction vessel in experiment 2.
+
+[P1 官方答案 · MS 3]
+B
+
+页图  pages/w19_13/qp14.png  pages/w19_13/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w19_13/Q35  |  9701/13 O/N 2019 Q35  |  1 分
+考纲  11.4
+考法  氯与冷碱歧化且入水显酸性
+同题  w19_11/Q35
+
+[共用条件 · QP 14]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 15]
+35 Which statements are correct?
+1 Chloride ions are oxidised when concentrated sulfuric acid is added to NaCl(s).
+2 A disproportionation reaction takes place when chlorine is added to cold NaOH(aq).
+3 An acidic solution forms when chlorine is added to water.
+
+[P1 官方答案 · MS 3]
+C
+
+页图  pages/w19_13/qp14.png  pages/w19_13/qp15.png  pages/w19_13/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w19_13/Q36  |  9701/13 O/N 2019 Q36  |  1 分
+考纲  12.1
+考法  氮气不活泼关键在氮氮三键强
+同题  w19_11/Q36
+
+[共用条件 · QP 14]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 15]
+36 Nitrogen gas is unreactive, whereas oxygen gas and chlorine gas are reactive.
+Which statements help to explain this difference?
+1 The two N atoms in an N2 molecule are held together by a very strong triple bond.
+2 The triple bond between two N atoms is not polar. The bonds in O2 and Cl2 are polar.
+3 The atoms in N2 have a full outer shell of electrons. The atoms in O2 and Cl2 do not have a
+full outer shell of electrons.
+
+[P1 官方答案 · MS 3]
+D
+
+页图  pages/w19_13/qp14.png  pages/w19_13/qp15.png  pages/w19_13/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w19_13/Q37  |  9701/13 O/N 2019 Q37  |  1 分
+考纲  13.3
+考法  不饱和酸四孤对甲基使全分子不共面
+同题  w19_11/Q37
+
+[共用条件 · QP 14]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 15]
+37 The structure of tiglic acid is CH3CH=C(CH3)CO2H.
+Which statements about the properties of one molecule of this acid are correct?
+1 It contains two π bonds.
+2 It contains four lone pairs of electrons.
+3 It has all its atoms in the same plane.
+
+[P1 官方答案 · MS 3]
+B
+
+页图  pages/w19_13/qp14.png  pages/w19_13/qp15.png  pages/w19_13/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w19_13/Q38  |  9701/13 O/N 2019 Q38  |  1 分
+考纲  16.1
+考法  二醇双脱水按邻碳等价性判唯一产物
+同题  w19_11/Q38
+
+[共用条件 · QP 14]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 15]
+38 Which compounds, on heating with an excess of concentrated sulfuric acid, produce only one
+product with molecular formula C7H10?
+1 2 3
+OH
+OH
+OH
+OH OH OH
+
+[P1 官方答案 · MS 3]
+B
+
+页图  pages/w19_13/qp14.png  pages/w19_13/qp15.png  pages/w19_13/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w19_13/Q39  |  9701/13 O/N 2019 Q39  |  1 分
+考纲  17.1 · 19.2 · 7.2
+考法  丙酮加氰中负氧中间体作碱
+同题  w19_11/Q39
+
+[共用条件 · QP 14]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 15]
+39 Hydrogen cyanide reacts with propanone in the presence of potassium cyanide.
+Which statements about this reaction are correct?
+1 The cyanide ion is a catalyst for the reaction.
+2 This is an addition reaction.
+3 The intermediate behaves as a base.
+
+[P1 官方答案 · MS 3]
+A
+
+页图  pages/w19_13/qp14.png  pages/w19_13/qp15.png  pages/w19_13/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w19_13/Q40  |  9701/13 O/N 2019 Q40  |  1 分
+考纲  18.2
+考法  二酯水解分段后相同产物合并计数
+同题  w19_11/Q40
+
+[共用条件 · QP 16]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 16]
+40 Which compounds produce three different organic products when hydrolysed?
+1 2 3
+O O
+O O
+O O O
+O
+O O
+O O
+
+[P1 官方答案 · MS 3]
+D
+
+页图  pages/w19_13/qp16.png  pages/w19_13/ms03.png

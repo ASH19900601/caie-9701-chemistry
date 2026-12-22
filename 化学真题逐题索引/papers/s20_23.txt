@@ -1,0 +1,983 @@
+9701/23 M/J 2020  |  P2  |  60 marks on QP
+QP  pdf/9701_s20_qp_23.pdf
+MS  pdf/9701_s20_ms_23.pdf
+题卷与 MS 由 PDF 文本层转写。结构式、弯箭头、上下标、分式、图谱及表格位置请核对页图。
+页码从 1 开始。页图路径相对索引根目录。〔数字〕为 MS 分值栏，题面分数保留原印刷值。
+
+────────────────────────────────────────────────────────────────────
+s20_23/Q1(a)(i)  |  9701/23 M/J 2020 Q1(a)(i)  |  2 分
+考纲  10.1
+考法  钡在氧中燃烧呈绿色火焰产生白色固体
+
+[共用条件 · QP 2]
+1 (a) A sample of barium is heated in oxygen.
+
+[QP 2]
+(i) Describe two observations for this reaction.
+… [2]
+
+[P2 评分标准 · MS 6]
+1(a)(i) M1 green flame / white flame (with green tinge) 〔2〕
+M2 white solid formed
+
+页图  pages/s20_23/qp02.png  pages/s20_23/ms06.png
+
+────────────────────────────────────────────────────────────────────
+s20_23/Q1(a)(ii)  |  9701/23 M/J 2020 Q1(a)(ii)  |  1 分
+考纲  10.1
+考法  两份固体钡与一份氧气化合成两份固态BaO
+
+[共用条件 · QP 2]
+1 (a) A sample of barium is heated in oxygen.
+
+[QP 2]
+(ii) Write an equation for this reaction. Include state symbols.
+… [1]
+
+[P2 评分标准 · MS 6]
+1(a)(ii) 2Ba(s) + O2(g) → 2BaO(s) 〔1〕
+
+页图  pages/s20_23/qp02.png  pages/s20_23/ms06.png
+
+────────────────────────────────────────────────────────────────────
+s20_23/Q1(b)(i)  |  9701/23 M/J 2020 Q1(b)(i)  |  3 分
+考纲  10.1
+考法  石灰石先煅烧生成CaO和CO₂再加水成熟石灰
+
+[共用条件 · QP 2]
+(b) Calcium carbonate can be converted into calcium hydroxide in a two-step process.
+calcium step 1 calcium step 2 calcium
+carbonate oxide hydroxide
+
+[QP 2]
+(i) Describe how the two-step process is carried out to convert calcium carbonate into
+calcium hydroxide. Include relevant equations.
+… [3]
+
+[P2 评分标准 · MS 6]
+1(b)(i) M1 heat (followed by) add water 〔3〕
+M2 CaCO3 → CaO + CO2
+M3 CaO + H2O → Ca(OH)2
+
+页图  pages/s20_23/qp02.png  pages/s20_23/ms06.png
+
+────────────────────────────────────────────────────────────────────
+s20_23/Q1(b)(ii)  |  9701/23 M/J 2020 Q1(b)(ii)  |  1 分
+考纲  10.1
+考法  碳酸钙煅烧属于热分解
+
+[共用条件 · QP 2]
+(b) Calcium carbonate can be converted into calcium hydroxide in a two-step process.
+calcium step 1 calcium step 2 calcium
+carbonate oxide hydroxide
+
+[QP 2]
+(ii) Name the type of reaction occurring when calcium carbonate is converted into
+calcium oxide.
+… [1]
+
+[P2 评分标准 · MS 6]
+1(b)(ii) thermal decomposition. 〔1〕
+
+页图  pages/s20_23/qp02.png  pages/s20_23/ms06.png
+
+────────────────────────────────────────────────────────────────────
+s20_23/Q1(b)(iii)  |  9701/23 M/J 2020 Q1(b)(iii)  |  1 分
+考纲  10.1
+考法  熟石灰中和酸性土壤提高pH
+
+[共用条件 · QP 2]
+(b) Calcium carbonate can be converted into calcium hydroxide in a two-step process.
+calcium step 1 calcium step 2 calcium
+carbonate oxide hydroxide
+
+[QP 2]
+(iii) State one common use for both calcium carbonate and calcium hydroxide.
+… [1]
+
+[P2 评分标准 · MS 6]
+1(b)(iii) neutralise acid soil / reduce the acidity in soil / increase the pH in soil 〔1〕
+
+页图  pages/s20_23/qp02.png  pages/s20_23/ms06.png
+
+────────────────────────────────────────────────────────────────────
+s20_23/Q1(c)(i)  |  9701/23 M/J 2020 Q1(c)(i)  |  1 分
+考纲  9.3
+考法  四镓三氧生成两份三氧化二镓
+
+[共用条件 · QP 3]
+(c) Gallium is a silver-grey solid. Aluminium and gallium share many similar chemical properties.
+
+[QP 3]
+(i) Construct an equation for the reaction of gallium when heated in oxygen to form
+gallium oxide, Ga₂O₃.
+… [1]
+
+[P2 评分标准 · MS 6]
+1(c)(i) 4Ga + 3O2 → 2Ga2O3 〔1〕
+
+页图  pages/s20_23/qp03.png  pages/s20_23/ms06.png
+
+────────────────────────────────────────────────────────────────────
+s20_23/Q1(c)(ii)  |  9701/23 M/J 2020 Q1(c)(ii)  |  1 分
+考纲  6.1
+考法  Ga₂O₃中三氧共负六故镓正三价
+
+[共用条件 · QP 3]
+(c) Gallium is a silver-grey solid. Aluminium and gallium share many similar chemical properties.
+
+[QP 3]
+(ii) Deduce the oxidation number of gallium in Ga₂O₃.
+… [1]
+
+[P2 评分标准 · MS 6]
+1(c)(ii) (+)3 〔1〕
+
+页图  pages/s20_23/qp03.png  pages/s20_23/ms06.png
+
+────────────────────────────────────────────────────────────────────
+s20_23/Q1(c)(iii)  |  9701/23 M/J 2020 Q1(c)(iii)  |  2 分
+考纲  9.3
+考法  热盐酸生成GaCl₃，热浓碱生成NaGa(OH)₄
+
+[共用条件 · QP 3]
+(c) Gallium is a silver-grey solid. Aluminium and gallium share many similar chemical properties.
+
+[QP 3]
+(iii) Complete the table by predicting the formula of each gallium-containing product formed
+when gallium oxide reacts separately with hot aqueous hydrochloric acid and with hot
+concentrated sodium hydroxide.
+reagents and conditions formula of gallium-containing product
+gallium oxide + hot HCl (aq)
+gallium oxide +
+hot concentrated NaOH(aq)
+[2]
+
+[P2 评分标准 · MS 6]
+1(c)(ii) reagent and conditions Formula of gallium 〔2〕
+containing product
+M1 gallium oxide+ hot HCl(aq) M1 GaCl3
+M2 gallium oxide+hot concentrated M2 NaGa(OH)4
+NaOH(aq) OR
+NaGaO2
+
+页图  pages/s20_23/qp03.png  pages/s20_23/ms06.png
+
+────────────────────────────────────────────────────────────────────
+s20_23/Q2(a)  |  9701/23 M/J 2020 Q2(a)  |  2 分
+考纲  2.1
+考法  指定同位素单原子质量与碳12质量十二分之一相比
+
+[QP 4]
+2 (a) Explain what is meant by the term relative isotopic mass.
+… [2]
+
+[P2 评分标准 · MS 7]
+2(a) EITHER 〔2〕
+M1 mass of an atom / isotope
+M2 relative / compared to 1/12 (the mass) of (an atom of) C-12 OR
+on a scale in which a C-12 (atom / isotope) has (a mass of exactly) 12 (units)
+OR
+M1 mass of one mol (of atoms) of an isotope
+M2 relative / compared to 1/12 (the mass) of 1 mol of C-12 OR
+in which one mol C-12 (atom / isotope) has a mass of (exactly) 12 g
+
+页图  pages/s20_23/qp04.png  pages/s20_23/ms07.png
+
+────────────────────────────────────────────────────────────────────
+s20_23/Q2(b)  |  9701/23 M/J 2020 Q2(b)  |  2 分
+考纲  22.2
+考法  设铜63丰度x解加权式得72.5%，铜65占27.5%
+
+[QP 4]
+(b) A sample of copper contains two isotopes, ⁶³Cu and ⁶⁵Cu. The relative atomic mass of the
+copper in this sample is 63.55.
+Calculate the percentage abundance of each of these isotopes. Show your working.
+percentage abundance of ⁶³Cu = … %
+percentage abundance of ⁶⁵Cu = … %
+[2]
+
+[P2 评分标准 · MS 7]
+2(b) % abundance of ⁶³Cu = 72.5% 〔2〕
+% abundance of ⁶⁵Cu = 27.5%
+M1 correct algebraic expression AND correct calculation of x for one isotope
+% ab of ⁶³Cu = x (x/100 × 63) + ((1- x)/100 × 65) = 63.55 so x =72.5
+OR
+% ab of ⁶⁵Cu = x (1- x)/100 × 63) + x/100 × 65) = 63.55 so x = 27.5
+M2 calculation of abundance of other isotope by 100- x
+
+页图  pages/s20_23/qp04.png  pages/s20_23/ms07.png
+
+────────────────────────────────────────────────────────────────────
+s20_23/Q2(c)(i)  |  9701/23 M/J 2020 Q2(c)(i)  |  1 分
+考纲  3.3
+考法  固态铜以金属键结合
+
+[QP 4]
+(c) (i) Name the type of bonding within a sample of solid copper.
+… [1]
+
+[P2 评分标准 · MS 7]
+2(c)(i) metallic 〔1〕
+
+页图  pages/s20_23/qp04.png  pages/s20_23/ms07.png
+
+────────────────────────────────────────────────────────────────────
+s20_23/Q2(c)(ii)  |  9701/23 M/J 2020 Q2(c)(ii)  |  2 分
+考纲  3.3
+考法  图示规则排列的铜正离子并标出离域电子
+
+[QP 4]
+(ii) Draw a labelled diagram to show the bonding within a sample of solid copper.
+[2]
+
+[P2 评分标准 · MS 7]
+2(c)(ii) diagram showing the bonding in a sample of copper 〔3〕
+M1 diagram shows regular arrangement of spheres labelled as positively charged ions / +2 or +1 / cations
+M2 diagram shows surrounded by electrons and clearly labelled as ‘delocalised electrons’
+
+页图  pages/s20_23/qp04.png  pages/s20_23/ms07.png
+
+────────────────────────────────────────────────────────────────────
+s20_23/Q2(c)(iii)  |  9701/23 M/J 2020 Q2(c)(iii)  |  1 分
+考纲  1.3
+考法  铜基态排布注意全满的3d亚层
+
+[QP 4]
+(iii) State the electronic configuration of a copper atom.
+1s² … [1]
+
+[P2 评分标准 · MS 7]
+2(c)(iii) (1s²) 2s² 2p⁶ 3s² 3p⁶ 3d¹⁰ 4s¹ OR (1s²) 2s² 2p⁶ 3s² 3p⁶ 4s¹ 3d¹⁰ 〔1〕
+
+页图  pages/s20_23/qp04.png  pages/s20_23/ms07.png
+
+────────────────────────────────────────────────────────────────────
+s20_23/Q2(d)(i)  |  9701/23 M/J 2020 Q2(d)(i)  |  2 分
+考纲  2.4
+考法  硫代硫酸根与铜一比一，取样量放大十倍得0.020摩尔
+
+[共用条件 · QP 5]
+(d) A student is provided with a sample of hydrated copper(II) sulfate, CuSO₄•xH₂O, and is asked
+to determine the value of x.
+The student dissolves a sample of the hydrated copper(II) sulfate in water and adds it to an
+excess of aqueous potassium iodide to make a total volume of 250.0 cm³ of solution.
+2CuSO₄ + 4KI → 2CuI + I₂ + K₂SO₄
+The amount of iodine produced during this reaction is found by titrating a sample of this solution
+with sodium thiosulfate solution.
+25.0 cm³ of the iodine-containing solution requires 20.0 cm³ of 0.10 mol dm⁻³ sodium thiosulfate
+solution.
+I₂ + 2S₂O₃²⁻ → S₄O₆²⁻ + 2I⁻
+
+[QP 5]
+(i) Calculate the amount, in mol, of copper(II) sulfate present in the original sample of
+hydrated copper(II) sulfate.
+Show your working.
+amount of copper(II) sulfate = … mol [2]
+
+[P2 评分标准 · MS 8]
+2(d)(i) M1 calculate the number mol S2O3 ²⁻added 〔2〕
+20/1000 x 0.10 = 2x10⁻³ = 0.002 (mol S2O3 ²⁻ )
+M2 calculate number mol CuSO4 in 250cm³
+(1mol S2O3 ²⁻ : 1 mol CuSO4 ) = 0.002 mol CuSO4 in 25cm³
+so 0.02 mol CuSO4 in 250cm³
+
+页图  pages/s20_23/qp05.png  pages/s20_23/ms08.png
+
+────────────────────────────────────────────────────────────────────
+s20_23/Q2(d)(ii)  |  9701/23 M/J 2020 Q2(d)(ii)  |  3 分
+考纲  2.3
+考法  失水2.70克为0.15摩尔，除0.05摩尔铜盐得三水
+
+[共用条件 · QP 5]
+(d) A student is provided with a sample of hydrated copper(II) sulfate, CuSO₄•xH₂O, and is asked
+to determine the value of x.
+The student dissolves a sample of the hydrated copper(II) sulfate in water and adds it to an
+excess of aqueous potassium iodide to make a total volume of 250.0 cm³ of solution.
+2CuSO₄ + 4KI → 2CuI + I₂ + K₂SO₄
+The amount of iodine produced during this reaction is found by titrating a sample of this solution
+with sodium thiosulfate solution.
+25.0 cm³ of the iodine-containing solution requires 20.0 cm³ of 0.10 mol dm⁻³ sodium thiosulfate
+solution.
+I₂ + 2S₂O₃²⁻ → S₄O₆²⁻ + 2I⁻
+
+[QP 5]
+(ii) A total of 7.98 g of CuSO₄ is present in 10.68 g of CuSO₄•xH₂O.
+Complete each row of the table to calculate the value of x, where x is an integer.
+[Mr: CuSO₄,159.6]
+amount of CuSO₄ in
+10.68 g of CuSO₄•xH₂O
+… mol
+amount of H₂O in
+10.68 g of CuSO₄•xH₂O
+… mol
+value of x
+x = …
+[3]
+
+[P2 评分标准 · MS 8]
+2(d)(ii) M1 amount of CuSO in 7.98 / (159.6) = 0.05 (mol) 〔3〕
+4
+10.68 g of CuSO4·xH2O
+M2 amount of H2O in (10.68 – 7.98) / 18 = 2.7 / 18 =) 0.15 (mol)
+10.68 g of CuSO4·xH2O
+M3 value of x (mol H2O ÷ mol CuSO4 =) 3
+
+页图  pages/s20_23/qp05.png  pages/s20_23/ms08.png
+
+────────────────────────────────────────────────────────────────────
+s20_23/Q3(a)(i)  |  9701/23 M/J 2020 Q3(a)(i)  |  1 分
+考纲  13.2
+考法  蔗糖转化两单糖属水解
+
+[共用条件 · QP 6]
+3 Sucrose is a white crystalline solid, C₁₂H₂₂O₁₁. In reaction Z, sucrose reacts with water in the
+presence of a catalyst, aqueous hydrochloric acid, to form glucose and fructose.
+glucose fructose
+O H O CH₂OH
+C C
+H C OH HO C H
+C₁₂H₂₂O₁₁ + H₂O → HO C H + H C OH
+H C OH H C OH
+H C OH CH₂OH
+CH₂OH
+reaction Z
+
+[QP 6]
+(a) (i) Suggest a name for the reaction that occurs when sucrose reacts with water to form
+glucose and fructose.
+… [1]
+
+[P2 评分标准 · MS 8]
+3(a)(i) hydrolysis 〔1〕
+
+页图  pages/s20_23/qp06.png  pages/s20_23/ms08.png
+
+────────────────────────────────────────────────────────────────────
+s20_23/Q3(a)(ii)  |  9701/23 M/J 2020 Q3(a)(ii)  |  3 分
+考纲  8.3
+考法  同图标有无催化剂活化能
+
+[共用条件 · QP 6]
+3 Sucrose is a white crystalline solid, C₁₂H₂₂O₁₁. In reaction Z, sucrose reacts with water in the
+presence of a catalyst, aqueous hydrochloric acid, to form glucose and fructose.
+glucose fructose
+O H O CH₂OH
+C C
+H C OH HO C H
+C₁₂H₂₂O₁₁ + H₂O → HO C H + H C OH
+H C OH H C OH
+H C OH CH₂OH
+CH₂OH
+reaction Z
+
+[QP 6]
+(ii) If no catalyst is added in reaction Z, the reaction is very slow.
+Label the Boltzmann distribution to show the effect of adding a catalyst to the sample of
+sucrose and water molecules at constant temperature.
+number
+of sucrose
+molecules
+0 energy
+Explain your labelled diagram.
+[3]
+
+[P2 评分标准 · MS 8]
+3(a)(ii) M3 label / shading indicating greater area 〔3〕
+under curve of Ea(cat) AND state greater
+number / proportion of sucrose molecules have
+energy greater than Ea(cat) (so faster rate)
+M2 Ea M1 Ea
+cat (no cat)
+
+页图  pages/s20_23/qp06.png  pages/s20_23/ms08.png
+
+────────────────────────────────────────────────────────────────────
+s20_23/Q3(b)(i)  |  9701/23 M/J 2020 Q3(b)(i)  |  1 分
+考纲  13.4
+考法  手性中心与四个不同取代基相连
+
+[共用条件 · QP 6]
+3 Sucrose is a white crystalline solid, C₁₂H₂₂O₁₁. In reaction Z, sucrose reacts with water in the
+presence of a catalyst, aqueous hydrochloric acid, to form glucose and fructose.
+glucose fructose
+O H O CH₂OH
+C C
+H C OH HO C H
+C₁₂H₂₂O₁₁ + H₂O → HO C H + H C OH
+H C OH H C OH
+H C OH CH₂OH
+CH₂OH
+reaction Z
+(b) Both fructose and glucose contain chiral centres.
+
+[QP 6]
+(i) Explain what is meant by the term chiral centre.
+… [1]
+
+[P2 评分标准 · MS 9]
+3(b)(i) an atom which is bonded to four different substituents / groups / atoms 〔1〕
+
+页图  pages/s20_23/qp06.png  pages/s20_23/ms09.png
+
+────────────────────────────────────────────────────────────────────
+s20_23/Q3(b)(ii)  |  9701/23 M/J 2020 Q3(b)(ii)  |  1 分
+考纲  13.4
+考法  果糖标出中间三个手性碳，排除端基与羰基碳
+
+[共用条件 · QP 6]
+3 Sucrose is a white crystalline solid, C₁₂H₂₂O₁₁. In reaction Z, sucrose reacts with water in the
+presence of a catalyst, aqueous hydrochloric acid, to form glucose and fructose.
+glucose fructose
+O H O CH₂OH
+C C
+H C OH HO C H
+C₁₂H₂₂O₁₁ + H₂O → HO C H + H C OH
+H C OH H C OH
+H C OH CH₂OH
+CH₂OH
+reaction Z
+(b) Both fructose and glucose contain chiral centres.
+
+[QP 7]
+(ii) On the diagram of the fructose molecule, label all the chiral centres with an asterisk (*).
+H
+H H H
+H O
+C C C
+O C C C O H
+O O H
+H H H O
+H H
+[1]
+
+[P2 评分标准 · MS 9]
+3(b)(ii) ALL three chiral carbons need to be shown by * 〔1〕
+
+页图  pages/s20_23/qp06.png  pages/s20_23/qp07.png  pages/s20_23/ms09.png
+
+────────────────────────────────────────────────────────────────────
+s20_23/Q3(b)(iii)  |  9701/23 M/J 2020 Q3(b)(iii)  |  1 分
+考纲  2.3
+考法  果糖分子式化简成实验式
+
+[共用条件 · QP 6]
+3 Sucrose is a white crystalline solid, C₁₂H₂₂O₁₁. In reaction Z, sucrose reacts with water in the
+presence of a catalyst, aqueous hydrochloric acid, to form glucose and fructose.
+glucose fructose
+O H O CH₂OH
+C C
+H C OH HO C H
+C₁₂H₂₂O₁₁ + H₂O → HO C H + H C OH
+H C OH H C OH
+H C OH CH₂OH
+CH₂OH
+reaction Z
+(b) Both fructose and glucose contain chiral centres.
+
+[QP 7]
+(iii) Determine the empirical formula of fructose.
+… [1]
+
+[P2 评分标准 · MS 9]
+3(b)(iii) empirical formula of fructose CH2O 〔1〕
+
+页图  pages/s20_23/qp06.png  pages/s20_23/qp07.png  pages/s20_23/ms09.png
+
+────────────────────────────────────────────────────────────────────
+s20_23/Q3(c)(i)  |  9701/23 M/J 2020 Q3(c)(i)  |  2 分
+考纲  5.1
+考法  一摩尔物质在过量氧中完全燃烧的焓变
+
+[共用条件 · QP 6]
+3 Sucrose is a white crystalline solid, C₁₂H₂₂O₁₁. In reaction Z, sucrose reacts with water in the
+presence of a catalyst, aqueous hydrochloric acid, to form glucose and fructose.
+glucose fructose
+O H O CH₂OH
+C C
+H C OH HO C H
+C₁₂H₂₂O₁₁ + H₂O → HO C H + H C OH
+H C OH H C OH
+H C OH CH₂OH
+CH₂OH
+reaction Z
+
+[QP 7]
+(c) (i) Explain what is meant by the term enthalpy change of combustion.
+… [2]
+
+[P2 评分标准 · MS 9]
+3(c)(i) M1 (enthalpy change) when 1 mole of a substance 〔2〕
+M2 burns/combusts/reacts in excess air/oxygen
+OR
+completely burns/combusts/reacts in air/oxygen
+
+页图  pages/s20_23/qp06.png  pages/s20_23/qp07.png  pages/s20_23/ms09.png
+
+────────────────────────────────────────────────────────────────────
+s20_23/Q3(c)(ii)  |  9701/23 M/J 2020 Q3(c)(ii)  |  1 分
+考纲  2.3
+考法  蔗糖燃烧耗十二氧生成十二CO₂及十一水
+
+[共用条件 · QP 6]
+3 Sucrose is a white crystalline solid, C₁₂H₂₂O₁₁. In reaction Z, sucrose reacts with water in the
+presence of a catalyst, aqueous hydrochloric acid, to form glucose and fructose.
+glucose fructose
+O H O CH₂OH
+C C
+H C OH HO C H
+C₁₂H₂₂O₁₁ + H₂O → HO C H + H C OH
+H C OH H C OH
+H C OH CH₂OH
+CH₂OH
+reaction Z
+
+[QP 7]
+(ii) Write the equation for the complete combustion of sucrose.
+… [1]
+The enthalpy change of reaction Z, ∆Hr, can be calculated using the enthalpy change of
+combustion data given in the table.
+substance enthalpy change of
+combustion, ∆Hc / kJ mol⁻¹
+sucrose –5643
+glucose –2805
+fructose –2810
+
+[P2 评分标准 · MS 9]
+3(c)(ii) C12H22O11 + 12 O2 → 12CO2 + 11H2O 〔1〕
+
+页图  pages/s20_23/qp06.png  pages/s20_23/qp07.png  pages/s20_23/ms09.png
+
+────────────────────────────────────────────────────────────────────
+s20_23/Q3(c)(iii)  |  9701/23 M/J 2020 Q3(c)(iii)  |  2 分
+考纲  5.2
+考法  蔗糖燃烧焓减两单糖燃烧焓和得负28
+
+[共用条件 · QP 6]
+3 Sucrose is a white crystalline solid, C₁₂H₂₂O₁₁. In reaction Z, sucrose reacts with water in the
+presence of a catalyst, aqueous hydrochloric acid, to form glucose and fructose.
+glucose fructose
+O H O CH₂OH
+C C
+H C OH HO C H
+C₁₂H₂₂O₁₁ + H₂O → HO C H + H C OH
+H C OH H C OH
+H C OH CH₂OH
+CH₂OH
+reaction Z
+
+[QP 7]
+(iii) Use the data in the table to calculate the enthalpy change for the reaction occurring when
+sucrose reacts with water, ∆Hr. You should draw a labelled Hess’ cycle to show your
+working.
+∆Hr = … kJ mol⁻¹ [2]
+
+[P2 评分标准 · MS 9]
+3(c)(iii) M1 ∆H = -5643 – (-2805 + -2810) 〔2〕
+M2 = –28 kJ mol⁻¹
+
+页图  pages/s20_23/qp06.png  pages/s20_23/qp07.png  pages/s20_23/ms09.png
+
+────────────────────────────────────────────────────────────────────
+s20_23/Q4(a)  |  9701/23 M/J 2020 Q4(a)  |  2 分
+考纲  14.1
+考法  低温避光能量不足，溴溴键不均裂生成自由基
+
+[共用条件 · QP 8]
+4 Hexane, C₆H₁₄, is a colourless liquid.
+Two test-tubes contain equal amounts of hexane. 1 cm³ of bromine, Br₂(aq), is added to both
+test‑tubes. One test-tube is kept in the dark and the other is exposed to sunlight.
+The table describes the appearance of each test-tube after one hour.
+test-tube conditions observations
+in the dark no change, mixture remains orange
+in sunlight colour of mixture fades to pale yellow
+
+[QP 8]
+(a) The test-tube in the dark is kept cool and is not exposed to ultraviolet light.
+Explain the observations for the test-tube kept in the dark.
+… [2]
+
+[P2 评分标准 · MS 9]
+4(a) M1 (no reaction) not enough energy 〔2〕
+M2 bromine (free) radicals are not produced OR homolytic fission of bromine does not occur.
+
+页图  pages/s20_23/qp08.png  pages/s20_23/ms09.png
+
+────────────────────────────────────────────────────────────────────
+s20_23/Q4(b)(i)  |  9701/23 M/J 2020 Q4(b)(i)  |  1 分
+考纲  14.1
+考法  己烷光照溴代为自由基取代
+
+[共用条件 · QP 8]
+4 Hexane, C₆H₁₄, is a colourless liquid.
+Two test-tubes contain equal amounts of hexane. 1 cm³ of bromine, Br₂(aq), is added to both
+test‑tubes. One test-tube is kept in the dark and the other is exposed to sunlight.
+The table describes the appearance of each test-tube after one hour.
+test-tube conditions observations
+in the dark no change, mixture remains orange
+in sunlight colour of mixture fades to pale yellow
+(b) In sunlight, bromine reacts with hexane by a mechanism which occurs via a series of steps.
+
+[QP 8]
+(i) State the name of the mechanism of the reaction that occurs.
+… [1]
+
+[P2 评分标准 · MS 9]
+4(b)(i) free-radical substitution 〔1〕
+
+页图  pages/s20_23/qp08.png  pages/s20_23/ms09.png
+
+────────────────────────────────────────────────────────────────────
+s20_23/Q4(b)(ii)  |  9701/23 M/J 2020 Q4(b)(ii)  |  1 分
+考纲  14.1
+考法  溴自由基夺氢得到己基自由基及HBr
+
+[共用条件 · QP 8]
+4 Hexane, C₆H₁₄, is a colourless liquid.
+Two test-tubes contain equal amounts of hexane. 1 cm³ of bromine, Br₂(aq), is added to both
+test‑tubes. One test-tube is kept in the dark and the other is exposed to sunlight.
+The table describes the appearance of each test-tube after one hour.
+test-tube conditions observations
+in the dark no change, mixture remains orange
+in sunlight colour of mixture fades to pale yellow
+(b) In sunlight, bromine reacts with hexane by a mechanism which occurs via a series of steps.
+
+[QP 8]
+(ii) Give an equation which shows a propagation step in this reaction in which hexane produces
+•C₆H₁₃.
+… [1]
+
+[P2 评分标准 · MS 10]
+4(b)(ii) C6H14 + (·)Br→ (·)C6H13 + HBr 〔1〕
+
+页图  pages/s20_23/qp08.png  pages/s20_23/ms10.png
+
+────────────────────────────────────────────────────────────────────
+s20_23/Q4(b)(iii)  |  9701/23 M/J 2020 Q4(b)(iii)  |  1 分
+考纲  14.1
+考法  己基自由基与溴分子反应再生溴自由基
+
+[共用条件 · QP 8]
+4 Hexane, C₆H₁₄, is a colourless liquid.
+Two test-tubes contain equal amounts of hexane. 1 cm³ of bromine, Br₂(aq), is added to both
+test‑tubes. One test-tube is kept in the dark and the other is exposed to sunlight.
+The table describes the appearance of each test-tube after one hour.
+test-tube conditions observations
+in the dark no change, mixture remains orange
+in sunlight colour of mixture fades to pale yellow
+(b) In sunlight, bromine reacts with hexane by a mechanism which occurs via a series of steps.
+
+[QP 8]
+(iii) Give an equation which shows a propagation step in this reaction that produces
+1-bromohexane.
+… [1]
+
+[P2 评分标准 · MS 10]
+4(b)(iii) (·)C6H13 + Br2 → C6H13Br + (·)Br 〔1〕
+
+页图  pages/s20_23/qp08.png  pages/s20_23/ms10.png
+
+────────────────────────────────────────────────────────────────────
+s20_23/Q4(b)(iv)  |  9701/23 M/J 2020 Q4(b)(iv)  |  1 分
+考纲  14.1
+考法  己基与溴两个自由基结合生成溴己烷终止
+
+[共用条件 · QP 8]
+4 Hexane, C₆H₁₄, is a colourless liquid.
+Two test-tubes contain equal amounts of hexane. 1 cm³ of bromine, Br₂(aq), is added to both
+test‑tubes. One test-tube is kept in the dark and the other is exposed to sunlight.
+The table describes the appearance of each test-tube after one hour.
+test-tube conditions observations
+in the dark no change, mixture remains orange
+in sunlight colour of mixture fades to pale yellow
+(b) In sunlight, bromine reacts with hexane by a mechanism which occurs via a series of steps.
+
+[QP 8]
+(iv) Give an equation which shows a termination step in this reaction that produces
+1-bromohexane.
+… [1]
+
+[P2 评分标准 · MS 10]
+4(b)(iv) (·)C6H13 + (·)Br → C6H13Br 〔1〕
+
+页图  pages/s20_23/qp08.png  pages/s20_23/ms10.png
+
+────────────────────────────────────────────────────────────────────
+s20_23/Q4(c)(i)  |  9701/23 M/J 2020 Q4(c)(i)  |  1 分
+考纲  14.2
+考法  从产物反推直链端烯己-1-烯
+
+[共用条件 · QP 8, 9]
+4 Hexane, C₆H₁₄, is a colourless liquid.
+Two test-tubes contain equal amounts of hexane. 1 cm³ of bromine, Br₂(aq), is added to both
+test‑tubes. One test-tube is kept in the dark and the other is exposed to sunlight.
+The table describes the appearance of each test-tube after one hour.
+test-tube conditions observations
+in the dark no change, mixture remains orange
+in sunlight colour of mixture fades to pale yellow
+(c) A and B are different straight chain alkenes with molecular formula, C₆H₁₂.
+A does not show stereoisomerism.
+A reacts with potassium manganate(VII) to form hexane-1,2-diol.
+
+[QP 9]
+(i) Draw the structural formula of A.
+[1]
+
+[P2 评分标准 · MS 10]
+4(c)(i) CH3(CH2)3CH=CH2 〔1〕
+
+页图  pages/s20_23/qp08.png  pages/s20_23/qp09.png  pages/s20_23/ms10.png
+
+────────────────────────────────────────────────────────────────────
+s20_23/Q4(c)(ii)  |  9701/23 M/J 2020 Q4(c)(ii)  |  2 分
+考纲  14.2
+考法  烯转邻二醇需冷稀酸性高锰酸盐
+
+[共用条件 · QP 8, 9]
+4 Hexane, C₆H₁₄, is a colourless liquid.
+Two test-tubes contain equal amounts of hexane. 1 cm³ of bromine, Br₂(aq), is added to both
+test‑tubes. One test-tube is kept in the dark and the other is exposed to sunlight.
+The table describes the appearance of each test-tube after one hour.
+test-tube conditions observations
+in the dark no change, mixture remains orange
+in sunlight colour of mixture fades to pale yellow
+(c) A and B are different straight chain alkenes with molecular formula, C₆H₁₂.
+A does not show stereoisomerism.
+A reacts with potassium manganate(VII) to form hexane-1,2-diol.
+
+[QP 9]
+(ii) State the conditions needed for this reaction of A.
+… [2]
+
+[P2 评分标准 · MS 10]
+4(c)(ii) cold AND acidified AND dilute 〔2〕
+2 marks for 3 correct conditions
+1 mark for 2 correct conditions
+
+页图  pages/s20_23/qp08.png  pages/s20_23/qp09.png  pages/s20_23/ms10.png
+
+────────────────────────────────────────────────────────────────────
+s20_23/Q4(d)(i)  |  9701/23 M/J 2020 Q4(d)(i)  |  1 分
+考纲  14.2
+考法  烯键加氢为加成亦属还原
+
+[共用条件 · QP 8, 9]
+4 Hexane, C₆H₁₄, is a colourless liquid.
+Two test-tubes contain equal amounts of hexane. 1 cm³ of bromine, Br₂(aq), is added to both
+test‑tubes. One test-tube is kept in the dark and the other is exposed to sunlight.
+The table describes the appearance of each test-tube after one hour.
+test-tube conditions observations
+in the dark no change, mixture remains orange
+in sunlight colour of mixture fades to pale yellow
+(d) B reacts with hydrogen gas in the presence of a platinum catalyst to produce hexane.
+
+[QP 9]
+(i) Name the type of reaction occurring.
+… [1]
+
+[P2 评分标准 · MS 10]
+4(d)(i) addition OR reduction 〔1〕
+
+页图  pages/s20_23/qp08.png  pages/s20_23/qp09.png  pages/s20_23/ms10.png
+
+────────────────────────────────────────────────────────────────────
+s20_23/Q4(d)(ii)  |  9701/23 M/J 2020 Q4(d)(ii)  |  2 分
+考纲  13.3
+考法  加氢前后σ与π键变化
+
+[共用条件 · QP 8, 9]
+4 Hexane, C₆H₁₄, is a colourless liquid.
+Two test-tubes contain equal amounts of hexane. 1 cm³ of bromine, Br₂(aq), is added to both
+test‑tubes. One test-tube is kept in the dark and the other is exposed to sunlight.
+The table describes the appearance of each test-tube after one hour.
+test-tube conditions observations
+in the dark no change, mixture remains orange
+in sunlight colour of mixture fades to pale yellow
+(d) B reacts with hydrogen gas in the presence of a platinum catalyst to produce hexane.
+
+[QP 9]
+(ii) In terms of σ and π bonds, describe any similarities and differences in the type of
+carbon‑carbon bonds in B and the type of carbon‑carbon bonds in hexane.
+… [2]
+
+[P2 评分标准 · MS 10]
+4(d)(ii) M1 only sigma / σ (bonds) in hexane / alkanes 〔2〕
+M2 B has sigma σ (bonds) and a / one pi / π (bond)
+
+页图  pages/s20_23/qp08.png  pages/s20_23/qp09.png  pages/s20_23/ms10.png
+
+────────────────────────────────────────────────────────────────────
+s20_23/Q5(a)(i)  |  9701/23 M/J 2020 Q5(a)(i)  |  1 分
+考纲  16.1
+考法  丁醇生成丁烯和水为脱水反应
+
+[共用条件 · QP 10]
+5 C, D and E are isomers of each other.
+They are made by passing an alcohol vapour over an aluminium oxide catalyst.
+C D E
+
+[QP 10]
+(a) (i) Name the type of reaction occurring.
+… [1]
+
+[P2 评分标准 · MS 10]
+5(a)(i) dehydration 〔1〕
+
+页图  pages/s20_23/qp10.png  pages/s20_23/ms10.png
+
+────────────────────────────────────────────────────────────────────
+s20_23/Q5(a)(ii)  |  9701/23 M/J 2020 Q5(a)(ii)  |  2 分
+考纲  16.1
+考法  反推仲丁醇并在展开式画全氧氢键
+
+[共用条件 · QP 10]
+5 C, D and E are isomers of each other.
+They are made by passing an alcohol vapour over an aluminium oxide catalyst.
+C D E
+
+[QP 10]
+(ii) Draw the displayed formula of the alcohol used in this reaction.
+[2]
+
+[P2 评分标准 · MS 10]
+5(a)(ii) M1 correct identification of butan-2-ol 〔2〕
+M2 correct displayed formula including correct connectivity of C–O–H
+
+页图  pages/s20_23/qp10.png  pages/s20_23/ms10.png
+
+────────────────────────────────────────────────────────────────────
+s20_23/Q5(a)(iii)  |  9701/23 M/J 2020 Q5(a)(iii)  |  2 分
+考纲  13.4
+考法  C顺丁-2-烯，D反丁-2-烯，E丁-1-烯
+
+[共用条件 · QP 10]
+5 C, D and E are isomers of each other.
+They are made by passing an alcohol vapour over an aluminium oxide catalyst.
+C D E
+
+[QP 10]
+(iii) Name the isomers C, D and E.
+isomer name
+C
+D
+E
+[2]
+
+[P2 评分标准 · MS 11]
+5(a)(iii) isomer name 〔2〕
+C cis but-2-ene
+D trans but-2-ene
+E but -1-ene
+2 marks for 3 correct names
+1 mark for 2 correct names
+
+页图  pages/s20_23/qp10.png  pages/s20_23/ms11.png
+
+────────────────────────────────────────────────────────────────────
+s20_23/Q5(b)(i)  |  9701/23 M/J 2020 Q5(b)(i)  |  3 分
+考纲  18.2
+考法  F为酯，水解得到羧酸G和醇H
+
+[共用条件 · QP 10, 11]
+5 C, D and E are isomers of each other.
+They are made by passing an alcohol vapour over an aluminium oxide catalyst.
+C D E
+(b) F is an organic molecule which has the molecular formula C₃H₆O₂.
+When F is heated with NaOH(aq) followed by H₂SO₄(aq) the products G and H are made.
+F NaOH(aq) followed
+G + H
+C₃H₆O₂ by H₂SO₄(aq)
+Separate samples of G and H are added to
+●● Na₂CO₃(aq)
+●● sodium metal
+●● alkaline aqueous iodine.
+The observations are described in the table.
+reagent(s) G H
+Na₂CO₃(aq) colourless bubbles of gas produced no visible reaction
+Na(s) colourless bubbles of gas produced colourless bubbles of gas produced
+alkaline aqueous iodine no visible reaction yellow precipitate forms
+
+[QP 11]
+(i) Complete the table to identify the functional groups present in F, G and H.
+functional group
+F
+G
+H
+[3]
+
+[P2 评分标准 · MS 11]
+5(b)(i) Functional group 〔3〕
+F M1 Ester / RCOOR(‘) / RCO2R(‘)
+G M2 Carboxyl / carboxylic acid /
+RCOOH
+H M3 Alcohol / hydroxy / R-OH
+
+页图  pages/s20_23/qp10.png  pages/s20_23/qp11.png  pages/s20_23/ms11.png
+
+────────────────────────────────────────────────────────────────────
+s20_23/Q5(b)(ii)  |  9701/23 M/J 2020 Q5(b)(ii)  |  1 分
+考纲  17.1
+考法  碱性碘产生的黄色沉淀命名三碘甲烷
+
+[共用条件 · QP 10, 11]
+5 C, D and E are isomers of each other.
+They are made by passing an alcohol vapour over an aluminium oxide catalyst.
+C D E
+(b) F is an organic molecule which has the molecular formula C₃H₆O₂.
+When F is heated with NaOH(aq) followed by H₂SO₄(aq) the products G and H are made.
+F NaOH(aq) followed
+G + H
+C₃H₆O₂ by H₂SO₄(aq)
+Separate samples of G and H are added to
+●● Na₂CO₃(aq)
+●● sodium metal
+●● alkaline aqueous iodine.
+The observations are described in the table.
+reagent(s) G H
+Na₂CO₃(aq) colourless bubbles of gas produced no visible reaction
+Na(s) colourless bubbles of gas produced colourless bubbles of gas produced
+alkaline aqueous iodine no visible reaction yellow precipitate forms
+
+[QP 11]
+(ii) Name the yellow precipitate formed when alkaline aqueous iodine reacts with H.
+… [1]
+
+[P2 评分标准 · MS 11]
+5(b)(ii) triiodomethane 〔1〕
+
+页图  pages/s20_23/qp10.png  pages/s20_23/qp11.png  pages/s20_23/ms11.png
+
+────────────────────────────────────────────────────────────────────
+s20_23/Q5(b)(iii)  |  9701/23 M/J 2020 Q5(b)(iii)  |  2 分
+考纲  18.2
+考法  碘仿阳性确定乙醇，余一个碳给甲酸
+
+[共用条件 · QP 10, 11]
+5 C, D and E are isomers of each other.
+They are made by passing an alcohol vapour over an aluminium oxide catalyst.
+C D E
+(b) F is an organic molecule which has the molecular formula C₃H₆O₂.
+When F is heated with NaOH(aq) followed by H₂SO₄(aq) the products G and H are made.
+F NaOH(aq) followed
+G + H
+C₃H₆O₂ by H₂SO₄(aq)
+Separate samples of G and H are added to
+●● Na₂CO₃(aq)
+●● sodium metal
+●● alkaline aqueous iodine.
+The observations are described in the table.
+reagent(s) G H
+Na₂CO₃(aq) colourless bubbles of gas produced no visible reaction
+Na(s) colourless bubbles of gas produced colourless bubbles of gas produced
+alkaline aqueous iodine no visible reaction yellow precipitate forms
+
+[QP 11]
+(iii) Draw the structures of G and H.
+G H
+[2]
+
+[P2 评分标准 · MS 11]
+5(b)(iii) M1 G = HCOOH / HCO2H 〔2〕
+M2 H = C2H5OH
+
+页图  pages/s20_23/qp10.png  pages/s20_23/qp11.png  pages/s20_23/ms11.png

@@ -1,0 +1,825 @@
+9701/13 M/J 2024  |  P1  |  40 marks on QP
+QP  pdf/9701_s24_qp_13.pdf
+MS  pdf/9701_s24_ms_13.pdf
+题卷与 MS 由 PDF 文本层转写。结构式、弯箭头、上下标、分式、图谱及表格位置请核对页图。
+页码从 1 开始。页图路径相对索引根目录。〔数字〕为 MS 分值栏，题面分数保留原印刷值。
+
+────────────────────────────────────────────────────────────────────
+s24_13/Q1  |  9701/13 M/J 2024 Q1  |  1 分
+考纲  2.4
+考法  不纯碳酸盐扣杂质由摩尔质量推镁
+
+[QP 2]
+1 X is an impure sample of a Group 2 metal carbonate, MCO3. X contains 57% by mass of MCO3.
+The impurities in X do not react with hydrochloric acid.
+7.4g of X is reacted with an excess of dilute hydrochloric acid.
+0.050mol of the Group 2 metal chloride is produced.
+What is the identity of the Group 2 metal?
+A Mg B Ca C Sr D Ba
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s24_13/qp02.png  pages/s24_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s24_13/Q2  |  9701/13 M/J 2024 Q2  |  1 分
+考纲  2.2
+考法  气体按分子所含原子数换算粒子量
+
+[QP 2]
+2 Which of these samples of gas contains the same number of atoms as 1g of hydrogen gas?
+A 22g of carbon dioxide (Mr: CO2, 44)
+B 8g of methane (Mr: CH4, 16)
+C 20g of neon (Mr: Ne, 20)
+D 8g of ozone (Mr: O3, 48)
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s24_13/qp02.png  pages/s24_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s24_13/Q3  |  9701/13 M/J 2024 Q3  |  1 分
+考纲  1.1
+考法  分别加总各核素质子中子电子数
+
+[QP 2]
+3 What is the total number of protons, neutrons and electrons present in an ammonium ion with a
+relative formula mass of 21?
+number number number
+of protons of neutrons of electrons
+A 11 10 10
+B 10 11 11
+C 10 11 10
+D 11 10 11
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s24_13/qp02.png  pages/s24_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s24_13/Q4  |  9701/13 M/J 2024 Q4  |  1 分
+考纲  1.4
+考法  氖首电离高于镁所失轨道不同
+
+[QP 2]
+4 This question is about the first ionisation energies of magnesium and neon.
+Which row is correct?
+first ionisation type of electron removed
+energy from Mg from Ne
+A Mg > Ne p s
+B Mg > Ne s p
+C Ne > Mg p s
+D Ne > Mg s p
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s24_13/qp02.png  pages/s24_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s24_13/Q5  |  9701/13 M/J 2024 Q5  |  1 分
+考纲  3.5
+考法  砷硒氟化物按孤对和键对判构型
+
+[QP 3]
+5 Arsenic forms a compound with fluorine. In this compound, the arsenic atom has no lone pair of
+electrons and there are no dative bonds.
+Selenium also forms a compound with fluorine. In this compound, the selenium atom has no lone
+pair of electrons and there are no dative bonds.
+In which compounds are there two different bond angles?
+(In this question, 180° bond angles should be ignored.)
+A both arsenic fluoride and selenium fluoride
+B arsenic fluoride only
+C selenium fluoride only
+D neither arsenic fluoride nor selenium fluoride
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s24_13/qp03.png  pages/s24_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s24_13/Q6  |  9701/13 M/J 2024 Q6  |  1 分
+考纲  3.4
+考法  硼氮杂环平面三双键六派电子
+
+[QP 3]
+6 A structure for borazole, N3B3H6, is shown.
+borazole
+H H
+B⁻ N⁺
+H N⁺ B⁻ H
+B⁻ N⁺
+H H
+Which shape is borazole and how many π electrons are there in the structure?
+number of
+shape
+π electrons
+A non-planar 3
+B non-planar 6
+C planar 3
+D planar 6
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s24_13/qp03.png  pages/s24_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s24_13/Q7  |  9701/13 M/J 2024 Q7  |  1 分
+考纲  4.1
+考法  蒸气密度实验压强和体积统一单位
+
+[QP 4]
+7 The diagram shows the apparatus used to find the relative molecular mass of a volatile liquid.
+When 0.10g of a volatile liquid is injected into the syringe, all of the volatile liquid evaporates and
+the volume increases by 85cm³.
+The heater maintains a temperature of 400K and the experiment is carried out at a pressure of
+101300Pa.
+syringe
+volatile liquid
+injected here
+thermometer
+heater
+If the vapour of the volatile liquid behaves as an ideal gas, which expression can be used to
+calculate the relative molecular mass of the liquid?
+A Mr = (85 × 101300) ÷ (0.10 × 8.31 × 400)
+B Mr = (85 × 101.3) ÷ (0.10 × 8.31 × 400)
+C Mr = (0.10 × 8.31 × 400) ÷ (85 × 10⁻⁶ × 101300)
+D Mr = (0.10 × 8.31 × 400) ÷ (85 × 10⁻⁶ × 101.3)
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s24_13/qp04.png  pages/s24_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s24_13/Q8  |  9701/13 M/J 2024 Q8  |  1 分
+考纲  4.2
+考法  由导电性熔沸点辨四类晶体
+
+[QP 4]
+8 The table shows physical properties of four substances, W, X, Y and Z.
+melting boiling electrical electrical electrical
+conductivity conductivity conductivity
+point/°C point/°C of solid of liquid in water
+W 993 1695 poor good good
+X –119 39 poor poor insoluble
+Y 1535 2750 good good insoluble
+Z 1610 2230 poor poor insoluble
+What are the identities of W, X, Y and Z?
+W X Y Z
+A MgO C2H5Br Fe Al2O3
+B MgO HCl K Al2O3
+C NaF C2H5Br Fe SiO2
+D NaF HCl K SiO2
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s24_13/qp04.png  pages/s24_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s24_13/Q9  |  9701/13 M/J 2024 Q9  |  1 分
+考纲  5.1
+考法  燃烧加热按温升耗料求摩尔焓
+
+[QP 5]
+9 The apparatus used to determine a value for the enthalpy of combustion of butan-1-ol is shown.
+The mass of 1.00cm³ of water is 1.00g.
+thermometer
+copper can
+175cm³ water
+butan-1-ol in burner
+initial mass of burner + butan-1-ol 58.34g
+initial temperature of water 17.6°C
+final mass of burner + butan-1-ol 57.85g
+final temperature of water 41.1°C
+butan-1-ol Mr = 74
+Which value, to three significant figures, for the enthalpy of combustion of butan-1-ol can be
+calculated from these data?
+A –114Jmol⁻¹
+B –17.2kJmol⁻¹
+C –2600kJmol⁻¹
+D –4540kJmol⁻¹
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s24_13/qp05.png  pages/s24_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s24_13/Q10  |  9701/13 M/J 2024 Q10  |  1 分
+考纲  5.1
+考法  发动机高温固氮吸热辨能量图
+
+[QP 6]
+10 In the high temperatures of car engines, nitrogen reacts with oxygen to produce
+nitrogen monoxide.
+½ N2(g) + ½ O2(g) → NO(g) ΔHo = +90kJmol⁻¹
+This reaction has activation energy Ea.
+Which reaction pathway diagram correctly represents this reaction?
+A B
+Ea NO(g)
+Ea
+¹N (g) + O¹ (g) ¹N (g) + O¹ (g) ΔHo
+energy ² 2 ² 2 energy ² 2 ² 2
+ΔHo
+NO(g)
+extent of reaction extent of reaction
+C D
+NO(g) NO(g)
+Ea Ea
+¹N (g) + O¹ (g) ΔHo ¹N (g) + O¹ (g) ΔHo
+energy ² 2 ² 2 energy ² 2 ² 2
+extent of reaction extent of reaction
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s24_13/qp06.png  pages/s24_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s24_13/Q11  |  9701/13 M/J 2024 Q11  |  1 分
+考纲  6.1
+考法  含氯物种逐项算氯价变化
+
+[QP 6]
+11 In which reaction does the oxidation number of chlorine change by the largest amount?
+A 2KClO3 → 2KCl + 3O2
+B 2ClO⁻ → Cl⁻ + ClO2⁻
+C Cl2 + H2O → HCl + HClO
+D 2NaClO2 + Cl2 → 2NaCl + 2ClO2
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s24_13/qp06.png  pages/s24_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s24_13/Q12  |  9701/13 M/J 2024 Q12  |  1 分
+考纲  7.1
+考法  甲烷制氢增分子吸热选低压高温
+
+[QP 7]
+12 Hydrogen is produced industrially from methane as shown in the equation.
+CH4(g) + H2O(g) CO(g) + 3H2(g) ΔHo = +205kJmol⁻¹
+Which conditions give the highest yield of hydrogen at equilibrium?
+pressure temperature
+A low high
+B high low
+C high high
+D low low
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s24_13/qp07.png  pages/s24_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s24_13/Q13  |  9701/13 M/J 2024 Q13  |  1 分
+考纲  6.1
+考法  亚硝酸歧化按电子守恒定三比一比二
+
+[QP 7]
+13 W moles of HNO2 undergoes a disproportionation reaction to produce U moles of HNO3 and
+V moles of NO.
+● No other nitrogen containing product is produced.
+● Nitrogen is the only element oxidised or reduced.
+What are the values of W, U and V?
+W U V
+A 2 1 1
+B 3 1 2
+C 5 3 2
+D 5 1 4
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s24_13/qp07.png  pages/s24_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s24_13/Q14  |  9701/13 M/J 2024 Q14  |  1 分
+考纲  7.1
+考法  气体解离用总量求分压代常数
+
+[QP 7]
+14 Gas X dissociates on heating to set up the following equilibrium.
+X(g) Y(g) + Z(g)
+A quantity of gas X is heated at constant pressure, p, at a certain temperature. The equilibrium
+partial pressure of gas X is found to be ₇¹ p.
+What is the equilibrium constant, Kp, at this temperature?
+A ⁶₇ p B ⁹₇ p C ³⁶₇ p D 9p
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s24_13/qp07.png  pages/s24_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s24_13/Q15  |  9701/13 M/J 2024 Q15  |  1 分
+考纲  8.2
+考法  升温能量峰降低右移总面积不变
+
+[QP 8]
+15 In the diagram, X is the Boltzmann distribution for the energies of the particles in a reaction and
+EA1 is the activation energy for that reaction.
+EA2 EA1
+number of
+molecules
+Z
+X
+Y
+0
+0 molecular energy
+Which statement is correct?
+A EA2 is the activation energy at a higher temperature.
+B EA2 is the activation energy at a lower temperature.
+C Y is the Boltzmann distribution at a lower temperature.
+D Z is the Boltzmann distribution at a higher temperature.
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s24_13/qp08.png  pages/s24_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s24_13/Q16  |  9701/13 M/J 2024 Q16  |  1 分
+考纲  9.2
+考法  镁铝硅与水反应区别氧化膜
+
+[QP 8]
+16 Magnesium, aluminium and silicon are elements in the Periodic Table. Each element forms an
+oxide.
+Which row is correct?
+MgO Al2O3 SiO2
+A basic amphoteric amphoteric
+B giant ionic simple molecular giant ionic
+C high melting point high melting point low melting point
+D slight reaction with water no reaction with water no reaction with water
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s24_13/qp08.png  pages/s24_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s24_13/Q17  |  9701/13 M/J 2024 Q17  |  1 分
+考纲  9.2
+考法  硅氯化物遇水水解成酸和沉淀
+
+[QP 8]
+17 Which statement correctly describes what happens when silicon tetrachloride is added to water?
+A The SiCl4 dissolves to give a neutral solution only.
+B The SiCl4 reacts to give an acidic solution only.
+C The SiCl4 reacts to give a precipitate and an acidic solution.
+D The SiCl4 reacts to give a precipitate and a neutral solution.
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s24_13/qp08.png  pages/s24_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s24_13/Q18  |  9701/13 M/J 2024 Q18  |  1 分
+考纲  9.2
+考法  按周期位置与价态推硅化镁
+
+[QP 9]
+18 X and Y are two elements from Period 3 of the Periodic Table.
+Element X has a higher electrical conductivity than element Y. Element Y has a higher melting
+point than element X.
+Which formula is a compound formed from element X and element Y?
+A MgS B Mg2Si C NaCl D SiCl4
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s24_13/qp09.png  pages/s24_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s24_13/Q19  |  9701/13 M/J 2024 Q19  |  1 分
+考纲  10.1
+考法  一摩尔硝酸钙分解产两点五摩尔气
+
+[QP 9]
+19 A sample consisting of 1.0mol of anhydrous calcium nitrate is completely decomposed by strong
+heating.
+What is the total amount of gas produced in this reaction?
+A 1.0mol B 2.0mol C 2.5mol D 3.0mol
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s24_13/qp09.png  pages/s24_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s24_13/Q20  |  9701/13 M/J 2024 Q20  |  1 分
+考纲  10.1
+考法  热镁与水蒸气生成难溶白色氧化物
+
+[QP 9]
+20 Steam is passed over heated magnesium to give compound J and hydrogen.
+What is not a property of compound J?
+A It has an Mr of 40.3.
+B It is basic.
+C It is a white solid.
+D It is very soluble in water.
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s24_13/qp09.png  pages/s24_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s24_13/Q21  |  9701/13 M/J 2024 Q21  |  1 分
+考纲  11.2
+考法  溴化氢还原性与卤素置换辨析
+
+[QP 9]
+21 Which statement is correct?
+A Hydrogen bromide reduces concentrated sulfuric acid to form sulfur dioxide gas.
+B Hydrogen bromide decomposes at a higher temperature than hydrogen chloride.
+C When hydrogen bromide gas is shaken with aqueous silver nitrate a yellow precipitate is
+formed.
+D When hydrogen bromide gas is bubbled through aqueous iodine the solution becomes
+colourless.
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s24_13/qp09.png  pages/s24_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s24_13/Q22  |  9701/13 M/J 2024 Q22  |  1 分
+考纲  6.1
+考法  一氯化碘按氯电负性较大定价
+
+[QP 10]
+22 ICl is made when Cl2 and I2 react together.
+Cl2 + I2 2ICl
+ICl reacts with water.
+5ICl + 3H2O → 5HCl + HIO3 + 2I2
+Which row is correct?
+oxidation number reaction occurring
+of I in ICl when ICl reacts with H2O
+A +1 the iodine atoms are oxidised to form I2
+B +1 the iodine atoms are oxidised to form HIO3
+C –1 the chlorine atoms are reduced to form HCl
+D –1 the iodine atoms are oxidised to form HIO3
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s24_13/qp10.png  pages/s24_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s24_13/Q23  |  9701/13 M/J 2024 Q23  |  1 分
+考纲  12.1
+考法  氯化铵与碱质子转移氮价不变
+
+[QP 10]
+23 NH4Cl reacts with NaOH in an aqueous solution.
+Which statement is correct?
+A The reaction gives rise to two different polar product molecules.
+B The bond angle in the nitrogen-containing species remains unchanged.
+C The ammonium ion acts as a base.
+D The oxidation state of nitrogen increases in the reaction.
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s24_13/qp10.png  pages/s24_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s24_13/Q24  |  9701/13 M/J 2024 Q24  |  1 分
+考纲  2.4
+考法  尾气六十克一氧化氮生成一摩尔氮
+
+[QP 10]
+24 What is produced when 60g of nitrogen monoxide reacts with an excess of carbon monoxide in a
+catalytic converter?
+A 12g of carbon and 92g of nitrogen dioxide
+B 24g of carbon and 92g of nitrogen dioxide
+C 88g of carbon dioxide and 28g of nitrogen
+D 88g of carbon dioxide and 56g of nitrogen
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s24_13/qp10.png  pages/s24_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s24_13/Q25  |  9701/13 M/J 2024 Q25  |  1 分
+考纲  13.4
+考法  戊烯双键两端均接不同基团可顺反
+
+[QP 11]
+25 Which alkene shows geometric isomerism?
+A CH₃CH₂CH₂CH CH₂
+B CH₃CH₂CH CHCH₃
+C CH₃CH₂C CH₂
+CH₃
+D CH₃CH CCH₃
+CH₃
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s24_13/qp11.png  pages/s24_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s24_13/Q26  |  9701/13 M/J 2024 Q26  |  1 分
+考纲  14.2
+考法  支链烯加溴化氢主产物按低位命名
+
+[QP 11]
+26 What is the correct name of the major product of the reaction of HBr with 3-ethylhex-3-ene?
+A 3-bromo-3-ethylhexane
+B 3-bromo-4-ethylhexane
+C 4-bromo-3-ethylhexane
+D 4-bromo-4-ethylhexane
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s24_13/qp11.png  pages/s24_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s24_13/Q27  |  9701/13 M/J 2024 Q27  |  1 分
+考纲  14.1 · 13.4
+考法  甲基丁烷一氯取代计对映共六种
+
+[QP 11]
+27 The alkane CH3CH2CH(CH3)2 undergoes free radical substitution with chlorine. No C–C bonds
+are broken in this reaction.
+How many isomeric products, including positional and optical isomers, of molecular formula
+C5H11Cl can be formed?
+A 4 B 5 C 6 D 7
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s24_13/qp11.png  pages/s24_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s24_13/Q28  |  9701/13 M/J 2024 Q28  |  1 分
+考纲  15.1
+考法  卤代烷取代核对异裂及亲核攻击
+
+[QP 11]
+28 What is involved in the mechanism of the reaction between aqueous NaOH and 1-bromobutane?
+A attack by a nucleophile on a carbon atom with a partial positive charge
+B heterolytic bond fission and attack by a nucleophile on a carbocation
+C homolytic bond fission and attack by an electrophile on a carbanion
+D homolytic bond fission and attack by a nucleophile on a carbocation
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s24_13/qp11.png  pages/s24_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s24_13/Q29  |  9701/13 M/J 2024 Q29  |  1 分
+考纲  14.2 · 16.1
+考法  丁烯冷稀氧化成二醇可与钠放气
+
+[QP 12]
+29 But-2-ene reacts with cold dilute acidified KMnO4 to give product X.
+But-2-ene reacts with an excess of hot concentrated acidified KMnO4 to give product Y.
+Which statement about X and Y is correct?
+A Only one of X and Y reacts with 2,4-dinitrophenylhydrazine.
+B X and Y both react with sodium hydroxide.
+C X and Y both react with sodium metal.
+D Y reacts with LiAlH4 to give X.
+
+[P1 官方答案 · MS 3]
+C
+
+页图  pages/s24_13/qp12.png  pages/s24_13/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s24_13/Q30  |  9701/13 M/J 2024 Q30  |  1 分
+考纲  15.1
+考法  乙醇碱消去按邻位氢判断可得烯
+
+[QP 12]
+30 When heated with KOH dissolved in ethanol, halogenoalkanes can undergo an elimination
+reaction to form alkenes.
+What are the possible elimination products when 2-bromobutane is heated with KOH dissolved in
+ethanol?
+A CH3CH=CHCH3 only
+B CH3CH2CH=CH2 only
+C CH3CH=CHCH3 and CH3CH2CH=CH2
+D CH3CH=CHCH3 and CH2=CHCH=CH2
+
+[P1 官方答案 · MS 3]
+C
+
+页图  pages/s24_13/qp12.png  pages/s24_13/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s24_13/Q31  |  9701/13 M/J 2024 Q31  |  1 分
+考纲  19.2 · 15.1
+考法  氯乙烷用醇溶氰化钾增碳制丙酸盐
+
+[QP 12]
+31 Chloroethane can be used to make sodium propanoate.
+chloroethane → intermediate Q → sodium propanoate
+Intermediate Q is hydrolysed with boiling aqueous NaOH to give sodium propanoate.
+Which reagent would produce intermediate Q from chloroethane?
+A concentrated ammonia solution
+B dilute sulfuric acid
+C hydrogen cyanide in water
+D potassium cyanide in ethanol
+
+[P1 官方答案 · MS 3]
+D
+
+页图  pages/s24_13/qp12.png  pages/s24_13/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s24_13/Q32  |  9701/13 M/J 2024 Q32  |  1 分
+考纲  16.1
+考法  异丙醇碘仿产乙酸根及三碘甲烷
+
+[QP 12]
+32 Four different alcohols are treated with alkaline I2(aq).
+Which row is correct?
+name of alcohol formulae of products
+A butan-2-ol CH3COO⁻ and CH3CI3
+B propan-1-ol CH3COO⁻ and CHI3
+C propan-2-ol CH3COO⁻ and CHI3
+D butan-2-ol CH3CH2COO⁻ and CH3I
+
+[P1 官方答案 · MS 3]
+C
+
+页图  pages/s24_13/qp12.png  pages/s24_13/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s24_13/Q33  |  9701/13 M/J 2024 Q33  |  1 分
+考纲  16.1
+考法  五碳醇回流按氧化产物辨支链伯醇
+
+[QP 13]
+33 The Mr of compound X is 88.
+Compound X is heated under reflux with an excess of acidified potassium dichromate(VI) to
+produce compound Y.
+Compound Y reacts with compound X under suitable conditions to produce compound Z. The Mr
+of compound Z is 172.
+What is compound X?
+A CH3CH2CHOHCH2CH3
+B (CH3)2COHCH2CH3
+C (CH3)2CHCHOHCH3
+D (CH3)3CCH2OH
+
+[P1 官方答案 · MS 3]
+D
+
+页图  pages/s24_13/qp13.png  pages/s24_13/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s24_13/Q34  |  9701/13 M/J 2024 Q34  |  1 分
+考纲  17.1
+考法  丁二酮有甲基酮无醛基区分试剂
+
+[QP 13]
+34 Butanedione, CH3COCOCH3, is a yellow liquid.
+How does butanedione react with 2,4-dinitrophenylhydrazine reagent and Fehling’s reagent?
+2,4-dinitrophenylhydrazine Fehling’s
+A positive positive
+B positive negative
+C negative positive
+D negative negative
+
+[P1 官方答案 · MS 3]
+B
+
+页图  pages/s24_13/qp13.png  pages/s24_13/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s24_13/Q35  |  9701/13 M/J 2024 Q35  |  1 分
+考纲  18.1
+考法  乙酸与镁生成乙酸镁及氢气
+
+[QP 13]
+35 Which substance reacts with ethanoic acid to give the organic product with the highest Mr?
+A lithium aluminium hydride
+B magnesium
+C potassium carbonate
+D propan-2-ol
+
+[P1 官方答案 · MS 3]
+B
+
+页图  pages/s24_13/qp13.png  pages/s24_13/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s24_13/Q36  |  9701/13 M/J 2024 Q36  |  1 分
+考纲  18.2 · 2.4
+考法  乙酸丙酯水解按产物摩尔质量算占比
+
+[QP 13]
+36 A sample of propyl ethanoate is hydrolysed by heating under reflux with aqueous NaOH. The two
+organic products of the hydrolysis are separated, purified and weighed.
+Out of the total mass of products obtained, what is the percentage by mass of each product?
+A 32.4% and 67.6%
+B 38.3% and 61.7%
+C 42.3% and 57.7%
+D 50.0% and 50.0%
+
+[P1 官方答案 · MS 3]
+C
+
+页图  pages/s24_13/qp13.png  pages/s24_13/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s24_13/Q37  |  9701/13 M/J 2024 Q37  |  1 分
+考纲  20.1
+考法  聚氯乙烯燃烧酸性气体与重复单元
+
+[QP 14]
+37 Which statement about PVC is correct?
+A Combustion products of PVC are very alkaline and harmful to breathe in.
+B The empirical formula of PVC is the same as the empirical formula of the monomer.
+C Molecules of PVC are unsaturated.
+D The repeat unit of PVC is (CH2CCl2).
+
+[P1 官方答案 · MS 3]
+B
+
+页图  pages/s24_13/qp14.png  pages/s24_13/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s24_13/Q38  |  9701/13 M/J 2024 Q38  |  1 分
+考纲  17.1 · 19.2 · 13.4
+考法  丁酮加氰化氢及还原均成手性产物
+
+[QP 14]
+38 Compound Q reacts separately with HCN and NaBH4 under suitable conditions.
+Both reactions produce an organic product with a chiral centre.
+What is compound Q?
+A butanone
+B ethanal
+C propanal
+D propanone
+
+[P1 官方答案 · MS 3]
+A
+
+页图  pages/s24_13/qp14.png  pages/s24_13/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s24_13/Q39  |  9701/13 M/J 2024 Q39  |  1 分
+考纲  17.1
+考法  结合还原氧化检验鉴别丙醛
+
+[QP 14]
+39 Compound X has the following properties.
+● When 0.20mol of X undergoes complete combustion, 14.4dm³ of carbon dioxide is
+produced, measured under room conditions.
+● X reacts with 2,4-dinitrophenylhydrazine reagent to give an orange crystalline
+product.
+● X does not give a yellow precipitate with alkaline I2(aq).
+What could be X?
+A hexan-3-one
+B propanal
+C propan-1-ol
+D propanone
+
+[P1 官方答案 · MS 3]
+B
+
+页图  pages/s24_13/qp14.png  pages/s24_13/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s24_13/Q40  |  9701/13 M/J 2024 Q40  |  1 分
+考纲  22.1
+考法  丁烯酸在2500–3000区间宽峰来自羧基中O–H
+
+[QP 15]
+40 A sample of but-2-enoic acid, CH3CH=CHCOOH, is analysed using infrared spectroscopy.
+The infrared spectrum shows a broad peak in the range 2500–3000cm⁻¹.
+bond functional groups containing the bond characteristic infrared absorption range
+(in wavenumbers)/cm⁻¹
+C–O hydroxy, ester 1040–1300
+C=C aromatic compound, alkene 1500–1680
+C=O amide 1640–1690
+carbonyl, carboxyl 1670–1740
+ester 1710–1750
+C≡N nitrile 2200–2250
+C–H alkane 2850–2950
+N–H amine, amide 3300–3500
+O–H carboxyl 2500–3000
+hydroxy 3200–3600
+Which bond is responsible for this peak?
+A C=C B C=O C C–O D O–H
+
+[P1 官方答案 · MS 3]
+D
+
+页图  pages/s24_13/qp15.png  pages/s24_13/ms03.png

@@ -1,0 +1,889 @@
+9701/21 M/J 2024  |  P2  |  60 marks on QP
+QP  pdf/9701_s24_qp_21.pdf
+MS  pdf/9701_s24_ms_21.pdf
+题卷与 MS 由 PDF 文本层转写。结构式、弯箭头、上下标、分式、图谱及表格位置请核对页图。
+页码从 1 开始。页图路径相对索引根目录。〔数字〕为 MS 分值栏，题面分数保留原印刷值。
+
+────────────────────────────────────────────────────────────────────
+s24_21/Q1(a)  |  9701/21 M/J 2024 Q1(a)  |  1 分
+考纲  11.1
+考法  293 K下Cl₂绿、Br₂棕、I₂深灰，最后一个指固体。
+
+[QP 2]
+1 (a) The elements of Group 17 are called halogens.
+Complete Table 1.1.
+Table 1.1
+halogen colour at 293 K
+chlorine
+bromine
+iodine
+[1]
+
+[P2 评分标准 · MS 6]
+1(a) halogen colour at 293 K 〔1〕
+chlorine green
+bromine brown
+iodine (dark) grey
+All three correct for one mark
+
+页图  pages/s24_21/qp02.png  pages/s24_21/ms06.png
+
+────────────────────────────────────────────────────────────────────
+s24_21/Q1(b)  |  9701/21 M/J 2024 Q1(b)  |  3 分
+考纲  11.1 · 3.6
+考法  向下电子数增多，瞬时偶极–诱导偶极力增强，挥发性下降。
+
+[QP 2]
+(b) State the trend in volatility of the halogens chlorine, bromine and iodine. Explain your answer.
+… [3]
+
+[P2 评分标准 · MS 6]
+1(b) M1 (it / volatility) decreases 〔3〕
+M2 more electrons in molecules
+M3 (so) increased strength of instantaneous dipole – induced dipole forces (of attraction)
+
+页图  pages/s24_21/qp02.png  pages/s24_21/ms06.png
+
+────────────────────────────────────────────────────────────────────
+s24_21/Q1(c)(i)  |  9701/21 M/J 2024 Q1(c)(i)  |  1 分
+考纲  11.2 · 6.1
+考法  写Br₂+2I⁻→2Br⁻+I₂，旁观离子Na⁺删去。
+
+[共用条件 · QP 2]
+(c) Iodine is made by reacting bromine with sodium iodide.
+
+[QP 2]
+(i) Construct an ionic equation for the reaction of bromine with sodium iodide.
+… [1]
+
+[P2 评分标准 · MS 6]
+1(c)(i) Br2 + 2I⁻ → 2Br ⁻ + I2 〔1〕
+
+页图  pages/s24_21/qp02.png  pages/s24_21/ms06.png
+
+────────────────────────────────────────────────────────────────────
+s24_21/Q1(c)(ii)  |  9701/21 M/J 2024 Q1(c)(ii)  |  1 分
+考纲  11.2 · 6.1
+考法  Br₂夺取I⁻的电子，所以作氧化剂。
+
+[共用条件 · QP 2]
+(c) Iodine is made by reacting bromine with sodium iodide.
+
+[QP 2]
+(ii) State the role of bromine in the reaction. Explain your answer.
+… [1]
+
+[P2 评分标准 · MS 6]
+1(c)(ii) (Br2 / bromine is an) oxidising agent 〔1〕
+AND
+removes electron(s) from iodide (ions) I⁻ OR increases the oxidation number of I⁻ / iodide (ion)
+
+页图  pages/s24_21/qp02.png  pages/s24_21/ms06.png
+
+────────────────────────────────────────────────────────────────────
+s24_21/Q1(d)(i)  |  9701/21 M/J 2024 Q1(d)(i)  |  1 分
+考纲  11.3 · 7.2
+考法  只写第一步质子转移，NaBr与浓硫酸先生成HBr和NaHSO₄。
+
+[共用条件 · QP 3]
+(d) Concentrated sulfuric acid is added to separate samples containing equal amounts of NaCl ,
+NaBr and NaI. All three samples initially react to produce the hydrogen halide.
+
+[QP 3]
+(i) Write an equation to describe the acid–base reaction that occurs when concentrated
+sulfuric acid reacts with NaBr.
+… [1]
+
+[P2 评分标准 · MS 6]
+1(d)(i) NaBr + H2SO4 → HBr + NaHSO4 〔1〕
+OR
+2NaBr + H2SO4 → 2HBr + Na2SO4
+
+页图  pages/s24_21/qp03.png  pages/s24_21/ms06.png
+
+────────────────────────────────────────────────────────────────────
+s24_21/Q1(d)(ii)  |  9701/21 M/J 2024 Q1(d)(ii)  |  3 分
+考纲  11.3 · 6.1
+考法  Cl⁻还原性不足，生成HCl后不再还原浓硫酸，Br⁻和I⁻会继续反应，故HCl产率最高。
+
+[共用条件 · QP 3]
+(d) Concentrated sulfuric acid is added to separate samples containing equal amounts of NaCl ,
+NaBr and NaI. All three samples initially react to produce the hydrogen halide.
+
+[QP 3]
+(ii) Deduce which sodium halide, NaCl , NaBr or NaI, produces the largest percentage yield
+of hydrogen halide when concentrated sulfuric acid is added. Explain your answer by
+considering the relative reactivity of the halide ions as reducing agents.
+identity of sodium halide …
+explanation …
+[3]
+
+[P2 评分标准 · MS 6]
+1(d)(ii) M1 sodium chloride 〔3〕
+M2 Cl⁻ is not a strong enough reducing agent to reduce H2SO4
+M3 Br⁻ & I⁻ are strong enough reducing agents to react (further) with (the S in) H2SO4
+Alternative M2 and M3
+M2 ability to behave as reducing agents increases down the group
+M3 EITHER Cl⁻ is not strong enough to reduce H2SO4 OR Br ⁻ and I⁻ react (further) with (the S in) H2SO4
+
+页图  pages/s24_21/qp03.png  pages/s24_21/ms06.png
+
+────────────────────────────────────────────────────────────────────
+s24_21/Q2(a)(i)  |  9701/21 M/J 2024 Q2(a)(i)  |  1 分
+考纲  9.2
+考法  SCl₂入水有酸雾，问反应类型写水解。
+
+[共用条件 · QP 4]
+2 (a) Sulfur chloride, SCl₂, is a liquid at room temperature. When SCl₂ is added to water, misty
+fumes are seen and a solution is made that turns universal indicator red.
+
+[QP 4]
+(i) Identify the type of reaction that occurs when SCl₂ is added to water.
+… [1]
+
+[P2 评分标准 · MS 7]
+2(a)(i) hydrolysis 〔1〕
+
+页图  pages/s24_21/qp04.png  pages/s24_21/ms07.png
+
+────────────────────────────────────────────────────────────────────
+s24_21/Q2(a)(ii)  |  9701/21 M/J 2024 Q2(a)(ii)  |  1 分
+考纲  9.2
+考法  类比SCl₂须室温液态且遇水发烟，选SiCl₄或PCl₃。
+
+[共用条件 · QP 4]
+2 (a) Sulfur chloride, SCl₂, is a liquid at room temperature. When SCl₂ is added to water, misty
+fumes are seen and a solution is made that turns universal indicator red.
+
+[QP 4]
+(ii) Name a chloride of a different Period 3 element that is also a liquid at room temperature
+and produces misty fumes when added to water.
+… [1]
+
+[P2 评分标准 · MS 7]
+2(a)(ii) silicon(IV) chloride / silicon tetrachloride 〔1〕
+ALLOW phosphorus(III) chloride / phosphorus trichloride
+
+页图  pages/s24_21/qp04.png  pages/s24_21/ms07.png
+
+────────────────────────────────────────────────────────────────────
+s24_21/Q2(b)(i)  |  9701/21 M/J 2024 Q2(b)(i)  |  2 分
+考纲  3.7
+考法  每条S–Cl键各有一点一叉，S留两孤对，每个Cl留三孤对。
+
+[共用条件 · QP 4]
+(b) A molecule of SCl₂ contains two S–Cl covalent bonds.
+
+[QP 4]
+(i) Complete the dot-and-cross diagram in Fig. 2.1 to show the arrangement of the outer
+electrons in a molecule of SCl₂.
+Use × to show electrons from the chlorine atoms.
+Use ● to show electrons from the sulfur atom.
+Cl S Cl
+Fig. 2.1
+[2]
+
+[P2 评分标准 · MS 7]
+2(b)(i) M1 1 shared pair of electrons between each S-Cl shown as •✗ 〔2〕
+M2 6 non-bonding electrons around each Cl shown as ✗ AND 4 non-bonding electrons around S shown as •
+
+页图  pages/s24_21/qp04.png  pages/s24_21/ms07.png
+
+────────────────────────────────────────────────────────────────────
+s24_21/Q2(b)(ii)  |  9701/21 M/J 2024 Q2(b)(ii)  |  2 分
+考纲  3.5
+考法  S周围两键两孤对，折线形，MS给103–105°。
+
+[共用条件 · QP 4]
+(b) A molecule of SCl₂ contains two S–Cl covalent bonds.
+
+[QP 4]
+(ii) Predict the shape of, and bond angle in, a molecule of SCl₂ by using VSEPR theory.
+shape …
+bond angle …
+[2]
+
+[P2 评分标准 · MS 7]
+2(b)(ii) M1 shape non-linear 〔2〕
+M2 bond angle 103–105(°)
+
+页图  pages/s24_21/qp04.png  pages/s24_21/ms07.png
+
+────────────────────────────────────────────────────────────────────
+s24_21/Q2(c)(i)  |  9701/21 M/J 2024 Q2(c)(i)  |  1 分
+考纲  6.1
+考法  Mg₃N₂电中性，Mg为+2，N为−3。
+
+[共用条件 · QP 4]
+(c) Solid magnesium nitride, Mg₃N₂, is a crystalline solid.
+
+[QP 4]
+(i) Deduce the oxidation numbers of magnesium and nitrogen in magnesium nitride to
+complete Table 2.1.
+Table 2.1
+oxidation number in Mg₃N₂
+magnesium
+nitrogen
+[1]
+
+[P2 评分标准 · MS 7]
+2(c)(i) oxidation number in Mg₃N₂ 〔1〕
+magnesium (+)II/ 2(+)
+nitrogen –III/ 3 –
+Both correct for one mark
+
+页图  pages/s24_21/qp04.png  pages/s24_21/ms07.png
+
+────────────────────────────────────────────────────────────────────
+s24_21/Q2(c)(ii)  |  9701/21 M/J 2024 Q2(c)(ii)  |  1 分
+考纲  2.3 · 10.1
+考法  氮化镁水解配6H₂O，生成3Mg(OH)₂与2NH₃。
+
+[共用条件 · QP 4]
+(c) Solid magnesium nitride, Mg₃N₂, is a crystalline solid.
+
+[QP 5]
+(ii) Magnesium nitride reacts with an excess of water to produce ammonia and
+magnesium hydroxide only. Construct an equation to describe this reaction.
+… [1]
+
+[P2 评分标准 · MS 7]
+2(c)(ii) Mg3N2 + 6H2O → 3Mg(OH)2 + 2NH3 〔1〕
+
+页图  pages/s24_21/qp04.png  pages/s24_21/qp05.png  pages/s24_21/ms07.png
+
+────────────────────────────────────────────────────────────────────
+s24_21/Q2(c)(iii)  |  9701/21 M/J 2024 Q2(c)(iii)  |  2 分
+考纲  7.2 · 12.1
+考法  将碱性落实到OH⁻来源，NH₃接受水的质子或少量Mg(OH)₂解离。
+
+[共用条件 · QP 4]
+(c) Solid magnesium nitride, Mg₃N₂, is a crystalline solid.
+
+[QP 5]
+(iii) Explain why the solution produced in the reaction in (c)(ii) has a pH greater than 7. Refer
+to the products of the reaction in your answer.
+… [2]
+
+[P2 评分标准 · MS 7]
+2(c)(iii) M1 due to OH⁻(aq) 〔2〕
+M2 EITHER acid-base reaction of water by ammonia OR dissociation of (some) Mg(OH)2
+
+页图  pages/s24_21/qp04.png  pages/s24_21/qp05.png  pages/s24_21/ms07.png
+
+────────────────────────────────────────────────────────────────────
+s24_21/Q2(d)(i)  |  9701/21 M/J 2024 Q2(d)(i)  |  1 分
+考纲  2.3 · 4.2
+考法  从交替层网数B和N原子比例，最简式BN。
+
+[共用条件 · QP 5]
+(d) Boron nitride is a white solid that melts above 2900 °C.
+Fig. 2.2 shows part of the lattice structure of a crystal of boron nitride.
+boron atom
+nitrogen atom
+van der Waals’ forces
+covalent bond
+Fig. 2.2
+
+[QP 5]
+(i) Use Fig. 2.2 to deduce the empirical formula of boron nitride.
+… [1]
+
+[P2 评分标准 · MS 7]
+2(d)(i) BN 〔1〕
+
+页图  pages/s24_21/qp05.png  pages/s24_21/ms07.png
+
+────────────────────────────────────────────────────────────────────
+s24_21/Q2(d)(ii)  |  9701/21 M/J 2024 Q2(d)(ii)  |  1 分
+考纲  4.2
+考法  层内强共价键、层间弱作用，与石墨同类。
+
+[共用条件 · QP 5]
+(d) Boron nitride is a white solid that melts above 2900 °C.
+Fig. 2.2 shows part of the lattice structure of a crystal of boron nitride.
+boron atom
+nitrogen atom
+van der Waals’ forces
+covalent bond
+Fig. 2.2
+
+[QP 5]
+(ii) Suggest the identity of another crystalline solid that has atoms arranged in layers similar
+to that of solid boron nitride.
+… [1]
+
+[P2 评分标准 · MS 7]
+2(d)(ii) graphite 〔1〕
+
+页图  pages/s24_21/qp05.png  pages/s24_21/ms07.png
+
+────────────────────────────────────────────────────────────────────
+s24_21/Q3(a)  |  9701/21 M/J 2024 Q3(a)  |  2 分
+考纲  7.1
+考法  定义要同时写平衡移动和减小外界改变的影响。
+
+[QP 6]
+3 (a) Define Le Chatelier’s principle.
+… [2]
+
+[P2 评分标准 · MS 8]
+3(a) M1 (if a change in conditions occurs) the equilibrium shifts 〔2〕
+M2 to minimise the change in conditions
+
+页图  pages/s24_21/qp06.png  pages/s24_21/ms08.png
+
+────────────────────────────────────────────────────────────────────
+s24_21/Q3(b)  |  9701/21 M/J 2024 Q3(b)  |  3 分
+考纲  7.1
+考法  放热络合升温左移，红色变浅，FeSCN²⁺浓度和Kc均降低。
+
+[QP 6]
+(b) Reaction 1 describes the reversible reaction between yellow Fe³⁺(aq) and colourless
+SCN⁻(aq) to produce red FeSCN²⁺(aq).
+reaction 1 Fe³⁺(aq) + SCN⁻(aq) ⇌ FeSCN²⁺(aq) ∆H = –x kJ mol⁻¹
+yellow colourless red
+A mixture of Fe³⁺(aq), SCN⁻(aq) and FeSCN²⁺(aq) is at equilibrium at 20 °C.
+The temperature of this mixture is then increased to 50 °C and allowed to reach equilibrium.
+Deduce the changes that occur, if any, in the equilibrium mixture at 50 °C compared to the
+equilibrium mixture at 20 °C.
+• change in appearance
+• change in relative concentration of FeSCN²⁺(aq)
+• change in value of the equilibrium constant, Kc
+[3]
+
+[P2 评分标准 · MS 8]
+3(b) M1 change in appearance 〔3〕
+paler red / more yellow / less orange
+M2 change in relative concentration of FeSCN²⁺(aq)
+lower
+M3 change in value of the equilibrium constant, Kc
+lower
+
+页图  pages/s24_21/qp06.png  pages/s24_21/ms08.png
+
+────────────────────────────────────────────────────────────────────
+s24_21/Q3(c)(i)  |  9701/21 M/J 2024 Q3(c)(i)  |  2 分
+考纲  7.1 · 2.4
+考法  平衡游离SCN⁻加回络合量得初始浓度，按等量投料乘0.025 L得Fe³⁺为4.00×10⁻⁵ mol。
+
+[共用条件 · QP 7]
+(c) In another experiment, equimolar amounts of Fe³⁺(aq) and SCN⁻(aq) are mixed together and
+allowed to reach equilibrium. The total volume of the mixture is 25.0 cm³.
+reaction 1 Fe³⁺(aq) + SCN⁻(aq) ⇌ FeSCN²⁺(aq)
+At equilibrium the mixture contains:
+• [SCN⁻] = 1.30 × 10⁻³ mol dm⁻³
+• [FeSCN²⁺] = 0.300 × 10⁻³ mol dm⁻³.
+
+[QP 7]
+(i) Calculate the initial amount, in mol, of Fe³⁺(aq) added to SCN⁻(aq) to produce this
+mixture.
+initial amount of Fe³⁺(aq) = … mol [2]
+
+[P2 评分标准 · MS 8]
+3(c)(i) M1 deduce the concentration of SCN⁻ present in initial mixture 〔2〕
+[SCN⁻ eq’m] = [Fe³⁺ eq’m] = [original SCN⁻] – [FeSCN²⁺ produced]
+1.30 × 10⁻³ + 0.300 × 10⁻³ = 1.60 × 10⁻³ mol dm⁻³
+M2 find initial amount of Fe³⁺ initially
+M1 × 25 / 1000 = amount of Fe³⁺ added initially = 4.00 × 10⁻⁵ (mol)
+
+页图  pages/s24_21/qp07.png  pages/s24_21/ms08.png
+
+────────────────────────────────────────────────────────────────────
+s24_21/Q3(c)(ii)  |  9701/21 M/J 2024 Q3(c)(ii)  |  2 分
+考纲  7.1
+考法  等量投料且1∶1消耗，两游离离子平衡浓度均1.30×10⁻³，Kc=178 dm³ mol⁻¹。
+
+[共用条件 · QP 7]
+(c) In another experiment, equimolar amounts of Fe³⁺(aq) and SCN⁻(aq) are mixed together and
+allowed to reach equilibrium. The total volume of the mixture is 25.0 cm³.
+reaction 1 Fe³⁺(aq) + SCN⁻(aq) ⇌ FeSCN²⁺(aq)
+At equilibrium the mixture contains:
+• [SCN⁻] = 1.30 × 10⁻³ mol dm⁻³
+• [FeSCN²⁺] = 0.300 × 10⁻³ mol dm⁻³.
+
+[QP 7]
+(ii) Calculate Kc for reaction 1 and state its units.
+Show your working.
+Kc = …
+units …
+[2]
+
+[P2 评分标准 · MS 8]
+3(c)(ii) M1 value for Kc = 178 〔2〕
+M2 units = mol⁻¹ dm³
+
+页图  pages/s24_21/qp07.png  pages/s24_21/ms08.png
+
+────────────────────────────────────────────────────────────────────
+s24_21/Q4(a)  |  9701/21 M/J 2024 Q4(a)  |  2 分
+考纲  5.1
+考法  生成焓定义同时交代标准态单质、生成1 mol化合物和焓变。
+
+[QP 8]
+4 (a) Define enthalpy change of formation.
+… [2]
+
+[P2 评分标准 · MS 9]
+4(a) M1 (enthalpy change / energy change) when one mole of a compound / substance is formed 〔2〕
+M2 from its elements in their standard states
+
+页图  pages/s24_21/qp08.png  pages/s24_21/ms09.png
+
+────────────────────────────────────────────────────────────────────
+s24_21/Q4(b)(i)  |  9701/21 M/J 2024 Q4(b)(i)  |  2 分
+考纲  5.1
+考法  生成1 mol CO用½O₂，生成1 mol Fe₂O₃用1½O₂，标明各物态。
+
+[共用条件 · QP 8]
+(b) Iron is made when iron(III) oxide is heated with carbon monoxide, as shown by reaction 2.
+reaction 2 Fe₂O₃ + 3CO → 2Fe + 3CO₂
+Table 4.1 shows enthalpy change of formation data measured at 298 K and 101 kPa.
+Table 4.1
+substance equation value for ∆Ho / kJ mol⁻¹
+f
+Fe₂O₃ –824.2
+CO –110.5
+CO₂ C(s) + O₂(g) → CO₂(g) –393.5
+
+[QP 8]
+(i) Complete Table 4.1 by adding equations with relevant state symbols to represent:
+• standard enthalpy change of formation for Fe₂O₃
+• standard enthalpy change of formation for CO.
+[2]
+
+[P2 评分标准 · MS 9]
+4(b)(i) equation for reaction ∆Hformation 〔2〕
+Fe2O3 ₃ –824.2
+2Fe (s) + ₂O2 (g) → Fe2O3 (s)
+CO ₁ –110.5
+C (s) + ₂O2 (g) → CO (g)
+CO2 C (s) + O2 (g) → CO2 (g) –393.5
+
+页图  pages/s24_21/qp08.png  pages/s24_21/ms09.png
+
+────────────────────────────────────────────────────────────────────
+s24_21/Q4(b)(ii)  |  9701/21 M/J 2024 Q4(b)(ii)  |  2 分
+考纲  5.2
+考法  产物总生成焓减反应物，CO和CO₂均乘3，Fe为0，得−24.8 kJ mol⁻¹。
+
+[共用条件 · QP 8]
+(b) Iron is made when iron(III) oxide is heated with carbon monoxide, as shown by reaction 2.
+reaction 2 Fe₂O₃ + 3CO → 2Fe + 3CO₂
+Table 4.1 shows enthalpy change of formation data measured at 298 K and 101 kPa.
+Table 4.1
+substance equation value for ∆Ho / kJ mol⁻¹
+f
+Fe₂O₃ –824.2
+CO –110.5
+CO₂ C(s) + O₂(g) → CO₂(g) –393.5
+
+[QP 8]
+(ii) Use the data in Table 4.1 to calculate the enthalpy change of reaction, ∆Hr , in kJ mol⁻¹,
+for reaction 2.
+Show your working.
+∆Hr = … kJ mol⁻¹ [2]
+
+[P2 评分标准 · MS 9]
+4(b)(ii) ∆Hreaction = –∆HFe2O3 – (3 × –∆HCO) + (3 × –∆HCO2) 〔2〕
+= –(–824.2) – (3 × –110.5) + (3 × –393.5)
+= –24.8 kJ mol⁻¹
+· evidence of use of correct expression and / or any rearrangement of only these bond energy values
+· use correct stoichiometry for thesebond energy values only
+· calculate their expression correctly provided the expression uses only addition / subtraction and all 3 values
+
+页图  pages/s24_21/qp08.png  pages/s24_21/ms09.png
+
+────────────────────────────────────────────────────────────────────
+s24_21/Q5(a)  |  9701/21 M/J 2024 Q5(a)  |  1 分
+考纲  3.4
+考法  共价键定义要写两个原子核与共用电子对间的静电吸引。
+
+[共用条件 · QP 9]
+5 Hydrocarbon molecules contain covalent bonds.
+
+[QP 9]
+(a) Define covalent bond.
+… [1]
+
+[P2 评分标准 · MS 10]
+5(a) (electrostatic) attraction between nuclei of two atoms and shared pair of electrons 〔1〕
+
+页图  pages/s24_21/qp09.png  pages/s24_21/ms10.png
+
+────────────────────────────────────────────────────────────────────
+s24_21/Q5(b)(i)  |  9701/21 M/J 2024 Q5(b)(i)  |  1 分
+考纲  13.3
+考法  双键中两个碳均为sp²杂化。
+
+[共用条件 · QP 9]
+5 Hydrocarbon molecules contain covalent bonds.
+(b) A C=C bond in an alkene is made from a σ bond and a π bond.
+
+[QP 9]
+(i) Identify the hybridisation of the carbon atoms in a C=C bond in an alkene.
+… [1]
+
+[P2 评分标准 · MS 10]
+5(b)(i) sp² 〔1〕
+
+页图  pages/s24_21/qp09.png  pages/s24_21/ms10.png
+
+────────────────────────────────────────────────────────────────────
+s24_21/Q5(b)(ii)  |  9701/21 M/J 2024 Q5(b)(ii)  |  2 分
+考纲  13.3 · 3.4
+考法  σ沿轴正面重叠，π由未杂化p轨道侧向重叠，图上须标两类。
+
+[共用条件 · QP 9]
+5 Hydrocarbon molecules contain covalent bonds.
+(b) A C=C bond in an alkene is made from a σ bond and a π bond.
+
+[QP 9]
+(ii) Draw labelled diagrams to show, in terms of orbital overlap, how the σ and π bonds are
+made in a C=C bond.
+σ bond
+π bond
+[2]
+
+[P2 评分标准 · MS 10]
+5(b)(ii) M1 𝜎 bond – diagram showing how 𝜎 bond is made from direct overlap of orbitals i.e. 〔2〕
+OR
+M2 𝜋 bond - diagram showing how 𝜋 bond is made from sideways overlap of 2× p– orbitals i.e.
+OR OR
+
+页图  pages/s24_21/qp09.png  pages/s24_21/ms10.png
+
+────────────────────────────────────────────────────────────────────
+s24_21/Q5(c)(i)  |  9701/21 M/J 2024 Q5(c)(i)  |  1 分
+考纲  3.4 · 14.2
+考法  π电子离核较远，吸引较弱，更易参与亲电加成。
+
+[共用条件 · QP 9]
+5 Hydrocarbon molecules contain covalent bonds.
+(c) In electrophilic reactions involving alkenes the π bond of C=C is broken.
+
+[QP 9]
+(i) Suggest one difference between σ and π bonds that explains why the π bond is broken
+in electrophilic addition reactions involving alkenes.
+… [1]
+
+[P2 评分标准 · MS 10]
+5(c)(i) EITHER (pair of) electrons in 𝜋 bond are further away from the nuclei so weaker attraction 〔1〕
+OR (pair of) electrons in 𝜎 bond are closer to the two nuclei so stronger attraction
+
+页图  pages/s24_21/qp09.png  pages/s24_21/ms10.png
+
+────────────────────────────────────────────────────────────────────
+s24_21/Q5(c)(ii)  |  9701/21 M/J 2024 Q5(c)(ii)  |  4 分
+考纲  14.2
+考法  2-甲基丙烯经三级碳正离子生成2-溴-2-甲基丙烷。MS文字漏甲基，按原图保留四个碳。
+
+[共用条件 · QP 9]
+5 Hydrocarbon molecules contain covalent bonds.
+(c) In electrophilic reactions involving alkenes the π bond of C=C is broken.
+
+[QP 9]
+(ii) Complete Fig. 5.1 to show the mechanism for the electrophilic addition of hydrogen
+bromide to 2-methylpropene to produce the major organic product.
+Include charges, dipoles, lone pairs of electrons and curly arrows, as appropriate.
+H CH₃
+H C C CH₃
+H Br
+Fig. 5.1
+[4]
+
+[P2 评分标准 · MS 11]
+5(c)(ii) CH₃ H CH H CH H 〔4〕
+3 3
+H₃C C C H + H C C C H
+H₃C C C H ₃
+H Br H
+H Br –
+Br
+M1 arrow from = of C=C to H of H-Br
+M2 correct dipole on H-Br AND arrow from H-Br bond to Br
+M3 correct intermediate AND 2-bromopropane
+M4 arrow from lone pair on Br — to C⁺ of their intermediate (with +ve or δ+ charge)
+
+页图  pages/s24_21/qp09.png  pages/s24_21/ms11.png
+
+────────────────────────────────────────────────────────────────────
+s24_21/Q6(a)(i)  |  9701/21 M/J 2024 Q6(a)(i)  |  1 分
+考纲  13.4
+考法  立体异构定义中先写结构式相同，再点明基团空间排布不同。
+
+[共用条件 · QP 10]
+6 (a) V shows stereoisomerism.
+V
+O
+O
+O
+Fig. 6.1
+
+[QP 10]
+(i) Explain what is meant by stereoisomerism.
+… [1]
+
+[P2 评分标准 · MS 11]
+6(a)(i) (molecules with the) same structural formula (and same molecular formula) with different arrangement of atoms / groups in 〔1〕
+space
+
+页图  pages/s24_21/qp10.png  pages/s24_21/ms11.png
+
+────────────────────────────────────────────────────────────────────
+s24_21/Q6(a)(ii)  |  9701/21 M/J 2024 Q6(a)(ii)  |  2 分
+考纲  13.4
+考法  V有两手性中心和一处可呈几何异构的双键，2³=8。
+
+[共用条件 · QP 10]
+6 (a) V shows stereoisomerism.
+V
+O
+O
+O
+Fig. 6.1
+
+[QP 10]
+(ii) Deduce the number of stereoisomers of V. Explain your reasoning.
+… [2]
+
+[P2 评分标准 · MS 11]
+6(a)(ii) M1 number of stereoisomers = 8 〔2〕
+M2 reasoning: 2 chiral centres AND 1 C=C (producing a cis-and trans or geometrical pair)
+
+页图  pages/s24_21/qp10.png  pages/s24_21/ms11.png
+
+────────────────────────────────────────────────────────────────────
+s24_21/Q6(a)(iii)  |  9701/21 M/J 2024 Q6(a)(iii)  |  1 分
+考纲  13.1
+考法  逐个数骨架折点和端点，补足氢得C₁₃H₂₀O₃。
+
+[共用条件 · QP 10]
+6 (a) V shows stereoisomerism.
+V
+O
+O
+O
+Fig. 6.1
+
+[QP 10]
+(iii) Deduce the molecular formula of V.
+… [1]
+
+[P2 评分标准 · MS 11]
+6(a)(iii) C13H20O3 〔1〕
+
+页图  pages/s24_21/qp10.png  pages/s24_21/ms11.png
+
+────────────────────────────────────────────────────────────────────
+s24_21/Q6(a)(iv)  |  9701/21 M/J 2024 Q6(a)(iv)  |  1 分
+考纲  13.1
+考法  酯、酮、烯烃三个官能团，酯内羰基不能再单列为酮。
+
+[共用条件 · QP 10]
+6 (a) V shows stereoisomerism.
+V
+O
+O
+O
+Fig. 6.1
+
+[QP 10]
+(iv) Name all the functional groups present in V.
+… [1]
+
+[P2 评分标准 · MS 11]
+6(a)(iv) ester AND carbonyl / ketone AND C=C (bond) / alkene 〔1〕
+
+页图  pages/s24_21/qp10.png  pages/s24_21/ms11.png
+
+────────────────────────────────────────────────────────────────────
+s24_21/Q6(b)(i)  |  9701/21 M/J 2024 Q6(b)(i)  |  1 分
+考纲  21.1 · 17.1 · 14.2
+考法  比较W与V，T同时还原酮羰基和烯键，两处均要说明。
+
+[共用条件 · QP 11]
+(b) Fig. 6.2 shows two reactions involving V.
+V
+O
+O
+reaction 1 O reaction 2
++ reagent T + reagent U
+W X
+OH OH
+O O
+O O
+Fig. 6.2
+
+[QP 11]
+(i) Identify the role of reagent T for each functional group that reacts in reaction 1.
+… [1]
+
+[P2 评分标准 · MS 11]
+6(b)(i) reducing agent for C=O AND C=C 〔1〕
+
+页图  pages/s24_21/qp11.png  pages/s24_21/ms11.png
+
+────────────────────────────────────────────────────────────────────
+s24_21/Q6(b)(ii)  |  9701/21 M/J 2024 Q6(b)(ii)  |  1 分
+考纲  17.1 · 21.1
+考法  V到X只还原酮，保留烯键和酯基，选NaBH₄。
+
+[共用条件 · QP 11]
+(b) Fig. 6.2 shows two reactions involving V.
+V
+O
+O
+reaction 1 O reaction 2
++ reagent T + reagent U
+W X
+OH OH
+O O
+O O
+Fig. 6.2
+
+[QP 11]
+(ii) Suggest the identity of reagent U in reaction 2.
+… [1]
+
+[P2 评分标准 · MS 11]
+6(b)(ii) sodium borohydride / NaBH4 〔1〕
+
+页图  pages/s24_21/qp11.png  pages/s24_21/ms11.png
+
+────────────────────────────────────────────────────────────────────
+s24_21/Q6(c)(i)  |  9701/21 M/J 2024 Q6(c)(i)  |  2 分
+考纲  22.2 · 2.3
+考法  Y生成甲醇后Q剩12个碳，M峰高100，M+1为13.2。
+
+[共用条件 · QP 12]
+(c) Both functional groups in one molecule of Y react with an inorganic reagent to form one
+molecule of Q and one molecule of methanol, CH₃OH, as shown in Fig. 6.3.
+Y
+O
+O inorganic reagent
+Q + CH₃OH
+O
+Fig. 6.3
+
+[QP 12]
+(i) Part of the mass spectrum for Q is shown in Fig. 6.4. Only peaks with m / e greater than
+198 are shown.
+relative 100
+abundance
+x
+198 199 200 201
+m/e
+Fig. 6.4
+Calculate the relative abundance, x, of the peak at m / e = 201.
+Show your working.
+x = … [2]
+
+[P2 评分标准 · MS 11]
+6(c)(i) M1 deduce n = 12 (from Y – 1C (in methanol)) 〔2〕
+M2 (100 × x) ÷ (1.1 × 100) = 12 (so) x = 13.2
+
+页图  pages/s24_21/qp12.png  pages/s24_21/ms11.png
+
+────────────────────────────────────────────────────────────────────
+s24_21/Q6(c)(ii)  |  9701/21 M/J 2024 Q6(c)(ii)  |  1 分
+考纲  17.1
+考法  Y中酮给DNPH橙色沉淀，只有羟基的Q无沉淀。
+
+[共用条件 · QP 12]
+(c) Both functional groups in one molecule of Y react with an inorganic reagent to form one
+molecule of Q and one molecule of methanol, CH₃OH, as shown in Fig. 6.3.
+Y
+O
+O inorganic reagent
+Q + CH₃OH
+O
+Fig. 6.3
+
+[QP 12]
+(ii) Q contains only hydroxyl functional groups.
+Complete Table 6.1 to show the observations that occur when 2,4-dinitrophenylhydrazine
+(2,4-DNPH reagent) is added to separate samples of Y and Q.
+Table 6.1
+observation on addition of 2,4-DNPH reagent
+Y
+Q
+[1]
+
+[P2 评分标准 · MS 12]
+6(c)(ii) 〔1〕
+observation on addition of 2,4–DNPH
+Y orange precipitate
+Q no precipitate
+Both correct for one mark
+
+页图  pages/s24_21/qp12.png  pages/s24_21/ms12.png
+
+────────────────────────────────────────────────────────────────────
+s24_21/Q6(c)(iii)  |  9701/21 M/J 2024 Q6(c)(iii)  |  2 分
+考纲  16.1 · 2.4
+考法  标况44.8 cm³为0.0020 mol H₂，每两个羟基放一个H₂，故Q含两个羟基。
+
+[共用条件 · QP 12]
+(c) Both functional groups in one molecule of Y react with an inorganic reagent to form one
+molecule of Q and one molecule of methanol, CH₃OH, as shown in Fig. 6.3.
+Y
+O
+O inorganic reagent
+Q + CH₃OH
+O
+Fig. 6.3
+
+[QP 13]
+(iii) Under certain conditions, 0.0020 mol of Q reacts with an excess of sodium to produce a
+total of 44.8 cm³ of gas at s.t.p.
+Calculate the number of hydroxyl groups present in a molecule of Q.
+Show your working.
+number of hydroxyl groups = … [2]
+
+[P2 评分标准 · MS 12]
+6(c)(iii) ROH + Na → RONa + 1 / 2H2 〔2〕
+(0.002 mol Q produced 0.002 mol H2 gas so) 2 OH groups
+M1 answer indicates that OH group(s) in Q react with Na to produce the H2 in the ratio 1 mol OH : ½ mol H2
+M2 uses data to show 2OH groups
+
+页图  pages/s24_21/qp12.png  pages/s24_21/qp13.png  pages/s24_21/ms12.png
+
+────────────────────────────────────────────────────────────────────
+s24_21/Q6(c)(iv)  |  9701/21 M/J 2024 Q6(c)(iv)  |  2 分
+考纲  22.1
+考法  只比较1500 cm⁻¹以上，Y有C=O峰，Q有醇O–H宽峰，分别说明另一谱缺失。
+
+[共用条件 · QP 12]
+(c) Both functional groups in one molecule of Y react with an inorganic reagent to form one
+molecule of Q and one molecule of methanol, CH₃OH, as shown in Fig. 6.3.
+Y
+O
+O inorganic reagent
+Q + CH₃OH
+O
+Fig. 6.3
+
+[QP 13]
+(iv) Use Table 6.2 to describe and explain two differences between the infrared spectrum of
+Y and Q in the region above 1500 cm⁻¹.
+… [2]
+Table 6.2
+bond functional groups containing the bond characteristic infrared absorption range
+(in wavenumbers)/cm⁻¹
+C–O hydroxy, ester 1040–1300
+C=C aromatic compound, alkene 1500–1680
+C=O amide 1640–1690
+carbonyl, carboxyl 1670–1740
+ester 1710–1750
+C≡N nitrile 2200–2250
+C–H alkane 2850–2950
+N–H amine, amide 3300–3500
+O–H carboxyl 2500–3000
+hydroxy 3200–3650
+
+[P2 评分标准 · MS 12]
+6(c)(iv) M1 Y will have absorption / peak / trough between 1670–1740 due to C=O (Q will not) 〔2〕
+M2 Q will have absorption / peak / trough between 3200–3600 due to O-H (Y will not)
+
+页图  pages/s24_21/qp12.png  pages/s24_21/qp13.png  pages/s24_21/ms12.png

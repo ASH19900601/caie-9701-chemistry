@@ -1,0 +1,814 @@
+9701/12 O/N 2021  |  P1  |  40 marks on QP
+QP  pdf/9701_w21_qp_12.pdf
+MS  pdf/9701_w21_ms_12.pdf
+题卷与 MS 由 PDF 文本层转写。结构式、弯箭头、上下标、分式、图谱及表格位置请核对页图。
+页码从 1 开始。页图路径相对索引根目录。〔数字〕为 MS 分值栏，题面分数保留原印刷值。
+
+────────────────────────────────────────────────────────────────────
+w21_12/Q1  |  9701/12 O/N 2021 Q1  |  1 分
+考纲  2.3
+考法  碳氢氧百分含量除原子量求最简式
+
+[QP 2]
+1 Compound X consists of 40.0% carbon, 6.7% hydrogen and 53.3% oxygen by mass.
+What is the empirical formula of compound X?
+A CH2O B C2H2O C C2H4O D CHO
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/w21_12/qp02.png  pages/w21_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w21_12/Q2  |  9701/12 O/N 2021 Q2  |  1 分
+考纲  2.2
+考法  元素单质按分子原子数换算粒子量
+
+[QP 2]
+2 Which statement is correct?
+A 1.0g of hydrogen gas contains 3.0 × 10²³ atoms.
+B 4.0g of helium gas contains 1.2 × 10²⁴ atoms.
+C 16g of methane gas contains 3.0 × 10²⁴ atoms.
+D 44g of carbon dioxide gas contains 6.0 × 10²³ atoms.
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/w21_12/qp02.png  pages/w21_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w21_12/Q3  |  9701/12 O/N 2021 Q3  |  1 分
+考纲  1.1
+考法  锝同位素核子数为质子中子之和
+
+[QP 2]
+3 Technetium (Tc) is a second row transition element that does not occur naturally on Earth. One of
+its isotopes has 56 neutrons.
+What is the nucleon number of this isotope?
+A 43 B 56 C 99 D 112
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/w21_12/qp02.png  pages/w21_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w21_12/Q4  |  9701/12 O/N 2021 Q4  |  1 分
+考纲  1.3
+考法  氮第二层三个单占轨道多于成对电子
+
+[QP 2]
+4 Which atom has more unpaired electrons than paired electrons in orbitals of principal quantum
+number 2?
+A carbon
+B nitrogen
+C oxygen
+D fluorine
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/w21_12/qp02.png  pages/w21_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w21_12/Q5  |  9701/12 O/N 2021 Q5  |  1 分
+考纲  3.5
+考法  中心原子价层电子对推空间形状
+
+[QP 3]
+5 Atom X is the central atom in a molecule.
+In this molecule, atom X has four pairs of valence electrons in its outer shell.
+The four pairs of valence electrons include at least one bond pair and at least one lone pair.
+What could be a possible shape for the molecule?
+A linear
+B non-linear
+C trigonal bipyramidal
+D trigonal planar
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/w21_12/qp03.png  pages/w21_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w21_12/Q6  |  9701/12 O/N 2021 Q6  |  1 分
+考纲  3.6
+考法  键偶极矢量求和甲醛整体极性最大
+
+[QP 3]
+6 Which molecule has the largest overall dipole?
+A B C D
+Cl Cl H Cl
+C C O C O C O C O
+Cl Cl H Cl
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/w21_12/qp03.png  pages/w21_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w21_12/Q7  |  9701/12 O/N 2021 Q7  |  1 分
+考纲  3.6
+考法  氢键强度与电子数影响沸点排序
+
+[QP 3]
+7 The strength of hydrogen bonding increases as the electronegativity of the element bonded to
+hydrogen increases.
+Some information for a range of hydrides is given.
+hydride boiling point
+/K
+PH3 185
+HCl 188
+HF 293
+H2O 373
+Which statement and reason about these hydrides is correct?
+A The boiling point of PH3 is much lower than the boiling point of H2O because PH3 does not
+form hydrogen bonds or instantaneous dipole-induced dipole forces between its molecules.
+B The boiling point of HF is higher than the boiling point of HCl because the bond energy of
+H–F is greater than the bond energy of H–Cl.
+C The boiling point of H2O is higher than the boiling point of HF because each hydrogen bond
+between the H2O molecules is stronger than each hydrogen bond between HF molecules.
+D The boiling points of PH3 and HCl are similar because the molecules of PH3 and HCl have
+the same number of electrons and similar intermolecular forces.
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/w21_12/qp03.png  pages/w21_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w21_12/Q8  |  9701/12 O/N 2021 Q8  |  1 分
+考纲  4.1
+考法  理想气体方程代质量反推摩尔质量
+
+[QP 4]
+8 The general gas equation can be used to calculate the value of the Mr of a gas.
+For a sample of a gas of mass m grams, which expression will give the value of Mr?
+mRT pVRT mpV pV
+A Mr = B Mr = C Mr = D Mr =
+pV m RT mRT
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/w21_12/qp04.png  pages/w21_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w21_12/Q9  |  9701/12 O/N 2021 Q9  |  1 分
+考纲  5.1
+考法  氯化铵生成放热图由反应物量能垒
+
+[QP 4]
+9 The equation for the formation of ammonium chloride is shown.
+NH3(g) + HCl(g) NH4Cl(s) ΔH = –314kJmol⁻¹
+Which diagram shows the correctly labelled reaction pathway diagram for the decomposition of
+ammonium chloride?
+A B
+EA NH₃ + HCl NH₃ + HCl
+energy energy EA
+∆H ∆H
+NH₄Cl NH₄Cl
+progress of reaction progress of reaction
+C D
+NH₄Cl EA NH₄Cl
+energy energy EA
+∆H ∆H
+NH₃ + HCl NH₃ + HCl
+progress of reaction progress of reaction
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/w21_12/qp04.png  pages/w21_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w21_12/Q10  |  9701/12 O/N 2021 Q10  |  1 分
+考纲  6.1
+考法  尾气转化碳升两价氮降两价
+
+[QP 5]
+10 In a catalytic converter in the exhaust system of a car, carbon monoxide is oxidised to carbon
+dioxide, and nitrogen monoxide is reduced to nitrogen.
+What are the changes in oxidation number of carbon and nitrogen in these two processes?
+carbon nitrogen
+A –2 +2
+B –1 +1
+C +1 –1
+D +2 –2
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/w21_12/qp05.png  pages/w21_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w21_12/Q11  |  9701/12 O/N 2021 Q11  |  1 分
+考纲  12.1
+考法  一氧化氮与二氧化氮循环作催化剂
+
+[QP 5]
+11 NO and NO2 are both present in the lower atmosphere as pollutants.
+The reaction sequence shows the production of ozone from oxygen in the lower atmosphere.
+This sequence repeats many times.
+NO2(g) → NO(g) + O(g)
+NO(g) + ½ O2(g) → NO2(g)
+O2(g) + O(g) → O3(g)
+Which statement about this reaction sequence is correct?
+A NO is acting as a catalyst, but NO2 is not acting as a catalyst.
+B NO2 is acting as a catalyst, but NO is not acting as a catalyst.
+C Neither NO nor NO2 are acting as catalysts.
+D Both NO and NO2 are acting as catalysts.
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/w21_12/qp05.png  pages/w21_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w21_12/Q12  |  9701/12 O/N 2021 Q12  |  1 分
+考纲  9.2
+考法  钠磷氧化物加水酸碱互相中和
+
+[QP 5]
+12 A mixture of two Period 3 oxides are added to water. A solution forms with a pH of just below 7.
+What could be the constituents of the mixture?
+A Al2O3 and MgO
+B Na2O and MgO
+C Na2O and P4O10
+D SO3 and P4O10
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/w21_12/qp05.png  pages/w21_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w21_12/Q13  |  9701/12 O/N 2021 Q13  |  1 分
+考纲  10.1
+考法  二族硝酸盐向下热稳定性增加
+
+[QP 6]
+13 Which statement about the compounds of the Group 2 metals is correct?
+A Barium carbonate is less thermally stable than strontium carbonate.
+B Barium sulfate is less soluble than magnesium sulfate.
+C Calcium hydroxide is less soluble than magnesium hydroxide.
+D Calcium nitrate is more thermally stable than strontium nitrate.
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/w21_12/qp06.png  pages/w21_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w21_12/Q14  |  9701/12 O/N 2021 Q14  |  1 分
+考纲  2.4
+考法  钙盐热分解按气体系数换算体积
+
+[QP 6]
+14 A 0.005mol sample of anhydrous calcium carbonate is completely thermally decomposed to give
+100cm³ of gas.
+In a separate experiment carried out under the same conditions, a 0.005mol sample of
+anhydrous calcium nitrate is completely thermally decomposed. The volume of gaseous products
+is measured.
+What total volume of gaseous products is produced from the calcium nitrate?
+A 50cm³ B 100cm³ C 200cm³ D 250cm³
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/w21_12/qp06.png  pages/w21_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w21_12/Q15  |  9701/12 O/N 2021 Q15  |  1 分
+考纲  11.2
+考法  氟离子在卤离子中还原性最弱
+
+[QP 6]
+15 Redox reactions are common in the chemistry of Group 17 elements.
+Which statement is correct?
+A Br⁻ ions will reduce Cl2 but not I2.
+B Cl2 will oxidise Br⁻ ions but not I⁻ ions.
+C F2 is the weakest oxidising agent out of F2, Cl2, Br2 and I2.
+D I⁻ ions are the weakest reducing agent out of F⁻, Cl⁻, Br⁻ and I⁻.
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/w21_12/qp06.png  pages/w21_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w21_12/Q16  |  9701/12 O/N 2021 Q16  |  1 分
+考纲  7.1
+考法  氯化银碘化银溶解平衡常数排序
+
+[QP 7]
+16 Silver chloride and silver iodide form equilibria when added to water.
+AgCl(s) Ag⁺(aq) + Cl⁻(aq) Kc = K1
+AgI(s) Ag⁺(aq) + I⁻(aq) Kc = K2
+Each equilibrium position lies well to the left.
+Silver iodide will not dissolve in aqueous ammonia. Silver chloride will dissolve in aqueous
+ammonia. Another equilibrium is formed.
+Ag⁺(aq) + 2NH3(aq) Ag(NH3)2⁺(aq) Kc = K3
+The position of this equilibrium lies to the right.
+What is the order of magnitude for these three equilibrium constants?
+smallest largest
+A K3 K2 K1
+B K3 K1 K2
+C K2 K1 K3
+D K1 K2 K3
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/w21_12/qp07.png  pages/w21_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w21_12/Q17  |  9701/12 O/N 2021 Q17  |  1 分
+考纲  11.3
+考法  锶焰色红浓硫酸还原产物辨碘盐
+
+[QP 7]
+17 X is the ion of a metal which burns with a red flame.
+Y is an ion that reacts with concentrated H2SO4 to produce H2S.
+What could be the formula of a compound containing X and Y?
+A BaBr2 B BaI2 C SrBr2 D SrI2
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/w21_12/qp07.png  pages/w21_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w21_12/Q18  |  9701/12 O/N 2021 Q18  |  1 分
+考纲  12.1
+考法  区分自然及人为氮氧化物来源
+
+[QP 7]
+18 Oxides of nitrogen are present in the environment due to natural and man-made sources.
+Which row is correct?
+natural source of nitrogen oxides man-made source of nitrogen oxides
+A electrical discharges in the atmosphere internal combustion engines
+B electrical discharges in the atmosphere as a by-product of the Haber process
+C decomposition of dead plants in rivers internal combustion engines
+D decomposition of dead plants in rivers as a by-product of the Haber process
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/w21_12/qp07.png  pages/w21_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w21_12/Q19  |  9701/12 O/N 2021 Q19  |  1 分
+考纲  7.2
+考法  铵离子供质子促进氢氧化镁溶解
+
+[QP 8]
+19 Magnesium hydroxide dissolves in aqueous ammonium chloride, but not in aqueous sodium
+chloride.
+Which statement explains this observation?
+A The ionic radius of the NH4⁺ ion is similar to that of Mg²⁺ but not that of Na⁺.
+B NH4Cl dissociates less fully than NaCl.
+C The Na⁺ and Mg²⁺ ions have the same number of electrons.
+D The NH4⁺ ion can donate a proton.
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/w21_12/qp08.png  pages/w21_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w21_12/Q20  |  9701/12 O/N 2021 Q20  |  1 分
+考纲  13.4
+考法  甾体酯逐环核对二十三碳七手性点
+
+[QP 8]
+20 The formula of hydrocortisone acetate is shown.
+hydrocortisone acetate
+O CH₂OCOCH₃
+CH₃
+HO OH
+CH₃
+O
+Which row is correct?
+number of C atoms number of chiral atoms
+in one molecule in one molecule
+A 22 7
+B 22 8
+C 23 7
+D 23 8
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/w21_12/qp08.png  pages/w21_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w21_12/Q21  |  9701/12 O/N 2021 Q21  |  1 分
+考纲  14.1
+考法  溴甲烷均裂生成中性溴自由基
+
+[QP 8]
+21 Bromomethane, CH3Br, decomposes in the stratosphere forming methyl free radicals and
+bromine free radicals.
+Which row correctly describes this decomposition?
+type of bond fission number of electrons in
+a bromine free radical
+A homolytic 35
+B heterolytic 35
+C homolytic 36
+D heterolytic 36
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/w21_12/qp08.png  pages/w21_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w21_12/Q22  |  9701/12 O/N 2021 Q22  |  1 分
+考纲  13.4 · 2.4
+考法  气体体积推戊烯计入顺反共六种
+
+[QP 9]
+22 Structural and stereoisomerism should be taken into account when answering this question.
+Y is a gaseous hydrocarbon which decolourises aqueous bromine. It contains no rings.
+10.0g of Y occupies a volume of 3.43dm³ under room conditions.
+How many isomeric structures are possible for Y?
+A 4 B 5 C 6 D 7
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/w21_12/qp09.png  pages/w21_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w21_12/Q23  |  9701/12 O/N 2021 Q23  |  1 分
+考纲  14.1
+考法  乙烷氯代链传递一自由基进一出
+
+[QP 9]
+23 Which equation represents a valid propagation step in the chlorination of ethane?
+A C2H5Cl + Cl• → C2H4Cl• + HCl
+B C2H6 + Cl• → C2H5Cl + H•
+C C2H5Cl + H• → C2H5• + HCl
+D C2H5• + Cl• → C2H5Cl
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/w21_12/qp09.png  pages/w21_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w21_12/Q24  |  9701/12 O/N 2021 Q24  |  1 分
+考纲  21.1 · 15.1 · 19.2
+考法  溴丙烷取代成腈再水解制丁酸
+
+[QP 9]
+24 Butanoic acid can be made from 1-bromopropane in two stages.
+stage 1 CH3CH2CH2Br → CH3CH2CH2CN
+stage 2 CH3CH2CH2CN → CH3CH2CH2CO2H
+Which types of reaction are stage 1 and stage 2?
+stage 1 stage 2
+A electrophilic addition hydrolysis
+B electrophilic addition oxidation
+C nucleophilic substitution hydrolysis
+D nucleophilic substitution oxidation
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/w21_12/qp09.png  pages/w21_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w21_12/Q25  |  9701/12 O/N 2021 Q25  |  1 分
+考纲  15.1
+考法  新戊基溴邻碳无氢无法消去
+
+[QP 9]
+25 A halogenoalkane has the molecular formula C5H11Br. The halogenoalkane does not form an
+alkene when treated with ethanolic sodium hydroxide.
+What could be the halogenoalkane?
+A 1-bromo-2-methylbutane
+B 2-bromo-2-methylbutane
+C 3-bromopentane
+D 1-bromo-2,2-dimethylpropane
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/w21_12/qp09.png  pages/w21_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w21_12/Q26  |  9701/12 O/N 2021 Q26  |  1 分
+考纲  16.1
+考法  过量氧化剂回流2-戊醇得甲基酮
+
+[QP 10]
+26 Compound P is heated under reflux with an excess of acidified potassium dichromate(VI) to form
+compound Q.
+Compound Q has a lower boiling point than compound P.
+What could be compound P?
+A 2-methylbutan-1-ol
+B 2-methylbutan-2-ol
+C pentan-1-ol
+D pentan-2-ol
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/w21_12/qp10.png  pages/w21_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w21_12/Q27  |  9701/12 O/N 2021 Q27  |  1 分
+考纲  16.1 · 13.4
+考法  对称3-戊醇脱水仅一对顺反异构
+
+[QP 10]
+27 Structural and stereoisomerism should be taken into account when answering this question.
+An organic compound, X, is dehydrated by heating with concentrated phosphoric(V) acid.
+Only two organic products are formed.
+What could be X?
+A B C D
+OH OH
+OH
+OH OH
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/w21_12/qp10.png  pages/w21_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w21_12/Q28  |  9701/12 O/N 2021 Q28  |  1 分
+考纲  17.1
+考法  羰基及碘仿检验同时阳性选丁酮
+
+[QP 10]
+28 Which compound produces a precipitate with 2,4-dinitrophenylhydrazine reagent and also with
+alkaline aqueous iodine?
+A butan-2-ol
+B butanal
+C butanone
+D pentan-3-one
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/w21_12/qp10.png  pages/w21_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w21_12/Q29  |  9701/12 O/N 2021 Q29  |  1 分
+考纲  18.1 · 16.1
+考法  羟基酸由反应定位羟基及侧链
+
+[QP 11]
+29 Organic compound Z has an alcohol group and a carboxylic acid group.
+Compound Z reacts with magnesium carbonate to make a salt with a relative formula mass of
+230.3.
+Compound Z does not react with acidified potassium manganate(VII).
+What could be the identity of compound Z?
+A 2-hydroxy-2-methylbutanoic acid
+B 2-hydroxy-2-methylpropanoic acid
+C 3-hydroxy-2-methylbutanoic acid
+D 3-hydroxy-2-methylpropanoic acid
+
+[P1 官方答案 · MS 3]
+B
+
+页图  pages/w21_12/qp11.png  pages/w21_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w21_12/Q30  |  9701/12 O/N 2021 Q30  |  1 分
+考纲  22.1
+考法  羟基宽峰无羰基选烯二醇
+
+[QP 11]
+30 The infra-red spectrum of Y is shown.
+100
+transmittance/%
+50
+0
+4000 3000 2000 1500 1000 500
+wavenumber/cm⁻¹
+What could Y be?
+A CH3CO2C2H5
+B CH2(OH)CH=CHCH2OH
+C CH3(CH2)2CO2H
+D CH2(OH)(CH2)2CHO
+
+[P1 官方答案 · MS 3]
+B
+
+页图  pages/w21_12/qp11.png  pages/w21_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w21_12/Q31  |  9701/12 O/N 2021 Q31  |  1 分
+考纲  8.2
+考法  不同温度分布面积相同峰位变化
+
+[共用条件 · QP 12]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 12]
+31 The Boltzmann distribution diagram shows a fixed amount of a gas at two different temperatures,
+T1 and T2.
+T₁
+T₂ activation
+energy
+number of
+particles with
+energy, E
+0
+0 molecular energy, E
+Which statements correctly describe the features of this diagram?
+1 Temperature T1 is lower than temperature T2.
+2 The shaded area indicates the particles that have sufficient energy to react at T2.
+3 The total area under each curve is the same for both temperatures.
+
+[P1 官方答案 · MS 3]
+A
+
+页图  pages/w21_12/qp12.png  pages/w21_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w21_12/Q32  |  9701/12 O/N 2021 Q32  |  1 分
+考纲  7.2
+考法  等浓度酸比较电离程度及酸度
+
+[共用条件 · QP 12]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 13]
+32 Four solutions, each of concentration 0.1moldm⁻³, were tested with a pH meter. The results are
+shown.
+solution formula of acid or base pH
+acid 1 CH3CO2H 4
+acid 2 HNO3 1
+base 1 CH3NH2 11
+base 2 NaOH 14
+Which statements explain these results?
+1 Acid 2 has a lower pH than acid 1 because it is more soluble.
+2 Base 2 has a higher concentration of hydroxide ions in solution than base 1.
+3 Acid 1 dissociates less than acid 2.
+
+[P1 官方答案 · MS 3]
+C
+
+页图  pages/w21_12/qp12.png  pages/w21_12/qp13.png  pages/w21_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w21_12/Q33  |  9701/12 O/N 2021 Q33  |  1 分
+考纲  6.1
+考法  镁与酸置换有价变中和无价变
+
+[共用条件 · QP 12]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 13]
+33 Which reactions are redox reactions?
+1 Mg + 2HCl → MgCl2 + H2
+2 2K2CrO4 + 2H⁺ → K2Cr2O7 + 2K⁺ + H2O
+3 CuCO3 + 2HCl → CuCl2 + H2O + CO2
+
+[P1 官方答案 · MS 3]
+D
+
+页图  pages/w21_12/qp12.png  pages/w21_12/qp13.png  pages/w21_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w21_12/Q34  |  9701/12 O/N 2021 Q34  |  1 分
+考纲  5.1
+考法  四氟化二氮断键吸热形成弯曲自由基
+
+[共用条件 · QP 12]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 13]
+34 When the liquid N2F4 is heated, it decomposes into a single product, X.
+Which statements are correct?
+1 N–F bonds are broken during this decomposition.
+2 The enthalpy change when N2F4 decomposes into X is approximately +160kJmol⁻¹.
+3 Molecules of X are non-linear.
+
+[P1 官方答案 · MS 3]
+C
+
+页图  pages/w21_12/qp12.png  pages/w21_12/qp13.png  pages/w21_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w21_12/Q35  |  9701/12 O/N 2021 Q35  |  1 分
+考纲  9.1
+考法  周期元素物性比较逐项核对
+
+[共用条件 · QP 12]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 13]
+35 The following statements compare some properties of the oxides and chlorides of sodium and
+silicon.
+Which statements are correct?
+1 The melting point of SiCl4 is higher than the melting point of SiO2.
+2 SiCl4 reacts with water, NaCl does not.
+3 The melting point of SiCl4 is lower than the melting point of NaCl.
+
+[P1 官方答案 · MS 3]
+C
+
+页图  pages/w21_12/qp12.png  pages/w21_12/qp13.png  pages/w21_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w21_12/Q36  |  9701/12 O/N 2021 Q36  |  1 分
+考纲  12.1
+考法  氯化铵放氨浓硫酸制氯化氢
+
+[共用条件 · QP 14]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 14]
+36 Which statements about ammonium chloride are correct?
+1 It reacts with hot aqueous sodium hydroxide to produce an alkaline gas.
+2 In solution, it reacts with aqueous silver nitrate to produce a white precipitate.
+3 When solid, it reacts with concentrated sulfuric acid to produce chlorine.
+
+[P1 官方答案 · MS 3]
+B
+
+页图  pages/w21_12/qp14.png  pages/w21_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w21_12/Q37  |  9701/12 O/N 2021 Q37  |  1 分
+考纲  13.4
+考法  对映体实验式官能团结构简式相同
+
+[共用条件 · QP 14]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 14]
+37 What is the same for a pair of optical isomers?
+1 their empirical formula
+2 their functional groups
+3 their structural formula
+
+[P1 官方答案 · MS 3]
+A
+
+页图  pages/w21_12/qp14.png  pages/w21_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w21_12/Q38  |  9701/12 O/N 2021 Q38  |  1 分
+考纲  20.1
+考法  含氧分子式也可写出能加聚的烯
+
+[共用条件 · QP 14]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 14]
+38 Which of the molecular formulae represent at least one compound that can undergo addition
+polymerisation?
+1 C4H8
+2 C2H3Cl
+3 C3H6O
+
+[P1 官方答案 · MS 3]
+A
+
+页图  pages/w21_12/qp14.png  pages/w21_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w21_12/Q39  |  9701/12 O/N 2021 Q39  |  1 分
+考纲  17.1 · 13.4
+考法  羰基还原后检查两侧是否变对称
+
+[共用条件 · QP 14]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 14]
+39 Which of the reactions give products containing a chiral centre?
+1 CH2(OH)COCO2H + an excess of HCN
+2 CH2(OH)COCO2H + an excess of NaBH4
+3 CH2(OH)COCO2H + an excess of LiAlH4
+
+[P1 官方答案 · MS 3]
+B
+
+页图  pages/w21_12/qp14.png  pages/w21_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w21_12/Q40  |  9701/12 O/N 2021 Q40  |  1 分
+考纲  18.2
+考法  丁酸乙酯水解按酸碱判断产物
+
+[共用条件 · QP 14]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 14]
+40 Ethyl butanoate is heated with a dilute aqueous solution of sodium hydroxide.
+Which substances are products of this reaction?
+1 sodium butanoate
+2 water
+3 sodium ethanoate
+
+[P1 官方答案 · MS 3]
+D
+
+页图  pages/w21_12/qp14.png  pages/w21_12/ms03.png

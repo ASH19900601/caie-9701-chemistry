@@ -1,0 +1,794 @@
+9701/11 M/J 2021  |  P1  |  40 marks on QP
+QP  pdf/9701_s21_qp_11.pdf
+MS  pdf/9701_s21_ms_11.pdf
+题卷与 MS 由 PDF 文本层转写。结构式、弯箭头、上下标、分式、图谱及表格位置请核对页图。
+页码从 1 开始。页图路径相对索引根目录。〔数字〕为 MS 分值栏，题面分数保留原印刷值。
+
+────────────────────────────────────────────────────────────────────
+s21_11/Q1  |  9701/11 M/J 2021 Q1  |  1 分
+考纲  2.2
+考法  比较氢原子数先乘每分子含氢数
+
+[QP 2]
+1 Which contains the largest number of hydrogen atoms?
+A 0.10mol of pentane
+B 0.20mol of but-2-ene
+C 1.00mol of hydrogen molecules
+D 6.02 × 10²³ hydrogen atoms
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s21_11/qp02.png  pages/s21_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s21_11/Q2  |  9701/11 M/J 2021 Q2  |  1 分
+考纲  1.3
+考法  氟和镓基态各有一个未成对电子
+
+[QP 2]
+2 In which pair of species do both species have only one unpaired p electron?
+A Ar⁺ and C⁻ B B and Ti⁺ C F and Ga D Se⁻ and Si⁻
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s21_11/qp02.png  pages/s21_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s21_11/Q3  |  9701/11 M/J 2021 Q3  |  1 分
+考纲  3.5
+考法  磷两种氯化物按孤对判断构型
+
+[QP 2]
+3 Phosphorus forms two chlorides. Phosphorus(III) chloride, PCl3, is a covalent liquid.
+Phosphorus(V) chloride is an ionic solid. One of the ions present is [PCl4]⁺.
+What is the shape of the PCl3 molecule and the [PCl4]⁺ ion?
+PCl3 [PCl4]⁺
+A pyramidal square planar
+B pyramidal tetrahedral
+C tetrahedral square planar
+D trigonal planar tetrahedral
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s21_11/qp02.png  pages/s21_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s21_11/Q4  |  9701/11 M/J 2021 Q4  |  1 分
+考纲  5.2
+考法  甲烷生成焓由燃烧焓差求得
+
+[QP 3]
+4 is the standard enthalpy of formation of methane.
+is the standard enthalpy of combustion of carbon.
+is the standard enthalpy of combustion of hydrogen.
+CH4(g) + 2O2(g) CO2(g) + 2H2O(l)
+Which expression is equivalent to ?
+A – +
+B – 2 –
+C – +
+D + 2 –
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s21_11/qp03.png  pages/s21_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s21_11/Q5  |  9701/11 M/J 2021 Q5  |  1 分
+考纲  8.2
+考法  两温度能量分布曲线比较面积
+
+[QP 3]
+5 The diagram shows the Boltzmann distribution for the same gas at two different temperatures, T1
+and T2.
+T₁
+T₂
+y
+0
+0 x
+What is plotted on the y-axis and which line represents the higher temperature?
+plotted on y-axis higher temperature
+A number of molecules T1
+B number of molecules T2
+C molecular energy T1
+D molecular energy T2
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s21_11/qp03.png  pages/s21_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s21_11/Q6  |  9701/11 M/J 2021 Q6  |  1 分
+考纲  2.4
+考法  完全燃烧按气体体积求最低氧质量
+
+[QP 3]
+6 What is the minimum mass of oxygen required to ensure the complete combustion of 12dm³ of
+propane measured under room conditions?
+A 60g B 80g C 120g D 160g
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s21_11/qp03.png  pages/s21_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s21_11/Q7  |  9701/11 M/J 2021 Q7  |  1 分
+考纲  1.4
+考法  氧成对电子排斥使首电离能低于氮
+
+[QP 4]
+7 Why is the first ionisation energy of oxygen less than that of nitrogen?
+A The nitrogen atom has its outer electron in a different subshell.
+B The nuclear charge on the oxygen atom is greater than that on the nitrogen atom.
+C The oxygen atom has a pair of electrons in one p orbital that repel one another.
+D There is more shielding in an oxygen atom.
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s21_11/qp04.png  pages/s21_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s21_11/Q8  |  9701/11 M/J 2021 Q8  |  1 分
+考纲  4.1
+考法  氦粒子小引力弱最接近理想气体
+
+[QP 4]
+8 Which gas would behave most like an ideal gas under room conditions?
+A helium
+B nitrogen
+C ammonia
+D krypton
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s21_11/qp04.png  pages/s21_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s21_11/Q9  |  9701/11 M/J 2021 Q9  |  1 分
+考纲  6.1
+考法  碘化氢使硫从正六降至负二
+
+[QP 4]
+9 When hydrogen iodide is reacted with concentrated sulfuric acid, several reactions occur,
+including:
+8HI + H2SO4 → H2S + 4H2O + 4I2
+Which row gives the change in oxidation number of iodine and of sulfur in this reaction?
+change in oxidation change in oxidation
+number of iodine number of sulfur
+A –1 +6
+B –1 +8
+C +1 –6
+D +1 –8
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s21_11/qp04.png  pages/s21_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s21_11/Q10  |  9701/11 M/J 2021 Q10  |  1 分
+考纲  7.1
+考法  合成氨回收热量预热进料提速
+
+[QP 5]
+10 The diagram represents the Haber process for the manufacture of ammonia from nitrogen and
+hydrogen.
+heat exchanger
+N₂ + H₂
+catalytic
+converter
+condenser
+NH₃
+What is the purpose of the heat exchanger?
+A to cool the incoming gas mixture to avoid overheating the catalyst
+B to cool the reaction products and separate the NH3 from unused N2 and H2
+C to warm the incoming gas mixture and shift the equilibrium to give more NH3
+D to warm the incoming gas mixture and speed up the reaction
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s21_11/qp05.png  pages/s21_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s21_11/Q11  |  9701/11 M/J 2021 Q11  |  1 分
+考纲  8.3
+考法  催化剂降低能垒区分同相异相
+
+[QP 5]
+11 Which statement about catalysts is correct?
+A They change the reaction pathway by increasing the activation energy.
+B They increase the rate of reaction by lowering the enthalpy change of the reaction.
+C They increase the number of particles that have sufficient energy to react.
+D Heterogeneous catalysts are in the same state as the reactant.
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s21_11/qp05.png  pages/s21_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s21_11/Q12  |  9701/11 M/J 2021 Q12  |  1 分
+考纲  9.2
+考法  第三周期由氧化物性质推价电子
+
+[QP 5]
+12 Element X is in Period 3. Element X forms a solid oxide Y.
+Y reacts with hot concentrated hydrochloric acid. Y reacts with hot aqueous sodium hydroxide to
+form a compound in which X is part of an anion.
+How many p electrons does one atom of X have in its outer shell?
+A 0 B 1 C 2 D 3
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s21_11/qp05.png  pages/s21_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s21_11/Q13  |  9701/11 M/J 2021 Q13  |  1 分
+考纲  12.1
+考法  铵盐与碱放氨再判断后续产物
+
+[QP 6]
+13 The gaseous products of heating a mixture of Ca(OH)2 and NH4Cl are passed through solid CaO.
+A single gaseous product, W, is collected.
+A sample of W reacts with Cl2(g) to produce two gases, X and Y.
+X is an element. Y is acidic.
+Y reacts with W to produce Z.
+What are X and Z?
+X Z
+A N2 CaCl2
+B N2 NH4Cl
+C O2 CaCl2
+D O2 NH4Cl
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s21_11/qp06.png  pages/s21_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s21_11/Q14  |  9701/11 M/J 2021 Q14  |  1 分
+考纲  10.1
+考法  混合氧化物硫酸盐比较溶解性
+
+[QP 6]
+14 Q is a mixture of a Group 2 oxide and a Group 2 sulfate. Q contains equal amounts of the two
+compounds.
+Q is shaken with water and the resulting mixture filtered; a solid residue is obtained. There is no
+reaction when the solid residue is shaken with HCl(aq). Shaking the filtrate with H2SO4(aq)
+produces a white precipitate.
+What could be Q?
+A BaO + BaSO4
+B BaO + MgSO4
+C MgO + BaSO4
+D MgO + MgSO4
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s21_11/qp06.png  pages/s21_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s21_11/Q15  |  9701/11 M/J 2021 Q15  |  1 分
+考纲  10.1
+考法  镁盐热分解排除一氧化碳
+
+[QP 6]
+15 Which substance will not be a product of the thermal decomposition of hydrated
+magnesium nitrate?
+A dinitrogen monoxide
+B magnesium oxide
+C oxygen
+D steam
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s21_11/qp06.png  pages/s21_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s21_11/Q16  |  9701/11 M/J 2021 Q16  |  1 分
+考纲  11.3
+考法  混合卤离子按银盐颜色判沉淀
+
+[QP 7]
+16 A 5cm³ sample of 0.05moldm⁻³ sodium chloride is mixed with a 5cm³ sample of 0.05moldm⁻³
+potassium iodide. 10cm³ of acidified 0.05moldm⁻³ silver nitrate is then added, followed by
+concentrated ammonia solution.
+What is seen after the addition of an excess of concentrated ammonia solution?
+A a cream precipitate
+B a white precipitate
+C a yellow precipitate
+D no precipitate
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s21_11/qp07.png  pages/s21_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s21_11/Q17  |  9701/11 M/J 2021 Q17  |  1 分
+考纲  11.1
+考法  卤素电子增多色散力增强挥发性降
+
+[QP 7]
+17 The volatility of the Group 17 elements, chlorine, bromine and iodine, decreases down the group.
+What is responsible for this trend?
+A bond length in the halogen molecule
+B bond strength in the halogen molecule
+C electronegativity of the halogen atom
+D number of electrons in the halogen atom
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s21_11/qp07.png  pages/s21_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s21_11/Q18  |  9701/11 M/J 2021 Q18  |  1 分
+考纲  12.1
+考法  二氧化氮催化二氧化硫生成酸雨
+
+[QP 7]
+18 Acid rain is a dilute solution of sulfuric acid.
+Which pollutant also contributes to the formation of acid rain?
+A carbon monoxide
+B carbon dioxide
+C nitrogen dioxide
+D hydrocarbons
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s21_11/qp07.png  pages/s21_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s21_11/Q19  |  9701/11 M/J 2021 Q19  |  1 分
+考纲  2.3
+考法  氧化物质量组成反推第三周期硫
+
+[QP 7]
+19 R is an oxide of Period 3 element T. 5.00g of R contains 2.50g of T.
+What is T?
+A magnesium
+B aluminium
+C silicon
+D sulfur
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s21_11/qp07.png  pages/s21_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s21_11/Q20  |  9701/11 M/J 2021 Q20  |  1 分
+考纲  15.1 · 19.2
+考法  溴乙烷与氰根取代一步增碳
+
+[QP 8]
+20 Bromoethane reacts with cyanide ions, producing propanenitrile.
+Which statement about the SN2 mechanism of this reaction is correct?
+A The lone pair of electrons on C of CN⁻ attacks the carbon atom of the C–Br bond.
+B The lone pair of electrons on C of CN⁻ attacks the carbocation formed when the C–Br bond
+breaks.
+C The lone pair of electrons on N of CN⁻ attacks the carbon atom of the C–Br bond.
+D The lone pair of electrons on N of CN⁻ attacks the carbocation formed when the C–Br bond
+breaks.
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s21_11/qp08.png  pages/s21_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s21_11/Q21  |  9701/11 M/J 2021 Q21  |  1 分
+考纲  14.2
+考法  双键两端均带氢断裂成两种酸
+
+[QP 8]
+21 Which compound would produce two different carboxylic acids when treated with hot,
+concentrated, acidified manganate(VII) ions?
+A B C D
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s21_11/qp08.png  pages/s21_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s21_11/Q22  |  9701/11 M/J 2021 Q22  |  1 分
+考纲  13.4
+考法  同时查双键异基团及四异基手性碳
+
+[QP 8]
+22 Which compound could show both cis-trans isomerism and optical isomerism?
+A B C D
+Cl Cl O Br Cl H
+H H
+Br C Br C Br C C Br Br C
+C C Br C C Br C C Cl C C I
+Br H I H Cl H Br H
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s21_11/qp08.png  pages/s21_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s21_11/Q23  |  9701/11 M/J 2021 Q23  |  1 分
+考纲  13.1
+考法  柠檬烯一环两双键推氢数
+
+[QP 8]
+23 Limonene is a hydrocarbon found in the rind of citrus fruits.
+limonene
+What is the molecular formula of limonene?
+A C10H12 B C10H14 C C10H16 D C10H18
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s21_11/qp08.png  pages/s21_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s21_11/Q24  |  9701/11 M/J 2021 Q24  |  1 分
+考纲  18.2
+考法  棕榈酸长链酯皂化辨盐和醇端
+
+[QP 9]
+24 The compound cetyl palmitate, C15H31CO2C16H33, is a waxy solid.
+Cetyl palmitate is heated under reflux with an excess of aqueous sodium hydroxide.
+Which products will be formed?
+A C15H31ONa and C16H33CO2Na
+B C15H31CO2Na and C16H33ONa
+C C15H31OH and C16H33CO2Na
+D C15H31CO2Na and C16H33OH
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s21_11/qp09.png  pages/s21_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s21_11/Q25  |  9701/11 M/J 2021 Q25  |  1 分
+考纲  16.1
+考法  醇氧化追踪原有氧位置
+
+[QP 9]
+25 When an organic compound is oxidised, any oxygen atom gained by the organic molecule is
+considered to be from a water molecule also producing 2H⁺ + 2e⁻. Any hydrogen atom lost may
+be considered to be lost as H⁺ + e⁻.
+These changes can be represented by the following two equations.
+H2O → [O] + 2H⁺ + 2e⁻
+[H] → H⁺ + e⁻
+Compound X is oxidised by heating under reflux with hot, acidified potassium dichromate(VI) for
+one hour. The half-equation for the reduction reaction is shown.
+Cr2O7²⁻ + 14H⁺ + 6e⁻ → 2Cr³⁺ + 7H2O
+Under these conditions, one mole of potassium dichromate(VI) oxidises three moles of X.
+What could X be?
+A propanal
+B propan-1-ol
+C propan-1,2-diol
+D propan-1,3-diol
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s21_11/qp09.png  pages/s21_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s21_11/Q26  |  9701/11 M/J 2021 Q26  |  1 分
+考纲  22.1 · 2.3
+考法  实验式配合羰基峰无羟基选乙酸乙酯
+
+[QP 10]
+26 Compound X has the empirical formula C2H4O. Its infra-red spectrum is shown.
+100
+transmittance/%
+50
+0
+4000 3000 2000 1500 1000 500
+wavenumber/cm⁻¹
+What could be the skeletal formula of compound X?
+A B C D
+OH O
+O O
+O O
+O
+H OH
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s21_11/qp10.png  pages/s21_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s21_11/Q27  |  9701/11 M/J 2021 Q27  |  1 分
+考纲  16.1 · 18.1
+考法  柠檬酸遇钠四活泼氢放两摩尔氢
+
+[QP 10]
+27 How many moles of hydrogen, H2, are evolved when an excess of sodium metal is added to
+one mole of citric acid?
+citric acid
+CO₂H
+HO C CH₂CO₂H
+CH₂CO₂H
+A 0.5 B 1.5 C 2 D 4
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s21_11/qp10.png  pages/s21_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s21_11/Q28  |  9701/11 M/J 2021 Q28  |  1 分
+考纲  17.1 · 19.2 · 13.4
+考法  2-戊酮羰基加氰后连甲基丙基有手性
+
+[QP 10]
+28 Which statement is correct for the reaction of carbonyl compounds with HCN?
+A The reaction is catalysed by concentrated H2SO4.
+B Pentan-2-one and HCN react to give a chiral product.
+C The reaction is a condensation reaction.
+D The reaction is nucleophilic substitution.
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s21_11/qp10.png  pages/s21_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s21_11/Q29  |  9701/11 M/J 2021 Q29  |  1 分
+考纲  14.2
+考法  丙烯与氯化氢加成主产2-氯丙烷
+
+[QP 11]
+29 The table describes four reactions of propene.
+Which row is correct?
+reagent used name of main
+organic product
+A aqueous bromine 2-bromopropane
+B cold acidified aqueous potassium manganate(VII) propane-1,3-diol
+C hydrogen chloride 2-chloropropane
+D steam propan-1-ol
+
+[P1 官方答案 · MS 3]
+C
+
+页图  pages/s21_11/qp11.png  pages/s21_11/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s21_11/Q30  |  9701/11 M/J 2021 Q30  |  1 分
+考纲  21.1 · 15.1 · 19.2
+考法  溴丙烷经腈增一碳再水解制丁酸
+
+[QP 11]
+30 Butanoic acid is prepared from 1-bromopropane.
+This synthesis requires a sequence of two reactions.
+Which compound is prepared in the first stage of the synthesis?
+A 1-aminopropane
+B propan-1-ol
+C butanal
+D butanenitrile
+
+[P1 官方答案 · MS 3]
+D
+
+页图  pages/s21_11/qp11.png  pages/s21_11/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s21_11/Q31  |  9701/11 M/J 2021 Q31  |  1 分
+考纲  7.1
+考法  酯化平衡常数仅随温度改变
+
+[共用条件 · QP 12]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 12]
+31 Ethanol combines with ethanoic acid to form ethyl ethanoate according to the following reaction.
+C2H5OH(I) + CH3CO2H(I) CH3CO2C2H5(I) + H2O(I) ∆Ho = –6kJmol⁻¹
+9.2g ethanol, 12g ethanoic acid and 8.8g ethyl ethanoate are mixed and allowed to stand at
+298K, until equilibrium is reached.
+(Mr: C2H5OH, 46; CH3CO2H, 60; CH3CO2C2H5, 88)
+The resulting equilibrium mixture is found to contain 4.8g ethanoic acid.
+The experiment is repeated at 323K.
+Which statements are correct?
+1 There are 0.22 moles of ethyl ethanoate in the mixture at equilibrium at 298K.
+2 The equilibrium mixture at 323K will contain more than 4.8g of ethanoic acid.
+3 If a small amount of water is added at the start of either experiment the value of Kc would not
+be affected.
+
+[P1 官方答案 · MS 3]
+A
+
+页图  pages/s21_11/qp12.png  pages/s21_11/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s21_11/Q32  |  9701/11 M/J 2021 Q32  |  1 分
+考纲  5.1
+考法  解离及脱水合吸热对应能量图
+
+[共用条件 · QP 12]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 13]
+32 The diagram shows an incomplete energy profile diagram for a reaction.
+products
+enthalpy
+reactants
+progress of reaction
+Which reactions could this diagram refer to?
+1 CaCO3(s) → CaO(s) + CO2(g)
+2 H2(g) → 2H(g)
+3 Cl⁻(aq) → Cl⁻(g) + aq
+
+[P1 官方答案 · MS 3]
+A
+
+页图  pages/s21_11/qp12.png  pages/s21_11/qp13.png  pages/s21_11/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s21_11/Q33  |  9701/11 M/J 2021 Q33  |  1 分
+考纲  4.1
+考法  气体密度乘摩尔体积辨丁烷
+
+[共用条件 · QP 12]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 13]
+33 A gaseous hydrocarbon has a density of 2.42gdm⁻³ under room conditions.
+What could be the skeletal formula of this hydrocarbon?
+1
+2
+3
+
+[P1 官方答案 · MS 3]
+D
+
+页图  pages/s21_11/qp12.png  pages/s21_11/qp13.png  pages/s21_11/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s21_11/Q34  |  9701/11 M/J 2021 Q34  |  1 分
+考纲  3.5
+考法  乙烯和五氟化磷均有120°键角
+
+[共用条件 · QP 12]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 13]
+34 Which molecules contain at least one bond angle of 120°?
+1 C2H4
+2 PF5
+3 NCl3
+
+[P1 官方答案 · MS 3]
+B
+
+页图  pages/s21_11/qp12.png  pages/s21_11/qp13.png  pages/s21_11/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s21_11/Q35  |  9701/11 M/J 2021 Q35  |  1 分
+考纲  9.1
+考法  钠起横跨周期核对物性趋势
+
+[共用条件 · QP 12]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 13]
+35 Which statements are correct going across Period 3 from sodium to chlorine?
+1 The charge on the nucleus increases, pulling the electrons closer to it.
+2 The radius of the most common ion of each element decreases.
+3 The shielding caused by inner electrons decreases, so the outer electrons are pulled closer
+to the nucleus.
+
+[P1 官方答案 · MS 3]
+D
+
+页图  pages/s21_11/qp12.png  pages/s21_11/qp13.png  pages/s21_11/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s21_11/Q36  |  9701/11 M/J 2021 Q36  |  1 分
+考纲  10.1
+考法  比较镁钡还原性与碳酸盐热稳定性
+
+[共用条件 · QP 14]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 14]
+36 Which statements are correct?
+1 Magnesium carbonate decomposes at a lower temperature than calcium carbonate.
+2 Calcium hydroxide is more soluble in water than magnesium hydroxide.
+3 Calcium is a stronger reducing agent than magnesium.
+
+[P1 官方答案 · MS 3]
+A
+
+页图  pages/s21_11/qp14.png  pages/s21_11/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s21_11/Q37  |  9701/11 M/J 2021 Q37  |  1 分
+考纲  3.6
+考法  氟代烷极性与碳卤键强度比较
+
+[共用条件 · QP 14]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 14]
+37 Which statements are correct?
+1 1,1-difluoroethane is less reactive than 1,1-dichloroethane.
+2 1,1-difluoroethane is polar.
+3 The C–F bond is stronger than the C–Cl bond.
+
+[P1 官方答案 · MS 3]
+A
+
+页图  pages/s21_11/qp14.png  pages/s21_11/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s21_11/Q38  |  9701/11 M/J 2021 Q38  |  1 分
+考纲  17.1 · 16.1
+考法  碘仿试验不能区分丙酮和异丙醇
+
+[共用条件 · QP 14]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 14]
+38 Which pairs of compounds may be distinguished by testing with alkaline aqueous iodine?
+1 butanal and butanone
+2 pentan-2-one and pentan-3-ol
+3 propanone and propan-2-ol
+
+[P1 官方答案 · MS 3]
+B
+
+页图  pages/s21_11/qp14.png  pages/s21_11/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s21_11/Q39  |  9701/11 M/J 2021 Q39  |  1 分
+考纲  17.1
+考法  判断有机产物颜色区别试剂变色
+
+[共用条件 · QP 14]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 14]
+39 Which reactions have a coloured organic product?
+1 ethanal + 2,4-dinitrophenylhydrazine reagent
+2 ethanol + acidified potassium dichromate(VI)
+3 ethene + cold dilute acidified potassium manganate(VII)
+
+[P1 官方答案 · MS 3]
+D
+
+页图  pages/s21_11/qp14.png  pages/s21_11/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s21_11/Q40  |  9701/11 M/J 2021 Q40  |  1 分
+考纲  18.1
+考法  丙酸被氢化铝锂还原为丙醇
+
+[共用条件 · QP 14]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 14]
+40 Propanoic acid is reacted with an excess of lithium aluminium hydride. The organic product of this
+reaction is reacted with ethanoic acid in the presence of concentrated sulfuric acid, forming
+product X.
+What are major commercial uses of X?
+1 fuel
+2 solvent
+3 flavouring
+
+[P1 官方答案 · MS 3]
+C
+
+页图  pages/s21_11/qp14.png  pages/s21_11/ms03.png

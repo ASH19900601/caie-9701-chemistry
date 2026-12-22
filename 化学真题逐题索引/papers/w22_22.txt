@@ -1,0 +1,1000 @@
+9701/22 O/N 2022  |  P2  |  60 marks on QP
+QP  pdf/9701_w22_qp_22.pdf
+MS  pdf/9701_w22_ms_22.pdf
+题卷与 MS 由 PDF 文本层转写。结构式、弯箭头、上下标、分式、图谱及表格位置请核对页图。
+页码从 1 开始。页图路径相对索引根目录。〔数字〕为 MS 分值栏，题面分数保留原印刷值。
+
+────────────────────────────────────────────────────────────────────
+w22_22/Q1(a)  |  9701/22 O/N 2022 Q1(a)  |  2 分
+考纲  3.2 · 3.4
+考法  离子键共价键分别说明静电吸引双方
+
+[共用条件 · QP 2]
+1 Species such as NH₄⁺, CO₃²⁻ and PO¾⁻ are examples of molecular ions.
+
+[QP 2]
+(a) Ionic and covalent bonds both involve an electrostatic attraction between different species.
+Identify the species that are electrostatically attracted to one another in:
+● an ionic bond
+● a covalent bond.
+[2]
+
+[P2 评分标准 · MS 7]
+1(a) M1 ionic = oppositely charged ions / cations AND anions 〔1〕
+M2 covalent = shared pair(s) of electrons AND two nuclei 〔1〕
+
+页图  pages/w22_22/qp02.png  pages/w22_22/ms07.png
+
+────────────────────────────────────────────────────────────────────
+w22_22/Q1(b)  |  9701/22 O/N 2022 Q1(b)  |  3 分
+考纲  1.1
+考法  多原子离子按净电荷求电子数
+
+[共用条件 · QP 2]
+1 Species such as NH₄⁺, CO₃²⁻ and PO¾⁻ are examples of molecular ions.
+
+[QP 2]
+(b) Complete Table 1.1 to show the total numbers of protons and electrons in the molecular ions
+NH₄⁺, CO₃²⁻ and PO¾⁻.
+Table 1.1
+molecular total number total number
+ion of protons of electrons
+NH₄⁺
+CO₃²⁻
+PO¾⁻
+[3]
+
+[P2 评分标准 · MS 7]
+1(b) NH4⁺ 11 p⁺ AND 10 e⁻ 〔1〕
+CO3²⁻ 30 p⁺ AND 32 e⁻ 〔1〕
+PO4³⁻ 47 p⁺ AND 50 e⁻ 〔1〕
+
+页图  pages/w22_22/qp02.png  pages/w22_22/ms07.png
+
+────────────────────────────────────────────────────────────────────
+w22_22/Q1(c)(i)  |  9701/22 O/N 2022 Q1(c)(i)  |  1 分
+考纲  7.2
+考法  布朗斯特酸定义为质子供体
+
+[共用条件 · QP 2]
+1 Species such as NH₄⁺, CO₃²⁻ and PO¾⁻ are examples of molecular ions.
+(c) NH₄⁺ is a Brønsted–Lowry acid.
+
+[QP 2]
+(i) Define Brønsted–Lowry acid.
+… [1]
+
+[P2 评分标准 · MS 7]
+1(c)(i) proton / H⁺ donor 〔1〕
+
+页图  pages/w22_22/qp02.png  pages/w22_22/ms07.png
+
+────────────────────────────────────────────────────────────────────
+w22_22/Q1(c)(ii)  |  9701/22 O/N 2022 Q1(c)(ii)  |  1 分
+考纲  7.2
+考法  离子方程NH₄⁺+OH⁻→NH₃+H₂O
+
+[共用条件 · QP 2]
+1 Species such as NH₄⁺, CO₃²⁻ and PO¾⁻ are examples of molecular ions.
+(c) NH₄⁺ is a Brønsted–Lowry acid.
+
+[QP 2]
+(ii) When NH₄⁺(aq) is heated with NaOH(aq), a pungent gas is produced.
+Write an ionic equation for this reaction.
+… [1]
+
+[P2 评分标准 · MS 7]
+1(c)(ii) ionic equation NH4⁺ + OH⁻ → NH3 + H2O 〔1〕
+
+页图  pages/w22_22/qp02.png  pages/w22_22/ms07.png
+
+────────────────────────────────────────────────────────────────────
+w22_22/Q1(c)(iii)  |  9701/22 O/N 2022 Q1(c)(iii)  |  2 分
+考纲  1.3
+考法  氮原子价电子轨道排布图
+
+[共用条件 · QP 2]
+1 Species such as NH₄⁺, CO₃²⁻ and PO¾⁻ are examples of molecular ions.
+(c) NH₄⁺ is a Brønsted–Lowry acid.
+
+[QP 3]
+(iii) The nitrogen atom in NH₄⁺ is sp³ hybridised. sp³ orbitals form from the mixing of one 2s and
+three 2p orbitals.
+Sketch the shapes of a 2s and a 2px orbital on the axes in Fig. 1.1.
+z z
+y y
+x x
+2s 2px
+Fig. 1.1
+[2]
+
+[P2 评分标准 · MS 7]
+1(c)(iii) 〔2〕
+2s 2px
+
+页图  pages/w22_22/qp02.png  pages/w22_22/qp03.png  pages/w22_22/ms07.png
+
+────────────────────────────────────────────────────────────────────
+w22_22/Q1(d)(i)  |  9701/22 O/N 2022 Q1(d)(i)  |  1 分
+考纲  2.3
+考法  PO₄³⁻命名为磷酸根，磷为正五价
+
+[共用条件 · QP 2, 3]
+1 Species such as NH₄⁺, CO₃²⁻ and PO¾⁻ are examples of molecular ions.
+(d) There are many naturally occurring hydrated compounds that contain the anion PO¾⁻.
+
+[QP 3]
+(i) Name the anion PO¾⁻.
+… [1]
+
+[P2 评分标准 · MS 7]
+1(d)(i) phosphate(V) 〔1〕
+
+页图  pages/w22_22/qp02.png  pages/w22_22/qp03.png  pages/w22_22/ms07.png
+
+────────────────────────────────────────────────────────────────────
+w22_22/Q1(d)(ii)  |  9701/22 O/N 2022 Q1(d)(ii)  |  2 分
+考纲  2.4
+考法  鸟粪石式量245.3减无水盐137.3除18得六个结晶水
+
+[共用条件 · QP 2, 3]
+1 Species such as NH₄⁺, CO₃²⁻ and PO¾⁻ are examples of molecular ions.
+(d) There are many naturally occurring hydrated compounds that contain the anion PO¾⁻.
+
+[QP 3]
+(ii) Struvite is a soft hydrated mineral with Mr = 245.3. The anhydrous form of the mineral has
+the formula NH₄MgPO₄.
+Calculate the number of molecules of water of crystallisation in struvite.
+Give your answer to the nearest integer. Show your working.
+number of molecules of water of crystallisation = … [2]
+
+[P2 评分标准 · MS 7]
+1(d)(ii) (molecular mass of NH4MgPO4) = 137.3 〔1〕
+(245.3 – Mr(NH4MgPO4) ÷ 18.0) 〔1〕
+= 6
+
+页图  pages/w22_22/qp02.png  pages/w22_22/qp03.png  pages/w22_22/ms07.png
+
+────────────────────────────────────────────────────────────────────
+w22_22/Q1(e)(i)  |  9701/22 O/N 2022 Q1(e)(i)  |  3 分
+考纲  15.1
+考法  碳溴键电子归溴，生成叔碳正离子后由羟根孤对进攻
+
+[共用条件 · QP 2, 4]
+1 Species such as NH₄⁺, CO₃²⁻ and PO¾⁻ are examples of molecular ions.
+(e) OH⁻(aq) reacts with 2-bromo-2-methylpropane in an SN1 reaction.
+The molecular ion (CH₃)₃C⁺ forms as the intermediate in this reaction.
+
+[QP 4]
+(i) Draw the mechanism for the SN1 reaction of OH⁻ with 2-bromo-2-methylpropane.
+Include charges, dipoles, lone pairs of electrons and curly arrows as appropriate.
+Draw the structures of the organic reactant and organic product.
+H₃C + CH₃
+C
+CH₃
+[3]
+
+[P2 评分标准 · MS 8]
+1(e)(i) HO⁻ 〔1〕
+CH₃ CH₃
+H₃C + CH₃
+d-Br Cd+ CH3 C HO C CH₃
+CH₃ CH₃ CH₃
+OR (CH3)3COH
+M1
+correct dipole in on δ+C—Brδ– (in tBuBr) AND curly arrow from C—Br to Br
+M2 curly arrow from electron pair on O of ⁻:OH / :OH⁻ to C⁺ in carbocation 〔1〕
+M3 tBuOH product 〔1〕
+
+页图  pages/w22_22/qp02.png  pages/w22_22/qp04.png  pages/w22_22/ms08.png
+
+────────────────────────────────────────────────────────────────────
+w22_22/Q1(e)(ii)  |  9701/22 O/N 2022 Q1(e)(ii)  |  1 分
+考纲  15.1
+考法  与溴直接相连的碳另接三个碳，故为叔卤代烷
+
+[共用条件 · QP 2, 4]
+1 Species such as NH₄⁺, CO₃²⁻ and PO¾⁻ are examples of molecular ions.
+(e) OH⁻(aq) reacts with 2-bromo-2-methylpropane in an SN1 reaction.
+The molecular ion (CH₃)₃C⁺ forms as the intermediate in this reaction.
+
+[QP 4]
+(ii) 2-bromo-2-methylpropane is a tertiary bromoalkane.
+Define tertiary bromoalkane.
+… [1]
+
+[P2 评分标准 · MS 8]
+1(e)(ii) The C—Br carbon is bonded to three other carbon atoms 〔1〕
+owtte
+
+页图  pages/w22_22/qp02.png  pages/w22_22/qp04.png  pages/w22_22/ms08.png
+
+────────────────────────────────────────────────────────────────────
+w22_22/Q1(e)(iii)  |  9701/22 O/N 2022 Q1(e)(iii)  |  1 分
+考纲  15.1
+考法  叔丁基溴消去溴化氢生成CH₂=C(CH₃)₂
+
+[共用条件 · QP 2, 4]
+1 Species such as NH₄⁺, CO₃²⁻ and PO¾⁻ are examples of molecular ions.
+(e) OH⁻(aq) reacts with 2-bromo-2-methylpropane in an SN1 reaction.
+The molecular ion (CH₃)₃C⁺ forms as the intermediate in this reaction.
+
+[QP 4]
+(iii) Organic compound M forms when 2‑bromo‑2‑methylpropane is heated with ethanolic
+OH⁻.
+Draw the structure of M.
+[1]
+
+[P2 评分标准 · MS 8]
+1(e)(iii) 〔1〕
+[答案为图示，见下方 MS 页图。]
+
+页图  pages/w22_22/qp02.png  pages/w22_22/qp04.png  pages/w22_22/ms08.png
+
+────────────────────────────────────────────────────────────────────
+w22_22/Q2(a)  |  9701/22 O/N 2022 Q2(a)  |  4 分
+考纲  9.2
+考法  比较氯化物键型晶格，钠铝硅磷依次正一三四五价
+
+[共用条件 · QP 5]
+2 The chlorides of some of the Period 3 elements are shown in Table 2.1.
+Table 2.1
+Period 3 chloride NaCl Al Cl₃ SiCl₄ PCl₅ PCl₃ SCl₂
+bonding C C
+structure S S
+oxidation state of Period 3 element
+
+[QP 5]
+(a) Complete Table 2.1.
+● Identify the bonding shown by each chloride under standard conditions.
+Use C = covalent, I = ionic, M = metallic.
+● Identify the structure shown by each chloride under standard conditions.
+Use G = giant, S = simple.
+● Deduce the oxidation state of the Period 3 element in each chloride.
+[4]
+
+[P2 评分标准 · MS 9]
+2(a) NaCl AlCl SiCl PCl 〔1〕
+3 4 5
+I I OR C C C
+G G S S 〔1〕
++1 +3 +4 +5 〔1〕
++3 +2 〔1〕
+
+页图  pages/w22_22/qp05.png  pages/w22_22/ms09.png
+
+────────────────────────────────────────────────────────────────────
+w22_22/Q2(b)  |  9701/22 O/N 2022 Q2(b)  |  3 分
+考纲  9.2
+考法  氯化钠溶解拆离子，五氯化磷加四水得磷酸五盐酸并标物态
+
+[共用条件 · QP 5]
+2 The chlorides of some of the Period 3 elements are shown in Table 2.1.
+Table 2.1
+Period 3 chloride NaCl Al Cl₃ SiCl₄ PCl₅ PCl₃ SCl₂
+bonding C C
+structure S S
+oxidation state of Period 3 element
+
+[QP 5]
+(b) Write equations for the reactions of NaCl and PCl₅ with water.
+Include state symbols in both equations.
+NaCl …
+PCl₅ …
+[3]
+
+[P2 评分标准 · MS 9]
+2(b) M1 NaCl(s) → Na⁺(aq) + Cl ⁻(aq) 〔1〕
+PCl5(s) + 4H2O(l) → H3PO4(aq) + 5HCl(aq) 〔1〕
+M2 balanced equation
+M3 all state symbols for PCl5 equation 〔1〕
+
+页图  pages/w22_22/qp05.png  pages/w22_22/ms09.png
+
+────────────────────────────────────────────────────────────────────
+w22_22/Q2(c)(i)  |  9701/22 O/N 2022 Q2(c)(i)  |  2 分
+考纲  3.7
+考法  氯化铝二聚点叉图桥氯供电子
+
+[共用条件 · QP 5, 6]
+2 The chlorides of some of the Period 3 elements are shown in Table 2.1.
+Table 2.1
+Period 3 chloride NaCl Al Cl₃ SiCl₄ PCl₅ PCl₃ SCl₂
+bonding C C
+structure S S
+oxidation state of Period 3 element
+(c) In the gas phase, Al Cl₃(g) exists at equilibrium with Al₂Cl₆(g) as shown.
+equation 1 2Al Cl₃(g) Al₂Cl₆(g) ∆Hr = –63 kJ mol⁻¹
+
+[QP 6]
+(i) Complete the dot-and-cross diagram to show the bonding in Al₂Cl₆.
+Cl
+Al
+Cl
+[2]
+
+[P2 评分标准 · MS 9]
+2(c)(i) 〔1〕
+Cl Cl Cl
+Al Al
+Cl Cl Cl
+‘dot-and-cross’ diagram to show 〔1〕
+M1 correct number and connectivity of Cl and Al atoms
+M2 2 correct dative bonds (••) between Cl and Al of AlCl3 neighbour AND correct number of non-bonding electrons around
+each atom of Al2Cl6
+
+页图  pages/w22_22/qp05.png  pages/w22_22/qp06.png  pages/w22_22/ms09.png
+
+────────────────────────────────────────────────────────────────────
+w22_22/Q2(c)(ii)  |  9701/22 O/N 2022 Q2(c)(ii)  |  1 分
+考纲  7.1
+考法  升温使放热二聚平衡逆移
+
+[共用条件 · QP 5, 6]
+2 The chlorides of some of the Period 3 elements are shown in Table 2.1.
+Table 2.1
+Period 3 chloride NaCl Al Cl₃ SiCl₄ PCl₅ PCl₃ SCl₂
+bonding C C
+structure S S
+oxidation state of Period 3 element
+(c) In the gas phase, Al Cl₃(g) exists at equilibrium with Al₂Cl₆(g) as shown.
+equation 1 2Al Cl₃(g) Al₂Cl₆(g) ∆Hr = –63 kJ mol⁻¹
+
+[QP 6]
+(ii) State the effect of an increase in temperature on the equilibrium mixture in equation 1.
+Explain your answer.
+… [1]
+
+[P2 评分标准 · MS 10]
+2(c)(ii) reaction is exothermic so equilibrium shifts to the LHS 〔1〕
+OR
+equilibrium shifts to LHS because forward reaction is exothermic
+OR
+equilibrium shifts to LHS because backward reaction is endothermic
+OR
+endothermic reaction is favoured so more reactants / are Al Cl3 is made
+
+页图  pages/w22_22/qp05.png  pages/w22_22/qp06.png  pages/w22_22/ms10.png
+
+────────────────────────────────────────────────────────────────────
+w22_22/Q2(d)  |  9701/22 O/N 2022 Q2(d)  |  3 分
+考纲  4.1
+考法  气体状态式识别周期氯化物
+
+[共用条件 · QP 5]
+2 The chlorides of some of the Period 3 elements are shown in Table 2.1.
+Table 2.1
+Period 3 chloride NaCl Al Cl₃ SiCl₄ PCl₅ PCl₃ SCl₂
+bonding C C
+structure S S
+oxidation state of Period 3 element
+
+[QP 6]
+(d) A 3.30 g sample of a Period 3 chloride is heated to 500 K in a sealed flask.
+At this temperature, the chloride is a gas of volume 250 cm³ and the pressure in the flask is
+323 kPa.
+Use the ideal gas equation pV = nRT to calculate the Mr of the Period 3 chloride.
+Deduce its formula.
+Mr = …
+formula of Period 3 chloride = …
+[3]
+
+[P2 评分标准 · MS 10]
+2(d) M1 value of n based on re-arranged equation for ‘n’ and substitution of correct values 〔1〕
+3.23 ×1 0 250 ×1 0⁵ ⁻⁶
+n = = 0.0194(34416)
+8.31 500
+M2 calculated value of Mr based on M1 〔1〕
+Mr = 3.30 ÷ n = 170
+M3 period 3 chloride which matches Mr in M2 〔1〕
+(formula) SiCl4
+
+页图  pages/w22_22/qp05.png  pages/w22_22/qp06.png  pages/w22_22/ms10.png
+
+────────────────────────────────────────────────────────────────────
+w22_22/Q2(e)(i)  |  9701/22 O/N 2022 Q2(e)(i)  |  2 分
+考纲  11.2
+考法  溴水遇过量氯离子仍橙色
+
+[共用条件 · QP 5]
+2 The chlorides of some of the Period 3 elements are shown in Table 2.1.
+Table 2.1
+Period 3 chloride NaCl Al Cl₃ SiCl₄ PCl₅ PCl₃ SCl₂
+bonding C C
+structure S S
+oxidation state of Period 3 element
+
+[QP 7]
+(e) (i) An excess of Cl⁻(aq) is added to 1 cm³ of Br₂(aq).
+Describe what is observed. Explain your answer.
+… [2]
+
+[P2 评分标准 · MS 10]
+2(e)(i) M1 orange colour (of solution) remains / no visible reaction 〔1〕
+M2 〔1〕
+bromine/Br2 cannot oxidise chloride/Cl⁻
+OR
+bromine/Br2 is not a strong enough oxidising agent (to oxidise chloride/Cl⁻)
+
+页图  pages/w22_22/qp05.png  pages/w22_22/qp07.png  pages/w22_22/ms10.png
+
+────────────────────────────────────────────────────────────────────
+w22_22/Q2(e)(ii)  |  9701/22 O/N 2022 Q2(e)(ii)  |  2 分
+考纲  3.6
+考法  比较相近式量分子间作用力
+
+[共用条件 · QP 5]
+2 The chlorides of some of the Period 3 elements are shown in Table 2.1.
+Table 2.1
+Period 3 chloride NaCl Al Cl₃ SiCl₄ PCl₅ PCl₃ SCl₂
+bonding C C
+structure S S
+oxidation state of Period 3 element
+
+[QP 7]
+(ii) SCl₂ has Mr = 103.1 and is a liquid at room temperature. SBr₂ has Mr = 191.9 and is a gas
+at room temperature.
+Explain the difference in the physical state of SCl₂ and SBr₂. Give your answer in terms of
+intermolecular forces.
+… [2]
+
+[P2 评分标准 · MS 11]
+2(e)(ii) M1 sum of instantaneous dipole – dipole attractions and permanent dipole attractions in SCl2 is greater than those in SBr 〔2〕 〔1〕
+OR
+permanent dipole-permanent dipole (forces) in SCl2 are stronger
+OR
+intermolecular forces are stronger in SCl2
+ora
+M2 SCl2 (molecule / bond) is more polar than SBr2 〔1〕
+OR
+Cl is more electronegative than Br so SCl2 has stronger (permanent) dipoles ora
+
+页图  pages/w22_22/qp05.png  pages/w22_22/qp07.png  pages/w22_22/ms11.png
+
+────────────────────────────────────────────────────────────────────
+w22_22/Q2(f)(i)  |  9701/22 O/N 2022 Q2(f)(i)  |  2 分
+考纲  3.3
+考法  铋金属键图标正离子和离域电子
+
+[共用条件 · QP 5, 7]
+2 The chlorides of some of the Period 3 elements are shown in Table 2.1.
+Table 2.1
+Period 3 chloride NaCl Al Cl₃ SiCl₄ PCl₅ PCl₃ SCl₂
+bonding C C
+structure S S
+oxidation state of Period 3 element
+(f) Bismuth is a dense metal in the same group as phosphorus.
+
+[QP 7]
+(i) Draw a labelled diagram to show the bonding in bismuth metal.
+[2]
+
+[P2 评分标准 · MS 11]
+2(f)(i) ion 〔1〕
+delocalised electrons
+M1 diagram showing minimum of 4 particles (in total in 2 rows)
+• circles containing Bin+ do not have to be labelled
+• must be labelled as ‘ion’ OR empty circles / circles with Bi must be labelled + ion / positive ion / cation / Bin+
+AND
+• with the circles surrounded by electrons shown as e⁻ / – OR little circles labelled electrons
+M2 label / legend showing delocalised electrons 〔1〕
+
+页图  pages/w22_22/qp05.png  pages/w22_22/qp07.png  pages/w22_22/ms11.png
+
+────────────────────────────────────────────────────────────────────
+w22_22/Q2(f)(ii)  |  9701/22 O/N 2022 Q2(f)(ii)  |  2 分
+考纲  4.2
+考法  由物性推氯化铋简单分子
+
+[共用条件 · QP 5, 7]
+2 The chlorides of some of the Period 3 elements are shown in Table 2.1.
+Table 2.1
+Period 3 chloride NaCl Al Cl₃ SiCl₄ PCl₅ PCl₃ SCl₂
+bonding C C
+structure S S
+oxidation state of Period 3 element
+(f) Bismuth is a dense metal in the same group as phosphorus.
+
+[QP 7]
+(ii) Bismuth reacts with chlorine to form BiCl₃.
+BiCl₃ is a solid at room temperature. It melts when heated gently.
+BiCl₃ reacts vigorously with water at room temperature to form an acidic solution.
+Suggest the type of bonding and structure shown by BiCl₃. Explain your answer.
+… [2]
+
+[P2 评分标准 · MS 11]
+2(f)(ii) M1 〔1〕
+(structure =) simple/molecular, because it has a low melting/boiling point
+owtte
+M2 〔1〕
+(bonding =) covalent, because it is hydrolysed
+
+页图  pages/w22_22/qp05.png  pages/w22_22/qp07.png  pages/w22_22/ms11.png
+
+────────────────────────────────────────────────────────────────────
+w22_22/Q3(a)(i)  |  9701/22 O/N 2022 Q3(a)(i)  |  8 分
+考纲  17.1
+考法  醛酮选银镜等试剂鉴别
+
+[共用条件 · QP 8]
+3 Organic compounds can be distinguished using chemical tests and analytical techniques.
+(a) Table 3.1 shows four pairs of organic compounds.
+Table 3.1
+positive result of
+organic compounds reagent chemical test on
+identified compound
+A1 A2
+O O
+H
+B1 B2
+O O
+C1 C2
+O O
+O
+D1 D2
+CH₃ OH
+OH
+
+[QP 8]
+(i) Complete Table 3.1 to:
+● identify a reagent which can distinguish between the compounds in each pair
+● give the positive result of the chemical test and identify which compound shows this
+result.
+Use a different reagent for each test. [8]
+
+[P2 评分标准 · MS 12]
+3(a)(i) M1 M2 〔2〕
+Tollens’ OR Fehling’s OR K2Cr2O7 OR KMnO4 A1 gives silver mirror OR brick-red ppt OR (orange
+solution) turns green OR (purple solution) turns colourless
+OR alkaline I2(aq) with A2 gives yellow ppt
+M4 B1 gives yellow ppt 〔2〕
+M3 alkaline I2(aq)
+M5 2,4-DNPH M6 〔2〕
+C1 gives red/orange/yellow ppt
+M7 Br (aq) M8 〔2〕
+2
+D2 turns it (orange to) colourless
+
+页图  pages/w22_22/qp08.png  pages/w22_22/ms12.png
+
+────────────────────────────────────────────────────────────────────
+w22_22/Q3(a)(ii)  |  9701/22 O/N 2022 Q3(a)(ii)  |  1 分
+考纲  13.4
+考法  结构异构体分子式相同而结构简式不同
+
+[共用条件 · QP 8]
+3 Organic compounds can be distinguished using chemical tests and analytical techniques.
+(a) Table 3.1 shows four pairs of organic compounds.
+Table 3.1
+positive result of
+organic compounds reagent chemical test on
+identified compound
+A1 A2
+O O
+H
+B1 B2
+O O
+C1 C2
+O O
+O
+D1 D2
+CH₃ OH
+OH
+
+[QP 8]
+(ii) A1 and A2 are structural isomers.
+Define structural isomers.
+… [1]
+
+[P2 评分标准 · MS 12]
+3(a)(ii) molecules with the same molecular formula 〔1〕
+AND
+different structural formulae owtte
+
+页图  pages/w22_22/qp08.png  pages/w22_22/ms12.png
+
+────────────────────────────────────────────────────────────────────
+w22_22/Q3(a)(iii)  |  9701/22 O/N 2022 Q3(a)(iii)  |  1 分
+考纲  13.1
+考法  五碳链羰基在正中，命名为pentan-3-one
+
+[共用条件 · QP 8]
+3 Organic compounds can be distinguished using chemical tests and analytical techniques.
+(a) Table 3.1 shows four pairs of organic compounds.
+Table 3.1
+positive result of
+organic compounds reagent chemical test on
+identified compound
+A1 A2
+O O
+H
+B1 B2
+O O
+C1 C2
+O O
+O
+D1 D2
+CH₃ OH
+OH
+
+[QP 9]
+(iii) Give the systematic name of B2.
+… [1]
+
+[P2 评分标准 · MS 12]
+3(a)(iii) pentan-3-one 〔1〕
+
+页图  pages/w22_22/qp08.png  pages/w22_22/qp09.png  pages/w22_22/ms12.png
+
+────────────────────────────────────────────────────────────────────
+w22_22/Q3(a)(iv)  |  9701/22 O/N 2022 Q3(a)(iv)  |  1 分
+考纲  13.1
+考法  按D1结构补氢得分子式C₅H₁₀O
+
+[共用条件 · QP 8]
+3 Organic compounds can be distinguished using chemical tests and analytical techniques.
+(a) Table 3.1 shows four pairs of organic compounds.
+Table 3.1
+positive result of
+organic compounds reagent chemical test on
+identified compound
+A1 A2
+O O
+H
+B1 B2
+O O
+C1 C2
+O O
+O
+D1 D2
+CH₃ OH
+OH
+
+[QP 9]
+(iv) Deduce the molecular formula of D1.
+… [1]
+
+[P2 评分标准 · MS 12]
+3(a)(iv) molecular formula 〔1〕
+C5H10O
+
+页图  pages/w22_22/qp08.png  pages/w22_22/qp09.png  pages/w22_22/ms12.png
+
+────────────────────────────────────────────────────────────────────
+w22_22/Q3(b)(i)  |  9701/22 O/N 2022 Q3(b)(i)  |  1 分
+考纲  20.1
+考法  D2双键打开不放小分子，反应属加聚
+
+[共用条件 · QP 8, 9]
+3 Organic compounds can be distinguished using chemical tests and analytical techniques.
+(b) D2 forms polymer Z when heated gently.
+
+[QP 9]
+(i) Identify the type of polymer that forms from D2.
+… [1]
+
+[P2 评分标准 · MS 12]
+3(b)(i) addition 〔1〕
+
+页图  pages/w22_22/qp08.png  pages/w22_22/qp09.png  pages/w22_22/ms12.png
+
+────────────────────────────────────────────────────────────────────
+w22_22/Q3(b)(ii)  |  9701/22 O/N 2022 Q3(b)(ii)  |  2 分
+考纲  20.1
+考法  画两碳主链带CH₂CH₂OH侧链，两端保留延伸键
+
+[共用条件 · QP 8, 9]
+3 Organic compounds can be distinguished using chemical tests and analytical techniques.
+(b) D2 forms polymer Z when heated gently.
+
+[QP 9]
+(ii) Draw one repeat unit of polymer Z.
+[2]
+
+[P2 评分标准 · MS 12]
+3(b)(ii) 〔1〕
+M1 correct carbon backbone of one repeat unit including ‘dangling’ bonds
+M2 rest of structure correct 〔1〕
+
+页图  pages/w22_22/qp08.png  pages/w22_22/qp09.png  pages/w22_22/ms12.png
+
+────────────────────────────────────────────────────────────────────
+w22_22/Q3(c)(i)  |  9701/22 O/N 2022 Q3(c)(i)  |  1 分
+考纲  22.1
+考法  只有E在1500–1680有吸收，说明烯键消失
+
+[共用条件 · QP 8, 10, 11]
+3 Organic compounds can be distinguished using chemical tests and analytical techniques.
+(c) Organic compound E contains three carbon atoms.
+E reacts with cold dilute acidified KMnO₄(aq) to form a single compound F with Mr = 154.9.
+Fig. 3.1 shows the infrared spectrum of E.
+Fig. 3.2 shows the infrared spectrum of F.
+E
+100
+transmittance
+/% 50
+0
+4000 3000 2000 1500 1000 500
+wavenumber/cm⁻¹
+Fig. 3.1
+F
+100
+transmittance
+/% 50
+0
+4000 3000 2000 1500 1000 500
+wavenumber/cm⁻¹
+Fig. 3.2
+Table 3.2
+bond functional group containing the bond characteristic infrared absorption range
+(in wavenumbers) / cm⁻¹
+C–O hydroxy, ester 1040–1300
+C=C aromatic compound, alkene 1500–1680
+C=O amide 1640–1690
+carbonyl, carboxyl 1670–1740
+ester 1710–1750
+C≡N nitrile 2200–2250
+C–H alkane 2850–3100
+N–H amine, amide 3300–3500
+O–H carboxyl 2500–3000
+hydroxy 3200–3650
+Both spectra show absorptions between 2850 and 2950 cm⁻¹ owing to C–H bonds in each
+molecule.
+
+[QP 11]
+(i) Use the two infrared spectra and Table 3.2 to identify the functional group present only
+in E.
+Explain your answer, referring only to absorptions at frequencies greater than 1500 cm⁻¹.
+functional group …
+explanation …
+[1]
+
+[P2 评分标准 · MS 13]
+3(c)(i) C=C (bond) / alkene 〔1〕
+AND (absorption within) 1500–1680 cm⁻¹ (present in E’s IR spectrum only)
+
+页图  pages/w22_22/qp08.png  pages/w22_22/qp10.png  pages/w22_22/qp11.png  pages/w22_22/ms13.png
+
+────────────────────────────────────────────────────────────────────
+w22_22/Q3(c)(ii)  |  9701/22 O/N 2022 Q3(c)(ii)  |  1 分
+考纲  22.1
+考法  F新增3200–3650宽峰，判断形成醇羟基
+
+[共用条件 · QP 8, 10, 11]
+3 Organic compounds can be distinguished using chemical tests and analytical techniques.
+(c) Organic compound E contains three carbon atoms.
+E reacts with cold dilute acidified KMnO₄(aq) to form a single compound F with Mr = 154.9.
+Fig. 3.1 shows the infrared spectrum of E.
+Fig. 3.2 shows the infrared spectrum of F.
+E
+100
+transmittance
+/% 50
+0
+4000 3000 2000 1500 1000 500
+wavenumber/cm⁻¹
+Fig. 3.1
+F
+100
+transmittance
+/% 50
+0
+4000 3000 2000 1500 1000 500
+wavenumber/cm⁻¹
+Fig. 3.2
+Table 3.2
+bond functional group containing the bond characteristic infrared absorption range
+(in wavenumbers) / cm⁻¹
+C–O hydroxy, ester 1040–1300
+C=C aromatic compound, alkene 1500–1680
+C=O amide 1640–1690
+carbonyl, carboxyl 1670–1740
+ester 1710–1750
+C≡N nitrile 2200–2250
+C–H alkane 2850–3100
+N–H amine, amide 3300–3500
+O–H carboxyl 2500–3000
+hydroxy 3200–3650
+Both spectra show absorptions between 2850 and 2950 cm⁻¹ owing to C–H bonds in each
+molecule.
+
+[QP 11]
+(ii) Use the infrared spectrum of F to identify the functional group formed when E reacts with
+cold dilute acidified KMnO₄(aq).
+Explain your answer, referring only to absorptions at frequencies greater than 1500 cm⁻¹.
+functional group …
+explanation …
+[1]
+
+[P2 评分标准 · MS 13]
+3(c)(ii) hydroxyl / alcohol 〔1〕
+AND (broad absorption within) 3200–3650 cm⁻¹ (present in F’s IR spectrum only)
+
+页图  pages/w22_22/qp08.png  pages/w22_22/qp10.png  pages/w22_22/qp11.png  pages/w22_22/ms13.png
+
+────────────────────────────────────────────────────────────────────
+w22_22/Q3(c)(iii)  |  9701/22 O/N 2022 Q3(c)(iii)  |  1 分
+考纲  22.2
+考法  由分子离子峰读E相对分子质量约121
+
+[共用条件 · QP 8, 10, 11]
+3 Organic compounds can be distinguished using chemical tests and analytical techniques.
+(c) Organic compound E contains three carbon atoms.
+E reacts with cold dilute acidified KMnO₄(aq) to form a single compound F with Mr = 154.9.
+Fig. 3.1 shows the infrared spectrum of E.
+Fig. 3.2 shows the infrared spectrum of F.
+E
+100
+transmittance
+/% 50
+0
+4000 3000 2000 1500 1000 500
+wavenumber/cm⁻¹
+Fig. 3.1
+F
+100
+transmittance
+/% 50
+0
+4000 3000 2000 1500 1000 500
+wavenumber/cm⁻¹
+Fig. 3.2
+Table 3.2
+bond functional group containing the bond characteristic infrared absorption range
+(in wavenumbers) / cm⁻¹
+C–O hydroxy, ester 1040–1300
+C=C aromatic compound, alkene 1500–1680
+C=O amide 1640–1690
+carbonyl, carboxyl 1670–1740
+ester 1710–1750
+C≡N nitrile 2200–2250
+C–H alkane 2850–3100
+N–H amine, amide 3300–3500
+O–H carboxyl 2500–3000
+hydroxy 3200–3650
+Both spectra show absorptions between 2850 and 2950 cm⁻¹ owing to C–H bonds in each
+molecule.
+
+[QP 11]
+(iii) The mass spectrum of E shows a molecular ion peak and an M+2 peak of approximately
+equal abundance at m/e = 120 and 122.
+Deduce the relative molecular mass, Mr, of E.
+Mr = … [1]
+
+[P2 评分标准 · MS 13]
+3(c)(iii) 120.9 / 121 〔1〕
+
+页图  pages/w22_22/qp08.png  pages/w22_22/qp10.png  pages/w22_22/qp11.png  pages/w22_22/ms13.png
+
+────────────────────────────────────────────────────────────────────
+w22_22/Q3(c)(iv)  |  9701/22 O/N 2022 Q3(c)(iv)  |  1 分
+考纲  22.2
+考法  结合烯键吸收和式量121画CH₂=CHCH₂Br
+
+[共用条件 · QP 8, 10, 11]
+3 Organic compounds can be distinguished using chemical tests and analytical techniques.
+(c) Organic compound E contains three carbon atoms.
+E reacts with cold dilute acidified KMnO₄(aq) to form a single compound F with Mr = 154.9.
+Fig. 3.1 shows the infrared spectrum of E.
+Fig. 3.2 shows the infrared spectrum of F.
+E
+100
+transmittance
+/% 50
+0
+4000 3000 2000 1500 1000 500
+wavenumber/cm⁻¹
+Fig. 3.1
+F
+100
+transmittance
+/% 50
+0
+4000 3000 2000 1500 1000 500
+wavenumber/cm⁻¹
+Fig. 3.2
+Table 3.2
+bond functional group containing the bond characteristic infrared absorption range
+(in wavenumbers) / cm⁻¹
+C–O hydroxy, ester 1040–1300
+C=C aromatic compound, alkene 1500–1680
+C=O amide 1640–1690
+carbonyl, carboxyl 1670–1740
+ester 1710–1750
+C≡N nitrile 2200–2250
+C–H alkane 2850–3100
+N–H amine, amide 3300–3500
+O–H carboxyl 2500–3000
+hydroxy 3200–3650
+Both spectra show absorptions between 2850 and 2950 cm⁻¹ owing to C–H bonds in each
+molecule.
+
+[QP 12]
+(iv) Use the information in 3(c) to suggest a structure for E.
+[1]
+
+[P2 评分标准 · MS 13]
+3(c)(iv) 〔1〕
+[答案为图示，见下方 MS 页图。]
+
+页图  pages/w22_22/qp08.png  pages/w22_22/qp10.png  pages/w22_22/qp11.png  pages/w22_22/qp12.png  pages/w22_22/ms13.png
+
+────────────────────────────────────────────────────────────────────
+w22_22/Q3(c)(v)  |  9701/22 O/N 2022 Q3(c)(v)  |  1 分
+考纲  14.2
+考法  冷稀氧化加一水一氧配平
+
+[共用条件 · QP 8, 10, 11]
+3 Organic compounds can be distinguished using chemical tests and analytical techniques.
+(c) Organic compound E contains three carbon atoms.
+E reacts with cold dilute acidified KMnO₄(aq) to form a single compound F with Mr = 154.9.
+Fig. 3.1 shows the infrared spectrum of E.
+Fig. 3.2 shows the infrared spectrum of F.
+E
+100
+transmittance
+/% 50
+0
+4000 3000 2000 1500 1000 500
+wavenumber/cm⁻¹
+Fig. 3.1
+F
+100
+transmittance
+/% 50
+0
+4000 3000 2000 1500 1000 500
+wavenumber/cm⁻¹
+Fig. 3.2
+Table 3.2
+bond functional group containing the bond characteristic infrared absorption range
+(in wavenumbers) / cm⁻¹
+C–O hydroxy, ester 1040–1300
+C=C aromatic compound, alkene 1500–1680
+C=O amide 1640–1690
+carbonyl, carboxyl 1670–1740
+ester 1710–1750
+C≡N nitrile 2200–2250
+C–H alkane 2850–3100
+N–H amine, amide 3300–3500
+O–H carboxyl 2500–3000
+hydroxy 3200–3650
+Both spectra show absorptions between 2850 and 2950 cm⁻¹ owing to C–H bonds in each
+molecule.
+
+[QP 12]
+(v) Complete the equation for the reaction of E with cold dilute acidified KMnO₄(aq) to form F.
+In the equation, [O] represents cold dilute acidified KMnO₄(aq).
+H₂O + [O] + … → …
+[1]
+
+[P2 评分标准 · MS 13]
+3(c)(v) (1)H2O + (1)[O] + C3H5Br → C3H7BrO2 〔1〕
+
+页图  pages/w22_22/qp08.png  pages/w22_22/qp10.png  pages/w22_22/qp11.png  pages/w22_22/qp12.png  pages/w22_22/ms13.png
+
+────────────────────────────────────────────────────────────────────
+w22_22/Q3(d)  |  9701/22 O/N 2022 Q3(d)  |  3 分
+考纲  21.1 · 18.2
+考法  同一醛分别氧化还原再酯化
+
+[共用条件 · QP 8]
+3 Organic compounds can be distinguished using chemical tests and analytical techniques.
+
+[QP 12]
+(d) C2 can be synthesised using A1 as a single organic reactant.
+A1 C2
+O O
+H O
+Devise a multi-step synthetic route to form C2 from A1.
+Identify relevant reagents and conditions, and state the organic products of each step.
+… [3]
+
+[P2 评分标准 · MS 13]
+3(d) M1 one portion of A1: NaBH4 AND → propan-1-ol / CH3(CH2)2OH 〔1〕
+M2 second portion of A1: 〔1〕
+acidified K2Cr2O7 AND → propanoic acid / C2H5CO2H
+M3 two products: 〔1〕
+conc(entrated mineral) acid / H⁺ / H2SO4 (catalyst)
+
+页图  pages/w22_22/qp08.png  pages/w22_22/qp12.png  pages/w22_22/ms13.png

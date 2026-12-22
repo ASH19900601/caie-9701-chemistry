@@ -1,0 +1,1136 @@
+9701/22 M/J 2023  |  P2  |  60 marks on QP
+QP  pdf/9701_s23_qp_22.pdf
+MS  pdf/9701_s23_ms_22.pdf
+题卷与 MS 由 PDF 文本层转写。结构式、弯箭头、上下标、分式、图谱及表格位置请核对页图。
+页码从 1 开始。页图路径相对索引根目录。〔数字〕为 MS 分值栏，题面分数保留原印刷值。
+
+────────────────────────────────────────────────────────────────────
+s23_22/Q1(a)(i)  |  9701/22 M/J 2023 Q1(a)(i)  |  1 分
+考纲  4.2
+考法  镁晶格靠金属键结合，氯化钠靠离子键结合
+
+[共用条件 · QP 2]
+1 The melting points of some solids are shown in Table 1.1.
+Table 1.1
+solid melting point / K
+magnesium 923
+phosphorus 317
+sodium chloride 1074
+sulfur 392
+
+[QP 2]
+(a) (i) State the type of bonding present in magnesium and in sodium chloride.
+bonding in magnesium …
+bonding in sodium chloride …
+[1]
+
+[P2 评分标准 · MS 6]
+1(a)(i) bonding in magnesium – metallic AND bonding in sodium chloride – ionic 〔1〕
+
+页图  pages/s23_22/qp02.png  pages/s23_22/ms06.png
+
+────────────────────────────────────────────────────────────────────
+s23_22/Q1(a)(ii)  |  9701/22 M/J 2023 Q1(a)(ii)  |  1 分
+考纲  4.2
+考法  氯化钠离子间作用强于镁的金属键，熔点更高
+
+[共用条件 · QP 2]
+1 The melting points of some solids are shown in Table 1.1.
+Table 1.1
+solid melting point / K
+magnesium 923
+phosphorus 317
+sodium chloride 1074
+sulfur 392
+
+[QP 2]
+(ii) Explain the difference in the melting points of magnesium and sodium chloride.
+… [1]
+
+[P2 评分标准 · MS 6]
+1(a)(ii) bonds in NaCl are stronger than bonds in Mg 〔1〕
+
+页图  pages/s23_22/qp02.png  pages/s23_22/ms06.png
+
+────────────────────────────────────────────────────────────────────
+s23_22/Q1(a)(iii)  |  9701/22 M/J 2023 Q1(a)(iii)  |  2 分
+考纲  3.6
+考法  S₈比P₄电子多，色散力强，熔化需更多能量
+
+[共用条件 · QP 2]
+1 The melting points of some solids are shown in Table 1.1.
+Table 1.1
+solid melting point / K
+magnesium 923
+phosphorus 317
+sodium chloride 1074
+sulfur 392
+
+[QP 2]
+(iii) Explain the difference in the melting points of phosphorus and sulfur in terms of structure
+and bonding.
+… [2]
+
+[P2 评分标准 · MS 6]
+1(a)(iii) M1 S8 / molecules of sulfur have more electrons (than P4 / molecules of phosphorus) 〔2〕
+M2 S has stronger instantaneous dipole–induced dipole forces (than phosphorus / P)
+
+页图  pages/s23_22/qp02.png  pages/s23_22/ms06.png
+
+────────────────────────────────────────────────────────────────────
+s23_22/Q1(b)(i)  |  9701/22 M/J 2023 Q1(b)(i)  |  1 分
+考纲  3.1
+考法  电负性指原子吸引成键电子的能力
+
+[共用条件 · QP 2]
+1 The melting points of some solids are shown in Table 1.1.
+Table 1.1
+solid melting point / K
+magnesium 923
+phosphorus 317
+sodium chloride 1074
+sulfur 392
+
+[QP 2]
+(b) (i) Define electronegativity.
+… [1]
+
+[P2 评分标准 · MS 6]
+1(b)(i) power of an atom to attract electrons to itself 〔1〕
+
+页图  pages/s23_22/qp02.png  pages/s23_22/ms06.png
+
+────────────────────────────────────────────────────────────────────
+s23_22/Q1(b)(ii)  |  9701/22 M/J 2023 Q1(b)(ii)  |  2 分
+考纲  3.1
+考法  横跨周期屏蔽近似，核电荷增加使成键电子受吸引增强
+
+[共用条件 · QP 2]
+1 The melting points of some solids are shown in Table 1.1.
+Table 1.1
+solid melting point / K
+magnesium 923
+phosphorus 317
+sodium chloride 1074
+sulfur 392
+
+[QP 2]
+(ii) Explain why electronegativity increases across a period.
+… [2]
+
+[P2 评分标准 · MS 6]
+1(b)(ii) (across a period) 〔2〕
+· increase in nuclear charge
+· similar shielding
+· (so) increase in nuclear attraction for bonding / outer / valence electrons
+OR bonding / outer / valence electron(s) are more strongly attracted to nucleus
+Two correct for one mark, three correct for two marks
+
+页图  pages/s23_22/qp02.png  pages/s23_22/ms06.png
+
+────────────────────────────────────────────────────────────────────
+s23_22/Q1(b)(iii)  |  9701/22 M/J 2023 Q1(b)(iii)  |  1 分
+考纲  3.6
+考法  氨分子间最强作用力为氢键
+
+[共用条件 · QP 2]
+1 The melting points of some solids are shown in Table 1.1.
+Table 1.1
+solid melting point / K
+magnesium 923
+phosphorus 317
+sodium chloride 1074
+sulfur 392
+
+[QP 3]
+(iii) Name the strongest intermolecular force that exists between NH₃(l) molecules.
+… [1]
+
+[P2 评分标准 · MS 6]
+1(b)(iii) hydrogen bond 〔1〕
+
+页图  pages/s23_22/qp02.png  pages/s23_22/qp03.png  pages/s23_22/ms06.png
+
+────────────────────────────────────────────────────────────────────
+s23_22/Q1(b)(iv)  |  9701/22 M/J 2023 Q1(b)(iv)  |  2 分
+考纲  3.6
+考法  从氨氮孤对画虚线至另一氨的氢，标出部分电荷
+
+[共用条件 · QP 2]
+1 The melting points of some solids are shown in Table 1.1.
+Table 1.1
+solid melting point / K
+magnesium 923
+phosphorus 317
+sodium chloride 1074
+sulfur 392
+
+[QP 3]
+(iv) Draw a diagram to show the formation of the strongest intermolecular force between
+two molecules of NH₃(l).
+Include any relevant lone pairs of electrons and dipoles.
+[2]
+
+[P2 评分标准 · MS 6]
+1(b)(iv) M1 link shown as a dashed line between the lone pair of electrons from N of one NH3 to one H on other NH3 〔2〕
+M2 minimum 3 correct partial charges (on adjacent atoms) over two NH3 molecules
+EITHER δ–N— δ+H - - - δ–N OR δ+H - - -δ⁻N— δ+H
+
+页图  pages/s23_22/qp02.png  pages/s23_22/qp03.png  pages/s23_22/ms06.png
+
+────────────────────────────────────────────────────────────────────
+s23_22/Q1(b)(v)  |  9701/22 M/J 2023 Q1(b)(v)  |  2 分
+考纲  3.6
+考法  氧电负性高于氮，冰中平均每分子氢键数更多
+
+[共用条件 · QP 2]
+1 The melting points of some solids are shown in Table 1.1.
+Table 1.1
+solid melting point / K
+magnesium 923
+phosphorus 317
+sodium chloride 1074
+sulfur 392
+
+[QP 3]
+(v) The melting points of ice and ammonia are shown in Table 1.2.
+Table 1.2
+solid melting point / K
+ice 273
+ammonia 195
+Suggest two reasons for the difference in the melting points of ice and ammonia.
+… [2]
+
+[P2 评分标准 · MS 6]
+1(b)(v) M1 O is more electronegative than N 〔2〕
+M2 two H-bonds per water molecule : 1 per ammonia molecule.
+
+页图  pages/s23_22/qp02.png  pages/s23_22/qp03.png  pages/s23_22/ms06.png
+
+────────────────────────────────────────────────────────────────────
+s23_22/Q2(a)(i)  |  9701/22 M/J 2023 Q2(a)(i)  |  1 分
+考纲  9.2
+考法  钠至磷氯化物中元素最高氧化数从正一逐个增至正五
+
+[共用条件 · QP 4]
+2 Chlorine is a reactive element. It forms many compounds.
+
+[QP 4]
+(a) (i) Complete Table 2.1 to show the maximum oxidation number of the elements Na to P in
+their chlorides.
+Table 2.1
+element Na Mg Al Si P
+maximum oxidation number
+[1]
+
+[P2 评分标准 · MS 7]
+2(a)(i) element Na Mg Al Si P 〔1〕
+maximum oxidation number (+)1 (+)2 (+)3 (+)4 (+)5
+of elements in chlorides
+All correct for one mark
+
+页图  pages/s23_22/qp04.png  pages/s23_22/ms07.png
+
+────────────────────────────────────────────────────────────────────
+s23_22/Q2(a)(ii)  |  9701/22 M/J 2023 Q2(a)(ii)  |  1 分
+考纲  9.2
+考法  第三周期这些元素的最高氧化数取决于价电子数
+
+[共用条件 · QP 4]
+2 Chlorine is a reactive element. It forms many compounds.
+
+[QP 4]
+(ii) State what determines the maximum oxidation number of elements in Period 3.
+… [1]
+
+[P2 评分标准 · MS 7]
+2(a)(ii) number of outer/valence electrons 〔1〕
+
+页图  pages/s23_22/qp04.png  pages/s23_22/ms07.png
+
+────────────────────────────────────────────────────────────────────
+s23_22/Q2(b)(i)  |  9701/22 M/J 2023 Q2(b)(i)  |  1 分
+考纲  9.2
+考法  四氯化硅加两水生成二氧化硅和四氯化氢
+
+[共用条件 · QP 4]
+2 Chlorine is a reactive element. It forms many compounds.
+(b) An excess of cold water is added to the chloride of silicon.
+
+[QP 4]
+(i) Write an equation for the reaction between an excess of cold water and the chloride of
+silicon.
+… [1]
+
+[P2 评分标准 · MS 7]
+2(b)(i) SiCl4 + 2H2O → SiO2 + 4HCl 〔1〕
+
+页图  pages/s23_22/qp04.png  pages/s23_22/ms07.png
+
+────────────────────────────────────────────────────────────────────
+s23_22/Q2(b)(ii)  |  9701/22 M/J 2023 Q2(b)(ii)  |  1 分
+考纲  9.2
+考法  四氯化硅水解有盐酸，溶液pH取1至4
+
+[共用条件 · QP 4]
+2 Chlorine is a reactive element. It forms many compounds.
+(b) An excess of cold water is added to the chloride of silicon.
+
+[QP 4]
+(ii) Suggest the pH of the solution produced in (b)(i).
+… [1]
+
+[P2 评分标准 · MS 7]
+2(b)(ii) 1–4 〔1〕
+
+页图  pages/s23_22/qp04.png  pages/s23_22/ms07.png
+
+────────────────────────────────────────────────────────────────────
+s23_22/Q2(c)(i)  |  9701/22 M/J 2023 Q2(c)(i)  |  1 分
+考纲  9.2
+考法  五氯化磷加四水生成磷酸和五氯化氢
+
+[共用条件 · QP 4]
+2 Chlorine is a reactive element. It forms many compounds.
+(c) An excess of cold water is added to the chloride of phosphorus.
+
+[QP 4]
+(i) Write an equation for the reaction between an excess of cold water and the chloride of
+phosphorus.
+… [1]
+
+[P2 评分标准 · MS 7]
+2(c)(i) PCl5 + 4H2O → 5HCl + H3PO4 〔1〕
+
+页图  pages/s23_22/qp04.png  pages/s23_22/ms07.png
+
+────────────────────────────────────────────────────────────────────
+s23_22/Q2(c)(ii)  |  9701/22 M/J 2023 Q2(c)(ii)  |  1 分
+考纲  9.2
+考法  五氯化磷充分水解生成两种酸，pH取1至4
+
+[共用条件 · QP 4]
+2 Chlorine is a reactive element. It forms many compounds.
+(c) An excess of cold water is added to the chloride of phosphorus.
+
+[QP 4]
+(ii) Suggest the pH of the solution produced in (c)(i).
+… [1]
+
+[P2 评分标准 · MS 7]
+2(c)(ii) 1–4 〔1〕
+
+页图  pages/s23_22/qp04.png  pages/s23_22/ms07.png
+
+────────────────────────────────────────────────────────────────────
+s23_22/Q2(d)(i)  |  9701/22 M/J 2023 Q2(d)(i)  |  1 分
+考纲  11.4
+考法  氯入水建立平衡Cl₂+H₂O⇌HOCl+HCl
+
+[共用条件 · QP 4]
+2 Chlorine is a reactive element. It forms many compounds.
+
+[QP 4]
+(d) (i) Write an equation for the reaction of chlorine with water.
+… [1]
+
+[P2 评分标准 · MS 7]
+2(d)(i) Cl2 + H2O ⇌ HOCl + HCl 〔1〕
+
+页图  pages/s23_22/qp04.png  pages/s23_22/ms07.png
+
+────────────────────────────────────────────────────────────────────
+s23_22/Q2(d)(ii)  |  9701/22 M/J 2023 Q2(d)(ii)  |  1 分
+考纲  11.4
+考法  三氯气加六烧碱生成五氯化钠一氯酸钠三水
+
+[共用条件 · QP 4]
+2 Chlorine is a reactive element. It forms many compounds.
+
+[QP 4]
+(ii) Write an equation for the reaction of chlorine with hot NaOH(aq).
+… [1]
+
+[P2 评分标准 · MS 7]
+2(d)(ii) 3Cl2 + 6NaOH → 5NaCl + NaClO3 + 3H2O 〔1〕
+
+页图  pages/s23_22/qp04.png  pages/s23_22/ms07.png
+
+────────────────────────────────────────────────────────────────────
+s23_22/Q2(e)(i)  |  9701/22 M/J 2023 Q2(e)(i)  |  1 分
+考纲  11.4
+考法  漂白液有效离子写ClO⁻，氯为正一价
+
+[共用条件 · QP 4, 5]
+2 Chlorine is a reactive element. It forms many compounds.
+(e) Bleach is used as a cleaning product to kill bacteria. It is made by adding compounds like
+sodium chlorate(I), NaCl O, to water.
+
+[QP 5]
+(i) Identify the formula of the ion present in bleach that kills bacteria.
+… [1]
+
+[P2 评分标准 · MS 7]
+2(e)(i) ClO⁻ 〔1〕
+
+页图  pages/s23_22/qp04.png  pages/s23_22/qp05.png  pages/s23_22/ms07.png
+
+────────────────────────────────────────────────────────────────────
+s23_22/Q2(e)(ii)  |  9701/22 M/J 2023 Q2(e)(ii)  |  1 分
+考纲  6.1
+考法  次氯酸钠与过氧化氢一比一生成氯化钠水和氧气
+
+[共用条件 · QP 4, 5]
+2 Chlorine is a reactive element. It forms many compounds.
+(e) Bleach is used as a cleaning product to kill bacteria. It is made by adding compounds like
+sodium chlorate(I), NaCl O, to water.
+
+[QP 5]
+(ii) Sodium chlorate(I), NaCl O, reacts with hydrogen peroxide to produce sodium chloride,
+water and oxygen gas.
+Construct an equation for this reaction.
+… [1]
+
+[P2 评分标准 · MS 7]
+2(e)(ii) NaClO + H2O2 → O2 + NaCl + H2O 〔1〕
+
+页图  pages/s23_22/qp04.png  pages/s23_22/qp05.png  pages/s23_22/ms07.png
+
+────────────────────────────────────────────────────────────────────
+s23_22/Q2(e)(iii)  |  9701/22 M/J 2023 Q2(e)(iii)  |  3 分
+考纲  2.4
+考法  由氧气物质的量换算漂白液含量
+
+[共用条件 · QP 4, 5]
+2 Chlorine is a reactive element. It forms many compounds.
+(e) Bleach is used as a cleaning product to kill bacteria. It is made by adding compounds like
+sodium chlorate(I), NaCl O, to water.
+
+[QP 5]
+(iii) A sample of bleach W contains an unknown concentration of sodium chlorate(I).
+10.0 cm³ of W is diluted with distilled water to make a total volume of 100 cm³ of
+bleach solution. 25.0 cm³ of this diluted bleach solution is added to an excess of
+hydrogen peroxide and the volume of gas produced measured under room conditions.
+The experiment is repeated and on average 25.0 cm³ of diluted bleach solution produces
+42.0 cm³ of gas.
+Calculate the concentration, in g dm⁻³, of sodium chlorate(I) in W.
+concentration of NaCl O in W = … g dm⁻³ [3]
+
+[P2 评分标准 · MS 7]
+2(e)(iii) M1 (show how to calculate) mol O2 gas 〔3〕
+42 cm³ gas = 42 / 24000 mol oxygen gas (= 1.75 × 10⁻³ mol)
+M2 (process to find) amount NaClO in 10 cm³ sample = 100 cm³ (diluted) bleach
+M1 x 4 (= 4 × 1.75 × 10 ⁻³ mol in 10 cm⁻³ = 0.007)
+M3 correct calculation using M2 to find concentration
+= (M2 /10) × 1000 × 74.5 = 52.2 (g / dm³)
+
+页图  pages/s23_22/qp04.png  pages/s23_22/qp05.png  pages/s23_22/ms07.png
+
+────────────────────────────────────────────────────────────────────
+s23_22/Q3(a)(i)  |  9701/22 M/J 2023 Q3(a)(i)  |  1 分
+考纲  15.1
+考法  加热乙醇中KCN使氰根取代卤素并增碳
+
+[共用条件 · QP 6]
+3 Fig. 3.1 describes a sequence of reactions that can be used to produce a food additive,
+compound Y, from CH₃CH₂Cl .
+X
+step 1 step 2 step 3
+CH₃CH₂Cl CH₃CH₂CN CH₃CH₂COOH Y
+dilute acid Ca(s)
+Fig. 3.1
+
+[QP 6]
+(a) (i) State the reagent and conditions for step 1 in Fig. 3.1.
+… [1]
+
+[P2 评分标准 · MS 8]
+3(a)(i) KCN in ethanol + heat 〔1〕
+
+页图  pages/s23_22/qp06.png  pages/s23_22/ms08.png
+
+────────────────────────────────────────────────────────────────────
+s23_22/Q3(a)(ii)  |  9701/22 M/J 2023 Q3(a)(ii)  |  1 分
+考纲  19.2
+考法  腈碳计入主链共三碳，命名propanenitrile
+
+[共用条件 · QP 6]
+3 Fig. 3.1 describes a sequence of reactions that can be used to produce a food additive,
+compound Y, from CH₃CH₂Cl .
+X
+step 1 step 2 step 3
+CH₃CH₂Cl CH₃CH₂CN CH₃CH₂COOH Y
+dilute acid Ca(s)
+Fig. 3.1
+
+[QP 6]
+(ii) Give the systematic name of X.
+… [1]
+
+[P2 评分标准 · MS 8]
+3(a)(ii) propanenitrile 〔1〕
+
+页图  pages/s23_22/qp06.png  pages/s23_22/ms08.png
+
+────────────────────────────────────────────────────────────────────
+s23_22/Q3(a)(iii)  |  9701/22 M/J 2023 Q3(a)(iii)  |  1 分
+考纲  19.2
+考法  丙腈变羧酸的反应类型为酸性水解
+
+[共用条件 · QP 6]
+3 Fig. 3.1 describes a sequence of reactions that can be used to produce a food additive,
+compound Y, from CH₃CH₂Cl .
+X
+step 1 step 2 step 3
+CH₃CH₂Cl CH₃CH₂CN CH₃CH₂COOH Y
+dilute acid Ca(s)
+Fig. 3.1
+
+[QP 6]
+(iii) Identify the type of reaction that occurs when dilute acid is added to X in step 2.
+… [1]
+
+[P2 评分标准 · MS 8]
+3(a)(iii) (acid) hydrolysis 〔1〕
+
+页图  pages/s23_22/qp06.png  pages/s23_22/ms08.png
+
+────────────────────────────────────────────────────────────────────
+s23_22/Q3(a)(iv)  |  9701/22 M/J 2023 Q3(a)(iv)  |  2 分
+考纲  18.1
+考法  两份丙酸与钙成盐放氢
+
+[共用条件 · QP 6]
+3 Fig. 3.1 describes a sequence of reactions that can be used to produce a food additive,
+compound Y, from CH₃CH₂Cl .
+X
+step 1 step 2 step 3
+CH₃CH₂Cl CH₃CH₂CN CH₃CH₂COOH Y
+dilute acid Ca(s)
+Fig. 3.1
+
+[QP 6]
+(iv) In step 3, Y and a gas are produced.
+Construct an equation for step 3.
+… [2]
+
+[P2 评分标准 · MS 8]
+3(a)(iv) 2 CH3CH2COOH + Ca → (CH3CH2COO)2Ca + H2 〔2〕
+M1 H2 as product
+M2 balanced equation based on correct formula of Y
+
+页图  pages/s23_22/qp06.png  pages/s23_22/ms08.png
+
+────────────────────────────────────────────────────────────────────
+s23_22/Q3(b)  |  9701/22 M/J 2023 Q3(b)  |  1 分
+考纲  16.1
+考法  丙醇彻底氧化须酸化回流
+
+[共用条件 · QP 6]
+3 Fig. 3.1 describes a sequence of reactions that can be used to produce a food additive,
+compound Y, from CH₃CH₂Cl .
+X
+step 1 step 2 step 3
+CH₃CH₂Cl CH₃CH₂CN CH₃CH₂COOH Y
+dilute acid Ca(s)
+Fig. 3.1
+
+[QP 6]
+(b) CH₃CH₂COOH can also be formed from propan-1-ol and potassium dichromate(VI).
+State the conditions required.
+… [1]
+
+[P2 评分标准 · MS 8]
+3(b) acid (conditions) / H⁺(aq) AND heat under reflux 〔1〕
+
+页图  pages/s23_22/qp06.png  pages/s23_22/ms08.png
+
+────────────────────────────────────────────────────────────────────
+s23_22/Q3(c)  |  9701/22 M/J 2023 Q3(c)  |  2 分
+考纲  13.3
+考法  丙腈三键计一个σ两个π键
+
+[共用条件 · QP 6]
+3 Fig. 3.1 describes a sequence of reactions that can be used to produce a food additive,
+compound Y, from CH₃CH₂Cl .
+X
+step 1 step 2 step 3
+CH₃CH₂Cl CH₃CH₂CN CH₃CH₂COOH Y
+dilute acid Ca(s)
+Fig. 3.1
+
+[QP 6]
+(c) Complete Table 3.1 to show the number of sigma bonds (σ ) and pi bonds (π) present in a
+molecule of X.
+Table 3.1
+type of bond number of bonds in X
+sigma (σ )
+pi (π)
+[2]
+
+[P2 评分标准 · MS 8]
+3(c) type of bond in X number of bonds in X 〔2〕
+sigma 8
+pi 2
+
+页图  pages/s23_22/qp06.png  pages/s23_22/ms08.png
+
+────────────────────────────────────────────────────────────────────
+s23_22/Q4(a)  |  9701/22 M/J 2023 Q4(a)  |  2 分
+考纲  5.1
+考法  乙烯水合按键能差求反应焓
+
+[共用条件 · QP 7]
+4 In industry, ethanol is made by reacting ethene with steam in the presence of H₃PO₄.
+reaction 1 C₂H₄(g) + H₂O(g) ⇌ C₂H₅OH(g)
+
+[QP 7]
+(a) Use the bond energy values in Table 4.1 to calculate the enthalpy change, ΔHr , for reaction 1.
+Table 4.1
+bond bond energy / kJ mol⁻¹
+C–C 350
+C=C 610
+C≡C 840
+C–H 410
+C–O 360
+C=O 740
+O–H 460
+ΔHr = … kJ mol⁻¹ [2]
+
+[P2 评分标准 · MS 9]
+4(a) Method 1 〔2〕
+· identification of number and type of bonds when all are broken
+2O-H + 4C-H + C=C OR (2 × 460) + (4 × 410) + 610
+· Identification of number and type of bonds when all are made
+O-H + 5C-H + C-C + C-O OR (460 + (5 × 410) + 350 + 360)
+· calculation of energy to break bonds – energy to make bonds
+3170 – 3220 = – 50 (kJ mol⁻¹)
+Two correct for one mark, three correct for two marks.
+OR
+Method 2
+· identification of number and type of relevant bonds broken (including the new C-H only)
+2O-H + C=C OR (2 × 460) + 610
+· identification of number and type of relevant bonds made (including the new C-H only)
+O-H + C-H + C-C + C-O OR (460 + 410 + 350 + 360)
+· calculation using energy to break bonds – energy to make bonds
+1530 – 1580 = –50 (kJ mol⁻¹)
+Two correct for one mark, three correct for two marks.
+
+页图  pages/s23_22/qp07.png  pages/s23_22/ms09.png
+
+────────────────────────────────────────────────────────────────────
+s23_22/Q4(b)  |  9701/22 M/J 2023 Q4(b)  |  2 分
+考纲  7.1
+考法  增压促进乙醇生成的气体系数依据
+
+[共用条件 · QP 7]
+4 In industry, ethanol is made by reacting ethene with steam in the presence of H₃PO₄.
+reaction 1 C₂H₄(g) + H₂O(g) ⇌ C₂H₅OH(g)
+
+[QP 7]
+(b) Reaction 1 reaches equilibrium at constant temperature and pressure.
+Deduce what effect increasing the pressure will have on the amount of ethanol in the new
+equilibrium mixture. Use Le Chatelier’s principle to explain your answer.
+effect of increasing pressure …
+explanation …
+[2]
+
+[P2 评分标准 · MS 9]
+4(b) M1 amount ethanol increases 〔2〕
+M2 equilibrium moves to right AND to produce fewer moles gas OR smaller amount of gas (to reduce the pressure)
+
+页图  pages/s23_22/qp07.png  pages/s23_22/ms09.png
+
+────────────────────────────────────────────────────────────────────
+s23_22/Q4(c)(i)  |  9701/22 M/J 2023 Q4(c)(i)  |  1 分
+考纲  7.2
+考法  磷酸向双键提供质子，充当布朗斯特酸
+
+[共用条件 · QP 7, 8]
+4 In industry, ethanol is made by reacting ethene with steam in the presence of H₃PO₄.
+reaction 1 C₂H₄(g) + H₂O(g) ⇌ C₂H₅OH(g)
+(c) The mechanism for reaction 1 can be described in three steps. Steps 1 and 2 for reaction 1
+are shown in Fig. 4.1.
+step 1
+H₂C CH₂ H H
+H₂C C⁺ H
+H
+O O–
+HO P OH HO P OH
+O O
+step 2
+H H H
+H₃C CH₂ O⁺ H
+H C C⁺ O
+2
+H H
+H
+Fig. 4.1
+
+[QP 8]
+(i) Describe the behaviour of H₃PO₄ in step 1 in Fig. 4.1. Explain your answer.
+… [1]
+
+[P2 评分标准 · MS 9]
+4(c)(i) acid AND it donates a proton / H⁺ 〔1〕
+
+页图  pages/s23_22/qp07.png  pages/s23_22/qp08.png  pages/s23_22/ms09.png
+
+────────────────────────────────────────────────────────────────────
+s23_22/Q4(c)(ii)  |  9701/22 M/J 2023 Q4(c)(ii)  |  1 分
+考纲  13.2
+考法  乙基碳正离子接受电子对，作亲电试剂
+
+[共用条件 · QP 7, 8]
+4 In industry, ethanol is made by reacting ethene with steam in the presence of H₃PO₄.
+reaction 1 C₂H₄(g) + H₂O(g) ⇌ C₂H₅OH(g)
+(c) The mechanism for reaction 1 can be described in three steps. Steps 1 and 2 for reaction 1
+are shown in Fig. 4.1.
+step 1
+H₂C CH₂ H H
+H₂C C⁺ H
+H
+O O–
+HO P OH HO P OH
+O O
+step 2
+H H H
+H₃C CH₂ O⁺ H
+H C C⁺ O
+2
+H H
+H
+Fig. 4.1
+
+[QP 8]
+(ii) Identify the species that behaves as an electrophile in step 2 in Fig. 4.1. Explain your
+answer.
+… [1]
+
+[P2 评分标准 · MS 9]
+4(c)(ii) (CH3CH2)⁺ OR CH3C⁺H2 AND accepts a pair of electrons 〔1〕
+
+页图  pages/s23_22/qp07.png  pages/s23_22/qp08.png  pages/s23_22/ms09.png
+
+────────────────────────────────────────────────────────────────────
+s23_22/Q4(c)(iii)  |  9701/22 M/J 2023 Q4(c)(iii)  |  2 分
+考纲  14.2
+考法  磷酸二氢根氧孤对指氢，原氧氢键电子回到正氧
+
+[共用条件 · QP 7, 8]
+4 In industry, ethanol is made by reacting ethene with steam in the presence of H₃PO₄.
+reaction 1 C₂H₄(g) + H₂O(g) ⇌ C₂H₅OH(g)
+(c) The mechanism for reaction 1 can be described in three steps. Steps 1 and 2 for reaction 1
+are shown in Fig. 4.1.
+step 1
+H₂C CH₂ H H
+H₂C C⁺ H
+H
+O O–
+HO P OH HO P OH
+O O
+step 2
+H H H
+H₃C CH₂ O⁺ H
+H C C⁺ O
+2
+H H
+H
+Fig. 4.1
+
+[QP 9]
+(iii) Complete Fig. 4.2 to show the mechanism for step 3 of reaction 1. Include charges,
+dipoles, lone pairs of electrons and curly arrows, as appropriate.
+H₃C CH₂ O⁺ H H₃C CH₂ O H
+H
+H
+O⁻
+O
+HO P OH HO P OH
+O O
+Fig. 4.2
+[2]
+
+[P2 评分标准 · MS 10]
+4(c)(iii) 〔2〕
+M1 arrow from bond of one of the O-H to O of the cation
+M2 arrow from lone pair on O of the anion to between H of H-O
+
+页图  pages/s23_22/qp07.png  pages/s23_22/qp08.png  pages/s23_22/qp09.png  pages/s23_22/ms10.png
+
+────────────────────────────────────────────────────────────────────
+s23_22/Q4(c)(iv)  |  9701/22 M/J 2023 Q4(c)(iv)  |  2 分
+考纲  8.3
+考法  催化剂提供活化能较低的另一反应路径以加速
+
+[共用条件 · QP 7, 8]
+4 In industry, ethanol is made by reacting ethene with steam in the presence of H₃PO₄.
+reaction 1 C₂H₄(g) + H₂O(g) ⇌ C₂H₅OH(g)
+(c) The mechanism for reaction 1 can be described in three steps. Steps 1 and 2 for reaction 1
+are shown in Fig. 4.1.
+step 1
+H₂C CH₂ H H
+H₂C C⁺ H
+H
+O O–
+HO P OH HO P OH
+O O
+step 2
+H H H
+H₃C CH₂ O⁺ H
+H C C⁺ O
+2
+H H
+H
+Fig. 4.1
+
+[QP 9]
+(iv) Describe how a catalyst affects a reaction. Explain your answer.
+… [2]
+
+[P2 评分标准 · MS 10]
+4(c)(iv) M1 a catalyst increases rate of reaction 〔2〕
+M2 by producing an alternative reaction pathway with lower activation energy
+
+页图  pages/s23_22/qp07.png  pages/s23_22/qp08.png  pages/s23_22/qp09.png  pages/s23_22/ms10.png
+
+────────────────────────────────────────────────────────────────────
+s23_22/Q4(c)(v)  |  9701/22 M/J 2023 Q4(c)(v)  |  1 分
+考纲  8.3
+考法  最后一步磷酸重新生成，说明其催化作用
+
+[共用条件 · QP 7, 8]
+4 In industry, ethanol is made by reacting ethene with steam in the presence of H₃PO₄.
+reaction 1 C₂H₄(g) + H₂O(g) ⇌ C₂H₅OH(g)
+(c) The mechanism for reaction 1 can be described in three steps. Steps 1 and 2 for reaction 1
+are shown in Fig. 4.1.
+step 1
+H₂C CH₂ H H
+H₂C C⁺ H
+H
+O O–
+HO P OH HO P OH
+O O
+step 2
+H H H
+H₃C CH₂ O⁺ H
+H C C⁺ O
+2
+H H
+H
+Fig. 4.1
+
+[QP 9]
+(v) Use Fig. 4.1 and Fig. 4.2 to justify why H₃PO₄ is described as a catalyst in reaction 1.
+… [1]
+
+[P2 评分标准 · MS 10]
+4(c)(v) it is regenerated OR it is reformed 〔1〕
+
+页图  pages/s23_22/qp07.png  pages/s23_22/qp08.png  pages/s23_22/qp09.png  pages/s23_22/ms10.png
+
+────────────────────────────────────────────────────────────────────
+s23_22/Q4(c)(vi)  |  9701/22 M/J 2023 Q4(c)(vi)  |  2 分
+考纲  14.2
+考法  仲碳正离子稳定故主要生成仲丙醇
+
+[共用条件 · QP 7, 8]
+4 In industry, ethanol is made by reacting ethene with steam in the presence of H₃PO₄.
+reaction 1 C₂H₄(g) + H₂O(g) ⇌ C₂H₅OH(g)
+(c) The mechanism for reaction 1 can be described in three steps. Steps 1 and 2 for reaction 1
+are shown in Fig. 4.1.
+step 1
+H₂C CH₂ H H
+H₂C C⁺ H
+H
+O O–
+HO P OH HO P OH
+O O
+step 2
+H H H
+H₃C CH₂ O⁺ H
+H C C⁺ O
+2
+H H
+H
+Fig. 4.1
+
+[QP 9]
+(vi) Propene also reacts with steam. A mixture of organic products is produced.
+Explain why propan-2-ol is produced in the higher yield.
+… [2]
+
+[P2 评分标准 · MS 10]
+4(c)(vi) M1 (propan-2-ol is produced via a) more stable carbocation OR more stable intermediate OR (CH3)2C⁺H is more stable 〔2〕
+M2 (positive) inductive effect of more alkyl/methyl groups
+OR more electron donating alkyl / methyl groups
+OR greater electron donating effect of two alkyl / two methyl groups
+
+页图  pages/s23_22/qp07.png  pages/s23_22/qp08.png  pages/s23_22/qp09.png  pages/s23_22/ms10.png
+
+────────────────────────────────────────────────────────────────────
+s23_22/Q4(d)  |  9701/22 M/J 2023 Q4(d)  |  2 分
+考纲  13.3
+考法  乙烯单双键轨道重叠方式
+
+[共用条件 · QP 7]
+4 In industry, ethanol is made by reacting ethene with steam in the presence of H₃PO₄.
+reaction 1 C₂H₄(g) + H₂O(g) ⇌ C₂H₅OH(g)
+
+[QP 9]
+(d) Describe the covalent bonds present between the carbon atoms in an ethene molecule by
+completing Table 4.2.
+Table 4.2
+sigma (σ ) pi (π)
+type of orbitals involved in bond
+how the orbitals overlap
+[2]
+
+[P2 评分标准 · MS 10]
+4(d) sigma pi 〔2〕
+type of orbitals involved in bond sp²(-sp²) (2)p(-(2)p)
+how the orbitals overlap direct sideways
+Two correct for one mark, four correct for two marks.
+
+页图  pages/s23_22/qp07.png  pages/s23_22/qp09.png  pages/s23_22/ms10.png
+
+────────────────────────────────────────────────────────────────────
+s23_22/Q5(a)  |  9701/22 M/J 2023 Q5(a)  |  1 分
+考纲  13.4
+考法  结构异构定义同式不同连接
+
+[QP 10]
+5 (a) Describe structural isomerism.
+… [1]
+
+[P2 评分标准 · MS 11]
+5(a) molecules / isomers with the same molecular formula / same number of atoms of each element 〔1〕
+AND different structural formulae / different structures
+
+页图  pages/s23_22/qp10.png  pages/s23_22/ms11.png
+
+────────────────────────────────────────────────────────────────────
+s23_22/Q5(b)(i)  |  9701/22 M/J 2023 Q5(b)(i)  |  1 分
+考纲  17.1
+考法  醛和酮共同官能团为羰基，双键连接碳氧
+
+[共用条件 · QP 10]
+(b) A and B are structural isomers with molecular formula C₅H₁₀O.
+They are both straight-chained molecules with only one functional group.
+Table 5.1 describes observations when separate samples of A and B are added to different
+reagents.
+Table 5.1
+reagent A B
+2,4-dinitrophenylhydrazine orange precipitate appears orange precipitate appears
+(2,4-DNPH reagent)
+Tollens’ reagent silver mirror appears no reaction
+alkaline I₂(aq) no reaction no reaction
+
+[QP 10]
+(i) Name the functional group present in both A and B.
+… [1]
+
+[P2 评分标准 · MS 11]
+5(b)(i) carbonyl (group) 〔1〕
+
+页图  pages/s23_22/qp10.png  pages/s23_22/ms11.png
+
+────────────────────────────────────────────────────────────────────
+s23_22/Q5(b)(ii)  |  9701/22 M/J 2023 Q5(b)(ii)  |  2 分
+考纲  17.1
+考法  A画直链戊醛，B画羰基两侧各为乙基的戊-3-酮
+
+[共用条件 · QP 10]
+(b) A and B are structural isomers with molecular formula C₅H₁₀O.
+They are both straight-chained molecules with only one functional group.
+Table 5.1 describes observations when separate samples of A and B are added to different
+reagents.
+Table 5.1
+reagent A B
+2,4-dinitrophenylhydrazine orange precipitate appears orange precipitate appears
+(2,4-DNPH reagent)
+Tollens’ reagent silver mirror appears no reaction
+alkaline I₂(aq) no reaction no reaction
+
+[QP 10]
+(ii) Draw the structures of A and B in the boxes.
+A B
+[2]
+
+[P2 评分标准 · MS 11]
+5(b)(ii) 〔2〕
+A B
+
+页图  pages/s23_22/qp10.png  pages/s23_22/ms11.png
+
+────────────────────────────────────────────────────────────────────
+s23_22/Q5(c)(i)  |  9701/22 M/J 2023 Q5(c)(i)  |  2 分
+考纲  16.1
+考法  保留甲基仲醇及末端双键，画CH₃CH(OH)CH₂CH=CH₂
+
+[共用条件 · QP 11]
+(c) C is a structural isomer of A and B.
+C is straight chained and has two functional groups.
+C shows only one type of stereoisomerism.
+Table 5.2 describes observations when separate samples of C are added to different
+reagents.
+Table 5.2
+reagent C
+2,4-dinitrophenylhydrazine no reaction
+(2,4-DNPH reagent)
+Br₂(aq) orange to colourless
+alkaline I₂(aq) yellow precipitate appears
+
+[QP 11]
+(i) Draw the structure of C in the box.
+C
+[2]
+
+[P2 评分标准 · MS 11]
+5(c)(i) 〔2〕
+C
+M1 CH3CH(OH)present
+M2 five carbons in a straight chain AND molecular formula C5H10O AND 1 C=C structure which shows only one type of
+stereoisomerism
+
+页图  pages/s23_22/qp11.png  pages/s23_22/ms11.png
+
+────────────────────────────────────────────────────────────────────
+s23_22/Q5(c)(ii)  |  9701/22 M/J 2023 Q5(c)(ii)  |  1 分
+考纲  13.4
+考法  羟基碳接四种基团，末端双键不呈顺反，故只有光学异构
+
+[共用条件 · QP 11]
+(c) C is a structural isomer of A and B.
+C is straight chained and has two functional groups.
+C shows only one type of stereoisomerism.
+Table 5.2 describes observations when separate samples of C are added to different
+reagents.
+Table 5.2
+reagent C
+2,4-dinitrophenylhydrazine no reaction
+(2,4-DNPH reagent)
+Br₂(aq) orange to colourless
+alkaline I₂(aq) yellow precipitate appears
+
+[QP 11]
+(ii) Name the type of stereoisomerism shown by molecules of C.
+… [1]
+
+[P2 评分标准 · MS 11]
+5(c)(ii) optical 〔1〕
+
+页图  pages/s23_22/qp11.png  pages/s23_22/ms11.png
+
+────────────────────────────────────────────────────────────────────
+s23_22/Q5(d)(i)  |  9701/22 M/J 2023 Q5(d)(i)  |  1 分
+考纲  18.2
+考法  E中找羰基与醚氧相连的酯基
+
+[共用条件 · QP 12]
+(d) D reacts in the presence of a sulfuric acid catalyst to form E and water.
+The structure of E is shown in Fig. 5.1.
+E
+O O
+Fig. 5.1
+
+[QP 12]
+(i) Name the functional group present in E.
+… [1]
+
+[P2 评分标准 · MS 11]
+5(d)(i) ester 〔1〕
+
+页图  pages/s23_22/qp12.png  pages/s23_22/ms11.png
+
+────────────────────────────────────────────────────────────────────
+s23_22/Q5(d)(ii)  |  9701/22 M/J 2023 Q5(d)(ii)  |  1 分
+考纲  18.2
+考法  羟基酸失去水分子成酯，属于缩合反应
+
+[共用条件 · QP 12]
+(d) D reacts in the presence of a sulfuric acid catalyst to form E and water.
+The structure of E is shown in Fig. 5.1.
+E
+O O
+Fig. 5.1
+
+[QP 12]
+(ii) Identify the type of reaction that occurs when D reacts to form E.
+… [1]
+
+[P2 评分标准 · MS 11]
+5(d)(ii) condensation 〔1〕
+
+页图  pages/s23_22/qp12.png  pages/s23_22/ms11.png
+
+────────────────────────────────────────────────────────────────────
+s23_22/Q5(d)(iii)  |  9701/22 M/J 2023 Q5(d)(iii)  |  1 分
+考纲  18.2
+考法  打开内酯补回羟基和羧基得CH₃CH(OH)CH₂CH₂COOH
+
+[共用条件 · QP 12]
+(d) D reacts in the presence of a sulfuric acid catalyst to form E and water.
+The structure of E is shown in Fig. 5.1.
+E
+O O
+Fig. 5.1
+
+[QP 12]
+(iii) Draw the structure of D in the box.
+D
+[1]
+
+[P2 评分标准 · MS 11]
+5(d)(iii) 〔1〕
+[答案为图示，见下方 MS 页图。]
+
+页图  pages/s23_22/qp12.png  pages/s23_22/ms11.png
+
+────────────────────────────────────────────────────────────────────
+s23_22/Q5(d)(iv)  |  9701/22 M/J 2023 Q5(d)(iv)  |  2 分
+考纲  22.1
+考法  比较酯化前后红外峰位置与变化
+
+[共用条件 · QP 12]
+(d) D reacts in the presence of a sulfuric acid catalyst to form E and water.
+The structure of E is shown in Fig. 5.1.
+E
+O O
+Fig. 5.1
+
+[QP 13]
+(iv) The infrared spectrum of E is shown in Fig. 5.2.
+100
+transmittance/% 50
+0
+4000 3000 2000 1500 1000 500
+wavenumber/cm⁻¹
+Fig. 5.2
+Table 5.3
+bond functional groups containing the bond characteristic infrared absorption range
+(in wavenumbers)/cm⁻¹
+C–O hydroxy, ester 1040–1300
+C=C aromatic compound, alkene 1500–1680
+C=O amide 1640–1690
+carbonyl, carboxyl 1670–1740
+ester 1710–1750
+C≡N nitrile 2200–2250
+C–H alkane 2850–2950
+N–H amine, amide 3300–3500
+O–H carboxyl 2500–3000
+hydroxy 3200–3600
+Use Fig. 5.2 and Table 5.3 to predict two differences in the absorptions above 1500 cm⁻¹
+of the infrared spectrum of D compared to E. Explain your answer.
+… [2]
+
+[P2 评分标准 · MS 12]
+5(d)(iv) Any two of the following differences in spectra D compared to E: 〔2〕
+bond functional group value or range of values of
+absorbance inclusive (cm⁻¹)
+E C=O/C double bond to O (ester) 1710–1750
+D C=O (carboxy(l)) 1670–1740
+D O-H OR OH bond (carboxy(l)) 2500–3000
+D O-H OR OH bond (hydroxy(l) OR alcohol) 3200–3600
+
+页图  pages/s23_22/qp12.png  pages/s23_22/qp13.png  pages/s23_22/ms12.png

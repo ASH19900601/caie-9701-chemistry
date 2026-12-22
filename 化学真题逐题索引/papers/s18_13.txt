@@ -1,0 +1,814 @@
+9701/13 M/J 2018  |  P1  |  40 marks on QP
+QP  pdf/9701_s18_qp_13.pdf
+MS  pdf/9701_s18_ms_13.pdf
+题卷与 MS 由 PDF 文本层转写。结构式、弯箭头、上下标、分式、图谱及表格位置请核对页图。
+页码从 1 开始。页图路径相对索引根目录。〔数字〕为 MS 分值栏，题面分数保留原印刷值。
+
+────────────────────────────────────────────────────────────────────
+s18_13/Q1  |  9701/13 M/J 2018 Q1  |  1 分
+考纲  3.6
+考法  氨有显著氢键故沸点高于磷化氢
+
+[QP 2]
+1 Why is the boiling point of ammonia, NH3, higher than the boiling point of phosphine, PH3?
+A Ammonia molecules are polar; phosphine molecules are not.
+B Ammonia molecules have significant hydrogen bonding; phosphine molecules do not.
+C N–H covalent bonds are stronger than P–H covalent bonds.
+D There is one lone pair in each ammonia molecule but no lone pair in each phosphine
+molecule.
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s18_13/qp02.png  pages/s18_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s18_13/Q2  |  9701/13 M/J 2018 Q2  |  1 分
+考纲  1.1
+考法  中子相对质量约一在电场不偏转
+
+[QP 2]
+2 Neutrons are passed through an electric field. The mass of one neutron relative to ₁½ the mass of
+a ¹²C atom and any deflection in the electric field is recorded.
+Which row is correct?
+mass of behaviour of beam of
+neutron neutrons in an electric field
+A 0 deflected
+B 1 deflected
+C 0 not deflected
+D 1 not deflected
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s18_13/qp02.png  pages/s18_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s18_13/Q3  |  9701/13 M/J 2018 Q3  |  1 分
+考纲  1.3
+考法  第二层先填满球形轨道再排四个p电子
+
+[QP 2]
+3 The table refers to the electron distribution in the second shell of an atom with eight protons.
+Which row is correct for this atom?
+orbital shape orbital shape
+orbital type number of orbital type number of
+electrons electrons
+A p 2 s 4
+B p 4 s 2
+C s 2 p 4
+D s 4 p 2
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s18_13/qp02.png  pages/s18_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s18_13/Q4  |  9701/13 M/J 2018 Q4  |  1 分
+考纲  3.4
+考法  乙烯碳氢σ键来自氢s和碳杂化轨道
+
+[QP 3]
+4 Which statement describes the bond between carbon and hydrogen in an ethene molecule?
+A a π bond between an s orbital and an sp² orbital
+B a π bond between an s orbital and an sp³ orbital
+C a σ bond between an s orbital and an sp² orbital
+D a σ bond between an s orbital and an sp³ orbital
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s18_13/qp03.png  pages/s18_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s18_13/Q5  |  9701/13 M/J 2018 Q5  |  1 分
+考纲  2.4
+考法  等质量原料制阿司匹林先定限量试剂
+
+[QP 3]
+5 Aspirin, C9H8O4, Mr = 180.0, can be made by a reaction between 2-hydroxybenzoic acid, C7H6O3,
+Mr = 138.0, and ethanoic anhydride, C4H6O3, Mr = 102.0. The balanced equation for the reaction
+is shown.
+C7H6O3 + C4H6O3 → C9H8O4 + C2H4O2
+If a reaction mixture consists of 10.0g of each of the two reactants, what is the maximum mass of
+aspirin that can be produced?
+A 5.7g B 10.0g C 13.0g D 17.6g
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s18_13/qp03.png  pages/s18_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s18_13/Q6  |  9701/13 M/J 2018 Q6  |  1 分
+考纲  4.1
+考法  定量理想气体恒温压强体积成反比
+
+[QP 3]
+6 Which diagram correctly describes the behaviour of a fixed mass of an ideal gas? (T is measured
+in K.)
+A B C D
+constant p constant T constant T constant T
+V p pV pV
+0 0 0 0
+0 T 0 V 0 p 0 V
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s18_13/qp03.png  pages/s18_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s18_13/Q7  |  9701/13 M/J 2018 Q7  |  1 分
+考纲  5.2
+考法  氯化铜水合焓用无水盐与水合盐焓差
+
+[QP 4]
+7 Anhydrous copper(II) chloride, CuCl2, combines with water to form CuCl2.2H2O. The standard
+enthalpy changes of formation for this reaction are shown in the table.
+H2O –286
+CuCl2 –206
+CuCl2.2H2O –808
+What is the standard enthalpy change of the reaction shown?
+CuCl2 + 2H2O → CuCl2.2H2O
+A –1586kJmol⁻¹
+B –316kJ mol⁻¹
+C –110kJ mol⁻¹
+D –30kJ mol⁻¹
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s18_13/qp04.png  pages/s18_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s18_13/Q8  |  9701/13 M/J 2018 Q8  |  1 分
+考纲  6.1
+考法  六氟化氙水解前后氙价态不变
+
+[QP 4]
+8 Xenon hexafluoride, XeF6, reacts with water.
+XeF6 + 3H2O → XeO3 + 6HF
+Which statement is correct?
+A Hydrogen is reduced in this reaction.
+B Hydrogen is the only element oxidised in this reaction.
+C The only element oxidised in this reaction is xenon.
+D This is not a redox reaction.
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s18_13/qp04.png  pages/s18_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s18_13/Q9  |  9701/13 M/J 2018 Q9  |  1 分
+考纲  7.1
+考法  甲烷制氢吸热且增气选低压高温
+
+[QP 4]
+9 Hydrogen is produced industrially from methane as shown in the equation.
+CH4(g) + H2O(g) CO(g) + 3H2(g) ∆Ho = +205kJmol⁻¹
+Which conditions would most favour the formation of hydrogen?
+pressure temperature
+A high high
+B high low
+C low high
+D low low
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s18_13/qp04.png  pages/s18_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s18_13/Q10  |  9701/13 M/J 2018 Q10  |  1 分
+考纲  7.1
+考法  合成氨按平衡浓度系数次幂算常数
+
+[QP 5]
+10 The chemical equilibrium shown is formed when ammonia is produced in the Haber process.
+N2 + 3H2 2NH3
+The following concentrations are found to be present at equilibrium under certain conditions.
+N2 H2 NH3
+0.200moldm⁻³ 0.300moldm⁻³ 0.600moldm⁻³
+What is the numerical value of Kc under these conditions?
+A 0.0150 B 6.0 C 10.0 D 66.7
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s18_13/qp05.png  pages/s18_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s18_13/Q11  |  9701/13 M/J 2018 Q11  |  1 分
+考纲  8.3
+考法  麦芽糖酶仅催化少数反应体现专一性
+
+[QP 5]
+11 The enzyme maltase speeds up the reaction between maltose and water.
+maltase
+maltose + water glucose
+Maltase shows specificity.
+Which statement describes the specificity of maltase?
+A Maltase is a biological catalyst and it is a type of protein.
+B Maltase is most effective between pH 6.1 and pH 6.8.
+C Maltase lowers the activation energies of the reactions it catalyses.
+D Maltase only speeds up a small number of chemical reactions.
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s18_13/qp05.png  pages/s18_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s18_13/Q12  |  9701/13 M/J 2018 Q12  |  1 分
+考纲  9.2
+考法  氧化铝离子晶体且具有两性
+
+[QP 5]
+12 Which description of the bonding and acid/base nature of aluminium oxide is correct?
+bonding acid/base nature
+A simple covalent amphoteric
+B giant covalent basic only
+C ionic amphoteric
+D ionic basic only
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s18_13/qp05.png  pages/s18_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s18_13/Q13  |  9701/13 M/J 2018 Q13  |  1 分
+考纲  9.2
+考法  硅磷与氯反应产物入水均强酸性
+
+[QP 5]
+13 X and Y are elements of the third period.
+X and Y are individually heated in excess chlorine. Each product is purified and then separately
+added to water, producing two solutions. Both solutions have a pH of less than 5.
+What could be X and Y?
+A Na and P B Mg and Al C Mg and Si D Si and P
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s18_13/qp05.png  pages/s18_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s18_13/Q14  |  9701/13 M/J 2018 Q14  |  1 分
+考纲  10.1
+考法  矿石加硫酸过滤分离硫酸钡和镁盐
+
+[QP 6]
+14 An ore contains magnesium carbonate and barium carbonate. A sample of the ore is dissolved in
+nitric acid.
+How could this solution be processed into a magnesium compound and a separate barium
+compound?
+A Add HCl(aq), filter off the solid barium chloride.
+B Add HCl(aq), filter off the solid magnesium chloride.
+C Add H2SO4(aq), filter off the solid barium sulfate.
+D Add H2SO4(aq), filter off the solid magnesium sulfate.
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s18_13/qp06.png  pages/s18_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s18_13/Q15  |  9701/13 M/J 2018 Q15  |  1 分
+考纲  6.1
+考法  钙与氢化钙分别加水都释放氢气
+
+[QP 6]
+15 When calcium and calcium hydride, CaH2, react separately with water, they each produce a white
+solid and a colourless gas. The white solid is the same compound in each reaction.
+Which statement is correct?
+A Both Ca and CaH2 produce H2.
+B Both Ca and CaH2 produce O2.
+C Ca produces H2 and CaH2 produces O2.
+D Ca produces O2 and CaH2 produces H2.
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s18_13/qp06.png  pages/s18_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s18_13/Q16  |  9701/13 M/J 2018 Q16  |  1 分
+考纲  11.3
+考法  碘离子比氯离子易被浓硫酸氧化
+
+[QP 6]
+16 When concentrated sulfuric acid is added to solid sodium chloride, HCl is formed but not Cl2.
+When concentrated sulfuric acid is added to solid sodium iodide, I2 is formed.
+Which statement explains these observations?
+A Sulfuric acid is an oxidising agent and chloride ions are more easily oxidised.
+B Sulfuric acid is an oxidising agent and iodide ions are more easily oxidised.
+C Sulfuric acid is a reducing agent and chloride ions are more easily reduced.
+D Sulfuric acid is a reducing agent and iodide ions are more easily reduced.
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s18_13/qp06.png  pages/s18_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s18_13/Q17  |  9701/13 M/J 2018 Q17  |  1 分
+考纲  11.3 · 7.1
+考法  由氨溶性及络合方向排列三平衡常数
+
+[QP 7]
+17 Silver chloride and silver iodide form equilibria when added to water.
+AgCl(s) Ag⁺(aq) + Cl⁻(aq) Kc = K1
+AgI(s) Ag⁺(aq) + I⁻(aq) Kc = K2
+Each equilibrium position lies well to the left.
+Silver iodide will not dissolve in aqueous ammonia. Silver chloride will dissolve in aqueous
+ammonia. Another equilibrium is formed.
+Ag⁺(aq) + 2NH3(aq) Ag(NH3)2⁺(aq) Kc = K3
+The position of this equilibrium lies to the right.
+What is the order of magnitude for these three equilibrium constants?
+A K1 > K2 > K3
+B K2 > K1 > K3
+C K3 > K1 > K2
+D K3 > K2 > K1
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s18_13/qp07.png  pages/s18_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s18_13/Q18  |  9701/13 M/J 2018 Q18  |  1 分
+考纲  12.1
+考法  接触法用钒氧化物催化剂
+
+[QP 7]
+18 Elements and their compounds are important as catalysts.
+In which process is a compound used, rather than an element?
+A catalytic converters
+B Contact process
+C Haber process
+D hydrogenation of alkenes
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s18_13/qp07.png  pages/s18_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s18_13/Q19  |  9701/13 M/J 2018 Q19  |  1 分
+考纲  12.1
+考法  氨被氯氧化生成氮气余氨结合氯化氢
+
+[QP 7]
+19 The gaseous products of heating a mixture of Ca(OH)2 and NH4Cl are passed through solid CaO.
+This absorbs water vapour and a gas, W, is collected.
+A sample of W is oxidised by Cl2(g) to produce two gases, X and Y.
+X is an element. Y is acidic.
+Y reacts with W to produce Z.
+What are X and Z?
+X Z
+A N2 CaCl2
+B N2 NH4Cl
+C O2 CaCl2
+D O2 NH4Cl
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s18_13/qp07.png  pages/s18_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s18_13/Q20  |  9701/13 M/J 2018 Q20  |  1 分
+考纲  13.4
+考法  环醚沿两条环路径判三个手性碳
+
+[QP 8]
+20 Molecule G is shown.
+O
+O
+G
+How many chiral centres are present in each molecule of G?
+A 1 B 2 C 3 D 4
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s18_13/qp08.png  pages/s18_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s18_13/Q21  |  9701/13 M/J 2018 Q21  |  1 分
+考纲  14.2
+考法  稠环二烯两处按马氏规则加溴化氢
+
+[QP 8]
+21 Sibirene, C15H24, is reacted with an excess of HBr(g). The major product is X.
+excess HBr(g)
+X
+sibirene
+What is the skeletal formula of X?
+A B
+Br
+Br
+Br Br
+C D
+Br Br Br
+Br
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s18_13/qp08.png  pages/s18_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s18_13/Q22  |  9701/13 M/J 2018 Q22  |  1 分
+考纲  20.1
+考法  聚氯乙烯重复单元仅一碳连氯
+
+[QP 9]
+22 Which statement is not correct?
+A Combustion of PVC produces a highly acidic gas.
+B PVC molecules are saturated.
+C The empirical formula of PVC is the same as the empirical formula of its monomer.
+D The repeat unit of PVC is (CHClCHCl) .
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s18_13/qp09.png  pages/s18_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s18_13/Q23  |  9701/13 M/J 2018 Q23  |  1 分
+考纲  15.1 · 11.3
+考法  多卤代物碳碘键先水解释黄色银盐
+
+[QP 9]
+23 The presence of a halogen in an organic compound may be detected by warming the organic
+compound with aqueous silver nitrate.
+Which compound would be the quickest to produce a precipitate?
+A B C D
+Cl F F Cl
+Cl Cl F Br
+Cl F I F
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s18_13/qp09.png  pages/s18_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s18_13/Q24  |  9701/13 M/J 2018 Q24  |  1 分
+考纲  15.1
+考法  三个烷基稳定叔碳正离子利于单分子取代
+
+[QP 9]
+24 Halogenoalkanes react with NaOH(aq) either by an SN1 mechanism or by an SN2 mechanism.
+The mechanism followed by the reaction depends on the structure of the halogenoalkane.
+This question is about the reaction of 3-bromo-3-ethylpentane, (C2H5)3CBr.
+Which statement is correct?
+A The mechanism is SN1, due to the stabilisation of an intermediate anion by three alkyl
+groups.
+B The mechanism is SN1, due to the stabilisation of an intermediate cation by three alkyl
+groups.
+C The mechanism is SN2, due to the stabilisation of an intermediate anion by three alkyl
+groups.
+D The mechanism is SN2, due to the stabilisation of an intermediate cation by three alkyl
+groups.
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s18_13/qp09.png  pages/s18_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s18_13/Q25  |  9701/13 M/J 2018 Q25  |  1 分
+考纲  16.1
+考法  脱水产物分子量七十逆推五碳仲醇
+
+[QP 9]
+25 Which compound is a secondary alcohol that can be dehydrated to form an alkene with Mr = 70?
+A B C D
+OH
+OH OH OH
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s18_13/qp09.png  pages/s18_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s18_13/Q26  |  9701/13 M/J 2018 Q26  |  1 分
+考纲  16.1 · 2.4
+考法  结合燃烧计量和重铬酸盐褪色辨仲丁醇
+
+[QP 10]
+26 When 0.0075mol of alcohol X are completely burnt in excess oxygen and the gases produced
+are passed through an excess of limewater (calcium hydroxide solution), 3.0g of calcium
+carbonate are produced.
+When X is warmed with acidified potassium dichromate(VI) there is a colour change from orange
+to green.
+What could be the identity of X?
+A CH3CH(OH)CH2CH3
+B (CH3)3COH
+C CH3CH2CH2OH
+D CH3CH(OH)CH3
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s18_13/qp10.png  pages/s18_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s18_13/Q27  |  9701/13 M/J 2018 Q27  |  1 分
+考纲  13.4 · 16.1
+考法  戊醇结构异构按伯仲叔分别四三一
+
+[QP 10]
+27 Considering only structural isomers, what is the number of alcohols of each type with the formula
+C5H12O?
+primary secondary tertiary
+A 3 3 2
+B 4 2 2
+C 4 3 1
+D 5 2 1
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s18_13/qp10.png  pages/s18_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s18_13/Q28  |  9701/13 M/J 2018 Q28  |  1 分
+考纲  21.1 · 15.1 · 19.2
+考法  溴丙烷增碳经丁腈水解得丁酸
+
+[QP 10]
+28 A student carried out a two-stage synthesis in which CH3CH2CH2Br was converted into
+CH3CH2CH2CO2H.
+Which compound could have been formed by the first stage of this synthesis?
+A CH3CH2CH2OH
+B CH3CH2CH2CHO
+C CH3CH2CN
+D CH3CH2CH2CN
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s18_13/qp10.png  pages/s18_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s18_13/Q29  |  9701/13 M/J 2018 Q29  |  1 分
+考纲  18.2
+考法  乙酸仲丁酯由乙酸和仲丁醇制备
+
+[QP 10]
+29 An ester X has the structural formula CH3CO2CH(CH3)CH2CH3. X can be prepared by heating an
+alcohol Y, under reflux, with ethanoic acid and an acid catalyst.
+What is the correct name for Y?
+A butan-1-ol
+B butan-2-ol
+C butan-3-ol
+D methylpropan-2-ol
+
+[P1 官方答案 · MS 3]
+B
+
+页图  pages/s18_13/qp10.png  pages/s18_13/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s18_13/Q30  |  9701/13 M/J 2018 Q30  |  1 分
+考纲  22.1 · 14.2
+考法  烯烃断裂出现羰基峰无酸宽峰判二酮
+
+[QP 11]
+30 Compound S can be extracted from natural compounds. Reacting S with hot, concentrated
+KMnO4 produces the organic product, T. Some of the absorptions found in the infra-red spectra of
+S and T are described.
+S has no strong absorption between 1670 and 1740cm⁻¹.
+T has a strong absorption at 1720cm⁻¹ but has no strong, broad absorption between 2500 and
+3000cm⁻¹.
+From this information, what could be the formulae of S and T?
+S T
+A CH3(CH2)5CH=CH2 CH3(CH2)5CO2H
+B CH3COCH2CH2COCH(CH3)2
+CH₃CO
+C CH3COCH(COCH3)CH2CH2CH(COCH3)CH3
+D HO2CCH2CH2COCH2COCH3
+
+[P1 官方答案 · MS 3]
+B
+
+页图  pages/s18_13/qp11.png  pages/s18_13/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s18_13/Q31  |  9701/13 M/J 2018 Q31  |  1 分
+考纲  2.3
+考法  燃烧产物只能确定烃最简式为亚甲基比
+
+[共用条件 · QP 12]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 12]
+31 Complete combustion of a sample of a hydrocarbon gave 0.132g of carbon dioxide and 0.054g
+of water.
+Which formulae could correctly represent this hydrocarbon?
+1 CH2=CH2
+2 CH3CH=CH2
+3 CH3CH=CHCH3
+
+[P1 官方答案 · MS 3]
+A
+
+页图  pages/s18_13/qp12.png  pages/s18_13/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s18_13/Q32  |  9701/13 M/J 2018 Q32  |  1 分
+考纲  10.1
+考法  钙镁比较还原性碳酸盐及氢氧化物
+
+[共用条件 · QP 12]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 12]
+32 Which statements are correct?
+1 Magnesium carbonate decomposes at a lower temperature than calcium carbonate.
+2 Calcium hydroxide is more soluble in water than magnesium hydroxide.
+3 Calcium is a stronger reducing agent than magnesium.
+
+[P1 官方答案 · MS 3]
+A
+
+页图  pages/s18_13/qp12.png  pages/s18_13/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s18_13/Q33  |  9701/13 M/J 2018 Q33  |  1 分
+考纲  6.1
+考法  氨与氯气反应兼作碱只有部分氮升价
+
+[共用条件 · QP 12]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 12]
+33 Ammonia and chlorine react as shown.
+8NH3 + 3Cl2 → N2 + 6NH4Cl
+Which statements are correct?
+1 Each nitrogen atom is oxidised.
+2 Each chlorine atom is reduced.
+3 Ammonia behaves as a base.
+
+[P1 官方答案 · MS 3]
+C
+
+页图  pages/s18_13/qp12.png  pages/s18_13/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s18_13/Q34  |  9701/13 M/J 2018 Q34  |  1 分
+考纲  8.2
+考法  逆向能垒九十与逆反应焓三十区分
+
+[共用条件 · QP 12]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 13]
+34 The diagram shows the reaction pathway for a reversible reaction.
+energy 90
+/kJmol⁻¹
+30
+extent of reaction
+Which statements are correct?
+1 The forward reaction is exothermic.
+2 The enthalpy change for the forward reaction is –30kJmol⁻¹.
+3 The enthalpy change for the backward reaction is +90kJmol⁻¹.
+
+[P1 官方答案 · MS 3]
+B
+
+页图  pages/s18_13/qp12.png  pages/s18_13/qp13.png  pages/s18_13/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s18_13/Q35  |  9701/13 M/J 2018 Q35  |  1 分
+考纲  9.1
+考法  钠至铝离域电子增多离子半径减小
+
+[共用条件 · QP 12]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 13]
+35 The structure of metals is considered to be positive ions surrounded by delocalised electrons.
+The melting points of the metals in Period 3 increase with increasing atomic number.
+Which statements help to explain this trend from sodium to aluminium?
+1 The charge on the metal ion increases.
+2 There are more delocalised electrons per metal ion.
+3 The radius of the metal ion decreases.
+
+[P1 官方答案 · MS 3]
+A
+
+页图  pages/s18_13/qp12.png  pages/s18_13/qp13.png  pages/s18_13/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s18_13/Q36  |  9701/13 M/J 2018 Q36  |  1 分
+考纲  2.4
+考法  室温气体密度对应三种等摩尔质量气体
+
+[共用条件 · QP 12]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 13]
+36 Under room conditions, 600cm³ of a gas, X, has a mass of 0.700g.
+What could X be?
+1 carbon monoxide
+2 ethene
+3 nitrogen
+
+[P1 官方答案 · MS 3]
+A
+
+页图  pages/s18_13/qp12.png  pages/s18_13/qp13.png  pages/s18_13/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s18_13/Q37  |  9701/13 M/J 2018 Q37  |  1 分
+考纲  17.1 · 13.4
+考法  不对称酮还原形成手性仲醇
+
+[共用条件 · QP 12]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 13]
+37 Which compounds, on reaction with NaBH4, form a compound with a chiral carbon atom?
+1 CH3CH2CH2COCH3
+2 CH2CHCOCH2CH3
+3 CH3CH2COCH2CH3
+
+[P1 官方答案 · MS 3]
+B
+
+页图  pages/s18_13/qp12.png  pages/s18_13/qp13.png  pages/s18_13/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s18_13/Q38  |  9701/13 M/J 2018 Q38  |  1 分
+考纲  15.1
+考法  由相对分子量推仲溴丁烷及消去异构
+
+[共用条件 · QP 14]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 14]
+38 Compound Y is a straight chain molecule with formula CnH2n+1X. X is a halogen. The Mr of Y
+is 137. The halogen atom is on the second carbon atom in the chain.
+Which statements are correct?
+1 Y contains a chiral centre.
+2 Y can eliminate HX to form two structurally isomeric alkenes.
+3 Y can eliminate HX to form two geometrically isomeric alkenes.
+
+[P1 官方答案 · MS 3]
+A
+
+页图  pages/s18_13/qp14.png  pages/s18_13/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s18_13/Q39  |  9701/13 M/J 2018 Q39  |  1 分
+考纲  17.1 · 19.2
+考法  氰离子对丙酮亲核加成涉及异裂
+
+[共用条件 · QP 14]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 14]
+39 Propanone and hydrogen cyanide react together by the mechanism shown.
+H3C H₃C O⁻ H₃C OH
+C O C H CN C + CN⁻
+H₃C CN– H₃C CN H₃C CN
+Which statements about this mechanism are correct?
+1 CN⁻ is an electrophile.
+2 It is an addition reaction.
+3 Heterolytic bond breaking is involved.
+
+[P1 官方答案 · MS 3]
+C
+
+页图  pages/s18_13/qp14.png  pages/s18_13/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s18_13/Q40  |  9701/13 M/J 2018 Q40  |  1 分
+考纲  17.1 · 14.2
+考法  丙烯醛还原得伯醇且烯键褪溴水
+
+[共用条件 · QP 14]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 14]
+40 Acrolein is an organic compound with the molecular formula C3H4O. It is used in water treatment
+and as a herbicide. When acrolein reacts with 2,4-dinitrophenylhydrazine an orange precipitate is
+obtained. Reaction of acrolein with Tollens’ reagent produces a silver mirror.
+Which statements are correct?
+1 Acrolein reacts with alkaline aqueous iodine to produce a yellow precipitate.
+2 Acrolein can be reduced to a primary alcohol.
+3 Acrolein decolourises bromine water.
+
+[P1 官方答案 · MS 3]
+C
+
+页图  pages/s18_13/qp14.png  pages/s18_13/ms03.png

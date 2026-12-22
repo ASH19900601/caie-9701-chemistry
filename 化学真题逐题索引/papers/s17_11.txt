@@ -1,0 +1,806 @@
+9701/11 M/J 2017  |  P1  |  40 marks on QP
+QP  pdf/9701_s17_qp_11.pdf
+MS  pdf/9701_s17_ms_11.pdf
+题卷与 MS 由 PDF 文本层转写。结构式、弯箭头、上下标、分式、图谱及表格位置请核对页图。
+页码从 1 开始。页图路径相对索引根目录。〔数字〕为 MS 分值栏，题面分数保留原印刷值。
+
+────────────────────────────────────────────────────────────────────
+s17_11/Q1  |  9701/11 M/J 2017 Q1  |  1 分
+考纲  3.7
+考法  三氯化氮三根单键含六成键电子
+
+[QP 2]
+1 Which molecule contains six bonding electrons?
+A C2H4 B H2S C NCl3 D SF6
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s17_11/qp02.png  pages/s17_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s17_11/Q2  |  9701/11 M/J 2017 Q2  |  1 分
+考纲  22.2
+考法  锂同位素丰度加权保留三位有效数字
+
+[QP 2]
+2 The mass spectrum of a sample of lithium shows that it contains two isotopes, ⁶Li and ⁷Li.
+The isotopic abundances are shown in the table.
+isotope isotopic abundance
+⁶Li 7.42%
+⁷Li 92.58%
+What is the relative atomic mass of this sample of lithium, given to three significant figures?
+A 6.07 B 6.50 C 6.90 D 6.93
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s17_11/qp02.png  pages/s17_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s17_11/Q3  |  9701/11 M/J 2017 Q3  |  1 分
+考纲  2.2
+考法  镀银质量换原子数再除奖牌面积
+
+[QP 2]
+3 A sports medal has a total surface area of 150cm². It was evenly coated with silver by
+electrolysis. Its mass increased by 0.216g.
+How many atoms of silver were deposited per cm² on the surface of the medal?
+A 8.0 × 10¹⁸ B 1.8 × 10¹⁹ C 8.7 × 10²⁰ D 1.2 × 10²¹
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s17_11/qp02.png  pages/s17_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s17_11/Q4  |  9701/11 M/J 2017 Q4  |  1 分
+考纲  1.4
+考法  中子数不决定第一电离能
+
+[QP 2]
+4 Which property of an atom does not affect its first ionisation energy?
+A the atomic radius
+B the number of electron shells
+C the number of neutrons
+D the number of protons
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s17_11/qp02.png  pages/s17_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s17_11/Q5  |  9701/11 M/J 2017 Q5  |  1 分
+考纲  3.6
+考法  按键偶极矢量叠加比较分子极性
+
+[QP 2]
+5 Which molecule has the largest overall dipole?
+A B C D
+H CH₃ CH₃ Cl H₃C Cl
+C C O C O C C C
+H CH₃ CH₃ Cl Cl CH₃
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s17_11/qp02.png  pages/s17_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s17_11/Q6  |  9701/11 M/J 2017 Q6  |  1 分
+考纲  4.1
+考法  由燃烧二氧化碳状态数据反推辛烷
+
+[QP 3]
+6 The complete combustion of 2 moles of a straight chain alkane produces 400dm³ of
+carbon dioxide measured at 301K and 1 × 10⁵Pa. Carbon dioxide can be assumed to behave as
+an ideal gas under these conditions.
+What is the formula of the straight chain alkane?
+A C8H18 B C16H34 C C20H42 D C40H82
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s17_11/qp03.png  pages/s17_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s17_11/Q7  |  9701/11 M/J 2017 Q7  |  1 分
+考纲  5.2
+考法  甲烷燃烧焓由生成焓计算水计两份
+
+[QP 3]
+7 Which expression gives the standard enthalpy change of combustion of methane?
+A (CH4) + (CO2) – 2 (H2O)
+B (CO2) + 2 (H2O) + (CH4)
+C (CH4) + 2 (H2O) – (CO2)
+D (CO2) + 2 (H2O) – (CH4)
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s17_11/qp03.png  pages/s17_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s17_11/Q8  |  9701/11 M/J 2017 Q8  |  1 分
+考纲  6.1
+考法  次氯酸根氯酸根及氯离子分别定价
+
+[QP 3]
+8 Solutions containing chlorate(I) ions are used as household bleaches and disinfectants. These
+solutions decompose on heating as shown.
+3ClO⁻ → ClO3⁻ + 2Cl⁻
+Which oxidation state is shown by chlorine in each of these three ions?
+ClO⁻ ClO3⁻ Cl⁻
+A +1 +3 –1
+B –1 +3 +1
+C +1 +5 –1
+D –1 +5 +1
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s17_11/qp03.png  pages/s17_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s17_11/Q9  |  9701/11 M/J 2017 Q9  |  1 分
+考纲  6.1
+考法  锰酸根歧化配平高锰酸根系数
+
+[QP 3]
+9 When K2MnO4 is dissolved in water, the following reaction occurs.
+aMnO4²⁻(aq) + bH2O(l) → cMnO4⁻(aq) + dMnO2(s) + eOH⁻(aq)
+What are the values of a and c in the balanced chemical equation?
+a c
+A 2 1
+B 3 2
+C 4 3
+D 5 4
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s17_11/qp03.png  pages/s17_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s17_11/Q10  |  9701/11 M/J 2017 Q10  |  1 分
+考纲  7.1
+考法  甲醇合成平衡氢分压取平方
+
+[QP 4]
+10 Methanol can be produced from hydrogen and carbon monoxide.
+2H2(g) + CO(g) CH3OH(g)
+What is the expression for Kp for this reaction?
+(2pH )² ×pCO
+A Kp =
+pCH OH
+(pH )² ×pCO
+B Kp =
+pCH OH
+pCHOH
+C Kp = ₂
+(pH ) × pCO
+pCH OH
+D Kp = ₂
+pCO ×(2pH )
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s17_11/qp04.png  pages/s17_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s17_11/Q11  |  9701/11 M/J 2017 Q11  |  1 分
+考纲  8.1
+考法  碳酸钙放气停止由盐酸耗尽解释
+
+[QP 4]
+11 When 4g of powdered calcium carbonate, Mr = 100, were added to 100cm³ of 0.10moldm⁻³
+hydrochloric acid the volume of carbon dioxide produced was recorded.
+time/s 30 60 90 120 150 180 210 240
+total volume of carbon 40 70 88 101 110 116 120 120
+dioxide given off/cm³
+Which row gives the correct explanations about these results?
+why the rate of the why the reaction stops
+reaction changes with time
+A fewer collisions between the calcium carbonate is used up
+reacting molecules occur
+B fewer collisions between the hydrochloric acid is used up
+reacting molecules occur
+C more collisions between the calcium carbonate is used up
+reacting molecules occur
+D more collisions between the hydrochloric acid is used up
+reacting molecules occur
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s17_11/qp04.png  pages/s17_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s17_11/Q12  |  9701/11 M/J 2017 Q12  |  1 分
+考纲  1.4
+考法  钠第二电离移去内层电子比镁难
+
+[QP 5]
+12 Why is the second ionisation energy of sodium larger than the second ionisation energy of
+magnesium?
+A The attraction between the nucleus and the outer electron is greater in Na⁺ than in Mg⁺.
+B The nuclear charge of Na⁺ is greater than that of Mg⁺.
+C The outer electron of Na⁺ is more shielded than the outer electron of Mg⁺.
+D The outer electron of Na is in the same orbital as the outer electron of Mg.
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s17_11/qp05.png  pages/s17_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s17_11/Q13  |  9701/11 M/J 2017 Q13  |  1 分
+考纲  9.1
+考法  同时按熔点电负性排镁铝硅磷
+
+[QP 5]
+13 Which graph correctly shows the relative melting points of the elements Mg, Al, Si and P plotted
+against their relative electronegativities?
+A B
+Si
+Al
+melting point Mg Si melting point Mg Al
+P P
+electronegativity electronegativity
+C D
+Si
+Al
+melting point Al Mg melting point Mg
+Si
+P P
+electronegativity electronegativity
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s17_11/qp05.png  pages/s17_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s17_11/Q14  |  9701/11 M/J 2017 Q14  |  1 分
+考纲  10.1
+考法  氧化钡与水反应更易滤液碱性更强
+
+[QP 6]
+14 An excess of MgO is shaken with water. The resulting mixture is filtered into test-tube X.
+An excess of BaO is shaken with water. The resulting mixture is filtered into test-tube Y.
+Which oxide reacts more readily with water and which filtrate has the lower pH?
+oxide reacts more test-tube with
+readily with water filtrate of lower pH
+A barium oxide X
+B barium oxide Y
+C magnesium oxide X
+D magnesium oxide Y
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s17_11/qp06.png  pages/s17_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s17_11/Q15  |  9701/11 M/J 2017 Q15  |  1 分
+考纲  10.1
+考法  加热后加酸检验有无碳酸镁剩余
+
+[QP 6]
+15 Samples of magnesium carbonate, MgCO3, are placed in crucibles R and S. The sample in
+crucible R is heated until there is no further loss in mass, and then allowed to cool. The sample in
+crucible S is left unheated.
+Dilute hydrochloric acid is then added to both crucibles.
+On adding the dilute hydrochloric acid, which observations are correct?
+R S
+A gas produced gas produced
+B gas produced no gas produced
+C no gas produced gas produced
+D no gas produced no gas produced
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s17_11/qp06.png  pages/s17_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s17_11/Q16  |  9701/11 M/J 2017 Q16  |  1 分
+考纲  12.1
+考法  一氧化氮能与一氧化碳催化反应
+
+[QP 6]
+16 Which statement about nitrogen or its compounds is correct?
+A In the Haber process the temperature is kept high to give a good equilibrium yield of
+ammonia.
+B Nitrogen gas is unreactive because of the strong nitrogen-nitrogen double bond.
+C Nitrogen monoxide will react with carbon monoxide under suitable conditions.
+D The formula of ammonium sulfate is NH4SO4.
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s17_11/qp06.png  pages/s17_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s17_11/Q17  |  9701/11 M/J 2017 Q17  |  1 分
+考纲  11.3
+考法  浓硫酸被碘离子还原为硫化氢
+
+[QP 7]
+17 When concentrated sulfuric acid reacts with sodium iodide the products include sulfur, iodine,
+hydrogen sulfide and sulfur dioxide.
+Which statement is correct?
+A Hydrogen sulfide is the product of a reduction reaction.
+B Iodide ions are stronger oxidising agents than sulfate ions.
+C Sulfur atoms from the sulfuric acid are both oxidised and reduced.
+D Sulfur atoms from the sulfuric acid are oxidised to make sulfur dioxide.
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s17_11/qp07.png  pages/s17_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s17_11/Q18  |  9701/11 M/J 2017 Q18  |  1 分
+考纲  11.4
+考法  氯气与碱反应按计量比识别氯酸钠
+
+[QP 7]
+18 A solution of sodium hydroxide reacts with 3mol of chlorine under certain conditions. The reaction
+produces 5mol of sodium chloride and 1mol of X, the only other chlorine-containing product.
+What is the formula of compound X?
+A NaClO B NaClO2 C NaClO3 D NaClO4
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s17_11/qp07.png  pages/s17_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s17_11/Q19  |  9701/11 M/J 2017 Q19  |  1 分
+考纲  11.2
+考法  溴离子能还原氯气不能还原碘
+
+[QP 7]
+19 Redox reactions are common in the chemistry of Group 17.
+Which statement is correct?
+A Br⁻ ions will reduce Cl2 but not I2.
+B Cl2 will oxidise Br⁻ ions but not I⁻ ions.
+C F2 is the weakest oxidising agent out of F2, Cl2, Br2 and I2.
+D I⁻ ions are the weakest reducing agent out of F⁻, Cl⁻, Br⁻ and I⁻.
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s17_11/qp07.png  pages/s17_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s17_11/Q20  |  9701/11 M/J 2017 Q20  |  1 分
+考纲  21.1 · 17.1 · 16.1 · 13.4
+考法  丁酮还原再脱水计入顺反异构产物
+
+[QP 7]
+20 Structural isomerism and stereoisomerism should be considered when answering this question.
+Each of the following carbonyl compounds is reacted with NaBH4. The product of each reaction is
+heated with Al2O3 at 600°C, generating one product or a mixture of isomers.
+Which carbonyl compound will produce the most isomers?
+A butanal
+B butanone
+C pentan-3-one
+D propanone
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s17_11/qp07.png  pages/s17_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s17_11/Q21  |  9701/11 M/J 2017 Q21  |  1 分
+考纲  13.4
+考法  可的松稠环找标星以外三个手性碳
+
+[QP 8]
+21 The drug cortisone has the formula shown.
+OH
+OH
+O O
+O
+In addition to those chiral centres marked by an asterisk (*), how many other chiral centres are
+present in the cortisone molecule?
+A 0 B 1 C 2 D 3
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s17_11/qp08.png  pages/s17_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s17_11/Q22  |  9701/11 M/J 2017 Q22  |  1 分
+考纲  14.2
+考法  烯烃相对分子质量加三十四对应冷稀氧化
+
+[QP 8]
+22 An alkene is reacted with acidified manganate(VII) ions, MnO4⁻. The desired organic product has
+a relative molecular mass greater than that of the alkene by 34.
+What conditions should be used?
+A cold, concentrated MnO4⁻
+B cold, dilute MnO4⁻
+C hot, concentrated MnO4⁻
+D hot, dilute MnO4⁻
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s17_11/qp08.png  pages/s17_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s17_11/Q23  |  9701/11 M/J 2017 Q23  |  1 分
+考纲  20.1
+考法  聚乙烯分子量除单体质量求聚合度
+
+[QP 8]
+23 The diagram shows a short length of an addition polymer chain.
+H H H H
+C C C C
+H H H H
+The polymer has a relative molecular mass of approximately 10000.
+Approximately how many monomer units are joined together in each polymer molecule?
+A 180 B 360 C 625 D 710
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s17_11/qp08.png  pages/s17_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s17_11/Q24  |  9701/11 M/J 2017 Q24  |  1 分
+考纲  18.2
+考法  环状二酯拆成两分子乳酸
+
+[QP 9]
+24 Lactide is an intermediate in the manufacture of a synthetic fibre.
+O O
+O O
+lactide
+Which compound, on heating with an acid catalyst, can produce lactide?
+A hydroxyethanoic acid
+B 2-hydroxybutanoic acid
+C 2-hydroxypropanoic acid
+D 3-hydroxypropanoic acid
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s17_11/qp09.png  pages/s17_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s17_11/Q25  |  9701/11 M/J 2017 Q25  |  1 分
+考纲  15.1 · 17.1
+考法  偕二溴水解后羰基阳性斐林阴性得酮
+
+[QP 9]
+25 Diols in which both hydroxy groups are bonded to the same carbon atom spontaneously eliminate
+a molecule of water to produce a carbonyl compound.
+Which compound is hydrolysed to form a product that gives a positive reaction with
+2,4-dinitrophenylhydrazine but not with Fehling’s reagent?
+A 1,1-dibromopropane
+B 1,2-dibromopropane
+C 1,3-dibromopropane
+D 2,2-dibromopropane
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s17_11/qp09.png  pages/s17_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s17_11/Q26  |  9701/11 M/J 2017 Q26  |  1 分
+考纲  21.1 · 15.1 · 19.2
+考法  溴丙烷经乙醇氰化钾增碳酸解成丁酸
+
+[QP 9]
+26 X and Y are the reagents required to convert 1-bromopropane into butanoic acid.
+H H H H H H H H H O
+X Y
+H C C C Br H C C C CN H C C C C
+H H H H H H H H H OH
+What are the correct identities of X and Y?
+X Y
+A NH3 HCl(aq)
+B KCN in C2H5OH NaOH(aq)
+C KCN in C2H5OH HCl(aq)
+D HCN NaOH(aq)
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s17_11/qp09.png  pages/s17_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s17_11/Q27  |  9701/11 M/J 2017 Q27  |  1 分
+考纲  16.1 · 18.1
+考法  可氧化却不能由羧酸还原制得的仲醇
+
+[QP 10]
+27 Q is a compound with the molecular formula C4H10O. Q can be oxidised with acidified
+potassium dichromate(VI). Q cannot be made by reducing a carboxylic acid with LiAlH4.
+What is the structure of Q?
+A CH3CH(OH)CH2CH3
+B CH3CH2CH2CH2OH
+C (CH3)3COH
+D (CH3)2CHCH2OH
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s17_11/qp10.png  pages/s17_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s17_11/Q28  |  9701/11 M/J 2017 Q28  |  1 分
+考纲  16.1 · 2.4
+考法  乙醇回流氧化按乙酸质量折六成产率
+
+[QP 10]
+28 A sample of 2.30g of ethanol was mixed with an excess of aqueous acidified potassium
+dichromate(VI). The reaction mixture was then boiled under reflux for one hour. The required
+organic product was then collected by distillation. The yield of product was 60.0%.
+Which mass of product was collected?
+A 1.32g B 1.38g C 1.80g D 3.00g
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s17_11/qp10.png  pages/s17_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s17_11/Q29  |  9701/11 M/J 2017 Q29  |  1 分
+考纲  17.1 · 13.4
+考法  找含甲基酮且无手性碳的羟基酮
+
+[QP 10]
+29 Which compound gives a positive test with alkaline aqueous iodine and does not show optical
+isomerism?
+A CH3COCH2CH2OH
+B CH3CH2CH(OH)CHO
+C CH3COCH(OH)CH3
+D (CH3)2C(OH)CHO
+
+[P1 官方答案 · MS 3]
+A
+
+页图  pages/s17_11/qp10.png  pages/s17_11/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s17_11/Q30  |  9701/11 M/J 2017 Q30  |  1 分
+考纲  21.1 · 14.2 · 17.1 · 16.1
+考法  柠檬醛充分加氢再强氧化保留碳链
+
+[QP 10]
+30 Citral is found in lemongrass oil. It can react to give compound W.
+CHO
+an excess of hot, concentrated
+V W
+H₂/Ni acidified manganate(VII)
+under reflux
+citral
+What could compound W be?
+A B C D
+CHO CO₂H CO₂H
+O
+CO₂H
+CO₂H
+
+[P1 官方答案 · MS 3]
+B
+
+页图  pages/s17_11/qp10.png  pages/s17_11/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s17_11/Q31  |  9701/11 M/J 2017 Q31  |  1 分
+考纲  1.1
+考法  电场反向偏转按负荷质比筛粒子
+
+[共用条件 · QP 11]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 11]
+31 Beams of charged particles are deflected by an electric field. In identical conditions the angle of
+deflection of a particle is proportional to its charge/mass ratio.
+In an experiment, protons are deflected by an angle of +15°. In another experiment under
+identical conditions, particle Y is deflected by an angle of –5°.
+What could be the composition of particle Y?
+protons neutrons electrons
+1 1 2 2
+2 3 3 5
+3 4 5 1
+
+[P1 官方答案 · MS 3]
+B
+
+页图  pages/s17_11/qp11.png  pages/s17_11/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s17_11/Q32  |  9701/11 M/J 2017 Q32  |  1 分
+考纲  4.2
+考法  三种碳同素异形体均有离域电子
+
+[共用条件 · QP 11]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 11]
+32 Graphene, graphite and the fullerene C60 are allotropes of carbon.
+Which statements are correct for all three of these allotropes of carbon?
+1 Delocalised electrons are present in the structure.
+2 All bond angles are 120°.
+3 It has a giant molecular crystalline lattice structure.
+
+[P1 官方答案 · MS 3]
+D
+
+页图  pages/s17_11/qp11.png  pages/s17_11/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s17_11/Q33  |  9701/11 M/J 2017 Q33  |  1 分
+考纲  5.1
+考法  一氧化碳生成焓有别于碳完全燃烧焓
+
+[共用条件 · QP 12]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 12]
+33 A reaction between carbon and oxygen is shown.
+C(s) + ½ O2(g) → CO(g)
+How can the enthalpy change of this reaction be described correctly?
+1 enthalpy change of formation
+2 enthalpy change of combustion
+3 enthalpy change of atomisation
+
+[P1 官方答案 · MS 3]
+D
+
+页图  pages/s17_11/qp12.png  pages/s17_11/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s17_11/Q34  |  9701/11 M/J 2017 Q34  |  1 分
+考纲  8.1
+考法  选可随时间测量的反应进度指标
+
+[共用条件 · QP 12]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 12]
+34 Which changes can be used to measure the rates of chemical reactions?
+1 the decrease in concentration of a reactant per unit time
+2 the rate of appearance of a product
+3 the increase in total volume per unit time at constant pressure
+
+[P1 官方答案 · MS 3]
+A
+
+页图  pages/s17_11/qp12.png  pages/s17_11/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s17_11/Q35  |  9701/11 M/J 2017 Q35  |  1 分
+考纲  9.1
+考法  钠至氯仅原子半径逐项减小
+
+[共用条件 · QP 12]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 12]
+35 Which statements describe a trend in Period 3 between every pair of adjacent elements from
+sodium to chlorine?
+1 The atomic radius decreases.
+2 The 1st ionisation energy decreases.
+3 The melting point decreases.
+
+[P1 官方答案 · MS 3]
+D
+
+页图  pages/s17_11/qp12.png  pages/s17_11/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s17_11/Q36  |  9701/11 M/J 2017 Q36  |  1 分
+考纲  12.1
+考法  车内生成一氧化氮再氧化氮升两价
+
+[共用条件 · QP 12]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 12]
+36 X is either nitrogen or sulfur and forms pollutant oxide Y in a car engine.
+Further oxidation of Y to Z occurs in the atmosphere. In this further oxidation, 1mol of Y reacts
+with 0.5mol of gaseous oxygen molecules.
+Which statements about X, Y and Z can be correct?
+1 The oxidation number of X increases by two from Y to Z.
+2 Y has an unpaired electron in its molecule.
+3 Y is a polar molecule.
+
+[P1 官方答案 · MS 3]
+A
+
+页图  pages/s17_11/qp12.png  pages/s17_11/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s17_11/Q37  |  9701/11 M/J 2017 Q37  |  1 分
+考纲  13.4
+考法  顺反异构体最简式和官能团相同
+
+[共用条件 · QP 12]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 13]
+37 P and Q are a pair of cis-trans isomers.
+What must be the same for P and Q?
+1 their empirical formula
+2 their functional groups
+3 their skeletal formula
+
+[P1 官方答案 · MS 3]
+B
+
+页图  pages/s17_11/qp12.png  pages/s17_11/qp13.png  pages/s17_11/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s17_11/Q38  |  9701/11 M/J 2017 Q38  |  1 分
+考纲  15.1
+考法  伯氯代烷由氢氧根进攻碳走双分子取代
+
+[共用条件 · QP 12]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 13]
+38 The following statements are about the reaction of NaOH(aq) with the three chloroalkanes
+shown.
+CH3CH2CHClCH3 (CH3)2CHCH2Cl (CH3)3CCl
+Which statements are correct?
+1 (CH3)2CHCH2Cl reacts with NaOH(aq) by an SN2 mechanism.
+2 The tertiary chloroalkane reacts more quickly than the others because the carbon atom
+bonded to the Cl atom is more positive in this molecule.
+3 The Cl atoms in the three chloroalkanes are attacked by OH⁻.
+
+[P1 官方答案 · MS 3]
+D
+
+页图  pages/s17_11/qp12.png  pages/s17_11/qp13.png  pages/s17_11/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s17_11/Q39  |  9701/11 M/J 2017 Q39  |  1 分
+考纲  17.1
+考法  戊醛使重铬酸盐变绿戊酮斐林阴性
+
+[共用条件 · QP 12]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 13]
+39 For which reactions are the colour changes described correctly?
+reagents colour change
+1 pentanal + hot, acidified potassium dichromate(VI) orange to green
+2 pentan-2-one + warm Fehling’s reagent no change
+3 cyclohexane + cold, acidified potassium manganate(VII) purple to colourless
+
+[P1 官方答案 · MS 3]
+B
+
+页图  pages/s17_11/qp12.png  pages/s17_11/qp13.png  pages/s17_11/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s17_11/Q40  |  9701/11 M/J 2017 Q40  |  1 分
+考纲  18.2 · 18.1 · 16.1
+考法  乙醇乙酸均能酯化与钠反应并溶于水
+
+[共用条件 · QP 12]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 13]
+40 Which statements about ethanol and ethanoic acid are correct?
+1 Both react with a suitable reagent to form an ester.
+2 Both react with sodium.
+3 Both are soluble in water.
+
+[P1 官方答案 · MS 3]
+A
+
+页图  pages/s17_11/qp12.png  pages/s17_11/qp13.png  pages/s17_11/ms03.png

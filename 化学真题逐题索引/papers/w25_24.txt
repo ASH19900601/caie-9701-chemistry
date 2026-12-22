@@ -1,0 +1,941 @@
+9701/24 O/N 2025  |  P2  |  60 marks on QP
+QP  pdf/9701_w25_qp_24.pdf
+MS  pdf/9701_w25_ms_24.pdf
+题卷与 MS 由 PDF 文本层转写。结构式、弯箭头、上下标、分式、图谱及表格位置请核对页图。
+页码从 1 开始。页图路径相对索引根目录。〔数字〕为 MS 分值栏，题面分数保留原印刷值。
+
+────────────────────────────────────────────────────────────────────
+w25_24/Q1(a)(i)  |  9701/24 O/N 2025 Q1(a)(i)  |  1 分
+考纲  11.2
+考法  卤素从其他反应物夺电子使其氧化
+
+[共用条件 · QP 2]
+1 The Group 17 elements are oxidising agents.
+
+[QP 2]
+(a) (i) Explain how the Group 17 elements act as oxidising agents.
+… [1]
+
+[P2 评分标准 · MS 7]
+1(a)(i) (halogens can) remove electron(s) (from a reactant) 〔1〕
+
+页图  pages/w25_24/qp02.png  pages/w25_24/ms07.png
+
+────────────────────────────────────────────────────────────────────
+w25_24/Q1(a)(ii)  |  9701/24 O/N 2025 Q1(a)(ii)  |  1 分
+考纲  9.2
+考法  按铝正三价写2Al+3Cl₂→2AlCl₃
+
+[共用条件 · QP 2]
+1 The Group 17 elements are oxidising agents.
+
+[QP 2]
+(ii) Write an equation to show the reaction in which Cl₂ oxidises aluminium metal.
+… [1]
+
+[P2 评分标准 · MS 7]
+1(a)(ii) 2Al + 3Cl2 → 2Al Cl3 〔1〕
+
+页图  pages/w25_24/qp02.png  pages/w25_24/ms07.png
+
+────────────────────────────────────────────────────────────────────
+w25_24/Q1(a)(iii)  |  9701/24 O/N 2025 Q1(a)(iii)  |  1 分
+考纲  11.2
+考法  氢气与碘加热后冷却观察紫色碘蒸气消失
+
+[共用条件 · QP 2]
+1 The Group 17 elements are oxidising agents.
+
+[QP 2]
+(iii) A student heats equal amounts of I₂(g) and H₂(g) in a sealed flask. The student leaves
+the contents to cool.
+State what you would observe during the reaction.
+… [1]
+
+[P2 评分标准 · MS 7]
+1(a)(iii) purple (gas) disappears 〔1〕
+
+页图  pages/w25_24/qp02.png  pages/w25_24/ms07.png
+
+────────────────────────────────────────────────────────────────────
+w25_24/Q1(b)(i)  |  9701/24 O/N 2025 Q1(b)(i)  |  2 分
+考纲  11.1
+考法  溴原子半径较大轨道重叠较少，溴溴键较弱
+
+[共用条件 · QP 2]
+1 The Group 17 elements are oxidising agents.
+(b) Cl₂ and Br₂ can each react with NH₃ to give N₂ and a hydrogen halide, HX.
+3X₂ + 2NH₃ → N₂ + 6HX X = Cl or Br
+The relative bond strengths of X–X and H–X determine the difference in enthalpy change of
+the two reactions.
+
+[QP 2]
+(i) Describe and explain the difference in the X–X bond strengths of Cl₂ and Br₂.
+… [2]
+
+[P2 评分标准 · MS 7]
+1(b)(i) M1 Br—Br is weaker (than Cl —Cl) AND Br atoms are larger 〔2〕
+M2 less (significant) overlap of orbitals (in Br-Br)
+
+页图  pages/w25_24/qp02.png  pages/w25_24/ms07.png
+
+────────────────────────────────────────────────────────────────────
+w25_24/Q1(b)(ii)  |  9701/24 O/N 2025 Q1(b)(ii)  |  1 分
+考纲  11.2
+考法  氯化氢比溴化氢热稳定性高
+
+[共用条件 · QP 2]
+1 The Group 17 elements are oxidising agents.
+(b) Cl₂ and Br₂ can each react with NH₃ to give N₂ and a hydrogen halide, HX.
+3X₂ + 2NH₃ → N₂ + 6HX X = Cl or Br
+The relative bond strengths of X–X and H–X determine the difference in enthalpy change of
+the two reactions.
+
+[QP 2]
+(ii) Describe the relative thermal stabilities of HCl and HBr.
+… [1]
+
+[P2 评分标准 · MS 7]
+1(b)(ii) HCl is more thermally stable 〔1〕
+
+页图  pages/w25_24/qp02.png  pages/w25_24/ms07.png
+
+────────────────────────────────────────────────────────────────────
+w25_24/Q1(b)(iii)  |  9701/24 O/N 2025 Q1(b)(iii)  |  2 分
+考纲  5.1
+考法  生成焓由标准态单质生成一摩尔化合物
+
+[共用条件 · QP 2]
+1 The Group 17 elements are oxidising agents.
+(b) Cl₂ and Br₂ can each react with NH₃ to give N₂ and a hydrogen halide, HX.
+3X₂ + 2NH₃ → N₂ + 6HX X = Cl or Br
+The relative bond strengths of X–X and H–X determine the difference in enthalpy change of
+the two reactions.
+
+[QP 3]
+(iii) Define enthalpy change of formation, ΔHf.
+… [2]
+
+[P2 评分标准 · MS 7]
+1(b)(iii) M1 (enthalpy change / energy change) when one mole of a compound / substance is formed 〔2〕
+M2 from its (constituent) elements in their standard state(s)
+
+页图  pages/w25_24/qp02.png  pages/w25_24/qp03.png  pages/w25_24/ms07.png
+
+────────────────────────────────────────────────────────────────────
+w25_24/Q1(b)(iv)  |  9701/24 O/N 2025 Q1(b)(iv)  |  2 分
+考纲  5.2
+考法  六份氯化氢生成焓减两份氨生成焓得负460
+
+[共用条件 · QP 2]
+1 The Group 17 elements are oxidising agents.
+(b) Cl₂ and Br₂ can each react with NH₃ to give N₂ and a hydrogen halide, HX.
+3X₂ + 2NH₃ → N₂ + 6HX X = Cl or Br
+The relative bond strengths of X–X and H–X determine the difference in enthalpy change of
+the two reactions.
+
+[QP 3]
+(iv) Table 1.1 gives data relevant to the reaction of Cl₂(g) with NH₃(g).
+Table 1.1
+compound enthalpy change of
+formation, ΔHf / kJ mol⁻¹
+NH₃(g) – 46
+HCl (g) –92
+Use the data in Table 1.1 to calculate the enthalpy change of the reaction of Cl₂(g)
+with NH₃(g).
+enthalpy change of reaction = … kJ mol⁻¹ [2]
+
+[P2 评分标准 · MS 7]
+1(b)(iv) M1 (6 × –92) – (2 × –46) = 〔2〕
+M2 –460 (kJmol⁻¹)
+
+页图  pages/w25_24/qp02.png  pages/w25_24/qp03.png  pages/w25_24/ms07.png
+
+────────────────────────────────────────────────────────────────────
+w25_24/Q1(b)(v)  |  9701/24 O/N 2025 Q1(b)(v)  |  2 分
+考纲  3.5
+考法  三碘化氮中心三键一孤对呈三角锥
+
+[共用条件 · QP 2]
+1 The Group 17 elements are oxidising agents.
+(b) Cl₂ and Br₂ can each react with NH₃ to give N₂ and a hydrogen halide, HX.
+3X₂ + 2NH₃ → N₂ + 6HX X = Cl or Br
+The relative bond strengths of X–X and H–X determine the difference in enthalpy change of
+the two reactions.
+
+[QP 3]
+(v) I₂ reacts with NH₃ to form NI₃.
+Predict the shape of a molecule of NI₃. Explain your answer.
+shape …
+explanation …
+[2]
+
+[P2 评分标准 · MS 7]
+1(b)(v) M1 (trigonal) pyramidal 〔2〕
+M2 three bonding pairs AND one lone pair (of electrons)
+
+页图  pages/w25_24/qp02.png  pages/w25_24/qp03.png  pages/w25_24/ms07.png
+
+────────────────────────────────────────────────────────────────────
+w25_24/Q1(c)(i)  |  9701/24 O/N 2025 Q1(c)(i)  |  4 分
+考纲  11.3
+考法  溴银乳白碘银黄色，浓硫酸遇溴碘盐先酸碱再氧化还原
+
+[共用条件 · QP 2, 4]
+1 The Group 17 elements are oxidising agents.
+(c) Table 1.2 shows some information about reactions of NaCl , NaBr and NaI.
+Table 1.2
+NaCl NaBr NaI
+observation white precipitate
+with Ag⁺(aq)
+type of reaction with acid–base acid–base, then redox acid–base, then redox
+concentrated H₂SO₄
+observations with • black solid
+concentrated H SO • yellow solid
+² ⁴ • effervescence
+
+[QP 4]
+(i) Complete Table 1.2. [4]
+
+[P2 评分标准 · MS 7]
+1(c)(i) NaCl NaBr 〔4〕
+NaI
+with Ag⁺(aq) white precipitate M1 cream / off-white M2 yellow ppt
+ppt
+with conc. acid – base acid – base, acid – base,
+H2SO4 then redox then redox
+observations M3 steamy fumes M4 brown liquid • black solid
+with conc. OR OR • yellow solid
+H2SO4 fizzing fizzing • effervescence
+
+页图  pages/w25_24/qp02.png  pages/w25_24/qp04.png  pages/w25_24/ms07.png
+
+────────────────────────────────────────────────────────────────────
+w25_24/Q1(c)(ii)  |  9701/24 O/N 2025 Q1(c)(ii)  |  2 分
+考纲  11.3
+考法  碘化物遇浓硫酸黑固体碘黄固体硫气泡硫化氢
+
+[共用条件 · QP 2, 4]
+1 The Group 17 elements are oxidising agents.
+(c) Table 1.2 shows some information about reactions of NaCl , NaBr and NaI.
+Table 1.2
+NaCl NaBr NaI
+observation white precipitate
+with Ag⁺(aq)
+type of reaction with acid–base acid–base, then redox acid–base, then redox
+concentrated H₂SO₄
+observations with • black solid
+concentrated H SO • yellow solid
+² ⁴ • effervescence
+
+[QP 4]
+(ii) Suggest an identity for the species that produces each observation in the reaction of NaI
+with concentrated H₂SO₄.
+black solid …
+yellow solid …
+effervescence …
+[2]
+
+[P2 评分标准 · MS 8]
+1(c)(ii) M1 black solid = iodine / I2 AND yellow solid = sulfur / S(8) 〔2〕
+M2 effervescence = hydrogen sulfide / H2S(g)
+
+页图  pages/w25_24/qp02.png  pages/w25_24/qp04.png  pages/w25_24/ms08.png
+
+────────────────────────────────────────────────────────────────────
+w25_24/Q1(d)(i)  |  9701/24 O/N 2025 Q1(d)(i)  |  2 分
+考纲  9.2
+考法  熔融氯化镁有移动离子，四氯化硅为分子且无载流子
+
+[共用条件 · QP 2, 4]
+1 The Group 17 elements are oxidising agents.
+(d) Table 1.3 gives some information about MgCl₂ and SiCl₄.
+Table 1.3
+MgCl₂ SiCl₄
+electrical conductivity when liquid conducts does not conduct
+observation when added to water dissolves vigorous reaction
+
+[QP 4]
+(i) Explain the difference between the electrical conductivity of liquid MgCl₂ and of liquid
+SiCl₄. Refer to bonding and relevant particles in your answer.
+… [2]
+
+[P2 评分标准 · MS 8]
+1(d)(i) M1 MgCl2 (is ionic and) has mobile ions 〔2〕
+M2 SiCl₄is covalent AND no charge carriers
+OR (no ions and) no delocalised electrons
+OR no mobile / moving ions
+
+页图  pages/w25_24/qp02.png  pages/w25_24/qp04.png  pages/w25_24/ms08.png
+
+────────────────────────────────────────────────────────────────────
+w25_24/Q1(d)(ii)  |  9701/24 O/N 2025 Q1(d)(ii)  |  2 分
+考纲  9.2
+考法  氯化镁水溶液按题取pH7，四氯化硅水解取0至4
+
+[共用条件 · QP 2, 4]
+1 The Group 17 elements are oxidising agents.
+(d) Table 1.3 gives some information about MgCl₂ and SiCl₄.
+Table 1.3
+MgCl₂ SiCl₄
+electrical conductivity when liquid conducts does not conduct
+observation when added to water dissolves vigorous reaction
+
+[QP 4]
+(ii) Suggest the pH of the solutions that form when each chloride is added to water.
+MgCl₂ … SiCl₄ …
+[2]
+
+[P2 评分标准 · MS 8]
+1(d)(ii) M1 MgCl2 pH = 7 〔2〕
+M2 SiCl4 pH 0 – 4
+
+页图  pages/w25_24/qp02.png  pages/w25_24/qp04.png  pages/w25_24/ms08.png
+
+────────────────────────────────────────────────────────────────────
+w25_24/Q2(a)  |  9701/24 O/N 2025 Q2(a)  |  3 分
+考纲  9.2 · 4.2
+考法  氧化铝离子晶格作用强于磷氧化物分子间力
+
+[共用条件 · QP 6]
+2 Aluminium oxide, Al ₂O₃, and phosphorus(V) oxide, P₄O₁₀, are both used as reagents
+and catalysts.
+
+[QP 6]
+(a) The melting point of Al ₂O₃ is 2072 °C. The melting point of P₄O₁₀ is 340 °C.
+Explain the difference in the melting points of these two compounds.
+… [3]
+
+[P2 评分标准 · MS 9]
+2(a) M1 Al2O3 is ionic 〔3〕
+M2 P4O10 is a (simple) molecule
+M3 ionic bonds are stronger than intermolecular forces
+
+页图  pages/w25_24/qp06.png  pages/w25_24/ms09.png
+
+────────────────────────────────────────────────────────────────────
+w25_24/Q2(b)(i)  |  9701/24 O/N 2025 Q2(b)(i)  |  1 分
+考纲  7.1
+考法  甲醇合成浓度幂次差负二，Kc单位dm⁶mol⁻²
+
+[共用条件 · QP 6]
+2 Aluminium oxide, Al ₂O₃, and phosphorus(V) oxide, P₄O₁₀, are both used as reagents
+and catalysts.
+(b) A 5.00 dm³ sealed flask contains 0.400 mol of CO(g) and 0.800 mol of H₂(g) and an Al ₂O₃
+catalyst. The flask is heated to a temperature of 290 °C and allowed to reach equilibrium.
+Equation 1 shows the reaction.
+equation 1 CO(g) + 2H₂(g) ⇌ CH₃OH(g)
+The equilibrium constant, Kc, of equation 1 is given.
+[CH₃OH]
+Kc = ₂
+[CO][H₂]
+
+[QP 6]
+(i) State the units of Kc.
+… [1]
+
+[P2 评分标准 · MS 9]
+2(b)(i) mol⁻² dm⁶ 〔1〕
+
+页图  pages/w25_24/qp06.png  pages/w25_24/ms09.png
+
+────────────────────────────────────────────────────────────────────
+w25_24/Q2(b)(ii)  |  9701/24 O/N 2025 Q2(b)(ii)  |  3 分
+考纲  7.1
+考法  余CO与氢分别0.120和0.240摩尔，浓度均除五再代得1.01×10³
+
+[共用条件 · QP 6]
+2 Aluminium oxide, Al ₂O₃, and phosphorus(V) oxide, P₄O₁₀, are both used as reagents
+and catalysts.
+(b) A 5.00 dm³ sealed flask contains 0.400 mol of CO(g) and 0.800 mol of H₂(g) and an Al ₂O₃
+catalyst. The flask is heated to a temperature of 290 °C and allowed to reach equilibrium.
+Equation 1 shows the reaction.
+equation 1 CO(g) + 2H₂(g) ⇌ CH₃OH(g)
+The equilibrium constant, Kc, of equation 1 is given.
+[CH₃OH]
+Kc = ₂
+[CO][H₂]
+
+[QP 6]
+(ii) The equilibrium mixture contains 0.280 mol of CH₃OH(g).
+Calculate the value of Kc.
+Give your answer to three significant figures.
+value of Kc = … [3]
+
+[P2 评分标准 · MS 9]
+2(b)(ii) M1 at equilibrium: moles of CO = 0.120 AND moles of H2 = 0.240 〔3〕
+M2 [CH3OH] = 0.056 AND [CO] = 0.024 AND [H2 ] = 0.048
+M3 use of Kc with correct evaluation = 1.01 × 10³
+
+页图  pages/w25_24/qp06.png  pages/w25_24/ms09.png
+
+────────────────────────────────────────────────────────────────────
+w25_24/Q2(b)(iii)  |  9701/24 O/N 2025 Q2(b)(iii)  |  1 分
+考纲  7.1
+考法  恒温增压改变平衡组成不改变Kc
+
+[共用条件 · QP 6]
+2 Aluminium oxide, Al ₂O₃, and phosphorus(V) oxide, P₄O₁₀, are both used as reagents
+and catalysts.
+(b) A 5.00 dm³ sealed flask contains 0.400 mol of CO(g) and 0.800 mol of H₂(g) and an Al ₂O₃
+catalyst. The flask is heated to a temperature of 290 °C and allowed to reach equilibrium.
+Equation 1 shows the reaction.
+equation 1 CO(g) + 2H₂(g) ⇌ CH₃OH(g)
+The equilibrium constant, Kc, of equation 1 is given.
+[CH₃OH]
+Kc = ₂
+[CO][H₂]
+
+[QP 6]
+(iii) State and explain the effect, if any, on the value of Kc when the overall pressure in the
+sealed flask is increased.
+… [1]
+
+[P2 评分标准 · MS 9]
+2(b)(iii) no effect AND Kc is not affected by pressure 〔1〕
+
+页图  pages/w25_24/qp06.png  pages/w25_24/ms09.png
+
+────────────────────────────────────────────────────────────────────
+w25_24/Q2(c)(i)  |  9701/24 O/N 2025 Q2(c)(i)  |  1 分
+考纲  8.3
+考法  催化剂提供替代路径降低活化能加快速率
+
+[共用条件 · QP 6, 7]
+2 Aluminium oxide, Al ₂O₃, and phosphorus(V) oxide, P₄O₁₀, are both used as reagents
+and catalysts.
+(c) P₄O₁₀ catalyses the reversible reaction of CO with H₂ to form CH₃OH.
+equation 1 CO(g) + 2H₂(g) ⇌ CH₃OH(g)
+P₄O₁₀ then acts as a dehydrating agent, causing CH₃OH to form CH₃OCH₃.
+
+[QP 7]
+(i) Explain how the presence of a catalyst affects a chemical reaction.
+… [1]
+
+[P2 评分标准 · MS 9]
+2(c)(i) increases rate by providing a different mechanism with a lower activation energy 〔1〕
+
+页图  pages/w25_24/qp06.png  pages/w25_24/qp07.png  pages/w25_24/ms09.png
+
+────────────────────────────────────────────────────────────────────
+w25_24/Q2(c)(ii)  |  9701/24 O/N 2025 Q2(c)(ii)  |  1 分
+考纲  2.3
+考法  两分子甲醇分子间脱一水形成二甲醚
+
+[共用条件 · QP 6, 7]
+2 Aluminium oxide, Al ₂O₃, and phosphorus(V) oxide, P₄O₁₀, are both used as reagents
+and catalysts.
+(c) P₄O₁₀ catalyses the reversible reaction of CO with H₂ to form CH₃OH.
+equation 1 CO(g) + 2H₂(g) ⇌ CH₃OH(g)
+P₄O₁₀ then acts as a dehydrating agent, causing CH₃OH to form CH₃OCH₃.
+
+[QP 7]
+(ii) Construct an equation for the dehydration reaction of CH₃OH to form CH₃OCH₃.
+… [1]
+
+[P2 评分标准 · MS 9]
+2(c)(ii) 2CH3OH → CH3OCH3 + H2O 〔1〕
+
+页图  pages/w25_24/qp06.png  pages/w25_24/qp07.png  pages/w25_24/ms09.png
+
+────────────────────────────────────────────────────────────────────
+w25_24/Q2(c)(iii)  |  9701/24 O/N 2025 Q2(c)(iii)  |  1 分
+考纲  9.2
+考法  一份P₄O₁₀加六份水生成四份磷酸
+
+[共用条件 · QP 6, 7]
+2 Aluminium oxide, Al ₂O₃, and phosphorus(V) oxide, P₄O₁₀, are both used as reagents
+and catalysts.
+(c) P₄O₁₀ catalyses the reversible reaction of CO with H₂ to form CH₃OH.
+equation 1 CO(g) + 2H₂(g) ⇌ CH₃OH(g)
+P₄O₁₀ then acts as a dehydrating agent, causing CH₃OH to form CH₃OCH₃.
+
+[QP 7]
+(iii) Write an equation to show the reaction of P₄O₁₀ with an excess of water.
+… [1]
+
+[P2 评分标准 · MS 9]
+2(c)(iii) P4O10 + 6H2O → 4H3PO4 〔1〕
+
+页图  pages/w25_24/qp06.png  pages/w25_24/qp07.png  pages/w25_24/ms09.png
+
+────────────────────────────────────────────────────────────────────
+w25_24/Q3(a)(i)  |  9701/24 O/N 2025 Q3(a)(i)  |  1 分
+考纲  16.1
+考法  异丙醇被酸性重铬酸盐氧化成丙酮
+
+[共用条件 · QP 8]
+3 Propan-2-ol, (CH₃)₂CHOH, is sometimes added to fuel to help it burn.
+Fig. 3.1 shows some reactions of propan-2-ol.
+propan-2-ol
+reaction 3
+reaction 1 OH concentrated
+acidified K₂Cr₂O₇ H₂SO₄ L
+K
+reaction 2 alkaline
+I₂(aq)
+CH₃CO₂⁻ and CHI₃
+Fig. 3.1
+
+[QP 8]
+(a) (i) Draw the structure of organic compound K.
+[1]
+
+[P2 评分标准 · MS 9]
+3(a)(i) 〔1〕
+[答案为图示，见下方 MS 页图。]
+
+页图  pages/w25_24/qp08.png  pages/w25_24/ms09.png
+
+────────────────────────────────────────────────────────────────────
+w25_24/Q3(a)(ii)  |  9701/24 O/N 2025 Q3(a)(ii)  |  1 分
+考纲  17.1
+考法  丙酮加碱性碘析黄色碘仿沉淀
+
+[共用条件 · QP 8]
+3 Propan-2-ol, (CH₃)₂CHOH, is sometimes added to fuel to help it burn.
+Fig. 3.1 shows some reactions of propan-2-ol.
+propan-2-ol
+reaction 3
+reaction 1 OH concentrated
+acidified K₂Cr₂O₇ H₂SO₄ L
+K
+reaction 2 alkaline
+I₂(aq)
+CH₃CO₂⁻ and CHI₃
+Fig. 3.1
+
+[QP 8]
+(ii) State an observation you would make in reaction 2.
+… [1]
+
+[P2 评分标准 · MS 9]
+3(a)(ii) yellow precipitate 〔1〕
+
+页图  pages/w25_24/qp08.png  pages/w25_24/ms09.png
+
+────────────────────────────────────────────────────────────────────
+w25_24/Q3(a)(iii)  |  9701/24 O/N 2025 Q3(a)(iii)  |  1 分
+考纲  16.1
+考法  异丙醇浓硫酸脱水为消去反应
+
+[共用条件 · QP 8]
+3 Propan-2-ol, (CH₃)₂CHOH, is sometimes added to fuel to help it burn.
+Fig. 3.1 shows some reactions of propan-2-ol.
+propan-2-ol
+reaction 3
+reaction 1 OH concentrated
+acidified K₂Cr₂O₇ H₂SO₄ L
+K
+reaction 2 alkaline
+I₂(aq)
+CH₃CO₂⁻ and CHI₃
+Fig. 3.1
+
+[QP 8]
+(iii) State the type of reaction that is shown in reaction 3.
+… [1]
+
+[P2 评分标准 · MS 9]
+3(a)(iii) elimination 〔1〕
+
+页图  pages/w25_24/qp08.png  pages/w25_24/ms09.png
+
+────────────────────────────────────────────────────────────────────
+w25_24/Q3(a)(iv)  |  9701/24 O/N 2025 Q3(a)(iv)  |  1 分
+考纲  13.3
+考法  双键两碳平行p轨道侧向重叠，画平面上下两瓣
+
+[共用条件 · QP 8]
+3 Propan-2-ol, (CH₃)₂CHOH, is sometimes added to fuel to help it burn.
+Fig. 3.1 shows some reactions of propan-2-ol.
+propan-2-ol
+reaction 3
+reaction 1 OH concentrated
+acidified K₂Cr₂O₇ H₂SO₄ L
+K
+reaction 2 alkaline
+I₂(aq)
+CH₃CO₂⁻ and CHI₃
+Fig. 3.1
+
+[QP 8]
+(iv) Complete Fig. 3.2 to show the pi (π) bond in L that is formed from orbital overlap.
+H H
+C C
+H₃C H
+Fig. 3.2
+[1]
+
+[P2 评分标准 · MS 10]
+3(a)(iv) 〔1〕
+[答案为图示，见下方 MS 页图。]
+
+页图  pages/w25_24/qp08.png  pages/w25_24/ms10.png
+
+────────────────────────────────────────────────────────────────────
+w25_24/Q3(b)(i)  |  9701/24 O/N 2025 Q3(b)(i)  |  1 分
+考纲  16.1
+考法  两摩尔异丙醇与钠生成醇钠及一摩尔氢
+
+[共用条件 · QP 8, 9]
+3 Propan-2-ol, (CH₃)₂CHOH, is sometimes added to fuel to help it burn.
+Fig. 3.1 shows some reactions of propan-2-ol.
+propan-2-ol
+reaction 3
+reaction 1 OH concentrated
+acidified K₂Cr₂O₇ H₂SO₄ L
+K
+reaction 2 alkaline
+I₂(aq)
+CH₃CO₂⁻ and CHI₃
+Fig. 3.1
+(b) Propan-2-ol reacts with sodium to produce (CH₃)₂CH–O ⁻ anions.
+These anions react with 2-bromopropane to form compound N, as shown in Fig. 3.3.
+N
+Br (CH₃)₂CH–O⁻ O
+Fig. 3.3
+
+[QP 9]
+(i) Write an equation for the reaction of propan-2-ol with sodium.
+… [1]
+
+[P2 评分标准 · MS 10]
+3(b)(i) (–) (+) 1 〔1〕
+(CH3)2CHOH + Na → (CH3)2CHO Na + H2
+2
+
+页图  pages/w25_24/qp08.png  pages/w25_24/qp09.png  pages/w25_24/ms10.png
+
+────────────────────────────────────────────────────────────────────
+w25_24/Q3(b)(ii)  |  9701/24 O/N 2025 Q3(b)(ii)  |  3 分
+考纲  15.1
+考法  单分子取代标碳溴偶极，异裂后醇氧负离子孤对进攻正碳
+
+[共用条件 · QP 8, 9]
+3 Propan-2-ol, (CH₃)₂CHOH, is sometimes added to fuel to help it burn.
+Fig. 3.1 shows some reactions of propan-2-ol.
+propan-2-ol
+reaction 3
+reaction 1 OH concentrated
+acidified K₂Cr₂O₇ H₂SO₄ L
+K
+reaction 2 alkaline
+I₂(aq)
+CH₃CO₂⁻ and CHI₃
+Fig. 3.1
+(b) Propan-2-ol reacts with sodium to produce (CH₃)₂CH–O ⁻ anions.
+These anions react with 2-bromopropane to form compound N, as shown in Fig. 3.3.
+N
+Br (CH₃)₂CH–O⁻ O
+Fig. 3.3
+
+[QP 9]
+(ii) The reaction of 2-bromopropane with (CH₃)₂CH–O ⁻ anions follows an SN1 mechanism.
+Complete Fig. 3.4 to show this mechanism. Include charges, dipoles, lone pairs of
+electrons and curly arrows, as appropriate.
+H H H
+H₃C C Br H₃C C O C CH₃
+CH₃ CH₃ CH₃
+(CH₃)₂CH–O⁻
+Fig. 3.4
+[3]
+
+[P2 评分标准 · MS 10]
+3(b)(ii) M1 correct dipole on δ+C—Brδ– AND curly arrow from C—Br bond to Br 〔3〕
+M2 intermediate
+M3 curly arrow from lone pair of (CH3)2CHO⁻ to C⁺
+
+页图  pages/w25_24/qp08.png  pages/w25_24/qp09.png  pages/w25_24/ms10.png
+
+────────────────────────────────────────────────────────────────────
+w25_24/Q3(b)(iii)  |  9701/24 O/N 2025 Q3(b)(iii)  |  2 分
+考纲  15.1
+考法  改氯丙烷碳氯键强于碳溴键，解离减慢
+
+[共用条件 · QP 8, 9]
+3 Propan-2-ol, (CH₃)₂CHOH, is sometimes added to fuel to help it burn.
+Fig. 3.1 shows some reactions of propan-2-ol.
+propan-2-ol
+reaction 3
+reaction 1 OH concentrated
+acidified K₂Cr₂O₇ H₂SO₄ L
+K
+reaction 2 alkaline
+I₂(aq)
+CH₃CO₂⁻ and CHI₃
+Fig. 3.1
+(b) Propan-2-ol reacts with sodium to produce (CH₃)₂CH–O ⁻ anions.
+These anions react with 2-bromopropane to form compound N, as shown in Fig. 3.3.
+N
+Br (CH₃)₂CH–O⁻ O
+Fig. 3.3
+
+[QP 9]
+(iii) Suggest how the rate of the SN1 reaction would change, if at all, if 2-chloropropane were
+used instead of 2-bromopropane.
+Explain your answer.
+… [2]
+
+[P2 评分标准 · MS 10]
+3(b)(iii) M1 rate would decrease 〔2〕
+M2 C—Br is weaker (than C—Cl, so breaks more easily)
+
+页图  pages/w25_24/qp08.png  pages/w25_24/qp09.png  pages/w25_24/ms10.png
+
+────────────────────────────────────────────────────────────────────
+w25_24/Q3(b)(iv)  |  9701/24 O/N 2025 Q3(b)(iv)  |  1 分
+考纲  2.3
+考法  六碳醚燃烧扣分子内氧后耗九摩尔氧气
+
+[共用条件 · QP 8, 9]
+3 Propan-2-ol, (CH₃)₂CHOH, is sometimes added to fuel to help it burn.
+Fig. 3.1 shows some reactions of propan-2-ol.
+propan-2-ol
+reaction 3
+reaction 1 OH concentrated
+acidified K₂Cr₂O₇ H₂SO₄ L
+K
+reaction 2 alkaline
+I₂(aq)
+CH₃CO₂⁻ and CHI₃
+Fig. 3.1
+(b) Propan-2-ol reacts with sodium to produce (CH₃)₂CH–O ⁻ anions.
+These anions react with 2-bromopropane to form compound N, as shown in Fig. 3.3.
+N
+Br (CH₃)₂CH–O⁻ O
+Fig. 3.3
+
+[QP 9]
+(iv) N is also added to petrol to make it burn more smoothly.
+Construct an equation for the complete combustion of N, C₆H₁₄O.
+C₆H₁₄O … [1]
+
+[P2 评分标准 · MS 10]
+3(b)(iv) C6H14O + 9O2 → 6CO2 + 7H2O 〔1〕
+
+页图  pages/w25_24/qp08.png  pages/w25_24/qp09.png  pages/w25_24/ms10.png
+
+────────────────────────────────────────────────────────────────────
+w25_24/Q4(a)(i)  |  9701/24 O/N 2025 Q4(a)(i)  |  2 分
+考纲  13.4
+考法  结构异构要求分子式相同而结构式不同
+
+[共用条件 · QP 10]
+4 Compounds P and Q are structural isomers.
+P Q
+Fig. 4.1
+
+[QP 10]
+(a) (i) Define structural isomerism.
+… [2]
+
+[P2 评分标准 · MS 10]
+4(a)(i) M1 (molecules with the) same molecular formula /same number of atoms of each element 〔2〕
+M2 different structural formulae/structures
+
+页图  pages/w25_24/qp10.png  pages/w25_24/ms10.png
+
+────────────────────────────────────────────────────────────────────
+w25_24/Q4(a)(ii)  |  9701/24 O/N 2025 Q4(a)(ii)  |  2 分
+考纲  13.4
+考法  画反式戊-2-烯，说明双键限制旋转
+
+[共用条件 · QP 10]
+4 Compounds P and Q are structural isomers.
+P Q
+Fig. 4.1
+
+[QP 10]
+(ii) P shows geometrical isomerism.
+Draw the geometrical isomer of P. Explain why the two isomers are not identical.
+geometrical isomer of P
+explanation …
+[2]
+
+[P2 评分标准 · MS 10]
+4(a)(ii) 〔2〕
+M1
+M2 restricted / lack of / no rotation about C=C
+
+页图  pages/w25_24/qp10.png  pages/w25_24/ms10.png
+
+────────────────────────────────────────────────────────────────────
+w25_24/Q4(a)(iii)  |  9701/24 O/N 2025 Q4(a)(iii)  |  1 分
+考纲  14.2
+考法  两烯烃与溴水发生亲电加成
+
+[共用条件 · QP 10]
+4 Compounds P and Q are structural isomers.
+P Q
+Fig. 4.1
+
+[QP 10]
+(iii) Both P and Q react with aqueous bromine.
+Name the mechanism of this reaction.
+… [1]
+
+[P2 评分标准 · MS 10]
+4(a)(iii) electrophilic addition 〔1〕
+
+页图  pages/w25_24/qp10.png  pages/w25_24/ms10.png
+
+────────────────────────────────────────────────────────────────────
+w25_24/Q4(a)(iv)  |  9701/24 O/N 2025 Q4(a)(iv)  |  2 分
+考纲  14.2
+考法  支链烯热浓氧化得丙酮乙酸，配三份氧
+
+[共用条件 · QP 10]
+4 Compounds P and Q are structural isomers.
+P Q
+Fig. 4.1
+
+[QP 10]
+(iv) Q is oxidised by hot concentrated acidified KMnO₄(aq), forming two different
+organic products.
+Construct an equation for this reaction. Use [O] to represent an atom of oxygen from the
+oxidising agent.
+(CH₃)₂C=CHCH₃ … [2]
+
+[P2 评分标准 · MS 11]
+4(a)(iv) M1 CH3COCH3 + CH3COOH as products 〔2〕
+M2 (CH3)2C = CHCH3 + 3[O] → CH3COCH3 + CH3COOH
+
+页图  pages/w25_24/qp10.png  pages/w25_24/ms11.png
+
+────────────────────────────────────────────────────────────────────
+w25_24/Q4(a)(v)  |  9701/24 O/N 2025 Q4(a)(v)  |  2 分
+考纲  14.2
+考法  烷基正诱导稳定叔碳正离子，解释S占优
+
+[共用条件 · QP 10]
+4 Compounds P and Q are structural isomers.
+P Q
+Fig. 4.1
+
+[QP 11]
+(v) Q reacts with HBr(g) to produce two structural isomers, R and S, as shown in Fig. 4.2.
+Q R S
+HBr(g) and
+Br
+Br
+Fig. 4.2
+State and explain why isomer S is the major product of the reaction.
+… [2]
+
+[P2 评分标准 · MS 11]
+4(a)(v) M1 (reaction proceeds via a) more stable intermediate / carbocation 〔2〕
+M2 because of greater positive inductive effect of more alkyl groups
+
+页图  pages/w25_24/qp10.png  pages/w25_24/qp11.png  pages/w25_24/ms11.png
+
+────────────────────────────────────────────────────────────────────
+w25_24/Q4(a)(vi)  |  9701/24 O/N 2025 Q4(a)(vi)  |  2 分
+考纲  22.2
+考法  分子离子150与152分别标溴79和81，保留正电荷
+
+[共用条件 · QP 10]
+4 Compounds P and Q are structural isomers.
+P Q
+Fig. 4.1
+
+[QP 11]
+(vi) The mass spectrum of R shows peaks at m / e = 150 and m / e = 152.
+Suggest structures for the ions responsible for these peaks.
+peak at m / e = 150 peak at m / e = 152
+[2]
+
+[P2 评分标准 · MS 11]
+4(a)(vi) 〔2〕
+M1
+M2
+
+页图  pages/w25_24/qp10.png  pages/w25_24/qp11.png  pages/w25_24/ms11.png
+
+────────────────────────────────────────────────────────────────────
+w25_24/Q4(b)(i)  |  9701/24 O/N 2025 Q4(b)(i)  |  1 分
+考纲  15.1
+考法  溴代物加乙醇氰化钾加热取代增碳
+
+[共用条件 · QP 10, 12]
+4 Compounds P and Q are structural isomers.
+P Q
+Fig. 4.1
+(b) Fig. 4.3 shows a synthesis starting from T, a different isomer of R and S.
+T U V
+reaction 1 reaction 2
+HCl(aq)
+Br CN COOH
+Fig. 4.3
+
+[QP 12]
+(i) Identify the reagent and conditions for reaction 1.
+… [1]
+
+[P2 评分标准 · MS 11]
+4(b)(i) KCN in ethanol (and heat) 〔1〕
+
+页图  pages/w25_24/qp10.png  pages/w25_24/qp12.png  pages/w25_24/ms11.png
+
+────────────────────────────────────────────────────────────────────
+w25_24/Q4(b)(ii)  |  9701/24 O/N 2025 Q4(b)(ii)  |  1 分
+考纲  19.2
+考法  腈盐酸水解耗两水，产羧酸和氯化铵
+
+[共用条件 · QP 10, 12]
+4 Compounds P and Q are structural isomers.
+P Q
+Fig. 4.1
+(b) Fig. 4.3 shows a synthesis starting from T, a different isomer of R and S.
+T U V
+reaction 1 reaction 2
+HCl(aq)
+Br CN COOH
+Fig. 4.3
+
+[QP 12]
+(ii) Reaction 2 is a hydrolysis reaction.
+Construct an equation for reaction 2.
+(C₂H₅)₂CHCN … [1]
+
+[P2 评分标准 · MS 11]
+4(b)(ii) (C2H5)2CHCN + 2H2O + HCl → (C2H5)2CHCOOH + NH4Cl 〔1〕
+
+页图  pages/w25_24/qp10.png  pages/w25_24/qp12.png  pages/w25_24/ms11.png
+
+────────────────────────────────────────────────────────────────────
+w25_24/Q4(b)(iii)  |  9701/24 O/N 2025 Q4(b)(iii)  |  3 分
+考纲  18.2
+考法  六碳酸与异丙醇缩合成酯，脱水后分子式C₉H₁₈O₂
+
+[共用条件 · QP 10, 12]
+4 Compounds P and Q are structural isomers.
+P Q
+Fig. 4.1
+(b) Fig. 4.3 shows a synthesis starting from T, a different isomer of R and S.
+T U V
+reaction 1 reaction 2
+HCl(aq)
+Br CN COOH
+Fig. 4.3
+
+[QP 12]
+(iii) V reacts with propan-2-ol in the presence of a catalytic amount of H₂SO₄ to form organic
+compound W.
+Complete Table 4.1 to give details of this reaction.
+Table 4.1
+reaction of V with propan-2-ol
+type of reaction
+functional group formed
+molecular formula of organic product W
+[3]
+
+[P2 评分标准 · MS 11]
+4(b)(iii) reaction of V with 〔3〕
+propan-2-ol
+type of reaction M1 condensation
+functional group formed M2 ester
+molecular formula of M3 C9H18O2
+organic product W
+
+页图  pages/w25_24/qp10.png  pages/w25_24/qp12.png  pages/w25_24/ms11.png

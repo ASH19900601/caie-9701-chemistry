@@ -1,0 +1,954 @@
+9701/22 M/J 2019  |  P2  |  60 marks on QP
+QP  pdf/9701_s19_qp_22.pdf
+MS  pdf/9701_s19_ms_22.pdf
+题卷与 MS 由 PDF 文本层转写。结构式、弯箭头、上下标、分式、图谱及表格位置请核对页图。
+页码从 1 开始。页图路径相对索引根目录。〔数字〕为 MS 分值栏，题面分数保留原印刷值。
+
+────────────────────────────────────────────────────────────────────
+s19_22/Q1(a)(i)  |  9701/22 M/J 2019 Q1(a)(i)  |  2 分
+考纲  13.4
+考法  丁烷与甲基丙烷均C₄H₁₀但连接不同
+
+[共用条件 · QP 2]
+1 Methylpropane, (CH₃)₂CHCH₃, is an isomer of butane, CH₃(CH₂)₂CH₃.
+
+[QP 2]
+(a) (i) Explain why methylpropane and butane are a pair of isomers.
+… [2]
+
+[P2 评分标准 · MS 4]
+1(a)(i) C4H10 / same molecular formula / 〔1〕
+OR
+same number of carbon (atoms) and hydrogen (atoms)
+different structural formula 〔1〕
+OR
+description of different structural formula which does not imply stereoisomerism
+
+页图  pages/s19_22/qp02.png  pages/s19_22/ms04.png
+
+────────────────────────────────────────────────────────────────────
+s19_22/Q1(a)(ii)  |  9701/22 M/J 2019 Q1(a)(ii)  |  1 分
+考纲  13.4
+考法  直链与支链丁烷互为链异构体
+
+[共用条件 · QP 2]
+1 Methylpropane, (CH₃)₂CHCH₃, is an isomer of butane, CH₃(CH₂)₂CH₃.
+
+[QP 2]
+(ii) Identify the type of isomerism shown by methylpropane and butane.
+… [1]
+
+[P2 评分标准 · MS 4]
+1(a)(ii) structural / chain 〔1〕
+
+页图  pages/s19_22/qp02.png  pages/s19_22/ms04.png
+
+────────────────────────────────────────────────────────────────────
+s19_22/Q1(b)  |  9701/22 M/J 2019 Q1(b)  |  2 分
+考纲  7.1
+考法  升温甲基丙烷平衡比例降低说明正反应放热
+
+[共用条件 · QP 2]
+1 Methylpropane, (CH₃)₂CHCH₃, is an isomer of butane, CH₃(CH₂)₂CH₃.
+
+[QP 2]
+(b) When a sample of butane is heated to 373 K, in the presence of a catalyst, and allowed to
+reach equilibrium the following reaction occurs.
+CH₃(CH₂)₂CH₃(g) (CH₃)₂CHCH₃(g) ∆H = –8.0 kJ mol⁻¹
+State and explain the effect on the composition of this equilibrium mixture when the temperature
+is increased to 473 K.
+… [2]
+
+[P2 评分标准 · MS 4]
+1(b) (forward reaction is) exothermic reaction 〔1〕
+the proportion of methylpropane / product decreases 〔1〕
+OR
+the proportion of butane / reactant increases
+
+页图  pages/s19_22/qp02.png  pages/s19_22/ms04.png
+
+────────────────────────────────────────────────────────────────────
+s19_22/Q1(c)(i)  |  9701/22 M/J 2019 Q1(c)(i)  |  1 分
+考纲  7.1
+考法  在两浓度曲线同时变平起点标平衡时间
+
+[共用条件 · QP 2, 3]
+1 Methylpropane, (CH₃)₂CHCH₃, is an isomer of butane, CH₃(CH₂)₂CH₃.
+(c) 1 mole of butane gas was added to a 1 dm³ closed system, at a constant temperature and
+pressure. The amount of butane and methylpropane was measured at regular time intervals.
+1.0
+0.9
+0.8
+0.7
+0.6
+mol 0.5
+0.4
+0.3
+0.2
+0.1
+0
+time
+
+[QP 3]
+(i) Label the graph with a t to show the time taken to reach dynamic equilibrium. [1]
+
+[P2 评分标准 · MS 5]
+1(c)(i) t shown on graph which corresponds to start of the horizontal part of both curves. 〔1〕
+
+页图  pages/s19_22/qp02.png  pages/s19_22/qp03.png  pages/s19_22/ms05.png
+
+────────────────────────────────────────────────────────────────────
+s19_22/Q1(c)(ii)  |  9701/22 M/J 2019 Q1(c)(ii)  |  1 分
+考纲  7.1
+考法  平台读丁烷0.3与甲基丙烷0.7
+
+[共用条件 · QP 2, 3]
+1 Methylpropane, (CH₃)₂CHCH₃, is an isomer of butane, CH₃(CH₂)₂CH₃.
+(c) 1 mole of butane gas was added to a 1 dm³ closed system, at a constant temperature and
+pressure. The amount of butane and methylpropane was measured at regular time intervals.
+1.0
+0.9
+0.8
+0.7
+0.6
+mol 0.5
+0.4
+0.3
+0.2
+0.1
+0
+time
+
+[QP 3]
+(ii) Use the graph to find the concentration of butane and methylpropane in the mixture at
+equilibrium.
+concentration of butane = … mol dm⁻³
+concentration of methylpropane = … mol dm⁻³
+[1]
+
+[P2 评分标准 · MS 5]
+1(c)(ii) concentration of butane = 0.3 mol dm⁻³ 〔1〕
+AND
+concentration of methylpropane = 0.7 mol dm⁻³
+
+页图  pages/s19_22/qp02.png  pages/s19_22/qp03.png  pages/s19_22/ms05.png
+
+────────────────────────────────────────────────────────────────────
+s19_22/Q1(c)(iii)  |  9701/22 M/J 2019 Q1(c)(iii)  |  1 分
+考纲  7.1
+考法  异构化Kc分子放甲基丙烷分母放丁烷
+
+[共用条件 · QP 2, 3]
+1 Methylpropane, (CH₃)₂CHCH₃, is an isomer of butane, CH₃(CH₂)₂CH₃.
+(c) 1 mole of butane gas was added to a 1 dm³ closed system, at a constant temperature and
+pressure. The amount of butane and methylpropane was measured at regular time intervals.
+1.0
+0.9
+0.8
+0.7
+0.6
+mol 0.5
+0.4
+0.3
+0.2
+0.1
+0
+time
+
+[QP 3]
+(iii) Write an expression for Kc for this reaction.
+[1]
+
+[P2 评分标准 · MS 5]
+1(c)(iii) [methylpropane] / [butane] 〔1〕
+OR
+[(CH3)2CHCH3] / [CH3(CH2)2CH3]
+
+页图  pages/s19_22/qp02.png  pages/s19_22/qp03.png  pages/s19_22/ms05.png
+
+────────────────────────────────────────────────────────────────────
+s19_22/Q1(c)(iv)  |  9701/22 M/J 2019 Q1(c)(iv)  |  2 分
+考纲  7.1
+考法  两浓度相除0.7除0.3得2.33无单位
+
+[共用条件 · QP 2, 3]
+1 Methylpropane, (CH₃)₂CHCH₃, is an isomer of butane, CH₃(CH₂)₂CH₃.
+(c) 1 mole of butane gas was added to a 1 dm³ closed system, at a constant temperature and
+pressure. The amount of butane and methylpropane was measured at regular time intervals.
+1.0
+0.9
+0.8
+0.7
+0.6
+mol 0.5
+0.4
+0.3
+0.2
+0.1
+0
+time
+
+[QP 3]
+(iv) Calculate a value for Kc and state its units.
+Kc = … units = … [2]
+
+[P2 评分标准 · MS 6]
+1(c)(iv) M1 value for K c 〔1〕
+value of methylpropane in (ii)
+K c = = 0.7 / 0.3 = 2.3 (3)
+value of butane in (ii)
+M2 units consistent with expression used in M1 〔1〕
+no units / dimensionless / none
+
+页图  pages/s19_22/qp02.png  pages/s19_22/qp03.png  pages/s19_22/ms06.png
+
+────────────────────────────────────────────────────────────────────
+s19_22/Q2(a)  |  9701/22 M/J 2019 Q2(a)  |  3 分
+考纲  11.1
+考法  卤素挥发性与色散力关系
+
+[共用条件 · QP 4]
+2 Group 17 elements are commonly referred to as the halogens.
+
+[QP 4]
+(a) State and explain the trend in volatility of chlorine, bromine and iodine down the group.
+… [3]
+Hydrogen gas reacts with the different halogens under different conditions.
+
+[P2 评分标准 · MS 6]
+2(a) trend in volatility down the group 〔1〕
+decrease (in volatility)
+identification of specific IMF increasing 〔1〕
+increasing (strength of) induced dipole (id) (interactions between molecules)
+explanation in terms of electrons 〔1〕
+increasing number of electrons
+
+页图  pages/s19_22/qp04.png  pages/s19_22/ms06.png
+
+────────────────────────────────────────────────────────────────────
+s19_22/Q2(b)(i)  |  9701/22 M/J 2019 Q2(b)(i)  |  1 分
+考纲  11.2
+考法  氢气氯气室温反应需紫外光
+
+[共用条件 · QP 4]
+2 Group 17 elements are commonly referred to as the halogens.
+
+[QP 4]
+(b) (i) State the conditions required for chlorine to react with hydrogen at room temperature.
+… [1]
+
+[P2 评分标准 · MS 6]
+2(b)(i) Conditions for reaction with Cl2 at room temperature 〔1〕
+ultra-violet / uv
+
+页图  pages/s19_22/qp04.png  pages/s19_22/ms06.png
+
+────────────────────────────────────────────────────────────────────
+s19_22/Q2(b)(ii)  |  9701/22 M/J 2019 Q2(b)(ii)  |  2 分
+考纲  11.2
+考法  碘加氢生成两HI须标状态和可逆箭头
+
+[共用条件 · QP 4]
+2 Group 17 elements are commonly referred to as the halogens.
+
+[QP 4]
+(ii) On heating, iodine reacts with hydrogen in a reversible reaction.
+Give the equation for this reaction. Include state symbols.
+… [2]
+
+[P2 评分标准 · MS 7]
+2(b)(ii) I2 (g / s) + H2 (g) ⇌ 2HI(g) 〔1〕
+M1 correctly balanced equation
+M2 correct state symbols AND use of equilibrium sign 〔1〕
+
+页图  pages/s19_22/qp04.png  pages/s19_22/ms07.png
+
+────────────────────────────────────────────────────────────────────
+s19_22/Q2(c)(i)  |  9701/22 M/J 2019 Q2(c)(i)  |  1 分
+考纲  7.2
+考法  布朗斯特酸定义为质子供体
+
+[共用条件 · QP 4]
+2 Group 17 elements are commonly referred to as the halogens.
+(c) Hydrogen chloride reacts with water.
+HCl + H₂O → H₃O⁺ + Cl⁻
+
+[QP 4]
+(i) In this reaction, one of the reactants behaves as a Brønsted-Lowry acid.
+What is meant by the term Brønsted-Lowry acid?
+… [1]
+
+[P2 评分标准 · MS 7]
+2(c)(i) proton / H⁺ donor 〔1〕
+
+页图  pages/s19_22/qp04.png  pages/s19_22/ms07.png
+
+────────────────────────────────────────────────────────────────────
+s19_22/Q2(c)(ii)  |  9701/22 M/J 2019 Q2(c)(ii)  |  1 分
+考纲  7.2
+考法  HCl给出质子后共轭碱为氯离子
+
+[共用条件 · QP 4]
+2 Group 17 elements are commonly referred to as the halogens.
+(c) Hydrogen chloride reacts with water.
+HCl + H₂O → H₃O⁺ + Cl⁻
+
+[QP 4]
+(ii) Identify the reactant behaving as an acid and its conjugate base.
+acid …
+conjugate base …
+[1]
+
+[P2 评分标准 · MS 7]
+2(c)(ii) acid HCl AND conjugate base Cl ⁻ 〔1〕
+
+页图  pages/s19_22/qp04.png  pages/s19_22/ms07.png
+
+────────────────────────────────────────────────────────────────────
+s19_22/Q2(c)(iii)  |  9701/22 M/J 2019 Q2(c)(iii)  |  1 分
+考纲  3.4
+考法  水中氧提供孤对与质子形成配位键
+
+[共用条件 · QP 4]
+2 Group 17 elements are commonly referred to as the halogens.
+(c) Hydrogen chloride reacts with water.
+HCl + H₂O → H₃O⁺ + Cl⁻
+
+[QP 4]
+(iii) Name the type of bond formed between H⁺ and H₂O to make H₃O⁺.
+… [1]
+
+[P2 评分标准 · MS 7]
+2(c)(iii) co-ordinate / dative (covalent) 〔1〕
+
+页图  pages/s19_22/qp04.png  pages/s19_22/ms07.png
+
+────────────────────────────────────────────────────────────────────
+s19_22/Q2(c)(iv)  |  9701/22 M/J 2019 Q2(c)(iv)  |  2 分
+考纲  3.5
+考法  水合氢离子呈三角锥键角约107°
+
+[共用条件 · QP 4]
+2 Group 17 elements are commonly referred to as the halogens.
+(c) Hydrogen chloride reacts with water.
+HCl + H₂O → H₃O⁺ + Cl⁻
+
+[QP 4]
+(iv) For H₃O⁺, predict its shape and the H–O–H bond angle.
+shape …
+bond angle …
+[2]
+
+[P2 评分标准 · MS 7]
+2(c)(iv) (triangular / trigonal) pyramid(al) 〔1〕
+107⁽⁰⁾ 〔1〕
+
+页图  pages/s19_22/qp04.png  pages/s19_22/ms07.png
+
+────────────────────────────────────────────────────────────────────
+s19_22/Q3(a)(i)  |  9701/22 M/J 2019 Q3(a)(i)  |  1 分
+考纲  9.2
+考法  液态四氯化硅加两水生成固体SiO₂与四HCl
+
+[共用条件 · QP 5]
+3 Period 3 elements react with chlorine gas, Cl₂(g), to form chlorides.
+(a) The table shows the differences in observations which occur when two Period 3 chlorides are
+added to water.
+Period 3 chloride observations when pH of solution
+added to water formed with water
+NaCl White solid disappears. 7
+Colourless solution made.
+Pale yellow solution forms.
+SiCl₄ Bubbles form and the test-tube feels hot. 1–2
+White precipitate forms.
+
+[QP 5]
+(i) Write an equation for the reaction occurring when SiCl₄ is added to cold water. Include
+state symbols.
+… [1]
+
+[P2 评分标准 · MS 8]
+3(a)(i) SiCl 4(l) + 2H2O(l) → SiO2(s) + 4HCl (aq / g) 〔1〕
+(state symbols required)
+
+页图  pages/s19_22/qp05.png  pages/s19_22/ms08.png
+
+────────────────────────────────────────────────────────────────────
+s19_22/Q3(a)(ii)  |  9701/22 M/J 2019 Q3(a)(ii)  |  1 分
+考纲  9.2
+考法  四氯化硅遇水反应称水解
+
+[共用条件 · QP 5]
+3 Period 3 elements react with chlorine gas, Cl₂(g), to form chlorides.
+(a) The table shows the differences in observations which occur when two Period 3 chlorides are
+added to water.
+Period 3 chloride observations when pH of solution
+added to water formed with water
+NaCl White solid disappears. 7
+Colourless solution made.
+Pale yellow solution forms.
+SiCl₄ Bubbles form and the test-tube feels hot. 1–2
+White precipitate forms.
+
+[QP 5]
+(ii) Name the type of reaction occurring when SiCl₄ is added to water.
+Ignore the exothermic/endothermic nature of the reaction.
+… [1]
+
+[P2 评分标准 · MS 8]
+3(a)(ii) hydrolysis 〔1〕
+
+页图  pages/s19_22/qp05.png  pages/s19_22/ms08.png
+
+────────────────────────────────────────────────────────────────────
+s19_22/Q3(a)(iii)  |  9701/22 M/J 2019 Q3(a)(iii)  |  2 分
+考纲  9.2
+考法  氯化钠离子键，四氯化硅共价键
+
+[共用条件 · QP 5]
+3 Period 3 elements react with chlorine gas, Cl₂(g), to form chlorides.
+(a) The table shows the differences in observations which occur when two Period 3 chlorides are
+added to water.
+Period 3 chloride observations when pH of solution
+added to water formed with water
+NaCl White solid disappears. 7
+Colourless solution made.
+Pale yellow solution forms.
+SiCl₄ Bubbles form and the test-tube feels hot. 1–2
+White precipitate forms.
+
+[QP 5]
+(iii) Explain, in terms of bonding, why NaCl and SiCl₄ behave differently when added to water.
+… [2]
+
+[P2 评分标准 · MS 8]
+3(a)(iii) NaCl – ionic 〔1〕
+SiCl4 – covalent 〔1〕
+
+页图  pages/s19_22/qp05.png  pages/s19_22/ms08.png
+
+────────────────────────────────────────────────────────────────────
+s19_22/Q3(a)(iv)  |  9701/22 M/J 2019 Q3(a)(iv)  |  3 分
+考纲  3.1
+考法  钠氯电负性差比硅氯大故离子性强
+
+[共用条件 · QP 5]
+3 Period 3 elements react with chlorine gas, Cl₂(g), to form chlorides.
+(a) The table shows the differences in observations which occur when two Period 3 chlorides are
+added to water.
+Period 3 chloride observations when pH of solution
+added to water formed with water
+NaCl White solid disappears. 7
+Colourless solution made.
+Pale yellow solution forms.
+SiCl₄ Bubbles form and the test-tube feels hot. 1–2
+White precipitate forms.
+
+[QP 5]
+(iv) Explain, in terms of electronegativity, why the bonding in NaCl is different from the bonding
+in SiCl₄.
+… [3]
+
+[P2 评分标准 · MS 8]
+3(a)(iv) M1 statement correctly comparing the difference in electronegativity between Si and Cl AND Na and Cl 〔1〕
+OR
+Na is less electronegative that Si ORA
+M2 NaCl transfer of electrons 〔1〕
+M3 SiCl 4 shared (pair of) electrons 〔1〕
+
+页图  pages/s19_22/qp05.png  pages/s19_22/ms08.png
+
+────────────────────────────────────────────────────────────────────
+s19_22/Q3(b)(i)  |  9701/22 M/J 2019 Q3(b)(i)  |  2 分
+考纲  11.4
+考法  氯气盐酸次氯酸中氯依次为零负一正一
+
+[共用条件 · QP 5, 6]
+3 Period 3 elements react with chlorine gas, Cl₂(g), to form chlorides.
+(b) Cl₂(g) dissolves in cold water and reacts with it.
+Cl₂ + H₂O → HCl + HCl O
+
+[QP 6]
+(i) Identify the oxidation number of chlorine in each of the chlorine‑containing species in this
+reaction.
+chlorine-containing species Cl₂ HCl HCl O
+oxidation number of chlorine
+[2]
+
+[P2 评分标准 · MS 8]
+3(b)(i) Chlorine containing 〔2〕
+species Cl 2 HCl HOCl
+Oxidation number of 0 –1 (+)1
+chlorine
+Award 2 marks for 3 correct oxidation numbers
+Award 1 Mark for 2 correct oxidation numbers
+
+页图  pages/s19_22/qp05.png  pages/s19_22/qp06.png  pages/s19_22/ms08.png
+
+────────────────────────────────────────────────────────────────────
+s19_22/Q3(b)(ii)  |  9701/22 M/J 2019 Q3(b)(ii)  |  1 分
+考纲  11.4
+考法  同一元素同时升价降价判为歧化
+
+[共用条件 · QP 5, 6]
+3 Period 3 elements react with chlorine gas, Cl₂(g), to form chlorides.
+(b) Cl₂(g) dissolves in cold water and reacts with it.
+Cl₂ + H₂O → HCl + HCl O
+
+[QP 6]
+(ii) Name the type of reaction occurring.
+… [1]
+
+[P2 评分标准 · MS 8]
+3(b)(ii) disproportionation 〔1〕
+
+页图  pages/s19_22/qp05.png  pages/s19_22/qp06.png  pages/s19_22/ms08.png
+
+────────────────────────────────────────────────────────────────────
+s19_22/Q3(b)(iii)  |  9701/22 M/J 2019 Q3(b)(iii)  |  1 分
+考纲  11.4
+考法  氯水杀灭水中微生物用于消毒
+
+[共用条件 · QP 5, 6]
+3 Period 3 elements react with chlorine gas, Cl₂(g), to form chlorides.
+(b) Cl₂(g) dissolves in cold water and reacts with it.
+Cl₂ + H₂O → HCl + HCl O
+
+[QP 6]
+(iii) Explain why chlorine is used in the purification of water.
+… [1]
+
+[P2 评分标准 · MS 8]
+3(b)(iii) kills micro-organisms 〔1〕
+
+页图  pages/s19_22/qp05.png  pages/s19_22/qp06.png  pages/s19_22/ms08.png
+
+────────────────────────────────────────────────────────────────────
+s19_22/Q3(c)  |  9701/22 M/J 2019 Q3(c)  |  2 分
+考纲  11.4
+考法  两酸各耗一份烧碱生成两种钠盐及两水
+
+[共用条件 · QP 5]
+3 Period 3 elements react with chlorine gas, Cl₂(g), to form chlorides.
+
+[QP 6]
+(c) A mixture of HCl and HCl O is added to cold dilute NaOH. One of the products behaves as a
+bleach.
+Suggest the equation for the reaction occurring.
+… [2]
+
+[P2 评分标准 · MS 9]
+3(c) 2NaOH + HCl + HClO → NaCl + NaClO + 2H2O 〔2〕
+M1 Identifies the product NaClO
+M2 Correctly balances the equation
+OR
+The overall equation may be seen as:
+NaOH + HCl → NaCl + H2O AND NaOH + HClO → NaClO + H2O
+
+页图  pages/s19_22/qp05.png  pages/s19_22/qp06.png  pages/s19_22/ms09.png
+
+────────────────────────────────────────────────────────────────────
+s19_22/Q4(a)  |  9701/22 M/J 2019 Q4(a)  |  2 分
+考纲  X
+考法  原油按各烃沸点不同进行分馏
+
+[共用条件 · QP 7]
+4 There are many different types of aliphatic and aromatic hydrocarbons.
+
+[QP 7]
+(a) Name a naturally occurring source of aliphatic and aromatic hydrocarbons and outline how
+different hydrocarbons are separated from this source.
+name of source …
+outline of separation of hydrocarbons …
+[2]
+
+[P2 评分标准 · MS 9]
+4(a) name of source crude oil / petroleum 〔1〕
+outline of separation of hydrocarbons 〔1〕
+(separation of molecules according to) different boiling points
+
+页图  pages/s19_22/qp07.png  pages/s19_22/ms09.png
+
+────────────────────────────────────────────────────────────────────
+s19_22/Q4(b)(i)  |  9701/22 M/J 2019 Q4(b)(i)  |  1 分
+考纲  14.1
+考法  缺氧高温使长链烃断裂称裂化
+
+[共用条件 · QP 7]
+4 There are many different types of aliphatic and aromatic hydrocarbons.
+(b) When alkanes are heated to high temperatures, in the absence of air, the molecules can break
+into smaller molecules.
+
+[QP 7]
+(i) Identify the type of reaction occurring.
+… [1]
+
+[P2 评分标准 · MS 9]
+4(b)(i) cracking 〔1〕
+
+页图  pages/s19_22/qp07.png  pages/s19_22/ms09.png
+
+────────────────────────────────────────────────────────────────────
+s19_22/Q4(b)(ii)  |  9701/22 M/J 2019 Q4(b)(ii)  |  1 分
+考纲  14.1
+考法  两庚烷裂成丁烷己烷及两乙烯
+
+[共用条件 · QP 7]
+4 There are many different types of aliphatic and aromatic hydrocarbons.
+(b) When alkanes are heated to high temperatures, in the absence of air, the molecules can break
+into smaller molecules.
+
+[QP 7]
+(ii) Write an equation which describes the reaction occurring when heptane, C₇H₁₆, is heated
+in the absence of air, to form hexane, butane and ethene only.
+… [1]
+
+[P2 评分标准 · MS 9]
+4(b)(ii) 2C7H16 → C4H10 + C6H14 + 2C2H4 〔1〕
+
+页图  pages/s19_22/qp07.png  pages/s19_22/ms09.png
+
+────────────────────────────────────────────────────────────────────
+s19_22/Q4(c)  |  9701/22 M/J 2019 Q4(c)  |  3 分
+考纲  2.4
+考法  乙烯燃烧换算室温二氧化碳体积
+
+[共用条件 · QP 7]
+4 There are many different types of aliphatic and aromatic hydrocarbons.
+
+[QP 7]
+(c) The equation for the complete combustion of ethene is shown.
+C₂H₄ + 3O₂ → 2CO₂ + 2H₂O
+Calculate the volume, in dm³, of carbon dioxide formed in the complete combustion of 1.00 g
+of ethene at room temperature and pressure.
+volume of CO₂ = … dm³ [3]
+
+[P2 评分标准 · MS 10]
+4(c) method 1 method 2
+M1 1 / 28 (= 0.035714) 1 : 88 / 28 (= 3.14286) 〔1〕
+M2 2 × M1 (= 1 / 14 = 0.07143) M1 / 44 (= 0.071429) 〔1〕
+M3 M2 × 24 = 1.7 dm³ M2 × 24 = 1.7 dm³ 〔1〕
+
+页图  pages/s19_22/qp07.png  pages/s19_22/ms10.png
+
+────────────────────────────────────────────────────────────────────
+s19_22/Q4(d)(i)  |  9701/22 M/J 2019 Q4(d)(i)  |  1 分
+考纲  13.2
+考法  自由基必须含未成对电子
+
+[共用条件 · QP 7, 8]
+4 There are many different types of aliphatic and aromatic hydrocarbons.
+(d) The table compares the reactivity of alkanes and alkenes with chlorine.
+alkanes alkenes
+name of the type of substitution addition and substitution
+reaction with chlorine
+name of the type of free radical electrophile and
+reacting species free radical
+
+[QP 8]
+(i) During the first stage in the substitution reaction chlorine forms chlorine free radicals.
+Explain what is meant by the term free radical.
+… [1]
+
+[P2 评分标准 · MS 10]
+4(d)(i) unpaired electron(s) 〔1〕
+
+页图  pages/s19_22/qp07.png  pages/s19_22/qp08.png  pages/s19_22/ms10.png
+
+────────────────────────────────────────────────────────────────────
+s19_22/Q4(d)(ii)  |  9701/22 M/J 2019 Q4(d)(ii)  |  2 分
+考纲  14.1
+考法  氯氯键均裂两氯各取一个成键电子
+
+[共用条件 · QP 7, 8]
+4 There are many different types of aliphatic and aromatic hydrocarbons.
+(d) The table compares the reactivity of alkanes and alkenes with chlorine.
+alkanes alkenes
+name of the type of substitution addition and substitution
+reaction with chlorine
+name of the type of free radical electrophile and
+reacting species free radical
+
+[QP 8]
+(ii) Name and explain the type of bond breaking which occurs to form chlorine free radicals.
+… [2]
+
+[P2 评分标准 · MS 10]
+4(d)(ii) homolytic (fission) 〔1〕
+one electron goes to each chlorine / atom 〔1〕
+OR
+pair of electrons is shared out (equally between the two atoms)
+
+页图  pages/s19_22/qp07.png  pages/s19_22/qp08.png  pages/s19_22/ms10.png
+
+────────────────────────────────────────────────────────────────────
+s19_22/Q4(d)(iii)  |  9701/22 M/J 2019 Q4(d)(iii)  |  1 分
+考纲  14.1
+考法  氯自由基与甲烷反应属于链增长
+
+[共用条件 · QP 7, 8]
+4 There are many different types of aliphatic and aromatic hydrocarbons.
+(d) The table compares the reactivity of alkanes and alkenes with chlorine.
+alkanes alkenes
+name of the type of substitution addition and substitution
+reaction with chlorine
+name of the type of free radical electrophile and
+reacting species free radical
+
+[QP 8]
+(iii) Name the stage of the reaction mechanism which occurs when a methane molecule reacts
+with a chlorine free radical.
+… [1]
+
+[P2 评分标准 · MS 10]
+4(d)(iii) propagation 〔1〕
+
+页图  pages/s19_22/qp07.png  pages/s19_22/qp08.png  pages/s19_22/ms10.png
+
+────────────────────────────────────────────────────────────────────
+s19_22/Q4(d)(iv)  |  9701/22 M/J 2019 Q4(d)(iv)  |  1 分
+考纲  14.1
+考法  甲烷被夺氢生成甲基自由基与氯化氢
+
+[共用条件 · QP 7, 8]
+4 There are many different types of aliphatic and aromatic hydrocarbons.
+(d) The table compares the reactivity of alkanes and alkenes with chlorine.
+alkanes alkenes
+name of the type of substitution addition and substitution
+reaction with chlorine
+name of the type of free radical electrophile and
+reacting species free radical
+
+[QP 8]
+(iv) Complete the equation for the reaction which occurs when a methane molecule reacts
+with a chlorine free radical.
+H
+H C H + •Cl → +
+H … …
+[1]
+
+[P2 评分标准 · MS 10]
+4(d)(iv) CH4 + (•)Cl → (•)CH3 + HCl OR CH4 + (•)Cl → HCl + CH3(•) 〔1〕
+
+页图  pages/s19_22/qp07.png  pages/s19_22/qp08.png  pages/s19_22/ms10.png
+
+────────────────────────────────────────────────────────────────────
+s19_22/Q4(d)(v)  |  9701/22 M/J 2019 Q4(d)(v)  |  2 分
+考纲  13.3
+考法  烷烃烯烃的σ与π键区别
+
+[共用条件 · QP 7, 8]
+4 There are many different types of aliphatic and aromatic hydrocarbons.
+(d) The table compares the reactivity of alkanes and alkenes with chlorine.
+alkanes alkenes
+name of the type of substitution addition and substitution
+reaction with chlorine
+name of the type of free radical electrophile and
+reacting species free radical
+
+[QP 8]
+(v) Carbon atoms can form σ and π bonds within hydrocarbon molecules.
+Explain the following statement with reference to σ and π bonds.
+Alkenes react with electrophiles but alkanes do not.
+… [2]
+
+[P2 评分标准 · MS 11]
+4(d)(v) M1 identify bond types in alkanes and alkenes 〔1〕
+bonds in alkanes are (all) sigma / σ
+AND
+alkenes have (C = C made of) sigma AND pi / σ AND π
+M2 electrons in π (of the C = C) are responsible for the reaction 〔1〕
+electrophiles are attracted to / attack to electrons in pi / π
+OR
+electrophiles react with pi / π
+
+页图  pages/s19_22/qp07.png  pages/s19_22/qp08.png  pages/s19_22/ms11.png
+
+────────────────────────────────────────────────────────────────────
+s19_22/Q5(a)(i)  |  9701/22 M/J 2019 Q5(a)(i)  |  1 分
+考纲  18.2
+考法  识别酸侧乙酰基和正丙基命名乙酸丙酯
+
+[共用条件 · QP 9]
+5 Many naturally occurring esters are used as flavourings in food.
+(a) The structure of ester V is shown.
+O O
+V
+
+[QP 9]
+(i) Name V.
+… [1]
+V reacts with a reagent to form a salt of a carboxylic acid and an alcohol.
+
+[P2 评分标准 · MS 11]
+5(a)(i) (n–)propyl ethanoate 〔1〕
+
+页图  pages/s19_22/qp09.png  pages/s19_22/ms11.png
+
+────────────────────────────────────────────────────────────────────
+s19_22/Q5(a)(ii)  |  9701/22 M/J 2019 Q5(a)(ii)  |  1 分
+考纲  18.2
+考法  用氢氧化钠水解酯直接制羧酸盐
+
+[共用条件 · QP 9]
+5 Many naturally occurring esters are used as flavourings in food.
+(a) The structure of ester V is shown.
+O O
+V
+
+[QP 9]
+(ii) Identify a reagent that could be used in this reaction.
+… [1]
+
+[P2 评分标准 · MS 11]
+5(a)(ii) NaOH / sodium hydroxide 〔1〕
+
+页图  pages/s19_22/qp09.png  pages/s19_22/ms11.png
+
+────────────────────────────────────────────────────────────────────
+s19_22/Q5(a)(iii)  |  9701/22 M/J 2019 Q5(a)(iii)  |  1 分
+考纲  18.2
+考法  画正丙醇展开式，补全末端氧氢键
+
+[共用条件 · QP 9]
+5 Many naturally occurring esters are used as flavourings in food.
+(a) The structure of ester V is shown.
+O O
+V
+
+[QP 9]
+(iii) Draw the displayed formula of the alcohol made during this reaction.
+[1]
+
+[P2 评分标准 · MS 11]
+5a(iii) 〔1〕
+
+页图  pages/s19_22/qp09.png  pages/s19_22/ms11.png
+
+────────────────────────────────────────────────────────────────────
+s19_22/Q5(a)(iv)  |  9701/22 M/J 2019 Q5(a)(iv)  |  1 分
+考纲  18.2
+考法  乙酸丙酯除食品香精还可作溶剂
+
+[共用条件 · QP 9]
+5 Many naturally occurring esters are used as flavourings in food.
+(a) The structure of ester V is shown.
+O O
+V
+
+[QP 9]
+(iv) State one other possible use for V, apart from as a food flavouring.
+… [1]
+
+[P2 评分标准 · MS 11]
+5(a)(iv) perfume / solvent 〔1〕
+
+页图  pages/s19_22/qp09.png  pages/s19_22/ms11.png
+
+────────────────────────────────────────────────────────────────────
+s19_22/Q5(b)(i)  |  9701/22 M/J 2019 Q5(b)(i)  |  3 分
+考纲  2.3
+考法  元素质量百分数各除原子量约简得C₂H₄O
+
+[共用条件 · QP 9]
+5 Many naturally occurring esters are used as flavourings in food.
+(b) Ester W is made up of 54.5% carbon, 9.1% hydrogen and 36.4% oxygen.
+
+[QP 9]
+(i) Calculate the empirical formula of W.
+[3]
+
+[P2 评分标准 · MS 12]
+5(b)(i) M1 divide by Ar C H O 〔1〕
+54.5 / 12 9.1 / 1 36.4 / 16
+M2 divide by smallest number 〔1〕
+4.54 / 2.275 (= 2 OR 1.99) 9.1 / 2.275(=4) 2.275 / 2.275 (=1)
+M3 empirical formula based on correctly rounded values of M2 〔1〕
+C2H4O
+
+页图  pages/s19_22/qp09.png  pages/s19_22/ms12.png
+
+────────────────────────────────────────────────────────────────────
+s19_22/Q5(b)(ii)  |  9701/22 M/J 2019 Q5(b)(ii)  |  1 分
+考纲  2.3
+考法  还需相对分子质量确定最简式倍数
+
+[共用条件 · QP 9]
+5 Many naturally occurring esters are used as flavourings in food.
+(b) Ester W is made up of 54.5% carbon, 9.1% hydrogen and 36.4% oxygen.
+
+[QP 9]
+(ii) State what additional information is required to determine the molecular formula of W.
+… [1]
+
+[P2 评分标准 · MS 12]
+5(b)(ii) (relative) molecular mass / Mr 〔1〕
+
+页图  pages/s19_22/qp09.png  pages/s19_22/ms12.png
+
+────────────────────────────────────────────────────────────────────
+s19_22/Q5(c)(i)  |  9701/22 M/J 2019 Q5(c)(i)  |  1 分
+考纲  2.3
+考法  酸酯三种异构体共同分子式C₃H₆O₂
+
+[共用条件 · QP 9, 10]
+5 Many naturally occurring esters are used as flavourings in food.
+(c) Compounds X, Y and Z are shown. They all have the same molecular formula.
+X Y Z
+O O
+O O OH O
+
+[QP 10]
+(i) Deduce the molecular formula of X, Y and Z.
+… [1]
+
+[P2 评分标准 · MS 12]
+5(c)(i) C3H6O2 〔1〕
+
+页图  pages/s19_22/qp09.png  pages/s19_22/qp10.png  pages/s19_22/ms12.png
+
+────────────────────────────────────────────────────────────────────
+s19_22/Q5(c)(ii)  |  9701/22 M/J 2019 Q5(c)(ii)  |  2 分
+考纲  18.1
+考法  钠遇羧酸Y冒泡，酯X和Z无明显变化
+
+[共用条件 · QP 9, 10]
+5 Many naturally occurring esters are used as flavourings in food.
+(c) Compounds X, Y and Z are shown. They all have the same molecular formula.
+X Y Z
+O O
+O O OH O
+
+[QP 10]
+(ii) In three experiments, sodium is added to separate samples of X, Y and Z.
+Complete the table to show the observations for each of these three experiments. Ignore
+any temperature changes which may occur.
+experiment observations
+Na + X
+Na + Y
+Na + Z
+[2]
+
+[P2 评分标准 · MS 12]
+5(c)(ii) X and Z – no reaction / no (visible) change 〔1〕
+Y – effervesces 〔1〕
+
+页图  pages/s19_22/qp09.png  pages/s19_22/qp10.png  pages/s19_22/ms12.png
+
+────────────────────────────────────────────────────────────────────
+s19_22/Q5(d)  |  9701/22 M/J 2019 Q5(d)  |  1 分
+考纲  18.1
+考法  两份甲酸中和一份碳酸钠
+
+[共用条件 · QP 9]
+5 Many naturally occurring esters are used as flavourings in food.
+
+[QP 10]
+(d) Sodium carbonate solution reacts with methanoic acid.
+Write the equation for this reaction.
+… [1]
+
+[P2 评分标准 · MS 12]
+5(d) 2HCO2H + Na2CO3 → 2HCO2Na + CO2 + H2O 〔1〕
+
+页图  pages/s19_22/qp09.png  pages/s19_22/qp10.png  pages/s19_22/ms12.png

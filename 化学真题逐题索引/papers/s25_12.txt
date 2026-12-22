@@ -1,0 +1,809 @@
+9701/12 M/J 2025  |  P1  |  40 marks on QP
+QP  pdf/9701_s25_qp_12.pdf
+MS  pdf/9701_s25_ms_12.pdf
+题卷与 MS 由 PDF 文本层转写。结构式、弯箭头、上下标、分式、图谱及表格位置请核对页图。
+页码从 1 开始。页图路径相对索引根目录。〔数字〕为 MS 分值栏，题面分数保留原印刷值。
+
+────────────────────────────────────────────────────────────────────
+s25_12/Q1  |  9701/12 M/J 2025 Q1  |  1 分
+考纲  4.2
+考法  二氧化硅巨型共价结构判断性质
+
+[QP 2]
+1 Consider the following statements.
+1 Silicon dioxide has a higher melting point than sulfur dioxide.
+2 Ammonia has a higher boiling point than phosphine, PH3.
+Which statements are correct?
+A both statement 1 and statement 2
+B statement 1 only
+C statement 2 only
+D neither statement 1 nor statement 2
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s25_12/qp02.png  pages/s25_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s25_12/Q2  |  9701/12 M/J 2025 Q2  |  1 分
+考纲  1.1
+考法  铁六十质量数减质子数得三十四中子
+
+[QP 2]
+2 How many neutrons are contained in an atom of iron with a mass number of 60?
+A 26 B 30 C 34 D 60
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s25_12/qp02.png  pages/s25_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s25_12/Q3  |  9701/12 M/J 2025 Q3  |  1 分
+考纲  8.2
+考法  温度及能垒组合比较高能粒子比例
+
+[QP 2]
+3 The diagram shows a Boltzmann distribution of molecular energies for a gaseous reaction at two
+different temperatures and two different activation energies.
+T₁
+T₂
+proportion
+of molecules
+EA(1) EA(2)
+energy/kJmol⁻¹
+Which combination of temperature and activation energy will give the highest reaction rate?
+A T1 and EA(1) B T1 and EA(2) C T2 and EA(2) D T2 and EA(1)
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s25_12/qp02.png  pages/s25_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s25_12/Q4  |  9701/12 M/J 2025 Q4  |  1 分
+考纲  7.1
+考法  二氧化硫氧化平衡按摩尔分数判断
+
+[QP 3]
+4 The reaction between sulfur dioxide and oxygen has the equation shown.
+2SO2(g) + O2(g) 2SO3(g) ΔH = –197kJmol⁻¹
+1.0mol of SO2 and 1.0mol of O2 are placed in a closed container and heated to a constant
+temperature.
+At this temperature, 0.8mol of SO3 are present in the equilibrium mixture.
+Which statement is correct?
+A The equilibrium partial pressure of SO2 is greater than the equilibrium partial pressure of O2.
+B Kp has units of moldm⁻³.
+C At a lower temperature, the equilibrium amount of SO3 is lower than 0.8mol.
+D The mole fraction of SO3 is less than 0.8.
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s25_12/qp03.png  pages/s25_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s25_12/Q5  |  9701/12 M/J 2025 Q5  |  1 分
+考纲  6.1
+考法  四氧化三铅含二价和四价铅
+
+[QP 3]
+5 ‘Red lead’ is a red pigment with the formula Pb3O4. Every formula unit of ‘red lead’ is the same.
+Each formula unit contains three lead ions and four oxide ions. Lead has two different oxidation
+states in ‘red lead’.
+What are the oxidation states of lead in ‘red lead’?
+A +1 and +2 B +1 and +3 C +2 and +4 D +2 and +6
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s25_12/qp03.png  pages/s25_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s25_12/Q6  |  9701/12 M/J 2025 Q6  |  1 分
+考纲  5.2
+考法  燃烧焓循环反应物减生成物
+
+[QP 3]
+6 Some standard enthalpy of combustion data are given.
+substance standard enthalpy change
+of combustion/kJmol⁻¹
+C(s) –394
+H2(g) –286
+CH3OH(l) –726
+Using these data, what is the enthalpy change of formation of methanol?
+A –240kJmol⁻¹ B –46kJmol⁻¹ C 46kJmol⁻¹ D 240kJmol⁻¹
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s25_12/qp03.png  pages/s25_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s25_12/Q7  |  9701/12 M/J 2025 Q7  |  1 分
+考纲  3.5
+考法  水氨三氟化硼键角依次增大
+
+[QP 3]
+7 Which row is correct?
+smallest largest
+bond angle bond angle
+A H2O NH3 BF3
+B BF3 NH3 H2O
+C NH3 H2O BF3
+D H2O BF3 NH3
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s25_12/qp03.png  pages/s25_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s25_12/Q8  |  9701/12 M/J 2025 Q8  |  1 分
+考纲  7.1
+考法  合成氨铁催化氮氢体积一比三
+
+[QP 4]
+8 In the Haber process, the reaction between the two gaseous reactants requires the use of a
+catalyst that contains a transition element.
+What is the metal and in which mole ratio do the gases react?
+metal mole ratio
+A Fe 1:2
+B Fe 1:3
+C V 1:2
+D V 1:3
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s25_12/qp04.png  pages/s25_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s25_12/Q9  |  9701/12 M/J 2025 Q9  |  1 分
+考纲  8.1
+考法  过氧化氢分解浓度变化换每秒速率
+
+[QP 4]
+9 Aqueous hydrogen peroxide, H2O2, decomposes into water and oxygen in the presence of a
+suitable catalyst.
+50cm³ of a 0.50moldm⁻³ solution of hydrogen peroxide produced 120cm³ of oxygen in
+2.0 minutes.
+The volume of gas was measured at room conditions.
+What is the average rate of decomposition of hydrogen peroxide during this 2.0 minute period?
+A 0.000083moldm⁻³s⁻¹
+B 0.00083moldm⁻³s⁻¹
+C 0.0017moldm⁻³s⁻¹
+D 0.10moldm⁻³s⁻¹
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s25_12/qp04.png  pages/s25_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s25_12/Q10  |  9701/12 M/J 2025 Q10  |  1 分
+考纲  3.6
+考法  水分子氢键强需看极性与孤对
+
+[QP 4]
+10 The average intermolecular forces in water are much stronger than the average intermolecular
+forces in steam.
+The average intermolecular forces in ice are slightly stronger than the average intermolecular
+forces in water.
+Enthalpy changes are associated with the equilibrium processes shown.
+H2O(l) H2O(g) ΔHb
+H2O(s) H2O(l) ΔHm
+Which statements are correct?
+1 ΔHb and ΔHm are both negative.
+2 ΔHb is greater than ΔHm.
+3 The intermolecular forces in ice and water are of the same type.
+A 1, 2 and 3 B 1 and 2 only C 1 and 3 only D 2 and 3 only
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s25_12/qp04.png  pages/s25_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s25_12/Q11  |  9701/12 M/J 2025 Q11  |  1 分
+考纲  2.4
+考法  扣坩埚质量后取失水与残盐摩尔比
+
+[QP 5]
+11 An experiment is carried out to determine the value of x in hydrated lithium hydroxide,
+LiOH•xH2O. A sample of the solid is heated in a crucible over a Bunsen flame.
+Complete dehydration takes place; decomposition does not occur.
+mass of empty crucible/g = Q
+mass of crucible with LiOH•xH2O/g = R
+mass of crucible and residue after heating/g = S
+Which equation gives the correct value of x?
+A S – R B R – S C 23.9(R –S) D 23.9(S – R)
+18 18 18(S –Q) 18(S –Q)
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s25_12/qp05.png  pages/s25_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s25_12/Q12  |  9701/12 M/J 2025 Q12  |  1 分
+考纲  4.1
+考法  摄氏转开尔文体积换立方米求物质的量
+
+[QP 5]
+12 A sample of an ideal gas occupies 240cm³ at 37°C and 100kPa.
+How many moles of gas are present in the sample?
+A 9.32 × 10⁻⁶ B 9.32 × 10⁻³ C 0.0781 D 78.1
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s25_12/qp05.png  pages/s25_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s25_12/Q13  |  9701/12 M/J 2025 Q13  |  1 分
+考纲  5.1
+考法  四氯化碳水解按反应焓选能量图
+
+[QP 6]
+13 Under certain conditions, CCl4 and H2O react as shown. The activation energy for the reaction is
++62kJmol⁻¹.
+CCl4 + 2H2O → CO2 + 4HCl ΔH = –61.5kJmol⁻¹
+Which enthalpy profile diagram best fits this reaction?
+A B
+CCl₄ + 2H₂O CO₂ + 4HCl
+enthalpy CO₂ + 4HCl enthalpy
+CCl₄ + 2H₂O
+reaction path reaction path
+C D
+CO₂ + 4HCl CCl₄ + 2H₂O
+enthalpy enthalpy CO₂ + 4HCl
+CCl₄ + 2H₂O
+reaction path reaction path
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s25_12/qp06.png  pages/s25_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s25_12/Q14  |  9701/12 M/J 2025 Q14  |  1 分
+考纲  1.1
+考法  氦离子与质子比较质量电荷比
+
+[QP 7]
+14 A helium ion contains two protons, two neutrons and one electron.
+This helium ion and a proton are passed separately through a uniform electric field.
+The particles are travelling at the same velocity.
+Which arrow describes the path of each particle?
+1 5
++ 2 4 –
+3
+helium ion proton
+A 1 2
+B 2 1
+C 4 5
+D 5 4
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s25_12/qp07.png  pages/s25_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s25_12/Q15  |  9701/12 M/J 2025 Q15  |  1 分
+考纲  2.3
+考法  精氨酸键线式补氢求实验式和分子量
+
+[QP 7]
+15 The skeletal formulae of arginine and lysine are shown.
+arginine lysine
+NH O O
+H₂N
+H₂N N OH OH
+H
+NH₂ NH₂
+Which row is correct?
+substance empirical formula Mr
+A arginine C3H7N2O 174
+B arginine C3H8N2O 176
+C lysine C3H7NO 144
+D lysine C3H8NO 146
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s25_12/qp07.png  pages/s25_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s25_12/Q16  |  9701/12 M/J 2025 Q16  |  1 分
+考纲  9.2
+考法  氧化物氯化物入水均酸性定位磷
+
+[QP 8]
+16 The oxide and chloride of an element X are separately mixed with water. The two resulting
+solutions have the same effect on litmus.
+What could element X be?
+A Al B Ca C Na D P
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s25_12/qp08.png  pages/s25_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s25_12/Q17  |  9701/12 M/J 2025 Q17  |  1 分
+考纲  11.1
+考法  向下电子云增大色散力强挥发性降低
+
+[QP 8]
+17 Why do the halogens become less volatile as Group 17 is descended?
+A The halogen–halogen bond energy decreases.
+B The halogen–halogen bond energy increases.
+C The number of electrons in each molecule increases.
+D The van der Waals’ forces between molecules become weaker.
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s25_12/qp08.png  pages/s25_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s25_12/Q18  |  9701/12 M/J 2025 Q18  |  1 分
+考纲  9.2
+考法  白色第三周期氯化物由水解现象辨别
+
+[QP 8]
+18 Compound M is a white solid. It is the chloride of a Period 3 element.
+Information about some reactions starting with compound M is given in the table.
+reaction observation
+compound M + non-polar solvent colourless solution
+compound M added a little at a time to water steamy fumes, Q
+colourless solution, R
+fumes Q tested with moist blue litmus paper paper turns red
+solution R + a few drops of NaOH(aq) white precipitate
++ excess NaOH(aq) dissolves to give a colourless solution
+What is compound M?
+A aluminium chloride
+B magnesium chloride
+C phosphorus pentachloride
+D sodium chloride
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s25_12/qp08.png  pages/s25_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s25_12/Q19  |  9701/12 M/J 2025 Q19  |  1 分
+考纲  10.1
+考法  锶比镁易失电子还原性强
+
+[QP 8]
+19 Which statement about strontium and its compounds is correct?
+A Strontium hydroxide is more soluble than barium hydroxide.
+B Strontium sulfate is more soluble than magnesium sulfate.
+C Strontium nitrate has a lower thermal stability than calcium nitrate.
+D Strontium is a stronger reducing agent than magnesium.
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s25_12/qp08.png  pages/s25_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s25_12/Q20  |  9701/12 M/J 2025 Q20  |  1 分
+考纲  11.3
+考法  溴化钠与浓硫酸反应追踪硫溴价变
+
+[QP 9]
+20 Sodium bromide is warmed with concentrated sulfuric acid.
+Which row describes the change in the oxidation number of the sulfur and the role of the bromide
+ions in the reaction?
+change in role of
+oxidation number bromide ions
+of sulfur
+A +6 to +4 oxidising agent
+B +6 to +4 reducing agent
+C +4 to 0 oxidising agent
+D +4 to 0 reducing agent
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s25_12/qp09.png  pages/s25_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s25_12/Q21  |  9701/12 M/J 2025 Q21  |  1 分
+考纲  7.2
+考法  氯化铵中铵离子给质子充当酸
+
+[QP 9]
+21 A reaction occurs when ammonium chloride is added to calcium hydroxide.
+What is the role of the ammonium ions in this reaction?
+A acid
+B base
+C oxidising agent
+D reducing agent
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s25_12/qp09.png  pages/s25_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s25_12/Q22  |  9701/12 M/J 2025 Q22  |  1 分
+考纲  9.1
+考法  由相对半径及元素性质推三氯化磷
+
+[QP 9]
+22 Elements Y and Z are both in Period 3. Element Y has the smallest atomic radius in Period 3.
+There are only two elements in Period 3 that have a lower melting point than element Z.
+Elements Y and Z react together to form compound R.
+Which compound could be R?
+A MgCl2 B MgS C Na2S D PCl3
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s25_12/qp09.png  pages/s25_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s25_12/Q23  |  9701/12 M/J 2025 Q23  |  1 分
+考纲  10.1
+考法  等质量二族化合物比较每克产气量
+
+[QP 9]
+23 1.0g of each of four different compounds of Group 2 elements are thermally decomposed. The
+residue in each decomposition is the oxide of the Group 2 element.
+The volume of gas produced from each reaction is measured at room conditions.
+Which substance produces the greatest volume of gas?
+A calcium carbonate
+B calcium nitrate
+C strontium carbonate
+D strontium nitrate
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s25_12/qp09.png  pages/s25_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s25_12/Q24  |  9701/12 M/J 2025 Q24  |  1 分
+考纲  12.1
+考法  二氧化氮先氧化二氧化硫再水合
+
+[QP 10]
+24 Sulfur dioxide in the atmosphere can form acid rain. This occurs in two steps.
+1 oxidation of SO2 to SO3
+2 formation of dilute H2SO4
+Which row identifies the atmospheric catalyst for step 1 and the reagent for step 2?
+catalyst reagent
+A O2 H2O
+B O2 O2
+C NO2 H2O
+D NO2 O2
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s25_12/qp10.png  pages/s25_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s25_12/Q25  |  9701/12 M/J 2025 Q25  |  1 分
+考纲  15.1
+考法  单分子取代中间体为碳正离子
+
+[QP 10]
+25 Which statement about the mechanism of an SN1 reaction of a halogenoalkane is correct?
+A A nucleophile is substituted by an electrophile.
+B One intermediate is formed from two reacting molecules.
+C The intermediate is stabilised by adjacent alkyl groups.
+D The intermediate is uncharged.
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s25_12/qp10.png  pages/s25_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s25_12/Q26  |  9701/12 M/J 2025 Q26  |  1 分
+考纲  20.1
+考法  含氯羟基共聚链拆两单体及燃烧危害
+
+[QP 10]
+26 The repeat unit of a polymer is shown.
+H H H H
+C C C C
+H Cl H OH n
+Three statements about this polymer are listed.
+1 Its disposal is hazardous because it produces toxic gases when burned.
+2 Two different monomers are used to make this polymer.
+3 The monomer for this polymer is 3-chlorobut-2-ene-1-ol.
+Which statements are correct?
+A 1 and 2 B 1 and 3 C 1 only D 2 only
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s25_12/qp10.png  pages/s25_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s25_12/Q27  |  9701/12 M/J 2025 Q27  |  1 分
+考纲  17.1 · 18.1
+考法  甲酸有还原性与醛共同检验
+
+[QP 11]
+27 Methanoic acid, HCO2H, has acidic properties similar to those of other carboxylic acids. In
+addition, it can be oxidised by the same oxidising agents that are capable of oxidising aldehydes.
+Which pair consists of two compounds that will give the same observations with Fehling’s
+reagent?
+A HCO2H and CH3CO2H
+B HCO2H and CH3CO2CH3
+C HCO2H and CH3CH2COCH3
+D HCO2H and CH3CH2CHO
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s25_12/qp11.png  pages/s25_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s25_12/Q28  |  9701/12 M/J 2025 Q28  |  1 分
+考纲  19.2 · 15.1
+考法  溴丁烷用乙醇氰化钾加热制戊腈
+
+[QP 11]
+28 Which row gives pentanenitrile as one product?
+halogenoalkane reagents and
+conditions
+A Br heat with HCN
+B heat with KCN using
+Br ethanol as solvent
+C Br heat with HCN
+D heat with KCN using
+Br ethanol as solvent
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s25_12/qp11.png  pages/s25_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s25_12/Q29  |  9701/12 M/J 2025 Q29  |  1 分
+考纲  18.2
+考法  酯碱解生成羧酸根及中性醇
+
+[QP 11]
+29 An ester, R'CO2R", is hydrolysed in alkaline conditions. R' and R" are different alkyl groups.
+Which row identifies the two products formed?
+product 1 product 2
+A R'CO2H R"OH
+B R'CO2⁻ R"OH
+C R'CO2H R"O⁻
+D R'CO2⁻ R"O⁻
+
+[P1 官方答案 · MS 3]
+B
+
+页图  pages/s25_12/qp11.png  pages/s25_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s25_12/Q30  |  9701/12 M/J 2025 Q30  |  1 分
+考纲  16.1
+考法  按羟基碳含氢判断重铬酸盐氧化性
+
+[QP 11]
+30 Which compound cannot be oxidised by acidified potassium dichromate(VI) solution but does
+react with sodium metal?
+A (CH3)3COH
+B CH3COCH2CH3
+C CH3CH2CH2CH2OH
+D CH3CH2CH(OH)CH3
+
+[P1 官方答案 · MS 3]
+A
+
+页图  pages/s25_12/qp11.png  pages/s25_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s25_12/Q31  |  9701/12 M/J 2025 Q31  |  1 分
+考纲  17.1
+考法  丁酮碘仿反应后酸化得丙酸
+
+[QP 12]
+31 Butan-2-one reacts with alkaline I2(aq). An excess of dilute sulfuric acid is then added to the
+reaction mixture.
+The organic products of this reaction sequence are triiodomethane and product M.
+What is product M?
+A ethanoate ion
+B ethanoic acid
+C propanoate ion
+D propanoic acid
+
+[P1 官方答案 · MS 3]
+D
+
+页图  pages/s25_12/qp12.png  pages/s25_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s25_12/Q32  |  9701/12 M/J 2025 Q32  |  1 分
+考纲  16.1
+考法  羟基取代试剂按放出酸性气体筛选
+
+[QP 12]
+32 Four reagents are listed.
+1 aqueous KCl
+2 dilute HCl
+3 liquid SOCl2
+4 solid PCl5
+Which reagents, when added to ethanol, will rapidly produce a gas that turns blue litmus red?
+A 1 and 2 B 1 and 3 C 2 and 4 D 3 and 4
+
+[P1 官方答案 · MS 3]
+D
+
+页图  pages/s25_12/qp12.png  pages/s25_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s25_12/Q33  |  9701/12 M/J 2025 Q33  |  1 分
+考纲  15.1
+考法  卤丁烷析银盐快慢由碳卤键能决定
+
+[QP 12]
+33 Four drops of 1-chlorobutane, 1-bromobutane and 1-iodobutane are put separately into three
+test-tubes containing 1.0cm³ of aqueous silver nitrate at 60°C. In each case, a hydrolysis
+reaction occurs.
+H2O(l) + R–X(l) + Ag⁺(aq) → R–OH(aq) + AgX(s) + H⁺(aq)
+R represents C4H9 and X represents the halogen atom.
+The rate of formation of cloudiness in the test-tubes is in the order RCl < RBr < RI.
+Why is this?
+A The bond energy of R–X decreases from RCl to RI.
+B The first ionisation energy of the halogen decreases from Cl to I.
+C The solubility of AgX(s) decreases from AgCl to AgI.
+D The R–X bond polarity decreases from RCl to RI.
+
+[P1 官方答案 · MS 3]
+A
+
+页图  pages/s25_12/qp12.png  pages/s25_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s25_12/Q34  |  9701/12 M/J 2025 Q34  |  1 分
+考纲  21.1 · 18.1 · 18.2
+考法  丙酸还原成伯醇再与甲酸酯化
+
+[QP 13]
+34 Propanoic acid reacts with LiAlH4 to give organic product P.
+Methanoic acid reacts with organic product P, in the presence of a few drops of concentrated
+sulfuric acid, to give organic product Q.
+What are the skeletal formulae of the two organic products?
+organic product P organic product Q
+O
+A OH
+O
+O
+B OH
+O
+O
+C O
+O
+O
+D O
+O
+
+[P1 官方答案 · MS 3]
+B
+
+页图  pages/s25_12/qp13.png  pages/s25_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s25_12/Q35  |  9701/12 M/J 2025 Q35  |  1 分
+考纲  14.1
+考法  氯甲基自由基偶合生成邻二氯乙烷
+
+[QP 13]
+35 Samples of the gases CH3Cl and Cl2 are mixed together and irradiated with ultraviolet light.
+Which compound is produced by a termination step in the reaction?
+A HCl B CH2=CH2 C CH2ClCH2Cl D H2
+
+[P1 官方答案 · MS 3]
+C
+
+页图  pages/s25_12/qp13.png  pages/s25_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s25_12/Q36  |  9701/12 M/J 2025 Q36  |  1 分
+考纲  21.1 · 16.1 · 14.2
+考法  丙醇脱水再加溴得邻二溴丙烷
+
+[QP 13]
+36 Propan-1-ol, C3H7OH, is dehydrated by passing its vapour over hot aluminium oxide to give a
+hydrocarbon.
+Which structural formula represents the product obtained when the hydrocarbon reacts with
+bromine?
+A B
+H H H H Br H
+H C C C Br H C C C H
+H H H H H H
+C D
+H H Br H Br Br
+H C C C Br H C C C H
+H H H H H H
+
+[P1 官方答案 · MS 3]
+D
+
+页图  pages/s25_12/qp13.png  pages/s25_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s25_12/Q37  |  9701/12 M/J 2025 Q37  |  1 分
+考纲  14.2 · 14.1 · 15.1
+考法  支链丁烷转烯后断裂成丙酮二氧化碳
+
+[QP 14]
+37 Alkane S has molecular formula C4H10.
+S reacts with Cl2(g) in the presence of sunlight to produce only two different monochloroalkanes,
+C4H9Cl. Both of these monochloroalkanes are treated with hot ethanolic KOH. They both produce
+the same alkene T, and no other organic products.
+What is produced when T is treated with hot concentrated acidified KMnO4?
+A CO2 and CH3CH2CO2H
+B CO2 and CH3COCH3
+C HCO2H and CH3COCH3
+D CH3CO2H only
+
+[P1 官方答案 · MS 3]
+B
+
+页图  pages/s25_12/qp14.png  pages/s25_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s25_12/Q38  |  9701/12 M/J 2025 Q38  |  1 分
+考纲  13.4
+考法  二溴乙烯同碳一种邻碳顺反两种
+
+[QP 14]
+38 Including structural isomers and stereoisomers, how many isomers are there of C2H2Br2?
+A 2 B 3 C 4 D 5
+
+[P1 官方答案 · MS 3]
+B
+
+页图  pages/s25_12/qp14.png  pages/s25_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s25_12/Q39  |  9701/12 M/J 2025 Q39  |  1 分
+考纲  13.4
+考法  邻二氯丙烷中间碳连接四种基团
+
+[QP 14]
+39 Which compound exhibits stereoisomerism?
+A 1,1-dichloropropene
+B 2,3-dichloropropene
+C 1,2-dichloropropane
+D 1,3-dichloropropane
+
+[P1 官方答案 · MS 3]
+C
+
+页图  pages/s25_12/qp14.png  pages/s25_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s25_12/Q40  |  9701/12 M/J 2025 Q40  |  1 分
+考纲  22.2
+考法  氯甲烷按氯同位素辨分子离子峰
+
+[QP 14]
+40 The mass spectrum of CH3Cl shows a molecular ion peak, M⁺, at the m/e value of 50 with a
+relative abundance of 18.0%.
+Other peaks are present in the mass spectrum.
+What is seen in the mass spectrum at the m/e value of 52?
+A a peak with relative abundance of 4.5%
+B a peak with relative abundance of 6.0%
+C a peak with relative abundance of 18.0%
+D a peak with relative abundance of 54.0%
+
+[P1 官方答案 · MS 3]
+B
+
+页图  pages/s25_12/qp14.png  pages/s25_12/ms03.png

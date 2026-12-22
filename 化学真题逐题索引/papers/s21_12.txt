@@ -1,0 +1,855 @@
+9701/12 M/J 2021  |  P1  |  40 marks on QP
+QP  pdf/9701_s21_qp_12.pdf
+MS  pdf/9701_s21_ms_12.pdf
+题卷与 MS 由 PDF 文本层转写。结构式、弯箭头、上下标、分式、图谱及表格位置请核对页图。
+页码从 1 开始。页图路径相对索引根目录。〔数字〕为 MS 分值栏，题面分数保留原印刷值。
+
+────────────────────────────────────────────────────────────────────
+s21_12/Q1  |  9701/12 M/J 2021 Q1  |  1 分
+考纲  2.2
+考法  阿伏伽德罗常数对应一摩尔氖原子
+
+[QP 2]
+1 Which statement about the Avogadro constant is correct?
+A It is the mass of one mole of any element.
+B It is the mass of 6.02 × 10²³ atoms of any element.
+C It is the number of atoms in one mole of neon.
+D It is the number of atoms in 12g of any element.
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s21_12/qp02.png  pages/s21_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s21_12/Q2  |  9701/12 M/J 2021 Q2  |  1 分
+考纲  1.4
+考法  碘首电离从气态单原子失电子
+
+[QP 2]
+2 Which equation represents the first ionisation energy of iodine?
+A ½ I2(g) + e⁻ → I⁻(g)
+B I(g) + e⁻ → I⁻(g)
+C ½ I2(g) → I⁺(g) + e⁻
+D I(g) → I⁺(g) + e⁻
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s21_12/qp02.png  pages/s21_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s21_12/Q3  |  9701/12 M/J 2021 Q3  |  1 分
+考纲  3.6
+考法  同碳数沸点酯低于酸低于羧酸盐
+
+[QP 2]
+3 The structures represent three compounds, each with four carbon atoms per molecule.
+X Y Z
+O O O
+OH O O⁻Na⁺
+Which row is correct?
+lowest highest
+boiling point boiling point
+A X Y Z
+B Y X Z
+C Z X Y
+D Z Y X
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s21_12/qp02.png  pages/s21_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s21_12/Q4  |  9701/12 M/J 2021 Q4  |  1 分
+考纲  13.3
+考法  蒜氨酸烯碳平面饱和碳四面体
+
+[QP 3]
+4 The structural formula of alliin is shown.
+alliin
+H H O NH₂
+y z
+x C C CH₂ S CH₂ C H
+H CO₂H
+What are the approximate bond angles x, y and z in a molecule of alliin?
+x y z
+A 90° 90° 109°
+B 120° 109° 90°
+C 120° 120° 109°
+D 180° 109° 109°
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s21_12/qp03.png  pages/s21_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s21_12/Q5  |  9701/12 M/J 2021 Q5  |  1 分
+考纲  4.1
+考法  两容器连通按总体积求混合压强
+
+[QP 3]
+5 Flask Q contains 5dm³ of helium at 12kPa pressure. Flask R contains 10dm³ of neon at 6kPa
+pressure.
+If the flasks are connected at constant temperature, what is the final pressure?
+A 8kPa B 9kPa C 10kPa D 11kPa
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s21_12/qp03.png  pages/s21_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s21_12/Q6  |  9701/12 M/J 2021 Q6  |  1 分
+考纲  4.2
+考法  比较氯化钠水空气可压缩性
+
+[QP 3]
+6 Sodium chloride, water and air represent three states of matter – solid, liquid and gas.
+Which row is correct?
+sodium chloride water air
+A particles held can easily be can easily be
+in rigid structure compressed compressed
+B particles stationary particles move cannot easily be
+compressed
+C particles stationary particles stationary particles move
+D resistant to cannot easily be can easily be
+change of shape compressed compressed
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s21_12/qp03.png  pages/s21_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s21_12/Q7  |  9701/12 M/J 2021 Q7  |  1 分
+考纲  8.3
+考法  合成氨催化图降能垒保持焓变
+
+[QP 4]
+7 The reaction pathway diagram for the catalysed reaction and the uncatalysed reaction between
+N2 and H2 is shown.
+N2(g) + 3H2(g) 2NH3(g)
+Which letter represents the activation energy for the first step in the decomposition of NH3 in the
+presence of a catalyst?
+A C
+B
+energy
+N²(g) + 3H²(g) D
+2NH₃(g)
+reaction pathway
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s21_12/qp04.png  pages/s21_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s21_12/Q8  |  9701/12 M/J 2021 Q8  |  1 分
+考纲  5.1
+考法  氮氧生成物用断键减成键求焓
+
+[QP 4]
+8 Nitrogen and oxygen can react together to form nitrogen monoxide, NO.
+N2 + O2 → 2NO ΔH = +180kJmol⁻¹
+What is the bond energy of the bond between the atoms in NO?
+A 630kJmol⁻¹ B 810kJmol⁻¹ C 1260kJmol⁻¹ D 1620kJmol⁻¹
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s21_12/qp04.png  pages/s21_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s21_12/Q9  |  9701/12 M/J 2021 Q9  |  1 分
+考纲  6.1
+考法  二价锡失电子辨被氧化粒子
+
+[QP 4]
+9 The equation for a redox reaction is shown.
+SnCl2(aq) + 2HgCl2(aq) → SnCl4(aq) + Hg2Cl2(s)
+Which species is being oxidised in this reaction?
+A Sn²⁺ B Cl⁻ C Hg⁺ D Hg²⁺
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s21_12/qp04.png  pages/s21_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s21_12/Q10  |  9701/12 M/J 2021 Q10  |  1 分
+考纲  7.1
+考法  氢碘平衡按余量代入浓度平方
+
+[QP 4]
+10 3.60 moles of hydrogen gas and 2.00 moles of iodine vapour are placed in a reaction vessel
+which is then sealed and maintained at a constant temperature.
+The equation for the reaction is shown.
+H2 + I2 2HI
+At equilibrium, 3.20 moles of hydrogen remain. All reactants and products are gaseous.
+What is the value of Kp under these conditions?
+A 0.0313 B 0.125 C 0.156 D 8.00
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s21_12/qp04.png  pages/s21_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s21_12/Q11  |  9701/12 M/J 2021 Q11  |  1 分
+考纲  8.1
+考法  由浓度改变比较两反应物速率影响
+
+[QP 5]
+11 Two chemicals, X and Y, react together in solution to give product Z.
+The rate of formation of product Z at the start of the reaction was measured in five experiments,
+1–5, using various concentrations of X and Y. The results are shown.
+experiment starting concentration starting concentration rate of formation of Z
+number of X/moldm⁻³ of Y/moldm⁻³ at the start/moldm⁻³s⁻¹
+1 0.10 0.10 0.0001
+2 0.10 0.20 0.0004
+3 0.10 0.40 0.0016
+4 0.20 0.10 0.0001
+5 0.40 0.10 0.0001
+Which statement is correct?
+A The rate of the reaction is directly proportional to the concentration of reagent X.
+B The rate of the reaction is directly proportional to the concentration of reagent Y.
+C The rate of the reaction is not affected by the concentration of reagent X.
+D The rate of the reaction is not affected by the concentration of reagent Y.
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s21_12/qp05.png  pages/s21_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s21_12/Q12  |  9701/12 M/J 2021 Q12  |  1 分
+考纲  9.2
+考法  四氯化硅水解得酸液和白沉淀
+
+[QP 5]
+12 A sample of SiCl4 is added to cold water.
+Which statement describes the mixture formed at the end of the reaction?
+A acidic solution with no precipitate
+B acidic solution with white precipitate
+C neutral solution with no precipitate
+D neutral solution with white precipitate
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s21_12/qp05.png  pages/s21_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s21_12/Q13  |  9701/12 M/J 2021 Q13  |  1 分
+考纲  9.2
+考法  氧化物性质反推钠和氯的化合物
+
+[QP 5]
+13 L and M are elements in Period 3 of the Periodic Table.
+● The oxide of L is a solid at room temperature. This oxide has a giant structure.
+● The chloride of L does not react with water.
+● Argon is the only element in Period 3 with a lower melting point than M.
+Which formula represents a compound of elements L and M?
+A Al2S3 B MgS C NaCl D PCl5
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s21_12/qp05.png  pages/s21_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s21_12/Q14  |  9701/12 M/J 2021 Q14  |  1 分
+考纲  10.1
+考法  用氢氧化钙中和酸性土壤
+
+[QP 5]
+14 A farmer requires a solid compound to raise the pH of the soil in a field from 5.5 to above 6.0.
+Which compound could the farmer use?
+A (NH4)2SO4 B NH4NO3 C Ca(OH)2 D Ca(NO3)2
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s21_12/qp05.png  pages/s21_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s21_12/Q15  |  9701/12 M/J 2021 Q15  |  1 分
+考纲  10.1
+考法  加热硝酸镁得棕气及氧气
+
+[QP 6]
+15 Z is an anhydrous compound of a Group 2 element. When it is heated, Z undergoes thermal
+decomposition to produce two different gases. Z has relatively low thermal stability compared to
+other Group 2 compounds containing the same anion as Z.
+What is compound Z?
+A barium carbonate
+B barium nitrate
+C magnesium carbonate
+D magnesium nitrate
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s21_12/qp06.png  pages/s21_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s21_12/Q16  |  9701/12 M/J 2021 Q16  |  1 分
+考纲  11.3
+考法  卤素置换和浓硫酸均能氧化卤离子
+
+[QP 6]
+16 Which row gives mixtures that both result in the oxidation of a halide ion?
+mixture 1 mixture 2
+A AgNO3(aq) and NaCl(aq) concentrated H2SO4(aq) and HI(aq)
+B Br2(aq) and NaCl(aq) concentrated H2SO4(aq) and HCl(aq)
+C Cl2(aq) and NaBr(aq) CH3CHBrCH3(l) + NaOH (ethanolic)
+D Br2(aq) and NaI(aq) concentrated H2SO4(aq) and NaBr(s)
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s21_12/qp06.png  pages/s21_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s21_12/Q17  |  9701/12 M/J 2021 Q17  |  1 分
+考纲  11.4
+考法  净水识别杀菌离子次氯酸根
+
+[QP 6]
+17 Chlorine gas is widely used to treat contaminated water.
+When chlorine is added to water, which chemical species present is responsible for killing
+bacteria?
+A ClO2⁻ B Cl⁻ C HCl D ClO⁻
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s21_12/qp06.png  pages/s21_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s21_12/Q18  |  9701/12 M/J 2021 Q18  |  1 分
+考纲  12.1
+考法  氮肥流入河流导致富营养化
+
+[QP 6]
+18 What is an environmental consequence of the uncontrolled use of nitrate fertilisers?
+A acid rain
+B low oxygen levels in streams
+C ozone depletion
+D the greenhouse effect
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s21_12/qp06.png  pages/s21_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s21_12/Q19  |  9701/12 M/J 2021 Q19  |  1 分
+考纲  3.6
+考法  氨与硫化氢比较氢键和物性
+
+[QP 7]
+19 Ammonia gas, NH3, and hydrogen sulfide gas, H2S, react together to form the salt ammonium
+sulfide, (NH4)2S. Ammonium sulfide dissolves in water to produce an orange alkaline solution.
+(NH4)2S(aq) NH3(aq) + NH4SH(aq)
+The addition of NaOH(aq) to this solution produces a gas, X.
+The addition of HCl(aq) to a separate portion of this solution produces a gas, Y.
+X and Y could represent different gases or identical gases.
+What are the identities of X and Y?
+X Y
+A H2S H2S
+B H2S NH3
+C NH3 H2S
+D NH3 NH3
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s21_12/qp07.png  pages/s21_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s21_12/Q20  |  9701/12 M/J 2021 Q20  |  1 分
+考纲  13.4 · 14.2
+考法  多环全加氢后沿两条环路数手性碳
+
+[QP 7]
+20 Compound P is treated with an excess of hydrogen gas in the presence of a nickel catalyst. The
+product Q is fully saturated.
+compound P
+What is the number of chiral carbon atoms in the product Q?
+A 4 B 5 C 6 D 7
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s21_12/qp07.png  pages/s21_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s21_12/Q21  |  9701/12 M/J 2021 Q21  |  1 分
+考纲  13.2
+考法  长链二烯醇各步识别氧化还原
+
+[QP 8]
+21 Hexadeca-10,12-dien-1-ol is produced by silk moths from hexadecanoic acid in a three-step
+enzymic process.
+hexadecanoic acid
+O
+OH
+step 1
+O
+OH
+step 2
+O
+OH
+step 3
+OH
+Which row contains correct descriptions of the three steps?
+step 1 step 2 step 3
+A elimination elimination dehydration
+B elimination reduction reduction
+C oxidation elimination oxidation
+D oxidation oxidation reduction
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s21_12/qp08.png  pages/s21_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s21_12/Q22  |  9701/12 M/J 2021 Q22  |  1 分
+考纲  14.2
+考法  酮酸两端接回双键反推五元环
+
+[QP 8]
+22 Compound X can be converted into compound Y in a single step.
+compound Y
+X OH
+O O
+What could be the identity of X?
+A B C D
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s21_12/qp08.png  pages/s21_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s21_12/Q23  |  9701/12 M/J 2021 Q23  |  1 分
+考纲  14.1
+考法  甲烷溴代链传递溴及甲基自由基
+
+[QP 9]
+23 Methane and bromine react by free radical substitution.
+P and Q are involved in the reaction mechanism.
+P and Q:
+● are both involved in propagation steps as reactants
+● are both involved in termination steps as reactants.
+What could be P and Q?
+A Br and H B Br and CH3 C Br and C2H6 D CH3 and CH3Br
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s21_12/qp09.png  pages/s21_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s21_12/Q24  |  9701/12 M/J 2021 Q24  |  1 分
+考纲  15.1 · 11.3
+考法  溴代烷水解析奶油色银盐比较速率
+
+[QP 9]
+24 A few drops of 2-bromopropane were placed in a test-tube. An equal volume of aqueous
+silver nitrate was added. A precipitate was formed.
+The experiment was repeated with 2-iodopropane.
+Which row is correct?
+colour of precipitate from faster rate of reaction
+2-bromopropane + AgNO3(aq)
+A cream 2-bromopropane + AgNO3(aq)
+B yellow 2-bromopropane + AgNO3(aq)
+C cream 2-iodopropane + AgNO3(aq)
+D yellow 2-iodopropane + AgNO3(aq)
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s21_12/qp09.png  pages/s21_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s21_12/Q25  |  9701/12 M/J 2021 Q25  |  1 分
+考纲  15.1
+考法  叔氯代烷经碳正离子与甲氧基成醚
+
+[QP 10]
+25 Sodium methoxide, Na⁺CH3O⁻, reacts with 2-chloro-2-methylpropane in a nucleophilic
+substitution reaction. The nucleophile is the CH3O⁻ ion.
+Which row is correct?
+intermediate or product
+transition state
+A (CH3)3C⁺ (CH3)3COCH3
+B (CH3)3C⁺ (CH3)3CCH2OH
+–
+H₃C CH₃
+C H₃CO C Cl HOCH2C(CH3)3
+CH₃
+–
+H₃C CH₃
+D H₃CO C Cl H3COC(CH3)3
+CH₃
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s21_12/qp10.png  pages/s21_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s21_12/Q26  |  9701/12 M/J 2021 Q26  |  1 分
+考纲  16.1
+考法  浓硫酸脱水由烯烃种类反推醇
+
+[QP 10]
+26 Alcohol X reacts with concentrated sulfuric acid to produce a mixture of products.
+Two of the products are structural isomers of each other.
+What could be X?
+A hexan-2-ol
+B pentan-1-ol
+C pentan-3-ol
+D propan-2-ol
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s21_12/qp10.png  pages/s21_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s21_12/Q27  |  9701/12 M/J 2021 Q27  |  1 分
+考纲  16.1
+考法  乙醇与钠成强碱乙醇钠
+
+[QP 10]
+27 Which reaction will form a strong organic base?
+A ethanol and acidified sodium dichromate
+B ethanol and hot aluminium oxide
+C ethanol and sodium
+D ethanol and hydrogen chloride
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s21_12/qp10.png  pages/s21_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s21_12/Q28  |  9701/12 M/J 2021 Q28  |  1 分
+考纲  17.1 · 19.2
+考法  氰根碳攻羰基碳氧负离子再取质子
+
+[QP 11]
+28 Which reaction mechanism for the formation of C2H5CH(OH)(CN) is correct?
+H⁺
+O⁻ OH
+δ⁻
++ O H H
+A δ
+– C C
+N C H
+N N
+H⁺
+O⁻ OH
+δ⁻
++ O H H
+B δ
+– C C
+N C H
+N N
+H⁺
+O⁻ OH
+δ⁺
+– O H H
+C δ
+– C C
+N C H
+N N
+H⁺
+O⁻ OH
+δ⁻
++ O H H
+D δ
+– C C
+N C H
+N N
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s21_12/qp11.png  pages/s21_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s21_12/Q29  |  9701/12 M/J 2021 Q29  |  1 分
+考纲  21.1 · 19.2 · 18.1
+考法  丙腈酸水解后用氢化铝锂还原
+
+[QP 11]
+29 The synthesis shown may be used for the production of propan-1-ol.
+step 1 step 2
+compound X OH
+N
+Which row gives the correct reagents for steps 1 and 2?
+step 1 step 2
+A HCl(aq) H2 + Ni
+B HCl(aq) LiAlH4
+C NaOH(aq) H2 + Ni
+D NaOH(aq) NaBH4
+
+[P1 官方答案 · MS 3]
+B
+
+页图  pages/s21_12/qp11.png  pages/s21_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s21_12/Q30  |  9701/12 M/J 2021 Q30  |  1 分
+考纲  22.1
+考法  羟基宽峰伴烯键吸收选不饱和醇
+
+[QP 12]
+30 The molecular formula of Z is C4H8O.
+The infra-red spectrum of Z is shown.
+100
+transmittance/%
+50
+0
+4000 3000 2000 1500 1000 500
+wavenumber/cm⁻¹
+What could be Z?
+A B C D
+OH O
+O
+OH OH
+
+[P1 官方答案 · MS 3]
+D
+
+页图  pages/s21_12/qp12.png  pages/s21_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s21_12/Q31  |  9701/12 M/J 2021 Q31  |  1 分
+考纲  1.1
+考法  带电后电子数与中子数比较
+
+[共用条件 · QP 13]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 13]
+31 In which ions are the number of electrons equal to the number of neutrons?
+1 ¹⁹₉F⁻
+2 ₁₅³¹P⁻
+3 ²³₁₁Na+
+
+[P1 官方答案 · MS 3]
+B
+
+页图  pages/s21_12/qp13.png  pages/s21_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s21_12/Q32  |  9701/12 M/J 2021 Q32  |  1 分
+考纲  2.3
+考法  直链烃相对质量八十四推分子式
+
+[共用条件 · QP 13]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 13]
+32 Compound X is a straight chain hydrocarbon with an Mr of 84.
+What can be determined about X?
+1 empirical formula
+2 molecular formula
+3 whether X contains a C=C bond or not
+
+[P1 官方答案 · MS 3]
+A
+
+页图  pages/s21_12/qp13.png  pages/s21_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s21_12/Q33  |  9701/12 M/J 2021 Q33  |  1 分
+考纲  7.1
+考法  氯化铵热分解吸热且可逆
+
+[共用条件 · QP 14]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 14]
+33 When a sample of ammonium chloride is warmed it decomposes into ammonia and hydrogen
+chloride gas.
+NH4Cl(s) → NH3(g) + HCl(g) reaction 1
+cold surface solid ammonium
+chloride (reformed)
+solid
+ammonium chloride
+heat
+When the mixture of hot ammonia and hydrogen chloride gases hit a cold surface, a white solid of
+ammonium chloride reforms.
+Which statements are correct?
+1 Reaction 1 is in dynamic equilibrium.
+2 Reaction 1 is reversible.
+3 Reaction 1 is an endothermic reaction.
+
+[P1 官方答案 · MS 3]
+C
+
+页图  pages/s21_12/qp14.png  pages/s21_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s21_12/Q34  |  9701/12 M/J 2021 Q34  |  1 分
+考纲  8.1
+考法  氢氯反应区分浓度与催化效应
+
+[共用条件 · QP 14]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 14]
+34 Hydrogen chloride gas is formed by the reaction shown.
+H2(g) + Cl2(g) → 2HCl(g)
+What will change the average kinetic energy of the reacting gas particles?
+1 increasing the temperature and increasing the concentration of hydrogen
+2 cooling the reaction mixture and adding a catalyst
+3 adding a catalyst and increasing the concentration of chlorine
+
+[P1 官方答案 · MS 3]
+B
+
+页图  pages/s21_12/qp14.png  pages/s21_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s21_12/Q35  |  9701/12 M/J 2021 Q35  |  1 分
+考纲  9.2
+考法  氧化钙遇水升高酸碱度硅铝氧化物不溶
+
+[共用条件 · QP 14]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 15]
+35 Which oxides will cause a change in pH when added to water?
+1 CaO
+2 Al2O3
+3 SiO2
+
+[P1 官方答案 · MS 3]
+D
+
+页图  pages/s21_12/qp14.png  pages/s21_12/qp15.png  pages/s21_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s21_12/Q36  |  9701/12 M/J 2021 Q36  |  1 分
+考纲  10.1
+考法  二族盐制备路线核对沉淀与杂质
+
+[共用条件 · QP 14]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 15]
+36 Which reaction routes can be used to make a pure sample of barium sulfate?
+heat dilute dilute filter, wash
+1 Ba product product product
+in O₂ HCl H₂SO₄ and dry
+strong solid an excess dilute filter, wash
+2 Ba(NO₃)₂ product product product
+heat in air of water H₂SO₄ and dry
+dilute dilute filter, wash
+3 Ba(OH)₂ product product
+HNO₃ H₂SO₄ and dry
+
+[P1 官方答案 · MS 3]
+A
+
+页图  pages/s21_12/qp14.png  pages/s21_12/qp15.png  pages/s21_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s21_12/Q37  |  9701/12 M/J 2021 Q37  |  1 分
+考纲  16.1
+考法  可的松结构同时含伯仲叔醇
+
+[共用条件 · QP 14]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 15]
+37 Cortisone is a synthetic hormone.
+cortisone
+O OH
+HO OH
+H
+H H
+O
+Which classes of alcohol does this molecule contain?
+1 primary alcohol
+2 secondary alcohol
+3 tertiary alcohol
+
+[P1 官方答案 · MS 3]
+A
+
+页图  pages/s21_12/qp14.png  pages/s21_12/qp15.png  pages/s21_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s21_12/Q38  |  9701/12 M/J 2021 Q38  |  1 分
+考纲  20.1
+考法  加聚反应双键打开形成主链
+
+[共用条件 · QP 14]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 15]
+38 Which changes are commonly involved in the formation of an addition polymer?
+1 the formation of a σ-bond
+2 the breaking of a π-bond
+3 the change in hybridisation of the orbitals of a carbon atom from sp² to sp³
+
+[P1 官方答案 · MS 3]
+A
+
+页图  pages/s21_12/qp14.png  pages/s21_12/qp15.png  pages/s21_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s21_12/Q39  |  9701/12 M/J 2021 Q39  |  1 分
+考纲  17.1 · 16.1
+考法  醇氧化后羰基和碘仿双阳性筛选
+
+[共用条件 · QP 16]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 16]
+39 Which alcohols can be oxidised to form an organic compound which will give coloured
+precipitates with both 2,4-dinitrophenylhydrazine reagent and alkaline aqueous iodine?
+OH
+1
+OH O
+2
+3 OH
+
+[P1 官方答案 · MS 3]
+C
+
+页图  pages/s21_12/qp16.png  pages/s21_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s21_12/Q40  |  9701/12 M/J 2021 Q40  |  1 分
+考纲  18.1 · 18.2
+考法  酯酸水解及羧酸盐酸化均得酸
+
+[共用条件 · QP 16]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 16]
+40 Which mixtures form a carboxylic acid as one of the products?
+O
+1 O + H₂SO₄(aq) →
+O⁻
+2 O + H₂SO₄(aq) →
+3 O + H SO (aq) →
+2 4
+
+[P1 官方答案 · MS 3]
+B
+
+页图  pages/s21_12/qp16.png  pages/s21_12/ms03.png

@@ -1,0 +1,893 @@
+9701/21 M/J 2017  |  P2  |  60 marks on QP
+QP  pdf/9701_s17_qp_21.pdf
+MS  pdf/9701_s17_ms_21.pdf
+题卷与 MS 由 PDF 文本层转写。结构式、弯箭头、上下标、分式、图谱及表格位置请核对页图。
+页码从 1 开始。页图路径相对索引根目录。〔数字〕为 MS 分值栏，题面分数保留原印刷值。
+
+────────────────────────────────────────────────────────────────────
+s17_21/Q1(a)  |  9701/21 M/J 2017 Q1(a)  |  2 分
+考纲  2.1
+考法  相对分子质量的碳十二基准
+
+[共用条件 · QP 2]
+1 Combustion data can be used to calculate the empirical formula, molecular formula and relative
+molecular mass of many organic compounds.
+
+[QP 2]
+(a) Define the term relative molecular mass.
+… [2]
+
+[P2 评分标准 · MS 2]
+1(a) The mass of a molecule 〔1〕
+OR the (weighted) average/(weighted) mean mass of the molecules
+Relative/compared to 1 (the mass) of an atom of carbon–12 〔1〕
+12
+OR on a scale in which a carbon–12 atom/isotope has a mass of (exactly) 12 (units)
+
+页图  pages/s17_21/qp02.png  pages/s17_21/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s17_21/Q1(b)(i)  |  9701/21 M/J 2017 Q1(b)(i)  |  1 分
+考纲  2.4
+考法  碱吸收二氧化碳体积除醇蒸气体积得三碳
+
+[共用条件 · QP 2]
+1 Combustion data can be used to calculate the empirical formula, molecular formula and relative
+molecular mass of many organic compounds.
+(b) T is an alcohol, CxHyO. A gaseous sample of T occupied a volume of 20 cm³ at 120 °C and
+100 kPa.
+The sample was completely burned in 200 cm³ of oxygen (an excess). The final volume,
+measured under the same conditions as the gaseous sample, was 250 cm³.
+Under these conditions, all water present is vaporised. Removal of the water vapour from the
+gaseous mixture decreased the volume to 170 cm³.
+Treating the remaining gaseous mixture with concentrated alkali, to absorb carbon dioxide,
+decreased the volume to 110 cm³.
+The equation for the complete combustion of T can be represented as shown.
+y
+CxHyO + zO₂ → xCO₂ + H₂O
+2
+
+[QP 2]
+(i) Use the data given to calculate the value of x.
+x = … [1]
+
+[P2 评分标准 · MS 2]
+1(b)(i) 3 〔1〕
+
+页图  pages/s17_21/qp02.png  pages/s17_21/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s17_21/Q1(b)(ii)  |  9701/21 M/J 2017 Q1(b)(ii)  |  1 分
+考纲  2.4
+考法  由耗氧量扣二氧化碳需氧并计醇自带氧
+
+[共用条件 · QP 2]
+1 Combustion data can be used to calculate the empirical formula, molecular formula and relative
+molecular mass of many organic compounds.
+(b) T is an alcohol, CxHyO. A gaseous sample of T occupied a volume of 20 cm³ at 120 °C and
+100 kPa.
+The sample was completely burned in 200 cm³ of oxygen (an excess). The final volume,
+measured under the same conditions as the gaseous sample, was 250 cm³.
+Under these conditions, all water present is vaporised. Removal of the water vapour from the
+gaseous mixture decreased the volume to 170 cm³.
+Treating the remaining gaseous mixture with concentrated alkali, to absorb carbon dioxide,
+decreased the volume to 110 cm³.
+The equation for the complete combustion of T can be represented as shown.
+y
+CxHyO + zO₂ → xCO₂ + H₂O
+2
+
+[QP 2, 3]
+(ii) Use the data given to calculate the value of y.
+y = … [1]
+If you were unable to calculate values for x and y then use x = 4 and y = 10 for the remaining
+parts of this question. These are not the correct values.
+
+[P2 评分标准 · MS 2]
+1(b)(ii) 8 〔1〕
+
+页图  pages/s17_21/qp02.png  pages/s17_21/qp03.png  pages/s17_21/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s17_21/Q1(b)(iii)  |  9701/21 M/J 2017 Q1(b)(iii)  |  1 分
+考纲  2.4
+考法  丙醇完全燃烧配四点五份氧气
+
+[共用条件 · QP 2]
+1 Combustion data can be used to calculate the empirical formula, molecular formula and relative
+molecular mass of many organic compounds.
+(b) T is an alcohol, CxHyO. A gaseous sample of T occupied a volume of 20 cm³ at 120 °C and
+100 kPa.
+The sample was completely burned in 200 cm³ of oxygen (an excess). The final volume,
+measured under the same conditions as the gaseous sample, was 250 cm³.
+Under these conditions, all water present is vaporised. Removal of the water vapour from the
+gaseous mixture decreased the volume to 170 cm³.
+Treating the remaining gaseous mixture with concentrated alkali, to absorb carbon dioxide,
+decreased the volume to 110 cm³.
+The equation for the complete combustion of T can be represented as shown.
+y
+CxHyO + zO₂ → xCO₂ + H₂O
+2
+
+[QP 3]
+(iii) Complete the equation for the complete combustion of the alcohol, T.
+… + … O₂ → … CO₂ + … H₂O
+[1]
+
+[P2 评分标准 · MS 2]
+1(b)(iii) C3H8O+4½O2 → 3CO2+4H2O 〔1〕
+
+页图  pages/s17_21/qp02.png  pages/s17_21/qp03.png  pages/s17_21/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s17_21/Q1(b)(iv)  |  9701/21 M/J 2017 Q1(b)(iv)  |  2 分
+考纲  13.4 · 13.1
+考法  两种丙醇位置异构键线式及命名
+
+[共用条件 · QP 2]
+1 Combustion data can be used to calculate the empirical formula, molecular formula and relative
+molecular mass of many organic compounds.
+(b) T is an alcohol, CxHyO. A gaseous sample of T occupied a volume of 20 cm³ at 120 °C and
+100 kPa.
+The sample was completely burned in 200 cm³ of oxygen (an excess). The final volume,
+measured under the same conditions as the gaseous sample, was 250 cm³.
+Under these conditions, all water present is vaporised. Removal of the water vapour from the
+gaseous mixture decreased the volume to 170 cm³.
+Treating the remaining gaseous mixture with concentrated alkali, to absorb carbon dioxide,
+decreased the volume to 110 cm³.
+The equation for the complete combustion of T can be represented as shown.
+y
+CxHyO + zO₂ → xCO₂ + H₂O
+2
+
+[QP 3]
+(iv) Give the skeletal formulae for two possible structures of T.
+Name each alcohol.
+… …
+[2]
+
+[P2 评分标准 · MS 2]
+1(b)(iv) 〔1〕
+AND propan–2–ol/2–propanol
+AND propan–1–ol/1–propanol 〔1〕
+Alternative answers (any two):
+AND butan–1–ol/1–butanol
+AND butan–2–ol/2–butanol
+AND (2–)methylpropan–1–ol/(2–)methyl–1–propanol
+AND (2–)methylpropan–2–ol/(2–)methyl–2–propanol
+
+页图  pages/s17_21/qp02.png  pages/s17_21/qp03.png  pages/s17_21/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s17_21/Q1(b)(v)  |  9701/21 M/J 2017 Q1(b)(v)  |  3 分
+考纲  4.1
+考法  温度体积转国际单位求气体质量
+
+[共用条件 · QP 2]
+1 Combustion data can be used to calculate the empirical formula, molecular formula and relative
+molecular mass of many organic compounds.
+(b) T is an alcohol, CxHyO. A gaseous sample of T occupied a volume of 20 cm³ at 120 °C and
+100 kPa.
+The sample was completely burned in 200 cm³ of oxygen (an excess). The final volume,
+measured under the same conditions as the gaseous sample, was 250 cm³.
+Under these conditions, all water present is vaporised. Removal of the water vapour from the
+gaseous mixture decreased the volume to 170 cm³.
+Treating the remaining gaseous mixture with concentrated alkali, to absorb carbon dioxide,
+decreased the volume to 110 cm³.
+The equation for the complete combustion of T can be represented as shown.
+y
+CxHyO + zO₂ → xCO₂ + H₂O
+2
+
+[QP 3]
+(v) Use the general gas equation to calculate the mass of T present in the original 20 cm³
+gaseous sample, which was measured at 120 °C and 100 kPa.
+Give your answer to three significant figures. Show your working.
+mass = … g [3]
+
+[P2 评分标准 · MS 3]
+1(b)(v) correct conversions of data to SI/consistent units 〔1〕
+p=100000 ; V=20×10⁻⁶ ; T=393
+calculation of n(=pVIRT) from M1 values 〔1〕
+100×10³×20×10⁻⁶
+n=
+8.31×393
+calculation of mass m(=n×Mr) AND answer correct to 3sf 〔1〕
+m=6.12×10⁻⁴×60=0.0367(g)
+Alternative answer for using C4H10O: m=6.12×10⁻⁴×74=0.0453(g)
+
+页图  pages/s17_21/qp02.png  pages/s17_21/qp03.png  pages/s17_21/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s17_21/Q2(a)  |  9701/21 M/J 2017 Q2(a)  |  5 分
+考纲  4.2
+考法  区分铜冰硅等晶格类型与作用力
+
+[共用条件 · QP 4]
+2 Structure and bonding can be used to explain many of the properties of substances.
+
+[QP 4]
+(a) Copper, ice, silicon(IV) oxide, iodine and sodium chloride are all crystalline solids.
+Complete the table with:
+● the name of a type of bonding found in each crystalline solid,
+● the type of lattice structure for each crystalline solid.
+crystalline solid type of bonding type of lattice structure
+copper
+ice
+silicon(IV) oxide
+iodine
+sodium chloride
+[5]
+
+[P2 评分标准 · MS 3]
+2(a) substance type of bonding type of lattice structure
+copper metallic giant/metallic 〔1〕
+ice covalent OR hydrogen(-bonding) hydrogen-bonded/ 〔1〕
+/H(–bonding) simple/molecular
+silicon(IV) oxide covalent giant (molecular)/ 〔1〕
+macromolecular
+iodine covalent simple/molecular 〔1〕
+sodium chloride ionic giant/ionic 〔1〕
+
+页图  pages/s17_21/qp04.png  pages/s17_21/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s17_21/Q2(b)(i)  |  9701/21 M/J 2017 Q2(b)(i)  |  1 分
+考纲  3.6
+考法  冰中水分子间最强作用力为氢键
+
+[共用条件 · QP 4]
+2 Structure and bonding can be used to explain many of the properties of substances.
+
+[QP 4]
+(b) (i) Name the strongest type of intermolecular force in ice.
+… [1]
+
+[P2 评分标准 · MS 3]
+2(b)(i) hydrogen bonding 〔1〕
+
+页图  pages/s17_21/qp04.png  pages/s17_21/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s17_21/Q2(b)(ii)  |  9701/21 M/J 2017 Q2(b)(ii)  |  3 分
+考纲  3.6
+考法  氢键虚线连不同分子的羟氢与氧孤对
+
+[共用条件 · QP 4]
+2 Structure and bonding can be used to explain many of the properties of substances.
+
+[QP 4]
+(ii) Draw a fully labelled diagram of two water molecules in ice, showing the force in (i) and
+how it forms.
+[3]
+
+[P2 评分标准 · MS 4]
+2(b)(ii) H-bond between O and H of different molecules 〔1〕
+minimum three partial charges (in a row) over two H2O molecules, 〔1〕
+i.e.:
+either δ⁻O––Hδ⁺ - - - - δ⁻O
+or Hδ⁺ - - - - δ⁻O––Hδ⁺
+lone pair of electrons on O of H-bond, in line with H-bond 〔1〕
+
+页图  pages/s17_21/qp04.png  pages/s17_21/ms04.png
+
+────────────────────────────────────────────────────────────────────
+s17_21/Q2(c)(i)  |  9701/21 M/J 2017 Q2(c)(i)  |  2 分
+考纲  X
+考法  冷却平台液固共存两侧分别液态固态
+
+[共用条件 · QP 4, 5]
+2 Structure and bonding can be used to explain many of the properties of substances.
+(c) The graph represents how the temperature of a sample of copper (melting point 1085 °C)
+changes as it is gradually cooled from 1200 °C.
+1200
+temperature, T
+/°C
+T₁
+X Y Z
+time/t
+
+[QP 5]
+(i) Identify the state(s) of matter present during each stage of the process shown in the
+graph.
+X …
+Y …
+Z …
+[2]
+
+[P2 评分标准 · MS 4]
+2(c)(i) X=liquid AND Z=solid 〔1〕
+Y=liquid and solid OR ‘liquid/solid’ OR ‘liquid OR solid’ 〔1〕
+
+页图  pages/s17_21/qp04.png  pages/s17_21/qp05.png  pages/s17_21/ms04.png
+
+────────────────────────────────────────────────────────────────────
+s17_21/Q2(c)(ii)  |  9701/21 M/J 2017 Q2(c)(ii)  |  2 分
+考纲  X
+考法  冷却使粒子平均动能下降运动减慢
+
+[共用条件 · QP 4, 5]
+2 Structure and bonding can be used to explain many of the properties of substances.
+(c) The graph represents how the temperature of a sample of copper (melting point 1085 °C)
+changes as it is gradually cooled from 1200 °C.
+1200
+temperature, T
+/°C
+T₁
+X Y Z
+time/t
+
+[QP 5]
+(ii) State what is happening to the energy and movement of the particles in the copper during
+stage X.
+… [2]
+
+[P2 评分标准 · MS 4]
+2(c)(ii) (kinetic) energy reducing 〔1〕
+motion slowing owtte 〔1〕
+
+页图  pages/s17_21/qp04.png  pages/s17_21/qp05.png  pages/s17_21/ms04.png
+
+────────────────────────────────────────────────────────────────────
+s17_21/Q2(c)(iii)  |  9701/21 M/J 2017 Q2(c)(iii)  |  2 分
+考纲  X
+考法  凝固形成分子间作用力放热抵消散热
+
+[共用条件 · QP 4, 5]
+2 Structure and bonding can be used to explain many of the properties of substances.
+(c) The graph represents how the temperature of a sample of copper (melting point 1085 °C)
+changes as it is gradually cooled from 1200 °C.
+1200
+temperature, T
+/°C
+T₁
+X Y Z
+time/t
+
+[QP 5]
+(iii) Explain why the temperature stays constant at T₁ during stage Y.
+… [2]
+
+[P2 评分标准 · MS 4]
+2(c)(iii) energy given out/released forming bonds/forming bonds exothermic 〔1〕
+compensates for/counteracts heat loss/cooling owtte 〔1〕
+
+页图  pages/s17_21/qp04.png  pages/s17_21/qp05.png  pages/s17_21/ms04.png
+
+────────────────────────────────────────────────────────────────────
+s17_21/Q3(a)(i)  |  9701/21 M/J 2017 Q3(a)(i)  |  1 分
+考纲  9.2
+考法  周期表定位能形成两性氧化物元素
+
+[共用条件 · QP 6]
+3 The properties of elements and their compounds show similarities, differences and trends depending
+on the positions of the elements in the Periodic Table.
+(a) The positions of some elements are indicated. The letters used are not the symbols of the
+elements.
+E B H
+D
+A
+F G C
+From the elements labelled, give the letter for;
+
+[QP 6]
+(i) the element that forms an amphoteric oxide, … [1]
+
+[P2 评分标准 · MS 5]
+3(a)(i) A 〔1〕
+
+页图  pages/s17_21/qp06.png  pages/s17_21/ms05.png
+
+────────────────────────────────────────────────────────────────────
+s17_21/Q3(a)(ii)  |  9701/21 M/J 2017 Q3(a)(ii)  |  1 分
+考纲  1.4
+考法  从图中选电子受核吸引强的最高电离能元素
+
+[共用条件 · QP 6]
+3 The properties of elements and their compounds show similarities, differences and trends depending
+on the positions of the elements in the Periodic Table.
+(a) The positions of some elements are indicated. The letters used are not the symbols of the
+elements.
+E B H
+D
+A
+F G C
+From the elements labelled, give the letter for;
+
+[QP 6]
+(ii) the element with the highest first ionisation energy, … [1]
+
+[P2 评分标准 · MS 5]
+3(a)(ii) H 〔1〕
+
+页图  pages/s17_21/qp06.png  pages/s17_21/ms05.png
+
+────────────────────────────────────────────────────────────────────
+s17_21/Q3(a)(iii)  |  9701/21 M/J 2017 Q3(a)(iii)  |  1 分
+考纲  10.1
+考法  氢氧化物可溶硫酸盐难溶判元素
+
+[共用条件 · QP 6]
+3 The properties of elements and their compounds show similarities, differences and trends depending
+on the positions of the elements in the Periodic Table.
+(a) The positions of some elements are indicated. The letters used are not the symbols of the
+elements.
+E B H
+D
+A
+F G C
+From the elements labelled, give the letter for;
+
+[QP 6]
+(iii) the element that forms a soluble hydroxide and an insoluble sulfate, … [1]
+
+[P2 评分标准 · MS 5]
+3(a)(iii) G 〔1〕
+
+页图  pages/s17_21/qp06.png  pages/s17_21/ms05.png
+
+────────────────────────────────────────────────────────────────────
+s17_21/Q3(a)(iv)  |  9701/21 M/J 2017 Q3(a)(iv)  |  1 分
+考纲  11.1
+考法  利用常温三态及挥发性定位卤素
+
+[共用条件 · QP 6]
+3 The properties of elements and their compounds show similarities, differences and trends depending
+on the positions of the elements in the Periodic Table.
+(a) The positions of some elements are indicated. The letters used are not the symbols of the
+elements.
+E B H
+D
+A
+F G C
+From the elements labelled, give the letter for;
+
+[QP 6]
+(iv) the most volatile element in a group that contains elements in all three states of matter at
+room temperature and pressure,
+… [1]
+
+[P2 评分标准 · MS 5]
+3(a)(iv) B 〔1〕
+
+页图  pages/s17_21/qp06.png  pages/s17_21/ms05.png
+
+────────────────────────────────────────────────────────────────────
+s17_21/Q3(a)(v)  |  9701/21 M/J 2017 Q3(a)(v)  |  1 分
+考纲  1.1
+考法  按剩余电子层数筛最大阳离子
+
+[共用条件 · QP 6]
+3 The properties of elements and their compounds show similarities, differences and trends depending
+on the positions of the elements in the Periodic Table.
+(a) The positions of some elements are indicated. The letters used are not the symbols of the
+elements.
+E B H
+D
+A
+F G C
+From the elements labelled, give the letter for;
+
+[QP 6]
+(v) the element that forms the largest cation. … [1]
+
+[P2 评分标准 · MS 5]
+3(a)(v) F 〔1〕
+
+页图  pages/s17_21/qp06.png  pages/s17_21/ms05.png
+
+────────────────────────────────────────────────────────────────────
+s17_21/Q3(b)(i)  |  9701/21 M/J 2017 Q3(b)(i)  |  2 分
+考纲  8.2
+考法  强热提供能量克服镁燃烧活化能
+
+[共用条件 · QP 6]
+3 The properties of elements and their compounds show similarities, differences and trends depending
+on the positions of the elements in the Periodic Table.
+(b) The elements in Group 2 all react with oxygen and with water.
+
+[QP 6]
+(i) State and explain the conditions needed for magnesium to react with oxygen.
+… [2]
+
+[P2 评分标准 · MS 5]
+3(b)(i) (strong) heating 〔1〕
+(to provide/overcome) high activation energy 〔1〕
+
+页图  pages/s17_21/qp06.png  pages/s17_21/ms05.png
+
+────────────────────────────────────────────────────────────────────
+s17_21/Q3(b)(ii)  |  9701/21 M/J 2017 Q3(b)(ii)  |  1 分
+考纲  10.1
+考法  镁燃烧见耀眼白光及白色固体
+
+[共用条件 · QP 6]
+3 The properties of elements and their compounds show similarities, differences and trends depending
+on the positions of the elements in the Periodic Table.
+(b) The elements in Group 2 all react with oxygen and with water.
+
+[QP 6]
+(ii) State what would be seen during the reaction in (b)(i).
+… [1]
+
+[P2 评分标准 · MS 5]
+3(b)(ii) white flame/white light/white smoke/white solid 〔1〕
+
+页图  pages/s17_21/qp06.png  pages/s17_21/ms05.png
+
+────────────────────────────────────────────────────────────────────
+s17_21/Q3(b)(iii)  |  9701/21 M/J 2017 Q3(b)(iii)  |  2 分
+考纲  10.1
+考法  镁与冷水产固态氢氧化镁标齐状态
+
+[共用条件 · QP 6]
+3 The properties of elements and their compounds show similarities, differences and trends depending
+on the positions of the elements in the Periodic Table.
+(b) The elements in Group 2 all react with oxygen and with water.
+
+[QP 6]
+(iii) Write an equation for the reaction of magnesium with cold water.
+Include state symbols.
+… [2]
+
+[P2 评分标准 · MS 5]
+3(b)(iii) Mg(s) + 2H O(l) ₂ → Mg(OH)₂(s) + H₂(g) 〔2〕
+
+页图  pages/s17_21/qp06.png  pages/s17_21/ms05.png
+
+────────────────────────────────────────────────────────────────────
+s17_21/Q3(c)(i)  |  9701/21 M/J 2017 Q3(c)(i)  |  1 分
+考纲  10.1
+考法  硝酸镁受热分解写全两种气体
+
+[共用条件 · QP 6, 7]
+3 The properties of elements and their compounds show similarities, differences and trends depending
+on the positions of the elements in the Periodic Table.
+(c) The carbonates and nitrates of the elements in Group 2 can all be decomposed by heating.
+
+[QP 7]
+(i) Write an equation for the thermal decomposition of magnesium nitrate.
+… [1]
+
+[P2 评分标准 · MS 5]
+3(c)(i) 2Mg(NO3)2 → 2MgO + 4NO2 + O2 〔1〕
+
+页图  pages/s17_21/qp06.png  pages/s17_21/qp07.png  pages/s17_21/ms05.png
+
+────────────────────────────────────────────────────────────────────
+s17_21/Q3(c)(ii)  |  9701/21 M/J 2017 Q3(c)(ii)  |  2 分
+考纲  10.1
+考法  石灰石先煅烧成氧化钙再加水
+
+[共用条件 · QP 6, 7]
+3 The properties of elements and their compounds show similarities, differences and trends depending
+on the positions of the elements in the Periodic Table.
+(c) The carbonates and nitrates of the elements in Group 2 can all be decomposed by heating.
+
+[QP 7]
+(ii) The thermal decomposition of calcium carbonate forms a solid product that is industrially
+important. This solid product reacts with water to form a compound commonly known as
+slaked lime.
+Write equations for the thermal decomposition of calcium carbonate and the reaction of
+the solid product to form slaked lime.
+thermal decomposition …
+formation of slaked lime …
+[2]
+
+[P2 评分标准 · MS 5]
+3(c)(ii) CaCO ₃ → CaO + CO₂ 〔1〕
+CaO + H₂O → Ca(OH)₂ 〔1〕
+
+页图  pages/s17_21/qp06.png  pages/s17_21/qp07.png  pages/s17_21/ms05.png
+
+────────────────────────────────────────────────────────────────────
+s17_21/Q3(d)(i)  |  9701/21 M/J 2017 Q3(d)(i)  |  2 分
+考纲  10.1
+考法  熟石灰或石灰石中和酸土提高酸碱度
+
+[共用条件 · QP 6, 7]
+3 The properties of elements and their compounds show similarities, differences and trends depending
+on the positions of the elements in the Periodic Table.
+(d) Calcium carbonate and calcium hydroxide both have an important use in agriculture.
+
+[QP 7]
+(i) Describe this use and explain what makes these two compounds suitable for it.
+… [2]
+
+[P2 评分标准 · MS 5]
+3(d)(i) reduce acidity in soil/increase pH of soil 〔1〕
+(both) basic/base(s) 〔1〕
+
+页图  pages/s17_21/qp06.png  pages/s17_21/qp07.png  pages/s17_21/ms05.png
+
+────────────────────────────────────────────────────────────────────
+s17_21/Q3(d)(ii)  |  9701/21 M/J 2017 Q3(d)(ii)  |  1 分
+考纲  10.1
+考法  固态碳酸钙与两氢离子反应生成钙离子
+
+[共用条件 · QP 6, 7]
+3 The properties of elements and their compounds show similarities, differences and trends depending
+on the positions of the elements in the Periodic Table.
+(d) Calcium carbonate and calcium hydroxide both have an important use in agriculture.
+
+[QP 7]
+(ii) Write an ionic equation to illustrate this use of calcium carbonate.
+… [1]
+
+[P2 评分标准 · MS 5]
+3(d)(ii) CaCO + 2H ⁺ → Ca²⁺ + CO + H O 〔1〕
+3 2 2
+OR
+CaCO + 2H ⁺ → Ca²⁺ +H CO
+3 2 3
+
+页图  pages/s17_21/qp06.png  pages/s17_21/qp07.png  pages/s17_21/ms05.png
+
+────────────────────────────────────────────────────────────────────
+s17_21/Q4(a)(i)  |  9701/21 M/J 2017 Q4(a)(i)  |  2 分
+考纲  13.4
+考法  结构异构体分子式相同连接不同
+
+[共用条件 · QP 8]
+4 P, Q and R all have the molecular formula C₃H₆O. They are all structural isomers of each other.
+P and Q each contain an oxygen atom bonded directly to a carbon atom that is sp² hybridised.
+R contains an oxygen atom bonded directly to a carbon atom that is sp³ hybridised.
+
+[QP 8]
+(a) (i) Explain the meaning of the term structural isomers.
+… [2]
+
+[P2 评分标准 · MS 6]
+4(a)(i) (molecules/isomers with) the same molecular formula /same number of atoms of each element 〔1〕
+different structural /displayed formulae/arrangement of bonds 〔1〕
+
+页图  pages/s17_21/qp08.png  pages/s17_21/ms06.png
+
+────────────────────────────────────────────────────────────────────
+s17_21/Q4(a)(ii)  |  9701/21 M/J 2017 Q4(a)(ii)  |  2 分
+考纲  13.3
+考法  一个二层球形轨道混合两个或三个哑铃轨道
+
+[共用条件 · QP 8]
+4 P, Q and R all have the molecular formula C₃H₆O. They are all structural isomers of each other.
+P and Q each contain an oxygen atom bonded directly to a carbon atom that is sp² hybridised.
+R contains an oxygen atom bonded directly to a carbon atom that is sp³ hybridised.
+
+[QP 8]
+(ii) Explain how sp² and sp³ hybridisation can occur in carbon atoms.
+sp² hybridisation …
+sp³ hybridisation …
+[2]
+
+[P2 评分标准 · MS 6]
+4(a)(ii) sp² overlap of (2)s with two (2)p (atomic) orbitals 〔1〕
+sp³ overlap of (2)s with all three (2)p (atomic) orbitals 〔1〕
+
+页图  pages/s17_21/qp08.png  pages/s17_21/ms06.png
+
+────────────────────────────────────────────────────────────────────
+s17_21/Q4(a)(iii)  |  9701/21 M/J 2017 Q4(a)(iii)  |  2 分
+考纲  13.3
+考法  平面三角约一百二十度四面体约109.5度
+
+[共用条件 · QP 8]
+4 P, Q and R all have the molecular formula C₃H₆O. They are all structural isomers of each other.
+P and Q each contain an oxygen atom bonded directly to a carbon atom that is sp² hybridised.
+R contains an oxygen atom bonded directly to a carbon atom that is sp³ hybridised.
+
+[QP 8]
+(iii) State the bond angles normally associated with each type of hybridisation in carbon atoms.
+sp² …
+sp³ …
+[2]
+
+[P2 评分标准 · MS 6]
+4(a)(iii) sp²=116°–124° 〔1〕
+sp³=106°–112° 〔1〕
+
+页图  pages/s17_21/qp08.png  pages/s17_21/ms06.png
+
+────────────────────────────────────────────────────────────────────
+s17_21/Q4(b)(i)  |  9701/21 M/J 2017 Q4(b)(i)  |  1 分
+考纲  14.2 · 16.1
+考法  逆推甘油相邻两个醇羟基来自同一双键，保留第三个OH得CH₂=CHCH₂OH。
+
+[共用条件 · QP 8]
+4 P, Q and R all have the molecular formula C₃H₆O. They are all structural isomers of each other.
+P and Q each contain an oxygen atom bonded directly to a carbon atom that is sp² hybridised.
+R contains an oxygen atom bonded directly to a carbon atom that is sp³ hybridised.
+(b) R contains two different functional groups, one of which is an alkene group.
+R reacts with cold, dilute, acidified manganate(VII) ions to form propane-1,2,3-triol.
+H H H
+HO C C C OH
+H OH H
+propane-1,2,3-triol
+
+[QP 8]
+(i) Give the displayed formula of R.
+[1]
+
+[P2 评分标准 · MS 6]
+4(b)(i) 〔1〕
+[答案为图示，见下方 MS 页图。]
+
+页图  pages/s17_21/qp08.png  pages/s17_21/ms06.png
+
+────────────────────────────────────────────────────────────────────
+s17_21/Q4(b)(ii)  |  9701/21 M/J 2017 Q4(b)(ii)  |  2 分
+考纲  14.2
+考法  烯丙醇与溴水发生加成使橙色褪去
+
+[共用条件 · QP 8]
+4 P, Q and R all have the molecular formula C₃H₆O. They are all structural isomers of each other.
+P and Q each contain an oxygen atom bonded directly to a carbon atom that is sp² hybridised.
+R contains an oxygen atom bonded directly to a carbon atom that is sp³ hybridised.
+(b) R contains two different functional groups, one of which is an alkene group.
+R reacts with cold, dilute, acidified manganate(VII) ions to form propane-1,2,3-triol.
+H H H
+HO C C C OH
+H OH H
+propane-1,2,3-triol
+
+[QP 9]
+(ii) State the type of reaction and what you would observe when R reacts with bromine water.
+… [2]
+
+[P2 评分标准 · MS 6]
+4(b)(ii) (electrophilic) addition 〔1〕
+bromine decolourises/turns colourless/fades (from orange/brown) 〔1〕
+
+页图  pages/s17_21/qp08.png  pages/s17_21/qp09.png  pages/s17_21/ms06.png
+
+────────────────────────────────────────────────────────────────────
+s17_21/Q4(b)(iii)  |  9701/21 M/J 2017 Q4(b)(iii)  |  1 分
+考纲  14.2
+考法  双键两碳各加溴原有羟基保留
+
+[共用条件 · QP 8]
+4 P, Q and R all have the molecular formula C₃H₆O. They are all structural isomers of each other.
+P and Q each contain an oxygen atom bonded directly to a carbon atom that is sp² hybridised.
+R contains an oxygen atom bonded directly to a carbon atom that is sp³ hybridised.
+(b) R contains two different functional groups, one of which is an alkene group.
+R reacts with cold, dilute, acidified manganate(VII) ions to form propane-1,2,3-triol.
+H H H
+HO C C C OH
+H OH H
+propane-1,2,3-triol
+
+[QP 9]
+(iii) Draw the structure of the product formed when R reacts with bromine water.
+[1]
+
+[P2 评分标准 · MS 6]
+4(b)(iii) 〔1〕
+HOCH2CHBrCH2Br OR
+
+页图  pages/s17_21/qp08.png  pages/s17_21/qp09.png  pages/s17_21/ms06.png
+
+────────────────────────────────────────────────────────────────────
+s17_21/Q4(b)(iv)  |  9701/21 M/J 2017 Q4(b)(iv)  |  1 分
+考纲  14.2
+考法  热浓强氧化末端双键放二氧化碳
+
+[共用条件 · QP 8]
+4 P, Q and R all have the molecular formula C₃H₆O. They are all structural isomers of each other.
+P and Q each contain an oxygen atom bonded directly to a carbon atom that is sp² hybridised.
+R contains an oxygen atom bonded directly to a carbon atom that is sp³ hybridised.
+(b) R contains two different functional groups, one of which is an alkene group.
+R reacts with cold, dilute, acidified manganate(VII) ions to form propane-1,2,3-triol.
+H H H
+HO C C C OH
+H OH H
+propane-1,2,3-triol
+
+[QP 9]
+(iv) Identify the gaseous product formed when R reacts with hot, concentrated,
+acidified manganate(VII) ions.
+… [1]
+
+[P2 评分标准 · MS 6]
+4(b)(iv) CO2/carbon dioxide 〔1〕
+
+页图  pages/s17_21/qp08.png  pages/s17_21/qp09.png  pages/s17_21/ms06.png
+
+────────────────────────────────────────────────────────────────────
+s17_21/Q4(c)(i)  |  9701/21 M/J 2017 Q4(c)(i)  |  2 分
+考纲  17.1
+考法  羰基阳性且碘仿阳性者为丙酮另为丙醛
+
+[共用条件 · QP 8, 9]
+4 P, Q and R all have the molecular formula C₃H₆O. They are all structural isomers of each other.
+P and Q each contain an oxygen atom bonded directly to a carbon atom that is sp² hybridised.
+R contains an oxygen atom bonded directly to a carbon atom that is sp³ hybridised.
+(c) P and Q (C₃H₆O) both form an orange precipitate when reacted with 2,4-DNPH. Only Q
+produces a yellow precipitate when reacted with alkaline aqueous iodine.
+
+[QP 9]
+(i) Name P and Q.
+P …
+Q …
+[2]
+
+[P2 评分标准 · MS 6]
+4(c)(i) P=propanal 〔1〕
+Q=propanone 〔1〕
+
+页图  pages/s17_21/qp08.png  pages/s17_21/qp09.png  pages/s17_21/ms06.png
+
+────────────────────────────────────────────────────────────────────
+s17_21/Q4(c)(ii)  |  9701/21 M/J 2017 Q4(c)(ii)  |  1 分
+考纲  17.1
+考法  碱性碘试验黄沉淀命名为三碘甲烷
+
+[共用条件 · QP 8, 9]
+4 P, Q and R all have the molecular formula C₃H₆O. They are all structural isomers of each other.
+P and Q each contain an oxygen atom bonded directly to a carbon atom that is sp² hybridised.
+R contains an oxygen atom bonded directly to a carbon atom that is sp³ hybridised.
+(c) P and Q (C₃H₆O) both form an orange precipitate when reacted with 2,4-DNPH. Only Q
+produces a yellow precipitate when reacted with alkaline aqueous iodine.
+
+[QP 9]
+(ii) Identify the yellow precipitate formed by the reaction of Q with alkaline aqueous iodine.
+… [1]
+
+[P2 评分标准 · MS 7]
+4(c)(ii) 〔1〕
+tr(i)iodomethane/CHI3/ /
+
+页图  pages/s17_21/qp08.png  pages/s17_21/qp09.png  pages/s17_21/ms07.png
+
+────────────────────────────────────────────────────────────────────
+s17_21/Q4(d)(i)  |  9701/21 M/J 2017 Q4(d)(i)  |  2 分
+考纲  13.4
+考法  光学异构体为不可重叠镜像
+
+[共用条件 · QP 8, 9]
+4 P, Q and R all have the molecular formula C₃H₆O. They are all structural isomers of each other.
+P and Q each contain an oxygen atom bonded directly to a carbon atom that is sp² hybridised.
+R contains an oxygen atom bonded directly to a carbon atom that is sp³ hybridised.
+(d) P and Q each react with hydrogen cyanide to form a single product.
+The product formed from P exists as a pair of optical isomers.
+The product formed from Q does not exhibit optical isomerism.
+
+[QP 9]
+(i) Explain the meaning of the term optical isomers.
+… [2]
+
+[P2 评分标准 · MS 7]
+4(d)(i) (molecules/isomers with) the same (molecular and) structural formula 〔1〕
+Any two of: 〔1〕
+chiral centre /C attached to four different groups /atoms
+non-super(im)posable mirror images
+different spatial /3D arrangement of atoms (owtte)
+different rotation of plane-polarised light
+
+页图  pages/s17_21/qp08.png  pages/s17_21/qp09.png  pages/s17_21/ms07.png
+
+────────────────────────────────────────────────────────────────────
+s17_21/Q4(d)(ii)  |  9701/21 M/J 2017 Q4(d)(ii)  |  3 分
+考纲  17.1
+考法  乙醛加氰化氢两步机理弯箭
+
+[共用条件 · QP 8, 9]
+4 P, Q and R all have the molecular formula C₃H₆O. They are all structural isomers of each other.
+P and Q each contain an oxygen atom bonded directly to a carbon atom that is sp² hybridised.
+R contains an oxygen atom bonded directly to a carbon atom that is sp³ hybridised.
+(d) P and Q each react with hydrogen cyanide to form a single product.
+The product formed from P exists as a pair of optical isomers.
+The product formed from Q does not exhibit optical isomerism.
+
+[QP 10]
+(ii) Ethanal, CH₃CHO, also reacts with hydrogen cyanide. The product of this reaction is
+CH₃CH(OH)CN.
+Draw the mechanism of this reaction.
+Include all necessary charges, dipoles, lone pairs and curly arrows.
+[3]
+
+[P2 评分标准 · MS 7]
+4(d)(ii)
+curly arrow from lone pair on :C≡N to C⁽δ⁺⁾ 〔1〕
+correct dipole on carbonyl δ⁺C=Oδ⁻ AND curly arrow from bond to O⁽δ⁻⁾ 〔1〕
+correct intermediate, including C–O⁻ AND curly arrow from lone pair to H⁺ 〔1〕
+
+页图  pages/s17_21/qp08.png  pages/s17_21/qp09.png  pages/s17_21/qp10.png  pages/s17_21/ms07.png

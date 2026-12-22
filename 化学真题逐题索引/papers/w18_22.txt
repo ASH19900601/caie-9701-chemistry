@@ -1,0 +1,1008 @@
+9701/22 O/N 2018  |  P2  |  60 marks on QP
+QP  pdf/9701_w18_qp_22.pdf
+MS  pdf/9701_w18_ms_22.pdf
+题卷与 MS 由 PDF 文本层转写。结构式、弯箭头、上下标、分式、图谱及表格位置请核对页图。
+页码从 1 开始。页图路径相对索引根目录。〔数字〕为 MS 分值栏，题面分数保留原印刷值。
+
+────────────────────────────────────────────────────────────────────
+w18_22/Q1(a)  |  9701/22 O/N 2018 Q1(a)  |  4 分
+考纲  1.1
+考法  亚原子粒子质量电荷填表
+
+[共用条件 · QP 2]
+1 The model of the nuclear atom was first proposed by Ernest Rutherford. He developed this model
+on the basis of results obtained from an experiment using gold metal foil.
+
+[QP 2]
+(a) Complete the table with information for two of the particles in an atom of ¹⁹⁷Au.
+particle relative relative location total number in
+mass charge within atom an atom of ¹⁹⁷Au
+electron 0.0005 –1 79
+neutron nucleus
+[4]
+
+[P2 评分标准 · MS 4]
+1(a) 〔4〕
+particle relative mass relative charge location total number in an
+atom of ¹⁹⁷Au
+electron 0.0005 –1 shell(s) 79
+[1]
+neutron 1.(001) 0 [1] nucleus 118 [1]
+[1]
+
+页图  pages/w18_22/qp02.png  pages/w18_22/ms04.png
+
+────────────────────────────────────────────────────────────────────
+w18_22/Q1(b)  |  9701/22 O/N 2018 Q1(b)  |  1 分
+考纲  3.3
+考法  金属元素间结合方式识别
+
+[共用条件 · QP 2]
+1 The model of the nuclear atom was first proposed by Ernest Rutherford. He developed this model
+on the basis of results obtained from an experiment using gold metal foil.
+
+[QP 2]
+(b) State the type of bonding in gold.
+… [1]
+
+[P2 评分标准 · MS 4]
+1(b) metallic 〔1〕
+
+页图  pages/w18_22/qp02.png  pages/w18_22/ms04.png
+
+────────────────────────────────────────────────────────────────────
+w18_22/Q1(c)(i)  |  9701/22 O/N 2018 Q1(c)(i)  |  2 分
+考纲  1.2
+考法  同位素质子相同中子不同
+
+[共用条件 · QP 2]
+1 The model of the nuclear atom was first proposed by Ernest Rutherford. He developed this model
+on the basis of results obtained from an experiment using gold metal foil.
+(c) A sample of gold found in the earth consists of only one isotope.
+
+[QP 2]
+(i) Explain what is meant by the term isotopes.
+… [2]
+
+[P2 评分标准 · MS 4]
+1(c)(i) M1 (atoms of the same element) with the same proton / atomic number [1] 〔2〕
+M2 (but) different number of neutrons/mass number [1]
+
+页图  pages/w18_22/qp02.png  pages/w18_22/ms04.png
+
+────────────────────────────────────────────────────────────────────
+w18_22/Q1(c)(ii)  |  9701/22 O/N 2018 Q1(c)(ii)  |  1 分
+考纲  1.2
+考法  金同位素电子排布相同化学性质相同
+
+[共用条件 · QP 2]
+1 The model of the nuclear atom was first proposed by Ernest Rutherford. He developed this model
+on the basis of results obtained from an experiment using gold metal foil.
+(c) A sample of gold found in the earth consists of only one isotope.
+
+[QP 2]
+(ii) A different sample of gold contains more than one isotope.
+Suggest why this different sample of gold has the same chemical properties as the sample
+found in the earth.
+… [1]
+
+[P2 评分标准 · MS 4]
+1(c)(ii) same number of electrons/electronic structure 〔1〕
+
+页图  pages/w18_22/qp02.png  pages/w18_22/ms04.png
+
+────────────────────────────────────────────────────────────────────
+w18_22/Q1(d)(i)  |  9701/22 O/N 2018 Q1(d)(i)  |  1 分
+考纲  22.2
+考法  合金总丰度扣两个铜峰得金的百分比
+
+[共用条件 · QP 2, 3]
+1 The model of the nuclear atom was first proposed by Ernest Rutherford. He developed this model
+on the basis of results obtained from an experiment using gold metal foil.
+(d) Tumbaga is an alloy of copper and gold. A sample of tumbaga was analysed. The mass
+spectrum of the sample is shown.
+56.36
+percentage
+abundance 25.14
+x
+0
+63 65 197
+m/e
+
+[QP 3]
+(i) Calculate the percentage abundance of gold, x, in the sample of tumbaga.
+x = … % [1]
+
+[P2 评分标准 · MS 4]
+1(d)(i) (100 – 56.36 – 25.14) = 18.5(0) 〔1〕
+
+页图  pages/w18_22/qp02.png  pages/w18_22/qp03.png  pages/w18_22/ms04.png
+
+────────────────────────────────────────────────────────────────────
+w18_22/Q1(d)(ii)  |  9701/22 O/N 2018 Q1(d)(ii)  |  2 分
+考纲  2.1 · 22.2
+考法  铜原子量加权分母仅用两铜峰丰度和
+
+[共用条件 · QP 2, 3]
+1 The model of the nuclear atom was first proposed by Ernest Rutherford. He developed this model
+on the basis of results obtained from an experiment using gold metal foil.
+(d) Tumbaga is an alloy of copper and gold. A sample of tumbaga was analysed. The mass
+spectrum of the sample is shown.
+56.36
+percentage
+abundance 25.14
+x
+0
+63 65 197
+m/e
+
+[QP 3]
+(ii) Calculate the relative atomic mass, Ar , of the copper present in this sample.
+Give your answer to two decimal places.
+Ar (Cu) = … [2]
+
+[P2 评分标准 · MS 4]
+1(d)(ii) M1 correct use of ⁶³Cu and ⁶⁵Cu and their % abundance [1] 〔2〕
+M2 ÷ (56.36 + 25.14) AND answer correct to two decimal places [1]
+
+页图  pages/w18_22/qp02.png  pages/w18_22/qp03.png  pages/w18_22/ms04.png
+
+────────────────────────────────────────────────────────────────────
+w18_22/Q2(a)  |  9701/22 O/N 2018 Q2(a)  |  3 分
+考纲  9.1 · 9.2
+考法  周期单质键型及氧化物氯化物组成
+
+[共用条件 · QP 4]
+2 The table gives some data for elements in the third period and some of their compounds.
+element Na Mg Al Si P S
+type of bonding metallic covalent covalent
+formula of oxide P₄O₁₀ SO₂
+formula of chloride NaCl MgCl₂ SCl₂
+
+[QP 4]
+(a) Complete the table to show the bonding in the elements, and the formulae of their oxides and
+chlorides. [3]
+
+[P2 评分标准 · MS 5]
+2(a) 〔3〕
+Na Mg Al Si P
+metallic metallic metallic covalent covalent
+Na2O MgO Al₂O₃ SiO2 P4O10
+NaCl MgCl2 AlCl3 SiCl4 PCl5
+[1] for each correct row
+
+页图  pages/w18_22/qp04.png  pages/w18_22/ms05.png
+
+────────────────────────────────────────────────────────────────────
+w18_22/Q2(b)(i)  |  9701/22 O/N 2018 Q2(b)(i)  |  1 分
+考纲  3.7
+考法  二氯化硫点叉图勿漏孤对
+
+[共用条件 · QP 4]
+2 The table gives some data for elements in the third period and some of their compounds.
+element Na Mg Al Si P S
+type of bonding metallic covalent covalent
+formula of oxide P₄O₁₀ SO₂
+formula of chloride NaCl MgCl₂ SCl₂
+(b) SCl₂ is formed in the following reaction.
+S₂Cl₂(l) + Cl₂(g) 2SCl₂(l) ΔH = – 40.6 kJ mol⁻¹
+
+[QP 4]
+(i) Complete the ‘dot-and-cross’ diagram to show the bonding in a molecule of SCl₂. Show
+outer electrons only.
+[1]
+
+[P2 评分标准 · MS 5]
+2(b)(i) 〔1〕
+[答案为图示，见下方 MS 页图。]
+
+页图  pages/w18_22/qp04.png  pages/w18_22/ms05.png
+
+────────────────────────────────────────────────────────────────────
+w18_22/Q2(b)(ii)  |  9701/22 O/N 2018 Q2(b)(ii)  |  2 分
+考纲  5.1
+考法  放热反应图活化能和焓变箭头
+
+[共用条件 · QP 4]
+2 The table gives some data for elements in the third period and some of their compounds.
+element Na Mg Al Si P S
+type of bonding metallic covalent covalent
+formula of oxide P₄O₁₀ SO₂
+formula of chloride NaCl MgCl₂ SCl₂
+(b) SCl₂ is formed in the following reaction.
+S₂Cl₂(l) + Cl₂(g) 2SCl₂(l) ΔH = – 40.6 kJ mol⁻¹
+
+[QP 4]
+(ii) Complete and fully label the reaction pathway diagram for the reaction between S₂Cl₂ and
+Cl₂. Include labels for activation energy, Ea, and enthalpy change of the forward reaction,
+ΔH.
+S₂Cl₂(l) + Cl₂(g)
+energy
+progress of reaction
+[2]
+
+[P2 评分标准 · MS 5]
+2(b)(ii) 〔2〕
+M1 profile for exothermic reaction [1]
+M2 identification of ∆H and Ea [1]
+
+页图  pages/w18_22/qp04.png  pages/w18_22/ms05.png
+
+────────────────────────────────────────────────────────────────────
+w18_22/Q2(c)(i)  |  9701/22 O/N 2018 Q2(c)(i)  |  1 分
+考纲  9.1
+考法  钠至硫熔点在硅达峰磷陡降硫回升
+
+[共用条件 · QP 4]
+2 The table gives some data for elements in the third period and some of their compounds.
+element Na Mg Al Si P S
+type of bonding metallic covalent covalent
+formula of oxide P₄O₁₀ SO₂
+formula of chloride NaCl MgCl₂ SCl₂
+
+[QP 5]
+(c) (i) On the axes, sketch the trend in melting point of the elements Na to S.
+melting point
+of element
+Na Mg Al Si P S
+[1]
+
+[P2 评分标准 · MS 5]
+2(c)(i) graph rises to maximum for Si, then falls 〔1〕
+
+页图  pages/w18_22/qp04.png  pages/w18_22/qp05.png  pages/w18_22/ms05.png
+
+────────────────────────────────────────────────────────────────────
+w18_22/Q2(c)(ii)  |  9701/22 O/N 2018 Q2(c)(ii)  |  3 分
+考纲  9.1
+考法  依次比较金属键共价网络及分子色散力
+
+[共用条件 · QP 4]
+2 The table gives some data for elements in the third period and some of their compounds.
+element Na Mg Al Si P S
+type of bonding metallic covalent covalent
+formula of oxide P₄O₁₀ SO₂
+formula of chloride NaCl MgCl₂ SCl₂
+
+[QP 5]
+(ii) Give three statements to explain your sketch.
+1 …
+2 …
+3 …
+[3]
+
+[P2 评分标准 · MS 6]
+2(c)(ii) Max. 3 from: 〔3〕
+• increasing strength of metallic bond; Na < Mg < Al
+OR
+stronger attraction between delocalised electrons and (positive) ion so melting point of Na < Mg < Al
+• Si is giant covalent AND it has the highest melting point due to breaking / presence of strong (covalent) bonds
+OR
+Si requires the most energy because the covalent bonds in Si are stronger than metallic bonds (in Na / Mg / Al)
+• P and S have weak(er) intermolecular forces / induced dipoles / van der Waals forces (than covalent / metallic bonds)
+so have low(er) melting points
+• S(8) has stronger / more intermolecular forces / van der Waals forces / induced dipoles than P(4) so melting point of
+S(8) is higher
+
+页图  pages/w18_22/qp04.png  pages/w18_22/qp05.png  pages/w18_22/ms06.png
+
+────────────────────────────────────────────────────────────────────
+w18_22/Q2(d)  |  9701/22 O/N 2018 Q2(d)  |  1 分
+考纲  9.2
+考法  磷氧化物加水生成磷酸配平
+
+[共用条件 · QP 4]
+2 The table gives some data for elements in the third period and some of their compounds.
+element Na Mg Al Si P S
+type of bonding metallic covalent covalent
+formula of oxide P₄O₁₀ SO₂
+formula of chloride NaCl MgCl₂ SCl₂
+
+[QP 5]
+(d) Write an equation for the reaction of P₄O₁₀ with water.
+… [1]
+
+[P2 评分标准 · MS 6]
+2(d) P4O10 + 6H2O → 4H3PO4 〔1〕
+
+页图  pages/w18_22/qp04.png  pages/w18_22/qp05.png  pages/w18_22/ms06.png
+
+────────────────────────────────────────────────────────────────────
+w18_22/Q2(e)  |  9701/22 O/N 2018 Q2(e)  |  2 分
+考纲  12.1
+考法  二氧化硫引发酸雨及具体危害
+
+[共用条件 · QP 4]
+2 The table gives some data for elements in the third period and some of their compounds.
+element Na Mg Al Si P S
+type of bonding metallic covalent covalent
+formula of oxide P₄O₁₀ SO₂
+formula of chloride NaCl MgCl₂ SCl₂
+
+[QP 5]
+(e) SO₂ can be released into the atmosphere when fossil fuels containing sulfur are burnt.
+State and explain one environmental consequence of the release of SO₂ into the atmosphere.
+… [2]
+
+[P2 评分标准 · MS 6]
+2(e) M1 acid rain [1] 〔2〕
+M2 any of the following [1]
+• lowers pH / increases acidity of rivers / lakes / oceans / water supplies / seas / soil / ground water
+• kills / harms / damages fish / coral / aquatic life / plants / crops / trees or deforestation
+• leaches (toxic) aluminium (ions / salts) from soil (into rivers/lakes)
+• leaches away soil nutrients / soil unfit for agriculture
+• damages / weathers / erodes / destroys buildings / statues
+• causes breathing difficulties
+
+页图  pages/w18_22/qp04.png  pages/w18_22/qp05.png  pages/w18_22/ms06.png
+
+────────────────────────────────────────────────────────────────────
+w18_22/Q2(f)  |  9701/22 O/N 2018 Q2(f)  |  4 分
+考纲  1.4
+考法  第一电离能过程与周期差异
+
+[共用条件 · QP 4]
+2 The table gives some data for elements in the third period and some of their compounds.
+element Na Mg Al Si P S
+type of bonding metallic covalent covalent
+formula of oxide P₄O₁₀ SO₂
+formula of chloride NaCl MgCl₂ SCl₂
+
+[QP 6]
+(f) The elements in the third period show a general increase in their first ionisation energies from
+left to right.
+Identify two pairs of successive elements in the third period that do not agree with this
+statement.
+For each pair, explain why the change in ionisation energy does not agree with this statement.
+Use of the Data Booklet may help you to answer this question.
+pair 1 …
+explanation …
+pair 2 …
+explanation …
+[4]
+
+[P2 评分标准 · MS 6]
+2(f) M1 process of ‘first ionisation energy’ involves the loss/removal of an electron [1] 〔4〕
+M2 Mg and Al AND S and P (in either order) [1]
+M3 For Al 3p (orbital / sub-level / sub-shell) is higher in energy / further from the nucleus / more shielded (than Mg) [1] ora
+M4 For S the pair of electrons in the (3)p-orbital repel [1] ora
+
+页图  pages/w18_22/qp04.png  pages/w18_22/qp06.png  pages/w18_22/ms06.png
+
+────────────────────────────────────────────────────────────────────
+w18_22/Q3(a)  |  9701/22 O/N 2018 Q3(a)  |  3 分
+考纲  5.2
+考法  三卤甲烷生成焓法求反应焓
+
+[共用条件 · QP 7]
+3 Trihalomethanes are organic molecules in which three of the hydrogen atoms of methane are
+replaced by halogen atoms, for example CHF₃.
+
+[QP 7]
+(a) The equation shows a reaction to produce CHF₃.
+CHI₃(s) + 3AgF(s) → CHF₃(g) + 3AgI(s)
+Use the data to calculate the enthalpy change of reaction, ΔHr , for this formation of CHF₃.
+compound enthalpy change of
+formation, ΔHf / kJ mol⁻¹
+CHI₃(s) –182.1
+CHF₃(g) – 692.9
+AgF(s) –204.6
+AgI(s) – 61.8
+enthalpy change of reaction, ΔHr = … kJ mol⁻¹ [3]
+
+[P2 评分标准 · MS 7]
+3(a) ∆Hr = (–692.9)+3(–61.8)- (–182.1) –3(–204.6) 〔3〕
+= –82.4 (kJ mol⁻¹)
+M1 ∆Hr = x(–692.9) + y(–61.8) –v(–182.1) –w(–204.6) where x y v and w are integers ⩾1 [1]
+M2 use of correct stoichiometry where x =1 y =3 v =1 and w=3 [1]
+M3 –82.4 [1]
+
+页图  pages/w18_22/qp07.png  pages/w18_22/ms07.png
+
+────────────────────────────────────────────────────────────────────
+w18_22/Q3(b)(i)  |  9701/22 O/N 2018 Q3(b)(i)  |  3 分
+考纲  4.1
+考法  理想气体忽略粒子体积和引力碰撞完全弹性
+
+[共用条件 · QP 7, 8]
+3 Trihalomethanes are organic molecules in which three of the hydrogen atoms of methane are
+replaced by halogen atoms, for example CHF₃.
+(b) The graph shows the relationship between pV and p at a given temperature for CHF₃ and an
+ideal gas.
+CHF₃
+pV
+ideal gas
+0 200 400 600 800 1000
+p/atm
+
+[QP 8]
+(i) CHF₃ is not an ideal gas.
+State three basic assumptions that scientists make about the properties of ideal gases.
+1 …
+2 …
+3 …
+[3]
+
+[P2 评分标准 · MS 7]
+3(b)(i) 1 mark for each bullet, max 3 〔3〕
+• particles / molecules have (mass but) negligible size / volume (compared to total volume of gas / container)
+• no / negligible forces / interactions between particles / molecules
+• collision between particles / molecules are elastic
+• gas obeys (all) basic gas laws
+
+页图  pages/w18_22/qp07.png  pages/w18_22/qp08.png  pages/w18_22/ms07.png
+
+────────────────────────────────────────────────────────────────────
+w18_22/Q3(b)(ii)  |  9701/22 O/N 2018 Q3(b)(ii)  |  2 分
+考纲  4.1
+考法  高压使粒子距离缩小自身体积不可忽略
+
+[共用条件 · QP 7, 8]
+3 Trihalomethanes are organic molecules in which three of the hydrogen atoms of methane are
+replaced by halogen atoms, for example CHF₃.
+(b) The graph shows the relationship between pV and p at a given temperature for CHF₃ and an
+ideal gas.
+CHF₃
+pV
+ideal gas
+0 200 400 600 800 1000
+p/atm
+
+[QP 8]
+(ii) Explain why CHF₃ deviates from the properties of an ideal gas at pressures greater than
+300 atm.
+… [2]
+
+[P2 评分标准 · MS 7]
+3(b)(ii) M1 particles / molecules are (so) close [1] 〔2〕
+M2 particle / molecule size becomes significant [1]
+OR
+repulsive forces between particle / molecules become significant
+
+页图  pages/w18_22/qp07.png  pages/w18_22/qp08.png  pages/w18_22/ms07.png
+
+────────────────────────────────────────────────────────────────────
+w18_22/Q3(c)(i)  |  9701/22 O/N 2018 Q3(c)(i)  |  1 分
+考纲  2.3
+考法  氯仿氧化成光气方程配平
+
+[共用条件 · QP 7, 9]
+3 Trihalomethanes are organic molecules in which three of the hydrogen atoms of methane are
+replaced by halogen atoms, for example CHF₃.
+(c) A different trihalomethane, CHCl₃, reacts with O₂ to produce carbonyl dichloride. HCl (g) is also
+released as a product of this reaction.
+O
+C
+Cl Cl
+carbonyl dichloride
+
+[QP 9]
+(i) Write an equation for this reaction of CHCl₃ with O₂.
+… [1]
+
+[P2 评分标准 · MS 7]
+3(c)(i) CHCl3 + ½O2 → COCl2 + HCl 〔1〕
+
+页图  pages/w18_22/qp07.png  pages/w18_22/qp09.png  pages/w18_22/ms07.png
+
+────────────────────────────────────────────────────────────────────
+w18_22/Q3(c)(ii)  |  9701/22 O/N 2018 Q3(c)(ii)  |  2 分
+考纲  22.1
+考法  标出光气羰基伸缩的特征吸收
+
+[共用条件 · QP 7, 9]
+3 Trihalomethanes are organic molecules in which three of the hydrogen atoms of methane are
+replaced by halogen atoms, for example CHF₃.
+(c) A different trihalomethane, CHCl₃, reacts with O₂ to produce carbonyl dichloride. HCl (g) is also
+released as a product of this reaction.
+O
+C
+Cl Cl
+carbonyl dichloride
+
+[QP 9]
+(ii) The conversion of CHCl₃ to carbonyl dichloride can be monitored by infra-red spectroscopy.
+The infra-red spectrum of carbonyl dichloride is shown.
+100
+transmittance
+50
+0
+4000 3000 2000 1500 1000 700
+wavenumber/cm⁻¹
+On the infra-red spectrum of carbonyl dichloride identify with an X the absorption that
+would not be present in an infra-red spectrum of CHCl₃.
+Explain your answer.
+[2]
+
+[P2 评分标准 · MS 7]
+3(c)(ii) M1 X marked on peak at 1670–1740 cm⁻¹ [1] 〔2〕
+M2 CHCl3 has no C=O [1]
+
+页图  pages/w18_22/qp07.png  pages/w18_22/qp09.png  pages/w18_22/ms07.png
+
+────────────────────────────────────────────────────────────────────
+w18_22/Q3(c)(iii)  |  9701/22 O/N 2018 Q3(c)(iii)  |  1 分
+考纲  22.1
+考法  氯仿有碳氢吸收而光气没有
+
+[共用条件 · QP 7, 9]
+3 Trihalomethanes are organic molecules in which three of the hydrogen atoms of methane are
+replaced by halogen atoms, for example CHF₃.
+(c) A different trihalomethane, CHCl₃, reacts with O₂ to produce carbonyl dichloride. HCl (g) is also
+released as a product of this reaction.
+O
+C
+Cl Cl
+carbonyl dichloride
+
+[QP 9]
+(iii) Suggest another difference between the infra-red spectra of CHCl₃ and carbonyl dichloride.
+… [1]
+
+[P2 评分标准 · MS 7]
+3(c)(iii) (It / CHCl3 has a) peak at 2850–2950 (cm⁻¹) 〔1〕
+OR
+carbonyl dichloride spectrum has no peak 2850–2950 (cm⁻¹)
+
+页图  pages/w18_22/qp07.png  pages/w18_22/qp09.png  pages/w18_22/ms07.png
+
+────────────────────────────────────────────────────────────────────
+w18_22/Q4(a)(i)  |  9701/22 O/N 2018 Q4(a)(i)  |  1 分
+考纲  17.1 · 19.2
+考法  乙醛生成CH₃CH(OH)C≡N。展开式要画全C–H、O–H和腈三键。
+
+[共用条件 · QP 10]
+4 The diagram shows a reaction sequence starting from ethanal.
+H
+O OH
+HCN and NaCN H₂SO₄(aq) H C
+C P H₃C C H C CO H
+H C H reaction 1 reaction 2 reaction 3 2
+3
+CO₂H H
+ethanal
+Q R
+reaction 4
+O
+C
+H₃C CO₂H
+S
+
+[QP 10]
+(a) (i) Draw the displayed formula of P.
+[1]
+
+[P2 评分标准 · MS 8]
+4(a)(i) 〔1〕
+[答案为图示，见下方 MS 页图。]
+
+页图  pages/w18_22/qp10.png  pages/w18_22/ms08.png
+
+────────────────────────────────────────────────────────────────────
+w18_22/Q4(a)(ii)  |  9701/22 O/N 2018 Q4(a)(ii)  |  1 分
+考纲  16.1
+考法  乳酸形成烯酸脱去水属脱水
+
+[共用条件 · QP 10]
+4 The diagram shows a reaction sequence starting from ethanal.
+H
+O OH
+HCN and NaCN H₂SO₄(aq) H C
+C P H₃C C H C CO H
+H C H reaction 1 reaction 2 reaction 3 2
+3
+CO₂H H
+ethanal
+Q R
+reaction 4
+O
+C
+H₃C CO₂H
+S
+
+[QP 10]
+(ii) Name the type of chemical reaction that occurs in reaction 3.
+… [1]
+
+[P2 评分标准 · MS 8]
+4(a)(ii) dehydration 〔1〕
+
+页图  pages/w18_22/qp10.png  pages/w18_22/ms08.png
+
+────────────────────────────────────────────────────────────────────
+w18_22/Q4(a)(iii)  |  9701/22 O/N 2018 Q4(a)(iii)  |  1 分
+考纲  16.1
+考法  乳酸耗一份氧生成丙酮酸和水
+
+[共用条件 · QP 10]
+4 The diagram shows a reaction sequence starting from ethanal.
+H
+O OH
+HCN and NaCN H₂SO₄(aq) H C
+C P H₃C C H C CO H
+H C H reaction 1 reaction 2 reaction 3 2
+3
+CO₂H H
+ethanal
+Q R
+reaction 4
+O
+C
+H₃C CO₂H
+S
+
+[QP 10]
+(iii) Write an equation to represent reaction 4.
+Use [O] to represent the oxidising agent.
+… [1]
+
+[P2 评分标准 · MS 8]
+4(a)(iii) 〔1〕
++ [O] → + H2O
+
+页图  pages/w18_22/qp10.png  pages/w18_22/ms08.png
+
+────────────────────────────────────────────────────────────────────
+w18_22/Q4(a)(iv)  |  9701/22 O/N 2018 Q4(a)(iv)  |  1 分
+考纲  16.1
+考法  用酸化重铬酸钾加热氧化仲羟基
+
+[共用条件 · QP 10]
+4 The diagram shows a reaction sequence starting from ethanal.
+H
+O OH
+HCN and NaCN H₂SO₄(aq) H C
+C P H₃C C H C CO H
+H C H reaction 1 reaction 2 reaction 3 2
+3
+CO₂H H
+ethanal
+Q R
+reaction 4
+O
+C
+H₃C CO₂H
+S
+
+[QP 10]
+(iv) State the reagents and conditions for reaction 4.
+… [1]
+
+[P2 评分标准 · MS 8]
+4(a)(iv) Na2Cr2O7 / K2Cr2O7 AND (dilute) H2SO4 / H⁺(aq) / acidified 〔1〕
+
+页图  pages/w18_22/qp10.png  pages/w18_22/ms08.png
+
+────────────────────────────────────────────────────────────────────
+w18_22/Q4(b)(i)  |  9701/22 O/N 2018 Q4(b)(i)  |  1 分
+考纲  13.4
+考法  光学异构体为不可重叠镜像
+
+[共用条件 · QP 10, 11]
+4 The diagram shows a reaction sequence starting from ethanal.
+H
+O OH
+HCN and NaCN H₂SO₄(aq) H C
+C P H₃C C H C CO H
+H C H reaction 1 reaction 2 reaction 3 2
+3
+CO₂H H
+ethanal
+Q R
+reaction 4
+O
+C
+H₃C CO₂H
+S
+(b) Compound Q is formed as a mixture of two optical isomers.
+
+[QP 11]
+(i) Explain what is meant by the term optical isomers.
+… [1]
+
+[P2 评分标准 · MS 8]
+4(b)(i) (Molecules that are) non-super(im)posable mirror images 〔1〕
+
+页图  pages/w18_22/qp10.png  pages/w18_22/qp11.png  pages/w18_22/ms08.png
+
+────────────────────────────────────────────────────────────────────
+w18_22/Q4(b)(ii)  |  9701/22 O/N 2018 Q4(b)(ii)  |  2 分
+考纲  13.4
+考法  乳酸手性碳连羟基甲基羧基氢画楔线
+
+[共用条件 · QP 10, 11]
+4 The diagram shows a reaction sequence starting from ethanal.
+H
+O OH
+HCN and NaCN H₂SO₄(aq) H C
+C P H₃C C H C CO H
+H C H reaction 1 reaction 2 reaction 3 2
+3
+CO₂H H
+ethanal
+Q R
+reaction 4
+O
+C
+H₃C CO₂H
+S
+(b) Compound Q is formed as a mixture of two optical isomers.
+
+[QP 11]
+(ii) Draw the two optical isomers of Q, showing clearly their three‑dimensional structures.
+[2]
+
+[P2 评分标准 · MS 8]
+4(b)(ii) 〔2〕
+M1 correct 3-d drawing of one isomer of Q [1]
+M2 correct pair of 3-d structures of the optical isomers of Q [1]
+
+页图  pages/w18_22/qp10.png  pages/w18_22/qp11.png  pages/w18_22/ms08.png
+
+────────────────────────────────────────────────────────────────────
+w18_22/Q4(c)  |  9701/22 O/N 2018 Q4(c)  |  3 分
+考纲  20.1
+考法  丙烯酸加聚中和后重复单元
+
+[共用条件 · QP 10]
+4 The diagram shows a reaction sequence starting from ethanal.
+H
+O OH
+HCN and NaCN H₂SO₄(aq) H C
+C P H₃C C H C CO H
+H C H reaction 1 reaction 2 reaction 3 2
+3
+CO₂H H
+ethanal
+Q R
+reaction 4
+O
+C
+H₃C CO₂H
+S
+
+[QP 11]
+(c) R can be used to make a polymer, W, in two steps.
+addition intermediate NaOH(aq)
+R polymer W
+polymerisation
+Draw one repeat unit of W.
+[3]
+
+[P2 评分标准 · MS 9]
+4(c) 〔3〕
+OR
+-CH2CH(CO2Na)-
+
+页图  pages/w18_22/qp10.png  pages/w18_22/qp11.png  pages/w18_22/ms09.png
+
+────────────────────────────────────────────────────────────────────
+w18_22/Q4(d)(i)  |  9701/22 O/N 2018 Q4(d)(i)  |  2 分
+考纲  14.2
+考法  仲碳正离子受两个甲基供电子稳定
+
+[共用条件 · QP 10, 12]
+4 The diagram shows a reaction sequence starting from ethanal.
+H
+O OH
+HCN and NaCN H₂SO₄(aq) H C
+C P H₃C C H C CO H
+H C H reaction 1 reaction 2 reaction 3 2
+3
+CO₂H H
+ethanal
+Q R
+reaction 4
+O
+C
+H₃C CO₂H
+S
+(d) Compound Z, H₂C=CHCH₃, is produced from R.
+Z can be used in a two-step process to produce 2-aminopropane.
+
+[QP 12]
+(i) In the first step, Z reacts with HBr to form two products. The structure of the product
+depends on which intermediate is formed, intermediate I or intermediate II.
+H H H
+C⁺ + C C CH₃
+H₃C CH₃ H
+H
+intermediate I intermediate II
+Explain why intermediate I is more likely to form than intermediate II.
+… [2]
+
+[P2 评分标准 · MS 9]
+4(d)(i) M1 I experiences a (greater positive) inductive effect due to more alkyl groups 〔2〕
+OR I contains more electron donating alkyl groups (than II) [1]
+M2 which stabilises the charge / reduces the charge (on the ion/intermediate)
+OR
+spreads the charge across the ion / molecule / intermediate [1]
+
+页图  pages/w18_22/qp10.png  pages/w18_22/qp12.png  pages/w18_22/ms09.png
+
+────────────────────────────────────────────────────────────────────
+w18_22/Q4(d)(ii)  |  9701/22 O/N 2018 Q4(d)(ii)  |  3 分
+考纲  14.2
+考法  双键电子移向氢并画氢溴键断裂
+
+[共用条件 · QP 10, 12]
+4 The diagram shows a reaction sequence starting from ethanal.
+H
+O OH
+HCN and NaCN H₂SO₄(aq) H C
+C P H₃C C H C CO H
+H C H reaction 1 reaction 2 reaction 3 2
+3
+CO₂H H
+ethanal
+Q R
+reaction 4
+O
+C
+H₃C CO₂H
+S
+(d) Compound Z, H₂C=CHCH₃, is produced from R.
+Z can be used in a two-step process to produce 2-aminopropane.
+
+[QP 12]
+(ii) When intermediate I forms, the product of the first step is T.
+Complete the diagram to show the mechanism for the conversion of Z to T.
+Include all relevant charges, partial charges, curly arrows and lone pairs.
+Z T
+H
+H H
+H C +
+C CH C H₃C C CH₃
+³ H₃C CH₃
+H Br
+H
+Br
+[3]
+
+[P2 评分标准 · MS 9]
+4(d)(ii) 〔3〕
+M1 curly arrow from double bond to H of H—Br [1]
+M2 curly arrow from H—Br bond to Br AND correct dipole on H—Br [1]
+M3 curly arrow from lone pair on Br⁻ to C⁺ [1]
+
+页图  pages/w18_22/qp10.png  pages/w18_22/qp12.png  pages/w18_22/ms09.png
+
+────────────────────────────────────────────────────────────────────
+w18_22/Q4(d)(iii)  |  9701/22 O/N 2018 Q4(d)(iii)  |  1 分
+考纲  15.1
+考法  溴代烷制胺属于亲核取代
+
+[共用条件 · QP 10, 12]
+4 The diagram shows a reaction sequence starting from ethanal.
+H
+O OH
+HCN and NaCN H₂SO₄(aq) H C
+C P H₃C C H C CO H
+H C H reaction 1 reaction 2 reaction 3 2
+3
+CO₂H H
+ethanal
+Q R
+reaction 4
+O
+C
+H₃C CO₂H
+S
+(d) Compound Z, H₂C=CHCH₃, is produced from R.
+Z can be used in a two-step process to produce 2-aminopropane.
+
+[QP 12]
+(iii) T can then be converted to 2-aminopropane.
+T
+H H
+NH₃
+H₃C C CH₃ H₃C C CH₃
+ethanol
+Br NH₂
+2-aminopropane
+Name the mechanism for this conversion.
+… [1]
+
+[P2 评分标准 · MS 9]
+4(d)(iii) nucleophilic substitution 〔1〕
+
+页图  pages/w18_22/qp10.png  pages/w18_22/qp12.png  pages/w18_22/ms09.png
+
+────────────────────────────────────────────────────────────────────
+w18_22/Q4(e)(i)  |  9701/22 O/N 2018 Q4(e)(i)  |  2 分
+考纲  17.1 · 18.1
+考法  酮酸还原成二醇共需六个氢
+
+[共用条件 · QP 10]
+4 The diagram shows a reaction sequence starting from ethanal.
+H
+O OH
+HCN and NaCN H₂SO₄(aq) H C
+C P H₃C C H C CO H
+H C H reaction 1 reaction 2 reaction 3 2
+3
+CO₂H H
+ethanal
+Q R
+reaction 4
+O
+C
+H₃C CO₂H
+S
+
+[QP 13]
+(e) (i) Compound S, CH₃COCO₂H, can be reduced by LiAl H₄.
+Complete the equation using structural formulae to represent this reaction.
+Use [H] to represent the reducing agent.
+CH₃COCO₂H + … [2]
+Other reducing agents containing Group 1 metal cations include LiBH₄, NaBH₄ and KBH₄.
+The strength of the reducing agent depends on the size of its cation.
+
+[P2 评分标准 · MS 9]
+4(e)(i) CH3COCO2H + 6[H] → CH3CHOHCH2OH + H2O 〔2〕
+M1 correct organic product CH3CHOHCH2OH [1]
+M2 [H] present as reactant with H2O as product and balancing [1]
+
+页图  pages/w18_22/qp10.png  pages/w18_22/qp13.png  pages/w18_22/ms09.png
+
+────────────────────────────────────────────────────────────────────
+w18_22/Q4(e)(ii)  |  9701/22 O/N 2018 Q4(e)(ii)  |  1 分
+考纲  1.3
+考法  钠离子排布最外为满的第二层
+
+[共用条件 · QP 10]
+4 The diagram shows a reaction sequence starting from ethanal.
+H
+O OH
+HCN and NaCN H₂SO₄(aq) H C
+C P H₃C C H C CO H
+H C H reaction 1 reaction 2 reaction 3 2
+3
+CO₂H H
+ethanal
+Q R
+reaction 4
+O
+C
+H₃C CO₂H
+S
+
+[QP 13]
+(ii) Give the electronic configuration of the Na⁺ cation.
+1s² … [1]
+
+[P2 评分标准 · MS 9]
+4(e)(ii) 1s² 2s² 2p⁶ (3s⁰) 〔1〕
+
+页图  pages/w18_22/qp10.png  pages/w18_22/qp13.png  pages/w18_22/ms09.png
+
+────────────────────────────────────────────────────────────────────
+w18_22/Q4(e)(iii)  |  9701/22 O/N 2018 Q4(e)(iii)  |  1 分
+考纲  1.1
+考法  第一族向下阳离子电子层增多半径增大
+
+[共用条件 · QP 10]
+4 The diagram shows a reaction sequence starting from ethanal.
+H
+O OH
+HCN and NaCN H₂SO₄(aq) H C
+C P H₃C C H C CO H
+H C H reaction 1 reaction 2 reaction 3 2
+3
+CO₂H H
+ethanal
+Q R
+reaction 4
+O
+C
+H₃C CO₂H
+S
+
+[QP 13]
+(iii) Suggest why ionic radius increases down Group 1.
+… [1]
+
+[P2 评分标准 · MS 10]
+4(e)(iii) Ions/elements have more shells / energy levels (as the group is descended) 〔1〕
+
+页图  pages/w18_22/qp10.png  pages/w18_22/qp13.png  pages/w18_22/ms10.png

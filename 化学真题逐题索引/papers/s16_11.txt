@@ -1,0 +1,831 @@
+9701/11 M/J 2016  |  P1  |  40 marks on QP
+QP  pdf/9701_s16_qp_11.pdf
+MS  pdf/9701_s16_ms_11.pdf
+题卷与 MS 由 PDF 文本层转写。结构式、弯箭头、上下标、分式、图谱及表格位置请核对页图。
+页码从 1 开始。页图路径相对索引根目录。〔数字〕为 MS 分值栏，题面分数保留原印刷值。
+
+────────────────────────────────────────────────────────────────────
+s16_11/Q1  |  9701/11 M/J 2016 Q1  |  1 分
+考纲  X
+考法  溴原子化由半摩尔液溴生成气态原子
+
+[QP 2]
+1 Which equation shows the reaction that occurs during the standard enthalpy change of
+atomisation of bromine?
+A Br2(l) → 2Br(g)
+B Br2(g) → 2Br(g)
+C ½ Br2(l) → Br(g)
+D ½ Br2(g) → Br(g)
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s16_11/qp02.png  pages/s16_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s16_11/Q2  |  9701/11 M/J 2016 Q2  |  1 分
+考纲  3.4
+考法  氯化铝二聚体含两个配位键
+
+[QP 2]
+2 What is the correct number of bonds of each type in the Al2Cl6 molecule?
+covalent co-ordinate
+(dative covalent)
+A 6 1
+B 6 2
+C 7 0
+D 7 1
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s16_11/qp02.png  pages/s16_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s16_11/Q3  |  9701/11 M/J 2016 Q3  |  1 分
+考纲  2.3
+考法  四乙基铅中八个碳计质量分数
+
+[QP 2]
+3 Tetraethyl lead, Pb(C2H5)4, has been used as a petrol additive.
+What is the percentage by mass of carbon in tetraethyl lead?
+A 10.2 B 14.9 C 29.7 D 32.0
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s16_11/qp02.png  pages/s16_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s16_11/Q4  |  9701/11 M/J 2016 Q4  |  1 分
+考纲  1.2
+考法  核反应按质量数与核电荷守恒求同位素
+
+[QP 3]
+4 When nuclear reactions take place, the elements produced are different from the elements that
+reacted. Nuclear equations, such as the one below, are used to represent the changes that
+occur.
+²³⁵₉₂U + ¹₀n → ¹⁴⁴₅₆Ba + ⁸⁹₃₆Kr + 3₀¹n
+The nucleon (mass) number total is constant at 236 and the proton number total is constant
+at 92.
+In another nuclear reaction, uranium-238 is reacted with deuterium atoms, ²₁H. An isotope of a
+new element, J, is formed as well as two neutrons.
+²³⁸₉₂U + ²₁H → J + 2₀¹n
+What is isotope J?
+A ²³⁸Np B ²³⁸Pu C ²⁴⁰Np D ²⁴⁰Pu
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s16_11/qp03.png  pages/s16_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s16_11/Q5  |  9701/11 M/J 2016 Q5  |  1 分
+考纲  3.7
+考法  二碳一氧分子扣除成键电子求孤对
+
+[QP 3]
+5 Dicarbon monoxide, C2O, is found in dust clouds in space. The structure of this molecule is
+C=C=O. The molecule contains no unpaired electrons.
+How many lone pairs of electrons are present in a molecule of C2O?
+A 1 B 2 C 3 D 4
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s16_11/qp03.png  pages/s16_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s16_11/Q6  |  9701/11 M/J 2016 Q6  |  1 分
+考纲  2.4
+考法  氧化铝单独耗碱两氧化物共同耗酸
+
+[QP 3]
+6 A white powder is known to be a mixture of magnesium oxide and aluminium oxide.
+100cm³ of 2moldm⁻³ NaOH(aq) is just sufficient to cause the aluminium oxide in x grams of the
+mixture to dissolve.
+The reaction occurring is Al2O3 + 2OH⁻ + 3H2O → 2Al(OH)4⁻.
+800cm³ of 2moldm⁻³ HCl(aq) is just sufficient to cause all of the oxide in x grams of the mixture
+to dissolve.
+The reactions occurring are Al2O3 + 6H⁺ → 2Al³⁺ + 3H2O
+and MgO + 2H⁺ → Mg²⁺ + H2O.
+How many moles of each oxide are present in x grams of the mixture?
+aluminium magnesium
+oxide oxide
+A 0.05 0.25
+B 0.05 0.50
+C 0.10 0.25
+D 0.10 0.50
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s16_11/qp03.png  pages/s16_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s16_11/Q7  |  9701/11 M/J 2016 Q7  |  1 分
+考纲  3.6
+考法  水能形成分子间氢键而硫化氢不能
+
+[QP 4]
+7 At room temperature and pressure, H2O is a liquid and H2S is a gas.
+What is the reason for this difference?
+A O has higher first and second ionisation energies than S.
+B The covalent bond between O and H is stronger than the covalent bond between S and H.
+C There is significant hydrogen bonding between H2O molecules but not between H2S
+molecules.
+D The instantaneous dipole-induced dipole forces between H2O molecules are stronger than
+the instantaneous dipole-induced dipole forces between H2S molecules.
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s16_11/qp04.png  pages/s16_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s16_11/Q8  |  9701/11 M/J 2016 Q8  |  1 分
+考纲  5.1
+考法  五氯化磷分解断磷氯键形成氯氯键
+
+[QP 4]
+8 Gaseous phosphorus pentachloride can be decomposed into gaseous phosphorus trichloride and
+chlorine by heating. The table gives the bond energies.
+bond bond energy/kJmol⁻¹
+P–Cl (in both chlorides) 330
+Cl–Cl 242
+What is the enthalpy change for the decomposition of PCl5 to PCl3 and Cl2?
+A –418kJmol⁻¹
+B –88kJmol⁻¹
+C +88kJmol⁻¹
+D +418kJmol⁻¹
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s16_11/qp04.png  pages/s16_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s16_11/Q9  |  9701/11 M/J 2016 Q9  |  1 分
+考纲  7.1
+考法  银离子氧化亚铁求平衡常数略去固体银
+
+[QP 4]
+9 An aqueous solution was prepared containing a mixture of 1.0mol of AgNO3 and 1.0mol of
+FeSO4 in 1.00dm³ of water. When equilibrium was established, there was 0.44mol of Ag⁺(aq) in
+the mixture.
+Ag⁺(aq) + Fe²⁺(aq) Ag(s) + Fe³⁺(aq)
+What is the numerical value of Kc?
+A 0.62 B 1.40 C 1.62 D 2.89
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s16_11/qp04.png  pages/s16_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s16_11/Q10  |  9701/11 M/J 2016 Q10  |  1 分
+考纲  7.1
+考法  甲烷化按气体系数差求分压常数单位
+
+[QP 4]
+10 The equation for the reaction between carbon monoxide and hydrogen is shown.
+CO(g) + 3H2(g) CH4(g) + H2O(g)
+What are the units of Kp for this reaction?
+A kPa B kPa⁻¹ C kPa² D kPa⁻²
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s16_11/qp04.png  pages/s16_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s16_11/Q11  |  9701/11 M/J 2016 Q11  |  1 分
+考纲  8.3
+考法  酶专一性指适用底物范围窄
+
+[QP 5]
+11 Enzymes are biological catalysts. Many enzymes show specificity. An example of an enzyme
+which shows specificity is glucokinase. Glucokinase is involved in the metabolism of glucose.
+What does specificity mean in this context?
+A Glucokinase is most effective as a catalyst over a narrow pH range.
+B Glucokinase is most effective as a catalyst over a narrow range of temperatures.
+C Glucokinase only operates on a narrow range of substrate molecules.
+D Glucokinase provides an alternative route for the reactions it catalyses.
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s16_11/qp05.png  pages/s16_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s16_11/Q12  |  9701/11 M/J 2016 Q12  |  1 分
+考纲  9.1
+考法  氯离子比钠离子多一层电子
+
+[QP 5]
+12 Why is the ionic radius of a chloride ion larger than the ionic radius of a sodium ion?
+A A chloride ion has one more occupied electron shell than a sodium ion.
+B Chlorine has a higher proton number than sodium.
+C Ionic radius increases regularly across the third period.
+D Sodium is a metal, chlorine is a non-metal.
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s16_11/qp05.png  pages/s16_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s16_11/Q13  |  9701/11 M/J 2016 Q13  |  1 分
+考纲  9.1
+考法  由第三周期半径及电离能辨认磷氯
+
+[QP 5]
+13 Elements D and E are both in Period 3. Element D has the smallest atomic radius in Period 3.
+There are only two elements in Period 3 which have a lower melting point than element E.
+Elements D and E react together to form compound L.
+Which compound could be L?
+A MgCl2 B MgS C Na2S D PCl3
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s16_11/qp05.png  pages/s16_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s16_11/Q14  |  9701/11 M/J 2016 Q14  |  1 分
+考纲  10.1
+考法  氢氧化物溶解度与冷水反应区分钡镁
+
+[QP 5]
+14 X and Y are both Group 2 metals.
+X and Y both form hydroxide compounds, but X(OH)2 is more soluble in water than Y(OH)2.
+If a piece of metal Y is put into cold water a very slow reaction occurs, and only a very few, small
+hydrogen bubbles can be seen.
+What could be the identities of X and Y?
+X Y
+A barium magnesium
+B barium strontium
+C calcium strontium
+D magnesium calcium
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s16_11/qp05.png  pages/s16_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s16_11/Q15  |  9701/11 M/J 2016 Q15  |  1 分
+考纲  11.3
+考法  碘离子还原性强能还原浓硫酸
+
+[QP 6]
+15 The solids sodium chloride and sodium iodide both react with concentrated sulfuric acid at room
+temperature.
+With NaCl, the products are NaHSO4 and HCl.
+With NaI, the products are NaHSO4, HI, I2, SO2, H2O, S and H2S.
+What is the best explanation for this difference in products?
+A Chloride ions will displace iodine from solution.
+B Hydrogen chloride is more volatile than hydrogen iodide.
+C Iodide ions are better reducing agents than chloride ions.
+D Sulfuric acid is able to act as a dehydrating agent with NaI.
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s16_11/qp06.png  pages/s16_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s16_11/Q16  |  9701/11 M/J 2016 Q16  |  1 分
+考纲  10.1
+考法  熟石灰中和土壤酸性改善生长
+
+[QP 6]
+16 In some areas lime, Ca(OH)2, is added to soil to improve crop growth.
+Which statement correctly describes a reason why lime improves crop growth?
+A Lime acts as a catalyst which speeds up the release of nitrates into the soil.
+B Lime is an effective pesticide and protects the plants from damage.
+C Lime is used to reduce the acidity of the soil.
+D Lime lowers the pH of the soil.
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s16_11/qp06.png  pages/s16_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s16_11/Q17  |  9701/11 M/J 2016 Q17  |  1 分
+考纲  2.4
+考法  由岩样耗酸量求碳酸钙质量分数
+
+[QP 6]
+17 A piece of rock has a mass of 2.00g. It contains calcium carbonate, but no other basic
+substances. It neutralises exactly 36.0cm³ of 0.500moldm⁻³ hydrochloric acid.
+What is the percentage of calcium carbonate in the 2.00g piece of rock?
+A 22.5% B 45.0% C 72.0% D 90.1%
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s16_11/qp06.png  pages/s16_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s16_11/Q18  |  9701/11 M/J 2016 Q18  |  1 分
+考纲  12.1
+考法  铵离子加氢氧化钠加热释放氨
+
+[QP 6]
+18 Which statement about the ammonia molecule and/or the ammonium ion is correct?
+A Ammonia molecules are basic because they can donate H⁺ ions.
+B Ammonium ions are basic because they can accept H⁺ ions.
+C If ammonium ions are heated with NaOH(aq), ammonia molecules are formed.
+D The bond angle in NH4⁺ is 2.5° less than the bond angle in NH3.
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s16_11/qp06.png  pages/s16_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s16_11/Q19  |  9701/11 M/J 2016 Q19  |  1 分
+考纲  12.1
+考法  催化转化器消耗一氧化氮减轻酸雨
+
+[QP 6]
+19 Which reaction does not contribute to the problem of acid rain?
+A the combustion of fossil fuels
+B the oxidation of sulfur dioxide to sulfur trioxide catalysed by nitrogen dioxide
+C the reaction between nitrogen monoxide and carbon monoxide in a catalytic converter
+D the reaction of sulfur trioxide with water
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s16_11/qp06.png  pages/s16_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s16_11/Q20  |  9701/11 M/J 2016 Q20  |  1 分
+考纲  13.4 · 13.3
+考法  环烯醛添甲基找五个位置并数π电子
+
+[QP 7]
+20 The diagrams show two different compounds.
+O O
+1 2
+What is
+● the total number of structural isomers, including compound 2, that could be formed
+by adding a second methyl group to the ring of compound 1,
+● the number of π electrons in each compound?
+number of number of
+isomers π electrons
+A 3 2
+B 3 4
+C 5 2
+D 5 4
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s16_11/qp07.png  pages/s16_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s16_11/Q21  |  9701/11 M/J 2016 Q21  |  1 分
+考纲  18.2 · 3.6
+考法  甲酸丙酯缺少羧酸间氢键沸点低
+
+[QP 7]
+21 The structural formula of compound X is shown below.
+O
+CH₃CH₂CH₂OC
+H
+compound X
+What is the name of compound X and how does its boiling point compare with that of butanoic
+acid?
+name of X boiling point of X
+A methyl propanoate higher than butanoic acid
+B methyl propanoate lower than butanoic acid
+C propyl methanoate higher than butanoic acid
+D propyl methanoate lower than butanoic acid
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s16_11/qp07.png  pages/s16_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s16_11/Q22  |  9701/11 M/J 2016 Q22  |  1 分
+考纲  6.1 · 14.2
+考法  丙烯加溴时溴降价碳升价
+
+[QP 8]
+22 Which pair of reagents will take part in a redox reaction?
+A CH3CHCH2 + Br2
+B CH3CH2CH2OH + concentrated H3PO4
+C CH3COCH3 + HCN
+D HCO2C2H5 + dilute H2SO4
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s16_11/qp08.png  pages/s16_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s16_11/Q23  |  9701/11 M/J 2016 Q23  |  1 分
+考纲  14.1
+考法  戊烷三类氢对应三种首次链增长
+
+[QP 8]
+23 The first propagation step in the reaction between methane and chlorine is shown.
+CH4 + Cl• → CH3• + HCl
+How many different first propagation steps are possible in the reaction between pentane and
+chlorine?
+A 2 B 3 C 4 D 5
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s16_11/qp08.png  pages/s16_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s16_11/Q24  |  9701/11 M/J 2016 Q24  |  1 分
+考纲  16.1
+考法  温和氧化得醛反推正丁醇
+
+[QP 8]
+24 Alcohol Y gives product Z after mild oxidation. Z gives a positive result with Tollens’ reagent and
+with 2,4-dinitrophenylhydrazine reagent.
+What could be the identity of alcohol Y?
+A butan-1-ol
+B butan-2-ol
+C butan-2,3-diol
+D 2-methylbutan-2-ol
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s16_11/qp08.png  pages/s16_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s16_11/Q25  |  9701/11 M/J 2016 Q25  |  1 分
+考纲  15.1
+考法  碳氯键更强需加热回流水解
+
+[QP 8]
+25 A student prepares pentan-1-ol by the alkaline hydrolysis of 1-iodopentane. She gently warms the
+reaction mixture for 20 minutes.
+CH3CH2CH2CH2CH2I + OH⁻ → CH3CH2CH2CH2CH2OH + I⁻
+When the student uses 1-chloropentane to prepare the same alcohol she has to change the
+condition of the reaction.
+Which change in condition should she use and what is the correct reason for its use?
+change in condition reason
+A heat under reflux C–Cl bond is more polar than the C–I bond
+B heat under reflux C–Cl bond is stronger than the C–I bond
+C room temperature C–Cl bond is more polar than the C–I bond
+D room temperature C–Cl bond is shorter than the C–I bond
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s16_11/qp08.png  pages/s16_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s16_11/Q26  |  9701/11 M/J 2016 Q26  |  1 分
+考纲  18.1 · 16.1
+考法  钠可与苹果酸的醇羟基和羧基都反应
+
+[QP 9]
+26 Malic acid is found in apples.
+OH
+H C CH₂CO₂H
+CO₂H
+malic acid
+Which reagent will react with all three –OH groups present in the malic acid molecule?
+A ethanol in the presence of concentrated sulfuric acid
+B potassium hydroxide
+C sodium
+D sodium carbonate
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s16_11/qp09.png  pages/s16_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s16_11/Q27  |  9701/11 M/J 2016 Q27  |  1 分
+考纲  18.2
+考法  六元内酯开环还原五碳羟基酸结构
+
+[QP 9]
+27 Cyclic esters are also known as lactones. Delta lactone is used as a solvent and in the
+manufacture of polyesters.
+O
+O
+delta lactone
+From which compound could delta lactone be made by a single reaction?
+A HOCH2CH2CH2CH2CHO
+B HOCH2CH2CH2CH2CO2H
+C HOCH2CH2CH2CH2CH2OH
+D HOCH2CH2CH2CH2CH2CO2H
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s16_11/qp09.png  pages/s16_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s16_11/Q28  |  9701/11 M/J 2016 Q28  |  1 分
+考纲  17.1
+考法  乙醛和丙酮碘仿试验都阳性
+
+[QP 9]
+28 Which reagent cannot be used to distinguish between ethanal and propanone?
+A acidified sodium dichromate(VI) solution
+B alkaline aqueous iodine
+C cold acidified potassium manganate(VII) solution
+D Fehling’s reagent
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s16_11/qp09.png  pages/s16_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s16_11/Q29  |  9701/11 M/J 2016 Q29  |  1 分
+考纲  18.2
+考法  酯酸解得丁酸与支链伯醇
+
+[QP 10]
+29 The ester CH3CH2CH2CO2CH2CH(CH3)2 was hydrolysed under acidic conditions.
+What are the organic products of this hydrolysis?
+A butanoic acid and 2-methylpropan-1-ol
+B butanoic acid and 2-methylpropan-2-ol
+C butan-1-ol and 2-methylpropanoic acid
+D propanoic acid and 2-methylpropan-1-ol
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s16_11/qp10.png  pages/s16_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s16_11/Q30  |  9701/11 M/J 2016 Q30  |  1 分
+考纲  13.4 · 14.2
+考法  两处烯键仅一处顺反，加溴得三手性碳
+
+[QP 10]
+30 Geranyl ethanoate is present in ginger and cocoa, and is used in shampoos and soaps as a
+perfume. It reacts with an excess of bromine in an organic solvent to give X, a bromo-derivative.
+O
+Br₂
+O bromo-derivative
+geranyl ethanoate X
+Including geranyl ethanoate, how many cis-trans isomers are there of geranyl ethanoate, and
+how many chiral centres are there in X?
+cis-trans isomers chiral centres
+in X
+A 2 3
+B 2 4
+C 4 3
+D 4 4
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s16_11/qp10.png  pages/s16_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s16_11/Q31  |  9701/11 M/J 2016 Q31  |  1 分
+考纲  1.1
+考法  氩钙钾逐项核对十八电子二十中子
+
+[共用条件 · QP 11]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 11]
+31 X is a particle with 18 electrons and 20 neutrons.
+What could be the symbol of X?
+1 ³⁸₁₈Ar
+2 ⁴⁰₂₀Ca²⁺
+3 ³⁹₁₉K⁺
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s16_11/qp11.png  pages/s16_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s16_11/Q32  |  9701/11 M/J 2016 Q32  |  1 分
+考纲  4.1
+考法  理想气体粒子忽略自身体积和引力
+
+[共用条件 · QP 11]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 11]
+32 What are basic assumptions of the kinetic theory as applied to an ideal gas?
+1 Gas particles are in continuous random motion.
+2 Gas particles experience no intermolecular forces.
+3 The volume of each gas particle is zero.
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s16_11/qp11.png  pages/s16_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s16_11/Q33  |  9701/11 M/J 2016 Q33  |  1 分
+考纲  6.1
+考法  溴水歧化平衡仍含零价溴
+
+[共用条件 · QP 11]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 11]
+33 Bromine reacts with water.
+Br2 + H2O HOBr + HBr
+Which oxidation states of bromine are present in the equilibrium mixture?
+1 +3
+2 0
+3 –1
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s16_11/qp11.png  pages/s16_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s16_11/Q34  |  9701/11 M/J 2016 Q34  |  1 分
+考纲  9.2
+考法  铝硅磷氯化物少量水中水解放酸雾
+
+[共用条件 · QP 12]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 12]
+34 A little water is added to each of the following compounds and the mixture warmed.
+For which compounds will an acidic gas be evolved?
+1 aluminium chloride
+2 silicon tetrachloride
+3 phosphorous pentachloride
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s16_11/qp12.png  pages/s16_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s16_11/Q35  |  9701/11 M/J 2016 Q35  |  1 分
+考纲  11.2
+考法  砹氧化性弱且氢化物热稳定性低
+
+[共用条件 · QP 12]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 12]
+35 The element astatine, At, is below iodine in Group 17 of the Periodic Table.
+Which statements concerning At are likely to be correct?
+1 It is a dark-coloured solid at room temperature.
+2 It is a more powerful oxidising agent than iodine.
+3 Its hydride is thermally stable.
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s16_11/qp12.png  pages/s16_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s16_11/Q36  |  9701/11 M/J 2016 Q36  |  1 分
+考纲  15.1
+考法  溴丁烷可消去水解及自由基取代
+
+[共用条件 · QP 12]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 12]
+36 Which types of reaction can occur with 1-bromobutane?
+1 elimination
+2 hydrolysis
+3 free radical substitution
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s16_11/qp12.png  pages/s16_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s16_11/Q37  |  9701/11 M/J 2016 Q37  |  1 分
+考纲  8.2
+考法  区分升温改分布与催化移能垒
+
+[共用条件 · QP 12]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 13]
+37 The equation shows a gas phase reaction.
+X(g) → 2Y(g)
+The diagram shows the Boltzmann distribution of a fixed mass of X(g) at temperature T in the
+absence of a catalyst. The line EA indicates the activation energy.
+proportion of
+molecules
+with a given
+energy
+00
+EA
+molecular energy
+Which diagrams correctly show the effect of the following changes made separately and
+independently?
+1 adding a catalyst
+proportion of
+molecules
+with a given
+energy
+00
+EA
+molecular energy
+2 increasing the pressure of X(g)
+proportion of
+molecules
+with a given
+energy
+00
+EA
+molecular energy
+3 increasing the temperature of X(g)
+proportion of temperature T'
+molecules (T' > T)
+with a given temperature T
+energy
+00
+EA
+molecular energy
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s16_11/qp12.png  pages/s16_11/qp13.png  pages/s16_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s16_11/Q38  |  9701/11 M/J 2016 Q38  |  1 分
+考纲  20.1
+考法  环己烯加聚保留原双键两碳在环内
+
+[共用条件 · QP 14]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 14]
+38 The diagram shows the structure of cyclohexene.
+cyclohexene
+Which structures could be formed by addition reactions with cyclohexene as the only reactant?
+1 2 3
+n n
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s16_11/qp14.png  pages/s16_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s16_11/Q39  |  9701/11 M/J 2016 Q39  |  1 分
+考纲  21.1 · 16.1 · 17.1 · 19.2
+考法  乙醇控氧化成醛后加氰再水解酸化
+
+[共用条件 · QP 14]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 14]
+39 Several steps are involved in the synthesis of 2-hydroxypropanoic acid from ethanol.
+C2H5OH → → → CH3CH(OH)CO2H
+Which statements concerning this synthesis are correct?
+1 The chain length can be increased during a step involving reaction between HCN and an
+aldehyde.
+2 The carboxyl group can be made by hydrolysis of a nitrile by boiling with NaOH(aq) and then
+acidifying.
+3 The ethanol should be first oxidised by heating it under reflux with an excess of acidified
+potassium dichromate(VI).
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s16_11/qp14.png  pages/s16_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s16_11/Q40  |  9701/11 M/J 2016 Q40  |  1 分
+考纲  18.2 · 20.1
+考法  加聚物侧链酯基可酸解或碱解
+
+[共用条件 · QP 14]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 15]
+40 The diagram shows the structure of an addition polymer, X.
+CH₃ H CH₃ H CH₃ H
+C C C C C C
+H CO₂CH₃ H CO₂CH₃ H CO₂CH₃
+Which reagents react with polymer X?
+1 aqueous sulfuric acid
+2 aqueous sodium hydroxide
+3 sodium
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s16_11/qp14.png  pages/s16_11/qp15.png  pages/s16_11/ms02.png

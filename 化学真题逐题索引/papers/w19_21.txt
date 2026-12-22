@@ -1,0 +1,901 @@
+9701/21 O/N 2019  |  P2  |  60 marks on QP
+QP  pdf/9701_w19_qp_21.pdf
+MS  pdf/9701_w19_ms_21.pdf
+题卷与 MS 由 PDF 文本层转写。结构式、弯箭头、上下标、分式、图谱及表格位置请核对页图。
+页码从 1 开始。页图路径相对索引根目录。〔数字〕为 MS 分值栏，题面分数保留原印刷值。
+
+────────────────────────────────────────────────────────────────────
+w19_21/Q1(a)(i)  |  9701/21 O/N 2019 Q1(a)(i)  |  1 分
+考纲  6.1
+考法  MnO₂使氯离子从负一升零故作氧化剂
+
+[共用条件 · QP 2]
+1 (a) Chlorine can be prepared using the following reaction.
+MnO₂(s) + 4HCl (aq) → MnCl₂(aq) + 2H₂O(l) + Cl₂(g)
+
+[QP 2]
+(i) Explain why MnO₂(s) is described as an oxidising agent in this reaction.
+Refer to oxidation numbers in your answer.
+… [1]
+
+[P2 评分标准 · MS 4]
+1(a)(ii) It oxidises chlorine from –1 to 0 〔1〕
+
+页图  pages/w19_21/qp02.png  pages/w19_21/ms04.png
+
+────────────────────────────────────────────────────────────────────
+w19_21/Q1(a)(ii)  |  9701/21 O/N 2019 Q1(a)(ii)  |  1 分
+考纲  11.2
+考法  可观察到冒泡并释放黄绿色气体
+
+[共用条件 · QP 2]
+1 (a) Chlorine can be prepared using the following reaction.
+MnO₂(s) + 4HCl (aq) → MnCl₂(aq) + 2H₂O(l) + Cl₂(g)
+
+[QP 2]
+(ii) State what you would observe during this reaction.
+… [1]
+
+[P2 评分标准 · MS 4]
+1(a)(ii) effervescence / fizzing / bubbling 〔1〕
+OR
+green gas formed
+OR
+solid dissolves / disappears / soluble
+
+页图  pages/w19_21/qp02.png  pages/w19_21/ms04.png
+
+────────────────────────────────────────────────────────────────────
+w19_21/Q1(b)  |  9701/21 O/N 2019 Q1(b)  |  3 分
+考纲  11.1
+考法  卤素族内挥发性降低原因
+
+[QP 2]
+(b) The halogens chlorine, bromine and iodine are all volatile elements.
+State and explain the trend in volatility down Group 17.
+… [3]
+
+[P2 评分标准 · MS 4]
+1(b) M1: decreases (down the group) 〔3〕
+M2: increasing induced dipoles
+M3: greater number of electrons
+
+页图  pages/w19_21/qp02.png  pages/w19_21/ms04.png
+
+────────────────────────────────────────────────────────────────────
+w19_21/Q1(c)(i)  |  9701/21 O/N 2019 Q1(c)(i)  |  2 分
+考纲  11.4
+考法  冷碱中氯气歧化生成氯化钠和次氯酸钠
+
+[共用条件 · QP 2]
+(c) Chlorine undergoes disproportionation during many chemical reactions.
+
+[QP 2]
+(i) Write an equation for the reaction of chlorine with cold aqueous sodium hydroxide, NaOH.
+Explain why it is a disproportionation reaction.
+equation …
+explanation …
+[2]
+
+[P2 评分标准 · MS 4]
+1(c)(i) M1: Cl 2 + 2NaOH → NaCl + NaClO + H2O 〔2〕
+M2: chlorine is oxidised and reduced
+
+页图  pages/w19_21/qp02.png  pages/w19_21/ms04.png
+
+────────────────────────────────────────────────────────────────────
+w19_21/Q1(c)(ii)  |  9701/21 O/N 2019 Q1(c)(ii)  |  1 分
+考纲  11.4
+考法  改用热碱含氧盐变为氯酸钠
+
+[共用条件 · QP 2]
+(c) Chlorine undergoes disproportionation during many chemical reactions.
+
+[QP 2]
+(ii) One of the products of the reaction of chlorine with hot aqueous sodium hydroxide differs
+from those in (c)(i).
+Identify the compound that is formed in this reaction that is different from that formed in the
+reaction in (c)(i).
+… [1]
+
+[P2 评分标准 · MS 4]
+1(c)(ii) NaClO3 / sodium chlorate(V) 〔1〕
+
+页图  pages/w19_21/qp02.png  pages/w19_21/ms04.png
+
+────────────────────────────────────────────────────────────────────
+w19_21/Q1(d)  |  9701/21 O/N 2019 Q1(d)  |  2 分
+考纲  11.4
+考法  氯入水生成次氯酸杀灭细菌
+
+[QP 3]
+(d) State and explain the use of chlorine in water purification.
+… [2]
+
+[P2 评分标准 · MS 4]
+1(d) M1: chloric(I) acid / hypochlorous acid / HClO 〔2〕
+M2: kills bacteria / micro-organisms / microbes
+
+页图  pages/w19_21/qp03.png  pages/w19_21/ms04.png
+
+────────────────────────────────────────────────────────────────────
+w19_21/Q1(e)(i)  |  9701/21 O/N 2019 Q1(e)(i)  |  1 分
+考纲  14.1
+考法  日光或紫外光引发乙烷氯代
+
+[共用条件 · QP 3]
+(e) Under certain conditions, chlorine undergoes a free-radical substitution reaction with ethane.
+
+[QP 3]
+(i) State the conditions required to initiate this reaction.
+… [1]
+
+[P2 评分标准 · MS 4]
+1(e)(i) ultra-violet (light) / sunlight 〔1〕
+
+页图  pages/w19_21/qp03.png  pages/w19_21/ms04.png
+
+────────────────────────────────────────────────────────────────────
+w19_21/Q1(e)(ii)  |  9701/21 O/N 2019 Q1(e)(ii)  |  1 分
+考纲  14.1
+考法  乙烷与氯气生成氯乙烷及HCl
+
+[共用条件 · QP 3]
+(e) Under certain conditions, chlorine undergoes a free-radical substitution reaction with ethane.
+
+[QP 3]
+(ii) Write the overall equation for this free-radical substitution reaction.
+… [1]
+
+[P2 评分标准 · MS 4]
+1(e)(ii) C2H6 + Cl2 → C2H5Cl + HCl 〔1〕
+
+页图  pages/w19_21/qp03.png  pages/w19_21/ms04.png
+
+────────────────────────────────────────────────────────────────────
+w19_21/Q2(a)  |  9701/21 O/N 2019 Q2(a)  |  2 分
+考纲  9.2
+考法  钠镁铝氧化物为离子晶体，石英巨型共价，SO₃分子型
+
+[QP 4]
+2 (a) Complete the table to give details of the type of bonding and structure shown by some of the
+oxides of Period 3 elements.
+Na₂O MgO Al₂O₃ SiO₂ SO₃
+boiling point / °C 1275 3670 2977 2950 45
+nature of oxide basic basic amphoteric acidic acidic
+bonding
+structure
+[2]
+
+[P2 评分标准 · MS 5]
+2(a) Na2O MgO Al2O3 SiO2 SO3 〔2〕
+ionic ionic ionic covalent covalent
+giant giant giant giant / macro- simple / molecular
+molecular
+Award one mark for each correct row.
+
+页图  pages/w19_21/qp04.png  pages/w19_21/ms05.png
+
+────────────────────────────────────────────────────────────────────
+w19_21/Q2(b)(i)  |  9701/21 O/N 2019 Q2(b)(i)  |  3 分
+考纲  4.2
+考法  石英需断强共价键，SO₃只克服弱分子间力
+
+[QP 4]
+(b) (i) Explain why the boiling point of SiO₂ is much higher than the boiling point of SO₃.
+… [3]
+
+[P2 评分标准 · MS 5]
+2(b)(i) M1 SiO2 has a network of strong bonds / SiO2 has many strong bonds 〔3〕
+M2 SO3 has weak intermolecular forces
+OR
+weak VdW forces (between molecules)
+M3 high(er) / more energy required to break bonds than overcome forces (between molecules)
+
+页图  pages/w19_21/qp04.png  pages/w19_21/ms05.png
+
+────────────────────────────────────────────────────────────────────
+w19_21/Q2(b)(ii)  |  9701/21 O/N 2019 Q2(b)(ii)  |  3 分
+考纲  9.2
+考法  两性氧化铝分别写与盐酸和烧碱反应
+
+[QP 4]
+(ii) Al₂O₃ is an amphoteric oxide.
+Explain what is meant by the term amphoteric. Use chemical equations to illustrate your
+answer.
+… [3]
+
+[P2 评分标准 · MS 5]
+2(b)(ii) M1: reacts with both acid and base / alkali 〔3〕
+M2: use any equation with Al2O3 and an acid, e.g. Al2O3 + 6HCl → 2AlCl3 + 3H2O
+M3: use any equation with Al 2O3 and a base / alkali, e.g. Al2O3 + 2NaOH + 3H2O → 2NaAl(OH)4
+
+页图  pages/w19_21/qp04.png  pages/w19_21/ms05.png
+
+────────────────────────────────────────────────────────────────────
+w19_21/Q2(b)(iii)  |  9701/21 O/N 2019 Q2(b)(iii)  |  1 分
+考纲  9.2
+考法  氧化铝反应可观察固体溶解
+
+[QP 4]
+(iii) State what you would observe when a small sample of Na₂O is placed in water.
+… [1]
+
+[P2 评分标准 · MS 5]
+2(b)(iii) solid dissolves / disappears 〔1〕
+OR
+gets warm / hot
+
+页图  pages/w19_21/qp04.png  pages/w19_21/ms05.png
+
+────────────────────────────────────────────────────────────────────
+w19_21/Q2(c)(i)  |  9701/21 O/N 2019 Q2(c)(i)  |  1 分
+考纲  3.5
+考法  六氟化硒六键对八面体
+
+[共用条件 · QP 5]
+(c) Selenium is a Group 16 element which shows similar chemical reactions to sulfur.
+
+[QP 5]
+(i) Selenium reacts with fluorine to form SeF₆ molecules.
+Predict the shape of a molecule of SeF₆.
+… [1]
+
+[P2 评分标准 · MS 5]
+2(c)(i) octahedral 〔1〕
+
+页图  pages/w19_21/qp05.png  pages/w19_21/ms05.png
+
+────────────────────────────────────────────────────────────────────
+w19_21/Q2(c)(ii)  |  9701/21 O/N 2019 Q2(c)(ii)  |  2 分
+考纲  5.1
+考法  断一个硒氧双键形成两个单键求键能
+
+[共用条件 · QP 5]
+(c) Selenium is a Group 16 element which shows similar chemical reactions to sulfur.
+
+[QP 5]
+(ii) The most stable oxide of selenium is SeO₂.
+Gaseous SeO₂ reacts to form a solid polymer, as shown. In the reaction one Se=O is
+replaced by two Se–O to form a polymer.
+O O
+ΔH = –346kJmol⁻¹
+Se Se
+O O
+The bond enthalpy of Se=O is 514 kJ mol⁻¹.
+Use these data to calculate the bond enthalpy, in kJ mol⁻¹, of Se–O.
+bond enthalpy of Se–O = … kJ mol⁻¹
+[2]
+
+[P2 评分标准 · MS 6]
+2(c)(ii) M1: use of the correct expression in terms of specific bond energies. 〔2〕
+(514 – xESe—O = –346)
+M2: use of correct stoichiometry AND correct processing of expression given in M1. Provided the values 514 and 346 are
+used.
+(514 – 2ESe—O = –346)
+= (+)430 (kJ mol⁻¹)
+
+页图  pages/w19_21/qp05.png  pages/w19_21/ms06.png
+
+────────────────────────────────────────────────────────────────────
+w19_21/Q2(c)(iii)  |  9701/21 O/N 2019 Q2(c)(iii)  |  1 分
+考纲  9.3
+考法  类比二氧化硫写硒氧化物与碱反应
+
+[共用条件 · QP 5]
+(c) Selenium is a Group 16 element which shows similar chemical reactions to sulfur.
+
+[QP 5]
+(iii) SeO₂ shows similar chemical reactions to SO₂.
+Suggest an equation to show the reaction of SeO₂ with aqueous sodium hydroxide, NaOH.
+… [1]
+
+[P2 评分标准 · MS 6]
+2(c)(iii) SeO2 + 2NaOH → Na2SeO3 + H2O 〔1〕
+
+页图  pages/w19_21/qp05.png  pages/w19_21/ms06.png
+
+────────────────────────────────────────────────────────────────────
+w19_21/Q3(a)(i)  |  9701/21 O/N 2019 Q3(a)(i)  |  1 分
+考纲  14.1
+考法  长链烃断裂制小分子燃料称裂化
+
+[共用条件 · QP 6]
+3 Crude oil is a natural source of hydrocarbons that are used as fuels.
+(a) Hydrocarbons with low relative molecular mass, Mr, are used as fuels in industry, in the home
+and for transport.
+There is a high demand for the hydrocarbons with low Mr.
+
+[QP 6]
+(i) Name the process by which long-chain hydrocarbons are broken down into shorter-chain
+hydrocarbons.
+… [1]
+
+[P2 评分标准 · MS 6]
+3(a)(i) cracking 〔1〕
+
+页图  pages/w19_21/qp06.png  pages/w19_21/ms06.png
+
+────────────────────────────────────────────────────────────────────
+w19_21/Q3(a)(ii)  |  9701/21 O/N 2019 Q3(a)(ii)  |  1 分
+考纲  5.1
+考法  用燃烧焓解释烃类燃料价值
+
+[共用条件 · QP 6]
+3 Crude oil is a natural source of hydrocarbons that are used as fuels.
+(a) Hydrocarbons with low relative molecular mass, Mr, are used as fuels in industry, in the home
+and for transport.
+There is a high demand for the hydrocarbons with low Mr.
+
+[QP 6]
+(ii) Give one reason why hydrocarbons with low Mr are suitable for use as fuels.
+… [1]
+
+[P2 评分标准 · MS 6]
+3(a)(ii) enthalpy change of combustion / ∆Hc is high / large energy release (per mole / per unit mass) 〔1〕
+OR combust / burn easily
+
+页图  pages/w19_21/qp06.png  pages/w19_21/ms06.png
+
+────────────────────────────────────────────────────────────────────
+w19_21/Q3(a)(iii)  |  9701/21 O/N 2019 Q3(a)(iii)  |  1 分
+考纲  14.1
+考法  丁烯耗四氧生成四份CO和四份水
+
+[共用条件 · QP 6]
+3 Crude oil is a natural source of hydrocarbons that are used as fuels.
+(a) Hydrocarbons with low relative molecular mass, Mr, are used as fuels in industry, in the home
+and for transport.
+There is a high demand for the hydrocarbons with low Mr.
+
+[QP 6]
+(iii) Incomplete combustion of hydrocarbons can release carbon monoxide, CO, into the
+atmosphere.
+Write an equation for the formation of CO from the incomplete combustion of butene,
+C₄H₈.
+… [1]
+
+[P2 评分标准 · MS 6]
+3(a)(iii) C4H8 + 4O2 → 4CO + 4H2O 〔1〕
+
+页图  pages/w19_21/qp06.png  pages/w19_21/ms06.png
+
+────────────────────────────────────────────────────────────────────
+w19_21/Q3(a)(iv)  |  9701/21 O/N 2019 Q3(a)(iv)  |  2 分
+考纲  22.1
+考法  红外光谱比对鉴别燃烧相关物质
+
+[共用条件 · QP 6]
+3 Crude oil is a natural source of hydrocarbons that are used as fuels.
+(a) Hydrocarbons with low relative molecular mass, Mr, are used as fuels in industry, in the home
+and for transport.
+There is a high demand for the hydrocarbons with low Mr.
+
+[QP 6]
+(iv) Identify an analytical technique that can be used to monitor the levels of CO in the
+atmosphere.
+Outline how this analytical technique may be used to monitor the levels of CO.
+… [2]
+
+[P2 评分标准 · MS 6]
+3(a)(iv) M1: infrared spectroscopy 〔2〕
+M2: Compare / measure (characteristic) wavelengths
+
+页图  pages/w19_21/qp06.png  pages/w19_21/ms06.png
+
+────────────────────────────────────────────────────────────────────
+w19_21/Q3(b)(i)  |  9701/21 O/N 2019 Q3(b)(i)  |  2 分
+考纲  2.3
+考法  液态噻吩耗六氧生成四CO₂两液态水和SO₂
+
+[共用条件 · QP 6]
+3 Crude oil is a natural source of hydrocarbons that are used as fuels.
+(b) Thiophene, C₄H₄S(l), is an organic compound that is found as a contaminant in crude oil.
+
+[QP 6]
+(i) Construct the equation for the complete combustion of thiophene, C₄H₄S(l).
+Include state symbols in your answer.
+… [2]
+
+[P2 评分标准 · MS 6]
+3(b)(i) C4H4S(l) + 6O2(g) → 4CO2(g) + 2H2O(l) + SO2(g) 〔2〕
+• correct species
+• balancing
+• state symbols
+Award one mark for two correct bullet points, award two marks for all three correct.
+
+页图  pages/w19_21/qp06.png  pages/w19_21/ms06.png
+
+────────────────────────────────────────────────────────────────────
+w19_21/Q3(b)(ii)  |  9701/21 O/N 2019 Q3(b)(ii)  |  2 分
+考纲  5.1
+考法  燃烧焓按一摩尔物质在氧中完全燃烧定义
+
+[共用条件 · QP 6]
+3 Crude oil is a natural source of hydrocarbons that are used as fuels.
+(b) Thiophene, C₄H₄S(l), is an organic compound that is found as a contaminant in crude oil.
+
+[QP 6]
+(ii) A student carries out an experiment to determine the enthalpy change of combustion of
+C₄H₄S(l).
+Explain the meaning of the term enthalpy change of combustion.
+… [2]
+
+[P2 评分标准 · MS 7]
+3(b)(ii) M1 (enthalpy change when) 1 mol of a substance 〔2〕
+M2 EITHER burns / combusts / reacts in excess air / oxygen
+OR completely burns / combusts / reacts in air / oxygen
+
+页图  pages/w19_21/qp06.png  pages/w19_21/ms07.png
+
+────────────────────────────────────────────────────────────────────
+w19_21/Q3(b)(iii)  |  9701/21 O/N 2019 Q3(b)(iii)  |  2 分
+考纲  5.1
+考法  水200克升温19度，吸热15884焦耳
+
+[共用条件 · QP 6]
+3 Crude oil is a natural source of hydrocarbons that are used as fuels.
+(b) Thiophene, C₄H₄S(l), is an organic compound that is found as a contaminant in crude oil.
+
+[QP 7]
+(iii) The student uses the following apparatus in the experiment.
+thermometer
+copper container
+water
+fuel burner
+containing C₄H₄S(l)
+mass of water in copper container / g 200
+initial temperature of water / °C 18.5
+highest temperature of water / °C 37.5
+Calculate the heat energy released, in J, by the reaction.
+Assume that 4.18 J of heat energy changes the temperature of 1.0 cm³ of water by 1.0 °C.
+Assume no heat is lost to the surroundings.
+heat energy released = … J
+[2]
+
+[P2 评分标准 · MS 7]
+3(b)(iii) M1 m = 200 and ∆T = 37.5–18.5 〔2〕
+M2 Q = mc ∆T = 200 × 4.18 × (37.5 – 18.5) = 15 884 (J)
+
+页图  pages/w19_21/qp06.png  pages/w19_21/qp07.png  pages/w19_21/ms07.png
+
+────────────────────────────────────────────────────────────────────
+w19_21/Q3(b)(iv)  |  9701/21 O/N 2019 Q3(b)(iv)  |  2 分
+考纲  5.1
+考法  热量除0.63除以84.1所得摩尔数并取负换千焦
+
+[共用条件 · QP 6]
+3 Crude oil is a natural source of hydrocarbons that are used as fuels.
+(b) Thiophene, C₄H₄S(l), is an organic compound that is found as a contaminant in crude oil.
+
+[QP 7]
+(iv) The student used 0.63 g of C₄H₄S(l) in the experiment.
+Calculate the enthalpy change of combustion of thiophene, ΔHc(C₄H₄S(l)). Include a sign
+in your answer.
+ΔHc(C₄H₄S(l)) = … kJ mol⁻¹
+[2]
+
+[P2 评分标准 · MS 7]
+3(b)(iv) M1 mol of thiophene used 〔2〕
+= 0.63 / 84.1 OR 7.49(1 082 045) × 10⁻³
+M2 calculation ÷ 1000 AND negative sign
+−(iii) −(iii)
+∆Hc = ÷n = ÷(0.63 / 84.1)
+1000 21000
+= –2120 (–2120.39) (kJ mol⁻¹)
+
+页图  pages/w19_21/qp06.png  pages/w19_21/qp07.png  pages/w19_21/ms07.png
+
+────────────────────────────────────────────────────────────────────
+w19_21/Q4(a)(i)  |  9701/21 O/N 2019 Q4(a)(i)  |  1 分
+考纲  13.1
+考法  醛碳一号得2,2-二甲基丙醛
+
+[共用条件 · QP 8]
+4 (CH₃)₃CCHO is used in the synthesis of some antibiotics.
+
+[QP 8]
+(a) (i) Give the name of (CH₃)₃CCHO.
+… [1]
+
+[P2 评分标准 · MS 7]
+4(a)(i) (2,2–)dimethylpropanal 〔1〕
+
+页图  pages/w19_21/qp08.png  pages/w19_21/ms07.png
+
+────────────────────────────────────────────────────────────────────
+w19_21/Q4(a)(ii)  |  9701/21 O/N 2019 Q4(a)(ii)  |  1 分
+考纲  13.3
+考法  醛基碳三个电子域为sp²杂化
+
+[共用条件 · QP 8]
+4 (CH₃)₃CCHO is used in the synthesis of some antibiotics.
+
+[QP 8]
+(ii) State the hybridisation of the carbon atom labelled with an asterisk, *.
+CH₃ O
+H₃C C C*
+CH₃ H
+… [1]
+
+[P2 评分标准 · MS 7]
+4(a)(ii) sp² 〔1〕
+
+页图  pages/w19_21/qp08.png  pages/w19_21/ms07.png
+
+────────────────────────────────────────────────────────────────────
+w19_21/Q4(b)(i)  |  9701/21 O/N 2019 Q4(b)(i)  |  1 分
+考纲  17.1
+考法  酸性重铬酸钾加热回流使醛氧化成酸
+
+[共用条件 · QP 8]
+4 (CH₃)₃CCHO is used in the synthesis of some antibiotics.
+(b) Two reaction sequences are shown.
+CH₃ O
+NaBH₄
+H₃C C C S
+reaction 3
+CH₃ H
+[O] reaction 1
+U
+A
+T O
+(CH₃)₃CCO₂H
+reaction 2
+O
+
+[QP 8]
+(i) Reaction 1 is an oxidation reaction.
+Identify the reagent(s) and conditions for reaction 1.
+… [1]
+
+[P2 评分标准 · MS 7]
+4(b)(i) acidified potassium dichromate[(VI)] AND heat under reflux 〔1〕
+
+页图  pages/w19_21/qp08.png  pages/w19_21/ms07.png
+
+────────────────────────────────────────────────────────────────────
+w19_21/Q4(b)(ii)  |  9701/21 O/N 2019 Q4(b)(ii)  |  3 分
+考纲  3.6
+考法  分子间氢键解释醇沸点较高
+
+[共用条件 · QP 8]
+4 (CH₃)₃CCHO is used in the synthesis of some antibiotics.
+(b) Two reaction sequences are shown.
+CH₃ O
+NaBH₄
+H₃C C C S
+reaction 3
+CH₃ H
+[O] reaction 1
+U
+A
+T O
+(CH₃)₃CCO₂H
+reaction 2
+O
+
+[QP 9]
+(ii) A , (CH₃)₃CCO₂H, is a solid at room temperature.
+B, CH₃CO₂(CH₂)₂CH₃, is an isomer of A. B is a liquid at room temperature.
+Explain the difference in the physical states of A and B, with reference to any intermolecular
+forces that may exist.
+… [3]
+
+[P2 评分标准 · MS 7]
+4(b)(ii) M1: A has H-bonding (between molecules) 〔3〕
+M2: B only has dipole–dipole / VdW forces (between molecules)
+M3: H-bonding is stronger / requires more energy to overcome
+
+页图  pages/w19_21/qp08.png  pages/w19_21/qp09.png  pages/w19_21/ms07.png
+
+────────────────────────────────────────────────────────────────────
+w19_21/Q4(b)(iii)  |  9701/21 O/N 2019 Q4(b)(iii)  |  1 分
+考纲  17.1
+考法  叔丁基醛加两份[H]还原为伯醇
+
+[共用条件 · QP 8]
+4 (CH₃)₃CCHO is used in the synthesis of some antibiotics.
+(b) Two reaction sequences are shown.
+CH₃ O
+NaBH₄
+H₃C C C S
+reaction 3
+CH₃ H
+[O] reaction 1
+U
+A
+T O
+(CH₃)₃CCO₂H
+reaction 2
+O
+
+[QP 9]
+(iii) Give the balanced equation for the reaction of (CH₃)₃CCHO with NaBH₄ to form S.
+Use [H] to represent an atom of hydrogen provided by NaBH₄.
+… [1]
+
+[P2 评分标准 · MS 7]
+4(b)(iii) (CH3)3CCHO + 2[H] → (CH3)3CCH2OH 〔1〕
+
+页图  pages/w19_21/qp08.png  pages/w19_21/qp09.png  pages/w19_21/ms07.png
+
+────────────────────────────────────────────────────────────────────
+w19_21/Q4(b)(iv)  |  9701/21 O/N 2019 Q4(b)(iv)  |  2 分
+考纲  18.2
+考法  由酯结构推仲丙醇和酸催化条件
+
+[共用条件 · QP 8]
+4 (CH₃)₃CCHO is used in the synthesis of some antibiotics.
+(b) Two reaction sequences are shown.
+CH₃ O
+NaBH₄
+H₃C C C S
+reaction 3
+CH₃ H
+[O] reaction 1
+U
+A
+T O
+(CH₃)₃CCO₂H
+reaction 2
+O
+
+[QP 9]
+(iv) Draw the structure of the organic molecule T that reacts with A, (CH₃)₃CCO₂H, in reaction 2,
+to form U.
+Suggest a catalyst for reaction 2.
+T
+catalyst …
+[2]
+
+[P2 评分标准 · MS 8]
+4(b)(iv) 〔2〕
+M1: / CH3CH(OH)CH3
+M2: H2SO4 / sulfuric acid
+
+页图  pages/w19_21/qp08.png  pages/w19_21/qp09.png  pages/w19_21/ms08.png
+
+────────────────────────────────────────────────────────────────────
+w19_21/Q4(c)(i)  |  9701/21 O/N 2019 Q4(c)(i)  |  1 分
+考纲  17.1
+考法  两羰基物加二硝基苯肼均析橙色沉淀
+
+[共用条件 · QP 8, 10]
+4 (CH₃)₃CCHO is used in the synthesis of some antibiotics.
+(c) X , Y and Z are all isomers of (CH₃)₃CCHO.
+A summary of some of the reactions and properties of X, Y and Z is shown in the table.
+compound observations with 2,4-DNPH observations with principal absorptions
+Fehling’s solution in infra-red spectrum
+X no reaction 1715 cm⁻¹
+Y red precipitate 1730 cm⁻¹
+3200–3600 cm⁻¹
+Z no reaction no reaction 1630 cm⁻¹
+1050 cm⁻¹
+
+[QP 10]
+(i) X and Y each contains a carbonyl group.
+Complete the table with the expected observations for the reactions of X and Y with
+2,4‑DNPH. [1]
+
+[P2 评分标准 · MS 8]
+4(c)(i) • orange / red / yellow precipitate 〔1〕
+• orange / red / yellow precipitate
+
+页图  pages/w19_21/qp08.png  pages/w19_21/qp10.png  pages/w19_21/ms08.png
+
+────────────────────────────────────────────────────────────────────
+w19_21/Q4(c)(ii)  |  9701/21 O/N 2019 Q4(c)(ii)  |  1 分
+考纲  17.1
+考法  还原试剂的官能团是醛基
+
+[共用条件 · QP 8, 10]
+4 (CH₃)₃CCHO is used in the synthesis of some antibiotics.
+(c) X , Y and Z are all isomers of (CH₃)₃CCHO.
+A summary of some of the reactions and properties of X, Y and Z is shown in the table.
+compound observations with 2,4-DNPH observations with principal absorptions
+Fehling’s solution in infra-red spectrum
+X no reaction 1715 cm⁻¹
+Y red precipitate 1730 cm⁻¹
+3200–3600 cm⁻¹
+Z no reaction no reaction 1630 cm⁻¹
+1050 cm⁻¹
+
+[QP 10]
+(ii) Identify the functional group present in Y that causes the recorded observation with
+Fehling’s solution.
+… [1]
+
+[P2 评分标准 · MS 8]
+4(c)(ii) Aldehyde 〔1〕
+
+页图  pages/w19_21/qp08.png  pages/w19_21/qp10.png  pages/w19_21/ms08.png
+
+────────────────────────────────────────────────────────────────────
+w19_21/Q4(c)(iii)  |  9701/21 O/N 2019 Q4(c)(iii)  |  1 分
+考纲  13.4
+考法  手性碳连接四个不同原子或基团
+
+[共用条件 · QP 8, 10]
+4 (CH₃)₃CCHO is used in the synthesis of some antibiotics.
+(c) X , Y and Z are all isomers of (CH₃)₃CCHO.
+A summary of some of the reactions and properties of X, Y and Z is shown in the table.
+compound observations with 2,4-DNPH observations with principal absorptions
+Fehling’s solution in infra-red spectrum
+X no reaction 1715 cm⁻¹
+Y red precipitate 1730 cm⁻¹
+3200–3600 cm⁻¹
+Z no reaction no reaction 1630 cm⁻¹
+1050 cm⁻¹
+
+[QP 10]
+(iii) Y has a chiral centre and exists as a pair of optical isomers.
+State what is meant by the term chiral centre.
+… [1]
+
+[P2 评分标准 · MS 8]
+4(c)(iii) has a carbon / atom attached / bonded to four different atoms / groups / groups of atoms / chains 〔1〕
+
+页图  pages/w19_21/qp08.png  pages/w19_21/qp10.png  pages/w19_21/ms08.png
+
+────────────────────────────────────────────────────────────────────
+w19_21/Q4(c)(iv)  |  9701/21 O/N 2019 Q4(c)(iv)  |  2 分
+考纲  13.4
+考法  楔线和虚线互换画不可重合镜像
+
+[共用条件 · QP 8, 10]
+4 (CH₃)₃CCHO is used in the synthesis of some antibiotics.
+(c) X , Y and Z are all isomers of (CH₃)₃CCHO.
+A summary of some of the reactions and properties of X, Y and Z is shown in the table.
+compound observations with 2,4-DNPH observations with principal absorptions
+Fehling’s solution in infra-red spectrum
+X no reaction 1715 cm⁻¹
+Y red precipitate 1730 cm⁻¹
+3200–3600 cm⁻¹
+Z no reaction no reaction 1630 cm⁻¹
+1050 cm⁻¹
+
+[QP 10, 11]
+(iv) Draw the optical isomers of Y using the conventional three-dimensional representation.
+[2]
+Z , C₅H₁₀O, has a branched carbon chain. It shows geometrical isomerism.
+
+[P2 评分标准 · MS 8]
+4(c)(iv) 〔2〕
+M1: Correct 3D representation
+M2: Correct 3D representation of drawn enantiomer
+
+页图  pages/w19_21/qp08.png  pages/w19_21/qp10.png  pages/w19_21/qp11.png  pages/w19_21/ms08.png
+
+────────────────────────────────────────────────────────────────────
+w19_21/Q4(c)(v)  |  9701/21 O/N 2019 Q4(c)(v)  |  1 分
+考纲  22.1
+考法  按官能团填主要红外峰
+
+[共用条件 · QP 8, 10]
+4 (CH₃)₃CCHO is used in the synthesis of some antibiotics.
+(c) X , Y and Z are all isomers of (CH₃)₃CCHO.
+A summary of some of the reactions and properties of X, Y and Z is shown in the table.
+compound observations with 2,4-DNPH observations with principal absorptions
+Fehling’s solution in infra-red spectrum
+X no reaction 1715 cm⁻¹
+Y red precipitate 1730 cm⁻¹
+3200–3600 cm⁻¹
+Z no reaction no reaction 1630 cm⁻¹
+1050 cm⁻¹
+
+[QP 11]
+(v) Complete the table with the bond responsible for each of the principal absorptions seen in
+the infra-red spectrum of Z.
+principal absorptions bond responsible
+in infra-red spectrum
+3200–3600 cm⁻¹
+1630 cm⁻¹
+1050 cm⁻¹
+[1]
+
+[P2 评分标准 · MS 8]
+4(c)(v) 〔1〕
+principal absorptions in bond responsible
+the infra-red spectrum
+3200–3600 cm⁻¹ RO-H / O-H
+1630 cm⁻¹ C=C
+1050 cm⁻¹ C—O
+
+页图  pages/w19_21/qp08.png  pages/w19_21/qp10.png  pages/w19_21/qp11.png  pages/w19_21/ms08.png
+
+────────────────────────────────────────────────────────────────────
+w19_21/Q4(c)(vi)  |  9701/21 O/N 2019 Q4(c)(vi)  |  3 分
+考纲  13.1 · 13.4
+考法  按分子式与烯键画键线异构体
+
+[共用条件 · QP 8, 10]
+4 (CH₃)₃CCHO is used in the synthesis of some antibiotics.
+(c) X , Y and Z are all isomers of (CH₃)₃CCHO.
+A summary of some of the reactions and properties of X, Y and Z is shown in the table.
+compound observations with 2,4-DNPH observations with principal absorptions
+Fehling’s solution in infra-red spectrum
+X no reaction 1715 cm⁻¹
+Y red precipitate 1730 cm⁻¹
+3200–3600 cm⁻¹
+Z no reaction no reaction 1630 cm⁻¹
+1050 cm⁻¹
+
+[QP 11]
+(vi) Draw the skeletal formula of Z.
+[3]
+
+[P2 评分标准 · MS 9]
+4(c)(vi) 〔3〕
+OR
+M1: skeletal alkene group AND C5 structure
+M2: one alcohol group
+M3: branched chain AND capable of geometrical isomerism
+
+页图  pages/w19_21/qp08.png  pages/w19_21/qp10.png  pages/w19_21/qp11.png  pages/w19_21/ms09.png
+
+────────────────────────────────────────────────────────────────────
+w19_21/Q4(c)(vii)  |  9701/21 O/N 2019 Q4(c)(vii)  |  3 分
+考纲  17.1
+考法  标羰基极性，氰根进攻碳同时π电子移向氧
+
+[共用条件 · QP 8, 10]
+4 (CH₃)₃CCHO is used in the synthesis of some antibiotics.
+(c) X , Y and Z are all isomers of (CH₃)₃CCHO.
+A summary of some of the reactions and properties of X, Y and Z is shown in the table.
+compound observations with 2,4-DNPH observations with principal absorptions
+Fehling’s solution in infra-red spectrum
+X no reaction 1715 cm⁻¹
+Y red precipitate 1730 cm⁻¹
+3200–3600 cm⁻¹
+Z no reaction no reaction 1630 cm⁻¹
+1050 cm⁻¹
+
+[QP 11]
+(vii) X contains a carbonyl group. X reacts with HCN, in the presence of a small amount of
+NaCN, to form (C₂H₅)₂C(OH)CN as shown.
+X + HCN → (C₂H₅)₂C(OH)CN
+Draw the mechanism of the reaction of X with HCN.
+● Draw the structure of X and the intermediate.
+● Include all charges, partial charges, lone pairs and curly arrows.
+C₂H₅
+HO
+C
+NC
+C₂H₅
+[3]
+
+[P2 评分标准 · MS 9]
+4(c)(vii) M1: Correct structure of X and correct dipole on C=O 〔3〕
+M2: curly arrow from C=O bond to O AND intermediate with CN attached and –ve charge on the O
+M3: curly arrow from lone pair on CN⁻ to C(=O) in X
+AND
+curly arrow from lone pair in the intermediate to H⁺
+
+页图  pages/w19_21/qp08.png  pages/w19_21/qp10.png  pages/w19_21/qp11.png  pages/w19_21/ms09.png
+
+────────────────────────────────────────────────────────────────────
+w19_21/Q4(c)(viii)  |  9701/21 O/N 2019 Q4(c)(viii)  |  1 分
+考纲  17.1
+考法  氰化钠提供可再生的氰根催化剂
+
+[共用条件 · QP 8, 10]
+4 (CH₃)₃CCHO is used in the synthesis of some antibiotics.
+(c) X , Y and Z are all isomers of (CH₃)₃CCHO.
+A summary of some of the reactions and properties of X, Y and Z is shown in the table.
+compound observations with 2,4-DNPH observations with principal absorptions
+Fehling’s solution in infra-red spectrum
+X no reaction 1715 cm⁻¹
+Y red precipitate 1730 cm⁻¹
+3200–3600 cm⁻¹
+Z no reaction no reaction 1630 cm⁻¹
+1050 cm⁻¹
+
+[QP 11]
+(viii) State the role of NaCN in the reaction in (c)(vii).
+… [1]
+
+[P2 评分标准 · MS 9]
+4(c)(viii) catalyst 〔1〕
+
+页图  pages/w19_21/qp08.png  pages/w19_21/qp10.png  pages/w19_21/qp11.png  pages/w19_21/ms09.png

@@ -1,0 +1,789 @@
+9701/11 M/J 2020  |  P1  |  40 marks on QP
+QP  pdf/9701_s20_qp_11.pdf
+MS  pdf/9701_s20_ms_11.pdf
+题卷与 MS 由 PDF 文本层转写。结构式、弯箭头、上下标、分式、图谱及表格位置请核对页图。
+页码从 1 开始。页图路径相对索引根目录。〔数字〕为 MS 分值栏，题面分数保留原印刷值。
+
+────────────────────────────────────────────────────────────────────
+s20_11/Q1  |  9701/11 M/J 2020 Q1  |  1 分
+考纲  7.1
+考法  乙烯制环氧乙烷放热减气宜高压低温
+
+[QP 2]
+1 Ethene can be oxidised to form epoxyethane, C2H4O.
+C2H4(g) + ¹O2(g) C2H4O(g) ∆Ho = –107kJmol⁻¹
+2
+Which set of conditions gives the greatest yield of epoxyethane at equilibrium?
+temperature
+pressure
+/°C
+A high 100
+B high 200
+C low 100
+D low 200
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s20_11/qp02.png  pages/s20_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s20_11/Q2  |  9701/11 M/J 2020 Q2  |  1 分
+考纲  6.1
+考法  配离子中氨中性两氯负二推钴正三
+
+[QP 2]
+2 Cobalt can form the positive ion Co(NH3)4Cl2⁺.
+What is the oxidation number of cobalt in this ion?
+A +1 B +2 C +3 D +6
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s20_11/qp02.png  pages/s20_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s20_11/Q3  |  9701/11 M/J 2020 Q3  |  1 分
+考纲  13.3
+考法  乙烯碳平面杂化共五根σ一根π
+
+[QP 2]
+3 When considering one molecule of ethene, which row describes both the hybridisation of the
+atomic orbitals in the carbon atoms and the overall bonding?
+hybridisation bonding
+A sp² 4 σ bonds 1 π bond
+B sp² 5 σ bonds 1 π bond
+C sp³ 4 σ bonds 1 π bond
+D sp³ 5 σ bonds 1 π bond
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s20_11/qp02.png  pages/s20_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s20_11/Q4  |  9701/11 M/J 2020 Q4  |  1 分
+考纲  2.4
+考法  乙烷高温燃烧总体积计水蒸气和余氧
+
+[QP 2]
+4 10cm³ of ethane is burned in 45cm³ of oxygen at a pressure of 101kPa and a temperature of
+200°C. Complete combustion takes place.
+What is the total volume of gas present when the reaction is complete, measured under the same
+conditions?
+A 30cm³ B 50cm³ C 55cm³ D 60cm³
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s20_11/qp02.png  pages/s20_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s20_11/Q5  |  9701/11 M/J 2020 Q5  |  1 分
+考纲  5.1
+考法  氢气断键焓与一氧化碳燃烧焓区分
+
+[QP 3]
+5 Two reactions are shown.
+H2(g) → 2H(g)
+CO(g) + ½O2(g) → CO2(g)
+If molar amounts are used, how can the two energy changes associated with these reactions be
+described?
+A enthalpy of atomisation and enthalpy of combustion
+B enthalpy of atomisation and enthalpy of formation
+C bond energy and enthalpy of combustion
+D bond energy and enthalpy of formation
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s20_11/qp03.png  pages/s20_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s20_11/Q6  |  9701/11 M/J 2020 Q6  |  1 分
+考纲  8.2
+考法  降温最概然能量对应较左峰位
+
+[QP 3]
+6 The diagram shows the Boltzmann energy distribution curves for molecules of a sample of a gas
+at two different temperatures.
+Which letter on the axes represents the most probable energy for molecules of the same sample
+of gas at the lower temperature?
+A
+B
+C D
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s20_11/qp03.png  pages/s20_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s20_11/Q7  |  9701/11 M/J 2020 Q7  |  1 分
+考纲  7.1
+考法  碳与水蒸气平衡略固体分压单位为帕
+
+[QP 3]
+7 What are the units of Kp for the reaction shown?
+H2O(g) + C(s) H2(g) + CO(g)
+A Pa⁻¹ B Pa C Pa² D no units
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s20_11/qp03.png  pages/s20_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s20_11/Q8  |  9701/11 M/J 2020 Q8  |  1 分
+考纲  6.1
+考法  重铬酸根接受六电子氧化两份二价钒
+
+[QP 4]
+8 In this question you should use changes in oxidation numbers to balance a chemical equation.
+Acidified potassium dichromate(VI) solution can oxidise a solution of V²⁺ ions. The equation for
+this reaction is shown.
+aCr2O7²⁻ + bV²⁺ + cH⁺ → dCr³⁺ + eVO3⁻ + fH2O
+What is the ratio a:b in the correctly balanced equation?
+A 1:1 B 1:2 C 2:1 D 4:1
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s20_11/qp04.png  pages/s20_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s20_11/Q9  |  9701/11 M/J 2020 Q9  |  1 分
+考纲  4.1
+考法  氩气按绝对温度算体积换回立方厘米
+
+[QP 4]
+9 A sample of argon gas has a mass of 0.20g, at a pressure of 100000Pa and a temperature of
+12°C.
+Which volume does the gas occupy?
+A 1.2 × 10⁻⁴cm³
+B 5.0cm³
+C 59cm³
+D 119cm³
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s20_11/qp04.png  pages/s20_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s20_11/Q10  |  9701/11 M/J 2020 Q10  |  1 分
+考纲  1.3
+考法  铝原子和二价铜均一未成对电子
+
+[QP 4]
+10 In which pair does each species have the same number of unpaired electrons?
+A Al and Cu²⁺
+B Ca and Cr³⁺
+C Ca and Ni²⁺
+D Fe³⁺ and O²⁻
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s20_11/qp04.png  pages/s20_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s20_11/Q11  |  9701/11 M/J 2020 Q11  |  1 分
+考纲  2.2
+考法  氯化铵分解两气体分子总数需加倍
+
+[QP 4]
+11 A sample of solid ammonium chloride decomposes on heating.
+solid ammonium chloride → ammonia gas + hydrogen chloride gas
+A total of 2.4 × 10²¹ molecules of gas is formed.
+How many hydrogen atoms are present in the gaseous products?
+A 1.2 × 10²¹ B 2.4 × 10²¹ C 4.8 × 10²¹ D 9.6 × 10²¹
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s20_11/qp04.png  pages/s20_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s20_11/Q12  |  9701/11 M/J 2020 Q12  |  1 分
+考纲  11.3
+考法  混合银盐加浓氨只余黄色碘化银
+
+[QP 5]
+12 A white powder is a mixture of sodium chloride and sodium iodide. It is dissolved in water in a
+test-tube. An excess of aqueous silver nitrate is added to the test-tube. A precipitate, X, is
+observed.
+An excess of concentrated ammonia is then added to the test-tube containing X. After the
+test-tube has been shaken, a precipitate, Y, is observed.
+Which statement about X or Y is correct?
+A X is a pure white colour.
+B X is pure silver iodide.
+C Y is pure silver chloride.
+D Y is yellow.
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s20_11/qp05.png  pages/s20_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s20_11/Q13  |  9701/11 M/J 2020 Q13  |  1 分
+考纲  12.1
+考法  由放氨量反推硫酸铵每式量含两个铵
+
+[QP 5]
+13 6.90g of an ammonium salt is heated with an excess of aqueous sodium hydroxide. The volume
+of ammonia produced, measured under room conditions, is 2.51dm³.
+Which ammonium salt is used?
+A ammonium carbonate (Mr = 96.0)
+B ammonium chloride (Mr = 53.5)
+C ammonium nitrate (Mr = 80.0)
+D ammonium sulfate (Mr = 132.1)
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s20_11/qp05.png  pages/s20_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s20_11/Q14  |  9701/11 M/J 2020 Q14  |  1 分
+考纲  10.1
+考法  氧化钡与水反应更快滤液比镁碱性强
+
+[QP 5]
+14 An excess of MgO is shaken with water. The resulting mixture is filtered into test-tube P.
+An excess of BaO is shaken with water. The resulting mixture is filtered into test-tube Q.
+Which oxide reacts more readily with water and which filtrate has the lower pH?
+oxide reacts more test-tube with
+readily with water filtrate of lower pH
+A BaO P
+B BaO Q
+C MgO P
+D MgO Q
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s20_11/qp05.png  pages/s20_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s20_11/Q15  |  9701/11 M/J 2020 Q15  |  1 分
+考纲  9.2
+考法  铝硅巨型结构氯化物水解均显酸性
+
+[QP 6]
+15 Element Z has a giant structure.
+The chloride of Z reacts with water to give a solution with a pH less than 5.
+Which pair shows two elements which could be Z?
+A aluminium, magnesium
+B aluminium, silicon
+C phosphorus, magnesium
+D phosphorus, silicon
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s20_11/qp06.png  pages/s20_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s20_11/Q16  |  9701/11 M/J 2020 Q16  |  1 分
+考纲  9.2
+考法  钠铝硅氧化物中仅氧化钠遇水反应
+
+[QP 6]
+16 Sodium, aluminium and silicon are three elements in Period 3. Each element forms an oxide.
+Which row has three correct properties of these oxides?
+sodium oxide aluminium oxide silicon dioxide
+A basic basic amphoteric
+B giant ionic giant ionic simple molecular
+C high melting point low melting point high melting point
+D reacts with water no reaction with water no reaction with water
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s20_11/qp06.png  pages/s20_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s20_11/Q17  |  9701/11 M/J 2020 Q17  |  1 分
+考纲  10.1
+考法  硝酸镁热解合计氧和二氧化氮体积
+
+[QP 6]
+17 0.25g of anhydrous magnesium nitrate is heated strongly until it completely decomposes.
+What is the total volume of gas produced, measured under room conditions?
+A 40cm³ B 81cm³ C 101cm³ D 202cm³
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s20_11/qp06.png  pages/s20_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s20_11/Q18  |  9701/11 M/J 2020 Q18  |  1 分
+考纲  11.3
+考法  砹离子被浓硫酸氧化为砹
+
+[QP 6]
+18 Astatine, At, is below iodine in Group 17 of the Periodic Table.
+Which statement is most likely to be correct?
+A AgAt(s) reacts with an excess of dilute aqueous ammonia to form a solution of a soluble
+complex.
+B Astatine and KCl(aq) react to form KAt(aq) and chlorine.
+C KAt(aq) and dilute sulfuric acid react to form HAt(g).
+D NaAt(s) and concentrated sulfuric acid react to form astatine.
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s20_11/qp06.png  pages/s20_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s20_11/Q19  |  9701/11 M/J 2020 Q19  |  1 分
+考纲  9.2
+考法  四氯化碳五氯化磷氯化镁熔点递增
+
+[QP 7]
+19 What is the order of increasing melting point of the three chlorides shown?
+CCl4 MgCl2 PCl5
+lowest highest
+melting point melting point
+A CCl4 PCl5 MgCl2
+B MgCl2 CCl4 PCl5
+C MgCl2 PCl5 CCl4
+D PCl5 CCl4 MgCl2
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s20_11/qp07.png  pages/s20_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s20_11/Q20  |  9701/11 M/J 2020 Q20  |  1 分
+考纲  17.1
+考法  支链七碳酮补氢并判斐林阴性
+
+[QP 7]
+20 The skeletal formula of compound X is shown.
+O
+Which row is correct?
+molecular observation on
+formula of X addition of X to
+Fehling’s reagent
+A C7H14O no change
+B C7H14O red precipitate forms
+C C7H16O no change
+D C7H16O red precipitate forms
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s20_11/qp07.png  pages/s20_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s20_11/Q21  |  9701/11 M/J 2020 Q21  |  1 分
+考纲  13.4
+考法  甲基丁酮与戊醛属于官能团异构
+
+[QP 7]
+21 Which statement is correct?
+A 2,2-dimethylpropanoic acid is an isomer of propyl methanoate.
+B 2-methylbutan-2-ol is an isomer of hexan-3-ol.
+C 3-methylbutan-2-one is an isomer of pentanal.
+D 3,3-dimethylbutan-2-one is an isomer of pentan-3-one.
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s20_11/qp07.png  pages/s20_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s20_11/Q22  |  9701/11 M/J 2020 Q22  |  1 分
+考纲  14.2 · 16.1
+考法  两丁烯冷稀氧化比较所得伯仲醇
+
+[QP 8]
+22 But-1-ene and but-2-ene are treated separately with cold, dilute acidified manganate(VII) ions.
+Four students, W, X, Y and Z, make statements about these alkenes and the diols formed from
+them.
+W One diol contains two primary alcohol groups.
+X One diol contains a primary and a secondary alcohol group.
+Y One diol contains two secondary alcohol groups.
+Z Both alkenes exhibit cis-trans isomerism.
+Which two students are correct?
+A W and Y B W and Z C X and Y D X and Z
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s20_11/qp08.png  pages/s20_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s20_11/Q23  |  9701/11 M/J 2020 Q23  |  1 分
+考纲  15.1
+考法  叔溴代烷消去等价甲基合并得两烯
+
+[QP 8]
+23 2-bromo-2-methylpentane is a tertiary halogenoalkane.
+Which organic products are formed when 2-bromo-2-methylpentane reacts with a hot
+concentrated ethanolic solution of sodium hydroxide?
+A 2-methylpent-1-ene only
+B 2-methylpent-1-ene and 2-methylpent-2-ene
+C 2-methylpent-2-ene only
+D 2-methylpent-2-ene and 4-methylpent-2-ene
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s20_11/qp08.png  pages/s20_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s20_11/Q24  |  9701/11 M/J 2020 Q24  |  1 分
+考纲  20.1
+考法  聚丙烯饱和主链键角约一百零九度
+
+[QP 8]
+24 Poly(propene) is an addition polymer.
+What are the C–C–C bond angles along its polymer chain?
+A They are all 109°.
+B Half of them are 109° and half are 120°.
+C Half of them are 90° and half are 180°.
+D They are all 120°.
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s20_11/qp08.png  pages/s20_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s20_11/Q25  |  9701/11 M/J 2020 Q25  |  1 分
+考纲  16.1
+考法  五碳醇中选带甲基仲醇的碘仿阳性物
+
+[QP 8]
+25 An alcohol has the molecular formula C5H12O. It has several isomers.
+Which isomer forms a yellow precipitate with alkaline aqueous iodine?
+A 2,2-dimethylpropan-1-ol
+B 2-methylbutan-2-ol
+C 3-methylbutan-2-ol
+D pentan-3-ol
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s20_11/qp08.png  pages/s20_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s20_11/Q26  |  9701/11 M/J 2020 Q26  |  1 分
+考纲  18.2
+考法  乙酸钠和正己醇反推乙酸己酯
+
+[QP 9]
+26 When compound X is heated under reflux with aqueous sodium hydroxide solution two products
+are formed: sodium ethanoate and hexan-1-ol.
+What is compound X?
+A B C D
+O O
+O O O O
+O O
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s20_11/qp09.png  pages/s20_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s20_11/Q27  |  9701/11 M/J 2020 Q27  |  1 分
+考纲  14.2
+考法  环二烯过量溴化氢两处马氏加成
+
+[QP 9]
+27 What is the major product Z of the following reaction?
+an excess of
+dry HBr
+Z
+warm
+A B C D
+Br Br
+Br Br
+Br Br
+Br Br
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s20_11/qp09.png  pages/s20_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s20_11/Q28  |  9701/11 M/J 2020 Q28  |  1 分
+考纲  13.4
+考法  稠环和内酯逐一核对七个手性中心
+
+[QP 9]
+28 The structure of compound Q is shown.
+compound Q
+O
+O
+O
+O
+How many chiral centres are present in a molecule of Q?
+A 4 B 5 C 6 D 7
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s20_11/qp09.png  pages/s20_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s20_11/Q29  |  9701/11 M/J 2020 Q29  |  1 分
+考纲  22.1
+考法  酸羟基宽峰配羰基强峰辨乙酸
+
+[QP 10]
+29 Compound X has the infra-red spectrum shown.
+100
+transmittance/%
+50
+0
+4000 3000 2000 1500 1000 500
+wavenumber/cm⁻¹
+What could be the identity of compound X?
+A ethanoic acid
+B ethanol
+C ethylethanoate
+D propanone
+
+[P1 官方答案 · MS 3]
+A
+
+页图  pages/s20_11/qp10.png  pages/s20_11/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s20_11/Q30  |  9701/11 M/J 2020 Q30  |  1 分
+考纲  19.2
+考法  乙腈稀碱回流得乙酸根有机阴离子
+
+[QP 10]
+30 Which reaction produces an organic anion with a good yield?
+A heating ethanenitrile under reflux with dilute sodium hydroxide
+B heating ethanenitrile under reflux with dilute sulfuric acid
+C heating ethane with sodium metal
+D heating ethanol under reflux with dilute sodium hydroxide
+
+[P1 官方答案 · MS 3]
+A
+
+页图  pages/s20_11/qp10.png  pages/s20_11/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s20_11/Q31  |  9701/11 M/J 2020 Q31  |  1 分
+考纲  1.4
+考法  电离和异裂可生成正离子
+
+[共用条件 · QP 11]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 11]
+31 The definitions of many chemical terms can be illustrated by chemical equations.
+Which terms can be illustrated by an equation that includes the formation of a positive ion?
+1 first ionisation energy
+2 heterolytic fission of a covalent bond
+3 enthalpy change of atomisation
+
+[P1 官方答案 · MS 3]
+B
+
+页图  pages/s20_11/qp11.png  pages/s20_11/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s20_11/Q32  |  9701/11 M/J 2020 Q32  |  1 分
+考纲  3.6
+考法  对称平面四面体三角双锥偶极抵消
+
+[共用条件 · QP 11]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 11]
+32 Which molecules have no overall dipole moment?
+1 boron trifluoride
+2 methane
+3 phosphorus pentafluoride
+
+[P1 官方答案 · MS 3]
+A
+
+页图  pages/s20_11/qp11.png  pages/s20_11/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s20_11/Q33  |  9701/11 M/J 2020 Q33  |  1 分
+考纲  4.2
+考法  富勒烯独立分子石墨烯平面巨型结构
+
+[共用条件 · QP 11]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 11]
+33 Carbon exists in several different forms. Two of these forms are buckminsterfullerene and
+graphene. Buckminsterfullerene is a fullerene allotrope of carbon.
+Which statements about buckminsterfullerene and graphene are correct?
+1 Both have delocalised electrons.
+2 Buckminsterfullerene has a giant molecular structure.
+3 The carbon atoms in graphene form a tetrahedral lattice.
+
+[P1 官方答案 · MS 3]
+D
+
+页图  pages/s20_11/qp11.png  pages/s20_11/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s20_11/Q34  |  9701/11 M/J 2020 Q34  |  1 分
+考纲  5.2
+考法  一氧化碳易燃烧比较两氧化物生成焓
+
+[共用条件 · QP 12]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 12]
+34 Carbon monoxide burns readily in oxygen to form carbon dioxide.
+What does this information suggest?
+1 The +4 oxidation state of carbon is more stable than the +2 state.
+2 The standard enthalpy change of formation of carbon dioxide is more negative than the
+standard enthalpy change of formation of carbon monoxide.
+3 The value of the equilibrium constant for the reaction, 2CO(g) + O2(g) 2CO2(g), is likely
+to be high.
+
+[P1 官方答案 · MS 3]
+A
+
+页图  pages/s20_11/qp12.png  pages/s20_11/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s20_11/Q35  |  9701/11 M/J 2020 Q35  |  1 分
+考纲  14.1
+考法  尾气转化器中燃料和一氧化碳被氧化
+
+[共用条件 · QP 12]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 12]
+35 The catalytic converters fitted to cars remove pollutants from the exhaust gases. Some of the
+reactions that occur involve oxygen, which comes from the air.
+Which pollutants in the exhaust gases will react with oxygen on the surface of the catalytic
+converter?
+1 NO2
+2 unburnt fuel
+3 CO
+
+[P1 官方答案 · MS 3]
+C
+
+页图  pages/s20_11/qp12.png  pages/s20_11/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s20_11/Q36  |  9701/11 M/J 2020 Q36  |  1 分
+考纲  11.4
+考法  冷热碱氯均歧化氧保持负二价
+
+[共用条件 · QP 12]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 12]
+36 Chlorine reacts with sodium hydroxide in two different ways depending upon the temperature.
+reaction 1 Cl2 + 2OH⁻ → Cl⁻ + ClO⁻ + H2O
+reaction 2 3Cl2 + 6OH⁻ → 5Cl⁻ + ClO3⁻ + 3H2O
+Which statements about these reactions are correct?
+1 Reaction 2 requires a higher temperature than reaction 1.
+2 The products of reaction 1 show chlorine in two different oxidation states.
+3 The products of reaction 2 show oxygen in two different oxidation states.
+
+[P1 官方答案 · MS 3]
+B
+
+页图  pages/s20_11/qp12.png  pages/s20_11/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s20_11/Q37  |  9701/11 M/J 2020 Q37  |  1 分
+考纲  17.1
+考法  醛被银氨或斐林试剂氧化
+
+[共用条件 · QP 12]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 13]
+37 In which of the reactions is the organic compound oxidised by the given reagent?
+1 CH3CHO + HCN reagent
+2 CH3CH2CH2CHO + Tollens’ reagent
+3 CH3CH2CHO + Fehling’s reagent
+
+[P1 官方答案 · MS 3]
+C
+
+页图  pages/s20_11/qp12.png  pages/s20_11/qp13.png  pages/s20_11/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s20_11/Q38  |  9701/11 M/J 2020 Q38  |  1 分
+考纲  16.1 · 17.1
+考法  伯仲醇氧化挥发产物使羰基试剂析橙
+
+[共用条件 · QP 12]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 13]
+38 When the apparatus is set up as shown, an orange precipitate forms in test-tube Z.
+Y Z
+air
+compound Q +
+acidified potassium 2,4-dinitrophenylhydrazine
+dichromate(VI) reagent
+warm
+What could compound Q be?
+1 CH3CH2CH2OH
+2 CH3CH(OH)CH3
+3 (CH3)3COH
+
+[P1 官方答案 · MS 3]
+B
+
+页图  pages/s20_11/qp12.png  pages/s20_11/qp13.png  pages/s20_11/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s20_11/Q39  |  9701/11 M/J 2020 Q39  |  1 分
+考纲  15.1
+考法  氟氯烃光解氯自由基催化破坏臭氧
+
+[共用条件 · QP 12]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 13]
+39 Chlorofluoroalkanes that diffuse into the stratosphere are broken down by ultraviolet radiation.
+Radicals are generated that cause depletion of ozone.
+What are these radicals?
+1 chlorine radicals
+2 fluorine radicals
+3 alkyl radicals
+
+[P1 官方答案 · MS 3]
+D
+
+页图  pages/s20_11/qp12.png  pages/s20_11/qp13.png  pages/s20_11/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s20_11/Q40  |  9701/11 M/J 2020 Q40  |  1 分
+考纲  20.1
+考法  三种二氯乙烯共聚检查相邻重复单元
+
+[共用条件 · QP 14]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 14]
+40 A mixture of the three isomers of C2H2Cl2 is polymerised.
+Which sequences will be seen within the polymer chains?
+1 2 3
+Cl H H H Cl H
+C C C C C C
+Cl Cl Cl Cl H H
+
+[P1 官方答案 · MS 3]
+A
+
+页图  pages/s20_11/qp14.png  pages/s20_11/ms03.png

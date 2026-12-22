@@ -1,0 +1,836 @@
+9701/11 M/J 2015  |  P1  |  40 marks on QP
+QP  pdf/9701_s15_qp_11.pdf
+MS  pdf/9701_s15_ms_11.pdf
+题卷与 MS 由 PDF 文本层转写。结构式、弯箭头、上下标、分式、图谱及表格位置请核对页图。
+页码从 1 开始。页图路径相对索引根目录。〔数字〕为 MS 分值栏，题面分数保留原印刷值。
+
+────────────────────────────────────────────────────────────────────
+s15_11/Q1  |  9701/11 M/J 2015 Q1  |  1 分
+考纲  8.3
+考法  催化剂降低活化能，分布峰不移
+
+[QP 2]
+1 The diagram shows a Boltzmann distribution of molecular energies for a gaseous mixture. The
+distribution has a peak, labelled P on the diagram.
+P
+activation
+number of energy
+molecules
+00
+molecular energy
+What happens when an effective catalyst is added to the mixture?
+A The height of the peak decreases and the activation energy moves to the right.
+B The height of the peak decreases and the activation energy moves to the left.
+C The height of the peak remains the same and the activation energy moves to the right.
+D The height of the peak remains the same and the activation energy moves to the left.
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s15_11/qp02.png  pages/s15_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s15_11/Q2  |  9701/11 M/J 2015 Q2  |  1 分
+考纲  3.6
+考法  用汽化焓比较卤化氢分子间作用力
+
+[QP 2]
+2 Which quantity gives the best indication of the relative strengths of the hydrogen bonds between
+the molecules in liquid hydrogen halides?
+A bond dissociation energies
+B enthalpy changes of formation
+C enthalpy changes of solution
+D enthalpy changes of vaporisation
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s15_11/qp02.png  pages/s15_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s15_11/Q3  |  9701/11 M/J 2015 Q3  |  1 分
+考纲  2.4
+考法  碱吸收二氧化碳后只计一氧化碳
+
+[QP 2]
+3 Use of the Data Booklet is relevant to this question.
+1.00g of carbon is combusted in a limited supply of pure oxygen. 0.50g of the carbon combusts
+to form CO2 and 0.50g of the carbon combusts to form CO.
+The resultant mixture of CO2 and CO is passed through excess NaOH(aq) and the remaining gas
+is then dried and collected.
+What is the volume of the remaining gas? (All gas volumes are measured at 25°C and
+1 atmosphere pressure.)
+A 1dm³ B 1.5dm³ C 2dm³ D 3dm³
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s15_11/qp02.png  pages/s15_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s15_11/Q4  |  9701/11 M/J 2015 Q4  |  1 分
+考纲  6.1
+考法  二氟化氧中氧为正二价被还原
+
+[QP 3]
+4 In oxygen difluoride, OF2, fluorine has an oxidation number of –1. OF2 will react with sulfur
+dioxide according to the following equation.
+OF2 + SO2 → SO3 + F2
+What is oxidised and what is reduced in this reaction?
+fluorine oxygen sulfur
+in OF2
+A oxidised oxidised reduced
+B oxidised reduced oxidised
+C reduced oxidised reduced
+D reduced reduced oxidised
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s15_11/qp03.png  pages/s15_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s15_11/Q5  |  9701/11 M/J 2015 Q5  |  1 分
+考纲  4.1
+考法  氧气质量换算压强，温度用开尔文
+
+[QP 3]
+5 Use of the Data Booklet is relevant to this question.
+The gas laws can be summarised in the ideal gas equation below.
+pV = nRT
+0.96g of oxygen gas is contained in a glass vessel of volume 7.0 × 10⁻³m³ at a temperature of
+30°C.
+Assume the gas behaves as an ideal gas.
+What is the pressure in the vessel?
+A 1.1kPa B 2.1kPa C 10.8kPa D 21.6kPa
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s15_11/qp03.png  pages/s15_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s15_11/Q6  |  9701/11 M/J 2015 Q6  |  1 分
+考纲  7.1
+考法  扩容促五氯化磷解离，浓度降低
+
+[QP 3]
+6 One mole of phosphorus(V) chloride, PCl5, is heated to 600K in a sealed flask of volume 1dm³.
+Equilibrium is established and measurements are taken.
+PCl5(g) PCl3(g) + Cl2(g)
+The experiment is repeated with one mole of phosphorus(V) chloride heated to 600K in a sealed
+flask of volume 2dm³.
+How will the measurements vary?
+A The equilibrium concentrations of PCl3(g) and Cl2(g) are higher in the second experiment.
+B The equilibrium concentration of PCl5(g) is lower in the second experiment.
+C The equilibrium concentrations of all three gases are the same in both experiments.
+D The value of the equilibrium constant is higher in the second experiment.
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s15_11/qp03.png  pages/s15_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s15_11/Q7  |  9701/11 M/J 2015 Q7  |  1 分
+考纲  5.2
+考法  发酵焓用葡萄糖燃烧焓减两倍乙醇值
+
+[QP 4]
+7 The standard enthalpy changes of combustion of glucose and ethanol are given as –2820 and
+–1368kJmol⁻¹ respectively.
+Glucose, C6H12O6, can be converted into ethanol.
+C6H12O6(s) → 2C2H5OH(l) + 2CO2(g)
+What is the standard enthalpy change for this reaction?
+A –1452kJmol⁻¹
+B –84kJmol⁻¹
+C +84kJmol⁻¹
+D +1452kJmol⁻¹
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s15_11/qp04.png  pages/s15_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s15_11/Q8  |  9701/11 M/J 2015 Q8  |  1 分
+考纲  7.2
+考法  碳酸氢根接受质子后放气
+
+[QP 4]
+8 In which reaction is the underlined substance acting as a base?
+A HNO3 + H2SO4 → H2NO3⁺ + HSO4⁻
+B HSiO3⁻ + HCN → CN⁻ + H2O + SiO2
+C HNO2 + HCO3⁻ → H2O + CO2 + NO2⁻
+D C6H5O⁻ + CH2ClCO2H → C6H5OH + CH2ClCO2⁻
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s15_11/qp04.png  pages/s15_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s15_11/Q9  |  9701/11 M/J 2015 Q9  |  1 分
+考纲  7.1
+考法  血红蛋白结合氧，浓度取四次方
+
+[QP 4]
+9 One molecule of haemoglobin, Hb, can bind with four molecules of oxygen according to the
+following equation.
+Hb(aq) + 4O2(aq) Hb(O2)4(aq)
+When the equilibrium concentration of O2 is 7.6 × 10⁻⁶moldm⁻³, the equilibrium concentrations of
+Hb and Hb(O2)4 are equal.
+What is the value of Kc for this equilibrium?
+A 3.0 × 10²⁰ B 1.3 × 10⁵ C 7.6 × 10⁻⁶ D 3.3 × 10⁻²¹
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s15_11/qp04.png  pages/s15_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s15_11/Q10  |  9701/11 M/J 2015 Q10  |  1 分
+考纲  13.3
+考法  乙烯σ键用杂化轨道，π键用p轨道
+
+[QP 4]
+10 The double bond between the two carbon atoms in an ethene molecule consists of one σ bond
+and one π bond.
+Which orbitals overlap to form each of these bonds?
+σ bond π bond
+A sp²–sp² p–p
+B sp²–sp² sp²–sp²
+C sp³–sp³ p–p
+D sp³–sp³ sp²–sp²
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s15_11/qp04.png  pages/s15_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s15_11/Q11  |  9701/11 M/J 2015 Q11  |  1 分
+考纲  8.2
+考法  正反应活化能从反应物量到峰顶
+
+[QP 5]
+11 The diagram shows a reaction pathway for an endothermic reaction.
+Which arrow represents the activation energy for the forward reaction?
+C
+enthalpy B
+/kJmol⁻¹
+A D
+00
+extent of reaction
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s15_11/qp05.png  pages/s15_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s15_11/Q12  |  9701/11 M/J 2015 Q12  |  1 分
+考纲  X
+考法  盐水电解辨别电极区氢氧化钠
+
+[QP 5]
+12 In the industrial electrolysis of brine to manufacture chlorine, the diaphragm used is a porous
+screen which allows the flow of electrolytes but keeps other chemicals separate.
+Which substance needs to be kept separate from the chlorine by the diaphragm?
+A hydrogen
+B sodium chloride
+C sodium hydroxide
+D water
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s15_11/qp05.png  pages/s15_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s15_11/Q13  |  9701/11 M/J 2015 Q13  |  1 分
+考纲  10.1
+考法  含镁碳酸盐热分解较易放气阻燃
+
+[QP 5]
+13 The three minerals below are obtained from mines around the world. Each one behaves as a
+mixture of two carbonate compounds. They can be used as fire retardants because they
+decompose in the heat, producing CO2. This gas smothers the fire.
+barytocite BaCa(CO3)2
+dolomite CaMg(CO3)2
+huntite Mg3Ca(CO3)4
+What is the order of effectiveness as fire retardant, from best to worst?
+best worst
+A dolomite barytocite huntite
+B dolomite huntite barytocite
+C huntite barytocite dolomite
+D huntite dolomite barytocite
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s15_11/qp05.png  pages/s15_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s15_11/Q14  |  9701/11 M/J 2015 Q14  |  1 分
+考纲  9.2
+考法  四氯化硅遇水白雾与白沉淀并存
+
+[QP 6]
+14 Which observations are made when a sample of silicon chloride, SiCl4, is added to a beaker of
+water?
+A No visible changes are observed.
+B Steamy fumes and a white precipitate are both observed.
+C The appearance of a white precipitate is the only observation.
+D The appearance of steamy fumes is the only observation.
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s15_11/qp06.png  pages/s15_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s15_11/Q15  |  9701/11 M/J 2015 Q15  |  1 分
+考纲  9.1
+考法  镁到磷半径递减，硅熔点最高
+
+[QP 6]
+15 Use of the Data Booklet is relevant to this question.
+Which diagram correctly shows the atomic radii of the elements Mg, Al, Si and P plotted against
+their melting points?
+A B
+Al Mg
+atomic Mg atomic P
+radius radius Si
+Al
+Si
+P
+melting point melting point
+C D
+Mg Mg
+atomic Al atomic Al
+radius radius
+Si Si
+P P
+melting point melting point
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s15_11/qp06.png  pages/s15_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s15_11/Q16  |  9701/11 M/J 2015 Q16  |  1 分
+考纲  11.4
+考法  氯水消毒生成盐酸及次氯酸
+
+[QP 7]
+16 Chlorine is widely used in water treatment plants.
+Which reaction takes place when chlorine dissolves in water?
+A Cl2 + H2O → HCl + HClO
+B 2Cl2 + 2H2O → 3HCl + HClO2
+C 3Cl2 + 3H2O → 5HCl + HClO3
+D 4Cl2 + 4H2O → 7HCl + HClO4
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s15_11/qp07.png  pages/s15_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s15_11/Q17  |  9701/11 M/J 2015 Q17  |  1 分
+考纲  11.3
+考法  砹离子还原性强，浓硫酸析出砹
+
+[QP 7]
+17 Astatine, At, is below iodine in Group VII of the Periodic Table.
+Which statement is most likely to be correct?
+A AgAt(s) reacts with excess dilute aqueous ammonia to form a solution of a soluble complex.
+B Astatine and KCl(aq) react to form KAt(aq) and chlorine.
+C KAt(aq) and dilute sulfuric acid react to form white fumes of HAt(g).
+D NaAt(s) and concentrated sulfuric acid react to form astatine.
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s15_11/qp07.png  pages/s15_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s15_11/Q18  |  9701/11 M/J 2015 Q18  |  1 分
+考纲  12.1
+考法  莫尔盐加碱放氨并析绿色沉淀
+
+[QP 7]
+18 Mohr’s salt is a pale green crystalline solid which is soluble in water. It contains two cations, one
+of which is Fe²⁺, and one anion which is SO4²⁻.
+The identity of the second cation was determined by heating Mohr’s salt with aqueous sodium
+hydroxide. A colourless gas was evolved which readily dissolved in water giving an alkaline
+solution.
+A green precipitate was also formed.
+What are the identities of the gas and the precipitate?
+gas precipitate
+A NH3 Fe(OH)2
+B NH3 Na2SO4
+C SO2 Fe(OH)2
+D SO2 Na2SO4
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s15_11/qp07.png  pages/s15_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s15_11/Q19  |  9701/11 M/J 2015 Q19  |  1 分
+考纲  10.1
+考法  硝酸钙热解按等摩尔氧化钙算残重
+
+[QP 7]
+19 Use of the Data Booklet is relevant to this question.
+Which mass of solid residue will be obtained from the thermal decomposition of 4.10g of
+anhydrous calcium nitrate?
+A 0.70g B 1.00g C 1.40g D 2.25g
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s15_11/qp07.png  pages/s15_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s15_11/Q20  |  9701/11 M/J 2015 Q20  |  1 分
+考纲  17.1
+考法  银氨溶液区别含羟基的醛与酮
+
+[QP 8]
+20 Which reagent will give a different observation with compounds P and Q?
+HOCH2CH(OH)CHO HOCH2COCH2OH
+P Q
+A Br2(aq)
+B hot acidified KMnO4
+C silver nitrate in ammonia solution
+D warm acidified K2Cr2O7
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s15_11/qp08.png  pages/s15_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s15_11/Q21  |  9701/11 M/J 2015 Q21  |  1 分
+考纲  X · 18.2
+考法  环酯酰胺酸解后氨基需质子化
+
+[QP 8]
+21 The cyclic compound M is heated with dilute hydrochloric acid.
+O
+O
+NH
+O
+compound M
+What are the products of the reaction?
+A HOCH2CO2H and H2NCH2CO2H
+B HO2CCH2OH and HO2CCH2NH3⁺
+C H2NCOCH2OH and HOCH2CHO
+D HOCH2CONH3⁺ and HOCH2CHO
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s15_11/qp08.png  pages/s15_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s15_11/Q22  |  9701/11 M/J 2015 Q22  |  1 分
+考纲  14.2
+考法  油脂双键用氢气和镍催化加氢
+
+[QP 8]
+22 Cottonseed oil contains large amounts of polyunsaturated carboxylic acids. When this oil is used
+to make margarine, the C=C double bonds in the unsaturated carboxylic acids are hydrogenated.
+What reagents and conditions would be suitable to bring about this hydrogenation reaction?
+A H2 gas, nickel catalyst, 400°C
+B LiAlH4 in dry ether
+C NaBH4, aqueous solution
+D steam, concentrated H2SO4, 300°C and 60atm pressure
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s15_11/qp08.png  pages/s15_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s15_11/Q23  |  9701/11 M/J 2015 Q23  |  1 分
+考纲  14.2
+考法  丙烯亲电加成优先生成仲碳正离子
+
+[QP 8]
+23 Which intermediate ion forms in the greatest amount during the addition of HBr to propene?
+A CH3CH⁺CH3
+B CH3CH2CH2⁺
+C CH3CH⁻CH2Br
+D CH3CHBrCH2⁻
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s15_11/qp08.png  pages/s15_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s15_11/Q24  |  9701/11 M/J 2015 Q24  |  1 分
+考纲  15.1 · 21.1 · 19.1
+考法  从含氮六元环反推二溴取代位置
+
+[QP 9]
+24 Coniine is the major constituent of the poison ‘oil of hemlock’.
+N CH₂CH₂CH₃
+H
+coniine
+Coniine can be synthesised by reacting ammonia with a dibromo compound, X.
+NH3 + C8H16Br2 → coniine + 2HBr
+X
+What is the name of compound X?
+A 1,1-dibromo-2-propylcyclopentane
+B 1,2-dibromo-2-propylcyclopentane
+C 1,4-dibromooctane
+D 1,5-dibromooctane
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s15_11/qp09.png  pages/s15_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s15_11/Q25  |  9701/11 M/J 2015 Q25  |  1 分
+考纲  15.1
+考法  热醇碱促2位溴代物消去生成丙烯
+
+[QP 9]
+25 2-bromopropane reacts with a hot concentrated solution of sodium hydroxide in ethanol.
+Which substance is the major product of this reaction?
+A propan-1-ol
+B propan-2-ol
+C 2-hydroxypropene
+D propene
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s15_11/qp09.png  pages/s15_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s15_11/Q26  |  9701/11 M/J 2015 Q26  |  1 分
+考纲  15.1
+考法  多卤代物中碳碘键最快水解释银盐
+
+[QP 9]
+26 The presence of a halogen in an organic compound may be detected by warming the organic
+compound with aqueous silver nitrate.
+Which compound would be the quickest to produce a precipitate?
+A B C D
+Cl F F Cl
+Cl Cl F Br
+Cl F I F
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s15_11/qp09.png  pages/s15_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s15_11/Q27  |  9701/11 M/J 2015 Q27  |  1 分
+考纲  16.1
+考法  酸性重铬酸盐区分环上叔醇和伯醇
+
+[QP 10]
+27 Which reagent will give a different observation with compounds W and X?
+CH₂OH CH₃ OH
+W X
+A hot SOCl2
+B hot acidified K2Cr2O7
+C NaOH(aq)
+D warm Fehling’s reagent
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s15_11/qp10.png  pages/s15_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s15_11/Q28  |  9701/11 M/J 2015 Q28  |  1 分
+考纲  13.4
+考法  三棱柱骨架二氯代按对称性去重
+
+[QP 10]
+28 In 1869 Ladenburg suggested a structure for benzene, C6H6, in which one hydrogen atom is
+attached to each carbon atom.
+CH
+HC CH
+CH
+HC CH
+Ladenburg structure
+A compound C6H4Cl2 could be formed with the same carbon skeleton as the Ladenburg structure.
+How many structural isomers would this compound have?
+A 3 B 4 C 5 D 6
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s15_11/qp10.png  pages/s15_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s15_11/Q29  |  9701/11 M/J 2015 Q29  |  1 分
+考纲  2.4
+考法  柠檬烯骨架补氢算燃烧产物比
+
+[QP 11]
+29 The citrus flavour of lemons is due to the compound limonene, present in both the peel and the
+juice.
+limonene
+What is the mole ratio of carbon dioxide to water produced when limonene is completely burnt in
+oxygen?
+number of moles number of moles
+carbon dioxide water
+A 4 3
+B 5 4
+C 5 8
+D 9 7
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s15_11/qp11.png  pages/s15_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s15_11/Q30  |  9701/11 M/J 2015 Q30  |  1 分
+考纲  X
+考法  乙酰胺在过量碱中水解生成乙酸钠
+
+[QP 11]
+30 What is the organic product when ethanamide, CH3CONH2, is boiled with excess aqueous
+sodium hydroxide?
+A CH3CN
+B CH3CO2⁻NH4⁺
+C CH3CONH⁻Na⁺
+D CH3CO2⁻Na⁺
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s15_11/qp11.png  pages/s15_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s15_11/Q31  |  9701/11 M/J 2015 Q31  |  1 分
+考纲  1.2
+考法  锝同位素由核子数减质子数求中子
+
+[共用条件 · QP 12]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 12]
+31 Use of the Data Booklet is relevant to this question.
+The isotope ⁹⁹Tc is radioactive and has been found in lobsters and seaweed adjacent to nuclear
+fuel reprocessing plants.
+Which statements are correct about an atom of ⁹⁹Tc?
+1 It has 13 more neutrons than protons.
+2 It has 43 protons.
+3 It has 99 nucleons.
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s15_11/qp12.png  pages/s15_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s15_11/Q32  |  9701/11 M/J 2015 Q32  |  1 分
+考纲  3.5 · 13.3
+考法  尿素羰基碳三角平面，只有一个π键
+
+[共用条件 · QP 12]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 12]
+32 Urea is a product of animal metabolism. It can also be used as a fertiliser.
+H
+x N
+H
+O C
+H
+N
+H
+urea
+The diagram shows angle x in this molecule.
+Which statements about the structure of urea are correct?
+1 Angle x is approximately 120°.
+2 The molecule has two π bonds.
+3 The molecule has only three lone pairs of electrons.
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s15_11/qp12.png  pages/s15_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s15_11/Q33  |  9701/11 M/J 2015 Q33  |  1 分
+考纲  X
+考法  熔融氧化铝电解辨别石墨电极反应
+
+[共用条件 · QP 12]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 13]
+33 Aluminium is extracted from aluminium oxide by electrolysis.
+Which statements are correct?
+1 Aluminium oxide has an extremely high melting point.
+2 Bauxite is added to the aluminium oxide to lower its melting point.
+3 Oxygen produced at the graphite cathode reacts with the graphite to produce CO2.
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s15_11/qp12.png  pages/s15_11/qp13.png  pages/s15_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s15_11/Q34  |  9701/11 M/J 2015 Q34  |  1 分
+考纲  8.1
+考法  加压增大碰撞频率，活化能不变
+
+[共用条件 · QP 12]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 13]
+34 Why does raising the pressure of a fixed mass of gaseous reactants at a constant temperature
+cause an increase in the rate of reaction?
+1 More collisions occur per second when the pressure is increased.
+2 More molecules have energy greater than the activation energy at the higher pressure.
+3 Raising the pressure lowers the activation energy.
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s15_11/qp12.png  pages/s15_11/qp13.png  pages/s15_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s15_11/Q35  |  9701/11 M/J 2015 Q35  |  1 分
+考纲  12.1
+考法  接触法五氧化二钒催化可逆氧化
+
+[共用条件 · QP 12]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 13]
+35 Which statements about the industrial manufacture of sulfuric acid are correct?
+1 Sulfur is burned to form sulfur dioxide.
+2 The stage that forms sulfur trioxide involves a V2O5 catalyst.
+3 The stage that forms sulfur trioxide is non-reversible.
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s15_11/qp12.png  pages/s15_11/qp13.png  pages/s15_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s15_11/Q36  |  9701/11 M/J 2015 Q36  |  1 分
+考纲  10.1
+考法  硫酸盐及氢氧化物溶解度交叉锁定锶
+
+[共用条件 · QP 12]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 13]
+36 X is a Group II metal. It forms a sulfate which is more soluble than barium sulfate. It forms a
+hydroxide which is more soluble than calcium hydroxide.
+What could be the identity of X?
+1 strontium
+2 magnesium
+3 beryllium
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s15_11/qp12.png  pages/s15_11/qp13.png  pages/s15_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s15_11/Q37  |  9701/11 M/J 2015 Q37  |  1 分
+考纲  13.4
+考法  烯烃兼具几何异构和手性碳
+
+[共用条件 · QP 12]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 13]
+37 The diagram shows the structure of an alkene molecule.
+CH₃ CH₃
+CH₃ C C H
+C C H H
+H CH₃
+Which statements about this molecule are correct?
+1 All the carbon atoms are in the same plane.
+2 It has geometrical isomers.
+3 It is optically active.
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s15_11/qp12.png  pages/s15_11/qp13.png  pages/s15_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s15_11/Q38  |  9701/11 M/J 2015 Q38  |  1 分
+考纲  18.1 · 13.4
+考法  从钙盐组成反推两种四碳二元酸
+
+[共用条件 · QP 14]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 14]
+38 An organic compound, X, will react with calcium metal to produce a salt with the empirical formula
+CaC4H4O4.
+What could be the identity of X?
+1 ethanoic acid
+2 butanedioic acid
+3 2-methylpropanedioic acid
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s15_11/qp14.png  pages/s15_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s15_11/Q39  |  9701/11 M/J 2015 Q39  |  1 分
+考纲  21.1 · 16.1 · 14.2
+考法  环醇取代和两种烯烃加成得同一溴化物
+
+[共用条件 · QP 14]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 14]
+39 Which compounds will react with HBr to give the compound R?
+Br
+R
+1 2 3
+OH
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s15_11/qp14.png  pages/s15_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s15_11/Q40  |  9701/11 M/J 2015 Q40  |  1 分
+考纲  18.2
+考法  羟基酸分子内酯化用浓硫酸并脱水
+
+[共用条件 · QP 14]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 15]
+40 5-hydroxypentanoic acid is readily converted into the cyclic compound L.
+O
+O
+L
+Which statements about this reaction are correct?
+1 Acidified sodium dichromate(VI) is used as a reagent.
+2 A water molecule is produced in the reaction.
+3 The reaction is catalysed by concentrated H2SO4.
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s15_11/qp14.png  pages/s15_11/qp15.png  pages/s15_11/ms02.png

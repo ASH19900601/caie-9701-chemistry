@@ -1,0 +1,939 @@
+9701/21 M/J 2023  |  P2  |  60 marks on QP
+QP  pdf/9701_s23_qp_21.pdf
+MS  pdf/9701_s23_ms_21.pdf
+题卷与 MS 由 PDF 文本层转写。结构式、弯箭头、上下标、分式、图谱及表格位置请核对页图。
+页码从 1 开始。页图路径相对索引根目录。〔数字〕为 MS 分值栏，题面分数保留原印刷值。
+
+────────────────────────────────────────────────────────────────────
+s23_21/Q1(a)  |  9701/21 M/J 2023 Q1(a)  |  3 分
+考纲  1.1
+考法  碲核素质量数及中子电子数
+
+[共用条件 · QP 2]
+1 Tellurium is an element in Group 16. The most common isotope of tellurium is ¹³⁰Te. Its electronic
+configuration is [Kr] 4d¹⁰ 5s² 5p⁴.
+
+[QP 2]
+(a) Complete Table 1.1.
+Table 1.1
+nucleon number number of number of
+neutrons electrons
+¹³⁰Te
+[3]
+
+[P2 评分标准 · MS 6]
+1(a) 〔3〕
+nucleon number of number of
+number neutrons electrons
+Tellurium-130 130 78 52
+
+页图  pages/s23_21/qp02.png  pages/s23_21/ms06.png
+
+────────────────────────────────────────────────────────────────────
+s23_21/Q1(b)  |  9701/21 M/J 2023 Q1(b)  |  1 分
+考纲  1.3
+考法  识别最低能量占据亚层
+
+[共用条件 · QP 2]
+1 Tellurium is an element in Group 16. The most common isotope of tellurium is ¹³⁰Te. Its electronic
+configuration is [Kr] 4d¹⁰ 5s² 5p⁴.
+
+[QP 2]
+(b) Identify the sub-shell in an atom of Te that contains electrons with the lowest energy.
+… [1]
+
+[P2 评分标准 · MS 6]
+1(b) 1 s 〔1〕
+
+页图  pages/s23_21/qp02.png  pages/s23_21/ms06.png
+
+────────────────────────────────────────────────────────────────────
+s23_21/Q1(c)  |  9701/21 M/J 2023 Q1(c)  |  1 分
+考纲  1.4
+考法  碲气态原子第一电离方程
+
+[共用条件 · QP 2]
+1 Tellurium is an element in Group 16. The most common isotope of tellurium is ¹³⁰Te. Its electronic
+configuration is [Kr] 4d¹⁰ 5s² 5p⁴.
+
+[QP 2]
+(c) Construct an equation to represent the first ionisation energy of Te.
+… [1]
+
+[P2 评分标准 · MS 6]
+1(c) Te(g) → Te⁺(g) + e⁽⁻⁾ 〔1〕
+
+页图  pages/s23_21/qp02.png  pages/s23_21/ms06.png
+
+────────────────────────────────────────────────────────────────────
+s23_21/Q1(d)(i)  |  9701/21 M/J 2023 Q1(d)(i)  |  2 分
+考纲  1.1
+考法  碲离子失电子后半径减小原因
+
+[共用条件 · QP 2]
+1 Tellurium is an element in Group 16. The most common isotope of tellurium is ¹³⁰Te. Its electronic
+configuration is [Kr] 4d¹⁰ 5s² 5p⁴.
+
+[QP 2]
+(d) (i) The radius of Te ions decreases after each successive ionisation.
+State two factors that are responsible for the increase in the first six ionisation energies
+of Te.
+… [2]
+
+[P2 评分标准 · MS 6]
+1(d)(i) any two factors responsible for increase in IE in first 6 IE from: 〔2〕
+· (increased) nuclear attraction / attraction for nucleus
+· (decreased) shielding (by sub-shells) (IE 4 to 5)
+· spin-pair repulsion (IE 1 to 2)
+
+页图  pages/s23_21/qp02.png  pages/s23_21/ms06.png
+
+────────────────────────────────────────────────────────────────────
+s23_21/Q1(d)(ii)  |  9701/21 M/J 2023 Q1(d)(ii)  |  2 分
+考纲  1.4
+考法  连续电离能图分亚层画跃升
+
+[共用条件 · QP 2]
+1 Tellurium is an element in Group 16. The most common isotope of tellurium is ¹³⁰Te. Its electronic
+configuration is [Kr] 4d¹⁰ 5s² 5p⁴.
+
+[QP 2]
+(ii) Sketch a graph in Fig. 1.1 to show the trend in the first seven ionisation energies of Te.
+ionisation
+energy/kJmol⁻¹
+0
+0 1 2 3 4 5 6 7
+successive ionisation
+Fig. 1.1
+[2]
+
+[P2 评分标准 · MS 6]
+1(d)(ii) 〔2〕
+M1 general increase
+M2 jumps from 4 to 5 and (largest) 6 to 7
+
+页图  pages/s23_21/qp02.png  pages/s23_21/ms06.png
+
+────────────────────────────────────────────────────────────────────
+s23_21/Q1(e)  |  9701/21 M/J 2023 Q1(e)  |  2 分
+考纲  3.7
+考法  六氟化碲点叉图中心扩展八隅体
+
+[共用条件 · QP 2]
+1 Tellurium is an element in Group 16. The most common isotope of tellurium is ¹³⁰Te. Its electronic
+configuration is [Kr] 4d¹⁰ 5s² 5p⁴.
+
+[QP 3]
+(e) Te reacts with F₂ at 150 °C to form TeFx. Molecules of TeFx are octahedral with bond angles
+of 90°.
+Explain why TeFx is octahedral with bond angles of 90°.
+… [2]
+
+[P2 评分标准 · MS 6]
+1(e) M1 6 bonding pairs (of electrons and 0 lone pairs) OR coordination number = 6 OR x = 6 〔2〕
+M2 bonding pairs repel (equally)
+
+页图  pages/s23_21/qp02.png  pages/s23_21/qp03.png  pages/s23_21/ms06.png
+
+────────────────────────────────────────────────────────────────────
+s23_21/Q1(f)(i)  |  9701/21 M/J 2023 Q1(f)(i)  |  1 分
+考纲  9.3
+考法  TeF₆加六分子水，六氟换为羟基并放六份HF
+
+[共用条件 · QP 2, 3]
+1 Tellurium is an element in Group 16. The most common isotope of tellurium is ¹³⁰Te. Its electronic
+configuration is [Kr] 4d¹⁰ 5s² 5p⁴.
+(f) TeFx reacts with water to form tellurium hydroxide and HF. The oxidation number of tellurium
+does not change during this reaction.
+
+[QP 3]
+(i) Construct an equation for the reaction of TeFx with water.
+… [1]
+
+[P2 评分标准 · MS 6]
+1(f)(i) TeFx+ xH2O → Te(OH)x+ xHF OR TeF6 + 6H2O → Te(OH)6+ 6HF 〔1〕
+
+页图  pages/s23_21/qp02.png  pages/s23_21/qp03.png  pages/s23_21/ms06.png
+
+────────────────────────────────────────────────────────────────────
+s23_21/Q1(f)(ii)  |  9701/21 M/J 2023 Q1(f)(ii)  |  1 分
+考纲  9.3
+考法  氟化碲与水反应生成含羟基产物，类型为水解
+
+[共用条件 · QP 2, 3]
+1 Tellurium is an element in Group 16. The most common isotope of tellurium is ¹³⁰Te. Its electronic
+configuration is [Kr] 4d¹⁰ 5s² 5p⁴.
+(f) TeFx reacts with water to form tellurium hydroxide and HF. The oxidation number of tellurium
+does not change during this reaction.
+
+[QP 3]
+(ii) Name the type of reaction that occurs when TeFx reacts with water.
+… [1]
+
+[P2 评分标准 · MS 7]
+1f(ii) hydrolysis 〔1〕
+
+页图  pages/s23_21/qp02.png  pages/s23_21/qp03.png  pages/s23_21/ms07.png
+
+────────────────────────────────────────────────────────────────────
+s23_21/Q2(a)  |  9701/21 M/J 2023 Q2(a)  |  2 分
+考纲  5.1
+考法  酸碱水溶液反应生成一摩尔水时的焓变
+
+[共用条件 · QP 4]
+2 A neutralisation reaction occurs when NaOH(aq) is added to H₂SO₄(aq).
+equation 1 2NaOH(aq) + H₂SO₄(aq) → Na₂SO₄(aq) + 2H₂O(l)
+
+[QP 4]
+(a) Define enthalpy change of neutralisation, ∆Hneut.
+… [2]
+
+[P2 评分标准 · MS 7]
+2(a) M1 (enthalpy change) when 1 mole of water is formed 〔2〕
+M2 from an (aqueous) acid and an alkali / (aqueous) base
+
+页图  pages/s23_21/qp04.png  pages/s23_21/ms07.png
+
+────────────────────────────────────────────────────────────────────
+s23_21/Q2(b)(i)  |  9701/21 M/J 2023 Q2(b)(i)  |  1 分
+考纲  2.4
+考法  按硫酸耗两份碱折算被中和硫酸0.050摩尔
+
+[共用条件 · QP 4]
+2 A neutralisation reaction occurs when NaOH(aq) is added to H₂SO₄(aq).
+equation 1 2NaOH(aq) + H₂SO₄(aq) → Na₂SO₄(aq) + 2H₂O(l)
+(b) An experiment is carried out to calculate ∆Hneut for the reaction between NaOH(aq) and
+H₂SO₄(aq).
+100 cm³ of 1.00 mol dm⁻³ NaOH(aq) is added to 75 cm³ of 1.00 mol dm⁻³ H₂SO₄(aq) in a
+polystyrene cup and stirred. Results from the experiment are shown in Table 2.1.
+Table 2.1
+initial temperature of NaOH(aq) / °C 20.0
+initial temperature of H₂SO₄(aq) / °C 20.0
+maximum temperature of mixture / °C 27.8
+
+[QP 4]
+(i) Use equation 1 to calculate the amount, in mol, of H₂SO₄(aq) that is neutralised in the
+experiment.
+amount of H₂SO₄(aq) neutralised = … mol [1]
+
+[P2 评分标准 · MS 7]
+2(b)(i) 0.05 mol 〔1〕
+
+页图  pages/s23_21/qp04.png  pages/s23_21/ms07.png
+
+────────────────────────────────────────────────────────────────────
+s23_21/Q2(b)(ii)  |  9701/21 M/J 2023 Q2(b)(ii)  |  3 分
+考纲  5.1
+考法  总质量175克乘4.18及温升7.8，再除0.10摩尔水取负值
+
+[共用条件 · QP 4]
+2 A neutralisation reaction occurs when NaOH(aq) is added to H₂SO₄(aq).
+equation 1 2NaOH(aq) + H₂SO₄(aq) → Na₂SO₄(aq) + 2H₂O(l)
+(b) An experiment is carried out to calculate ∆Hneut for the reaction between NaOH(aq) and
+H₂SO₄(aq).
+100 cm³ of 1.00 mol dm⁻³ NaOH(aq) is added to 75 cm³ of 1.00 mol dm⁻³ H₂SO₄(aq) in a
+polystyrene cup and stirred. Results from the experiment are shown in Table 2.1.
+Table 2.1
+initial temperature of NaOH(aq) / °C 20.0
+initial temperature of H₂SO₄(aq) / °C 20.0
+maximum temperature of mixture / °C 27.8
+
+[QP 4]
+(ii) Calculate ∆Hneut using the results in Table 2.1. Include units in your answer.
+Assume that:
+• the specific heat capacity of the final solution is 4.18 J g⁻¹ K⁻¹
+• 1.00 cm³ of the final solution has a mass of 1.00 g
+• there is no heat loss to the surroundings
+• full dissociation of H₂SO₄(aq) occurs
+• the experiment takes place at constant pressure.
+Show your working.
+∆Hneut = … units …
+[3]
+
+[P2 评分标准 · MS 7]
+2(b)(ii) M1 correct volume and correct temperature change 〔3〕
+M2 calculation to calculate Q based on M1 volume and temp and Q = mc∆T
+Q = mc∆T = 175 × 4.18 × (27.8 – 20) = (–)5705.7
+M3 energy change when 0.1 mol H2O is made with appropriate unit and sign
+∆H = M2 / 0.1 = –57.1 kJ mol⁻¹ OR –57100 J mol⁻¹
+
+页图  pages/s23_21/qp04.png  pages/s23_21/ms07.png
+
+────────────────────────────────────────────────────────────────────
+s23_21/Q2(c)(i)  |  9701/21 M/J 2023 Q2(c)(i)  |  2 分
+考纲  2.4
+考法  硫酸和氢氧化钡等量生成BaSO₄(s)和2H₂O(l)
+
+[共用条件 · QP 4]
+2 A neutralisation reaction occurs when NaOH(aq) is added to H₂SO₄(aq).
+equation 1 2NaOH(aq) + H₂SO₄(aq) → Na₂SO₄(aq) + 2H₂O(l)
+
+[QP 5]
+(c) (i) Complete the equation for the reaction that occurs when a solution of Ba(OH)₂ is added
+to aqueous sulfuric acid. Include state symbols.
+… H₂SO₄(aq) + … Ba(OH)₂(aq) ………………………………………………………… →
+[2]
+
+[P2 评分标准 · MS 7]
+2(c)(i) ..(1)..H2SO4(aq) + ..(1)..Ba(OH)2(aq) → …(1)..BaSO4(s) + 2H2O(l)…… 〔2〕
+M1 correct state symbols for both products
+M2 correctly balanced equation
+
+页图  pages/s23_21/qp04.png  pages/s23_21/qp05.png  pages/s23_21/ms07.png
+
+────────────────────────────────────────────────────────────────────
+s23_21/Q2(c)(ii)  |  9701/21 M/J 2023 Q2(c)(ii)  |  1 分
+考纲  5.1
+考法  总热量还包含硫酸钡沉淀焓，不能只按中和放热解释
+
+[共用条件 · QP 4]
+2 A neutralisation reaction occurs when NaOH(aq) is added to H₂SO₄(aq).
+equation 1 2NaOH(aq) + H₂SO₄(aq) → Na₂SO₄(aq) + 2H₂O(l)
+
+[QP 5]
+(ii) Suggest why the enthalpy change of neutralisation cannot be determined using the
+addition of dilute sulfuric acid to aqueous barium hydroxide.
+… [1]
+
+[P2 评分标准 · MS 7]
+2(c)(ii) precipitation (of BaSO4) (also) involves an energy change 〔1〕
+
+页图  pages/s23_21/qp04.png  pages/s23_21/qp05.png  pages/s23_21/ms07.png
+
+────────────────────────────────────────────────────────────────────
+s23_21/Q3(a)  |  9701/21 M/J 2023 Q3(a)  |  2 分
+考纲  9.2
+考法  四氯化硅为无色液体，分子内共价且为简单分子结构
+
+[共用条件 · QP 6]
+3 Chlorine is a very reactive element.
+
+[QP 6]
+(a) Chlorine reacts with silicon to form silicon(IV) chloride.
+Describe the appearance of silicon(IV) chloride at room temperature and pressure. State its
+structure and bonding.
+appearance …
+structure and bonding …
+[2]
+
+[P2 评分标准 · MS 7]
+3(a) M1 appearance (colourless / yellow) liquid 〔2〕
+M2 structure and bonding simple / molecular AND covalent
+
+页图  pages/s23_21/qp06.png  pages/s23_21/ms07.png
+
+────────────────────────────────────────────────────────────────────
+s23_21/Q3(b)  |  9701/21 M/J 2023 Q3(b)  |  4 分
+考纲  9.2
+考法  两氯化物均成无色液，五氯化磷另有白雾且酸性强
+
+[共用条件 · QP 6]
+3 Chlorine is a very reactive element.
+
+[QP 6]
+(b) Samples of magnesium chloride and phosphorus(V) chloride are added to separate beakers
+of cold water.
+Complete Table 3.1. Ignore temperature changes when considering observations for these
+reactions.
+Table 3.1
+magnesium chloride phosphorus(V) chloride
+appearance at room
+temperature
+one similarity in observation
+on addition to cold water
+one difference in observation
+on addition to cold water
+pH of final solution
+[4]
+
+[P2 评分标准 · MS 8]
+3(b) 〔4〕
+MgCl2 PCl5
+appearance ● (white) ● (white OR pale [1]
+crystals / solid yellow)
+crystals / solid
+one similarity in (colourless) solution made [1]
+observation
+one difference in no (misty / steamy) misty / steamy fumes [1]
+observation fumes
+pH ● 6.5–7 ● 0–4 [1]
+
+页图  pages/s23_21/qp06.png  pages/s23_21/ms08.png
+
+────────────────────────────────────────────────────────────────────
+s23_21/Q3(c)(i)  |  9701/21 M/J 2023 Q3(c)(i)  |  1 分
+考纲  11.4
+考法  制氯酸钠需氯气与热氢氧化钠水溶液反应
+
+[共用条件 · QP 6]
+3 Chlorine is a very reactive element.
+
+[QP 6]
+(c) (i) State the reagent and conditions required for the formation of sodium chlorate(V) from
+Cl₂(g).
+… [1]
+
+[P2 评分标准 · MS 8]
+3(c)(i) hot aqueous sodium hydroxide / hot NaOH(aq) 〔1〕
+
+页图  pages/s23_21/qp06.png  pages/s23_21/ms08.png
+
+────────────────────────────────────────────────────────────────────
+s23_21/Q3(c)(ii)  |  9701/21 M/J 2023 Q3(c)(ii)  |  1 分
+考纲  6.1
+考法  氯从零分别升到正五和降到负一，故为歧化
+
+[共用条件 · QP 6]
+3 Chlorine is a very reactive element.
+
+[QP 6]
+(ii) Explain why the reaction in (c)(i) is described as a disproportionation reaction.
+Your answer should refer to relevant species and their oxidation numbers.
+… [1]
+
+[P2 评分标准 · MS 8]
+3(c)(ii) oxidation number / state of chlorine / Cl increases / goes (from 0) to +5 AND decreases / goes (from 0) to –1 〔1〕
+
+页图  pages/s23_21/qp06.png  pages/s23_21/ms08.png
+
+────────────────────────────────────────────────────────────────────
+s23_21/Q3(d)(i)  |  9701/21 M/J 2023 Q3(d)(i)  |  1 分
+考纲  14.1
+考法  甲烷氯代需要紫外光使氯分子均裂
+
+[共用条件 · QP 6, 7]
+3 Chlorine is a very reactive element.
+(d) Chlorine reacts with methane in a series of reactions to produce chloroalkanes.
+
+[QP 7]
+(i) State the conditions required for chlorine to react with methane.
+… [1]
+
+[P2 评分标准 · MS 8]
+3(d)(i) ultraviolet light 〔1〕
+
+页图  pages/s23_21/qp06.png  pages/s23_21/qp07.png  pages/s23_21/ms08.png
+
+────────────────────────────────────────────────────────────────────
+s23_21/Q3(d)(ii)  |  9701/21 M/J 2023 Q3(d)(ii)  |  3 分
+考纲  14.1
+考法  氯气均裂引发，夺氢得CHCl₂•，与Cl•结合生成氯仿终止
+
+[共用条件 · QP 6, 7]
+3 Chlorine is a very reactive element.
+(d) Chlorine reacts with methane in a series of reactions to produce chloroalkanes.
+
+[QP 7]
+(ii) One of the products of the reaction is CH₂Cl₂ which reacts further to produce CHCl₃.
+Complete Table 3.2 to show details of the mechanism that forms CHCl₃ from CH₂Cl₂.
+Table 3.2
+name of step equation
+initiation
+propagation CH₂Cl₂ + Cl • → …
+termination → CHCl₃
+[3]
+
+[P2 评分标准 · MS 8]
+3(d)(ii) 〔3〕
+name of stage equation
+initiation Cl 2 → 2Cl • [1]
+propagation CH2Cl 2+ Cl • → CHCl 2• + HCl [1]
+termination CHCl 2• + Cl • → CHCl 3 [1]
+
+页图  pages/s23_21/qp06.png  pages/s23_21/qp07.png  pages/s23_21/ms08.png
+
+────────────────────────────────────────────────────────────────────
+s23_21/Q3(e)  |  9701/21 M/J 2023 Q3(e)  |  1 分
+考纲  2.3
+考法  氯仿与氟化氢卤素互换配平
+
+[共用条件 · QP 6]
+3 Chlorine is a very reactive element.
+
+[QP 7]
+(e) CHCl₃ and HF are used to form CHCl F₂ in a substitution reaction.
+Construct an equation for this reaction.
+… [1]
+
+[P2 评分标准 · MS 8]
+3(e) CHCl3 + 2HF → CHClF2 + 2HCl 〔1〕
+
+页图  pages/s23_21/qp06.png  pages/s23_21/qp07.png  pages/s23_21/ms08.png
+
+────────────────────────────────────────────────────────────────────
+s23_21/Q3(f)  |  9701/21 M/J 2023 Q3(f)  |  2 分
+考纲  22.2
+考法  氯溴各两同位素中间峰有两组合
+
+[共用条件 · QP 6]
+3 Chlorine is a very reactive element.
+
+[QP 7]
+(f) X is a product of the substitution reaction that occurs when CHCl F₂ reacts with Br₂.
+There is only one naturally occurring isotope of fluorine, ¹⁹F.
+The mass spectrum of X shows molecular ion peaks at m / e = 164, 166 and 168.
+Complete Table 3.3 to show all the molecular ions responsible for each peak.
+Table 3.3
+m / e formulae of molecular ions
+164
+166
+168 (CF₂³⁷Cl⁸¹Br)⁺
+[2]
+
+[P2 评分标准 · MS 8]
+3(f) M1 m/e 164 (CF235Cl⁷⁹Br)⁺ 〔2〕
+M2 m/e 166 (CF237Cl⁷⁹Br)⁺ AND (CF235Cl⁸¹Br)⁺
+
+页图  pages/s23_21/qp06.png  pages/s23_21/qp07.png  pages/s23_21/ms08.png
+
+────────────────────────────────────────────────────────────────────
+s23_21/Q4(a)(i)  |  9701/21 M/J 2023 Q4(a)(i)  |  1 分
+考纲  18.1
+考法  羧基还原保留双键，W画HOCH₂CH₂CH=CH₂
+
+[共用条件 · QP 8]
+4 V is a colourless liquid.
+V
+HO
+O
+Fig. 4.1
+(a) V reacts with an excess of LiAl H₄ to form W.
+
+[QP 8]
+(i) Draw the structure of W in the box.
+W
+[1]
+
+[P2 评分标准 · MS 9]
+4(a)(i) 〔1〕
+[答案为图示，见下方 MS 页图。]
+
+页图  pages/s23_21/qp08.png  pages/s23_21/ms09.png
+
+────────────────────────────────────────────────────────────────────
+s23_21/Q4(a)(ii)  |  9701/21 M/J 2023 Q4(a)(ii)  |  1 分
+考纲  18.1
+考法  氢化铝锂提供还原所需氢，作用是还原剂
+
+[共用条件 · QP 8]
+4 V is a colourless liquid.
+V
+HO
+O
+Fig. 4.1
+(a) V reacts with an excess of LiAl H₄ to form W.
+
+[QP 8]
+(ii) Identify the role of LiAl H₄ in the reaction with V.
+… [1]
+
+[P2 评分标准 · MS 9]
+4(a)(ii) reducing agent 〔1〕
+
+页图  pages/s23_21/qp08.png  pages/s23_21/ms09.png
+
+────────────────────────────────────────────────────────────────────
+s23_21/Q4(b)(i)  |  9701/21 M/J 2023 Q4(b)(i)  |  1 分
+考纲  14.2
+考法  冷稀酸性高锰酸盐制邻二醇
+
+[共用条件 · QP 8]
+4 V is a colourless liquid.
+V
+HO
+O
+Fig. 4.1
+(b) V reacts to form Z in a single reaction, as shown in Fig. 4.2.
+V Z
+HO HO
+OH
+O O OH
+Fig. 4.2
+
+[QP 8]
+(i) Suggest the reagent and conditions needed to form Z from V.
+… [1]
+
+[P2 评分标准 · MS 9]
+4(b)(i) cold dilute acidified KMnO4 〔1〕
+
+页图  pages/s23_21/qp08.png  pages/s23_21/ms09.png
+
+────────────────────────────────────────────────────────────────────
+s23_21/Q4(b)(ii)  |  9701/21 M/J 2023 Q4(b)(ii)  |  1 分
+考纲  2.3
+考法  羟基酸分子式约简求实验式
+
+[共用条件 · QP 8]
+4 V is a colourless liquid.
+V
+HO
+O
+Fig. 4.1
+(b) V reacts to form Z in a single reaction, as shown in Fig. 4.2.
+V Z
+HO HO
+OH
+O O OH
+Fig. 4.2
+
+[QP 8]
+(ii) Deduce the empirical formula of Z.
+… [1]
+
+[P2 评分标准 · MS 9]
+4(b)(ii) CH2O 〔1〕
+
+页图  pages/s23_21/qp08.png  pages/s23_21/ms09.png
+
+────────────────────────────────────────────────────────────────────
+s23_21/Q4(b)(iii)  |  9701/21 M/J 2023 Q4(b)(iii)  |  2 分
+考纲  13.3
+考法  羧基和双键碳均计入平面杂化
+
+[共用条件 · QP 8]
+4 V is a colourless liquid.
+V
+HO
+O
+Fig. 4.1
+(b) V reacts to form Z in a single reaction, as shown in Fig. 4.2.
+V Z
+HO HO
+OH
+O O OH
+Fig. 4.2
+
+[QP 9]
+(iii) Complete Table 4.1 to show the number of sp² and sp³ hybridised carbon atoms that are
+present in a molecule of V.
+Table 4.1
+type of hybridisation sp² sp³
+number of carbon
+atoms in V
+[2]
+
+[P2 评分标准 · MS 9]
+4(b)(iii) ₂ ₃ 〔2〕
+type of hybridisation sp sp
+number of carbon atoms in V 3 1
+
+页图  pages/s23_21/qp08.png  pages/s23_21/qp09.png  pages/s23_21/ms09.png
+
+────────────────────────────────────────────────────────────────────
+s23_21/Q4(c)  |  9701/21 M/J 2023 Q4(c)  |  2 分
+考纲  16.1
+考法  钠放气和碘仿推直链二戊醇
+
+[共用条件 · QP 8]
+4 V is a colourless liquid.
+V
+HO
+O
+Fig. 4.1
+
+[QP 9]
+(c) Q contains the elements carbon, hydrogen and oxygen only. It is a saturated molecule with
+no branching in its carbon backbone.
+Q contains only one functional group.
+The relative molecular mass of Q is 88.
+No effervescence is seen when Na₂CO₃ is added to Q.
+Effervescence is seen when sodium is added to Q.
+Q reacts with alkaline I₂(aq) to form a yellow precipitate.
+Draw the structure of Q in the box.
+Q
+[2]
+
+[P2 评分标准 · MS 9]
+4(c) 〔2〕
+M1 molecule with 5C atoms and 1 alcohol group
+M2 molecule with —CH(CH3)OH
+
+页图  pages/s23_21/qp08.png  pages/s23_21/qp09.png  pages/s23_21/ms09.png
+
+────────────────────────────────────────────────────────────────────
+s23_21/Q5(a)(i)  |  9701/21 M/J 2023 Q5(a)(i)  |  2 分
+考纲  14.1
+考法  辛烷完全燃烧一摩尔耗12.5摩尔氧，生成八份CO₂九份水
+
+[共用条件 · QP 10]
+5 (a) Molecule M is present in petrol, a fuel used in cars. M is a saturated, non-cyclic hydrocarbon.
+M contains eight carbon atoms.
+
+[QP 10]
+(i) Construct an equation for the complete combustion of M.
+… [2]
+
+[P2 评分标准 · MS 9]
+5(a)(i) C8H18 + 12½ O2 → 8CO2 + 9H2O 〔2〕
+M1 correct formula of M C8H18
+M2 balanced equation showing complete combustion of M
+
+页图  pages/s23_21/qp10.png  pages/s23_21/ms09.png
+
+────────────────────────────────────────────────────────────────────
+s23_21/Q5(a)(ii)  |  9701/21 M/J 2023 Q5(a)(ii)  |  2 分
+考纲  14.1
+考法  氧不足生成炭和一氧化碳，残留未燃烃且二氧化碳减少
+
+[共用条件 · QP 10]
+5 (a) Molecule M is present in petrol, a fuel used in cars. M is a saturated, non-cyclic hydrocarbon.
+M contains eight carbon atoms.
+
+[QP 10]
+(ii) Describe how the composition of products differs when incomplete combustion of M
+occurs.
+… [2]
+
+[P2 评分标准 · MS 9]
+5(a)(ii) · C 〔2〕
+· CO
+· unburnt hydrocarbons
+· less/no CO2
+Two correct for one mark, three correct for two marks.
+
+页图  pages/s23_21/qp10.png  pages/s23_21/ms09.png
+
+────────────────────────────────────────────────────────────────────
+s23_21/Q5(b)(i)  |  9701/21 M/J 2023 Q5(b)(i)  |  2 分
+考纲  12.1
+考法  发动机高温高压下空气中N₂+O₂→2NO
+
+[共用条件 · QP 10]
+(b) When petrol is burned in an internal combustion engine, oxides of nitrogen are released into
+the atmosphere. Oxides of nitrogen are responsible for the formation of acid rain.
+
+[QP 10]
+(i) Suggest the conditions required for the production of oxides of nitrogen during
+combustion of M in an internal combustion engine. Use an appropriate equation in your
+answer.
+… [2]
+
+[P2 评分标准 · MS 9]
+5(b)(i) M1 ● high temperature ● high pressure ● N2 Any two correct for M1 〔2〕
+M2 N2 + O2 → 2NO OR N2 + 2O2 → 2NO2 OR N2 + xO2 → 2NOx
+
+页图  pages/s23_21/qp10.png  pages/s23_21/ms09.png
+
+────────────────────────────────────────────────────────────────────
+s23_21/Q5(b)(ii)  |  9701/21 M/J 2023 Q5(b)(ii)  |  3 分
+考纲  12.1
+考法  NO₂把SO₂氧化为SO₃，NO遇氧再生，SO₃水合成酸雨
+
+[共用条件 · QP 10]
+(b) When petrol is burned in an internal combustion engine, oxides of nitrogen are released into
+the atmosphere. Oxides of nitrogen are responsible for the formation of acid rain.
+
+[QP 10]
+(ii) Describe how acid rain is formed in the atmosphere in the presence of oxides of nitrogen
+and SO₂. Identify the role of the oxides of nitrogen in this process. Include all relevant
+equations.
+… [3]
+
+[P2 评分标准 · MS 10]
+5(b)(ii) M1 NO2 is the catalyst (for SO2 → SO3) OR catalytic oxidation (of SO2) by NO2 〔3〕
+M2 NO2 + SO2 → NO + SO3 AND 2NO + O2 → 2NO2
+M3 SO3 reacts with rain OR moisture/water (in atmosphere) to form sulfuric acid / H2SO4 OR SO3 + H2O → H2SO4
+
+页图  pages/s23_21/qp10.png  pages/s23_21/ms10.png
+
+────────────────────────────────────────────────────────────────────
+s23_21/Q5(b)(iii)  |  9701/21 M/J 2023 Q5(b)(iii)  |  1 分
+考纲  12.1
+考法  氮氧化物参与光化学烟雾，形成PAN
+
+[共用条件 · QP 10]
+(b) When petrol is burned in an internal combustion engine, oxides of nitrogen are released into
+the atmosphere. Oxides of nitrogen are responsible for the formation of acid rain.
+
+[QP 10]
+(iii) State one other type of air pollution that is caused by the production of oxides of nitrogen
+in an internal combustion engine.
+… [1]
+
+[P2 评分标准 · MS 10]
+5(b)(iii) photochemical smog / PAN 〔1〕
+
+页图  pages/s23_21/qp10.png  pages/s23_21/ms10.png
+
+────────────────────────────────────────────────────────────────────
+s23_21/Q5(c)(i)  |  9701/21 M/J 2023 Q5(c)(i)  |  1 分
+考纲  18.2
+考法  三个酯基全部水解用稀盐酸加热
+
+[共用条件 · QP 11]
+(c) Biodiesel T is a fuel made from vegetable oil R. Fig. 5.1 shows the production of T from R in
+a two-step process.
+R L J
+O
+C
+H₂C O (CH₂)₈CH₃ O
+O step 1 +
+C
+C HO (CH₂)₈CH₃
+HC O (CH₂)₈CH₃
+O
+C
+H₂C O (CH₂)₈CH₃ heat with G
++ concentrated Hstep 2 SO
+2 4
+T
+O
+H₃C C
+O (CH₂)₈CH₃
+Fig. 5.1
+
+[QP 11]
+(i) In step 1 all three ester groups in R react. Suggest a suitable reagent and conditions for
+step 1.
+… [1]
+
+[P2 评分标准 · MS 10]
+5(c)(i) suggest suitable reagent and conditions for step 1 〔1〕
+heat AND any dilute named mineral acid e.g. dilute sulfuric acid / dilute hydrochloric acid
+
+页图  pages/s23_21/qp11.png  pages/s23_21/ms10.png
+
+────────────────────────────────────────────────────────────────────
+s23_21/Q5(c)(ii)  |  9701/21 M/J 2023 Q5(c)(ii)  |  1 分
+考纲  18.2
+考法  脱去三条酰基后补回羟基，J为HOCH₂CH(OH)CH₂OH
+
+[共用条件 · QP 11]
+(c) Biodiesel T is a fuel made from vegetable oil R. Fig. 5.1 shows the production of T from R in
+a two-step process.
+R L J
+O
+C
+H₂C O (CH₂)₈CH₃ O
+O step 1 +
+C
+C HO (CH₂)₈CH₃
+HC O (CH₂)₈CH₃
+O
+C
+H₂C O (CH₂)₈CH₃ heat with G
++ concentrated Hstep 2 SO
+2 4
+T
+O
+H₃C C
+O (CH₂)₈CH₃
+Fig. 5.1
+
+[QP 11]
+(ii) Draw the structural formula of J in the box in Fig. 5.1. [1]
+
+[P2 评分标准 · MS 10]
+5(c)(ii) 〔1〕
+OR CH2OHCH(OH)CH2OH
+
+页图  pages/s23_21/qp11.png  pages/s23_21/ms10.png
+
+────────────────────────────────────────────────────────────────────
+s23_21/Q5(c)(iii)  |  9701/21 M/J 2023 Q5(c)(iii)  |  1 分
+考纲  18.2
+考法  酸与醇成酯并脱水，第二步属缩合反应
+
+[共用条件 · QP 11]
+(c) Biodiesel T is a fuel made from vegetable oil R. Fig. 5.1 shows the production of T from R in
+a two-step process.
+R L J
+O
+C
+H₂C O (CH₂)₈CH₃ O
+O step 1 +
+C
+C HO (CH₂)₈CH₃
+HC O (CH₂)₈CH₃
+O
+C
+H₂C O (CH₂)₈CH₃ heat with G
++ concentrated Hstep 2 SO
+2 4
+T
+O
+H₃C C
+O (CH₂)₈CH₃
+Fig. 5.1
+
+[QP 11]
+(iii) Name the type of reaction that occurs in step 2.
+… [1]
+
+[P2 评分标准 · MS 10]
+5(c)(iii) condensation 〔1〕
+
+页图  pages/s23_21/qp11.png  pages/s23_21/ms10.png
+
+────────────────────────────────────────────────────────────────────
+s23_21/Q5(c)(iv)  |  9701/21 M/J 2023 Q5(c)(iv)  |  1 分
+考纲  18.2
+考法  由酯的甲氧基反推第二步试剂为甲醇
+
+[共用条件 · QP 11]
+(c) Biodiesel T is a fuel made from vegetable oil R. Fig. 5.1 shows the production of T from R in
+a two-step process.
+R L J
+O
+C
+H₂C O (CH₂)₈CH₃ O
+O step 1 +
+C
+C HO (CH₂)₈CH₃
+HC O (CH₂)₈CH₃
+O
+C
+H₂C O (CH₂)₈CH₃ heat with G
++ concentrated Hstep 2 SO
+2 4
+T
+O
+H₃C C
+O (CH₂)₈CH₃
+Fig. 5.1
+
+[QP 11]
+(iv) Name organic reagent G used in step 2.
+… [1]
+
+[P2 评分标准 · MS 10]
+5(c)(iv) methanol 〔1〕
+
+页图  pages/s23_21/qp11.png  pages/s23_21/ms10.png
+
+────────────────────────────────────────────────────────────────────
+s23_21/Q5(c)(v)  |  9701/21 M/J 2023 Q5(c)(v)  |  1 分
+考纲  18.2
+考法  酸端十碳醇端甲基，命名癸酸甲酯
+
+[共用条件 · QP 11]
+(c) Biodiesel T is a fuel made from vegetable oil R. Fig. 5.1 shows the production of T from R in
+a two-step process.
+R L J
+O
+C
+H₂C O (CH₂)₈CH₃ O
+O step 1 +
+C
+C HO (CH₂)₈CH₃
+HC O (CH₂)₈CH₃
+O
+C
+H₂C O (CH₂)₈CH₃ heat with G
++ concentrated Hstep 2 SO
+2 4
+T
+O
+H₃C C
+O (CH₂)₈CH₃
+Fig. 5.1
+
+[QP 11]
+(v) L is called decanoic acid. Use systematic nomenclature to deduce the name of T.
+… [1]
+
+[P2 评分标准 · MS 10]
+5(c)(v) methyl decanoate 〔1〕
+
+页图  pages/s23_21/qp11.png  pages/s23_21/ms10.png

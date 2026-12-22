@@ -1,0 +1,743 @@
+9701/21 M/J 2019  |  P2  |  60 marks on QP
+QP  pdf/9701_s19_qp_21.pdf
+MS  pdf/9701_s19_ms_21.pdf
+题卷与 MS 由 PDF 文本层转写。结构式、弯箭头、上下标、分式、图谱及表格位置请核对页图。
+页码从 1 开始。页图路径相对索引根目录。〔数字〕为 MS 分值栏，题面分数保留原印刷值。
+
+────────────────────────────────────────────────────────────────────
+s19_21/Q1(a)(i)  |  9701/21 M/J 2019 Q1(a)(i)  |  2 分
+考纲  10.1
+考法  钙比镁多一电子层，屏蔽增强更易失电子
+
+[共用条件 · QP 2]
+1 (a) Group 2 elements share common chemical properties.
+
+[QP 2]
+(i) Calcium reacts in cold water more quickly than magnesium because more energy is
+required to remove the outer electrons in magnesium. This occurs even though calcium
+atoms have a greater nuclear charge.
+Explain why more energy is required to remove the outer electrons in magnesium than in
+calcium.
+… [2]
+
+[P2 评分标准 · MS 4]
+1(a)(i) M1 (one) fewer (inner) shell of electrons / less shielding (effect) ORA 〔1〕
+M2 smaller distance of the outer electrons (from the nucleus) / stronger nuclear attraction to the (outer) electrons ORA 〔1〕
+
+页图  pages/s19_21/qp02.png  pages/s19_21/ms04.png
+
+────────────────────────────────────────────────────────────────────
+s19_21/Q1(a)(ii)  |  9701/21 M/J 2019 Q1(a)(ii)  |  2 分
+考纲  10.1
+考法  锶加两水生成水溶氢氧化锶和气态氢
+
+[共用条件 · QP 2]
+1 (a) Group 2 elements share common chemical properties.
+
+[QP 2]
+(ii) 0.001 mol of strontium reacts with an excess of cold water. When the reaction is complete
+a colourless solution is seen.
+Construct the equation for the reaction of strontium with cold water. Include state symbols.
+… [2]
+
+[P2 评分标准 · MS 4]
+1(a)(ii) Sr(s) + 2H2O(l) → Sr(OH)2(aq) + H2(g) 〔1〕
+M1 species AND balancing
+M2 state symbols 〔1〕
+
+页图  pages/s19_21/qp02.png  pages/s19_21/ms04.png
+
+────────────────────────────────────────────────────────────────────
+s19_21/Q1(a)(iii)  |  9701/21 M/J 2019 Q1(a)(iii)  |  2 分
+考纲  10.1
+考法  氢氧化锶更易溶，等量反应时溶液碱性较强
+
+[共用条件 · QP 2]
+1 (a) Group 2 elements share common chemical properties.
+
+[QP 2]
+(iii) 0.005 mol of calcium and 0.005 mol of strontium are added separately to two beakers.
+Each beaker contains 100 cm³ of cold water.
+At the end of each reaction a white solid and a colourless solution are seen in both beakers.
+Predict which element, calcium or strontium, produces the more alkaline solution. Explain
+your answer.
+… [2]
+
+[P2 评分标准 · MS 4]
+1(a)(iii) M1 strontium AND forms a more soluble hydroxide 〔1〕
+M2 strontium hydroxide is a stronger base / produces more OH⁻ / it dissociates more 〔1〕
+
+页图  pages/s19_21/qp02.png  pages/s19_21/ms04.png
+
+────────────────────────────────────────────────────────────────────
+s19_21/Q1(a)(iv)  |  9701/21 M/J 2019 Q1(a)(iv)  |  1 分
+考纲  10.1
+考法  碳酸镁遇酸观察白固体溶解并冒泡
+
+[共用条件 · QP 2]
+1 (a) Group 2 elements share common chemical properties.
+
+[QP 2]
+(iv) Describe one observation when magnesium carbonate is added to excess dilute sulfuric
+acid.
+… [1]
+
+[P2 评分标准 · MS 4]
+1(a)(iv) (white) solid dissolves / effervescence 〔1〕
+
+页图  pages/s19_21/qp02.png  pages/s19_21/ms04.png
+
+────────────────────────────────────────────────────────────────────
+s19_21/Q1(b)(i)  |  9701/21 M/J 2019 Q1(b)(i)  |  3 分
+考纲  9.3
+考法  X同为二价且碳酸盐热解，但化合物带颜色
+
+[共用条件 · QP 3]
+(b) Element X is a metal. X reacts with oxygen to form a black solid oxide. The oxidation state of
+X in this oxide is +2. The carbonate of X, XCO₃, is a green solid. It decomposes on heating to
+form the oxide and a colourless gas.
+
+[QP 3]
+(i) From the information given, state two similarities and one difference that metal X and its
+compounds have with Group 2 metals and their compounds.
+similarity 1 …
+similarity 2 …
+difference 1 …
+[3]
+
+[P2 评分标准 · MS 4]
+1(b)(i) Similarities (any two from the following list) 〔2〕
+(both have) +2 ion / (+2) same oxidation state / same stoichiometry of oxide / carbonates decompose (on heating)
+Difference 〔1〕
+(X) forms coloured compounds/oxides/ carbonates OR Group 2 elements form white compounds/oxides/carbonates
+
+页图  pages/s19_21/qp03.png  pages/s19_21/ms04.png
+
+────────────────────────────────────────────────────────────────────
+s19_21/Q1(b)(ii)  |  9701/21 M/J 2019 Q1(b)(ii)  |  1 分
+考纲  9.3
+考法  二价X与氧离子按一比一组成XO
+
+[共用条件 · QP 3]
+(b) Element X is a metal. X reacts with oxygen to form a black solid oxide. The oxidation state of
+X in this oxide is +2. The carbonate of X, XCO₃, is a green solid. It decomposes on heating to
+form the oxide and a colourless gas.
+
+[QP 3]
+(ii) Write the formula of the oxide of X.
+… [1]
+
+[P2 评分标准 · MS 4]
+1(b)(ii) XO 〔1〕
+
+页图  pages/s19_21/qp03.png  pages/s19_21/ms04.png
+
+────────────────────────────────────────────────────────────────────
+s19_21/Q1(b)(iii)  |  9701/21 M/J 2019 Q1(b)(iii)  |  1 分
+考纲  10.1
+考法  类推XCO₃热解生成XO和CO₂
+
+[共用条件 · QP 3]
+(b) Element X is a metal. X reacts with oxygen to form a black solid oxide. The oxidation state of
+X in this oxide is +2. The carbonate of X, XCO₃, is a green solid. It decomposes on heating to
+form the oxide and a colourless gas.
+
+[QP 3]
+(iii) Write an equation for the reaction of XCO₃ when it is heated.
+… [1]
+
+[P2 评分标准 · MS 4]
+1(b)(iii) XCO3 → XO + CO2 〔1〕
+
+页图  pages/s19_21/qp03.png  pages/s19_21/ms04.png
+
+────────────────────────────────────────────────────────────────────
+s19_21/Q2(a)  |  9701/21 M/J 2019 Q2(a)  |  2 分
+考纲  3.7
+考法  硅化镁点叉图两个镁共给四电子
+
+[共用条件 · QP 4]
+2 Magnesium silicide, Mg₂Si, is a compound made by heating magnesium with sand.
+
+[QP 4]
+(a) Draw a ‘dot-and-cross’ diagram to show the arrangement of outer electrons present in a formula
+unit of Mg₂Si. Assume magnesium silicide is an ionic compound.
+[2]
+
+[P2 评分标准 · MS 5]
+2(a) 〔1〕
+M1 magnesium
++2 charge on two Mg
+AND both with 0 or 8 electrons
+OR
+M2 silicide 〔1〕
+-4 charge on one Si and 8
+electrons
+
+页图  pages/s19_21/qp04.png  pages/s19_21/ms05.png
+
+────────────────────────────────────────────────────────────────────
+s19_21/Q2(b)  |  9701/21 M/J 2019 Q2(b)  |  2 分
+考纲  2.3
+考法  硅化镁水解制硅烷状态与配平
+
+[共用条件 · QP 4]
+2 Magnesium silicide, Mg₂Si, is a compound made by heating magnesium with sand.
+
+[QP 4]
+(b) When solid Mg₂Si is added to water, silane gas, SiH₄, and a solution of magnesium hydroxide
+are produced.
+Construct the equation for this reaction. Include state symbols.
+… [2]
+
+[P2 评分标准 · MS 5]
+2(b) Mg2Si(s) + 4H2O(l) → 2Mg(OH)2(aq) + SiH4(g) 〔1〕
+M1 correct balancing and formulae
+M2 state symbols 〔1〕
+
+页图  pages/s19_21/qp04.png  pages/s19_21/ms05.png
+
+────────────────────────────────────────────────────────────────────
+s19_21/Q2(c)  |  9701/21 M/J 2019 Q2(c)  |  2 分
+考纲  4.2
+考法  硅烷简单分子结构与物性
+
+[共用条件 · QP 4]
+2 Magnesium silicide, Mg₂Si, is a compound made by heating magnesium with sand.
+
+[QP 4]
+(c) Suggest, with reference to structure and bonding, why SiH₄ is a gas at room temperature.
+… [2]
+
+[P2 评分标准 · MS 5]
+2(c) M1 simple (covalent) / molecular / molecules 〔1〕
+M2 weak IMF / (temporary) induced dipole (forces) 〔1〕
+
+页图  pages/s19_21/qp04.png  pages/s19_21/ms05.png
+
+────────────────────────────────────────────────────────────────────
+s19_21/Q2(d)(i)  |  9701/21 M/J 2019 Q2(d)(i)  |  2 分
+考纲  3.1
+考法  按电负性标碳氢键碳负、硅氢键硅正
+
+[共用条件 · QP 4]
+2 Magnesium silicide, Mg₂Si, is a compound made by heating magnesium with sand.
+(d) The table shows the electronegativity values of carbon, hydrogen and silicon.
+element carbon hydrogen silicon
+electronegativity 2.5 2.1 1.8
+
+[QP 4]
+(i) C–H and Si–H bonds have weak dipoles.
+Use the electronegativity values in the table to show the polarity of the C–H and Si–H
+bonds.
+C––H Si––H
+[2]
+
+[P2 评分标准 · MS 5]
+2(d)(i) Cδ–−Hδ+ 〔1〕
+Siδ+−Hδ– 〔1〕
+
+页图  pages/s19_21/qp04.png  pages/s19_21/ms05.png
+
+────────────────────────────────────────────────────────────────────
+s19_21/Q2(d)(ii)  |  9701/21 M/J 2019 Q2(d)(ii)  |  2 分
+考纲  3.6
+考法  甲烷正四面体四个键偶极互相抵消
+
+[共用条件 · QP 4]
+2 Magnesium silicide, Mg₂Si, is a compound made by heating magnesium with sand.
+(d) The table shows the electronegativity values of carbon, hydrogen and silicon.
+element carbon hydrogen silicon
+electronegativity 2.5 2.1 1.8
+
+[QP 5]
+(ii) Explain why methane, CH₄, has no overall dipole moment.
+… [2]
+
+[P2 评分标准 · MS 5]
+2(d)(ii) M1 tetrahedral (molecule) 〔1〕
+M2 (so individual bond) dipoles / partial charges cancel 〔1〕
+
+页图  pages/s19_21/qp04.png  pages/s19_21/qp05.png  pages/s19_21/ms05.png
+
+────────────────────────────────────────────────────────────────────
+s19_21/Q2(e)  |  9701/21 M/J 2019 Q2(e)  |  2 分
+考纲  3.6
+考法  硅氢键较弱使硅烷自燃
+
+[共用条件 · QP 4]
+2 Magnesium silicide, Mg₂Si, is a compound made by heating magnesium with sand.
+
+[QP 5]
+(e) SiH₄ reacts in air without heating but CH₄ must be ignited before combustion occurs.
+SiH₄ + 2O₂ → SiO₂ + 2H₂O
+CH₄ + 2O₂ → CO₂ + 2H₂O
+Suggest, with reference to bond energies from the Data Booklet, why SiH₄ reacts in air without
+heating but CH₄ must be ignited.
+… [2]
+
+[P2 评分标准 · MS 5]
+2(e) M1 Si—H bond is (much) weaker than C—H bond 〔1〕
+M2 low activation energy ORA 〔1〕
+
+页图  pages/s19_21/qp04.png  pages/s19_21/qp05.png  pages/s19_21/ms05.png
+
+────────────────────────────────────────────────────────────────────
+s19_21/Q2(f)(i)  |  9701/21 M/J 2019 Q2(f)(i)  |  2 分
+考纲  9.2
+考法  二氧化硅与烧碱生成硅酸钠和水
+
+[共用条件 · QP 4, 5]
+2 Magnesium silicide, Mg₂Si, is a compound made by heating magnesium with sand.
+(f) Silicon dioxide reacts with hot, concentrated sodium hydroxide.
+
+[QP 5]
+(i) Identify the two products formed during this reaction.
+… [2]
+
+[P2 评分标准 · MS 6]
+2(f)(i) M1 sodium silicate / Na2SiO3 〔1〕
+M2 water / H2O 〔1〕
+
+页图  pages/s19_21/qp04.png  pages/s19_21/qp05.png  pages/s19_21/ms06.png
+
+────────────────────────────────────────────────────────────────────
+s19_21/Q2(f)(ii)  |  9701/21 M/J 2019 Q2(f)(ii)  |  1 分
+考纲  9.2
+考法  二氧化硅与碱反应表现酸性
+
+[共用条件 · QP 4, 5]
+2 Magnesium silicide, Mg₂Si, is a compound made by heating magnesium with sand.
+(f) Silicon dioxide reacts with hot, concentrated sodium hydroxide.
+
+[QP 5]
+(ii) Describe the behaviour of the silicon dioxide during this reaction.
+… [1]
+
+[P2 评分标准 · MS 6]
+2(f)(ii) acid(ic) 〔1〕
+
+页图  pages/s19_21/qp04.png  pages/s19_21/qp05.png  pages/s19_21/ms06.png
+
+────────────────────────────────────────────────────────────────────
+s19_21/Q3(a)  |  9701/21 M/J 2019 Q3(a)  |  1 分
+考纲  1.4
+考法  氩第二电离写气态一价阳离子失一电子
+
+[QP 6]
+3 (a) Construct an equation for the second ionisation energy of argon.
+… [1]
+
+[P2 评分标准 · MS 6]
+3(a) Ar⁺(g) → Ar²⁺(g) + e⁽⁻⁾ OR Ar⁺(g) – e⁽⁻⁾ → Ar²⁺(g) 〔1〕
+
+页图  pages/s19_21/qp06.png  pages/s19_21/ms06.png
+
+────────────────────────────────────────────────────────────────────
+s19_21/Q3(b)  |  9701/21 M/J 2019 Q3(b)  |  2 分
+考纲  1.4
+考法  第八点约一万五，第九点跃至约四万
+
+[QP 6]
+(b) The graph shows successive ionisation energies for the element argon.
+Complete the graph with predictions for the eighth and ninth ionisation energies of argon.
+Use a cross (×) for each data point. [2]
+50000
+45000
+40000
+35000
+30000
+ionisation
+energy 25000
+/kJmol⁻¹
+20000
+15000
+10000
+5000
+0
+1 2 3 4 5 6 7 8 9 10
+number of electrons removed
+
+[P2 评分标准 · MS 6]
+3(b) at x = 8, within range 13000–20000 〔1〕
+at x = 9, within range 35000–45000 〔1〕
+
+页图  pages/s19_21/qp06.png  pages/s19_21/ms06.png
+
+────────────────────────────────────────────────────────────────────
+s19_21/Q3(c)  |  9701/21 M/J 2019 Q3(c)  |  1 分
+考纲  1.3
+考法  氩最外失电子轨道哑铃形
+
+[QP 6]
+(c) The energy value required to remove the first electron from an atom of argon is circled on the
+graph.
+Sketch the shape of the orbital that contains this electron.
+[1]
+
+[P2 评分标准 · MS 6]
+3(c) 〔1〕
+OR
+
+页图  pages/s19_21/qp06.png  pages/s19_21/ms06.png
+
+────────────────────────────────────────────────────────────────────
+s19_21/Q3(d)(i)  |  9701/21 M/J 2019 Q3(d)(i)  |  3 分
+考纲  4.1
+考法  压强换404000帕体积换20×10⁻⁶立方米再乘氯气摩尔质量
+
+[共用条件 · QP 7]
+(d) Chlorine exists as a diatomic gas, Cl₂(g). A sample of Cl₂(g) was made during a chemical
+reaction. When measured at 404 kPa and 25 °C the sample occupied a volume of 20.0 cm³.
+
+[QP 7]
+(i) Calculate the mass, in grams, of Cl₂(g) formed.
+For this calculation, assume that chlorine behaves as an ideal gas under these conditions.
+mass of Cl₂(g) = … g [3]
+
+[P2 评分标准 · MS 6]
+3(d)(i) M1 correct conversions of data to SI/consistent units 〔1〕
+p = 404 000; V = 20 × 10⁻⁶; T = 298
+M2 calculation of n (= pV/RT) from M1 values 〔1〕
+404000 20 10× × ⁻⁶
+n = = 3.263 10× ⁻³ mol of Cl
+8.31 298× ²
+M3 finding the mass of Cl2 〔1〕
+= 3.263 × 10⁻³ × 71.0 = 0.23 (g)
+
+页图  pages/s19_21/qp07.png  pages/s19_21/ms06.png
+
+────────────────────────────────────────────────────────────────────
+s19_21/Q3(d)(ii)  |  9701/21 M/J 2019 Q3(d)(ii)  |  2 分
+考纲  2.2
+考法  双原子氯气求原子数须乘二
+
+[共用条件 · QP 7]
+(d) Chlorine exists as a diatomic gas, Cl₂(g). A sample of Cl₂(g) was made during a chemical
+reaction. When measured at 404 kPa and 25 °C the sample occupied a volume of 20.0 cm³.
+
+[QP 7]
+(ii) Calculate the number of chlorine atoms in this sample of Cl₂(g). You may find it helpful to
+use your answer to (d)(i).
+If you are unable to calculate an answer to (d)(i), use 0.36 g of Cl₂. This is not the correct
+answer.
+number of chlorine atoms = … [2]
+
+[P2 评分标准 · MS 7]
+3(d)(ii) 〔1〕
+Method 1 Method 2
+0.23 × 2 –3
+M1 = 3.263 × 10⁻³ × 2 M1 = OR 6.53 × 10
+71.0
+₂₃ ₂₃ 〔1〕
+M2 = 6.02 × 10 × M1 M2 = 6.02 × 10 × M1
+= 3.93 × 10²¹ atoms of Cl = 3.90 × 10²¹ atoms of Cl
+
+页图  pages/s19_21/qp07.png  pages/s19_21/ms07.png
+
+────────────────────────────────────────────────────────────────────
+s19_21/Q3(d)(iii)  |  9701/21 M/J 2019 Q3(d)(iii)  |  2 分
+考纲  4.1
+考法  加压缩短分子间距使分子体积不可忽略
+
+[共用条件 · QP 7]
+(d) Chlorine exists as a diatomic gas, Cl₂(g). A sample of Cl₂(g) was made during a chemical
+reaction. When measured at 404 kPa and 25 °C the sample occupied a volume of 20.0 cm³.
+
+[QP 7]
+(iii) Cl₂(g) does not behave as an ideal gas under these conditions.
+Explain why Cl₂(g) behaves even less ideally at:
+● very high pressures
+● very low temperatures.
+[2]
+
+[P2 评分标准 · MS 7]
+3(d)(iii) M1 size / volume of molecule / particle becomes significant / non-negligible OR IMFs become significant / non-negligible 〔1〕
+M2 IMFs becomes significant / non-negligible / collisions are not elastic 〔1〕
+
+页图  pages/s19_21/qp07.png  pages/s19_21/ms07.png
+
+────────────────────────────────────────────────────────────────────
+s19_21/Q4(a)  |  9701/21 M/J 2019 Q4(a)  |  1 分
+考纲  13.1
+考法  从双键端起编号得3-氯丙-1-烯
+
+[共用条件 · QP 8]
+4 The structure of compound Y is shown.
+Y
+H H H
+a b
+Cl C C C
+H H
+
+[QP 8]
+(a) Give the systematic name for Y.
+… [1]
+
+[P2 评分标准 · MS 7]
+4(a) 3-chloroprop-1-ene 〔1〕
+
+页图  pages/s19_21/qp08.png  pages/s19_21/ms07.png
+
+────────────────────────────────────────────────────────────────────
+s19_21/Q4(b)  |  9701/21 M/J 2019 Q4(b)  |  2 分
+考纲  13.3
+考法  饱和碳键角109.5°，烯碳键角120°
+
+[共用条件 · QP 8]
+4 The structure of compound Y is shown.
+Y
+H H H
+a b
+Cl C C C
+H H
+
+[QP 8]
+(b) Predict the values for the bond angles a and b shown in the diagram.
+a …
+b …
+[2]
+
+[P2 评分标准 · MS 7]
+4(b) a = 109(.5)° 〔1〕
+b = 120° 〔1〕
+
+页图  pages/s19_21/qp08.png  pages/s19_21/ms07.png
+
+────────────────────────────────────────────────────────────────────
+s19_21/Q4(c)(i)  |  9701/21 M/J 2019 Q4(c)(i)  |  1 分
+考纲  14.2
+考法  氯丙烯加两羟基后分子式C₃H₇ClO₂
+
+[共用条件 · QP 8]
+4 The structure of compound Y is shown.
+Y
+H H H
+a b
+Cl C C C
+H H
+(c) When Y reacts with cold, dilute, acidified manganate(VII) ions, compound Z is produced.
+Z
+OH
+Cl OH
+
+[QP 8]
+(i) State the molecular formula of Z.
+… [1]
+
+[P2 评分标准 · MS 7]
+4(c)(i) C3H7ClO2 〔1〕
+
+页图  pages/s19_21/qp08.png  pages/s19_21/ms07.png
+
+────────────────────────────────────────────────────────────────────
+s19_21/Q4(c)(ii)  |  9701/21 M/J 2019 Q4(c)(ii)  |  1 分
+考纲  14.2
+考法  烯键转化为邻二醇属氧化
+
+[共用条件 · QP 8]
+4 The structure of compound Y is shown.
+Y
+H H H
+a b
+Cl C C C
+H H
+(c) When Y reacts with cold, dilute, acidified manganate(VII) ions, compound Z is produced.
+Z
+OH
+Cl OH
+
+[QP 8]
+(ii) Name the type of reaction occurring when Y is converted into Z.
+… [1]
+
+[P2 评分标准 · MS 7]
+4(c)(ii) oxidation 〔1〕
+
+页图  pages/s19_21/qp08.png  pages/s19_21/ms07.png
+
+────────────────────────────────────────────────────────────────────
+s19_21/Q4(c)(iii)  |  9701/21 M/J 2019 Q4(c)(iii)  |  1 分
+考纲  16.1
+考法  末端羟基为伯醇，中间羟基为仲醇
+
+[共用条件 · QP 8]
+4 The structure of compound Y is shown.
+Y
+H H H
+a b
+Cl C C C
+H H
+(c) When Y reacts with cold, dilute, acidified manganate(VII) ions, compound Z is produced.
+Z
+OH
+Cl OH
+
+[QP 8]
+(iii) Alcohols can be classified as primary, secondary or tertiary.
+Identify with a tick (3) the alcohol group(s) present in Z.
+alcohol group
+present in Z
+primary
+secondary
+tertiary
+[1]
+
+[P2 评分标准 · MS 8]
+4(c)(iii) 〔1〕
+alcohol group
+present in Z
+primary 9
+secondary 9
+tertiary
+
+页图  pages/s19_21/qp08.png  pages/s19_21/ms08.png
+
+────────────────────────────────────────────────────────────────────
+s19_21/Q4(d)(i)  |  9701/21 M/J 2019 Q4(d)(i)  |  1 分
+考纲  17.1
+考法  A和B含醛酮羰基，排除羧酸
+
+[共用条件 · QP 8, 9]
+4 The structure of compound Y is shown.
+Y
+H H H
+a b
+Cl C C C
+H H
+(d) Samples of organic compounds, A, B, C and D, are placed in unlabelled bottles.
+A B C D
+CH₃CH₂COCH₃ CH₃(CH₂)₂CHO CH₃CH₂OH CH₃CO₂H
+
+[QP 9]
+(i) Identify all of the compound(s), A–D, that contain a carbonyl group.
+… [1]
+
+[P2 评分标准 · MS 8]
+4(d)(i) A and B 〔1〕
+
+页图  pages/s19_21/qp08.png  pages/s19_21/qp09.png  pages/s19_21/ms08.png
+
+────────────────────────────────────────────────────────────────────
+s19_21/Q4(d)(ii)  |  9701/21 M/J 2019 Q4(d)(ii)  |  8 分
+考纲  17.1 · 16.1
+考法  B银镜，A和C碘仿，C和D遇钠冒泡
+
+[共用条件 · QP 8, 9]
+4 The structure of compound Y is shown.
+Y
+H H H
+a b
+Cl C C C
+H H
+(d) Samples of organic compounds, A, B, C and D, are placed in unlabelled bottles.
+A B C D
+CH₃CH₂COCH₃ CH₃(CH₂)₂CHO CH₃CH₂OH CH₃CO₂H
+
+[QP 9]
+(ii) A –D are reacted separately with the reagents given in the table.
+Complete the table to:
+● identify which of the compounds, A–D, reacts with the reagents
+● give an appropriate observation when a reaction occurs.
+reagent compounds identified observation when a reaction occurs
+Tollens’ reagent
+alkaline solution of iodine
+sodium metal
+[8]
+
+[P2 评分标准 · MS 8]
+4(d)(ii) 〔2〕
+Compound(s) Observation
+Reaction with Tollens’ reagent B 9 silver mirror
+OR grey / black / brown / silver precipitate 9
+〔3〕
+Compound(s) Observation
+Reaction with alkaline aq. iodine A 9 and C 9 (Pale) yellow precipitate /solid 9
+〔3〕
+Compound(s) Observation
+Reaction with sodium metal C 9 and D9 Effervescence / sodium/solid disappears 9
+
+页图  pages/s19_21/qp08.png  pages/s19_21/qp09.png  pages/s19_21/ms08.png
+
+────────────────────────────────────────────────────────────────────
+s19_21/Q5(a)  |  9701/21 M/J 2019 Q5(a)  |  2 分
+考纲  17.1
+考法  氰根作为亲核体提供孤电子对
+
+[共用条件 · QP 10]
+5 Ethanal reacts with a mixture of HCN and NaCN to make 2-hydroxypropanenitrile, CH₃CH(OH)CN.
+The reaction mechanism is nucleophilic addition.
+
+[QP 10]
+(a) Explain the meaning of the term nucleophile and identify the species which acts as the
+nucleophile during this reaction.
+species acting as nucleophile …
+[2]
+
+[P2 评分标准 · MS 9]
+5(a) M1 a lone pair / electron pair donor 〔1〕
+M2 (:)CN⁻ / ⁻(:)CN / cyanide ion 〔1〕
+
+页图  pages/s19_21/qp10.png  pages/s19_21/ms09.png
+
+────────────────────────────────────────────────────────────────────
+s19_21/Q5(b)(i)  |  9701/21 M/J 2019 Q5(b)(i)  |  1 分
+考纲  13.4
+考法  羟基丙腈中心碳连四种基团呈光学异构
+
+[共用条件 · QP 10]
+5 Ethanal reacts with a mixture of HCN and NaCN to make 2-hydroxypropanenitrile, CH₃CH(OH)CN.
+The reaction mechanism is nucleophilic addition.
+(b) CH₃CH(OH)CN exists as a pair of stereoisomers.
+
+[QP 10]
+(i) Name the type of stereoisomerism shown by CH₃CH(OH)CN.
+… [1]
+
+[P2 评分标准 · MS 9]
+5(b)(i) optical 〔1〕
+
+页图  pages/s19_21/qp10.png  pages/s19_21/ms09.png
+
+────────────────────────────────────────────────────────────────────
+s19_21/Q5(b)(ii)  |  9701/21 M/J 2019 Q5(b)(ii)  |  3 分
+考纲  13.4
+考法  用楔虚线把甲基氢羟基腈基画成镜像
+
+[共用条件 · QP 10]
+5 Ethanal reacts with a mixture of HCN and NaCN to make 2-hydroxypropanenitrile, CH₃CH(OH)CN.
+The reaction mechanism is nucleophilic addition.
+(b) CH₃CH(OH)CN exists as a pair of stereoisomers.
+
+[QP 10]
+(ii) Draw three-dimensional diagrams of this pair of stereoisomers.
+Indicate with an asterisk (*) the chiral centre on one of the structures drawn.
+[3]
+
+[P2 评分标准 · MS 9]
+5(b)(ii) 〔1〕
+M1 one 3-D structure of correct molecule shown.
+M2 a mirror image of the molecule drawn in M1 OR same profile with two groups swapped 〔1〕
+(e.g. )
+M3 central chiral C shown as * 〔1〕
+
+页图  pages/s19_21/qp10.png  pages/s19_21/ms09.png
+
+────────────────────────────────────────────────────────────────────
+s19_21/Q5(c)  |  9701/21 M/J 2019 Q5(c)  |  1 分
+考纲  19.2
+考法  羟基丙腈水解成乳酸结构
+
+[共用条件 · QP 10]
+5 Ethanal reacts with a mixture of HCN and NaCN to make 2-hydroxypropanenitrile, CH₃CH(OH)CN.
+The reaction mechanism is nucleophilic addition.
+
+[QP 10]
+(c) Give the structure of the organic product of the reaction of CH₃CH(OH)CN with dilute
+sulfuric acid.
+… [1]
+
+[P2 评分标准 · MS 9]
+5(c) CH3CH(OH)CO2H OR HO2CCH(OH)CH3 〔1〕
+
+页图  pages/s19_21/qp10.png  pages/s19_21/ms09.png

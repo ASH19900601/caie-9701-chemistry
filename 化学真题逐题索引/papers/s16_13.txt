@@ -1,0 +1,857 @@
+9701/13 M/J 2016  |  P1  |  40 marks on QP
+QP  pdf/9701_s16_qp_13.pdf
+MS  pdf/9701_s16_ms_13.pdf
+题卷与 MS 由 PDF 文本层转写。结构式、弯箭头、上下标、分式、图谱及表格位置请核对页图。
+页码从 1 开始。页图路径相对索引根目录。〔数字〕为 MS 分值栏，题面分数保留原印刷值。
+
+────────────────────────────────────────────────────────────────────
+s16_13/Q1  |  9701/13 M/J 2016 Q1  |  1 分
+考纲  5.1
+考法  断键吸热而强酸碱中和放热
+
+[QP 2]
+1 Enthalpy changes, ∆H, can be positive or negative.
+Which row is correct?
+∆H positive ∆H negative
+A atomisation bond breaking
+B bond breaking neutralisation
+C bond making combustion
+D combustion bond making
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s16_13/qp02.png  pages/s16_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s16_13/Q2  |  9701/13 M/J 2016 Q2  |  1 分
+考纲  4.1
+考法  分子间作用越弱越接近理想气体
+
+[QP 2]
+2 What will make it more likely that a gas will approach ideal behaviour?
+A higher pressure
+B lower temperature
+C more polar molecules
+D weaker intermolecular forces
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s16_13/qp02.png  pages/s16_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s16_13/Q3  |  9701/13 M/J 2016 Q3  |  1 分
+考纲  2.4
+考法  等氮量时尿素摩尔数为硝酸钾一半
+
+[QP 2]
+3 Which mass of urea, CO(NH2)2, contains the same mass of nitrogen as 101.1g of potassium
+nitrate?
+A 22g B 30g C 44g D 60g
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s16_13/qp02.png  pages/s16_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s16_13/Q4  |  9701/13 M/J 2016 Q4  |  1 分
+考纲  22.2
+考法  用铜平均原子量反推两同位素峰高比
+
+[QP 3]
+4 The relative atomic mass of copper is 63.5.
+Which chart is a correct mass spectrum that would lead to this value?
+A B
+100%
+abundance abundance 50%
+33%
+17%
+61 62 63 64 65 66 61 62 63 64 65 66
+m/e m/e
+C D
+abundance 74% abundance 33%
+33%
+26% 22%
+12%
+61 62 63 64 65 66 61 62 63 64 65 66
+m/e m/e
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s16_13/qp03.png  pages/s16_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s16_13/Q5  |  9701/13 M/J 2016 Q5  |  1 分
+考纲  1.3
+考法  钠前三层球形轨道共五电子
+
+[QP 3]
+5 Which isolated gaseous atom has a total of five electrons occupying spherically shaped orbitals?
+A boron
+B fluorine
+C sodium
+D potassium
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s16_13/qp03.png  pages/s16_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s16_13/Q6  |  9701/13 M/J 2016 Q6  |  1 分
+考纲  3.6
+考法  硅原子半径较大导致硅硅键较长
+
+[QP 3]
+6 Carbon and silicon have the same outer electronic structure.
+Why is a Si–Si bond weaker than a C–C bond?
+A Silicon atoms have a larger atomic radius than carbon atoms.
+B Silicon has a greater nuclear charge than carbon.
+C Silicon has a smaller first ionisation energy than carbon.
+D Silicon is more metallic than carbon.
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s16_13/qp03.png  pages/s16_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s16_13/Q7  |  9701/13 M/J 2016 Q7  |  1 分
+考纲  3.5
+考法  异氰酸甲酯氮上三电子域估键角
+
+[QP 4]
+7 Methyl isocyanate, CH3NCO, is a toxic liquid which is used in the manufacture of some
+pesticides.
+What is the approximate angle between the bonds formed by the N atom in a molecule of methyl
+isocyanate?
+A B C D
+N C O N C O N C O
+H₃C N C O
+H₃C H₃C H₃C
+104° 109° 120° 180°
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s16_13/qp04.png  pages/s16_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s16_13/Q8  |  9701/13 M/J 2016 Q8  |  1 分
+考纲  5.1
+考法  合成甲醇计一氧化碳三键和两氢氢键
+
+[QP 4]
+8 Methanol may be prepared by the reaction between carbon monoxide and hydrogen.
+CO(g) + 2H2(g) → CH3OH(g)
+The relevant average bond energies are given below.
+E(C≡O) 1077kJmol⁻¹
+E(C–O) 360kJmol⁻¹
+E(C–H) 410kJmol⁻¹
+E(H–H) 436kJmol⁻¹
+E(O–H) 460kJmol⁻¹
+What is the enthalpy change of this reaction?
+A –537kJmol⁻¹
+B –101kJmol⁻¹
+C +101kJmol⁻¹
+D +537kJmol⁻¹
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s16_13/qp04.png  pages/s16_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s16_13/Q9  |  9701/13 M/J 2016 Q9  |  1 分
+考纲  7.1
+考法  氨合成氢浓度立方再开方得氨浓度
+
+[QP 4]
+9 The equilibrium constant, Kc, for the reaction shown is 2mol⁻²dm⁶, at 600K.
+N2(g) + 3H2(g) 2NH3(g)
+What is the concentration of NH3 at equilibrium, at 600K, when the equilibrium concentrations of
+N2 and H2 are both 2moldm⁻³?
+A 8 moldm⁻³ B 16 moldm⁻³ C 32 moldm⁻³ D 32 moldm⁻³
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s16_13/qp04.png  pages/s16_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s16_13/Q10  |  9701/13 M/J 2016 Q10  |  1 分
+考纲  7.2
+考法  亚硫酸氢根逆向接受质子表现碱性
+
+[QP 5]
+10 Sulfur dioxide is used as a preservative in wine making.
+The following equations describe the reactions that occur when sulfur dioxide dissolves in water.
+H2O + SO2 HSO3⁻ + H⁺
+HSO3⁻ + H⁺ SO3²⁻ + 2H⁺
+Which statement about these two reactions is correct?
+A HSO3⁻ acts as a base.
+B SO2 acts as an oxidising agent.
+C SO3²⁻ acts as an acid.
+D SO3²⁻ acts as a reducing agent.
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s16_13/qp05.png  pages/s16_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s16_13/Q11  |  9701/13 M/J 2016 Q11  |  1 分
+考纲  8.3
+考法  催化剂不改平衡位置及反应焓
+
+[QP 5]
+11 Catalysts are an important feature of many industrial processes and biochemical reactions.
+Which row correctly describes the effect of a catalyst on a reversible chemical reaction?
+position of equilibrium effect on value of ∆H
+A moved to right decreased
+B unaffected decreased
+C unaffected increased
+D unaffected unaffected
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s16_13/qp05.png  pages/s16_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s16_13/Q12  |  9701/13 M/J 2016 Q12  |  1 分
+考纲  9.2
+考法  磷氧化物和氯化物入水均显酸性
+
+[QP 5]
+12 The oxide and chloride of an element X are separately mixed with water. The two resulting
+solutions have the same effect on litmus.
+What could element X be?
+A Al B Ca C Na D P
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s16_13/qp05.png  pages/s16_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s16_13/Q13  |  9701/13 M/J 2016 Q13  |  1 分
+考纲  9.1
+考法  硫和氯单质内部均以共价键成键
+
+[QP 5]
+13 Each pair below consists of a sample of two separate elements. Each element is in its standard
+state at room temperature and pressure.
+Which pair of elements has chemical bonds of the same type between their atoms?
+A aluminium and phosphorus
+B chlorine and argon
+C magnesium and silicon
+D sulfur and chlorine
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s16_13/qp05.png  pages/s16_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s16_13/Q14  |  9701/13 M/J 2016 Q14  |  1 分
+考纲  10.1
+考法  镁钡盐逐步反应累计白色沉淀
+
+[QP 6]
+14 Solutions of Mg(NO3)2 and Ba(NO3)2 separately undergo a series of reactions.
+sodium
+carbonate excess excess
+solution HCl(aq) NaOH(aq)
+Mg(NO₃)₂(aq) M N P
+sodium
+carbonate excess excess
+solution HCl(aq) NaOH(aq)
+Ba(NO₃)₂(aq) Q R S
+M, N and P are magnesium compounds.
+Q, R and S are barium compounds.
+How many of M, N, P, Q, R and S are white precipitates?
+A 2 B 3 C 4 D 5
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s16_13/qp06.png  pages/s16_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s16_13/Q15  |  9701/13 M/J 2016 Q15  |  1 分
+考纲  10.1
+考法  硝酸镁热解氧气与二氧化氮按质量比
+
+[QP 6]
+15 Anhydrous magnesium nitrate, Mg(NO3)2 , will decompose when heated, giving a white solid and
+a mixture of two gases X and Y.
+Y is oxygen.
+What is the ratio massof Xreleased ?
+massof Y released
+A 1 B 1 C 1 D 1
+0.174 0.267 0.348 3.43
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s16_13/qp06.png  pages/s16_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s16_13/Q16  |  9701/13 M/J 2016 Q16  |  1 分
+考纲  10.1
+考法  镁与水蒸气生成难溶氧化镁
+
+[QP 6]
+16 Steam is passed over heated magnesium to give compound J and hydrogen.
+What is not a property of compound J?
+A It has an Mr of 40.3.
+B It is basic.
+C It is a white solid.
+D It is very soluble in water.
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s16_13/qp06.png  pages/s16_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s16_13/Q17  |  9701/13 M/J 2016 Q17  |  1 分
+考纲  11.2
+考法  比较卤化氢生成热效应的族趋势
+
+[QP 7]
+17 Two students, P and Q, were asked to draw bar charts to represent how some properties of the
+halogens and their compounds differ in magnitude. Their diagrams are shown. The bar charts
+show trends only and not actual values.
+student P student Q
+∆Ho
+I Cl Br I
+0
+solubility Br
+Cl
+0
+solubility of AgX(s) in NH₃(aq) ∆Ho for H₂(g) + X₂(g) → 2HX(g)
+Which of the students have drawn bar charts which show the trends correctly?
+A both P and Q
+B P only
+C Q only
+D neither P nor Q
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s16_13/qp07.png  pages/s16_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s16_13/Q18  |  9701/13 M/J 2016 Q18  |  1 分
+考纲  11.2
+考法  置换或残留碘都使上层有机相变紫
+
+[QP 7]
+18 In a series of nine experiments to test the reactivity of the halogens, an aqueous solution of each
+halogen was added to an equal volume of an aqueous solution containing halide ions as shown
+in the table below.
+solution sodium chloride (aq) sodium bromide (aq) sodium iodide (aq)
+chlorine (aq) experiment 1 experiment 2 experiment 3
+bromine (aq) experiment 4 experiment 5 experiment 6
+iodine (aq) experiment 7 experiment 8 experiment 9
+The nine resulting mixtures were then shaken with hexane. The nine tubes were corked and left
+to stand so that the aqueous and organic solvents could separate into layers.
+How many test-tubes contained a purple upper layer?
+A 1 B 2 C 3 D 5
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s16_13/qp07.png  pages/s16_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s16_13/Q19  |  9701/13 M/J 2016 Q19  |  1 分
+考纲  12.1
+考法  区分酸雨危害和臭氧层破坏
+
+[QP 7]
+19 Which statement does not describe an effect of acid rain on the environment?
+A Acid rain causes erosion of stone buildings.
+B Acid rain causes ozone depletion.
+C Acid rain increases the corrosion of some metals.
+D Acid rain increases the leaching away of essential nutrients and minerals from soils.
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s16_13/qp07.png  pages/s16_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s16_13/Q20  |  9701/13 M/J 2016 Q20  |  1 分
+考纲  13.1
+考法  羟基取最低位次命名双甲基戊醇
+
+[QP 8]
+20 What is the correct name of the molecule with the skeletal formula shown?
+HO
+A 1,2,2-trimethylbutan-3-ol
+B 2-ethyl-2-methylbutan-2-ol
+C 3,3-dimethylpentan-2-ol
+D 4-hydroxy-3,3-dimethylpentane
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s16_13/qp08.png  pages/s16_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s16_13/Q21  |  9701/13 M/J 2016 Q21  |  1 分
+考纲  13.4 · 14.2
+考法  丁二烯加两份溴化氢后筛手性产物
+
+[QP 8]
+21 The diagram shows the structure of 1,3-butadiene.
+H H
+C C H
+H C C
+H H
+1,3-butadiene
+The addition reaction between 1,3-butadiene and two molecules of hydrogen bromide can
+produce three structurally isomeric products.
+How many of these products have at least one chiral centre?
+A 0 B 1 C 2 D 3
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s16_13/qp08.png  pages/s16_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s16_13/Q22  |  9701/13 M/J 2016 Q22  |  1 分
+考纲  21.1 · 17.1 · 18.2
+考法  丁醛分别还原氧化再合成丁酸丁酯
+
+[QP 8]
+22 An ester with an aroma of pineapples can be synthesised in the laboratory from butanal using this
+reaction scheme.
+X
+NaBH₄
+conc. H₂SO₄
+CH₃(CH₂)₂CHO ester
+Cr₂O₇²⁻/H⁺
+Y
+What is the structural formula of the ester?
+A CH3(CH2)2CO2(CH2)2CH3
+B CH3(CH2)2CO2(CH2)3CH3
+C CH3(CH2)3CO2(CH2)2CH3
+D CH3(CH2)3CO2(CH2)3CH3
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s16_13/qp08.png  pages/s16_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s16_13/Q23  |  9701/13 M/J 2016 Q23  |  1 分
+考纲  14.1
+考法  二甲基丁烷按等价氢数烷基自由基
+
+[QP 9]
+23 When heated with chlorine, the hydrocarbon 2,2-dimethylbutane undergoes free radical
+substitution.
+In a propagation step a free radical X• is formed.
+CH₃
+CH₃CH₂ C CH₃ + Cl• → X• + HCl
+CH₃
+How many different structures of X• are possible?
+A 2 B 3 C 4 D 5
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s16_13/qp09.png  pages/s16_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s16_13/Q24  |  9701/13 M/J 2016 Q24  |  1 分
+考纲  14.2
+考法  视黄醇热浓高锰酸盐断键得酮酸
+
+[QP 9]
+24 Vitamin A contains retinol.
+OH
+retinol
+Under appropriate conditions, acidified KMnO4(aq) can be used to break apart C=C bonds.
+After these bonds have been broken, further oxidation of the fragments may occur.
+Under which conditions is the acidified KMnO4(aq) used and what do the final oxidation products
+include?
+conditions final oxidation products
+A cold, dilute aldehydes and carboxylic acids
+B cold, dilute ketones and carboxylic acids
+C hot, concentrated aldehydes and carboxylic acids
+D hot, concentrated ketones and carboxylic acids
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s16_13/qp09.png  pages/s16_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s16_13/Q25  |  9701/13 M/J 2016 Q25  |  1 分
+考纲  15.1
+考法  碘甲烷双分子取代不符合双峰能量图
+
+[QP 10]
+25 A reaction pathway diagram is shown.
+energy
+extent of reaction
+The four reactions that follow are all exothermic.
+Which reaction would not have such a pathway?
+A CH₃I + NaCN → CH₃CN + NaI
+CH₃ CH₃
+B + 2NH₃ → + NH₄Br
+Br NH₂
+C + HBr → Br
+conc. H SO OH
+D CH₃ + H₂O heat
+CH₃
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s16_13/qp10.png  pages/s16_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s16_13/Q26  |  9701/13 M/J 2016 Q26  |  1 分
+考纲  2.4
+考法  甲基丙醇完全燃烧每摩尔需六摩尔氧
+
+[QP 10]
+26 Which volume of oxygen, at room temperature and pressure, is needed for complete combustion
+of 1.0mol of methylpropan-1-ol?
+A 108dm³ B 144dm³ C 156dm³ D 288dm³
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s16_13/qp10.png  pages/s16_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s16_13/Q27  |  9701/13 M/J 2016 Q27  |  1 分
+考纲  16.1
+考法  正丙醇能与钠反应且碘仿阴性
+
+[QP 10]
+27 An unknown organic compound reacts with sodium to give a combustible gas as one product but
+does not give a yellow precipitate with alkaline aqueous iodine.
+What is a possible identity of the unknown organic compound?
+A propanal
+B propan-1-ol
+C propan-2-ol
+D propanone
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s16_13/qp10.png  pages/s16_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s16_13/Q28  |  9701/13 M/J 2016 Q28  |  1 分
+考纲  16.1
+考法  异丙醇与氯化亚砜制2-氯丙烷
+
+[QP 11]
+28 Which reaction will give 2-chloropropane in the best yield?
+A propane gas with chlorine gas in the presence of ultraviolet light
+B propan-2-ol with dilute NaCl(aq)
+C propan-2-ol with SOCl2(l)
+D propene with dilute HCl(aq)
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s16_13/qp11.png  pages/s16_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s16_13/Q29  |  9701/13 M/J 2016 Q29  |  1 分
+考纲  18.2
+考法  丙酸甲酯碱解得到丙酸钠
+
+[QP 11]
+29 The ester, CH3CH2CO2CH3, is hydrolysed by boiling with aqueous sodium hydroxide.
+Which compound is one of the products?
+A ethanol
+B propan-1-ol
+C sodium methanoate
+D sodium propanoate
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s16_13/qp11.png  pages/s16_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s16_13/Q30  |  9701/13 M/J 2016 Q30  |  1 分
+考纲  18.2
+考法  七元内酯逆推六碳末端羟基酸
+
+[QP 11]
+30 Caprolactone is a cyclic ester. It is being used increasingly for the manufacture of specialist
+polymers.
+O
+O
+caprolactone
+From which compound could caprolactone be made by a single reaction?
+A OHCCH2CH2CH2CH2CHO
+B HOCH2CH2CH2CH2CH2CH2OH
+C HOCH2CH2CH2CH2CH2CO2H
+D HO2CCH2CH2CH2CH2CO2H
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s16_13/qp11.png  pages/s16_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s16_13/Q31  |  9701/13 M/J 2016 Q31  |  1 分
+考纲  1.4
+考法  按同族第一电离能次序筛元素组合
+
+[共用条件 · QP 12]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 12]
+31 Compound X is made from two elements. One element has the second highest value of first
+ionisation energy in its group and the other element has the third highest value of first ionisation
+energy in its group.
+Which compounds could be compound X?
+1 calcium chloride
+2 magnesium bromide
+3 potassium sulfide
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s16_13/qp12.png  pages/s16_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s16_13/Q32  |  9701/13 M/J 2016 Q32  |  1 分
+考纲  3.6
+考法  水分子间氢键影响黏度等物性
+
+[共用条件 · QP 12]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 12]
+32 Water has some unusual physical properties compared to other hydrides of Group 16 elements.
+Some of these properties are due to hydrogen bonds. These intermolecular forces are much
+stronger in water than they are in H2S, for example.
+Which statements are correct?
+1 Hydrogen bonds cause the melting point of ice to be higher than expected.
+2 Hydrogen bonds cause the surface tension of water to be higher than expected.
+3 Hydrogen bonds cause the viscosity of water to be higher than expected.
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s16_13/qp12.png  pages/s16_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s16_13/Q33  |  9701/13 M/J 2016 Q33  |  1 分
+考纲  8.2
+考法  分布曲线阴影表示指定能量区间比例
+
+[共用条件 · QP 12]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 13]
+33 The diagram shows the Boltzmann distribution of molecular energies in one mole of a gas at two
+temperatures, T1 and T2.
+T₁
+T₂
+proportion of
+molecules
+with a
+given energy
+E₁ E₂
+molecular energy
+Which statements are correct?
+1 The shaded area represents the proportion of molecules with energies between E1 and E2 at
+temperature T2.
+2 No particles have zero energy at either temperature.
+3 T2 is a lower temperature than T1.
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s16_13/qp12.png  pages/s16_13/qp13.png  pages/s16_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s16_13/Q34  |  9701/13 M/J 2016 Q34  |  1 分
+考纲  6.1
+考法  氯酸钾歧化部分氯降低六价
+
+[共用条件 · QP 12]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 13]
+34 When KClO3 is heated, the following reaction occurs.
+4KClO3 → 3KClO4 + KCl
+Which statements are correct?
+1 The oxidation state of Cl in KClO3 is +5.
+2 The oxidation state of some Cl atoms decreases by 6.
+3 The reaction involves disproportionation.
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s16_13/qp12.png  pages/s16_13/qp13.png  pages/s16_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s16_13/Q35  |  9701/13 M/J 2016 Q35  |  1 分
+考纲  1.4
+考法  铝外层电子在较高能量的三p轨道
+
+[共用条件 · QP 12]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 13]
+35 Why is the first ionisation energy of aluminium less than that of magnesium?
+1 The outer electron in the aluminium atom is more shielded from the nuclear charge.
+2 The outer electron in the aluminium atom is in a higher energy orbital.
+3 The outer electron in the aluminium atom is further from the nucleus.
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s16_13/qp12.png  pages/s16_13/qp13.png  pages/s16_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s16_13/Q36  |  9701/13 M/J 2016 Q36  |  1 分
+考纲  12.1
+考法  氨孤对可接受质子使水溶液碱性增强
+
+[共用条件 · QP 12]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 13]
+36 Ammonia is a colourless gas that is produced by the Haber process.
+Which statements about ammonia are correct?
+1 An ammonia molecule has three bond pairs and one lone pair of electrons.
+2 If ammonia is bubbled into water the pH of the solution will increase.
+3 Ammonia gas can be made by warming ammonium sulfate with aqueous hydrochloric acid.
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s16_13/qp12.png  pages/s16_13/qp13.png  pages/s16_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s16_13/Q37  |  9701/13 M/J 2016 Q37  |  1 分
+考纲  15.1
+考法  卤代烷沸点和亲核取代速率趋势
+
+[共用条件 · QP 14]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 14]
+37 Halogenoalkanes show trends in their physical and chemical properties.
+Which properties steadily increase from C2H5Cl to C2H5Br to C2H5I?
+1 the polarity of the carbon-halogen bond
+2 the boiling point of the halogenoalkane
+3 the rate of reaction of the halogenoalkane with nucleophiles
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s16_13/qp14.png  pages/s16_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s16_13/Q38  |  9701/13 M/J 2016 Q38  |  1 分
+考纲  17.1 · 19.2
+考法  氰离子亲核进攻乙醛并在末步再生
+
+[共用条件 · QP 14]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 14]
+38 Ethanal and hydrogen cyanide react together to form a compound used in the production of
+acrylic fibres. The reaction mechanism involves cyanide ions.
+CH ⁻
+3 H₃C O H₃C OH
+C O C H CN C + CN⁻
+H CN⁻ H CN H CN
+Which statements about this mechanism are correct?
+1 CN⁻ acts as a catalyst.
+2 CN⁻ is a nucleophile.
+3 It is an addition reaction.
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s16_13/qp14.png  pages/s16_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s16_13/Q39  |  9701/13 M/J 2016 Q39  |  1 分
+考纲  17.1
+考法  药物结构查游离醛酮判断橙色沉淀
+
+[共用条件 · QP 14]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 15]
+39 Which compounds will give an orange precipitate with 2,4-dinitrophenylhydrazine reagent?
+CH₃
+O
+H
+HO O
+1 O HO
+OR [R is an inert group]
+HO O
+HO NHCH₃
+streptomycin
+CH₃ CH₃
+CH₃ CH₃
+O
+RO O
+[R is an inert group]
+2 CH₃
+O O
+OH
+O CH₃
+OH
+avermectin B1b
+O
+H₃C N OCH3
+[R is an inert group]
+3
+O O
+R
+cocaine
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s16_13/qp14.png  pages/s16_13/qp15.png  pages/s16_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s16_13/Q40  |  9701/13 M/J 2016 Q40  |  1 分
+考纲  13.4 · 18.1 · 18.2
+考法  己酸与甲酸戊酯最简式相同属官能团异构
+
+[共用条件 · QP 14]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 15]
+40 The structural formulae of two compounds are shown below.
+O O
+CH₃CH₂CH₂CH₂CH₂C CH₃CH₂CH₂CH₂CH₂OC
+OH H
+Which statements about these compounds are correct?
+1 The two compounds are structural isomers of each other.
+2 The empirical formula of both compounds is C3H6O.
+3 Both compounds are carboxylic acids.
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s16_13/qp14.png  pages/s16_13/qp15.png  pages/s16_13/ms02.png

@@ -1,0 +1,820 @@
+9701/12 O/N 2025  |  P1  |  40 marks on QP
+QP  pdf/9701_w25_qp_12.pdf
+MS  pdf/9701_w25_ms_12.pdf
+题卷与 MS 由 PDF 文本层转写。结构式、弯箭头、上下标、分式、图谱及表格位置请核对页图。
+页码从 1 开始。页图路径相对索引根目录。〔数字〕为 MS 分值栏，题面分数保留原印刷值。
+
+────────────────────────────────────────────────────────────────────
+w25_12/Q1  |  9701/12 O/N 2025 Q1  |  1 分
+考纲  1.3
+考法  三价铁先失外层电子五个单占轨道
+
+[QP 2]
+1 What is the electrons in boxes notation for the Fe³⁺ ion?
+3d 4s
+A [Ar]
+B [Ar]
+C [Ar]
+D [Ar]
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/w25_12/qp02.png  pages/w25_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w25_12/Q2  |  9701/12 O/N 2025 Q2  |  1 分
+考纲  1.4
+考法  溴首电离由气态溴原子失电子
+
+[QP 2]
+2 Which equation has an energy change that is equal to the first ionisation energy of bromine?
+A Br(g) → Br⁺(g) + e⁻
+B Br(g) → Br⁻(g) – e⁻
+C ¹ Br2(g) → Br⁺(g) + e⁻
+2
+D ¹ Br2(g) → Br⁻(g) – e⁻
+2
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/w25_12/qp02.png  pages/w25_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w25_12/Q3  |  9701/12 O/N 2025 Q3  |  1 分
+考纲  2.4
+考法  硫化氢与二氧化硫按二比一析硫
+
+[QP 2]
+3 The reaction of hydrogen sulfide with sulfur dioxide gives sulfur as one of the products.
+The two relevant redox equations are shown.
+H2S(aq) S(s) + 2H⁺(aq) + 2e⁻
+SO2(aq) + 4H⁺(aq) + 4e⁻ S(s) + 2H2O(l)
+How many moles of hydrogen sulfide are needed to react with sulfur dioxide to produce 1mol of
+sulfur?
+A ¹ mol B ² mol C ³ mol D 2mol
+3 3 2
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/w25_12/qp02.png  pages/w25_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w25_12/Q4  |  9701/12 O/N 2025 Q4  |  1 分
+考纲  2.1
+考法  同位素质量区别元素平均质量
+
+[QP 2]
+4 Which statement is correct?
+A The relative atomic mass of a ³⁵Cl atom is 35.5.
+B The relative molecular mass of O2 is 16.0.
+C The relative formula mass of CaCO3 is 100.1.
+D The relative isotopic mass of a ²⁴Mg atom is 24.3.
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/w25_12/qp02.png  pages/w25_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w25_12/Q5  |  9701/12 O/N 2025 Q5  |  1 分
+考纲  3.4
+考法  氮三键端对端和侧向重叠辨别
+
+[QP 3]
+5 The bonding between two atoms of nitrogen in an N2 molecule involves the hybridisation of
+atomic orbitals to form sp orbitals.
+Which row is correct?
+type of orbital which contains
+formation of the σ bond the lone pair of electrons on
+between the nitrogen atoms in N2 each nitrogen atom in N
+2
+A an sp orbital from one atom overlaps p
+with an sp orbital of the other atom
+B an sp orbital from one atom overlaps sp
+with an sp orbital of the other atom
+C an s orbital from one atom overlaps p
+with a p orbital of the other atom
+D an s orbital from one atom overlaps sp
+with a p orbital of the other atom
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/w25_12/qp03.png  pages/w25_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w25_12/Q6  |  9701/12 O/N 2025 Q6  |  1 分
+考纲  3.5
+考法  硫两孤对氮一孤对碳无孤对比较键角
+
+[QP 3]
+6 Three bond angles are labelled on the molecule shown.
+H H H
+x y
+represents a lone
+H S C C N pair of electrons
+z
+H H H
+What is the order of decreasing size of the bond angles x, y and z?
+largest smallest
+A x y z
+B x z y
+C y z x
+D z y x
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/w25_12/qp03.png  pages/w25_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w25_12/Q7  |  9701/12 O/N 2025 Q7  |  1 分
+考纲  4.2
+考法  第三周期元素按成键与晶格类型辨别
+
+[QP 4]
+7 X and Y are different elements in Period 3.
+Atoms of X and Y each have only one completely filled orbital in their highest occupied energy
+sub-shell.
+Y has a greater first ionisation energy than X.
+Which row shows the structure and bonding in X and Y?
+X Y
+A giant metallic giant metallic
+B giant metallic simple molecular
+C giant covalent simple molecular
+D simple molecular simple molecular
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/w25_12/qp04.png  pages/w25_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w25_12/Q8  |  9701/12 O/N 2025 Q8  |  1 分
+考纲  4.1
+考法  气体密度代状态方程注意升与立方米
+
+[QP 4]
+8 A pure sample of a gas has a density of 2.62gdm⁻³ at 101000Pa and 25°C. The gas behaves
+ideally under these conditions.
+Which expression gives the Mr of the gas?
+A 101000×0.001
+2.62×8.31×25
+B 101000×0.001
+2.62×8.31×298
+C 2.62×8.31×25
+101000×0.001
+D 2.62×8.31×298
+101000×0.001
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/w25_12/qp04.png  pages/w25_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w25_12/Q9  |  9701/12 O/N 2025 Q9  |  1 分
+考纲  5.1
+考法  燃烧量热水吸热温差不加绝对零点
+
+[QP 4]
+9 When 0.47g of a hydrocarbon is completely burnt in air, the energy released heats 200g of water
+from 23.7°C to 41.0°C.
+What is the amount of energy absorbed, in Joules, by the water?
+A 0.47 × 4.18 × 17.3
+B 0.47 × 4.18 × (273 + 17.3)
+C 200 × 4.18 × 17.3
+D 200 × 4.18 × (273 + 17.3)
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/w25_12/qp04.png  pages/w25_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w25_12/Q10  |  9701/12 O/N 2025 Q10  |  1 分
+考纲  6.1
+考法  发热包铁被氧化失电子并放热
+
+[QP 5]
+10 One commercially available ‘heat pad’ contains iron, activated carbon and water. The ‘heat pad’
+is activated by air. This causes the pad to get hotter.
+Which statement describes the chemical reaction occurring in the ‘heat pad’ when it is exposed to
+air?
+A The reaction is endothermic and iron gains electrons.
+B The reaction is endothermic and iron loses electrons.
+C The reaction is exothermic and iron gains electrons.
+D The reaction is exothermic and iron loses electrons.
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/w25_12/qp05.png  pages/w25_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w25_12/Q11  |  9701/12 O/N 2025 Q11  |  1 分
+考纲  6.1
+考法  硫酰氯中硫正六高于含硫盐平均价
+
+[QP 5]
+11 In which substance is the average oxidation number of sulfur the highest?
+A S8 B Na2S4O6 C Na2S2O3 D SO2Cl2
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/w25_12/qp05.png  pages/w25_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w25_12/Q12  |  9701/12 O/N 2025 Q12  |  1 分
+考纲  7.1
+考法  平衡常数配初始浓度估平衡浓度区间
+
+[QP 5]
+12 An equilibrium can be represented by the equation shown.
+P(aq) + Q(aq) 2R(aq) + S(aq)
+In a certain mixture, of volume 1.0dm³, the equilibrium concentration of Q is 10moldm⁻³.
+What will be the new equilibrium concentration of Q if 5.0mol of pure Q is completely dissolved in
+the mixture?
+A 15moldm⁻³
+B between 10moldm⁻³ and 15moldm⁻³
+C 10moldm⁻³
+D between 5.0moldm⁻³ and 10moldm⁻³
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/w25_12/qp05.png  pages/w25_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w25_12/Q13  |  9701/12 O/N 2025 Q13  |  1 分
+考纲  7.1
+考法  接触法催化剂改变速率不移平衡
+
+[QP 5]
+13 In the Contact process, sulfur dioxide and oxygen react to form sulfur trioxide.
+In the Haber process, nitrogen and hydrogen react to form ammonia.
+Which statement about these processes is correct?
+A Kp for the Haber process has no unit.
+B In the Contact process, the value of Kp falls when pressure is increased at constant T.
+C The Haber process uses a homogeneous catalyst.
+D When V2O5 is used in the Contact process, the position of equilibrium is unchanged.
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/w25_12/qp05.png  pages/w25_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w25_12/Q14  |  9701/12 O/N 2025 Q14  |  1 分
+考纲  8.1
+考法  氧气体积换摩尔再求过氧化氢分解速率
+
+[QP 6]
+14 20.0cm³ of hydrogen peroxide decomposes to water and oxygen in the presence of a suitable
+catalyst.
+160cm³ of oxygen, measured at room conditions, is produced in 5.00 minutes.
+What is the average rate of decomposition of hydrogen peroxide during this reaction period?
+A 2.22 × 10⁻⁵mols⁻¹
+B 4.44 × 10⁻⁵mols⁻¹
+C 1.76 × 10⁻⁴mols⁻¹
+D 2.67 × 10⁻³mols⁻¹
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/w25_12/qp06.png  pages/w25_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w25_12/Q15  |  9701/12 O/N 2025 Q15  |  1 分
+考纲  5.1
+考法  吸热反应图比较各步能垒与终点
+
+[QP 6]
+15 Which reaction pathway diagram shows an endothermic reaction that occurs in two steps and in
+which the second step of the reaction is likely to be faster than the first?
+A B
+energy energy
+extent of reaction extent of reaction
+C D
+energy energy
+extent of reaction extent of reaction
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/w25_12/qp06.png  pages/w25_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w25_12/Q16  |  9701/12 O/N 2025 Q16  |  1 分
+考纲  12.1
+考法  氮氧化物参与光化学烟雾和酸雨
+
+[QP 7]
+16 Oxides of nitrogen, NOx, are involved in formation of photochemical smog and acid rain.
+Which oxides of nitrogen are involved in each of these processes?
+photochemical smog acid rain
+NO NO2 NO NO2
+A ✓ ✓ ✓ ✓
+B ✗ ✓ ✗ ✓
+C ✓ ✓ ✗ ✓
+D ✗ ✓ ✓ ✓
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/w25_12/qp07.png  pages/w25_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w25_12/Q17  |  9701/12 O/N 2025 Q17  |  1 分
+考纲  9.1
+考法  钠与硫比较成离子前后半径
+
+[QP 7]
+17 Sodium and sulfur react together to form sodium sulfide, Na2S.
+How do the atomic radius and ionic radius of sodium compare with those of sulfur?
+atomic radius ionic radius
+A sulfur is greater sodium is greater
+B sulfur is greater sulfur is greater
+C sodium is greater sodium is greater
+D sodium is greater sulfur is greater
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/w25_12/qp07.png  pages/w25_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w25_12/Q18  |  9701/12 O/N 2025 Q18  |  1 分
+考纲  9.2
+考法  氧化物遇水性质辨五氧化二磷
+
+[QP 7]
+18 Compound X is an oxide of a Period 3 element.
+Compound X is a white solid at 25°C. It reacts with water to form an acidic solution.
+What is compound X?
+A aluminium oxide
+B silicon dioxide
+C sulfur dioxide
+D phosphorus(V) oxide
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/w25_12/qp07.png  pages/w25_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w25_12/Q19  |  9701/12 O/N 2025 Q19  |  1 分
+考纲  10.1
+考法  硝酸镁热解产氧化镁二氧化氮及氧
+
+[QP 7]
+19 When heated, magnesium nitrate decomposes.
+Which equation for the thermal decomposition of magnesium nitrate is correct?
+A Mg(NO3)2 → MgO + NO2 + NO + O2
+B 2Mg(NO3)2 → 2MgO + 4NO + 3O2
+C 2Mg(NO3)2 → 2MgO + 4NO2 + O2
+D 3Mg(NO3)2 → Mg2N3 + MgO + 3NO + 7O2
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/w25_12/qp07.png  pages/w25_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w25_12/Q20  |  9701/12 O/N 2025 Q20  |  1 分
+考纲  10.1
+考法  白沉淀结合溶解性确定硫酸根
+
+[QP 8]
+20 R is the aqueous solution of an ionic compound.
+● A white precipitate is formed when R is added to Sr(NO3)2(aq).
+● No visible reaction is seen when R is added to dilute HNO3(aq).
+What is the anion present in compound R?
+A Cl⁻ B SO4²⁻ C HCO3⁻ D CO3²⁻
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/w25_12/qp08.png  pages/w25_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w25_12/Q21  |  9701/12 O/N 2025 Q21  |  1 分
+考纲  11.4
+考法  氯气热碱歧化三氯气生成一氯酸钠
+
+[QP 8]
+21 In an experiment, 0.600mol of chlorine gas, Cl2, is reacted with an excess of hot aqueous
+sodium hydroxide. One of the products is NaClO3.
+Which mass of NaClO3 is formed?
+A 21.3g B 44.7g C 63.9g D 128g
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/w25_12/qp08.png  pages/w25_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w25_12/Q22  |  9701/12 O/N 2025 Q22  |  1 分
+考纲  11.3
+考法  硫酸还原为硫化氢须八个碘离子
+
+[QP 8]
+22 X and Y are sodium salts of Group 17 elements.
+When X reacts with concentrated sulfuric acid, hydrogen sulfide, H2S, is produced.
+When Y reacts with concentrated sulfuric acid, there is no change in the oxidation number of the
+sulfur.
+Which statement is correct?
+A Aqueous X reduces aqueous bromine.
+B Aqueous Y reacts with aqueous silver nitrate to give a precipitate which is insoluble in
+concentrated aqueous ammonia.
+C X and Y react separately with concentrated sulfuric acid to produce halogens.
+D When X reacts with concentrated sulfuric acid, six halide ions are needed to reduce
+one sulfur atom to H2S.
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/w25_12/qp08.png  pages/w25_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w25_12/Q23  |  9701/12 O/N 2025 Q23  |  1 分
+考纲  9.2
+考法  氯化物水解特征反推铝元素
+
+[QP 8]
+23 Element E is in Period 3. It forms a chloride which reacts with a small amount of water to produce
+a white precipitate and steamy fumes. This precipitate is soluble in NaOH(aq) and in HCl(aq).
+What is element E?
+A magnesium
+B aluminium
+C silicon
+D phosphorus
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/w25_12/qp08.png  pages/w25_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w25_12/Q24  |  9701/12 O/N 2025 Q24  |  1 分
+考纲  12.1
+考法  各混合物逐项判断铵离子与碱反应
+
+[QP 9]
+24 Four reaction mixtures are listed.
+1 (NH4)2SO4(aq) and NaOH
+2 NH4Cl(aq) and Ba(OH)2
+3 NH4Cl(aq) and Na2O
+4 (NH4)3PO4(aq) and HCl
+Which reaction mixtures produce ammonia as a product?
+A 1, 2 and 3 B 1 and 2 only C 2 and 3 only D 3 and 4 only
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/w25_12/qp09.png  pages/w25_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w25_12/Q25  |  9701/12 O/N 2025 Q25  |  1 分
+考纲  13.3
+考法  甲醛共平面含三根西格玛键
+
+[QP 9]
+25 Two statements about a molecule of methanal are given.
+1 It is planar.
+2 It contains three σ bonds.
+Which statements are correct?
+A both 1 and 2
+B 1 only
+C 2 only
+D neither 1 nor 2
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/w25_12/qp09.png  pages/w25_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w25_12/Q26  |  9701/12 O/N 2025 Q26  |  1 分
+考纲  13.4
+考法  色甘酸钠羟基碳两臂相同无手性
+
+[QP 9]
+26 The structure of disodium cromoglycate is shown.
+disodium cromoglycate
+OH
+O OCH₂ CH CH₂O O
+NaO₂C O O CO₂Na
+How many chiral centres are there in this molecule?
+A 0 B 1 C 2 D 3
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/w25_12/qp09.png  pages/w25_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w25_12/Q27  |  9701/12 O/N 2025 Q27  |  1 分
+考纲  14.2
+考法  甲基戊烯加溴化氢经叔碳正离子
+
+[QP 9]
+27 What is the major product when 2-methylpent-2-ene reacts with hydrogen bromide?
+A 1-bromo-2-methylpentane
+B 2-bromo-2-methylpentane
+C 3-bromo-2-methylpentane
+D 4-bromo-2-methylpentane
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/w25_12/qp09.png  pages/w25_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w25_12/Q28  |  9701/12 O/N 2025 Q28  |  1 分
+考纲  14.2
+考法  戊烯冷稀氧化得邻二醇不断键
+
+[QP 10]
+28 Pent-2-ene is reacted with cold, dilute, acidified manganate(VII) ions.
+What is the major product?
+A CH3CH2CH(OH)CH(OH)CH3
+B CH3CH2COCOCH3
+C a mixture of CH3CH2CH(OH)CH2CH3 and CH3CH2CH2CH(OH)CH3
+D CH3CH2COOH and CH3COOH
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/w25_12/qp10.png  pages/w25_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w25_12/Q29  |  9701/12 O/N 2025 Q29  |  1 分
+考纲  14.2
+考法  柠檬烯避光过量溴双键全加成
+
+[QP 10]
+29 Limonene is an oil formed in the peel of citrus fruits.
+limonene
+CH₃ CH₂
+C
+CH₃
+Which product is formed when an excess of bromine, Br2(l), reacts with limonene at room
+temperature in the dark?
+A B C D
+Br Br
+CH₃ CH₂ CH₃ CH₂
+C C CH₃ C CH₂Br CH₃ C CH₂Br
+Br
+Br Br
+CH₃ CH₃ Br CH₃ CH₃ Br
+
+[P1 官方答案 · MS 3]
+D
+
+页图  pages/w25_12/qp10.png  pages/w25_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w25_12/Q30  |  9701/12 O/N 2025 Q30  |  1 分
+考纲  19.2 · 15.1
+考法  卤代烷与乙醇氰化钾反应得腈
+
+[QP 10]
+30 Which reaction mixture produces a nitrile?
+A halogenoalkane with KCN in ethanol
+B halogenoalkane with NH3 in ethanol
+C ketone with 2,4-DNPH
+D carboxylic acid with NH3 in water
+
+[P1 官方答案 · MS 3]
+A
+
+页图  pages/w25_12/qp10.png  pages/w25_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w25_12/Q31  |  9701/12 O/N 2025 Q31  |  1 分
+考纲  15.1
+考法  叔卤代烷水溶碱单分子取代
+
+[QP 11]
+31 Which reaction is classified as SN1?
+A the reaction of 1-chloropropane with ammonia in ethanol
+B the reaction of 1-chloropropane with potassium hydroxide in ethanol
+C the reaction of 2-chloro-2-methylpropane with potassium cyanide in ethanol
+D the reaction of 2-chloro-2-methylpropane with potassium hydroxide in ethanol
+
+[P1 官方答案 · MS 3]
+C
+
+页图  pages/w25_12/qp11.png  pages/w25_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w25_12/Q32  |  9701/12 O/N 2025 Q32  |  1 分
+考纲  16.1 · 17.1 · 18.1
+考法  还原试剂选能得到伯醇的底物
+
+[QP 11]
+32 Which reaction mixture produces a primary alcohol as the major product?
+A propanone with NaBH4
+B propene with steam in the presence of H3PO4
+C butanoic acid with LiAlH4
+D ethene with hot concentrated acidified KMnO4
+
+[P1 官方答案 · MS 3]
+C
+
+页图  pages/w25_12/qp11.png  pages/w25_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w25_12/Q33  |  9701/12 O/N 2025 Q33  |  1 分
+考纲  16.1 · 17.1
+考法  羟基乙醛回流完全氧化得草酸
+
+[QP 11]
+33 HOCH2CHO is heated under reflux with an excess of acidified K2Cr2O7 until there is no further
+reaction.
+What is the final product of this reaction?
+A HOOCCHO
+B HOCH2COOH
+C HOOCCOOH
+D HOOCCH2COOH
+
+[P1 官方答案 · MS 3]
+C
+
+页图  pages/w25_12/qp11.png  pages/w25_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w25_12/Q34  |  9701/12 O/N 2025 Q34  |  1 分
+考纲  17.1
+考法  乙基负离子攻戊酮羰基再质子化
+
+[QP 11]
+34 An organometallic lithium compound, RLi, contains the nucleophile R⁻.
+CH3CH2Li reacts with pentan-2-one. The mechanism is nucleophilic addition. The first step
+produces an anion which is then protonated to form the final product.
+Which organic product is formed?
+A B C D
+OH OH OH OH
+
+[P1 官方答案 · MS 3]
+B
+
+页图  pages/w25_12/qp11.png  pages/w25_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w25_12/Q35  |  9701/12 O/N 2025 Q35  |  1 分
+考纲  17.1 · 14.2
+考法  甾体先检醛再判断断烯后酮基反应
+
+[QP 12]
+35 The structure of a naturally occurring compound, Q, is shown.
+compound Q
+O
+O OH
+HO
+O
+Compound Q is heated under reflux with an excess of acidified KMnO4.
+Organic product R is formed.
+Which row is correct?
+results of tests with compound Q results of tests with organic product R
+A orange precipitate with 2,4-DNPH yellow precipitate with alkaline I2(aq)
+and no reaction with alkaline I2(aq) and no reaction with Fehling’s reagent
+B red precipitate with Fehling’s reagent orange precipitate with 2,4-DNPH
+and no reaction with alkaline I2(aq) and no reaction with alkaline I2(aq)
+C yellow precipitate with alkaline I2(aq) no reaction with alkaline I2(aq)
+and orange precipitate with 2,4-DNPH and no reaction with Fehling’s reagent
+D yellow precipitate with alkaline I2(aq) yellow precipitate with alkaline I2(aq)
+and red precipitate with Fehling’s reagent and orange precipitate with 2,4-DNPH
+
+[P1 官方答案 · MS 3]
+B
+
+页图  pages/w25_12/qp12.png  pages/w25_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w25_12/Q36  |  9701/12 O/N 2025 Q36  |  1 分
+考纲  18.1 · 17.1
+考法  丙醛一步氧化保留三碳得丙酸
+
+[QP 12]
+36 Which organic starting material could be used in a single reaction to produce propanoic acid?
+A ethanenitrile
+B propan-2-ol
+C propanal
+D propyl ethanoate
+
+[P1 官方答案 · MS 3]
+C
+
+页图  pages/w25_12/qp12.png  pages/w25_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w25_12/Q37  |  9701/12 O/N 2025 Q37  |  1 分
+考纲  18.1 · 16.1
+考法  羟基酸遇钠碳酸盐碱比较产气量
+
+[QP 13]
+37 In four separate reactions, W, X, Y and Z, 1mol of an organic compound reacts with an excess of
+a reagent.
+organic compound reagent
+W (CH2COOH)2 Na
+X CH3CH(OH)CH2COOH Na2CO3
+Y CH3CH(OH)CH2COOH NaOH
+Z CH(OH)(COOH)CH2COOH Na
+The volume of any gas produced is collected and measured. All gas volumes are measured at
+the same temperature and pressure.
+What is the order of the reactions from greatest total volume of gas collected to least total volume
+of gas collected?
+greatest least
+volume volume
+A W Y Z X
+B W Z Y X
+C Z W X Y
+D Z X W Y
+
+[P1 官方答案 · MS 3]
+C
+
+页图  pages/w25_12/qp13.png  pages/w25_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w25_12/Q38  |  9701/12 O/N 2025 Q38  |  1 分
+考纲  19.2 · 2.4 · 19.1
+考法  丁腈还原成丁胺按两倍氢气量算室温体积
+
+[QP 13]
+38 Butylamine can be produced by the reaction of butanenitrile with hydrogen in the presence of a
+suitable catalyst.
+Which volume of hydrogen, measured at room conditions, is required to react completely with
+0.500g of butanenitrile?
+A 145cm³ B 174cm³ C 289cm³ D 348cm³
+
+[P1 官方答案 · MS 3]
+D
+
+页图  pages/w25_12/qp13.png  pages/w25_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w25_12/Q39  |  9701/12 O/N 2025 Q39  |  1 分
+考纲  20.1
+考法  聚合物乙酰氧侧链还原乙酸乙烯酯
+
+[QP 14]
+39 A section of an addition polymer is shown.
+H₃C CH₃
+C O O C
+H O H H H H O H
+C C C C C C C C
+H H O H O H H H
+H₃C C C CH₃
+O O
+Which monomer is used to make this polymer?
+A B C D
+O O O O
+O O O
+O
+O
+O
+
+[P1 官方答案 · MS 3]
+A
+
+页图  pages/w25_12/qp14.png  pages/w25_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w25_12/Q40  |  9701/12 O/N 2025 Q40  |  1 分
+考纲  22.1 · 14.2
+考法  异丙醇红外无烯键峰表明丙烯耗尽
+
+[QP 15]
+40 The purity of a compound can be determined using infrared spectroscopy.
+The table gives the characteristic infrared absorption frequencies for some selected bonds.
+bond functional groups containing the bond characteristic infrared absorption range
+(in wavenumbers)/cm⁻¹
+C–O hydroxy, ester 1040–1300
+C=C aromatic compound, alkene 1500–1680
+C=O amide 1640–1690
+carbonyl, carboxyl 1670–1740
+ester 1710–1750
+C≡N nitrile 2200–2250
+C–H alkane 2850–2950
+N–H amine, amide 3300–3500
+O–H carboxyl 2500–3000
+hydroxy 3200–3650
+Propan-2-ol is made by hydration of propene. A sample of the product is obtained.
+Which feature of the infrared spectrum of the product would show that no propene remains in the
+product?
+A absorption in the 2900cm⁻¹ region
+B strong absorption below 1000cm⁻¹
+C the lack of absorption at or near 1250cm⁻¹
+D the lack of absorption at or near 1550cm⁻¹
+
+[P1 官方答案 · MS 3]
+D
+
+页图  pages/w25_12/qp15.png  pages/w25_12/ms03.png

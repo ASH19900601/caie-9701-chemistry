@@ -1,0 +1,765 @@
+9701/12 F/M 2018  |  P1  |  40 marks on QP
+QP  pdf/9701_m18_qp_12.pdf
+MS  pdf/9701_m18_ms_12.pdf
+题卷与 MS 由 PDF 文本层转写。结构式、弯箭头、上下标、分式、图谱及表格位置请核对页图。
+页码从 1 开始。页图路径相对索引根目录。〔数字〕为 MS 分值栏，题面分数保留原印刷值。
+
+────────────────────────────────────────────────────────────────────
+m18_12/Q1  |  9701/12 F/M 2018 Q1  |  1 分
+考纲  3.5
+考法  水为折线形三氟化硼为平面三角形
+
+[QP 2]
+1 What are the shapes of the molecules of water and boron trifluoride?
+H2O BF3
+A linear pyramidal
+B linear trigonal
+C non-linear pyramidal
+D non-linear trigonal
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/m18_12/qp02.png  pages/m18_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+m18_12/Q2  |  9701/12 F/M 2018 Q2  |  1 分
+考纲  1.3
+考法  三d五电子四s两电子辨锰
+
+[QP 2]
+2 The electronic configuration of the two outermost shells of an atom is 3s²3p⁶3d⁵4s².
+What is this atom?
+A manganese
+B phosphorus
+C strontium
+D vanadium
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/m18_12/qp02.png  pages/m18_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+m18_12/Q3  |  9701/12 F/M 2018 Q3  |  1 分
+考纲  1.1
+考法  碳酸氢根加一负电共三十二电子
+
+[QP 2]
+3 Drinking water may contain dissolved calcium hydrogencarbonate, Ca(HCO3)2.
+How many electrons are present in a hydrogencarbonate anion?
+A 30 B 31 C 32 D 33
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/m18_12/qp02.png  pages/m18_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+m18_12/Q4  |  9701/12 F/M 2018 Q4  |  1 分
+考纲  3.4
+考法  氰化氢三键氮使用线性杂化轨道
+
+[QP 2]
+4 Which molecule contains a nitrogen atom with sp hybridised orbitals?
+A CH3CH2NH2 B HNO3 C HCN D NH3
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/m18_12/qp02.png  pages/m18_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+m18_12/Q5  |  9701/12 F/M 2018 Q5  |  1 分
+考纲  10.1
+考法  硝酸钙热解残留等摩尔氧化钙
+
+[QP 2]
+5 Which mass of solid residue is obtained from the thermal decomposition of 4.10g of anhydrous
+calcium nitrate?
+A 0.70g B 1.00g C 1.40g D 2.25g
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/m18_12/qp02.png  pages/m18_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+m18_12/Q6  |  9701/12 F/M 2018 Q6  |  1 分
+考纲  2.4
+考法  中和按氢离子总量求固体烧碱质量
+
+[QP 3]
+6 Sodium hydroxide neutralises acid.
+H⁺ + OH⁻ → H2O
+In a 11000dm³ sample of an aqueous solution, the concentration of acid, [H⁺], is
+1.26 × 10⁻ ³moldm⁻³.
+Which mass of solid sodium hydroxide neutralises the acid?
+A 0.0214g B 0.0504g C 236g D 554g
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/m18_12/qp03.png  pages/m18_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+m18_12/Q7  |  9701/12 F/M 2018 Q7  |  1 分
+考纲  4.1
+考法  氧气质量除三十二再代状态方程求压强
+
+[QP 3]
+7 The gas laws can be summarised in the ideal gas equation.
+pV = nRT
+0.960g of oxygen gas is contained in a vessel of volume 7.00 × 10⁻³m³ at a temperature of 30°C.
+Assume that the gas behaves as an ideal gas.
+What is the pressure in the vessel?
+A 1.07kPa B 2.14kPa C 10.8kPa D 21.6kPa
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/m18_12/qp03.png  pages/m18_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+m18_12/Q8  |  9701/12 F/M 2018 Q8  |  1 分
+考纲  5.1
+考法  水生成焓按一摩尔液态水配方程
+
+[QP 3]
+8 Which equation represents the standard enthalpy change of formation of water?
+A H2(g) + ½ O2(g) → H2O(g)
+B H2(g) + ½ O2(g) → H2O(l)
+C 2H2(g) + O2(g) → 2H2O(g)
+D 2H2(g) + O2(g) → 2H2O(l)
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/m18_12/qp03.png  pages/m18_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+m18_12/Q9  |  9701/12 F/M 2018 Q9  |  1 分
+考纲  5.1
+考法  乙烯加溴化氢断双键形成单键需计入
+
+[QP 3]
+9 Hess’ Law and bond energy data can be used to calculate the enthalpy change of a reaction.
+Bromoethane, CH3CH2Br, can be made by reacting ethene with hydrogen bromide.
+CH2=CH2 + HBr → CH3CH2Br
+What is the enthalpy change for this reaction?
+A –674kJmol⁻¹
+B –64kJmol⁻¹
+C +186kJmol⁻¹
+D +346kJmol⁻¹
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/m18_12/qp03.png  pages/m18_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+m18_12/Q10  |  9701/12 F/M 2018 Q10  |  1 分
+考纲  6.1
+考法  三氧化硫水合无元素变价
+
+[QP 4]
+10 Which reaction is not a redox reaction?
+A Mg + 2HNO3 → Mg(NO3)2 + H2
+B 2Mg(NO3)2 → 2MgO + 4NO2 + O2
+C SO2 + NO2 → SO3 + NO
+D SO3 + H2O → H2SO4
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/m18_12/qp04.png  pages/m18_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+m18_12/Q11  |  9701/12 F/M 2018 Q11  |  1 分
+考纲  7.1
+考法  低压高温促进三氧化硫逆向分解
+
+[QP 4]
+11 The reaction between sulfur dioxide and oxygen is reversible.
+2SO2 + O2 2SO3 ∆Ho = –196kJmol⁻¹
+Which conditions of pressure and temperature favour the reverse reaction?
+pressure temperature
+A high high
+B high low
+C low high
+D low low
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/m18_12/qp04.png  pages/m18_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+m18_12/Q12  |  9701/12 F/M 2018 Q12  |  1 分
+考纲  8.3
+考法  可逆反应催化不改变平衡组成
+
+[QP 4]
+12 Which statement about the effect of a catalyst on a reversible reaction is correct?
+A The activation energy of the forward reaction stays the same.
+B The composition of the equilibrium mixture stays the same.
+C The rate of the backward reaction stays the same.
+D The value of the equilibrium constant changes.
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/m18_12/qp04.png  pages/m18_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+m18_12/Q13  |  9701/12 F/M 2018 Q13  |  1 分
+考纲  9.2
+考法  碱性氧化镁不溶于氢氧化钠
+
+[QP 4]
+13 Which oxide is insoluble in aqueous sodium hydroxide?
+A MgO B Al2O3 C P4O10 D SO2
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/m18_12/qp04.png  pages/m18_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+m18_12/Q14  |  9701/12 F/M 2018 Q14  |  1 分
+考纲  9.2
+考法  从氯化物水解酸碱性反推导电金属
+
+[QP 4]
+14 X, Y and Z are three elements in the third period.
+● X reacts with chlorine to give a liquid product.
+● Y reacts with chlorine to give a solid product that dissolves in water to give a
+solution of pH 7.
+● Z reacts with chlorine to give a solid product that dissolves in water to give a solution
+of pH 6.
+Which elements are good conductors of electricity?
+A X and Y B Y and Z C Y only D Z only
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/m18_12/qp04.png  pages/m18_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+m18_12/Q15  |  9701/12 F/M 2018 Q15  |  1 分
+考纲  10.1
+考法  镁锶混合先沉氢氧化镁和硫酸锶
+
+[QP 5]
+15 A solution contains both Mg²⁺(aq) and Sr²⁺(aq) at the same concentration.
+The solution is divided into two equal portions. Aqueous sodium hydroxide is added dropwise to
+one portion. Dilute sulfuric acid is added dropwise to the other portion.
+Which row is correct?
+precipitate seen first precipitate seen first
+when NaOH(aq) is added when H2SO4(aq) is added
+A magnesium hydroxide magnesium sulfate
+B magnesium hydroxide strontium sulfate
+C strontium hydroxide magnesium sulfate
+D strontium hydroxide strontium sulfate
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/m18_12/qp05.png  pages/m18_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+m18_12/Q16  |  9701/12 F/M 2018 Q16  |  1 分
+考纲  11.1
+考法  卤素电子增多色散力增强挥发性降低
+
+[QP 5]
+16 The volatility of the Group 17 elements, chlorine, bromine and iodine, decreases down the group.
+What is responsible for this?
+A bond length in the halogen molecule
+B bond strength in the halogen molecule
+C electronegativity of the halogen
+D number of electrons in the halogen molecule
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/m18_12/qp05.png  pages/m18_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+m18_12/Q17  |  9701/12 F/M 2018 Q17  |  1 分
+考纲  11.2
+考法  海水提溴由反应排列氧化剂强弱
+
+[QP 5]
+17 Bromine is extracted from sea-water.
+In the final stages of the process two redox reactions take place.
+Br2(aq) + SO2(g) + 2H2O(l) → 2HBr(aq) + H2SO4(aq)
+2HBr(aq) + Cl2(g) → Br2(g) + 2HCl(aq)
+Which row is correct?
+strongest weakest
+oxidising agent oxidising agent
+A Br2 SO2 Cl2
+B Cl2 Br2 SO2
+C Cl2 SO2 Br2
+D SO2 Br2 Cl2
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/m18_12/qp05.png  pages/m18_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+m18_12/Q18  |  9701/12 F/M 2018 Q18  |  1 分
+考纲  12.1
+考法  硫燃烧再氧化水合最后一步不变价
+
+[QP 6]
+18 When burned, sulfur forms a gaseous product X which can be oxidised to produce a gas Y.
+Gas Y reacts with water to produce a product Z.
+Which row correctly shows the oxidation states of sulfur in X, Y and Z?
+X Y Z
+A –2 +4 +4
+B –2 +4 +6
+C +4 +6 +4
+D +4 +6 +6
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/m18_12/qp06.png  pages/m18_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+m18_12/Q19  |  9701/12 F/M 2018 Q19  |  1 分
+考纲  2.3
+考法  甲酸乙酯氨解与甲酰胺分解用原子守恒
+
+[QP 6]
+19 One molecule of ammonia reacts with one molecule of ethyl methanoate, HCO2C2H5, to produce
+one molecule of methanamide, HCONH2, and only one other molecule, X.
+One molecule of methanamide decomposes on heating strongly to produce one molecule of
+ammonia and only one other molecule, Y.
+What could be the identities of X and Y?
+X Y
+A ethanoic acid carbon monoxide
+B ethanoic acid hydrogen cyanide
+C ethanol carbon monoxide
+D ethanol hydrogen cyanide
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/m18_12/qp06.png  pages/m18_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+m18_12/Q20  |  9701/12 F/M 2018 Q20  |  1 分
+考纲  13.4
+考法  双键同端两个甲基仅余光学异构
+
+[QP 6]
+20 Which types of stereoisomerism are shown by 2,4-dimethylhex-2-ene?
+A both cis-trans isomerism and optical isomerism
+B cis-trans isomerism only
+C neither cis-trans isomerism nor optical isomerism
+D optical isomerism only
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/m18_12/qp06.png  pages/m18_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+m18_12/Q21  |  9701/12 F/M 2018 Q21  |  1 分
+考纲  13.2
+考法  碳负离子作亲核体进攻带部分正电的碳
+
+[QP 7]
+21 An organic ion containing a carbon atom with a negative charge is called a carbanion.
+An organic ion containing a carbon atom with a positive charge is called a carbocation.
+The reaction between aqueous sodium hydroxide and 1-bromobutane proceeds by an SN2
+mechanism.
+What is the first step in the mechanism?
+A attack by a nucleophile on a carbon atom with a partial positive charge
+B heterolytic bond fission followed by attack by an electrophile on a carbanion
+C heterolytic bond fission followed by attack by a nucleophile on a carbocation
+D homolytic bond fission followed by attack by a nucleophile on a carbocation
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/m18_12/qp07.png  pages/m18_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+m18_12/Q22  |  9701/12 F/M 2018 Q22  |  1 分
+考纲  14.2
+考法  由开链酮酸逆推环烯中甲基位置
+
+[QP 7]
+22 Compound X can be converted into compound Y in a single step.
+OH
+X
+O O
+Y
+What could be the identity of X?
+A B C D
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/m18_12/qp07.png  pages/m18_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+m18_12/Q23  |  9701/12 F/M 2018 Q23  |  1 分
+考纲  17.1
+考法  丙酮酸有酮羰基无银镜反应
+
+[QP 7]
+23 Which compound reacts with 2,4-dinitrophenylhydrazine reagent but does not react with Tollens’
+reagent?
+A CH3COCO2H
+B CH3CH(OH)CHO
+C CH3COCHO
+D CH3CH(OH)CH3
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/m18_12/qp07.png  pages/m18_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+m18_12/Q24  |  9701/12 F/M 2018 Q24  |  1 分
+考纲  16.1
+考法  碘仿阳性且仅得两烯烃筛支链仲醇
+
+[QP 8]
+24 Structural isomerism and stereoisomerism should be considered when answering this question.
+The molecular formula of compound X is C5H12O.
+Compound X:
+● reacts with alkaline aqueous iodine
+● can be dehydrated to form two alkenes only.
+What could be the identity of compound X?
+A CH3CH2CH(CH3)CH2OH
+B CH3CH2CH(OH)CH2CH3
+C (CH3)2CHCH(OH)CH3
+D CH3CH2CH2CH(OH)CH3
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/m18_12/qp08.png  pages/m18_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+m18_12/Q25  |  9701/12 F/M 2018 Q25  |  1 分
+考纲  16.1
+考法  两摩尔甲醇加钠放一摩尔氢
+
+[QP 8]
+25 Which volume of hydrogen, measured under room conditions, is produced when 0.160g of
+methanol reacts with an excess of sodium?
+A 60cm³ B 120cm³ C 240cm³ D 480cm³
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/m18_12/qp08.png  pages/m18_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+m18_12/Q26  |  9701/12 F/M 2018 Q26  |  1 分
+考纲  17.1
+考法  可氧化为酸又不与钠反应锁定丙醛
+
+[QP 8]
+26 Compound X produces a carboxylic acid when heated under reflux with acidified
+potassium dichromate(VI). Compound X does not react with sodium metal.
+What could be the identity of compound X?
+A propanal
+B propanone
+C propan-1-ol
+D propan-2-ol
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/m18_12/qp08.png  pages/m18_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+m18_12/Q27  |  9701/12 F/M 2018 Q27  |  1 分
+考纲  15.1
+考法  氯丙烷在乙醇碱中消去生成丙烯
+
+[QP 8]
+27 A reaction occurs when a sample of 1-chloropropane is heated under reflux with
+sodium hydroxide dissolved in ethanol.
+Which row is correct?
+type of reaction name of product
+A elimination propan-1-ol
+B elimination propene
+C substitution propan-1-ol
+D substitution propene
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/m18_12/qp08.png  pages/m18_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+m18_12/Q28  |  9701/12 F/M 2018 Q28  |  1 分
+考纲  2.3
+考法  铝离子与乙二酸根按二比三组盐
+
+[QP 9]
+28 Ethanedioic acid has the formula HO2CCO2H.
+What is the formula of aluminium ethanedioate?
+A AlC2O4 B Al(C2O4)3 C Al2C2O4 D Al2(C2O4)3
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/m18_12/qp09.png  pages/m18_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+m18_12/Q29  |  9701/12 F/M 2018 Q29  |  1 分
+考纲  18.1 · 19.2 · 16.1 · 17.1
+考法  醇醛氧化及腈水解均能制羧酸
+
+[QP 9]
+29 Alcohols, aldehydes and nitriles can each be converted into carboxylic acids.
+Which descriptions of their conversions into carboxylic acids are correct?
+alcohols aldehydes nitriles
+A hydrolysis hydrolysis hydrolysis
+B hydrolysis hydrolysis oxidation
+C oxidation oxidation hydrolysis
+D oxidation oxidation oxidation
+
+[P1 官方答案 · MS 3]
+C
+
+页图  pages/m18_12/qp09.png  pages/m18_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+m18_12/Q30  |  9701/12 F/M 2018 Q30  |  1 分
+考纲  22.1 · 13.4 · 16.1
+考法  红外羟基和碳氧单键限定四种丁醇
+
+[QP 9]
+30 How many structural isomers with the molecular formula C4H10O give infra-red absorptions both
+at approximately 1200cm⁻¹ and at approximately 3400cm⁻¹?
+A 2 B 4 C 6 D 7
+
+[P1 官方答案 · MS 3]
+B
+
+页图  pages/m18_12/qp09.png  pages/m18_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+m18_12/Q31  |  9701/12 F/M 2018 Q31  |  1 分
+考纲  2.3
+考法  葡萄糖含碳四成缩合后占比变化
+
+[共用条件 · QP 10]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 10]
+31 Compound Q contains 40% carbon by mass.
+What could Q be?
+1 glucose, C6H12O6
+2 starch, (C6H10O5)n
+3 sucrose, C12H22O11
+
+[P1 官方答案 · MS 3]
+D
+
+页图  pages/m18_12/qp10.png  pages/m18_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+m18_12/Q32  |  9701/12 F/M 2018 Q32  |  1 分
+考纲  X
+考法  密闭热水冷却水蒸气凝结压强下降
+
+[共用条件 · QP 10]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 10]
+32 A container is partially filled with hot water, sealed and left to cool.
+Which statements are correct?
+1 As the temperature decreases, water molecules lose kinetic energy.
+2 As the temperature decreases, more water molecules move from vapour to liquid.
+3 As the temperature decreases, the vapour pressure of the water decreases.
+
+[P1 官方答案 · MS 3]
+A
+
+页图  pages/m18_12/qp10.png  pages/m18_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+m18_12/Q33  |  9701/12 F/M 2018 Q33  |  1 分
+考纲  6.1
+考法  氨与氯气反应兼作还原剂和碱
+
+[共用条件 · QP 10]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 10]
+33 Ammonia and chlorine react together in the gas phase.
+8NH3 + 3Cl2 → N2 + 6NH4Cl
+Which statements are correct?
+1 Ammonia behaves as a reducing agent.
+2 Ammonia behaves as a base.
+3 The oxidation number of hydrogen changes.
+
+[P1 官方答案 · MS 3]
+B
+
+页图  pages/m18_12/qp10.png  pages/m18_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+m18_12/Q34  |  9701/12 F/M 2018 Q34  |  1 分
+考纲  7.2
+考法  氨自偶电离时有分子给出质子
+
+[共用条件 · QP 10]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 11]
+34 In which reactions does NH3 behave as a Brønsted-Lowry acid?
+1 2NH3 → NH2⁻ + NH4⁺
+2 HSO4⁻ + NH3 → SO4²⁻ + NH4⁺
+3 Ag⁺ + 2NH3 → [Ag(NH3)2]⁺
+
+[P1 官方答案 · MS 3]
+D
+
+页图  pages/m18_12/qp10.png  pages/m18_12/qp11.png  pages/m18_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+m18_12/Q35  |  9701/12 F/M 2018 Q35  |  1 分
+考纲  11.4
+考法  热碱氯化产物氯为负一和正五价
+
+[共用条件 · QP 10]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 11]
+35 Chlorine reacts with hot aqueous sodium hydroxide.
+Which oxidation states does chlorine show in the products of this reaction?
+1 –1
+2 +3
+3 +1
+
+[P1 官方答案 · MS 3]
+D
+
+页图  pages/m18_12/qp10.png  pages/m18_12/qp11.png  pages/m18_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+m18_12/Q36  |  9701/12 F/M 2018 Q36  |  1 分
+考纲  12.1
+考法  氮可成三键进入阳离子或呈正五价
+
+[共用条件 · QP 10]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 11]
+36 In which different forms does nitrogen exist in compounds?
+1 bonded by a triple covalent bond
+2 as part of a cation
+3 in an oxidation state of +5
+
+[P1 官方答案 · MS 3]
+A
+
+页图  pages/m18_12/qp10.png  pages/m18_12/qp11.png  pages/m18_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+m18_12/Q37  |  9701/12 F/M 2018 Q37  |  1 分
+考纲  20.1
+考法  加聚物难生物降解最简式与单体相同
+
+[共用条件 · QP 10]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 11]
+37 Poly(ethene) and PVC are examples of addition polymers.
+Which statements are correct?
+1 On combustion, PVC can produce carbon monoxide, carbon dioxide and hydrogen chloride.
+2 When poly(ethene) is buried in a landfill site, it will not significantly biodegrade.
+3 The empirical formula of an addition polymer is the same as that of the monomer.
+
+[P1 官方答案 · MS 3]
+A
+
+页图  pages/m18_12/qp10.png  pages/m18_12/qp11.png  pages/m18_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+m18_12/Q38  |  9701/12 F/M 2018 Q38  |  1 分
+考纲  15.1 · 11.3
+考法  卤代烷水解银盐溶于浓氨排除碘代物
+
+[共用条件 · QP 10]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 11]
+38 Organic compound X gives a precipitate when warmed with aqueous silver nitrate. This
+precipitate dissolves when concentrated aqueous ammonia is added.
+What could X be?
+1 1-bromopropane
+2 2-chlorobutane
+3 2-iodo-2-methylpropane
+
+[P1 官方答案 · MS 3]
+B
+
+页图  pages/m18_12/qp10.png  pages/m18_12/qp11.png  pages/m18_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+m18_12/Q39  |  9701/12 F/M 2018 Q39  |  1 分
+考纲  17.1 · 19.2 · 13.4
+考法  丙醛两步亲核加成生成手性羟腈
+
+[共用条件 · QP 12]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 12]
+39 Propanal reacts with hydrogen cyanide to form 2-hydroxybutanenitrile. A suitable catalyst for this
+reaction is sodium cyanide.
+NaCN
+CH3CH2CHO + HCN CH3CH2CH(OH)CN
+Which statements about the reaction of propanal with hydrogen cyanide are correct?
+1 HCN is a weaker nucleophile than the nucleophile provided by NaCN.
+2 The reaction mechanism involves two steps.
+3 The product of the reaction has a chiral carbon atom.
+
+[P1 官方答案 · MS 3]
+A
+
+页图  pages/m18_12/qp12.png  pages/m18_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+m18_12/Q40  |  9701/12 F/M 2018 Q40  |  1 分
+考纲  18.2
+考法  两乳酸分子可形成链状酯或环状二酯
+
+[共用条件 · QP 12]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 12]
+40 The structure of lactic acid is shown.
+O
+H₃C C
+CH OH
+OH
+lactic acid
+Which esters might form when lactic acid is heated?
+1 CH3CH(OH)CO2CH(CH3)CO2H
+CH₃
+CH O
+O C
+2
+C O
+O CH
+CH₃
+3 CH3CH(OH)CO2CH(OH)CH3
+
+[P1 官方答案 · MS 3]
+B
+
+页图  pages/m18_12/qp12.png  pages/m18_12/ms03.png

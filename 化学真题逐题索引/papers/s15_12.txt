@@ -1,0 +1,825 @@
+9701/12 M/J 2015  |  P1  |  40 marks on QP
+QP  pdf/9701_s15_qp_12.pdf
+MS  pdf/9701_s15_ms_12.pdf
+题卷与 MS 由 PDF 文本层转写。结构式、弯箭头、上下标、分式、图谱及表格位置请核对页图。
+页码从 1 开始。页图路径相对索引根目录。〔数字〕为 MS 分值栏，题面分数保留原印刷值。
+
+────────────────────────────────────────────────────────────────────
+s15_12/Q1  |  9701/12 M/J 2015 Q1  |  1 分
+考纲  1.1
+考法  同时核对离子电子数与中子数
+
+[QP 2]
+1 Use of the Data Booklet is relevant to this question.
+In which option do all three particles have the same electronic configuration and the same
+number of neutrons?
+A ¹⁵N³⁻ ¹⁶O²⁻ ¹⁹F⁻
+B ¹⁸O²⁻ ¹⁹F⁻ ²⁰Ne
+C ¹⁹F⁻ ²⁰Ne ²³Na⁺
+D ²²Ne ²³Na ²⁴Mg²⁺
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s15_12/qp02.png  pages/s15_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s15_12/Q2  |  9701/12 M/J 2015 Q2  |  1 分
+考纲  2.4
+考法  蛋壳质量占比换算中和乙酸所需个数
+
+[QP 2]
+2 The shell of a chicken’s egg makes up 5% of the mass of an average egg. An average egg has a
+mass of 50g.
+Assume the egg shell is pure calcium carbonate.
+How many complete chicken’s egg shells would be needed to neutralise 50cm³ of 2.0moldm⁻³
+ethanoic acid?
+A 1 B 2 C 3 D 4
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s15_12/qp02.png  pages/s15_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s15_12/Q3  |  9701/12 M/J 2015 Q3  |  1 分
+考纲  3.4
+考法  磷化氢用孤对电子与质子配位
+
+[QP 2]
+3 Phosphorus forms a compound with hydrogen called phosphine, PH3. This compound can react
+with a hydrogen ion, H⁺.
+Which type of interaction occurs between PH3 and H⁺?
+A dative covalent bond
+B dipole-dipole forces
+C hydrogen bond
+D ionic bond
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s15_12/qp02.png  pages/s15_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s15_12/Q4  |  9701/12 M/J 2015 Q4  |  1 分
+考纲  4.2
+考法  硫晶体由独立分子组成
+
+[QP 2]
+4 Which solid has a simple molecular lattice?
+A calcium fluoride
+B nickel
+C silicon(IV) oxide
+D sulfur
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s15_12/qp02.png  pages/s15_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s15_12/Q5  |  9701/12 M/J 2015 Q5  |  1 分
+考纲  4.1
+考法  用甲烷体积求质量，千帕先换算
+
+[QP 3]
+5 Use of the Data Booklet is relevant to this question.
+The gas laws can be summarised in the ideal gas equation below.
+pV = nRT
+The volume of a sample of methane is measured at a temperature of 60°C and a pressure of
+103kPa. The volume measured is 5.37 × 10⁻³m³.
+Assume the gas behaves as an ideal gas.
+What is the mass of the sample of methane, given to two significant figures?
+A 0.00018g B 0.0032g C 0.18g D 3.2g
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s15_12/qp03.png  pages/s15_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s15_12/Q6  |  9701/12 M/J 2015 Q6  |  1 分
+考纲  5.2
+考法  四聚乙醛生成焓按八摩尔氢气计算
+
+[QP 3]
+6 Metaldehyde, (CH3CHO)4, is used as a solid fuel for camping stoves. The equation for the
+complete combustion of metaldehyde is shown.
+(CH3CHO)4(s) + 10O2(g) → 8CO2(g) + 8H2O(l)
+= standard enthalpy change of combustion.
+Which expression will give a correct value for the enthalpy change of formation of metaldehyde?
+A metaldehyde – (8 carbon + 8 hydrogen)
+B metaldehyde – (8 carbon + 16 hydrogen)
+C (8 carbon + 8 hydrogen) – metaldehyde
+D (8 carbon + 16 hydrogen) – metaldehyde
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s15_12/qp03.png  pages/s15_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s15_12/Q7  |  9701/12 M/J 2015 Q7  |  1 分
+考纲  X
+考法  电解精炼铜阳极减重，溶液颜色近恒
+
+[QP 3]
+7 In industry, copper metal is purified by electrolysis.
+Which changes occur to the masses of the electrodes and to the colour of the electrolyte during
+this process?
+mass of mass of colour of
+anode cathode electrolyte
+A decrease increase little or no change occurs
+B decrease increase pale blue to blue
+C increase decrease little or no change occurs
+D increase decrease blue to pale blue
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s15_12/qp03.png  pages/s15_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s15_12/Q8  |  9701/12 M/J 2015 Q8  |  1 分
+考纲  7.1
+考法  低温高压促二氧化氮放热二聚
+
+[QP 4]
+8 Nitrogen dioxide, NO2, exists in equilibrium with dinitrogen tetroxide, N2O4.
+2NO2(g) N2O4(g) ∆H = –57kJmol⁻¹
+Which conditions give the greatest percentage of N2O4(g) at equilibrium?
+pressure temperature
+A high high
+B high low
+C low high
+D low low
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s15_12/qp04.png  pages/s15_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s15_12/Q9  |  9701/12 M/J 2015 Q9  |  1 分
+考纲  7.1
+考法  碘化氢解离求Kp，分母分压平方
+
+[QP 4]
+9 When a sample of HI is warmed to a particular temperature the equilibrium below is established.
+2HI(g) H2(g) + I2(g)
+At this temperature, it is found that the partial pressure of HI(g) is 28 times the partial pressure of
+H2(g).
+What is the value of Kp at this temperature?
+A 1.28 × 10⁻³ B 0.035 C 28 D 784
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s15_12/qp04.png  pages/s15_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s15_12/Q10  |  9701/12 M/J 2015 Q10  |  1 分
+考纲  6.1
+考法  变色玻璃逐步跟踪银和铜氧化态
+
+[QP 4]
+10 Photochromic glass, used for sunglasses, darkens when exposed to bright light and becomes
+more transparent again when the light is less bright. The darkness of the glass is related to the
+concentration of silver atoms.
+The following reactions are involved.
+reaction 1 Ag⁺ + Cl⁻ Ag + Cl
+reaction 2 Cu⁺ + Cl → Cu²⁺ + Cl⁻
+reaction 3 Cu²⁺ + Ag → Cu⁺ + Ag⁺
+Which statement about these reactions is correct?
+A Cu⁺ and Cu²⁺ ions act as catalysts.
+B Cu⁺ ions act as an oxidising agent in reaction 2.
+C Reaction 3 increases the darkness of the glass.
+D Silver atoms are reduced in reaction 3.
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s15_12/qp04.png  pages/s15_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s15_12/Q11  |  9701/12 M/J 2015 Q11  |  1 分
+考纲  8.2
+考法  升温最概然能量右移，峰高降低
+
+[QP 5]
+11 The Boltzmann distribution below shows the distribution of molecular energies in a sample of a
+gas at a given temperature.
+number of
+molecules
+00
+molecular energy
+Which statement correctly describes the change in such a distribution if the temperature is
+increased?
+A Fewer molecules possess the most probable energy value and this value shifts to the left.
+B Fewer molecules possess the most probable energy value and this value shifts to the right.
+C More molecules possess the most probable energy value and this value shifts to the left.
+D The area under the curve of the distribution increases.
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s15_12/qp05.png  pages/s15_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s15_12/Q12  |  9701/12 M/J 2015 Q12  |  1 分
+考纲  10.1
+考法  硝酸盐热解用气体失重反推锶
+
+[QP 5]
+12 Use of the Data Booklet is relevant to this question.
+When 3.00g of an anhydrous nitrate of a Group II metal is decomposed, 1.53g of gas is
+produced.
+What is the nitrate compound?
+A beryllium nitrate
+B calcium nitrate
+C magnesium nitrate
+D strontium nitrate
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s15_12/qp05.png  pages/s15_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s15_12/Q13  |  9701/12 M/J 2015 Q13  |  1 分
+考纲  10.1
+考法  镁带在冷水中缓慢产生气泡
+
+[QP 5]
+13 What happens when a piece of magnesium ribbon is placed in cold water?
+A A vigorous effervescence occurs.
+B Bubbles of gas form slowly on the magnesium.
+C The magnesium floats on the surface of the water and reacts quickly.
+D The magnesium glows and a white solid is produced.
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s15_12/qp05.png  pages/s15_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s15_12/Q14  |  9701/12 M/J 2015 Q14  |  1 分
+考纲  10.1
+考法  碳酸镁热解留下耐火氧化镁
+
+[QP 5]
+14 Compound X releases carbon dioxide gas and forms a white solid, Y, when it is heated. Neither X
+nor Y are soluble in water. Compound Y is used as a refractory kiln lining.
+What is compound X?
+A CaCO3 B CaO C MgCO3 D MgO
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s15_12/qp05.png  pages/s15_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s15_12/Q15  |  9701/12 M/J 2015 Q15  |  1 分
+考纲  9.1
+考法  硅镁铝钠比较电负性与电离能
+
+[QP 6]
+15 Use of the Data Booklet is relevant to this question.
+Which diagram correctly shows the electronegativity of the elements Na, Mg, Al and Si plotted
+against their first ionisation energies?
+A B
+Si Si
+Al Al
+electronegativity electronegativity
+Mg Mg
+Na Na
+first ionisation energy first ionisation energy
+C D
+Na Na
+Al Mg
+electronegativity electronegativity
+Mg Al
+Si Si
+first ionisation energy first ionisation energy
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s15_12/qp06.png  pages/s15_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s15_12/Q16  |  9701/12 M/J 2015 Q16  |  1 分
+考纲  X
+考法  隔膜电解槽选氯气和烧碱配漂白液
+
+[QP 7]
+16 The diagram shows a diaphragm cell used for the electrolysis of brine. Brine is concentrated
+aqueous sodium chloride.
+brine
+P Q
+R S
+exit pipe
+anode + diaphragm _ cathode
+A solution of sodium chlorate(I), commonly used as bleach, can be made by mixing which two
+substances?
+A P and R B P and S C Q and R D Q and S
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s15_12/qp07.png  pages/s15_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s15_12/Q17  |  9701/12 M/J 2015 Q17  |  1 分
+考纲  3.4
+考法  铵离子形成后四根氮氢键等长
+
+[QP 7]
+17 Which statement about the ammonium ion, NH4⁺, is correct?
+A All bond angles are 107°.
+B Ammonium ions are formed when ammonia behaves as an acid.
+C Ammonium ions are unreactive when heated with NaOH(aq).
+D The bonds are all the same length.
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s15_12/qp07.png  pages/s15_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s15_12/Q18  |  9701/12 M/J 2015 Q18  |  1 分
+考纲  12.1
+考法  二氧化氮氧化二氧化硫自身被还原
+
+[QP 7]
+18 Carbon monoxide, CO, nitrogen dioxide, NO2, and sulfur dioxide, SO2, are all atmospheric
+pollutants.
+Which reaction concerning these compounds occurs in the atmosphere?
+A CO is spontaneously oxidised to CO2
+B NO2 is reduced to NO by CO
+C NO2 is reduced to NO by SO2
+D SO2 is oxidised to SO3 by CO2
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s15_12/qp07.png  pages/s15_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s15_12/Q19  |  9701/12 M/J 2015 Q19  |  1 分
+考纲  11.4
+考法  热碱中氯歧化按五比一分配
+
+[QP 8]
+19 Chlorate(V) ions, ClO3⁻, are produced in the redox reaction between chlorine and hot aqueous
+sodium hydroxide. Oxidation numbers can be used to help balance the equation for this reaction.
+What will be the values of coefficients v, x and y in the balanced equation?
+vCl2(g) + wOH⁻(aq) → xCl⁻(aq) + yClO3⁻(aq) + zH2O(l)
+v x y
+A 2 3 1
+B 3 4 2
+C 3 5 1
+D 7 12 2
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s15_12/qp08.png  pages/s15_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s15_12/Q20  |  9701/12 M/J 2015 Q20  |  1 分
+考纲  16.1
+考法  从六碳酮反推同碳数仲醇
+
+[QP 8]
+20 Which alcohol will react with an acidified solution of potassium dichromate(VI) to produce a
+ketone containing six carbon atoms?
+A 2,2-dimethylbutan-1-ol
+B 2-methylpentan-3-ol
+C 3,3-dimethylpentan-2-ol
+D 3-methylpentan-3-ol
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s15_12/qp08.png  pages/s15_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s15_12/Q21  |  9701/12 M/J 2015 Q21  |  1 分
+考纲  21.1 · 14.2 · 16.1
+考法  过量溴化氢兼顾双键加成和醇取代
+
+[QP 8]
+21 What is the major product formed when compound Q is warmed with excess HBr?
+OH
+OH
+Q
+A B
+Br Br OH
+OH Br
+Br
+C D
+Br Br Br
+Br Br
+Br
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s15_12/qp08.png  pages/s15_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s15_12/Q22  |  9701/12 M/J 2015 Q22  |  1 分
+考纲  14.2
+考法  判断烯烃裂化来源和高锰酸盐氧化
+
+[QP 9]
+22 Four students, W, X, Y and Z, made the following statements about alkanes and alkenes.
+W ‘Bromine reacts with alkanes by electrophilic substitution.’
+X ‘Bromine reacts with alkenes by a free-radical addition mechanism.’
+Y ‘Alkenes can be oxidised by acidified manganate(VII) ions.’
+Z ‘Alkenes are formed from alkanes by cracking.’
+Which two students are correct?
+A W and X B W and Z C X and Y D Y and Z
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s15_12/qp09.png  pages/s15_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s15_12/Q23  |  9701/12 M/J 2015 Q23  |  1 分
+考纲  21.1 · 15.1 · 19.2
+考法  二溴乙烷经二腈水解增加两个碳
+
+[QP 9]
+23 Butanedioic acid may be synthesised in two steps from 1,2-dibromoethane.
+step 1 step 2
+BrCH₂CH₂Br X HO₂CCH₂CH₂CO₂H
+Which reagents could be used for this synthesis?
+step 1 step 2
+A HCN(g) HCl(aq)
+B HCO2Na(aq) HCl(aq)
+C KCN(alcoholic) H2SO4(aq)
+D NaOH(aq) K2Cr2O7/H2SO4(aq)
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s15_12/qp09.png  pages/s15_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s15_12/Q24  |  9701/12 M/J 2015 Q24  |  1 分
+考纲  15.1
+考法  水碱使溴丙烷取代，醇碱促消去
+
+[QP 9]
+24 Which reaction would not give propene?
+A adding excess hot concentrated sulfuric acid to propan-1-ol
+B adding warm aqueous sodium hydroxide to 2-bromopropane
+C adding warm ethanolic sodium hydroxide to 1-bromopropane
+D passing propan-2-ol vapour over heated aluminium oxide
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s15_12/qp09.png  pages/s15_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s15_12/Q25  |  9701/12 M/J 2015 Q25  |  1 分
+考纲  13.1
+考法  环和双键各减二氢推萜醇分子式
+
+[QP 10]
+25 Terpinen-4-ol is one of the active ingredients in tea tree oil.
+HO
+terpinen-4-ol
+What is the molecular formula of terpinen-4-ol?
+A C7H11O B C10H16O C C10H17O D C10H18O
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s15_12/qp10.png  pages/s15_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s15_12/Q26  |  9701/12 M/J 2015 Q26  |  1 分
+考纲  16.1 · 2.4
+考法  异丙醇氧化按丙酮摩尔质量折算产率
+
+[QP 10]
+26 Use of the Data Booklet is relevant to this question.
+2.40g of propan-2-ol were mixed with excess acidified potassium dichromate(VI). The reaction
+mixture was then boiled under reflux for twenty minutes. The organic product was then collected
+by distillation. The yield of product was 75.0%.
+What mass of product was collected?
+A 1.74g B 1.80g C 2.22g D 2.32g
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s15_12/qp10.png  pages/s15_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s15_12/Q27  |  9701/12 M/J 2015 Q27  |  1 分
+考纲  17.1
+考法  硼氢化钠还原醛酮保留烯键
+
+[QP 10]
+27 The diagram shows the structure of compound X.
+O O
+X
+What is the product of the reaction between compound X and an excess of NaBH4?
+A B C D
+OH OH OH OH O O O OH
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s15_12/qp10.png  pages/s15_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s15_12/Q28  |  9701/12 M/J 2015 Q28  |  1 分
+考纲  18.2
+考法  乳酸同时含羧基羟基可互相酯化
+
+[QP 11]
+28 Lactic acid occurs naturally, for example in sour milk.
+H
+H O O
+H C C C
+H H O H
+lactic acid
+What is a property of lactic acid?
+A It decolourises aqueous bromine rapidly.
+B It is insoluble in water.
+C It reduces Fehling’s reagent.
+D Two molecules react with each other in the presence of a strong acid.
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s15_12/qp11.png  pages/s15_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s15_12/Q29  |  9701/12 M/J 2015 Q29  |  1 分
+考纲  18.1
+考法  柠檬酸中和只计三个羧基
+
+[QP 11]
+29 Citric acid is found in lemon juice.
+HO2CCH2C(OH)(CO2H)CH2CO2H
+citric acid
+What is the volume of 0.4moldm⁻³ sodium hydroxide solution required to neutralise a solution
+containing 0.005mol of citric acid?
+A 12.5cm³ B 25.0cm³ C 37.5cm³ D 50.0cm³
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s15_12/qp11.png  pages/s15_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s15_12/Q30  |  9701/12 M/J 2015 Q30  |  1 分
+考纲  X · 18.2
+考法  大环酯和酰胺碱解追踪含氮小片段
+
+[QP 12]
+30 The drug Sirolimus is used to treat patients after kidney transplants.
+OH
+H₃C
+O CH₃
+N O
+H H H
+O O O
+O
+H₃C
+O H₃C
+HO
+OH
+H₃C
+H
+CH₃ O
+O O
+H₃C H₃C
+CH₃
+CH₃
+Sirolimus
+On reaction with hot aqueous sodium hydroxide, Sirolimus produces an equimolar mixture of two
+organic products.
+What is the structural formula of the product with the lower relative molecular mass?
+A B C D
+N N CO₂Na N N CO₂Na
+H H CO₂Na CO₂Na
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s15_12/qp12.png  pages/s15_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s15_12/Q31  |  9701/12 M/J 2015 Q31  |  1 分
+考纲  1.1
+考法  磷和氯阴离子等电子但中子数不同
+
+[共用条件 · QP 13]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 13]
+31 Use of the Data Booklet is relevant to this question.
+Which statements about the phosphide ion, ³¹P³⁻, and the chloride ion, ³⁵Cl⁻, are correct?
+1 They have the same number of electrons.
+2 They have the same number of neutrons.
+3 They have the same number of protons.
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s15_12/qp13.png  pages/s15_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s15_12/Q32  |  9701/12 M/J 2015 Q32  |  1 分
+考纲  4.2
+考法  氯化铝易升华源于分子间作用弱
+
+[共用条件 · QP 13]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 13]
+32 Why does aluminium chloride, Al2Cl6, sublime at the relatively low temperature of 180°C?
+1 The intermolecular forces between the Al2Cl6 molecules are weak.
+2 The co-ordinate bonds between aluminium and chlorine are weak.
+3 The covalent bonds between aluminium and chlorine are weak.
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s15_12/qp13.png  pages/s15_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s15_12/Q33  |  9701/12 M/J 2015 Q33  |  1 分
+考纲  5.1
+考法  放热产物焓低，不能据此断定自发
+
+[共用条件 · QP 13]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 13]
+33 Which statements are correct for all exothermic reactions?
+1 ∆H for the reaction is negative.
+2 On a reaction pathway diagram the products are shown lower than the reactants.
+3 The reaction will happen spontaneously.
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s15_12/qp13.png  pages/s15_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s15_12/Q34  |  9701/12 M/J 2015 Q34  |  1 分
+考纲  6.1
+考法  一氧化氮与氨及二氧化硫与氧反应均有价变
+
+[共用条件 · QP 14]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 14]
+34 Which of these reactions are redox reactions?
+1 6NO(g) + 4NH3(g) → 5N2(g) + 6H2O(g)
+2 2SO2(g) + O2(g) → 2SO3(g)
+3 SO3(g) + H2O(g) → H2SO4(g)
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s15_12/qp14.png  pages/s15_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s15_12/Q35  |  9701/12 M/J 2015 Q35  |  1 分
+考纲  9.2
+考法  二氧化硅不与水反应改变酸碱度
+
+[共用条件 · QP 14]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 14]
+35 When added to water, which oxides will cause a change in the pH of the water?
+1 SiO2
+2 CaO
+3 SO2
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s15_12/qp14.png  pages/s15_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s15_12/Q36  |  9701/12 M/J 2015 Q36  |  1 分
+考纲  X
+考法  卤代烃用作制冷剂溶剂和聚合单体
+
+[共用条件 · QP 14]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 14]
+36 Halogenated hydrocarbons have many uses.
+What have halogenated hydrocarbons been used for?
+1 solvents
+2 refrigerants
+3 monomers in polymer manufacture
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s15_12/qp14.png  pages/s15_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s15_12/Q37  |  9701/12 M/J 2015 Q37  |  1 分
+考纲  13.3
+考法  双键两端直接相连原子必共面
+
+[共用条件 · QP 14]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 14]
+37 In which structures do the four carbon atoms labelled C lie in the same plane?
+1 2 3
+C
+C
+C
+C C C
+C C
+C C
+C C
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s15_12/qp14.png  pages/s15_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s15_12/Q38  |  9701/12 M/J 2015 Q38  |  1 分
+考纲  16.1 · 13.4
+考法  支链伯醇氧化成醛并检查手性
+
+[共用条件 · QP 14]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 15]
+38 Which statements about 2-methylbutan-1-ol are correct?
+1 It can give HCl(g) on reaction with PCl5.
+2 It can be oxidised to give an aldehyde.
+3 It exists in two optically active forms.
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s15_12/qp14.png  pages/s15_12/qp15.png  pages/s15_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s15_12/Q39  |  9701/12 M/J 2015 Q39  |  1 分
+考纲  17.1 · 13.2 · 19.2
+考法  氰离子亲核加成涉及异裂
+
+[共用条件 · QP 14]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 15]
+39 Propanone and hydrogen cyanide react together by this mechanism.
+H3C H₃C O⁻ H₃C OH
+C O C H CN C + CN⁻
+H₃C CN– H₃C CN H₃C CN
+Which statements about this mechanism are correct?
+1 CN⁻ is an electrophile.
+2 It is an addition reaction.
+3 Heterolytic bond breaking is involved.
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s15_12/qp14.png  pages/s15_12/qp15.png  pages/s15_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s15_12/Q40  |  9701/12 M/J 2015 Q40  |  1 分
+考纲  18.1
+考法  柠檬酸一钾盐仍有两个酸性羧基
+
+[共用条件 · QP 14]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 15]
+40 Monopotassium citrate is used as an emulsifying agent in powdered milk and in powdered soups.
+It may be represented by the formula shown.
+CH₂CO₂H
+HO C CO₂ ⁻ K⁺
+CH₂CO₂H
+monopotassium citrate
+Which statements about monopotassium citrate are correct?
+1 It does not have a chiral carbon atom.
+2 It can act as a dibasic acid.
+3 It reacts with NaHCO3 to give CO2.
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s15_12/qp14.png  pages/s15_12/qp15.png  pages/s15_12/ms02.png

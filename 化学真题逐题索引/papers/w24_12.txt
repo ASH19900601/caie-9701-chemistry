@@ -1,0 +1,801 @@
+9701/12 O/N 2024  |  P1  |  40 marks on QP
+QP  pdf/9701_w24_qp_12.pdf
+MS  pdf/9701_w24_ms_12.pdf
+题卷与 MS 由 PDF 文本层转写。结构式、弯箭头、上下标、分式、图谱及表格位置请核对页图。
+页码从 1 开始。页图路径相对索引根目录。〔数字〕为 MS 分值栏，题面分数保留原印刷值。
+
+────────────────────────────────────────────────────────────────────
+w24_12/Q1  |  9701/12 O/N 2024 Q1  |  1 分
+考纲  1.1
+考法  多原子离子电子总数按电荷修正
+
+[QP 2]
+1 Which species contains a different number of electrons from the other three?
+A ClO4⁻ B H2SO4 C SO4²⁻ D Te²⁻
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/w24_12/qp02.png  pages/w24_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w24_12/Q2  |  9701/12 O/N 2024 Q2  |  1 分
+考纲  1.4
+考法  氦首电离能比较核吸引与屏蔽
+
+[QP 2]
+2 Which factor causes helium to have a higher first ionisation energy than hydrogen?
+A In the 1s orbital in helium, electrons are paired.
+B The lowest energy level in helium is filled.
+C The nuclear charge in helium is higher than in hydrogen.
+D There is less shielding of the outer shell in helium.
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/w24_12/qp02.png  pages/w24_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w24_12/Q3  |  9701/12 O/N 2024 Q3  |  1 分
+考纲  2.3
+考法  碳化铝水解按气体量反推原子比
+
+[QP 2]
+3 A 0.216g sample of aluminium carbide reacts with an excess of water to produce methane gas.
+This is the only carbon-containing product formed in the reaction. This methane gas burns
+completely in O2 to form H2O and CO2 only. The volume of CO2 produced at room temperature
+and pressure is 108cm³.
+What is the formula of aluminium carbide?
+A Al2C3 B Al3C2 C Al3C4 D Al4C3
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/w24_12/qp02.png  pages/w24_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w24_12/Q4  |  9701/12 O/N 2024 Q4  |  1 分
+考纲  2.4
+考法  表面气体反应按体积比推气体身份
+
+[QP 2]
+4 A reaction between two gases takes place on the surface of the catalytic converter of a
+petrol-engined car.
+In this reaction, four reactant molecules produce three product molecules.
+What could be the two reactant gases in this reaction?
+A nitrogen and carbon dioxide
+B nitrogen monoxide and carbon dioxide
+C nitrogen monoxide and carbon monoxide
+D nitrogen dioxide and carbon monoxide
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/w24_12/qp02.png  pages/w24_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w24_12/Q5  |  9701/12 O/N 2024 Q5  |  1 分
+考纲  3.7
+考法  氨基负离子氮有两对孤电子
+
+[QP 2]
+5 An ion contains 1 nitrogen atom and 2 hydrogen atoms. It has an H–N–H bond angle of
+approximately 105°.
+Which row is correct?
+number of lone overall charge
+pairs around on ion
+N in ion
+A 1 +1
+B 2 +1
+C 1 –1
+D 2 –1
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/w24_12/qp02.png  pages/w24_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w24_12/Q6  |  9701/12 O/N 2024 Q6  |  1 分
+考纲  3.6
+考法  一氯化碘永久偶极使沸点高于溴
+
+[QP 3]
+6 Why does ICl have a higher boiling point than Br2?
+A because of the difference in the bond energies of the covalent bonds within ICl and Br2
+B because of the difference in the polar nature of ICl and Br2
+C because of the difference in the number of electrons contained within ICl and Br2
+D because of the difference in the relative molecular mass of ICl and Br2
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/w24_12/qp03.png  pages/w24_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w24_12/Q7  |  9701/12 O/N 2024 Q7  |  1 分
+考纲  4.1
+考法  氮气理想方程计算统一大气压和体积
+
+[QP 3]
+7 In this question you may assume that nitrogen behaves as an ideal gas. One atmosphere
+pressure = 101kPa.
+Which volume does 1.0g of nitrogen occupy at 50°C and a pressure of 2.0 atmospheres?
+A 70cm³ B 150cm³ C 470cm³ D 950cm³
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/w24_12/qp03.png  pages/w24_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w24_12/Q8  |  9701/12 O/N 2024 Q8  |  1 分
+考纲  4.2
+考法  不同晶格熔点比较看粒子间作用
+
+[QP 3]
+8 Which statement about the properties associated with the different types of bonding involved is
+correct?
+A Any covalent compound that contains both oxygen and hydrogen in its molecule forms
+hydrogen bonds.
+B Ionic bonds and covalent bonds cannot both occur in the same compound.
+C Ionic compounds differ from metals in that ionic compounds do not conduct electricity in the
+solid state.
+D The only covalent compounds with high melting points are those in which hydrogen bonds
+occur.
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/w24_12/qp03.png  pages/w24_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w24_12/Q9  |  9701/12 O/N 2024 Q9  |  1 分
+考纲  5.1
+考法  生成焓方程须由单质生成一摩尔
+
+[QP 3]
+9 For which reaction is the enthalpy change an enthalpy change of formation?
+A C(g) + 2H2(g) → CH4(g)
+B ½ N2(g) + ½ O2(g) → NO(g)
+C Na2O(s) + SO3(g) → Na2SO4(s)
+D PCl3(g) + Cl2(g) → PCl5(g)
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/w24_12/qp03.png  pages/w24_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w24_12/Q10  |  9701/12 O/N 2024 Q10  |  1 分
+考纲  5.2
+考法  两生成焓相减注意反向符号
+
+[QP 3]
+10 Two standard enthalpy change of formation values are given.
+[VCl2] = –452kJmol⁻¹
+[VCl3] = –573kJmol⁻¹
+What is the enthalpy change for the reaction 3VCl2 → 2VCl3 + V ?
+A –210kJmol⁻¹ B –121kJmol⁻¹ C +121kJmol⁻¹ D +210kJmol⁻¹
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/w24_12/qp03.png  pages/w24_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w24_12/Q11  |  9701/12 O/N 2024 Q11  |  1 分
+考纲  6.1
+考法  过氧化氢作还原剂时氧升价
+
+[QP 4]
+11 Equations for some reactions of hydrogen peroxide are given.
+1 2Fe²⁺ + H2O2 + 2H⁺ → 2Fe³⁺ + 2H2O
+2 2MnO4⁻ + 5H2O2 + 6H⁺ → 2Mn²⁺ + 8H2O + 5O2
+3 2Fe³⁺ + H2O2 + 2OH⁻ → 2Fe²⁺ + O2 + 2H2O
+In which reactions is hydrogen peroxide acting as a reducing agent?
+A 1 and 3 B 1 only C 2 and 3 D 2 only
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/w24_12/qp04.png  pages/w24_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w24_12/Q12  |  9701/12 O/N 2024 Q12  |  1 分
+考纲  6.1
+考法  硫代硫酸根反应结合价态配系数
+
+[QP 4]
+12 The equation for the reaction of aqueous thiosulfate ions, S2O3²⁻, and aqueous dioxo-vanadium
+ions, VO2⁺, is shown.
+2S2O3²⁻ + xVO2⁺ + yH⁺ → S4O6²⁻ + zVO²⁺ + 2H2O
+Which row shows two correct statements about the equation for this reaction?
+comparison of x and y to z change in oxidation
+number of vanadium
+A x and z are the same value from +4 to +5
+and quarter the value of y
+B x and z are the same value from +5 to +4
+and quarter the value of y
+C x and z are the same value from +5 to +4
+and half the value of y
+D x and z are the same value from +4 to +5
+and half the value of y
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/w24_12/qp04.png  pages/w24_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w24_12/Q13  |  9701/12 O/N 2024 Q13  |  1 分
+考纲  7.1
+考法  加氨增氢氧根使溶解平衡左移
+
+[QP 4]
+13 When some solid Ca5(PO4)3OH is added to a beaker of water, an equilibrium is set up.
+Ca5(PO4)3OH(s) 5Ca²⁺(aq) + 3PO4³⁻(aq) + OH⁻(aq)
+Which compound, when added to the equilibrium mixture, increases the amount of
+Ca5(PO4)3OH(s) present?
+A NH3 B NH4Cl C CH3CO2H D NaCl
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/w24_12/qp04.png  pages/w24_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w24_12/Q14  |  9701/12 O/N 2024 Q14  |  1 分
+考纲  7.1
+考法  氢碘反应按平衡常数反求物质的量
+
+[QP 5]
+14 Gaseous hydrogen and gaseous iodine react to form gaseous hydrogen iodide.
+H2(g) + I2(g) 2HI(g)
+In an experiment, 2.0mol of hydrogen and 2.0mol of iodine are placed in a sealed container of
+volume 1.0dm³.
+The Kc value for this reaction under the conditions used is 9.0.
+How many moles of hydrogen iodide are present at equilibrium?
+A 0.57mol B 1.2mol C 1.5mol D 2.4mol
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/w24_12/qp05.png  pages/w24_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w24_12/Q15  |  9701/12 O/N 2024 Q15  |  1 分
+考纲  8.1
+考法  压缩气体单位时间碰撞更频繁
+
+[QP 5]
+15 Why does the rate of a gaseous reaction increase when the pressure is increased at a constant
+temperature?
+A More particles have energy that exceeds the activation energy.
+B The particles have more space in which to move.
+C The particles move faster.
+D There are more frequent collisions between particles.
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/w24_12/qp05.png  pages/w24_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w24_12/Q16  |  9701/12 O/N 2024 Q16  |  1 分
+考纲  8.2
+考法  分布曲线求超能垒面积注意分区相加
+
+[QP 5]
+16 The Boltzmann distribution for a mixture of gases capable of reaction is shown.
+The two curves represent the mixture of gases at 25°C and at 35°C. The activation energies for
+the catalysed and uncatalysed reactions are shown.
+Ea catalysed
+number of
+particles w Ea uncatalysed
+x
+y
+0
+0 z
+energy
+Which row is correct?
+number of particles with number of particles with
+enough energy to react at 25°C enough energy to react at 35°C
+in the catalysed reaction in the uncatalysed reaction
+A w + x + y + z z
+B w + x + y + z x + z
+C y + z z
+D y + z x + z
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/w24_12/qp05.png  pages/w24_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w24_12/Q17  |  9701/12 O/N 2024 Q17  |  1 分
+考纲  9.2
+考法  氧化镁碱性难溶于氢氧化钠
+
+[QP 6]
+17 Which oxide is insoluble in aqueous sodium hydroxide?
+A MgO B Al2O3 C P4O10 D SO2
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/w24_12/qp06.png  pages/w24_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w24_12/Q18  |  9701/12 O/N 2024 Q18  |  1 分
+考纲  9.2
+考法  钠燃烧黄色火焰硫燃烧蓝色
+
+[QP 6]
+18 Sodium and sulfur are burned separately in oxygen.
+Each reaction has a distinctive coloured flame.
+Which row is correct?
+Na + O2 S + O2
+A white flame blue flame
+B white flame yellow flame
+C yellow flame blue flame
+D yellow flame yellow flame
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/w24_12/qp06.png  pages/w24_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w24_12/Q19  |  9701/12 O/N 2024 Q19  |  1 分
+考纲  9.1
+考法  周期原子半径与成离子电子数配对
+
+[QP 6]
+19 X and Y are elements in Period 3 of the Periodic Table.
+Y has a greater atomic number than X.
+The stable ion formed by Y has a greater radius than the stable ion formed by X.
+The stable ion formed by Y has 18 electrons.
+Which row is correct?
+number of element with
+electrons in the the greater
+stable ion of X atomic radius
+A 10 X
+B 10 Y
+C 18 X
+D 18 Y
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/w24_12/qp06.png  pages/w24_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w24_12/Q20  |  9701/12 O/N 2024 Q20  |  1 分
+考纲  10.1
+考法  按周期及硝酸盐热解系数锁定金属
+
+[QP 7]
+20 X is a Group 2 element in either Period 3 or Period 5. X(OH)2 is less soluble in water than
+Ca(OH)2.
+When X(NO3)2 is heated, it decomposes.
+Which row is correct?
+identity of X equation describing
+decomposition of X(NO3)2
+A Mg X(NO3)2 → X + 2NO2 + O2
+B Mg 2X(NO3)2 → 2XO + 4NO2 + O2
+C Sr X(NO3)2 → X + 2NO2 + O2
+D Sr 2X(NO3)2 → 2XO + 4NO2 + O2
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/w24_12/qp07.png  pages/w24_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w24_12/Q21  |  9701/12 O/N 2024 Q21  |  1 分
+考纲  10.1
+考法  镁钡碳酸盐比较热分解难易
+
+[QP 7]
+21 Which statement comparing magnesium and barium, or their compounds, is correct?
+A Magnesium reacts with dilute hydrochloric acid more rapidly than barium does.
+B One mole of magnesium carbonate gives off a greater amount of gas when it reacts with an
+excess of dilute hydrochloric acid than one mole of barium carbonate does.
+C The solubility of magnesium sulfate in water is greater than the solubility of barium sulfate in
+water.
+D Magnesium carbonate undergoes thermal decomposition less readily than barium carbonate
+does.
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/w24_12/qp07.png  pages/w24_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w24_12/Q22  |  9701/12 O/N 2024 Q22  |  1 分
+考纲  11.3
+考法  银卤化物颜色氯化银白溴化银乳黄
+
+[QP 7]
+22 The colours of the silver halides AgCl, AgBr and AgI differ.
+The solubilities of these halides in aqueous ammonia also differ.
+Which row is correct?
+colour of AgBr silver halide that is
+most soluble in NH3(aq)
+A cream AgCl
+B cream AgI
+C yellow AgCl
+D yellow AgI
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/w24_12/qp07.png  pages/w24_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w24_12/Q23  |  9701/12 O/N 2024 Q23  |  1 分
+考纲  11.4
+考法  按氯氧化数命名热浓碱歧化产物
+
+[QP 8]
+23 The name ‘chlorate’ is used for an anion consisting of chlorine and oxygen only.
+In a molecule of ICl, the iodine atom has oxidation number x and the chlorine atom has oxidation
+number y.
+When ICl is added to H2O, iodine is reduced.
+4ICl + 2H2O → 4HCl + O2 + 2I2
+Which statement about the value of x or y is correct?
+A x is the same as the oxidation number of Cl in the chlorate ion formed when Cl2(aq) is added
+to cold NaOH(aq).
+B x is the same as the oxidation number of Cl in the chlorate ion formed when Cl2(aq) is added
+to hot NaOH(aq).
+C y is the same as the oxidation number of Cl in the chlorate ion formed when Cl2(aq) is added
+to cold NaOH(aq).
+D y is the same as the oxidation number of Cl in the chlorate ion formed when Cl2(aq) is added
+to hot NaOH(aq).
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/w24_12/qp08.png  pages/w24_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w24_12/Q24  |  9701/12 O/N 2024 Q24  |  1 分
+考纲  12.1
+考法  氨氮孤对解释碱性及分子间氢键
+
+[QP 8]
+24 Which statement is correct?
+A An ammonium ion is basic due to a lone pair of electrons on the nitrogen atom.
+B Nitrogen monoxide, NO, reacts with peroxyacetyl nitrate to produce a component of
+photochemical smog.
+C Nitrogen dioxide catalyses the oxidation of atmospheric sulfur dioxide.
+D Nitrogen is very unreactive due to the very strong permanent dipole–permanent dipole
+attractions between the nitrogen atoms.
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/w24_12/qp08.png  pages/w24_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w24_12/Q25  |  9701/12 O/N 2024 Q25  |  1 分
+考纲  13.3
+考法  按多重键和电子域计平面杂化碳
+
+[QP 8]
+25 The diagram shows the structural formula of a hydrocarbon molecule Q.
+molecule Q
+H H H
+C
+H C H
+H C H H
+H C C C C C C C H
+H H
+How many of the carbon atoms in molecule Q are sp² hybridised?
+A 3 B 4 C 7 D 10
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/w24_12/qp08.png  pages/w24_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w24_12/Q26  |  9701/12 O/N 2024 Q26  |  1 分
+考纲  13.4
+考法  两手性中心一顺反位点共八种
+
+[QP 9]
+26 Compound X is found in cell walls of some bacteria. Its structural formula is shown.
+compound X
+CH3(CH2)17CH=CH(CH2)17CH(OH)CH(CH3)CO2H
+How many stereoisomers are there with this structural formula?
+A 2 B 4 C 6 D 8
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/w24_12/qp09.png  pages/w24_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w24_12/Q27  |  9701/12 O/N 2024 Q27  |  1 分
+考纲  13.4
+考法  二氯丁烷枚举位置注意题设骨架限制
+
+[QP 9]
+27 Structural isomerism only should be considered when answering this question.
+How many straight-chain isomers are there with molecular formula C4H8Cl2?
+A 6 B 7 C 8 D 9
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/w24_12/qp09.png  pages/w24_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w24_12/Q28  |  9701/12 O/N 2024 Q28  |  1 分
+考纲  13.2
+考法  亲核试剂共同点为提供电子对
+
+[QP 9]
+28 What is true of every nucleophile?
+A It attacks a double bond.
+B It donates a lone pair of electrons.
+C It is a single atom.
+D It is negatively charged.
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/w24_12/qp09.png  pages/w24_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w24_12/Q29  |  9701/12 O/N 2024 Q29  |  1 分
+考纲  21.1 · 14.2 · 15.1
+考法  甲基环己烯加溴化氢再水碱取代
+
+[QP 9]
+29 The diagram shows a synthetic route to produce 1-methylcyclohexanol.
+CH₃ CH₃ OH
+HBr product heat
+X reagent Y
+What is reagent Y?
+A aqueous NaOH
+B cold dilute KMnO4
+C ethanolic NaOH
+D hot concentrated KMnO4
+
+[P1 官方答案 · MS 3]
+A
+
+页图  pages/w24_12/qp09.png  pages/w24_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w24_12/Q30  |  9701/12 O/N 2024 Q30  |  1 分
+考纲  19.2 · 15.1 · 21.1
+考法  溴丙烷醇溶氰根增碳再酸水解
+
+[QP 10]
+30 X and Y are the reagents required to convert 1-bromopropane into butanoic acid.
+H H H H H H H H H O
+X Y
+H C C C Br H C C C CN H C C C C
+H H H H H H H H H OH
+What are the correct identities of reagents X and Y?
+X Y
+A NH3 HCl(aq)
+B KCN in C2H5OH NaOH(aq)
+C KCN in C2H5OH HCl(aq)
+D HCN NaOH(aq)
+
+[P1 官方答案 · MS 3]
+C
+
+页图  pages/w24_12/qp10.png  pages/w24_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w24_12/Q31  |  9701/12 O/N 2024 Q31  |  1 分
+考纲  21.1 · 14.1 · 14.2 · 16.1
+考法  叔氯丁烷可由烯醇烷三路制备
+
+[QP 10]
+31 The table shows three sets of reagents and reaction conditions.
+reagents reaction conditions
+1 CH2C(CH3)CH3 and HCl(g) room temperature
+2 CH3C(CH3)(OH)CH3 and SOCl2 room temperature
+3 CH3CH(CH3)CH3 and Cl2 the presence of ultraviolet light
+Which sets of reagents and conditions can be used to produce 2-chloro-2-methylpropane as one
+of the organic products?
+A 1, 2 and 3 B 1 and 2 only C 1 and 3 only D 2 and 3 only
+
+[P1 官方答案 · MS 3]
+A
+
+页图  pages/w24_12/qp10.png  pages/w24_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w24_12/Q32  |  9701/12 O/N 2024 Q32  |  1 分
+考纲  16.1 · 13.4
+考法  仲丁醇脱水得端烯及顺反内烯
+
+[QP 11]
+32 What are the only structures formed when butan-2-ol is heated with concentrated H2SO4?
+CH₃CH₂ H CH₃ H
+A C C C C
+H H H CH₃
+CH₃ CH₃ CH₃ H H H
+B C C C C C C
+H H H CH₃ CH₃CH₂ H
+H H H H
+C C C C C
+CH₃CH₂ H CH₃ CH₃
+CH₃ H CH₃CH₂ H H H
+D C C C C C C
+CH₃ H H H CH₃ CH₃
+
+[P1 官方答案 · MS 3]
+B
+
+页图  pages/w24_12/qp11.png  pages/w24_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w24_12/Q33  |  9701/12 O/N 2024 Q33  |  1 分
+考纲  16.1
+考法  叶醇选择氧化伯醇成酸保留烯键
+
+[QP 11]
+33 The compound ‘leaf alcohol’ is partly responsible for the smell of new-mown grass.
+leaf alcohol
+CH3CH2CH=CHCH2CH2OH
+What will be formed when ‘leaf alcohol’ is oxidised using an excess of hot acidified K2Cr2O7(aq)?
+A CH3CH2CH(OH)CH(OH)CH2CO2H
+B CH3CH2COCOCH2CO2H
+C CH3CH2CH=CHCH2CO2H
+D CH3CH2CO2H and HO2CCH2CO2H
+
+[P1 官方答案 · MS 3]
+C
+
+页图  pages/w24_12/qp11.png  pages/w24_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w24_12/Q34  |  9701/12 O/N 2024 Q34  |  1 分
+考纲  17.1
+考法  银镜阴性结合其他检验定位丁酮
+
+[QP 12]
+34 Compound X:
+● does not react with Tollens’ reagent
+● forms a yellow precipitate with alkaline I2(aq)
+● does not react with sodium.
+What could be the identity of X?
+A CH3CHO
+B C2H5COCH3
+C CH3COOC2H5
+D CH3CHOHCH3
+
+[P1 官方答案 · MS 3]
+B
+
+页图  pages/w24_12/qp12.png  pages/w24_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w24_12/Q35  |  9701/12 O/N 2024 Q35  |  1 分
+考纲  17.1
+考法  乙醛羰基可发生亲核加成
+
+[QP 12]
+35 Which compound can undergo nucleophilic addition?
+A bromoethane, C2H5Br
+B ethanal, CH3CHO
+C ethane, C2H6
+D ethene, C2H4
+
+[P1 官方答案 · MS 3]
+B
+
+页图  pages/w24_12/qp12.png  pages/w24_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w24_12/Q36  |  9701/12 O/N 2024 Q36  |  1 分
+考纲  18.2 · 18.1
+考法  丙酸甲酯水解再还原得甲醇丙醇
+
+[QP 12]
+36 C2H5COOCH3 is reacted with aqueous acid.
+The products from this reaction are reacted with LiAlH4 to form two molecules Y and Z.
+What are the identities of molecules Y and Z?
+A both molecules are C2H5OH
+B CH3OHand CH3CHOHCH3
+C CH3OH and C2H5OH
+D CH3OH and C2H5CH2OH
+
+[P1 官方答案 · MS 3]
+D
+
+页图  pages/w24_12/qp12.png  pages/w24_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w24_12/Q37  |  9701/12 O/N 2024 Q37  |  1 分
+考纲  18.1
+考法  丙酸与金属及碳酸盐按二比一放气
+
+[QP 13]
+37 A sample of propanoic acid of mass 3.70g reacts with an excess of magnesium.
+A second sample of propanoic acid of mass 3.70g reacts with an excess of sodium.
+Both reactions go to completion forming a gas.
+Which row is correct?
+volume of gas formed volume of gas formed
+with magnesium with sodium
+at s.t.p./cm³ at s.t.p./cm³
+A 560 560
+B 560 1120
+C 1120 560
+D 1120 1120
+
+[P1 官方答案 · MS 3]
+A
+
+页图  pages/w24_12/qp13.png  pages/w24_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w24_12/Q38  |  9701/12 O/N 2024 Q38  |  1 分
+考纲  14.2 · 18.2
+考法  不饱和酯强氧化断烯并考虑水解
+
+[QP 13]
+38 Which statement about H2C=C(CH3)CH2CO2CH3 is correct?
+A It can be hydrolysed to a secondary alcohol.
+B It can be made using ethanoic acid and a suitable alcohol.
+C It gives a positive test with alkaline I2(aq).
+D When treated with hot concentrated acidified KMnO4 it gives CH3COCH2COOH as one
+product.
+
+[P1 官方答案 · MS 3]
+D
+
+页图  pages/w24_12/qp13.png  pages/w24_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w24_12/Q39  |  9701/12 O/N 2024 Q39  |  1 分
+考纲  20.1
+考法  烯丙醇加聚羟甲基留侧链
+
+[QP 13]
+39 Synthetic resins can be made by polymerisation of a variety of monomers including
+prop-2-en-1-ol, CH2=CHCH2OH.
+Which structure represents the repeat unit in the polymer poly(prop-2-en-1-ol)?
+A CH₂ CH₂ CH₂ O
+B CH₂ CH
+CH₂OH
+C CH C
+CH₂OH
+D CH₂ CH₂ CH
+OH
+
+[P1 官方答案 · MS 3]
+B
+
+页图  pages/w24_12/qp13.png  pages/w24_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w24_12/Q40  |  9701/12 O/N 2024 Q40  |  1 分
+考纲  22.2
+考法  维生素六碳峰比乘分子峰实际丰度
+
+[QP 14]
+40 Vitamin C has the structure shown.
+HO
+HO O
+O
+HO
+OH
+The mass spectrum of vitamin C has a molecular ion peak with an m/e value of 176 and a relative
+abundance of 7.0%.
+What is the abundance of the M +1 peak?
+A 0.462% B 0.539% C 0.616% D 0.693%
+
+[P1 官方答案 · MS 3]
+A
+
+页图  pages/w24_12/qp14.png  pages/w24_12/ms03.png

@@ -1,0 +1,847 @@
+9701/11 O/N 2024  |  P1  |  40 marks on QP
+QP  pdf/9701_w24_qp_11.pdf
+MS  pdf/9701_w24_ms_11.pdf
+题卷与 MS 由 PDF 文本层转写。结构式、弯箭头、上下标、分式、图谱及表格位置请核对页图。
+页码从 1 开始。页图路径相对索引根目录。〔数字〕为 MS 分值栏，题面分数保留原印刷值。
+
+────────────────────────────────────────────────────────────────────
+w24_11/Q1  |  9701/11 O/N 2024 Q1  |  1 分
+考纲  2.3
+考法  二价金属卤化物按组成反推氯化镁
+
+[QP 2]
+1 In this question Q is used to represent a halogen atom.
+Magnesium and calcium each form a compound with chlorine and a compound with bromine.
+One of these compounds contains:
+● the element in Group 2 with the higher first ionisation energy and
+● the element in Group 17 with the higher Q–Q bond energy.
+What is the formula of this compound?
+A MgCl2 B MgBr2 C CaCl2 D CaBr2
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/w24_11/qp02.png  pages/w24_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w24_11/Q2  |  9701/11 O/N 2024 Q2  |  1 分
+考纲  2.3
+考法  两元素质量比转摩尔比得二氧化硅
+
+[QP 2]
+2 Compound X contains two elements, Y and Z.
+Element Y is in Period 2 of the Periodic Table. In one atom of element Y, the p sub-shell has all
+three orbitals occupied; only one of these three orbitals is fully occupied.
+Element Z is in Period 3 of the Periodic Table. In one atom of element Z, the p sub-shell has only
+two orbitals occupied.
+What is the formula of compound X?
+A CCl4 B SiCl4 C SiO2 D SO2
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/w24_11/qp02.png  pages/w24_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w24_11/Q3  |  9701/11 O/N 2024 Q3  |  1 分
+考纲  2.4
+考法  芒硝晶体求水与硫酸钠摩尔比
+
+[QP 2]
+3 Glauber’s salt consists of crystals of hydrated sodium sulfate, Na2SO4•xH2O, which can be used
+for the manufacture of detergents.
+When a sample of Glauber’s salt was heated, 1.91g of water was removed leaving 1.51g of
+anhydrous Na2SO4.
+What is the value of x in Na2SO4•xH2O?
+A 1 B 8.85 C 10 D 11.25
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/w24_11/qp02.png  pages/w24_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w24_11/Q4  |  9701/11 O/N 2024 Q4  |  1 分
+考纲  2.2
+考法  等质量样品比较指定微粒的量
+
+[QP 2]
+4 What contains the greatest number of the named particles?
+A 6.0dm³ of argon atoms at room conditions
+B 6.0g of carbon dioxide molecules
+C 6.0g of magnesium atoms
+D 6.0g of water molecules
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/w24_11/qp02.png  pages/w24_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w24_11/Q5  |  9701/11 O/N 2024 Q5  |  1 分
+考纲  3.6
+考法  磷化氢分子间作用区分氢键色散
+
+[QP 3]
+5 Phosphorus forms a compound with hydrogen called phosphine, PH3. This compound can react
+with a hydrogen ion, H⁺.
+Which type of interaction occurs between PH3 and H⁺?
+A dative covalent bond
+B dipole–dipole forces
+C hydrogen bond
+D ionic bond
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/w24_11/qp03.png  pages/w24_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w24_11/Q6  |  9701/11 O/N 2024 Q6  |  1 分
+考纲  9.1
+考法  第三周期四种物性图按异常点辨认
+
+[QP 3]
+6 The graphs show trends in four physical properties of elements in Period 3, excluding argon.
+Which graph has electronegativity on the y-axis?
+A B
+Na Mg Al Si P S Cl Na Mg Al Si P S Cl
+C D
+Na Mg Al Si P S Cl Na Mg Al Si P S Cl
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/w24_11/qp03.png  pages/w24_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w24_11/Q7  |  9701/11 O/N 2024 Q7  |  1 分
+考纲  4.2
+考法  灰锡白锡分别为巨型共价和金属
+
+[QP 4]
+7 The element tin exists in two forms, grey tin and white tin.
+Some properties of grey tin and white tin are shown.
+grey tin white tin
+boiling point/K 2543 2533
+electrical conductivity none in solid or liquid good in solid and liquid
+malleability brittle malleable
+Which structural change might take place when grey tin changes to white tin?
+A giant covalent to giant ionic
+B giant covalent to giant metallic
+C giant ionic to giant covalent
+D giant ionic to giant metallic
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/w24_11/qp04.png  pages/w24_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w24_11/Q8  |  9701/11 O/N 2024 Q8  |  1 分
+考纲  4.2
+考法  硫固体由独立硫分子构成
+
+[QP 4]
+8 Which solid has a simple molecular lattice?
+A calcium fluoride
+B nickel
+C silicon(IV) oxide
+D sulfur
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/w24_11/qp04.png  pages/w24_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w24_11/Q9  |  9701/11 O/N 2024 Q9  |  1 分
+考纲  5.2
+考法  由各元素燃烧焓推化合物反应热
+
+[QP 4]
+9 The standard enthalpy change of combustion of carbon is –394kJmol⁻¹.
+The standard enthalpy change of combustion of hydrogen is –286kJmol⁻¹.
+The standard enthalpy change of formation of butane is –129kJmol⁻¹.
+What is the standard enthalpy change of combustion of butane?
+A –551kJmol⁻¹
+B –2877kJmol⁻¹
+C –3135kJmol⁻¹
+D –4307kJmol⁻¹
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/w24_11/qp04.png  pages/w24_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w24_11/Q10  |  9701/11 O/N 2024 Q10  |  1 分
+考纲  5.1
+考法  中和与其他焓变按过程判吸放热
+
+[QP 5]
+10 Three processes are described.
+1 H⁺(aq) + OH⁻(aq) → H2O(l)
+2 CH4(g) + 2O2(g) → CO2(g) + 2H2O(l)
+3 NH3(g) → NH3(l)
+Which statement is correct?
+A None of the processes have a positive enthalpy change.
+B Only process 1 has a positive enthalpy change.
+C Only process 2 has a positive enthalpy change.
+D Only process 3 has a positive enthalpy change.
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/w24_11/qp05.png  pages/w24_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w24_11/Q11  |  9701/11 O/N 2024 Q11  |  1 分
+考纲  6.1
+考法  碱性高锰酸根氧化亚硫酸根二比三
+
+[QP 5]
+11 In alkaline solution, MnO4⁻ ions oxidise SO3²⁻ ions to SO4²⁻ ions. The MnO4⁻ ions are reduced to
+MnO2.
+What is the ratio of the two ions in the balanced chemical equation for this reaction?
+MnO4⁻ SO3²⁻
+A 2 3
+B 3 2
+C 4 7
+D 7 4
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/w24_11/qp05.png  pages/w24_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w24_11/Q12  |  9701/11 O/N 2024 Q12  |  1 分
+考纲  7.1
+考法  锂消耗氮气结合阀门判断气体变化
+
+[QP 5]
+12 Lithium reacts with nitrogen at room temperature to form solid Li3N.
+Three vessels of equal volume are connected by taps 1 and 2 as shown.
+evacuated N₂(g) + 3H₂(g) 2NH₃(g)
+1 2
+Li
+At the start, taps 1 and 2 are closed, the left-hand vessel is evacuated, the middle vessel has the
+indicated reaction at equilibrium and the right-hand vessel contains lithium only.
+Which action would allow the equilibrium mixture to contain the most ammonia?
+A Keep both taps 1 and 2 closed.
+B Open both taps 1 and 2.
+C Open tap 1 only.
+D Open tap 2 only.
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/w24_11/qp05.png  pages/w24_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w24_11/Q13  |  9701/11 O/N 2024 Q13  |  1 分
+考纲  7.1
+考法  氢碘平衡生成量折半扣除反应物
+
+[QP 6]
+13 When 0.20mol of hydrogen gas and 0.15mol of iodine gas are heated at 723K until equilibrium is
+established, the equilibrium mixture contains 0.26mol of hydrogen iodide.
+The equation for the reaction is as follows.
+H2(g) + I2(g) 2HI(g)
+What is the correct expression for the equilibrium constant Kc?
+2 × 0.26 (2 × 0.26)² (0.26)² (0.26)²
+A B C D
+0.20 × 0.15 0.20 × 0.15 0.07 × 0.02 0.13 × 0.13
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/w24_11/qp06.png  pages/w24_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w24_11/Q14  |  9701/11 O/N 2024 Q14  |  1 分
+考纲  8.1
+考法  酸性碘丙酮反应按浓度变化求速率
+
+[QP 6]
+14 In acidic conditions, iodine reacts with propanone in a substitution reaction.
+CH3COCH3(aq) + I2(aq) → CH3COCH2I(aq) + HI(aq)
+The kinetics of the reaction are investigated using a colorimeter. As the I2 reacts, the
+yellow/brown colour of the I2(aq) fades to colourless, changing the absorbance of the solution.
+Known concentrations of I2(aq) are used to prepare a calibration curve graph and the absorbance
+is then measured as the reaction proceeds.
+calibration curve using known
+concentrations of I₂(aq) absorbance during reaction
+0.30 0.6
+0.25 0.5
+concentration 0.20 0.4
+of iodine 0.15 absorbance 0.3
+× 10⁻³moldm⁻³ 0.10 0.2
+0.05 0.1
+0 0
+0 0.1 0.2 0.3 0.4 0.5 0.6 0 20 30 40 50 60
+absorbance time/s
+What is the rate of reaction at 20s?
+A 5 × 10⁻⁶moldm⁻³s⁻¹
+B 1 × 10⁻⁵moldm⁻³s⁻¹
+C 5 × 10⁻³moldm⁻³s⁻¹
+D 1 × 10⁻²moldm⁻³s⁻¹
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/w24_11/qp06.png  pages/w24_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w24_11/Q15  |  9701/11 O/N 2024 Q15  |  1 分
+考纲  8.2
+考法  分布曲线峰对应最概然能量
+
+[QP 7]
+15 The diagram shows a Boltzmann distribution curve.
+The axes are not labelled.
+point Y
+point X
+EA
+Points X and Y are points on the vertical axis.
+What is represented by both points X and Y?
+point X point Y
+A number of molecules largest number of molecules
+with energy equal to EA with the same energy
+B number of molecules with largest number of molecules
+energy equal to or greater than EA with the same energy
+C number of molecules the amount of energy of the
+with energy equal to EA greatest number of molecules
+D number of molecules with the amount of energy of the
+energy equal to or greater than EA greatest number of molecules
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/w24_11/qp07.png  pages/w24_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w24_11/Q16  |  9701/11 O/N 2024 Q16  |  1 分
+考纲  9.2
+考法  二氧化硫为酸性简单分子氧化物
+
+[QP 7]
+16 What are the acid–base nature and structure of SO2?
+acid–base nature structure
+A acidic giant covalent lattice
+B acidic simple molecular
+C basic giant covalent lattice
+D basic simple molecular
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/w24_11/qp07.png  pages/w24_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w24_11/Q17  |  9701/11 O/N 2024 Q17  |  1 分
+考纲  9.1
+考法  第三周期由物性组合推硫和镁
+
+[QP 8]
+17 Elements X and Y are in Period 3 of the Periodic Table. Element X is either phosphorus or sulfur.
+Element Y is either sodium or magnesium.
+Element X forms an oxide that reacts with water to give a solution containing the aqueous anion
+XO4²⁻.
+One mole of element Y reacts with one mole of chlorine molecules. At the end of the reaction, all
+of the element Y and all of the chlorine molecules have been used up.
+What are elements X and Y?
+X Y
+A phosphorus sodium
+B phosphorus magnesium
+C sulfur sodium
+D sulfur magnesium
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/w24_11/qp08.png  pages/w24_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w24_11/Q18  |  9701/11 O/N 2024 Q18  |  1 分
+考纲  9.2
+考法  半导体且氯化物水解定位硅
+
+[QP 8]
+18 Q is a semi-conductor. The chloride of Q reacts with water to form white fumes and an acidic
+solution.
+Which Period 3 element is Q?
+A magnesium
+B aluminium
+C silicon
+D phosphorus
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/w24_11/qp08.png  pages/w24_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w24_11/Q19  |  9701/11 O/N 2024 Q19  |  1 分
+考纲  10.1
+考法  钡镁氢氧化物由溶解性区别
+
+[QP 8]
+19 V and W are two compounds. Each one contains a different Group 2 element.
+A sample of each solid is added to water, shaken, and the pH of the resulting solution is
+measured.
+compound V W
+pH 13.6 9.4
+Which row could identify V and W?
+V W
+A BaSO4 MgSO4
+B MgSO4 BaSO4
+C Ba(OH)2 Mg(OH)2
+D Mg(OH)2 Ba(OH)2
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/w24_11/qp08.png  pages/w24_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w24_11/Q20  |  9701/11 O/N 2024 Q20  |  1 分
+考纲  10.1
+考法  由受热产物及电荷配平选硝酸钙
+
+[QP 9]
+20 Compound L decomposes on heating. One of the products is gas M.
+M reacts with unburned hydrocarbons to form peroxyacetyl nitrate, PAN.
+What could be the formula of L?
+A CaNO3 B Ca(NO3)2 C MgCO3 D Mg(CO3)2
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/w24_11/qp09.png  pages/w24_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w24_11/Q21  |  9701/11 O/N 2024 Q21  |  1 分
+考纲  11.3
+考法  浓硫酸反应及银盐沉淀辨卤化物
+
+[QP 9]
+21 In reaction 1, concentrated sulfuric acid is added to potassium chloride and the fumes produced
+are bubbled into aqueous potassium iodide solution.
+In reaction 2, potassium chloride is dissolved in aqueous ammonia and this is then added to
+aqueous silver nitrate.
+What are the observations for reactions 1 and 2?
+observation for observation for
+reaction 1 reaction 2
+A brown solution colourless solution
+B brown solution white precipitate
+C colourless solution colourless solution
+D colourless solution white precipitate
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/w24_11/qp09.png  pages/w24_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w24_11/Q22  |  9701/11 O/N 2024 Q22  |  1 分
+考纲  11.2
+考法  卤化氢向下键弱还原性增强
+
+[QP 9]
+22 The table refers to the hydrogen halides.
+Which row is correct?
+oxidation thermal stability
+A easier to oxidise down the group increases down the group
+B more difficult to oxidise down the group increases down the group
+C easier to oxidise down the group decreases down the group
+D more difficult to oxidise down the group decreases down the group
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/w24_11/qp09.png  pages/w24_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w24_11/Q23  |  9701/11 O/N 2024 Q23  |  1 分
+考纲  2.4
+考法  尾气等摩尔一氧化碳氮反应合计气量
+
+[QP 9]
+23 7.5g of nitrogen monoxide reacts with 7.0g of carbon monoxide on the surface of the catalytic
+converter in the exhaust system of a car.
+What is the total volume of the product gases measured at room conditions?
+A 3.0dm³ B 6.0dm³ C 9.0dm³ D 12.0dm³
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/w24_11/qp09.png  pages/w24_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w24_11/Q24  |  9701/11 O/N 2024 Q24  |  1 分
+考纲  12.1
+考法  比较氨和铵离子孤对键角及键性
+
+[QP 10]
+24 Three statements about ammonia molecules and ammonium ions are given.
+1 In aqueous solution, ammonia molecules form coordinate bonds with hydroxide
+ions.
+2 Ammonium ions are Brønsted–Lowry acids.
+3 The H–N–H bond angle is larger in the ammonium ion than in the ammonia
+molecule.
+Which statements are correct?
+A 1 and 2 only B 1 and 3 only C 2 and 3 only D 1, 2 and 3
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/w24_11/qp10.png  pages/w24_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w24_11/Q25  |  9701/11 O/N 2024 Q25  |  1 分
+考纲  14.2
+考法  乙烯与蒸汽酸催化加成
+
+[QP 10]
+25 Ethene reacts with steam in the presence of sulfuric acid.
+C2H4 + H2O → CH3CH2OH
+Which type of reaction is this?
+A acid–base
+B addition
+C hydrolysis
+D substitution
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/w24_11/qp10.png  pages/w24_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w24_11/Q26  |  9701/11 O/N 2024 Q26  |  1 分
+考纲  18.2
+考法  四碳酯水解由丙醇判断醇端
+
+[QP 10]
+26 Compound Z has the molecular formula C4H8O2.
+Compound Z reacts with propan-1-ol in the presence of concentrated H2SO4.
+The diagram shows the skeletal formulae of three compounds, S, T and U.
+S T U
+O O O
+O O O
+What are the possible skeletal formulae of the products of the reaction between compound Z and
+propan-1-ol?
+A S and T B U only C S and U D T only
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/w24_11/qp10.png  pages/w24_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w24_11/Q27  |  9701/11 O/N 2024 Q27  |  1 分
+考纲  13.4
+考法  香叶醇橙花醇双键两侧排列不同
+
+[QP 11]
+27 Geraniol and nerol are isomers of each other.
+geraniol nerol
+CH₃ CH₃
+C CH₂OH C H
+H₂C C H₂C C
+H CH₂OH
+H₃C H₂C H₃C H₂C
+C C C C
+H₃C H H₃C H
+Which type of isomerism is shown here?
+A chain
+B geometrical (cis/trans)
+C optical
+D positional
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/w24_11/qp11.png  pages/w24_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w24_11/Q28  |  9701/11 O/N 2024 Q28  |  1 分
+考纲  13.4
+考法  甲基己烯兼有顺反及手性异构
+
+[QP 11]
+28 Which compound has the greatest number of stereoisomers?
+A 2-methylhex-2-ene
+B 3-methylhex-2-ene
+C 4-methylhex-2-ene
+D 5-methylhex-2-ene
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/w24_11/qp11.png  pages/w24_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w24_11/Q29  |  9701/11 O/N 2024 Q29  |  1 分
+考纲  14.2
+考法  视黄醇热浓氧化断键得到酮及酸
+
+[QP 12]
+29 Vitamin A contains retinol.
+retinol
+OH
+Under appropriate conditions, acidified KMnO4(aq) can be used to break C=C bonds.
+After these bonds have been broken, further oxidation of the fragments may occur.
+Under which conditions is the acidified KMnO4(aq) used and what do the final oxidation products
+include?
+conditions final oxidation products
+A cold, dilute aldehydes and carboxylic acids
+B cold, dilute ketones and carboxylic acids
+C hot, concentrated aldehydes and carboxylic acids
+D hot, concentrated ketones and carboxylic acids
+
+[P1 官方答案 · MS 3]
+D
+
+页图  pages/w24_11/qp12.png  pages/w24_11/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w24_11/Q30  |  9701/11 O/N 2024 Q30  |  1 分
+考纲  2.4
+考法  柠檬烯燃烧二氧化碳与水五比四
+
+[QP 12]
+30 The structure of limonene is shown.
+limonene
+What are the number of moles of carbon dioxide and water produced when a sample of limonene
+is completely combusted in oxygen?
+number of moles number of moles
+of carbon dioxide of water
+A 4 3
+B 5 4
+C 5 8
+D 9 7
+
+[P1 官方答案 · MS 3]
+B
+
+页图  pages/w24_11/qp12.png  pages/w24_11/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w24_11/Q31  |  9701/11 O/N 2024 Q31  |  1 分
+考纲  14.1
+考法  光照使氯分子均裂引发甲烷取代
+
+[QP 13]
+31 The reaction of chlorine with methane is carried out in the presence of light.
+What is the function of the light?
+A to break the C–H bonds in methane
+B to break the chlorine molecules into atoms
+C to break the chlorine molecules into ions
+D to heat the mixture
+
+[P1 官方答案 · MS 3]
+B
+
+页图  pages/w24_11/qp13.png  pages/w24_11/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w24_11/Q32  |  9701/11 O/N 2024 Q32  |  1 分
+考纲  15.1 · 19.2
+考法  由水解得仲戊醇定位氰根取代位置
+
+[QP 13]
+32 When X is added to NaOH(aq) and heated under reflux, pentan-2-ol is made.
+Which organic product is made when X is heated with a solution of KCN dissolved in ethanol?
+A B C D
+CN CN CN
+CN
+
+[P1 官方答案 · MS 3]
+D
+
+页图  pages/w24_11/qp13.png  pages/w24_11/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w24_11/Q33  |  9701/11 O/N 2024 Q33  |  1 分
+考纲  15.1
+考法  碘丁烷碳碘键弱双分子取代更快
+
+[QP 13]
+33 1-chlorobutane and 1-iodobutane both react with aqueous sodium hydroxide by a nucleophilic
+substitution mechanism.
+Which reaction has the greatest rate under the same conditions and which mechanism is
+followed by this reaction?
+greatest rate mechanism
+A 1-chlorobutane SN1
+B 1-chlorobutane SN2
+C 1-iodobutane SN1
+D 1-iodobutane SN2
+
+[P1 官方答案 · MS 3]
+D
+
+页图  pages/w24_11/qp13.png  pages/w24_11/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w24_11/Q34  |  9701/11 O/N 2024 Q34  |  1 分
+考纲  16.1
+考法  2,4-戊二醇两端均可给碘仿
+
+[QP 13]
+34 Compound Y reacts with alkaline I2(aq). When the products of this reaction are acidified, a
+dicarboxylic acid is produced. The formula of the dicarboxylic acid is HOOC–R–COOH where R
+consists of one or more CH2 groups.
+Which compound is Y?
+A pentan-1,4-diol
+B pentan-1,5-diol
+C pentan-2,3-diol
+D pentan-2,4-diol
+
+[P1 官方答案 · MS 3]
+D
+
+页图  pages/w24_11/qp13.png  pages/w24_11/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w24_11/Q35  |  9701/11 O/N 2024 Q35  |  1 分
+考纲  16.1
+考法  仲醇氧化只得一种酮伯醇可继续
+
+[QP 14]
+35 Which alcohol gives only one possible oxidation product when warmed with dilute acidified
+potassium dichromate(VI)?
+A butan-1-ol
+B butan-2-ol
+C 2-methylpropan-1-ol
+D 2-methylpropan-2-ol
+
+[P1 官方答案 · MS 3]
+B
+
+页图  pages/w24_11/qp14.png  pages/w24_11/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w24_11/Q36  |  9701/11 O/N 2024 Q36  |  1 分
+考纲  17.1 · 13.4 · 19.2
+考法  乙醛加氰化氢产生手性中心
+
+[QP 14]
+36 Which compound, on reaction with hydrogen cyanide, produces a compound with a chiral centre?
+A CH3CHO
+B CH3CH2COCH2CH3
+C CH3CO2CH3
+D HCHO
+
+[P1 官方答案 · MS 3]
+A
+
+页图  pages/w24_11/qp14.png  pages/w24_11/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w24_11/Q37  |  9701/11 O/N 2024 Q37  |  1 分
+考纲  17.1
+考法  乙醛氧化绿液碘仿黄斐林砖红
+
+[QP 14]
+37 The diagram shows three reactions of ethanal. In each case, an excess of ethanal is used.
+solid 2
+alkaline I₂(aq)
+heat
+acidified K₂Cr₂O₇ ethanal Fehling’s solution
+solution 1 solid 3
+heat CH3CHO boil
+Observations are made after each of the three reactions.
+What are the colours of solution 1 and solids 2 and 3?
+solution 1 solid 2 solid 3
+A green yellow silver mirror
+B green yellow red
+C orange red silver mirror
+D orange red red
+
+[P1 官方答案 · MS 3]
+B
+
+页图  pages/w24_11/qp14.png  pages/w24_11/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w24_11/Q38  |  9701/11 O/N 2024 Q38  |  1 分
+考纲  19.2 · 18.1 · 21.1
+考法  支链腈水解成酸再还原得伯醇
+
+[QP 15]
+38 (CH3)3CCN reacts to form alcohol Y via the reaction sequence shown.
+H⁺(aq) LiAlH₄
+(CH₃)₃CCN X alcohol Y
+reaction 1 reaction 2
+Which row names the molecule X and the class of alcohol Y?
+name of molecule X class of alcohol Y
+A 2,2-dimethylbutanoic acid primary
+B 3,3-dimethylbutanoic acid tertiary
+C dimethylpropanoic acid primary
+D dimethylpropanoic acid tertiary
+
+[P1 官方答案 · MS 3]
+C
+
+页图  pages/w24_11/qp15.png  pages/w24_11/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w24_11/Q39  |  9701/11 O/N 2024 Q39  |  1 分
+考纲  20.1
+考法  共聚链每两碳拆回两种氯代烯
+
+[QP 15]
+39 The diagram shows a section of an addition polymer. The polymer is made using two different
+monomers.
+H Cl H CH₃ H Cl H CH₃
+C C C C
+C C C C C
+Cl CH₃ CH₃ Cl Cl CH₃ CH₃ Cl Cl CH₃
+What are the names of the two monomers needed to make this polymer?
+A 1,2-dichloropropene and 2-chlorobut-2-ene
+B 2,3-dichlorobut-2-ene and chloropropene
+C 1,2-dichloropropene and chloroethene
+D chloropropene and 2-chlorobut-2-ene
+
+[P1 官方答案 · MS 3]
+A
+
+页图  pages/w24_11/qp15.png  pages/w24_11/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w24_11/Q40  |  9701/11 O/N 2024 Q40  |  1 分
+考纲  22.2
+考法  氯原子和双原子离子峰分组辨认
+
+[QP 16]
+40 The diagram shows the mass spectrum of a sample of chlorine. Peaks V, W, X, Y and Z are
+labelled.
+100
+X
+V
+80
+Y
+60
+relative
+intensity
+40
+W
+20
+Z
+0.0
+30 40 50 60 70 80
+m/e
+Which statements about this spectrum are correct?
+1 The relative atomic mass of chlorine can be calculated from the abundances and
+m/e values of 2 of the 5 peaks.
+2 37.0g of the species responsible for peak Z contains 3.011 × 10²³ molecules.
+3 The relative molecular mass of chlorine can be calculated from the abundances and
+m/e values of peaks X, Y and Z.
+A 1, 2 and 3 B 1 and 2 only C 1 and 3 only D 2 and 3 only
+
+[P1 官方答案 · MS 3]
+A
+
+页图  pages/w24_11/qp16.png  pages/w24_11/ms03.png

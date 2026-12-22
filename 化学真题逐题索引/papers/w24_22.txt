@@ -1,0 +1,1122 @@
+9701/22 O/N 2024  |  P2  |  60 marks on QP
+QP  pdf/9701_w24_qp_22.pdf
+MS  pdf/9701_w24_ms_22.pdf
+题卷与 MS 由 PDF 文本层转写。结构式、弯箭头、上下标、分式、图谱及表格位置请核对页图。
+页码从 1 开始。页图路径相对索引根目录。〔数字〕为 MS 分值栏，题面分数保留原印刷值。
+
+────────────────────────────────────────────────────────────────────
+w24_22/Q1(a)(i)  |  9701/22 O/N 2024 Q1(a)(i)  |  1 分
+考纲  1.3
+考法  基态为能量最低的电子状态。
+
+[共用条件 · QP 2]
+1 Vanadium, niobium and tantalum are metals in the same group of the Periodic Table.
+(a) The shorthand electronic configuration of vanadium in the ground state is [Ar]3d³4s².
+
+[QP 2]
+(i) State what is meant by the term ground state.
+… [1]
+
+[P2 评分标准 · MS 5]
+1(a)(i) lowest energy state owtte 〔1〕
+examples
+• (with) lowest energy
+• (with) no external energy
+• (with) no added energy
+• (where) electrons are not promoted to a higher energy level
+• most energetically stable
+
+页图  pages/w24_22/qp02.png  pages/w24_22/ms05.png
+
+────────────────────────────────────────────────────────────────────
+w24_22/Q1(a)(ii)  |  9701/22 O/N 2024 Q1(a)(ii)  |  1 分
+考纲  1.3
+考法  V的3d³分占三格且自旋平行，4s²反平行配对。
+
+[共用条件 · QP 2]
+1 Vanadium, niobium and tantalum are metals in the same group of the Periodic Table.
+(a) The shorthand electronic configuration of vanadium in the ground state is [Ar]3d³4s².
+
+[QP 2]
+(ii) Show the electronic configuration of vanadium using electrons in boxes notation.
+[Ar]
+[1]
+
+[P2 评分标准 · MS 5]
+1(a)(ii) ↑ ↑ ↑ ↑↓ 〔1〕
+[Ar]
+The 3 × d electrons may go in any of the d orbitals
+
+页图  pages/w24_22/qp02.png  pages/w24_22/ms05.png
+
+────────────────────────────────────────────────────────────────────
+w24_22/Q1(a)(iii)  |  9701/22 O/N 2024 Q1(a)(iii)  |  1 分
+考纲  1.3
+考法  数全部p亚层须包含2p⁶和3p⁶共12电子。
+
+[共用条件 · QP 2]
+1 Vanadium, niobium and tantalum are metals in the same group of the Periodic Table.
+(a) The shorthand electronic configuration of vanadium in the ground state is [Ar]3d³4s².
+
+[QP 2]
+(iii) Deduce the total number of electrons in the p sub-shells of a vanadium atom.
+… [1]
+
+[P2 评分标准 · MS 5]
+1(a)(iii) 12 〔1〕
+
+页图  pages/w24_22/qp02.png  pages/w24_22/ms05.png
+
+────────────────────────────────────────────────────────────────────
+w24_22/Q1(b)(i)  |  9701/22 O/N 2024 Q1(b)(i)  |  2 分
+考纲  1.2 · 1.1
+考法  核子数用整数93和181，减质子数得52和108个中子。
+
+[共用条件 · QP 2]
+1 Vanadium, niobium and tantalum are metals in the same group of the Periodic Table.
+(b) Pelopium was the suggested name for a new element discovered in a mineral.
+Pelopium was later found to be a mixture of niobium, Nb, and tantalum, Ta.
+Only one naturally occurring isotope exists for each of Nb and Ta.
+
+[QP 2]
+(i) Complete Table 1.1.
+Table 1.1
+isotope relative isotopic number of number of
+mass protons neutrons
+⁹³₄₁Nb 92.91
+¹⁸¹₇₃Ta 180.95
+[2]
+
+[P2 评分标准 · MS 5]
+1(b)(i) isotope RIM # protons # neutrons 〔2〕
+⁹³Nb 92.91 ● 41 ● 52
+41
+¹⁸¹Ta 180.95 ● 73 ● 108
+73
+
+页图  pages/w24_22/qp02.png  pages/w24_22/ms05.png
+
+────────────────────────────────────────────────────────────────────
+w24_22/Q1(b)(ii)  |  9701/22 O/N 2024 Q1(b)(ii)  |  2 分
+考纲  2.1
+考法  定义比较一个同位素原子质量与¹²C原子质量的1/12。
+
+[共用条件 · QP 2]
+1 Vanadium, niobium and tantalum are metals in the same group of the Periodic Table.
+(b) Pelopium was the suggested name for a new element discovered in a mineral.
+Pelopium was later found to be a mixture of niobium, Nb, and tantalum, Ta.
+Only one naturally occurring isotope exists for each of Nb and Ta.
+
+[QP 2]
+(ii) Define relative isotopic mass.
+… [2]
+
+[P2 评分标准 · MS 6]
+1(b)(ii) M1 mass of an (atom of an) isotope 〔1〕
+M2 relative/compared to (the mass of) the unified atomic mass unit 〔1〕
+OR
+on a scale in which a carbon-12 atom / isotope has a mass of exactly 12 units
+OR
+1
+divided by / compared to of the mass of a carbon-12 atom / isotope
+12
+Alternative route using mass of 1 mol throughout
+M1 mass of one mol of an (atom of an) isotope
+1
+M2 relative/compared to of the mass of 1 mol of C-12 atom / isotope
+12
+OR
+when the mass of one mol C-12 atom / isotope is exactly 12(.000) g
+
+页图  pages/w24_22/qp02.png  pages/w24_22/ms06.png
+
+────────────────────────────────────────────────────────────────────
+w24_22/Q1(b)(iii)  |  9701/22 O/N 2024 Q1(b)(iii)  |  2 分
+考纲  2.1 · 2.2
+考法  题面写质量百分比，MS直接加权给100.92。按质量分数转原子数需先除各自相对质量，做笔记应注明口径冲突。
+
+[共用条件 · QP 2]
+1 Vanadium, niobium and tantalum are metals in the same group of the Periodic Table.
+(b) Pelopium was the suggested name for a new element discovered in a mineral.
+Pelopium was later found to be a mixture of niobium, Nb, and tantalum, Ta.
+Only one naturally occurring isotope exists for each of Nb and Ta.
+
+[QP 3]
+(iii) A sample of pelopium contains 90.9% by mass ⁹³₄₁Nb and 9.1% by mass ¹⁸¹₇₃Ta.
+Calculate the theoretical relative atomic mass of pelopium based on these data and
+Table 1.1.
+Give your answer to two decimal places.
+Show your working.
+theoretical relative atomic mass of pelopium = …
+[2]
+
+[P2 评分标准 · MS 6]
+1(b)(iii) 92.91× 0.909 + 180.95 × 0.091 〔1〕
+= 100.92 〔1〕
+
+页图  pages/w24_22/qp02.png  pages/w24_22/qp03.png  pages/w24_22/ms06.png
+
+────────────────────────────────────────────────────────────────────
+w24_22/Q2(a)(i)  |  9701/22 O/N 2024 Q2(a)(i)  |  2 分
+考纲  9.2
+考法  钠和硫分别按Na₂O和SO₂配平与氧气反应的方程式。
+
+[共用条件 · QP 4]
+2 Oxygen is a Group 16 element.
+
+[QP 4]
+(a) (i) Write equations for the following reactions.
+• sodium and oxygen
+• sulfur and oxygen
+[2]
+
+[P2 评分标准 · MS 6]
+2(a)(i) M1 4Na + O2 → 2Na2O 〔1〕
+M2 S + O2 → SO2 〔1〕
+
+页图  pages/w24_22/qp04.png  pages/w24_22/ms06.png
+
+────────────────────────────────────────────────────────────────────
+w24_22/Q2(a)(ii)  |  9701/22 O/N 2024 Q2(a)(ii)  |  1 分
+考纲  3.7 · 3.2
+考法  两个Al³⁺失去共六电子，三个O²⁻各得两个，方括号和电荷逐个标。
+
+[共用条件 · QP 4]
+2 Oxygen is a Group 16 element.
+
+[QP 4]
+(ii) Draw a dot-and-cross diagram to show the species present in Al₂O₃.
+Draw outer electrons only.
+[1]
+
+[P2 评分标准 · MS 6]
+2(a)(ii) 〔1〕
+[答案为图示，见下方 MS 页图。]
+
+页图  pages/w24_22/qp04.png  pages/w24_22/ms06.png
+
+────────────────────────────────────────────────────────────────────
+w24_22/Q2(a)(iii)  |  9701/22 O/N 2024 Q2(a)(iii)  |  2 分
+考纲  9.2 · 6.1
+考法  跨周期可参与成键的价电子数增加，对应氧化物最高氧化数升高。
+
+[共用条件 · QP 4]
+2 Oxygen is a Group 16 element.
+
+[QP 4]
+(iii) The maximum oxidation state of the Period 3 elements in their oxides varies across the
+period.
+State and explain the variation.
+[2]
+
+[P2 评分标准 · MS 6]
+2(a)(iii) it increases 〔1〕
+as number of valence electrons (which can be used in bonding / lost / shared / donated) increases 〔1〕
+
+页图  pages/w24_22/qp04.png  pages/w24_22/ms06.png
+
+────────────────────────────────────────────────────────────────────
+w24_22/Q2(b)(i)  |  9701/22 O/N 2024 Q2(b)(i)  |  2 分
+考纲  9.2
+考法  MgO入水给Mg(OH)₂呈碱性，P₄O₁₀入水给H₃PO₄呈酸性。
+
+[共用条件 · QP 4, 5]
+2 Oxygen is a Group 16 element.
+(b) H₂O reacts with both inorganic and organic compounds.
+
+[QP 5]
+(i) Complete Table 2.1 to give details of the reactions of some Period 3 oxides with H₂O.
+Table 2.1
+Period 3 oxide product of reaction pH of solution formed
+with H₂O
+Mg(OH)₂
+P₄O₁₀
+[2]
+
+[P2 评分标准 · MS 7]
+2(b)(i) Period 3 oxide product of rxn with water pH of solution formed 〔2〕
+● MgO Mg(OH)2 ● 8 ⩽ pH ⩽ 12
+P4O10 ● H3PO4 ● 1 ⩽ pH ⩽ 4
+●✓●✓
+
+页图  pages/w24_22/qp04.png  pages/w24_22/qp05.png  pages/w24_22/ms07.png
+
+────────────────────────────────────────────────────────────────────
+w24_22/Q2(b)(ii)  |  9701/22 O/N 2024 Q2(b)(ii)  |  1 分
+考纲  19.2
+考法  CH₃CN酸水解需2H₂O和1H⁺，含氮产物为NH₄⁺。
+
+[共用条件 · QP 4, 5]
+2 Oxygen is a Group 16 element.
+(b) H₂O reacts with both inorganic and organic compounds.
+
+[QP 5]
+(ii) Write an equation for the reaction of CH₃CN with H₂O in acidic conditions.
+CH₃CN + … H₂O + … H⁺ …
+[1]
+
+[P2 评分标准 · MS 7]
+2(b)(ii) CH3CN + 2H2O + (1)H⁺ → CH3COOH + NH4⁺ 〔1〕
+
+页图  pages/w24_22/qp04.png  pages/w24_22/qp05.png  pages/w24_22/ms07.png
+
+────────────────────────────────────────────────────────────────────
+w24_22/Q2(b)(iii)  |  9701/22 O/N 2024 Q2(b)(iii)  |  2 分
+考纲  14.2 · 16.1
+考法  丙烯水合要画两种位置产物丙-1-醇和丙-2-醇，不能只画主产物。
+
+[共用条件 · QP 4, 5]
+2 Oxygen is a Group 16 element.
+(b) H₂O reacts with both inorganic and organic compounds.
+
+[QP 5]
+(iii) Draw the structures of the two alcohols formed in the reaction shown in equation 1.
+H₃PO₄
+equation 1 C₃H₆(g) + H₂O(g) C₃H₈O(g)
+[2]
+
+[P2 评分标准 · MS 7]
+2(b)(iii) 〔2〕
+[答案为图示，见下方 MS 页图。]
+
+页图  pages/w24_22/qp04.png  pages/w24_22/qp05.png  pages/w24_22/ms07.png
+
+────────────────────────────────────────────────────────────────────
+w24_22/Q2(b)(iv)  |  9701/22 O/N 2024 Q2(b)(iv)  |  2 分
+考纲  16.1 · 7.2
+考法  烷基供电子使醇的O–H更难给出质子，酸性弱于水。
+
+[共用条件 · QP 4, 5]
+2 Oxygen is a Group 16 element.
+(b) H₂O reacts with both inorganic and organic compounds.
+
+[QP 5]
+(iv) Explain why alcohols are less acidic than water.
+… [2]
+
+[P2 评分标准 · MS 7]
+2(b)(iv) alkyl groups are electron donating / have positive inductive effect. 〔1〕
+strengthens the O—H bond / makes H⁺ less likely to be donated 〔1〕
+
+页图  pages/w24_22/qp04.png  pages/w24_22/qp05.png  pages/w24_22/ms07.png
+
+────────────────────────────────────────────────────────────────────
+w24_22/Q2(c)(i)  |  9701/22 O/N 2024 Q2(c)(i)  |  2 分
+考纲  3.6
+考法  H₂S至H₂Te电子增多使色散力增强，沸点增长。
+
+[共用条件 · QP 4, 6]
+2 Oxygen is a Group 16 element.
+(c) Fig. 2.1 shows the boiling points of H₂O and other Group 16 hydrides.
+390
+340
+290
+boiling point
+/K
+240
+190
+140
+H₂O H₂S H₂Se H₂Te
+Fig. 2.1
+
+[QP 6]
+(i) Explain the trend in the boiling points of the Group 16 hydrides H₂S to H₂Te.
+… [2]
+
+[P2 评分标准 · MS 7]
+2(c)(i) (molecules) H2S to H2Te / they have greater number of electrons 〔1〕
+stronger instantaneous dipole–induced dipole / London dispersion forces 〔1〕
+OR
+more energy required to overcome the instantaneous dipole–induced dipole / London dispersion forces
+
+页图  pages/w24_22/qp04.png  pages/w24_22/qp06.png  pages/w24_22/ms07.png
+
+────────────────────────────────────────────────────────────────────
+w24_22/Q2(c)(ii)  |  9701/22 O/N 2024 Q2(c)(ii)  |  1 分
+考纲  3.6
+考法  H₂O与H₂S反常次序由水分子之间强氢键解释。
+
+[共用条件 · QP 4, 6]
+2 Oxygen is a Group 16 element.
+(c) Fig. 2.1 shows the boiling points of H₂O and other Group 16 hydrides.
+390
+340
+290
+boiling point
+/K
+240
+190
+140
+H₂O H₂S H₂Se H₂Te
+Fig. 2.1
+
+[QP 6]
+(ii) Explain why the boiling point of H₂O is much higher than that of H₂S.
+… [1]
+
+[P2 评分标准 · MS 7]
+2(c)(ii) (only) H2O has hydrogen bonding AND hydrogen bonding (much) stronger than the other intermolecular forces 〔1〕
+OR
+H2O has hydrogen bonding AND because of higher electronegativity of O compared to S
+OR
+stronger van der waals’ forces because (only) H2O has hydrogen bonding
+OR
+hydrogen bond AND increased strength of permanent dipoles in H2O outweighs the increase in strength of id-id in the
+others
+
+页图  pages/w24_22/qp04.png  pages/w24_22/qp06.png  pages/w24_22/ms07.png
+
+────────────────────────────────────────────────────────────────────
+w24_22/Q3(a)(i)  |  9701/22 O/N 2024 Q3(a)(i)  |  2 分
+考纲  12.1
+考法  闪电与内燃机分别是自然和人为NOₓ来源。
+
+[共用条件 · QP 7]
+3 Nitrogen and phosphorus are elements in Group 15 of the Periodic Table.
+(a) Nitrogen is found in inorganic compounds such as nitrogen oxides (NOx), nitrates and nitric
+acid.
+
+[QP 7]
+(i) Identify one natural and one man-made occurrence of nitrogen oxides in the atmosphere.
+natural …
+man-made …
+[2]
+
+[P2 评分标准 · MS 8]
+3(a)(i) (natural = )lightning 〔1〕
+(man-made = )internal combustion engines 〔1〕
+
+页图  pages/w24_22/qp07.png  pages/w24_22/ms08.png
+
+────────────────────────────────────────────────────────────────────
+w24_22/Q3(a)(ii)  |  9701/22 O/N 2024 Q3(a)(ii)  |  1 分
+考纲  12.1
+考法  直接成酸可写2NO₂+H₂O→HNO₂+HNO₃，勿套催化SO₂氧化。
+
+[共用条件 · QP 7]
+3 Nitrogen and phosphorus are elements in Group 15 of the Periodic Table.
+(a) Nitrogen is found in inorganic compounds such as nitrogen oxides (NOx), nitrates and nitric
+acid.
+
+[QP 7]
+(ii) Write an equation to describe the role of NO₂ in the direct formation of acid rain.
+… [1]
+
+[P2 评分标准 · MS 8]
+3(a)(ii) 2NO2 + H2O → HNO2 + HNO3 OR 4NO2 + O2 + 2H2O → 4HNO3 〔1〕
+
+页图  pages/w24_22/qp07.png  pages/w24_22/ms08.png
+
+────────────────────────────────────────────────────────────────────
+w24_22/Q3(a)(iii)  |  9701/22 O/N 2024 Q3(a)(iii)  |  1 分
+考纲  12.1
+考法  PAN来自NO₂与未燃烃或挥发性有机物反应。
+
+[共用条件 · QP 7]
+3 Nitrogen and phosphorus are elements in Group 15 of the Periodic Table.
+(a) Nitrogen is found in inorganic compounds such as nitrogen oxides (NOx), nitrates and nitric
+acid.
+
+[QP 7]
+(iii) Peroxyacetyl nitrate, PAN, is a component of photochemical smog.
+Describe how PAN forms from NO₂.
+… [1]
+
+[P2 评分标准 · MS 8]
+3(a)(iii) It / NO2 reacts with (unburned) hydrocarbons / VOCs 〔1〕
+ALLOW reaction of unburned hydrocarbons / VOCs in presence of NO2
+
+页图  pages/w24_22/qp07.png  pages/w24_22/ms08.png
+
+────────────────────────────────────────────────────────────────────
+w24_22/Q3(a)(iv)  |  9701/22 O/N 2024 Q3(a)(iv)  |  1 分
+考纲  10.1 · 12.1
+考法  CaO消耗2HNO₃，生成Ca(NO₃)₂和水。
+
+[共用条件 · QP 7]
+3 Nitrogen and phosphorus are elements in Group 15 of the Periodic Table.
+(a) Nitrogen is found in inorganic compounds such as nitrogen oxides (NOx), nitrates and nitric
+acid.
+
+[QP 7]
+(iv) Nitric acid reacts with basic oxides to form nitrates.
+Write an equation for the reaction of nitric acid with calcium oxide.
+… [1]
+
+[P2 评分标准 · MS 8]
+3(a)(iv) 2HNO3 + CaO → Ca(NO3)2 + H2O 〔1〕
+
+页图  pages/w24_22/qp07.png  pages/w24_22/ms08.png
+
+────────────────────────────────────────────────────────────────────
+w24_22/Q3(a)(v)  |  9701/22 O/N 2024 Q3(a)(v)  |  1 分
+考纲  10.1
+考法  硝酸钙强热产生NO₂，观察写棕色气体。
+
+[共用条件 · QP 7]
+3 Nitrogen and phosphorus are elements in Group 15 of the Periodic Table.
+(a) Nitrogen is found in inorganic compounds such as nitrogen oxides (NOx), nitrates and nitric
+acid.
+
+[QP 7]
+(v) Describe what is seen when solid calcium nitrate is heated strongly.
+… [1]
+
+[P2 评分标准 · MS 8]
+3(a)(v) brown fumes given off 〔1〕
+
+页图  pages/w24_22/qp07.png  pages/w24_22/ms08.png
+
+────────────────────────────────────────────────────────────────────
+w24_22/Q3(b)(i)  |  9701/22 O/N 2024 Q3(b)(i)  |  1 分
+考纲  6.1
+考法  NO₃⁻中N为+5，三氧总价−6加N后等于−1。
+
+[共用条件 · QP 7]
+3 Nitrogen and phosphorus are elements in Group 15 of the Periodic Table.
+(b) A common test for nitrates is the reaction with NaOH and Al. Equation 1 shows the reaction.
+equation 1 3NO₃⁻ + 8Al + 5OH⁻ + 18H₂O → 3NH₃ + 8[Al(OH)₄]⁻
+
+[QP 7]
+(i) Deduce the oxidation state of nitrogen in NO₃⁻.
+… [1]
+
+[P2 评分标准 · MS 8]
+3(b)(i) (+)5 / V 〔1〕
+
+页图  pages/w24_22/qp07.png  pages/w24_22/ms08.png
+
+────────────────────────────────────────────────────────────────────
+w24_22/Q3(b)(ii)  |  9701/22 O/N 2024 Q3(b)(ii)  |  1 分
+考纲  6.1 · 12.1
+考法  硝酸根被还原，问被氧化的物种答Al，价态0到+3。
+
+[共用条件 · QP 7]
+3 Nitrogen and phosphorus are elements in Group 15 of the Periodic Table.
+(b) A common test for nitrates is the reaction with NaOH and Al. Equation 1 shows the reaction.
+equation 1 3NO₃⁻ + 8Al + 5OH⁻ + 18H₂O → 3NH₃ + 8[Al(OH)₄]⁻
+
+[QP 7]
+(ii) Identify the species that is oxidised in equation 1.
+… [1]
+
+[P2 评分标准 · MS 8]
+3(b)(ii) aluminium / Al 〔1〕
+
+页图  pages/w24_22/qp07.png  pages/w24_22/ms08.png
+
+────────────────────────────────────────────────────────────────────
+w24_22/Q3(b)(iii)  |  9701/22 O/N 2024 Q3(b)(iii)  |  1 分
+考纲  7.2
+考法  NH₃为质子接受体。
+
+[共用条件 · QP 7]
+3 Nitrogen and phosphorus are elements in Group 15 of the Periodic Table.
+(b) A common test for nitrates is the reaction with NaOH and Al. Equation 1 shows the reaction.
+equation 1 3NO₃⁻ + 8Al + 5OH⁻ + 18H₂O → 3NH₃ + 8[Al(OH)₄]⁻
+
+[QP 7]
+(iii) NH₃ is a basic gas.
+Describe how NH₃ is able to act as a base.
+… [1]
+
+[P2 评分标准 · MS 8]
+3(b)(iii) (NH3 is an) H⁺ acceptor 〔1〕
+
+页图  pages/w24_22/qp07.png  pages/w24_22/ms08.png
+
+────────────────────────────────────────────────────────────────────
+w24_22/Q3(b)(iv)  |  9701/22 O/N 2024 Q3(b)(iv)  |  1 分
+考纲  3.5
+考法  [Al(OH)₄]⁻中心四个成键方向，正四面体。
+
+[共用条件 · QP 7]
+3 Nitrogen and phosphorus are elements in Group 15 of the Periodic Table.
+(b) A common test for nitrates is the reaction with NaOH and Al. Equation 1 shows the reaction.
+equation 1 3NO₃⁻ + 8Al + 5OH⁻ + 18H₂O → 3NH₃ + 8[Al(OH)₄]⁻
+
+[QP 8]
+(iv) Suggest the shape of the [Al(OH)₄]⁻ ion.
+… [1]
+
+[P2 评分标准 · MS 8]
+3(b)(iv) tetrahedral 〔1〕
+
+页图  pages/w24_22/qp07.png  pages/w24_22/qp08.png  pages/w24_22/ms08.png
+
+────────────────────────────────────────────────────────────────────
+w24_22/Q3(c)(i)  |  9701/22 O/N 2024 Q3(c)(i)  |  1 分
+考纲  1.4
+考法  第三次电离从气态P²⁺起，产物为P³⁺(g)和一个电子。
+
+[共用条件 · QP 7, 8]
+3 Nitrogen and phosphorus are elements in Group 15 of the Periodic Table.
+(c) Fig. 3.1 shows a sketch of some of the ionisation energies of phosphorus, P.
+ionisation energy
+1st 2nd 3rd 4th 5th 6th 7th 8th 9th 10th
+ionisation
+Fig. 3.1
+
+[QP 8]
+(i) Construct an equation to represent the third ionisation energy of P.
+… [1]
+
+[P2 评分标准 · MS 8]
+3(c)(i) P²⁺(g) → P³⁺(g) + e⁽⁻⁾ 〔1〕
+
+页图  pages/w24_22/qp07.png  pages/w24_22/qp08.png  pages/w24_22/ms08.png
+
+────────────────────────────────────────────────────────────────────
+w24_22/Q3(c)(ii)  |  9701/22 O/N 2024 Q3(c)(ii)  |  2 分
+考纲  1.4
+考法  逐级电离总体上升，P的五个价电子移走后第六次跃升最大。
+
+[共用条件 · QP 7, 8]
+3 Nitrogen and phosphorus are elements in Group 15 of the Periodic Table.
+(c) Fig. 3.1 shows a sketch of some of the ionisation energies of phosphorus, P.
+ionisation energy
+1st 2nd 3rd 4th 5th 6th 7th 8th 9th 10th
+ionisation
+Fig. 3.1
+
+[QP 8]
+(ii) Complete the graph in Fig. 3.1 to show the third to sixth ionisation energies of P.
+[2]
+
+[P2 评分标准 · MS 8]
+3(c)(ii) general increase 〔1〕
+increase in IE between IE5 and IE6 is noticeably the largest increase between IEs shown 〔1〕
+
+页图  pages/w24_22/qp07.png  pages/w24_22/qp08.png  pages/w24_22/ms08.png
+
+────────────────────────────────────────────────────────────────────
+w24_22/Q3(d)  |  9701/22 O/N 2024 Q3(d)  |  2 分
+考纲  4.2 · 9.3
+考法  白磷、氮气都含分子内共价键，无自由电荷，导电性差。
+
+[共用条件 · QP 7]
+3 Nitrogen and phosphorus are elements in Group 15 of the Periodic Table.
+
+[QP 9]
+(d) Complete Table 3.1 to show the properties of nitrogen and phosphorus in their standard
+states.
+Table 3.1
+nitrogen phosphorus
+state and appearance colourless gas white solid
+of standard state
+electrical conductivity poor
+type of bonding
+type of structure simple
+[2]
+
+[P2 评分标准 · MS 9]
+3(d) element nitrogen phosphorus 〔2〕
+state and appearance colourless gas white solid
+electrical conductivity ● poor poor
+type of bonding ● covalent ● covalent
+type of structure simple ● simple
+
+页图  pages/w24_22/qp07.png  pages/w24_22/qp09.png  pages/w24_22/ms09.png
+
+────────────────────────────────────────────────────────────────────
+w24_22/Q3(e)  |  9701/22 O/N 2024 Q3(e)  |  1 分
+考纲  4.2
+考法  固氮和固碘均由双原子分子排成简单分子晶格。
+
+[共用条件 · QP 7]
+3 Nitrogen and phosphorus are elements in Group 15 of the Periodic Table.
+
+[QP 9]
+(e) A form of solid nitrogen has a lattice structure similar to solid iodine.
+Identify the type of lattice structure of solid nitrogen.
+… [1]
+
+[P2 评分标准 · MS 9]
+3(e) simple molecular (lattice structure) 〔1〕
+
+页图  pages/w24_22/qp07.png  pages/w24_22/qp09.png  pages/w24_22/ms09.png
+
+────────────────────────────────────────────────────────────────────
+w24_22/Q3(f)(i)  |  9701/22 O/N 2024 Q3(f)(i)  |  2 分
+考纲  3.4
+考法  P≡P一σ两π，分别由正面和侧向轨道重叠形成。
+
+[共用条件 · QP 7, 9]
+3 Nitrogen and phosphorus are elements in Group 15 of the Periodic Table.
+(f) At very high temperatures, phosphorus can form P₂ molecules.
+P₂ contains a triple bond, P P.
+
+[QP 9]
+(i) Describe the formation of the P P bond in terms of orbital overlap.
+… [2]
+
+[P2 评分标准 · MS 9]
+3(f)(i) M1 one sigma / σ bond AND head-on (overlap of) p / sp (orbitals) 〔1〕
+M2 two pi / π bond(s) AND side-on (overlap of / involving) p (orbitals) 〔1〕
+
+页图  pages/w24_22/qp07.png  pages/w24_22/qp09.png  pages/w24_22/ms09.png
+
+────────────────────────────────────────────────────────────────────
+w24_22/Q3(f)(ii)  |  9701/22 O/N 2024 Q3(f)(ii)  |  1 分
+考纲  3.4 · 12.1
+考法  P≡P键能485小于N≡N的944 kJ mol⁻¹，P₂反应性更高。
+
+[共用条件 · QP 7, 9]
+3 Nitrogen and phosphorus are elements in Group 15 of the Periodic Table.
+(f) At very high temperatures, phosphorus can form P₂ molecules.
+P₂ contains a triple bond, P P.
+
+[QP 9]
+(ii) The bond energy of P P is 485 kJ mol⁻¹. The bond energy of N N is 944 kJ mol⁻¹.
+Compare the reactivity of P₂ and N₂. Explain your answer.
+… [1]
+
+[P2 评分标准 · MS 9]
+3(f)(ii) P≡P is much weaker so P2 is more reactive (than N2) 〔1〕
+
+页图  pages/w24_22/qp07.png  pages/w24_22/qp09.png  pages/w24_22/ms09.png
+
+────────────────────────────────────────────────────────────────────
+w24_22/Q4(a)  |  9701/22 O/N 2024 Q4(a)  |  3 分
+考纲  14.2
+考法  乙烯极化Br₂，画π键到Brδ⁺、Br–Br键到Brδ⁻、Br⁻孤对到正碳三支箭头。
+
+[共用条件 · QP 10]
+4 Bromoalkanes are used widely in industry, although there is increasing concern about their
+environmental impact.
+Fig. 4.1 shows a reaction scheme involving 1,2-dibromoethane.
+A
+Br₂ Br NaOH(aq)
+H₂C=CH₂ Br
+reaction 1 reaction 2
+NaOH in
+ethanol reaction 3
+B
+Br polymer C
+reaction 4
+name …
+an excess of reaction 5
+NaOH in ethanol
+HBr, H₂O and D
+Fig. 4.1
+
+[QP 10]
+(a) Complete Fig. 4.2 to show the mechanism for the formation of 1,2-dibromoethane in
+reaction 1.
+Include charges, dipoles, lone pairs of electrons and curly arrows as appropriate.
+H₂C= Br
+CH₂ Br
+Br
+Br
+Fig. 4.2
+[3]
+
+[P2 评分标准 · MS 10]
+4(a) 〔3〕
+pt 1 dipole on Br2
+pt 2 curly arrow from C=C bond to a Brδ+
+pt 3 curly arrow from Br–Br bond to the other Br
+pt 4 correct intermediate
+pt 5 curly arrow from lone pair on Br ⁻ to C⁺
+5• = 3 marks. 4• = 2 marks. 3• = 2 marks. 2• = 1 marks. 1• = 0 marks.
+
+页图  pages/w24_22/qp10.png  pages/w24_22/ms10.png
+
+────────────────────────────────────────────────────────────────────
+w24_22/Q4(b)  |  9701/22 O/N 2024 Q4(b)  |  1 分
+考纲  5.2
+考法  溴单质标准生成焓为零，二溴乙烷生成焓为−90.0+52.2=−37.8 kJ mol⁻¹。
+
+[共用条件 · QP 10]
+4 Bromoalkanes are used widely in industry, although there is increasing concern about their
+environmental impact.
+Fig. 4.1 shows a reaction scheme involving 1,2-dibromoethane.
+A
+Br₂ Br NaOH(aq)
+H₂C=CH₂ Br
+reaction 1 reaction 2
+NaOH in
+ethanol reaction 3
+B
+Br polymer C
+reaction 4
+name …
+an excess of reaction 5
+NaOH in ethanol
+HBr, H₂O and D
+Fig. 4.1
+
+[QP 11]
+(b) The enthalpy change of reaction 1, ΔHr = –90.0 kJ mol⁻¹.
+Br₂
+H₂C=CH₂ Br
+reaction 1 Br
+The enthalpy change of formation of ethene, ΔHf = +52.2 kJ mol⁻¹.
+Calculate the enthalpy change of formation of 1,2-dibromoethane.
+ΔHf of 1,2-dibromoethane = … kJ mol⁻¹ [1]
+
+[P2 评分标准 · MS 10]
+4(b) = –37.8 (kJ mol⁻¹) 〔1〕
+
+页图  pages/w24_22/qp10.png  pages/w24_22/qp11.png  pages/w24_22/ms10.png
+
+────────────────────────────────────────────────────────────────────
+w24_22/Q4(c)(i)  |  9701/22 O/N 2024 Q4(c)(i)  |  2 分
+考纲  15.1 · 21.1
+考法  NaOH水溶液将两个Br换成OH得乙二醇，醇溶消去得溴乙烯。
+
+[共用条件 · QP 10]
+4 Bromoalkanes are used widely in industry, although there is increasing concern about their
+environmental impact.
+Fig. 4.1 shows a reaction scheme involving 1,2-dibromoethane.
+A
+Br₂ Br NaOH(aq)
+H₂C=CH₂ Br
+reaction 1 reaction 2
+NaOH in
+ethanol reaction 3
+B
+Br polymer C
+reaction 4
+name …
+an excess of reaction 5
+NaOH in ethanol
+HBr, H₂O and D
+Fig. 4.1
+
+[QP 11]
+(c) (i) Complete Fig. 4.1 to:
+• draw the structure of compound A
+• name compound B.
+[2]
+
+[P2 评分标准 · MS 10]
+4(c)(i) 〔1〕
+bromoethene 〔1〕
+
+页图  pages/w24_22/qp10.png  pages/w24_22/qp11.png  pages/w24_22/ms10.png
+
+────────────────────────────────────────────────────────────────────
+w24_22/Q4(c)(ii)  |  9701/22 O/N 2024 Q4(c)(ii)  |  1 分
+考纲  20.1
+考法  溴乙烯打开双键画–CH₂–CHBr–，保留两端跨边界的单键。
+
+[共用条件 · QP 10]
+4 Bromoalkanes are used widely in industry, although there is increasing concern about their
+environmental impact.
+Fig. 4.1 shows a reaction scheme involving 1,2-dibromoethane.
+A
+Br₂ Br NaOH(aq)
+H₂C=CH₂ Br
+reaction 1 reaction 2
+NaOH in
+ethanol reaction 3
+B
+Br polymer C
+reaction 4
+name …
+an excess of reaction 5
+NaOH in ethanol
+HBr, H₂O and D
+Fig. 4.1
+
+[QP 11]
+(ii) Draw the structure of one repeat unit of polymer C in the box.
+one repeat unit of polymer C
+[1]
+
+[P2 评分标准 · MS 10]
+4(c)(ii) 〔1〕
+OR
+
+页图  pages/w24_22/qp10.png  pages/w24_22/qp11.png  pages/w24_22/ms10.png
+
+────────────────────────────────────────────────────────────────────
+w24_22/Q4(c)(iii)  |  9701/22 O/N 2024 Q4(c)(iii)  |  1 分
+考纲  15.1
+考法  溴乙烯按图再消去一分子HBr，产物D为C₂H₂。
+
+[共用条件 · QP 10]
+4 Bromoalkanes are used widely in industry, although there is increasing concern about their
+environmental impact.
+Fig. 4.1 shows a reaction scheme involving 1,2-dibromoethane.
+A
+Br₂ Br NaOH(aq)
+H₂C=CH₂ Br
+reaction 1 reaction 2
+NaOH in
+ethanol reaction 3
+B
+Br polymer C
+reaction 4
+name …
+an excess of reaction 5
+NaOH in ethanol
+HBr, H₂O and D
+Fig. 4.1
+
+[QP 11]
+(iii) In reaction 5, compound B reacts with an excess of NaOH dissolved in ethanol. The
+products are HBr, H₂O and an unsaturated hydrocarbon D.
+Suggest the identity of D.
+… [1]
+
+[P2 评分标准 · MS 10]
+4(c)(iii) C2H2 〔1〕
+
+页图  pages/w24_22/qp10.png  pages/w24_22/qp11.png  pages/w24_22/ms10.png
+
+────────────────────────────────────────────────────────────────────
+w24_22/Q4(d)(i)  |  9701/22 O/N 2024 Q4(d)(i)  |  1 分
+考纲  13.4
+考法  1,1-与1,2-二溴乙烷为位置异构。
+
+[共用条件 · QP 10, 12]
+4 Bromoalkanes are used widely in industry, although there is increasing concern about their
+environmental impact.
+Fig. 4.1 shows a reaction scheme involving 1,2-dibromoethane.
+A
+Br₂ Br NaOH(aq)
+H₂C=CH₂ Br
+reaction 1 reaction 2
+NaOH in
+ethanol reaction 3
+B
+Br polymer C
+reaction 4
+name …
+an excess of reaction 5
+NaOH in ethanol
+HBr, H₂O and D
+Fig. 4.1
+(d) Compound E is the only isomer of 1,2-dibromoethane.
+Alkaline hydrolysis of E gives compound F.
+E F
+Br O
+Br H
+
+[QP 12]
+(i) Identify the type of isomerism shown by E and 1,2-dibromoethane.
+… [1]
+
+[P2 评分标准 · MS 10]
+4(d)(i) structural / positional 〔1〕
+
+页图  pages/w24_22/qp10.png  pages/w24_22/qp12.png  pages/w24_22/ms10.png
+
+────────────────────────────────────────────────────────────────────
+w24_22/Q4(d)(ii)  |  9701/22 O/N 2024 Q4(d)(ii)  |  1 分
+考纲  17.1
+考法  F的羰基碳直接连H，所属同系列为醛。
+
+[共用条件 · QP 10, 12]
+4 Bromoalkanes are used widely in industry, although there is increasing concern about their
+environmental impact.
+Fig. 4.1 shows a reaction scheme involving 1,2-dibromoethane.
+A
+Br₂ Br NaOH(aq)
+H₂C=CH₂ Br
+reaction 1 reaction 2
+NaOH in
+ethanol reaction 3
+B
+Br polymer C
+reaction 4
+name …
+an excess of reaction 5
+NaOH in ethanol
+HBr, H₂O and D
+Fig. 4.1
+(d) Compound E is the only isomer of 1,2-dibromoethane.
+Alkaline hydrolysis of E gives compound F.
+E F
+Br O
+Br H
+
+[QP 12]
+(ii) Name the homologous series that F belongs to.
+… [1]
+
+[P2 评分标准 · MS 10]
+4(d)(ii) aldehyde 〔1〕
+
+页图  pages/w24_22/qp10.png  pages/w24_22/qp12.png  pages/w24_22/ms10.png
+
+────────────────────────────────────────────────────────────────────
+w24_22/Q4(d)(iii)  |  9701/22 O/N 2024 Q4(d)(iii)  |  3 分
+考纲  17.1
+考法  乙醛给DNPH有色沉淀、Tollens银镜，也因CH₃CHO给碘仿黄色沉淀。
+
+[共用条件 · QP 10, 12]
+4 Bromoalkanes are used widely in industry, although there is increasing concern about their
+environmental impact.
+Fig. 4.1 shows a reaction scheme involving 1,2-dibromoethane.
+A
+Br₂ Br NaOH(aq)
+H₂C=CH₂ Br
+reaction 1 reaction 2
+NaOH in
+ethanol reaction 3
+B
+Br polymer C
+reaction 4
+name …
+an excess of reaction 5
+NaOH in ethanol
+HBr, H₂O and D
+Fig. 4.1
+(d) Compound E is the only isomer of 1,2-dibromoethane.
+Alkaline hydrolysis of E gives compound F.
+E F
+Br O
+Br H
+
+[QP 12, 13]
+(iii) Complete Table 4.1 to state what is observed when F reacts with the reagents listed.
+Table 4.1
+reagent observation with F
+2,4-dinitrophenylhydrazine
+(2,4-DNPH reagent)
+Tollens’ reagent
+alkaline I₂(aq)
+[3]
+Question 4 continues on page 14.
+
+[P2 评分标准 · MS 11]
+4(d)(iii) reagent observation with F 〔3〕
+2,4-DNPH red / orange / yellow ppt
+Tollens’ reagent silver mirror OR grey ppt OR black ppt
+alkaline I2(aq) yellow ppt
+
+页图  pages/w24_22/qp10.png  pages/w24_22/qp12.png  pages/w24_22/qp13.png  pages/w24_22/ms11.png
+
+────────────────────────────────────────────────────────────────────
+w24_22/Q4(e)(i)  |  9701/22 O/N 2024 Q4(e)(i)  |  3 分
+考纲  22.1 · 22.2 · 18.1
+考法  O–H宽峰与C=O峰结合M⁺=60锁定乙酸，必须将吸收范围与键配对。
+
+[共用条件 · QP 10, 14, 15]
+4 Bromoalkanes are used widely in industry, although there is increasing concern about their
+environmental impact.
+Fig. 4.1 shows a reaction scheme involving 1,2-dibromoethane.
+A
+Br₂ Br NaOH(aq)
+H₂C=CH₂ Br
+reaction 1 reaction 2
+NaOH in
+ethanol reaction 3
+B
+Br polymer C
+reaction 4
+name …
+an excess of reaction 5
+NaOH in ethanol
+HBr, H₂O and D
+Fig. 4.1
+(e) Compound F reacts with reagent G to form compound H.
+F
+O G
+H
+H
+The infrared spectrum of H is shown in Fig. 4.3.
+100
+%/
+50
+transmittance
+0
+4000 3000 2000 1500 1000 500
+wavenumber/cm⁻¹
+Fig. 4.3
+Table 4.2
+bond functional groups containing the bond characteristic infrared absorption range
+(in wavenumbers) / cm⁻¹
+C–O hydroxy, ester 1040–1300
+C=C aromatic compound, alkene 1500–1680
+amide 1640–1690
+C=O carbonyl, carboxyl 1670–1740
+ester 1710–1750
+C N nitrile 2200–2250
+C–H alkane 2850–2950
+N–H amine, amide 3300–3500
+O–H carboxyl 2500–3000
+hydroxy 3200–3600
+H also shows a molecular ion peak at m/e = 60 in its mass spectrum.
+
+[QP 15]
+(i) Use the information in (e), Fig. 4.3 and Table 4.2 to deduce the structure of H. Explain
+your answer fully.
+H
+[3]
+
+[P2 评分标准 · MS 11]
+4(e)(i)
+M1 identify H =
+M2 (broad) absorption within the range 3600–2500 cm⁻¹ so O-H (bond)
+O-H (bond) is equivalent to OH bond
+M3 pt 1 and pt 2 •✓ OR pt 1 and pt 3 •✓
+•pt 1 absorption within the range 1670–1750 cm⁻¹ so C=O (bond)
+•pt 2 absorption within the range 1040–1300 cm⁻¹ so C-O (bond)
+•pt 3 (M⁺ at m / e = 60 so it has) molecular mass / Mr = 60
+
+页图  pages/w24_22/qp10.png  pages/w24_22/qp14.png  pages/w24_22/qp15.png  pages/w24_22/ms11.png
+
+────────────────────────────────────────────────────────────────────
+w24_22/Q4(e)(ii)  |  9701/22 O/N 2024 Q4(e)(ii)  |  1 分
+考纲  17.1
+考法  乙醛变乙酸，试剂G是氧化剂。
+
+[共用条件 · QP 10, 14, 15]
+4 Bromoalkanes are used widely in industry, although there is increasing concern about their
+environmental impact.
+Fig. 4.1 shows a reaction scheme involving 1,2-dibromoethane.
+A
+Br₂ Br NaOH(aq)
+H₂C=CH₂ Br
+reaction 1 reaction 2
+NaOH in
+ethanol reaction 3
+B
+Br polymer C
+reaction 4
+name …
+an excess of reaction 5
+NaOH in ethanol
+HBr, H₂O and D
+Fig. 4.1
+(e) Compound F reacts with reagent G to form compound H.
+F
+O G
+H
+H
+The infrared spectrum of H is shown in Fig. 4.3.
+100
+%/
+50
+transmittance
+0
+4000 3000 2000 1500 1000 500
+wavenumber/cm⁻¹
+Fig. 4.3
+Table 4.2
+bond functional groups containing the bond characteristic infrared absorption range
+(in wavenumbers) / cm⁻¹
+C–O hydroxy, ester 1040–1300
+C=C aromatic compound, alkene 1500–1680
+amide 1640–1690
+C=O carbonyl, carboxyl 1670–1740
+ester 1710–1750
+C N nitrile 2200–2250
+C–H alkane 2850–2950
+N–H amine, amide 3300–3500
+O–H carboxyl 2500–3000
+hydroxy 3200–3600
+H also shows a molecular ion peak at m/e = 60 in its mass spectrum.
+
+[QP 15]
+(ii) Suggest the role of reagent G.
+[1]
+
+[P2 评分标准 · MS 11]
+4(e)(ii) oxidising agent 〔1〕
+
+页图  pages/w24_22/qp10.png  pages/w24_22/qp14.png  pages/w24_22/qp15.png  pages/w24_22/ms11.png

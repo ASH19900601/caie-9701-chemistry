@@ -1,0 +1,915 @@
+9701/23 O/N 2016  |  P2  |  60 marks on QP
+QP  pdf/9701_w16_qp_23.pdf
+MS  pdf/9701_w16_ms_23.pdf
+题卷与 MS 由 PDF 文本层转写。结构式、弯箭头、上下标、分式、图谱及表格位置请核对页图。
+页码从 1 开始。页图路径相对索引根目录。〔数字〕为 MS 分值栏，题面分数保留原印刷值。
+
+────────────────────────────────────────────────────────────────────
+w16_23/Q1(a)  |  9701/23 O/N 2016 Q1(a)  |  1 分
+考纲  2.4
+考法  盐酸体积换升乘浓度得六毫摩尔
+同题  w16_21/Q1(a)
+
+[共用条件 · QP 2]
+1 A 0.17 g sample of a Group 14 chloride, XCl₄, reacted with water to produce an oxide, XO₂, and
+HCl.
+equation 1 XCl₄(s) + 2H₂O(l) → XO₂(s) + 4HCl (aq)
+The HCl produced was absorbed in 100 cm³ of 0.10 mol dm⁻³ sodium hydroxide solution (an excess).
+In a titration, the unreacted sodium hydroxide solution required 30.0 cm³ of 0.20 mol dm⁻³ hydrochloric
+acid for complete neutralisation.
+
+[QP 2]
+(a) Calculate the amount, in moles, of hydrochloric acid used in the titration to neutralise the
+unreacted sodium hydroxide solution.
+amount = … mol [1]
+
+[P2 评分标准 · MS 2]
+1(a) 6 × 10⁻³ (mol) 1 1
+
+页图  pages/w16_23/qp02.png  pages/w16_23/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w16_23/Q1(b)  |  9701/23 O/N 2016 Q1(b)  |  1 分
+考纲  2.3
+考法  盐酸和氢氧化钠一比一成盐和水
+同题  w16_21/Q1(b)
+
+[共用条件 · QP 2]
+1 A 0.17 g sample of a Group 14 chloride, XCl₄, reacted with water to produce an oxide, XO₂, and
+HCl.
+equation 1 XCl₄(s) + 2H₂O(l) → XO₂(s) + 4HCl (aq)
+The HCl produced was absorbed in 100 cm³ of 0.10 mol dm⁻³ sodium hydroxide solution (an excess).
+In a titration, the unreacted sodium hydroxide solution required 30.0 cm³ of 0.20 mol dm⁻³ hydrochloric
+acid for complete neutralisation.
+
+[QP 2]
+(b) Write the equation for the reaction between hydrochloric acid and sodium hydroxide.
+… [1]
+
+[P2 评分标准 · MS 2]
+1(b) NaOH + HCl → NaCl + H2O 1 1
+
+页图  pages/w16_23/qp02.png  pages/w16_23/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w16_23/Q1(c)  |  9701/23 O/N 2016 Q1(c)  |  1 分
+考纲  2.4
+考法  由中和系数推剩余碱六毫摩尔
+同题  w16_21/Q1(c)
+
+[共用条件 · QP 2]
+1 A 0.17 g sample of a Group 14 chloride, XCl₄, reacted with water to produce an oxide, XO₂, and
+HCl.
+equation 1 XCl₄(s) + 2H₂O(l) → XO₂(s) + 4HCl (aq)
+The HCl produced was absorbed in 100 cm³ of 0.10 mol dm⁻³ sodium hydroxide solution (an excess).
+In a titration, the unreacted sodium hydroxide solution required 30.0 cm³ of 0.20 mol dm⁻³ hydrochloric
+acid for complete neutralisation.
+
+[QP 2]
+(c) Calculate the amount, in moles, of sodium hydroxide neutralised in the titration.
+amount = … mol [1]
+
+[P2 评分标准 · MS 2]
+1(c) 6 × 10⁻³ (mol) 1 1
+
+页图  pages/w16_23/qp02.png  pages/w16_23/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w16_23/Q1(d)  |  9701/23 O/N 2016 Q1(d)  |  1 分
+考纲  2.4
+考法  初始碱十毫摩尔减剩余得已耗四毫摩尔
+同题  w16_21/Q1(d)
+
+[共用条件 · QP 2]
+1 A 0.17 g sample of a Group 14 chloride, XCl₄, reacted with water to produce an oxide, XO₂, and
+HCl.
+equation 1 XCl₄(s) + 2H₂O(l) → XO₂(s) + 4HCl (aq)
+The HCl produced was absorbed in 100 cm³ of 0.10 mol dm⁻³ sodium hydroxide solution (an excess).
+In a titration, the unreacted sodium hydroxide solution required 30.0 cm³ of 0.20 mol dm⁻³ hydrochloric
+acid for complete neutralisation.
+
+[QP 2]
+(d) Calculate the amount, in moles, of sodium hydroxide that reacted with the HCl produced by the
+reaction in equation 1.
+amount = … mol [1]
+
+[P2 评分标准 · MS 2]
+1(d) 4 × 10⁻³ (mol) 1 1
+
+页图  pages/w16_23/qp02.png  pages/w16_23/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w16_23/Q1(e)  |  9701/23 O/N 2016 Q1(e)  |  1 分
+考纲  2.4
+考法  水解产生氯化氢与先消耗的碱等量
+同题  w16_21/Q1(e)
+
+[共用条件 · QP 2]
+1 A 0.17 g sample of a Group 14 chloride, XCl₄, reacted with water to produce an oxide, XO₂, and
+HCl.
+equation 1 XCl₄(s) + 2H₂O(l) → XO₂(s) + 4HCl (aq)
+The HCl produced was absorbed in 100 cm³ of 0.10 mol dm⁻³ sodium hydroxide solution (an excess).
+In a titration, the unreacted sodium hydroxide solution required 30.0 cm³ of 0.20 mol dm⁻³ hydrochloric
+acid for complete neutralisation.
+
+[QP 2]
+(e) Calculate the amount, in moles, of HCl produced by the reaction in equation 1.
+amount = … mol [1]
+
+[P2 评分标准 · MS 2]
+1(e) 4 × 10⁻³ (mol) 1 1
+
+页图  pages/w16_23/qp02.png  pages/w16_23/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w16_23/Q1(f)  |  9701/23 O/N 2016 Q1(f)  |  1 分
+考纲  2.4
+考法  每份四氯化物产四份酸故酸量除四
+同题  w16_21/Q1(f)
+
+[共用条件 · QP 2]
+1 A 0.17 g sample of a Group 14 chloride, XCl₄, reacted with water to produce an oxide, XO₂, and
+HCl.
+equation 1 XCl₄(s) + 2H₂O(l) → XO₂(s) + 4HCl (aq)
+The HCl produced was absorbed in 100 cm³ of 0.10 mol dm⁻³ sodium hydroxide solution (an excess).
+In a titration, the unreacted sodium hydroxide solution required 30.0 cm³ of 0.20 mol dm⁻³ hydrochloric
+acid for complete neutralisation.
+
+[QP 3]
+(f) Calculate the amount, in moles, of XCl₄ in the original 0.17 g sample.
+amount = … mol [1]
+
+[P2 评分标准 · MS 2]
+1(f) 1 × 10⁻³ (mol) 1 1
+
+页图  pages/w16_23/qp02.png  pages/w16_23/qp03.png  pages/w16_23/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w16_23/Q1(g)  |  9701/23 O/N 2016 Q1(g)  |  1 分
+考纲  2.4
+考法  原样质量除一毫摩尔得式量一百七十
+同题  w16_21/Q1(g)
+
+[共用条件 · QP 2]
+1 A 0.17 g sample of a Group 14 chloride, XCl₄, reacted with water to produce an oxide, XO₂, and
+HCl.
+equation 1 XCl₄(s) + 2H₂O(l) → XO₂(s) + 4HCl (aq)
+The HCl produced was absorbed in 100 cm³ of 0.10 mol dm⁻³ sodium hydroxide solution (an excess).
+In a titration, the unreacted sodium hydroxide solution required 30.0 cm³ of 0.20 mol dm⁻³ hydrochloric
+acid for complete neutralisation.
+
+[QP 3]
+(g) Calculate the molecular mass, Mr, of XCl₄.
+Mr = … [1]
+
+[P2 评分标准 · MS 2]
+1(g) 170 1 1
+
+页图  pages/w16_23/qp02.png  pages/w16_23/qp03.png  pages/w16_23/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w16_23/Q1(h)  |  9701/23 O/N 2016 Q1(h)  |  2 分
+考纲  2.3
+考法  式量扣四个氯的质量得二十八识别硅
+同题  w16_21/Q1(h)
+
+[共用条件 · QP 2]
+1 A 0.17 g sample of a Group 14 chloride, XCl₄, reacted with water to produce an oxide, XO₂, and
+HCl.
+equation 1 XCl₄(s) + 2H₂O(l) → XO₂(s) + 4HCl (aq)
+The HCl produced was absorbed in 100 cm³ of 0.10 mol dm⁻³ sodium hydroxide solution (an excess).
+In a titration, the unreacted sodium hydroxide solution required 30.0 cm³ of 0.20 mol dm⁻³ hydrochloric
+acid for complete neutralisation.
+
+[QP 3]
+(h) Calculate the relative atomic mass, Ar, of X and suggest its identity.
+Ar of X = …
+identity of X …
+[2]
+
+[P2 评分标准 · MS 2]
+1(h) 28(.0) 1 2
+Si/silicon 1
+
+页图  pages/w16_23/qp02.png  pages/w16_23/qp03.png  pages/w16_23/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w16_23/Q2(a)(i)  |  9701/23 O/N 2016 Q2(a)(i)  |  3 分
+考纲  5.1
+考法  标准燃烧焓指标准态一摩尔物质完全燃烧
+同题  w16_21/Q2(a)(i)
+
+[共用条件 · QP 4]
+2 For many compounds the enthalpy change of formation cannot be calculated directly. An indirect
+method based on enthalpy changes of combustion can be used.
+The enthalpy change of combustion can be found by a calorimetry experiment in which the heat
+energy given off during combustion is used to heat a known mass of water and the temperature
+change recorded.
+
+[QP 4]
+(a) (i) Explain the meaning of the term standard enthalpy change of combustion.
+… [3]
+
+[P2 评分标准 · MS 3]
+2(a)(i) Enthalpy/energy/heat change when one mole of a substance 1 3
+Burns/combusts/reacts in excess oxygen 1
+OR
+Completely burns/combusts/reacts in oxygen
+under standard conditions 1
+
+页图  pages/w16_23/qp04.png  pages/w16_23/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w16_23/Q2(a)(ii)  |  9701/23 O/N 2016 Q2(a)(ii)  |  1 分
+考纲  5.1
+考法  乙醇完全燃烧耗三氧产两二氧化碳三水
+同题  w16_21/Q2(a)(ii)
+
+[共用条件 · QP 4]
+2 For many compounds the enthalpy change of formation cannot be calculated directly. An indirect
+method based on enthalpy changes of combustion can be used.
+The enthalpy change of combustion can be found by a calorimetry experiment in which the heat
+energy given off during combustion is used to heat a known mass of water and the temperature
+change recorded.
+
+[QP 4]
+(ii) Write the equation for the complete combustion of ethanol, C₂H₅OH.
+… [1]
+
+[P2 评分标准 · MS 3]
+2(a)(ii) C2H5OH + 3O2 → 2CO2 + 3H2O 1 1
+
+页图  pages/w16_23/qp04.png  pages/w16_23/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w16_23/Q2(b)(i)  |  9701/23 O/N 2016 Q2(b)(i)  |  1 分
+考纲  5.1
+考法  用水质量比热和温差算吸热焦耳数
+同题  w16_21/Q2(b)(i)
+
+[共用条件 · QP 4]
+2 For many compounds the enthalpy change of formation cannot be calculated directly. An indirect
+method based on enthalpy changes of combustion can be used.
+The enthalpy change of combustion can be found by a calorimetry experiment in which the heat
+energy given off during combustion is used to heat a known mass of water and the temperature
+change recorded.
+(b) In an experiment to determine the enthalpy change of combustion of ethanol, 0.23 g of ethanol
+was burned and the heat given off raised the temperature of 100 g of water by 16.3 °C.
+
+[QP 4]
+(i) Calculate the heat energy change, q, during the combustion of 0.23 g of ethanol.
+q = … J [1]
+
+[P2 评分标准 · MS 3]
+2(b)(i) 6813.4/6813/6810/6800 (J) 1 1
+
+页图  pages/w16_23/qp04.png  pages/w16_23/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w16_23/Q2(b)(ii)  |  9701/23 O/N 2016 Q2(b)(ii)  |  1 分
+考纲  5.1
+考法  按乙醇燃烧量换算每摩尔负千焦
+同题  w16_21/Q2(b)(ii)
+
+[共用条件 · QP 4]
+2 For many compounds the enthalpy change of formation cannot be calculated directly. An indirect
+method based on enthalpy changes of combustion can be used.
+The enthalpy change of combustion can be found by a calorimetry experiment in which the heat
+energy given off during combustion is used to heat a known mass of water and the temperature
+change recorded.
+(b) In an experiment to determine the enthalpy change of combustion of ethanol, 0.23 g of ethanol
+was burned and the heat given off raised the temperature of 100 g of water by 16.3 °C.
+
+[QP 4]
+(ii) Calculate the enthalpy change on burning 1 mole of ethanol. Include a sign in your answer.
+∆H = … kJ mol⁻¹ [1]
+
+[P2 评分标准 · MS 3]
+2(b)(ii) –1362.68/−1362.7/–1363/–1360/–1400 (kJ) 1 1
+
+页图  pages/w16_23/qp04.png  pages/w16_23/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w16_23/Q2(b)(iii)  |  9701/23 O/N 2016 Q2(b)(iii)  |  2 分
+考纲  5.1
+考法  散热及不完全燃烧使测得放热量偏小
+同题  w16_21/Q2(b)(iii)
+
+[共用条件 · QP 4]
+2 For many compounds the enthalpy change of formation cannot be calculated directly. An indirect
+method based on enthalpy changes of combustion can be used.
+The enthalpy change of combustion can be found by a calorimetry experiment in which the heat
+energy given off during combustion is used to heat a known mass of water and the temperature
+change recorded.
+(b) In an experiment to determine the enthalpy change of combustion of ethanol, 0.23 g of ethanol
+was burned and the heat given off raised the temperature of 100 g of water by 16.3 °C.
+
+[QP 4]
+(iii) Suggest two reasons why the value for the enthalpy change of combustion of ethanol
+determined by a simple laboratory calorimetry experiment is likely to be lower than the true
+value.
+… [2]
+
+[P2 评分标准 · MS 3]
+2(b)(iii) Any 2 from: 2
+heat/energy losses (to air and/or to the container/surroundings) 1
+incomplete combustion 1
+(volatile) ethanol evaporated
+ethanol is impure
+not all energy is lost as heat
+
+页图  pages/w16_23/qp04.png  pages/w16_23/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w16_23/Q2(c)(i)  |  9701/23 O/N 2016 Q2(c)(i)  |  3 分
+考纲  5.2
+考法  能量循环共用三份二氧化碳四份水为终点
+同题  w16_21/Q2(c)(i)
+
+[共用条件 · QP 4, 5]
+2 For many compounds the enthalpy change of formation cannot be calculated directly. An indirect
+method based on enthalpy changes of combustion can be used.
+The enthalpy change of combustion can be found by a calorimetry experiment in which the heat
+energy given off during combustion is used to heat a known mass of water and the temperature
+change recorded.
+(c) The table gives some enthalpy change of combustion values.
+substance enthalpy change of
+combustion / kJ mol⁻¹
+C(s) –393.5
+H₂(g) –285.8
+C₃H₇OH(l) –2021.0
+
+[QP 5]
+(i) Construct a labelled energy cycle to show how these values could be used to calculate the
+enthalpy change of formation of C₃H₇OH(l), ∆Hf.
+₁ ∆Hf
+3C(s) + 4H₂(g) + ₂O₂(g) C₃H₇OH(l)
+[3]
+
+[P2 评分标准 · MS 3]
+2(c)(i) 3
+1+1
+1
+
+页图  pages/w16_23/qp04.png  pages/w16_23/qp05.png  pages/w16_23/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w16_23/Q2(c)(ii)  |  9701/23 O/N 2016 Q2(c)(ii)  |  2 分
+考纲  5.2
+考法  产物生成焓总和减丙醇燃烧焓
+同题  w16_21/Q2(c)(ii)
+
+[共用条件 · QP 4, 5]
+2 For many compounds the enthalpy change of formation cannot be calculated directly. An indirect
+method based on enthalpy changes of combustion can be used.
+The enthalpy change of combustion can be found by a calorimetry experiment in which the heat
+energy given off during combustion is used to heat a known mass of water and the temperature
+change recorded.
+(c) The table gives some enthalpy change of combustion values.
+substance enthalpy change of
+combustion / kJ mol⁻¹
+C(s) –393.5
+H₂(g) –285.8
+C₃H₇OH(l) –2021.0
+
+[QP 5]
+(ii) Calculate the enthalpy change of formation, ∆Hf, of C₃H₇OH(l).
+∆Hf = … kJ mol⁻¹ [2]
+
+[P2 评分标准 · MS 4]
+2(c)(ii) ∆Hf + (−2021.0) = 3(−393.5) + 4(−285.8) 1 2
+∆Hf = −302.7 (kJmol⁻¹) 1
+
+页图  pages/w16_23/qp04.png  pages/w16_23/qp05.png  pages/w16_23/ms04.png
+
+────────────────────────────────────────────────────────────────────
+w16_23/Q3(a)(i)  |  9701/23 O/N 2016 Q3(a)(i)  |  2 分
+考纲  1.1
+考法  向下电子层增多使两条半径曲线上升
+同题  w16_21/Q3(a)(i)
+
+[共用条件 · QP 6]
+3 The elements in Group 2 and their compounds show various trends in their physical and chemical
+properties.
+(a) The graph below shows the radius values of the atoms and 2+ ions of the elements in Group 2.
+0.25
+0.20
+0.15
+radius/nm
+0.10
+0.05
+0
+Be Mg Ca Sr Ba Ra
+element
+
+[QP 6]
+(i) Explain why both lines show a steady increase in the values of the radii down the group.
+… [2]
+
+[P2 评分标准 · MS 4]
+3(a)(i) (Atoms/ ions become larger as) the number of (electron) shells increases (down the group) 1 2
+Increased distance of (outer) electrons (from the nucleus) 1
+OR
+Increased shielding results in weaker (nuclear) attraction/pull
+
+页图  pages/w16_23/qp06.png  pages/w16_23/ms04.png
+
+────────────────────────────────────────────────────────────────────
+w16_23/Q3(a)(ii)  |  9701/23 O/N 2016 Q3(a)(ii)  |  2 分
+考纲  1.1
+考法  阳离子失最外层故原子半径为上方虚线
+同题  w16_21/Q3(a)(ii)
+
+[共用条件 · QP 6]
+3 The elements in Group 2 and their compounds show various trends in their physical and chemical
+properties.
+(a) The graph below shows the radius values of the atoms and 2+ ions of the elements in Group 2.
+0.25
+0.20
+0.15
+radius/nm
+0.10
+0.05
+0
+Be Mg Ca Sr Ba Ra
+element
+
+[QP 6]
+(ii) State and explain which line represents the atomic radii and which represents the ionic
+radii.
+… [2]
+
+[P2 评分标准 · MS 4]
+3(a)(ii) top line/dotted line is atomic radii/bottom line/line with crosses is ionic radii (as atoms bigger than ions) 1 2
+Atom has one more shell (than corresponding ion) (ora) 1
+OR
+Atom loses two electrons/outer (shell) electrons/valency electrons (ora)
+OR
+Atom loses electrons and so (nuclear) attraction is stronger
+OR
+Nuclear charge in ion is greater than the electron(ic) charge (ora)
+OR
+Effective nuclear charge in ion is greater (ora)
+
+页图  pages/w16_23/qp06.png  pages/w16_23/ms04.png
+
+────────────────────────────────────────────────────────────────────
+w16_23/Q3(b)(i)  |  9701/23 O/N 2016 Q3(b)(i)  |  1 分
+考纲  10.1
+考法  热解棕气和助燃气体推硝酸根
+同题  w16_21/Q3(b)(i)
+
+[共用条件 · QP 6]
+3 The elements in Group 2 and their compounds show various trends in their physical and chemical
+properties.
+(b) L is a salt of a Group 2 element M.
+When L is heated strongly a brown gas is observed and a white solid remains.
+The white solid dissolves in water to form a colourless solution of the metal hydroxide M(OH)₂.
+Addition of dilute sulfuric acid to this colourless solution produces a dense white precipitate.
+
+[QP 6]
+(i) Identify the anion in salt L.
+… [1]
+
+[P2 评分标准 · MS 4]
+3(b)(i) Nitrate/Nitrate(V)/NO3⁻ 1 1
+
+页图  pages/w16_23/qp06.png  pages/w16_23/ms04.png
+
+────────────────────────────────────────────────────────────────────
+w16_23/Q3(b)(ii)  |  9701/23 O/N 2016 Q3(b)(ii)  |  1 分
+考纲  10.1
+考法  钡或锶离子与硫酸根沉淀写离子式
+同题  w16_21/Q3(b)(ii)
+
+[共用条件 · QP 6]
+3 The elements in Group 2 and their compounds show various trends in their physical and chemical
+properties.
+(b) L is a salt of a Group 2 element M.
+When L is heated strongly a brown gas is observed and a white solid remains.
+The white solid dissolves in water to form a colourless solution of the metal hydroxide M(OH)₂.
+Addition of dilute sulfuric acid to this colourless solution produces a dense white precipitate.
+
+[QP 7]
+(ii) Identify the element M and write an ionic equation for the formation of the white precipitate
+with sulfuric acid.
+M = …
+equation …
+[1]
+
+[P2 评分标准 · MS 4]
+3(b)(ii) Ba/barium OR Sr/Strontium 1
+Ba²⁺ + SO4²⁻ → BaSO4 OR Sr²⁺ + SO4²⁻ → SrSO4 1
+
+页图  pages/w16_23/qp06.png  pages/w16_23/qp07.png  pages/w16_23/ms04.png
+
+────────────────────────────────────────────────────────────────────
+w16_23/Q3(b)(iii)  |  9701/23 O/N 2016 Q3(b)(iii)  |  2 分
+考纲  10.1
+考法  由阳离子写二价硝酸盐再配平分解
+同题  w16_21/Q3(b)(iii)
+
+[共用条件 · QP 6]
+3 The elements in Group 2 and their compounds show various trends in their physical and chemical
+properties.
+(b) L is a salt of a Group 2 element M.
+When L is heated strongly a brown gas is observed and a white solid remains.
+The white solid dissolves in water to form a colourless solution of the metal hydroxide M(OH)₂.
+Addition of dilute sulfuric acid to this colourless solution produces a dense white precipitate.
+
+[QP 7]
+(iii) Give the formula of salt L and use it to write an equation for the thermal decomposition of
+salt L.
+formula of salt L …
+equation …
+[2]
+
+[P2 评分标准 · MS 5]
+3(b)(iii) Ba(NO3)2 OR Sr(NO3)2 1 2
+2Ba(NO3)2 → 2BaO + 4NO2 + O2 1
+OR
+2Sr(NO3)2 → 2SrO + 4NO2 + O2
+
+页图  pages/w16_23/qp06.png  pages/w16_23/qp07.png  pages/w16_23/ms05.png
+
+────────────────────────────────────────────────────────────────────
+w16_23/Q3(c)(i)  |  9701/23 O/N 2016 Q3(c)(i)  |  2 分
+考纲  10.1
+考法  碳酸根耗两氢离子氢氧根耗一个
+同题  w16_21/Q3(c)(i)
+
+[共用条件 · QP 6, 7]
+3 The elements in Group 2 and their compounds show various trends in their physical and chemical
+properties.
+(c) Calcium carbonate and calcium hydroxide can both be used in agriculture to neutralise acidic
+soils.
+
+[QP 7]
+(i) Write ionic equations for the neutralisation of acid by each of calcium hydroxide and
+calcium carbonate.
+calcium hydroxide …
+calcium carbonate …
+[2]
+
+[P2 评分标准 · MS 5]
+3(c)(i) H⁺ + OH⁻ → H2O OR Ca(OH)2 + 2H⁺ → Ca²⁺ + 2H2O 1 2
+2H⁺ + CO3²⁻ → CO2 + H2O OR CaCO3 + 2H⁺ → Ca²⁺ + CO2 + H2O 1
+OR H⁺ + CO3²⁻ → HCO3⁻ OR CaCO3 + H⁺ → Ca²⁺ + HCO3⁻
+
+页图  pages/w16_23/qp06.png  pages/w16_23/qp07.png  pages/w16_23/ms05.png
+
+────────────────────────────────────────────────────────────────────
+w16_23/Q3(c)(ii)  |  9701/23 O/N 2016 Q3(c)(ii)  |  2 分
+考纲  10.1
+考法  碳酸钙溶解度较小适于持续中和
+同题  w16_21/Q3(c)(ii)
+
+[共用条件 · QP 6, 7]
+3 The elements in Group 2 and their compounds show various trends in their physical and chemical
+properties.
+(c) Calcium carbonate and calcium hydroxide can both be used in agriculture to neutralise acidic
+soils.
+
+[QP 7]
+(ii) Suggest and explain why calcium carbonate is a better choice than calcium hydroxide for
+this purpose in areas of high rainfall.
+… [2]
+
+[P2 评分标准 · MS 5]
+3(c)(ii) Calcium carbonate is insoluble/less soluble (ora) 1 2
+Calcium carbonate is less likely to be/won’t get washed away (ora) 1
+OR
+Calcium carbonate lasts longer (ora)
+OR
+Calcium carbonate is less reactive/reacts more slowly (ora)
+
+页图  pages/w16_23/qp06.png  pages/w16_23/qp07.png  pages/w16_23/ms05.png
+
+────────────────────────────────────────────────────────────────────
+w16_23/Q3(d)  |  9701/23 O/N 2016 Q3(d)  |  2 分
+考纲  10.1
+考法  镁遇水与水蒸气产物不同
+同题  w16_21/Q3(d)
+
+[共用条件 · QP 6]
+3 The elements in Group 2 and their compounds show various trends in their physical and chemical
+properties.
+
+[QP 7]
+(d) Magnesium reacts with both cold water and steam.
+Give the formula of the magnesium-containing product of each of these reactions.
+with cold water …
+with steam …
+[2]
+
+[P2 评分标准 · MS 5]
+3(d) Mg(OH)2 1 2
+MgO 1
+
+页图  pages/w16_23/qp06.png  pages/w16_23/qp07.png  pages/w16_23/ms05.png
+
+────────────────────────────────────────────────────────────────────
+w16_23/Q4(a)(i)  |  9701/23 O/N 2016 Q4(a)(i)  |  1 分
+考纲  13.1
+考法  己烯从靠双键端编号甲基在四号
+同题  w16_21/Q4(a)(i)
+
+[共用条件 · QP 8]
+4 In each section of this question an organic compound is shown. For each compound give its name
+and answer the questions about it.
+(a) CH₃CH₂CH(CH₃)CH=CHCH₃
+
+[QP 8]
+(i) name … [1]
+
+[P2 评分标准 · MS 6]
+4(a)(i) 4-methylhex-2-ene 1 1
+
+页图  pages/w16_23/qp08.png  pages/w16_23/ms06.png
+
+────────────────────────────────────────────────────────────────────
+w16_23/Q4(a)(ii)  |  9701/23 O/N 2016 Q4(a)(ii)  |  1 分
+考纲  13.4
+考法  立体异构连接相同空间排列不同
+同题  w16_21/Q4(a)(ii)
+
+[共用条件 · QP 8]
+4 In each section of this question an organic compound is shown. For each compound give its name
+and answer the questions about it.
+(a) CH₃CH₂CH(CH₃)CH=CHCH₃
+
+[QP 8]
+(ii) This compound shows stereoisomerism.
+Define stereoisomerism.
+… [1]
+
+[P2 评分标准 · MS 6]
+4(a)(ii) (Molecules with the) same structural formula (and same molecular formula) with different arrangement of atoms/groups 1 1
+(in space)
+
+页图  pages/w16_23/qp08.png  pages/w16_23/ms06.png
+
+────────────────────────────────────────────────────────────────────
+w16_23/Q4(a)(iii)  |  9701/23 O/N 2016 Q4(a)(iii)  |  4 分
+考纲  13.4
+考法  一个手性中心乘两种顺反共四种
+同题  w16_21/Q4(a)(iii)
+
+[共用条件 · QP 8]
+4 In each section of this question an organic compound is shown. For each compound give its name
+and answer the questions about it.
+(a) CH₃CH₂CH(CH₃)CH=CHCH₃
+
+[QP 8]
+(iii) State and explain how many stereoisomers of this structure there are.
+… [4]
+
+[P2 评分标准 · MS 6]
+4(a)(iii) 4 1 4
+double-bond/alkene 1
+(2) different groups on each double-bonded carbon 1
+(one) chiral carbon (centre)/(one) carbon atom has 4 different groups attached/is asymmetric/is chiral 1
+
+页图  pages/w16_23/qp08.png  pages/w16_23/ms06.png
+
+────────────────────────────────────────────────────────────────────
+w16_23/Q4(b)(i)  |  9701/23 O/N 2016 Q4(b)(i)  |  1 分
+考纲  13.1
+考法  丁烯母链双键两碳各有一甲基
+同题  w16_21/Q4(b)(i)
+
+[共用条件 · QP 8]
+4 In each section of this question an organic compound is shown. For each compound give its name
+and answer the questions about it.
+(b) (CH₃)₂C=C(CH₃)₂
+
+[QP 8]
+(i) name … [1]
+
+[P2 评分标准 · MS 6]
+4(b)(i) 2,3-dimethylbut-2-ene 1 1
+
+页图  pages/w16_23/qp08.png  pages/w16_23/ms06.png
+
+────────────────────────────────────────────────────────────────────
+w16_23/Q4(b)(ii)  |  9701/23 O/N 2016 Q4(b)(ii)  |  1 分
+考纲  14.2
+考法  冷稀氧化双键两端各加羟基画键线式
+同题  w16_21/Q4(b)(ii)
+
+[共用条件 · QP 8]
+4 In each section of this question an organic compound is shown. For each compound give its name
+and answer the questions about it.
+(b) (CH₃)₂C=C(CH₃)₂
+
+[QP 8]
+(ii) Draw the skeletal formula of the organic product of the reaction of this compound with
+cold, dilute, acidified manganate(VII) ions.
+[1]
+
+[P2 评分标准 · MS 6]
+4(b)(ii) 1 1
+
+页图  pages/w16_23/qp08.png  pages/w16_23/ms06.png
+
+────────────────────────────────────────────────────────────────────
+w16_23/Q4(b)(iii)  |  9701/23 O/N 2016 Q4(b)(iii)  |  1 分
+考纲  14.2
+考法  对称烯热浓氧化断裂只得丙酮
+同题  w16_21/Q4(b)(iii)
+
+[共用条件 · QP 8]
+4 In each section of this question an organic compound is shown. For each compound give its name
+and answer the questions about it.
+(b) (CH₃)₂C=C(CH₃)₂
+
+[QP 8]
+(iii) Name the organic product of the reaction of this compound with hot, concentrated, acidified
+manganate(VII) ions.
+… [1]
+
+[P2 评分标准 · MS 6]
+4(b)(iii) Propanone 1 1
+
+页图  pages/w16_23/qp08.png  pages/w16_23/ms06.png
+
+────────────────────────────────────────────────────────────────────
+w16_23/Q4(b)(iv)  |  9701/23 O/N 2016 Q4(b)(iv)  |  1 分
+考纲  20.1
+考法  开双键画聚合链保留甲基支链
+同题  w16_21/Q4(b)(iv)
+
+[共用条件 · QP 8]
+4 In each section of this question an organic compound is shown. For each compound give its name
+and answer the questions about it.
+(b) (CH₃)₂C=C(CH₃)₂
+
+[QP 8]
+(iv) Draw the structure of part of a molecule of the addition polymer formed from this compound,
+showing exactly three repeat units.
+[1]
+
+[P2 评分标准 · MS 6]
+4(b)(iv) 1 1
+
+页图  pages/w16_23/qp08.png  pages/w16_23/ms06.png
+
+────────────────────────────────────────────────────────────────────
+w16_23/Q4(c)(i)  |  9701/23 O/N 2016 Q4(c)(i)  |  1 分
+考纲  13.1
+考法  三碳含双键母链二号接甲基
+同题  w16_21/Q4(c)(i)
+
+[共用条件 · QP 8, 9]
+4 In each section of this question an organic compound is shown. For each compound give its name
+and answer the questions about it.
+(c) (CH₃)₂C=CH₂
+
+[QP 9]
+(i) name … [1]
+
+[P2 评分标准 · MS 6]
+4(c)(i) (2-)methylprop(-1-)ene 1 1
+
+页图  pages/w16_23/qp08.png  pages/w16_23/qp09.png  pages/w16_23/ms06.png
+
+────────────────────────────────────────────────────────────────────
+w16_23/Q4(c)(ii)  |  9701/23 O/N 2016 Q4(c)(ii)  |  4 分
+考纲  14.2
+考法  甲基丙烯双键向氢画箭再加溴离子
+同题  w16_21/Q4(c)(ii)
+
+[共用条件 · QP 8, 9]
+4 In each section of this question an organic compound is shown. For each compound give its name
+and answer the questions about it.
+(c) (CH₃)₂C=CH₂
+
+[QP 9]
+(ii) Complete the mechanism for the reaction of this compound with hydrogen bromide.
+Include all necessary curly arrows, lone pairs, charges and partial charges.
+CH₃ CH₃
+H₃C C CH₂ H₃C C CH₃
+H Br
+Br⁻ 2-bromomethylpropane
+Br
+[4]
+
+[P2 评分标准 · MS 7]
+4(c)(ii) 4 4
+
+页图  pages/w16_23/qp08.png  pages/w16_23/qp09.png  pages/w16_23/ms07.png
+
+────────────────────────────────────────────────────────────────────
+w16_23/Q4(c)(iii)  |  9701/23 O/N 2016 Q4(c)(iii)  |  3 分
+考纲  14.2
+考法  三级碳正离子受三个甲基供电子更稳
+同题  w16_21/Q4(c)(iii)
+
+[共用条件 · QP 8, 9]
+4 In each section of this question an organic compound is shown. For each compound give its name
+and answer the questions about it.
+(c) (CH₃)₂C=CH₂
+
+[QP 9]
+(iii) Explain fully why 2-bromomethylpropane is the major product of this reaction while only
+relatively small amounts of 1-bromomethylpropane are produced.
+… [3]
+
+[P2 评分标准 · MS 7]
+4(c)(iii) (tertiary carbocat)ion/(tertiary) intermediate is/C+ with least number of hydrogen atoms bonded to it is more stable (than 1 3
+primary)
+due to (positive) inductive effect of three/more methyl groups (cf one)/three/more electron releasing methyl groups 1
+three/more electron donating methyl groups
+reducing charge (density) on C+ 1
+
+页图  pages/w16_23/qp08.png  pages/w16_23/qp09.png  pages/w16_23/ms07.png
+
+────────────────────────────────────────────────────────────────────
+w16_23/Q5(a)  |  9701/23 O/N 2016 Q5(a)  |  1 分
+考纲  13.1
+考法  有机转化图补画产物键线式
+同题  w16_21/Q5(a)
+
+[共用条件 · QP 10]
+5 A sequence of reactions is shown starting with an alcohol, C₃H₇OH.
+reaction 1 reaction 2
+CH₃CH₂CO₂H C₃H₇OH CH₃CH₂CHO
+reaction 3
+P
+
+[QP 10]
+(a) Draw the skeletal formula of the alcohol C₃H₇OH.
+[1]
+
+[P2 评分标准 · MS 8]
+5(a) 1 1
+
+页图  pages/w16_23/qp10.png  pages/w16_23/ms08.png
+
+────────────────────────────────────────────────────────────────────
+w16_23/Q5(b)  |  9701/23 O/N 2016 Q5(b)  |  2 分
+考纲  16.1
+考法  酸化重铬酸盐回流充分氧化成酸
+同题  w16_21/Q5(b)
+
+[共用条件 · QP 10]
+5 A sequence of reactions is shown starting with an alcohol, C₃H₇OH.
+reaction 1 reaction 2
+CH₃CH₂CO₂H C₃H₇OH CH₃CH₂CHO
+reaction 3
+P
+
+[QP 10]
+(b) State the reagents and conditions needed for reaction 1.
+… [2]
+
+[P2 评分标准 · MS 8]
+5(b) H⁺/Cr2O7²⁻ 1 2
+(heat under) reflux 1
+
+页图  pages/w16_23/qp10.png  pages/w16_23/ms08.png
+
+────────────────────────────────────────────────────────────────────
+w16_23/Q5(c)  |  9701/23 O/N 2016 Q5(c)  |  2 分
+考纲  16.1
+考法  酸化重铬酸盐加热及时蒸出醛
+同题  w16_21/Q5(c)
+
+[共用条件 · QP 10]
+5 A sequence of reactions is shown starting with an alcohol, C₃H₇OH.
+reaction 1 reaction 2
+CH₃CH₂CO₂H C₃H₇OH CH₃CH₂CHO
+reaction 3
+P
+
+[QP 10]
+(c) State the reagents and conditions needed for reaction 2.
+… [2]
+
+[P2 评分标准 · MS 8]
+5(c) H⁺/Cr2O7²⁻ 1 2
+(heat and) distil 1
+
+页图  pages/w16_23/qp10.png  pages/w16_23/ms08.png
+
+────────────────────────────────────────────────────────────────────
+w16_23/Q5(d)  |  9701/23 O/N 2016 Q5(d)  |  1 分
+考纲  18.2
+考法  丙酸与丙醇生成的酯命名
+同题  w16_21/Q5(d)
+
+[共用条件 · QP 10]
+5 A sequence of reactions is shown starting with an alcohol, C₃H₇OH.
+reaction 1 reaction 2
+CH₃CH₂CO₂H C₃H₇OH CH₃CH₂CHO
+reaction 3
+P
+
+[QP 10]
+(d) Name P, the organic product of reaction 3.
+… [1]
+
+[P2 评分标准 · MS 8]
+5(d) (1-)propyl propanoate 1 1
+
+页图  pages/w16_23/qp10.png  pages/w16_23/ms08.png

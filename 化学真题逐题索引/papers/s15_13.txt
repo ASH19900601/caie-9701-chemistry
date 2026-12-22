@@ -1,0 +1,843 @@
+9701/13 M/J 2015  |  P1  |  40 marks on QP
+QP  pdf/9701_s15_qp_13.pdf
+MS  pdf/9701_s15_ms_13.pdf
+题卷与 MS 由 PDF 文本层转写。结构式、弯箭头、上下标、分式、图谱及表格位置请核对页图。
+页码从 1 开始。页图路径相对索引根目录。〔数字〕为 MS 分值栏，题面分数保留原印刷值。
+
+────────────────────────────────────────────────────────────────────
+s15_13/Q1  |  9701/13 M/J 2015 Q1  |  1 分
+考纲  8.3
+考法  催化降低能垒增加有效碰撞
+
+[QP 2]
+1 The diagram shows the Boltzmann energy distribution curve for molecules of a mixture of two
+gases at a given temperature. For a reaction to occur the molecules must collide together with
+sufficient energy.
+number of
+molecules
+00
+Ea1 Ea2
+molecular energy
+Ea is used to represent the activation energy for the reaction between the gases. Of the two
+values shown, one is the activation energy for a catalysed reaction, the other for an uncatalysed
+reaction.
+Which statement about Ea1 is correct?
+A Ea1 corresponds to a catalysed reaction with fewer effective collisions than the uncatalysed
+reaction.
+B Ea1 corresponds to an uncatalysed reaction with fewer effective collisions than the catalysed
+reaction.
+C Ea1 corresponds to a catalysed reaction with a greater number of effective collisions than the
+uncatalysed reaction.
+D Ea1 corresponds to an uncatalysed reaction with a greater number of effective collisions than
+the catalysed reaction.
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s15_13/qp02.png  pages/s15_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s15_13/Q2  |  9701/13 M/J 2015 Q2  |  1 分
+考纲  4.1
+考法  恒温下压强体积积与物质的量成正比
+
+[QP 2]
+2 Which diagram shows the correct graph of pV against n for an ideal gas at constant temperature?
+A B C D
+pV pV pV pV
+00 n 00 n 00 n 00 n
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s15_13/qp02.png  pages/s15_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s15_13/Q3  |  9701/13 M/J 2015 Q3  |  1 分
+考纲  5.2
+考法  由乙烷生成焓反算实验燃烧焓
+
+[QP 3]
+3 A student performed an experiment to measure the enthalpy change of combustion of ethane.
+He used the following values for the standard enthalpy changes of combustion of carbon and
+hydrogen.
+carbon = –394kJmol⁻¹
+hydrogen = –286kJmol⁻¹
+He calculated the enthalpy change of formation of ethane to be –140kJmol⁻¹.
+What was his experimental value for the standard enthalpy change of combustion of ethane?
+A –2364kJmol⁻¹
+B –1506kJmol⁻¹
+C –1112kJmol⁻¹
+D –540kJmol⁻¹
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s15_13/qp03.png  pages/s15_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s15_13/Q4  |  9701/13 M/J 2015 Q4  |  1 分
+考纲  3.5
+考法  氨有孤对，三氟化硼为平面三角形
+
+[QP 3]
+4 Which pair has species with different shapes?
+A BeCl2 and CO2
+B CH4 and NH4⁺
+C NH3 and BF3
+D SCl2 and H2O
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s15_13/qp03.png  pages/s15_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s15_13/Q5  |  9701/13 M/J 2015 Q5  |  1 分
+考纲  6.1
+考法  比较单原子变价幅度，锰降五价
+
+[QP 3]
+5 In which reaction does an element have the largest change in oxidation number?
+A Cr2O7²⁻ + 6Fe²⁺ + 14H⁺ → 2Cr³⁺ + 6Fe³⁺ + 7H2O
+B 3OCl⁻ → ClO3⁻ + 2Cl⁻
+C 5Fe²⁺ + MnO4⁻ + 8H⁺ → 5Fe³⁺ + Mn²⁺ + 4H2O
+D PbO2 + Sn²⁺ + 4H⁺ → Sn⁴⁺ + Pb²⁺ + 2H2O
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s15_13/qp03.png  pages/s15_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s15_13/Q6  |  9701/13 M/J 2015 Q6  |  1 分
+考纲  3.6
+考法  乙醇分子间氢键提高沸点
+
+[QP 3]
+6 Which statement can be explained by intermolecular hydrogen bonding?
+A Ethanol has a higher boiling point than propane.
+B Hydrogen chloride has a higher boiling point than silane, SiH4.
+C Hydrogen iodide forms an acidic solution when dissolved in water.
+D Propanone has a higher boiling point than propane.
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s15_13/qp03.png  pages/s15_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s15_13/Q7  |  9701/13 M/J 2015 Q7  |  1 分
+考纲  5.2
+考法  一氧化碳与甲醇燃烧焓和减乙酸值
+
+[QP 4]
+7 Carbon monoxide and methanol can react together to form ethanoic acid.
+CO(g) + CH3OH(l) CH3CO2H(l)
+Standard enthalpy changes of combustion are given in the table.
+compound standard enthalpy change
+of combustion,
+CO –283.0kJmol⁻¹
+CH3OH –726.0kJmol⁻¹
+CH3CO2H –874.1kJmol⁻¹
+What is the value for for the reaction between carbon monoxide and methanol?
+A –1883.1kJmol⁻¹
+B –134.9kJmol⁻¹
+C +134.9kJmol⁻¹
+D +1883.1kJmol⁻¹
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s15_13/qp04.png  pages/s15_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s15_13/Q8  |  9701/13 M/J 2015 Q8  |  1 分
+考纲  8.1
+考法  酯水解生成甲醇浓度上升渐趋平台
+
+[QP 5]
+8 The following reaction was carried out.
+HCO2CH3(aq) + NaOH(aq) → HCO2Na(aq) + CH3OH(aq)
+The concentration of methanol, [CH3OH(aq)], was measured with time, t.
+Which graph shows the relationship between [CH3OH(aq)] and t?
+A B
+[CH₃OH(aq)] [CH₃OH(aq)]
+0 0
+0 t 0 t
+C D
+[CH₃OH(aq)] [CH₃OH(aq)]
+0 0
+0 t 0 t
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s15_13/qp05.png  pages/s15_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s15_13/Q9  |  9701/13 M/J 2015 Q9  |  1 分
+考纲  X
+考法  盐水电解隔膜防氯气与烧碱反应
+
+[QP 5]
+9 Brine is concentrated aqueous sodium chloride. Brine is electrolysed in a diaphragm cell.
+What is the purpose of the diaphragm?
+A to prevent Cl2 reacting with H2
+B to prevent HCl reacting with Na
+C to prevent NaOH reacting with Cl2
+D to prevent NaOH reacting with HCl
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s15_13/qp05.png  pages/s15_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s15_13/Q10  |  9701/13 M/J 2015 Q10  |  1 分
+考纲  2.4
+考法  从耗氧量和金属质量反推钙
+
+[QP 6]
+10 Use of the Data Booklet is relevant to this question.
+1.00g of a metallic element reacts completely with 300cm³ of oxygen at 298K and 1atm
+pressure to form an oxide which contains O²⁻ ions.
+The volume of one mole of gas at this temperature and pressure is 24.0dm³.
+What could be the identity of the metal?
+A calcium
+B magnesium
+C potassium
+D sodium
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s15_13/qp06.png  pages/s15_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s15_13/Q11  |  9701/13 M/J 2015 Q11  |  1 分
+考纲  4.1
+考法  由充气增重和状态方程求气体摩尔质量
+
+[QP 6]
+11 Use of the Data Booklet is relevant to this question.
+The gas laws can be summarised in the ideal gas equation below.
+pV = nRT
+When an evacuated tube of volume 400cm³ is filled with gas at 300K and 101kPa, the mass of
+the tube increases by 0.65g.
+Assume the gas behaves as an ideal gas.
+What could be the identity of the gas?
+A argon
+B helium
+C krypton
+D neon
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s15_13/qp06.png  pages/s15_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s15_13/Q12  |  9701/13 M/J 2015 Q12  |  1 分
+考纲  9.2
+考法  氧化钠加水形成强碱溶液
+
+[QP 6]
+12 Which oxide will produce the solution with the highest pH when it is mixed with water?
+A Al2O3 B CO2 C Na2O D SO2
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s15_13/qp06.png  pages/s15_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s15_13/Q13  |  9701/13 M/J 2015 Q13  |  1 分
+考纲  X
+考法  活泼钡用熔融氯化物电解制取
+
+[QP 6]
+13 Barium is a more reactive metal than aluminium.
+Which method could be suitable for the extraction of barium?
+A electrolysing aqueous barium chloride
+B electrolysing molten barium chloride
+C reducing barium oxide with aluminium
+D reducing barium oxide with carbon
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s15_13/qp06.png  pages/s15_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s15_13/Q14  |  9701/13 M/J 2015 Q14  |  1 分
+考纲  3.4
+考法  三甲胺向缺电子铝提供孤对
+
+[QP 7]
+14 The compound (CH3)3NAlCl3 has a simple molecular structure.
+Which statement about (CH3)3NAlCl3 is correct?
+A (CH3)3NAlCl3 molecules attract each other by hydrogen bonds.
+B The Al atom has an incomplete valance shell of electrons.
+C The bonds around the Al atom are planar.
+D The molecules contain coordinate and covalent bonding
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s15_13/qp07.png  pages/s15_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s15_13/Q15  |  9701/13 M/J 2015 Q15  |  1 分
+考纲  9.2
+考法  反推遇水不产生氯化氢白雾的氯化镁
+
+[QP 7]
+15 The labels had become detached from four bottles in the laboratory. A student realised that the
+contents of one of them could easily be identified, because on addition of water it would not give
+fumes of hydrogen chloride.
+Which did not give the HCl fumes?
+A Al2Cl6 B MgCl2 C PCl5 D SiCl4
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s15_13/qp07.png  pages/s15_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s15_13/Q16  |  9701/13 M/J 2015 Q16  |  1 分
+考纲  12.1
+考法  接触法催化剂中钒为正五价
+
+[QP 7]
+16 Transition elements and their compounds are widely used as catalysts.
+What is the identity and what is the oxidation number of the element present in the catalyst used
+in the Contact process?
+element oxidation number
+A iron 0
+B iron +3
+C vanadium 0
+D vanadium +5
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s15_13/qp07.png  pages/s15_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s15_13/Q17  |  9701/13 M/J 2015 Q17  |  1 分
+考纲  1.1
+考法  等电子粒子核电荷越大半径越小
+
+[QP 7]
+17 This question refers to isolated gaseous species.
+The species F⁻, Ne and Na⁺ are isoelectronic. This means they have the same number of
+electrons.
+In which order do their radii increase?
+smallest largest
+A Na⁺ F⁻ Ne
+B F⁻ Ne Na⁺
+C Na⁺ Ne F⁻
+D Ne F⁻ Na⁺
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s15_13/qp07.png  pages/s15_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s15_13/Q18  |  9701/13 M/J 2015 Q18  |  1 分
+考纲  10.1
+考法  类比镁推断碳酸锂热解产物
+
+[QP 8]
+18 Due to their similar ionic radii, the reactions of lithium and magnesium and their corresponding
+compounds are very similar.
+Which statement about the reactions of lithium or its compounds can be predicted from this
+statement?
+A Lithium burns very slowly in oxygen.
+B Lithium carbonate decomposes on heating in a blue Bunsen burner flame, forming lithium
+oxide and carbon dioxide.
+C Lithium nitrate decomposes on heating, forming lithium nitrite, LiNO2, and oxygen.
+D Lithium reacts very violently with cold water, liberating hydrogen.
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s15_13/qp08.png  pages/s15_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s15_13/Q19  |  9701/13 M/J 2015 Q19  |  1 分
+考纲  11.3
+考法  银盐和硫酸盐沉淀后辨认滤液余离子
+
+[QP 8]
+19 Two separate tests were carried out on an aqueous solution of a salt which contains only two
+ions.
+In each test, the resulting mixtures were filtered and the filtrate solution was collected.
+reagent result filtrate collected
+test 1 aqueous silver nitrate yellow precipitate forms
+solution P
+acidified with dilute nitric acid
+test 2 dilute sulfuric acid white precipitate forms solution Q
+Which ions are present in the filtrates?
+solution P solution Q
+A Ba²⁺(aq) Cl⁻(aq)
+B Ba²⁺(aq) I⁻(aq)
+C Mg²⁺(aq) Cl⁻(aq)
+D Mg²⁺(aq) I⁻(aq)
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s15_13/qp08.png  pages/s15_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s15_13/Q20  |  9701/13 M/J 2015 Q20  |  1 分
+考纲  16.1
+考法  同时能被氧化和与钠放氢的仲醇
+
+[QP 8]
+20 An organic compound Z
+● is oxidised by hot acidified potassium manganate(VII),
+● reacts with sodium to give hydrogen.
+What could be compound Z?
+A (CH3)3COH
+B CH3CH2CH2CHO
+C CH3CH2CH(OH)CH3
+D CH3CH2COCH3
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s15_13/qp08.png  pages/s15_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s15_13/Q21  |  9701/13 M/J 2015 Q21  |  1 分
+考纲  13.3
+考法  数酯分子σ键时补齐氢并单计重键
+
+[QP 9]
+21 The diagram shows a molecule that has σ bonds and π bonds.
+O
+CH₂ CH CH₂ C O CH₂ CH CH₂
+How many σ bonds are present in this molecule?
+A 15 B 17 C 18 D 21
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s15_13/qp09.png  pages/s15_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s15_13/Q22  |  9701/13 M/J 2015 Q22  |  1 分
+考纲  15.1
+考法  碘离子取代伯卤代烷时保留骨架
+
+[QP 9]
+22 The Finkelstein reaction occurs when NaI in propanone reacts with a chloroalkane or
+bromoalkane. The halogen is directly replaced by I and the reaction only works for primary
+halogenoalkanes.
+Which halogenoalkane would produce compound X?
+I
+compound X
+A (CH3)2CHCH(CH3)CH2CH2Br
+B (CH3)2CHCH(CH3)CH2Br
+C (CH3)2CHCH2CH2CH(CH3)Cl
+D (CH3)2CHCH2CH(CH3)CH2Cl
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s15_13/qp09.png  pages/s15_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s15_13/Q23  |  9701/13 M/J 2015 Q23  |  1 分
+考纲  18.2
+考法  酯酸解按酰氧键拆分为乙酸和支链醇
+
+[QP 9]
+23 An ester P with a fruity odour has the following structural formula.
+O
+CH₃C
+OCH₂CH₂CH(CH₃)₂
+Which compounds are produced when P is hydrolysed using hydrochloric acid?
+A CH3COCl and (CH3)2CHCH2CH2OH
+B CH3CHO and (CH3)2CHCH2CH2OH
+C CH3CO2H and (CH3)2CHCH2CH2CHO
+D CH3CO2H and (CH3)2CHCH2CH2OH
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s15_13/qp09.png  pages/s15_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s15_13/Q24  |  9701/13 M/J 2015 Q24  |  1 分
+考纲  17.1
+考法  含烯键环酮不能还原斐林试剂
+
+[QP 10]
+24 The naturally-occurring molecule civetone is found in a gland of the African civet cat and has
+been used in perfumery.
+CH₂ CH₂
+CH CH CH²
+H₂C ₂ ₂
+H C C O
+2
+CH CH2
+HC CH₂
+CH₂ H₂C
+H₂C CH₂
+CH₂
+civetone
+Which reagent will not react with civetone?
+A 2,4-dinitrophenylhydrazine reagent
+B Fehling’s reagent
+C hydrogen bromide
+D sodium tetrahydridoborate(III), NaBH4
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s15_13/qp10.png  pages/s15_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s15_13/Q25  |  9701/13 M/J 2015 Q25  |  1 分
+考纲  21.1 · 16.1 · 18.2
+考法  五碳伯醇氧化后与仲丁醇酯化
+
+[QP 10]
+25 Compound X, C5H12O, is oxidised by acidified sodium dichromate(VI) to compound Y.
+Compound Y reacts with butan-2-ol in the presence of a little concentrated sulfuric acid to give
+liquid Z.
+What could be the formula of Z?
+A CH3(CH2)3CO2CH(CH3)CH2CH3
+B CH3(CH2)3CO2(CH2)3CH3
+C CH3(CH2)2CO2CH(CH3)CH2CH3
+D (CH3)2CHCH2CO2C(CH3)3
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s15_13/qp10.png  pages/s15_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s15_13/Q26  |  9701/13 M/J 2015 Q26  |  1 分
+考纲  21.1 · 14.1 · 15.1 · 14.2
+考法  支链烷氯代再消去得异丁烯强氧化成丙酮和二氧化碳
+
+[QP 11]
+26 Alkane X has molecular formula C4H10.
+X reacts with Cl2(g) in the presence of sunlight to produce only two different monochloroalkanes,
+C4H9Cl. Both of these monochloroalkanes produce the same alkene Y, and no other organic
+products, when they are treated with hot ethanolic KOH.
+What is produced when Y is treated with hot concentrated acidified KMnO4?
+A CO2 and CH3CH2CO2H
+B CO2 and CH3COCH3
+C HCO2H and CH3COCH3
+D CH3CO2H only
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s15_13/qp11.png  pages/s15_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s15_13/Q27  |  9701/13 M/J 2015 Q27  |  1 分
+考纲  13.4
+考法  阿斯巴甜找两个连接四种基团的碳
+
+[QP 11]
+27 The compound aspartame is widely used as a sweetener in ‘diet’ soft drinks.
+CH₃
+O O
+O
+HO C₆H₅
+NH
+O NH₂
+aspartame
+Aspartame is chiral. (There are no chiral carbon atoms in C6H5.)
+How many chiral carbon atoms are present in a molecule of aspartame?
+A 1 B 2 C 3 D 4
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s15_13/qp11.png  pages/s15_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s15_13/Q28  |  9701/13 M/J 2015 Q28  |  1 分
+考纲  15.1
+考法  叔溴代烷水解双峰之间为碳正离子
+
+[QP 12]
+28 A tertiary bromoalkane, indicated here by C–Br , reacts with aqueous NaOH. The mechanism
+has the reaction pathway below.
+X
+Y
+energy C–Br + OH
+C–OH + Br
+extent of reaction
+Which point in the diagram is correctly identified?
+A X is C+
+–
+B X is HO C Br
+C Y is C+
+–
+D Y is HO C Br
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s15_13/qp12.png  pages/s15_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s15_13/Q29  |  9701/13 M/J 2015 Q29  |  1 分
+考纲  15.1
+考法  碳卤键强度决定水解释银盐速率
+
+[QP 12]
+29 Four drops of 1-chlorobutane, 1-bromobutane and 1-iodobutane were put separately into three
+test-tubes containing 1.0cm³ of aqueous silver nitrate at 60°C.
+In each case, a hydrolysis reaction occurred. R represents the butane chain C4H9 and X the
+halogen atom.
+H2O(l) + R–X(l) + Ag⁺(aq) → R–OH(aq) + AgX(s) + H⁺(aq)
+The rate of formation of cloudiness in the test-tubes was in the order RCl < RBr < RI.
+Why is this?
+A The bond energy of R–X decreases from RCl to RI.
+B The first ionisation energy of the halogen decreases from Cl to I.
+C The solubility of AgX(s) decreases from AgCl to AgI.
+D The R–X bond polarity decreases from RCl to RI.
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s15_13/qp12.png  pages/s15_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s15_13/Q30  |  9701/13 M/J 2015 Q30  |  1 分
+考纲  16.1
+考法  苹果酸中重铬酸盐只氧化醇羟基
+
+[QP 13]
+30 Malic acid occurs in apples.
+OH
+H C CH₂CO₂H
+CO₂H
+malic acid
+Under suitable conditions, which substance will react with only one of the –OH groups in the
+malic acid molecule?
+A Cr2O7²⁻/H⁺(aq)
+B Na(s)
+C NaOH(aq)
+D PCl5(s)
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s15_13/qp13.png  pages/s15_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s15_13/Q31  |  9701/13 M/J 2015 Q31  |  1 分
+考纲  1.2
+考法  锝离子失电子后核子数不变
+
+[共用条件 · QP 14]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 14]
+31 The technetium-99 isotope, ⁹⁹Tc, is radioactive and has been found in lobsters and seaweed near
+to nuclear fuel reprocessing plants.
+Which statements about an atom of ⁹⁹Tc are correct?
+1 It has 13 fewer protons than neutrons.
+2 It forms ⁹⁹Tc²⁺ which has 45 electrons.
+3 It has 56 nucleons.
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s15_13/qp14.png  pages/s15_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s15_13/Q32  |  9701/13 M/J 2015 Q32  |  1 分
+考纲  3.7
+考法  氮气三对共用电子且两端各有孤对
+
+[共用条件 · QP 14]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 14]
+32 Nitrogen exists in air as covalently bonded diatomic molecules, N2.
+Which features are present in one N2 molecule?
+1 three π bonds
+2 three shared pairs of electrons
+3 two lone pairs of electrons
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s15_13/qp14.png  pages/s15_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s15_13/Q33  |  9701/13 M/J 2015 Q33  |  1 分
+考纲  6.1
+考法  亚硝酸根酸化发生氮歧化
+
+[共用条件 · QP 14]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 14]
+33 When dilute acid is added to an aqueous solution containing nitrite ions, NO2⁻, a mixture of gases
+is produced.
+2H⁺(aq) + 2NO2⁻(aq) → H2O(l) + NO(g) + NO2(g)
+Which statements correctly describe the process?
+1 Some nitrogen atoms are oxidised and some nitrogen atoms are reduced.
+2 The H⁺(aq) ion is oxidised by NO2⁻(aq).
+3 The H⁺(aq) ion acts as a catalyst.
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s15_13/qp14.png  pages/s15_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s15_13/Q34  |  9701/13 M/J 2015 Q34  |  1 分
+考纲  3.6
+考法  区分水的氢键效应与分子内键角
+
+[共用条件 · QP 14]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 15]
+34 Which physical properties are due to hydrogen bonding between water molecules?
+1 Water has a higher boiling point than H2S.
+2 Ice floats on water.
+3 The H−O−H bond angle in water is approximately 104°.
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s15_13/qp14.png  pages/s15_13/qp15.png  pages/s15_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s15_13/Q35  |  9701/13 M/J 2015 Q35  |  1 分
+考纲  12.1
+考法  大气氧化循环辨别氮氧化物角色
+
+[共用条件 · QP 14]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 15]
+35 Under atmospheric conditions, in which transformations is sulfur dioxide involved as either a
+reagent or a catalyst?
+1 NO2 to NO
+2 NO to NO2
+3 CO to CO2
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s15_13/qp14.png  pages/s15_13/qp15.png  pages/s15_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s15_13/Q36  |  9701/13 M/J 2015 Q36  |  1 分
+考纲  11.1
+考法  由卤族趋势预测砹为深色双原子固体
+
+[共用条件 · QP 14]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 15]
+36 The element astatine, At, is below iodine in Group VII of the Periodic Table.
+Which statements concerning At can be predicted to be correct?
+1 At2 reacts with hydrogen more slowly than I2 does.
+2 At⁻ ions react with I2(aq) to form At2 molecules.
+3 At2 is a dark coloured solid at room temperature.
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s15_13/qp14.png  pages/s15_13/qp15.png  pages/s15_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s15_13/Q37  |  9701/13 M/J 2015 Q37  |  1 分
+考纲  13.4
+考法  六溴环烷逐个比较取代碳两侧环路径
+
+[共用条件 · QP 14]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 15]
+37 The diagram shows a molecule of a compound used as a flame retardant.
+Br
+Br
+Br
+Br Br
+Br
+Which statements about this structure are correct?
+1 Each brominated C atom is chiral.
+2 The molecular formula is C12H20Br6.
+3 The C–C–C bond angles are all 120°.
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s15_13/qp14.png  pages/s15_13/qp15.png  pages/s15_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s15_13/Q38  |  9701/13 M/J 2015 Q38  |  1 分
+考纲  17.1 · 19.2
+考法  丙醛加氰化氢形成碳碳和氧氢键
+
+[共用条件 · QP 16]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 16]
+38 Which changes in bonding occur during the reaction of propanal and hydrogen cyanide?
+1 A carbon-hydrogen bond is broken.
+2 An oxygen-hydrogen bond is formed.
+3 A carbon-carbon bond is formed.
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s15_13/qp16.png  pages/s15_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s15_13/Q39  |  9701/13 M/J 2015 Q39  |  1 分
+考纲  13.2 · 6.1 · 17.1 · 14.2 · 14.1
+考法  醛还原斐林烯加溴与烷氯代均有氧化数变化
+
+[共用条件 · QP 16]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 16]
+39 Which pairs of reagents will react together in a redox reaction?
+1 CH3CHO + Fehling’s reagent
+2 C2H4 + Br2(aq)
+3 CH4 + Cl2(g)
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s15_13/qp16.png  pages/s15_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s15_13/Q40  |  9701/13 M/J 2015 Q40  |  1 分
+考纲  15.1
+考法  烯丙基溴能水解且可自由基取代
+
+[共用条件 · QP 16]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 16]
+40 Which types of reaction are undergone by CH2BrCHCH2?
+1 hydrolysis
+2 free radical substitution
+3 nucleophilic addition
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s15_13/qp16.png  pages/s15_13/ms02.png

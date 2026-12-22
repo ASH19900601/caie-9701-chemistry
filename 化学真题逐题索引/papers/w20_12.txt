@@ -1,0 +1,792 @@
+9701/12 O/N 2020  |  P1  |  40 marks on QP
+QP  pdf/9701_w20_qp_12.pdf
+MS  pdf/9701_w20_ms_12.pdf
+题卷与 MS 由 PDF 文本层转写。结构式、弯箭头、上下标、分式、图谱及表格位置请核对页图。
+页码从 1 开始。页图路径相对索引根目录。〔数字〕为 MS 分值栏，题面分数保留原印刷值。
+
+────────────────────────────────────────────────────────────────────
+w20_12/Q1  |  9701/12 O/N 2020 Q1  |  1 分
+考纲  6.1
+考法  硫代硫酸根求平均硫氧化数
+
+[QP 2]
+1 What is the average oxidation number of sulfur in each compound?
+Ca(HSO3)2 Na2S2O3
+A 4 2
+B 4 4
+C 6 2
+D 6 4
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/w20_12/qp02.png  pages/w20_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w20_12/Q2  |  9701/12 O/N 2020 Q2  |  1 分
+考纲  2.4
+考法  矿石品位再乘锰质量分数
+
+[QP 2]
+2 An ore of manganese contains 4% by mass of MnO2 and no other manganese compound.
+Which mass of manganese would be obtained from 1 tonne of this ore?
+A 25.3kg B 40.0kg C 63.3kg D 632kg
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/w20_12/qp02.png  pages/w20_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w20_12/Q3  |  9701/12 O/N 2020 Q3  |  1 分
+考纲  1.3
+考法  磷基态占据轨道排除第二层不存在的d轨道
+
+[QP 2]
+3 Which atomic orbitals are occupied in an atom of phosphorus?
+A 1p2s2p B 2s2p2d C 2s2p3s D 2p3s3d
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/w20_12/qp02.png  pages/w20_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w20_12/Q4  |  9701/12 O/N 2020 Q4  |  1 分
+考纲  13.3
+考法  四处双键对应八个平面三角碳
+
+[QP 2]
+4 The structure of compound A is shown.
+compound A
+CH₃ CH₃
+CH CH C CH C CH CH₂OH
+CH₃ CH₃
+Some of the carbon atoms in compound A have a tetrahedral arrangement of bonds.
+Some of the carbon atoms in compound A have a trigonal planar arrangement of bonds.
+How many carbon atoms are there of each type?
+tetrahedral trigonal planar
+A 5 12
+B 8 8
+C 9 6
+D 9 8
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/w20_12/qp02.png  pages/w20_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w20_12/Q5  |  9701/12 O/N 2020 Q5  |  1 分
+考纲  2.4
+考法  氧化铝氧化镁耗酸量分别配比
+
+[QP 3]
+5 A white powder is known to be a mixture of magnesium oxide and aluminium oxide.
+100cm³ of 2moldm⁻³ NaOH(aq) is just enough to dissolve the aluminium oxide in x grams of the
+mixture.
+The reaction is shown.
+Al2O3 + 2OH⁻ + 3H2O → 2Al(OH)4⁻
+800cm³ of 2moldm⁻³ HCl(aq) is just enough to dissolve all of the oxide in x grams of the mixture.
+The reactions are shown.
+Al2O3 + 6H⁺ → 2Al³⁺ + 3H2O
+MgO + 2H⁺ → Mg²⁺ + H2O
+How many moles of each oxide are present in x grams of the mixture?
+aluminium magnesium
+oxide oxide
+A 0.05 0.25
+B 0.05 0.50
+C 0.10 0.25
+D 0.10 0.50
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/w20_12/qp03.png  pages/w20_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w20_12/Q6  |  9701/12 O/N 2020 Q6  |  1 分
+考纲  4.1
+考法  比较气体偏离理想直线程度
+
+[QP 3]
+6 A graph of pV against T is shown for a fixed mass of gas. (p = pressure, V = volume and
+T = temperature in K.)
+pV
+T
+Which gas gives this graph over the widest range of temperatures and pressures?
+A hydrogen, H2
+B hydrogen chloride, HCl
+C hydrogen fluoride, HF
+D oxygen, O2
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/w20_12/qp03.png  pages/w20_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w20_12/Q7  |  9701/12 O/N 2020 Q7  |  1 分
+考纲  4.1
+考法  氦气球质量换摩尔再换体积单位
+
+[QP 4]
+7 A weather balloon is filled with 12.0kg helium. The weather balloon reaches a height of 20km,
+the pressure inside the balloon is 6000Pa and the temperature is 216K.
+What is the volume of the weather balloon at this height, correct to three significant figures?
+A 897dm³ B 1790dm³ C 897000dm³ D 1790000 dm³
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/w20_12/qp04.png  pages/w20_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w20_12/Q8  |  9701/12 O/N 2020 Q8  |  1 分
+考纲  5.1
+考法  比较焓变正负注意水合放热
+
+[QP 4]
+8 Which pair of enthalpy changes will always share the same sign (i.e. both are always exothermic
+or both are always endothermic)?
+A enthalpy change of atomisation and enthalpy change of neutralisation
+B enthalpy change of atomisation and enthalpy change of solution
+C enthalpy change of combustion and enthalpy change of hydration
+D enthalpy change of solution and enthalpy change of hydration
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/w20_12/qp04.png  pages/w20_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w20_12/Q9  |  9701/12 O/N 2020 Q9  |  1 分
+考纲  6.1
+考法  二氧化氯遇碱氯元素歧化
+
+[QP 4]
+9 Chlorine dioxide, ClO2, reacts with sodium hydroxide in the reaction shown.
+2ClO2 + 2OH⁻ → ClO2⁻ + ClO3⁻ + H2O
+Which statement correctly describes this redox reaction?
+A Chlorine atoms are oxidised and oxygen atoms are reduced.
+B Chlorine atoms are reduced and oxygen atoms are oxidised.
+C Some chlorine atoms are oxidised and some chlorine atoms are reduced.
+D Some oxygen atoms are oxidised and some oxygen atoms are reduced.
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/w20_12/qp04.png  pages/w20_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w20_12/Q10  |  9701/12 O/N 2020 Q10  |  1 分
+考纲  7.1
+考法  三氧化硫平衡反求二氧化硫分压
+
+[QP 4]
+10 Sulfur dioxide and oxygen react to form sulfur trioxide. The reaction is reversible.
+2SO2(g) + O2(g) 2SO3(g) Kp = 2.96 × 10⁻⁹Pa⁻¹ at 700°C
+The reaction is allowed to reach equilibrium at 700°C. The partial pressure of O2(g) is 375kPa
+and the partial pressure of SO3(g) is 20.3kPa.
+What is the partial pressure of SO2(g)?
+A 19.3kPa B 609kPa C 18300kPa D 609000kPa
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/w20_12/qp04.png  pages/w20_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w20_12/Q11  |  9701/12 O/N 2020 Q11  |  1 分
+考纲  7.1
+考法  合成氨移出产物判断平衡移动
+
+[QP 5]
+11 Ammonia is made by the Haber process. The reactants are nitrogen and hydrogen.
+N2(g) + 3H2(g) 2NH3(g) ∆H is negative
+What will increase the rate of the forward reaction?
+A adding argon to the mixture but keeping the total volume constant
+B decreasing the temperature
+C increasing the total pressure by reducing the total volume at constant temperature
+D removing ammonia as it is made but keeping the total volume of the mixture the same
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/w20_12/qp05.png  pages/w20_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w20_12/Q12  |  9701/12 O/N 2020 Q12  |  1 分
+考纲  9.2
+考法  两性巨型晶格氧化物辨铝
+
+[QP 5]
+12 Element X, in Period 3, has the following properties.
+● Its oxide has a giant structure.
+● It forms covalent bonds with chlorine.
+● Its oxide will neutralise HCl(aq).
+What is element X?
+A Mg B Al C Si D P
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/w20_12/qp05.png  pages/w20_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w20_12/Q13  |  9701/12 O/N 2020 Q13  |  1 分
+考纲  10.1
+考法  钡焰绿色且氢氧化物强碱性
+
+[QP 5]
+13 Which row could refer to barium metal and barium hydroxide?
+colour seen pH of a saturated
+when the metal solution of
+is burnt in O2 the hydroxide
+A green flame 8
+B green flame 13
+C white flame 8
+D white flame 13
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/w20_12/qp05.png  pages/w20_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w20_12/Q14  |  9701/12 O/N 2020 Q14  |  1 分
+考纲  11.3
+考法  卤化银加氨络合改变溶解平衡
+
+[QP 6]
+14 AgNO3(aq) is added to a solution of a halide ion, X⁻(aq), and aqueous ammonia is then added.
+The ionic equations for the two reactions that occur are shown.
+Ag⁺(aq) + X⁻(aq) AgX(s) equilibrium 1
+Ag⁺(aq) + 2NH3(aq) Ag(NH3)2⁺(aq) equilibrium 2
+Which statement is correct?
+A The position of equilibrium 1 lies to the left when X⁻ = I⁻.
+B Increasing the concentration of ammonia causes the position of equilibrium 1 to move to the
+left.
+C Kc for equilibrium 2 is larger when X⁻ = Cl⁻ than when X⁻ = I⁻.
+D Equilibrium 2 is a redox reaction.
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/w20_12/qp06.png  pages/w20_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w20_12/Q15  |  9701/12 O/N 2020 Q15  |  1 分
+考纲  7.2
+考法  水向氨提供质子充当酸
+
+[QP 6]
+15 Water and ammonia take part in a reaction that produces the ammonium ion.
+Which statement about this reaction is correct?
+A The ammonia molecule and the ammonium ion do not have dipole moments.
+B The bond angle changes from 109.5° in the ammonia molecule to 107° in the ammonium ion.
+C The reaction is a redox reaction.
+D The water is acting as an acid.
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/w20_12/qp06.png  pages/w20_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w20_12/Q16  |  9701/12 O/N 2020 Q16  |  1 分
+考纲  9.3
+考法  由镁类推锂化合物反应
+
+[QP 6]
+16 Due to their similar ionic radii, the reactions of lithium and magnesium and their corresponding
+compounds are very similar.
+Which statement about the reactions of lithium or its compounds can be predicted from this
+statement?
+A Lithium burns very slowly in oxygen.
+B Lithium carbonate decomposes on heating in a blue Bunsen burner flame, forming lithium
+oxide and carbon dioxide.
+C Lithium nitrate decomposes on heating, forming lithium nitrite, LiNO2, and oxygen.
+D Lithium reacts very violently with cold water, producing hydrogen.
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/w20_12/qp06.png  pages/w20_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w20_12/Q17  |  9701/12 O/N 2020 Q17  |  1 分
+考纲  11.3
+考法  卤化银溶解与浓硫酸氧化卤离子
+
+[QP 6]
+17 Which statement about Group 17 elements and their compounds is correct?
+A Chlorine reacts with cold concentrated sodium hydroxide to form NaCl and NaClO3.
+B HCl is more thermally stable than HBr because chlorine is less electronegative than bromine.
+C Iodide ions are oxidised to iodine by concentrated sulfuric acid.
+D Silver iodide is soluble in dilute aqueous ammonia.
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/w20_12/qp06.png  pages/w20_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w20_12/Q18  |  9701/12 O/N 2020 Q18  |  1 分
+考纲  12.1
+考法  乙醇钠遇水显碱释放铵盐中氨
+
+[QP 7]
+18 Which substance, when warmed with aqueous ammonium chloride, would produce an alkaline
+gas?
+A CH3CO2H B CH3CH2OH C CH3CO2CH3 D CH3CH2ONa
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/w20_12/qp07.png  pages/w20_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w20_12/Q19  |  9701/12 O/N 2020 Q19  |  1 分
+考纲  9.2
+考法  三氧化硫入水生成硫酸
+
+[QP 7]
+19 Compound X is the oxide of a Period 3 element. Compound X reacts with water to give an acidic
+solution.
+A solution is prepared by reacting 0.100g of compound X with an excess of water. This solution is
+neutralised by exactly 25.0cm³ of 0.100moldm⁻³ sodium hydroxide solution.
+What could be the identity of compound X?
+A Al2O3 B MgO C P4O10 D SO3
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/w20_12/qp07.png  pages/w20_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w20_12/Q20  |  9701/12 O/N 2020 Q20  |  1 分
+考纲  13.4
+考法  共轭四烯中间顺反组合去对称重复
+
+[QP 7]
+20 The unsaturated hydrocarbon octa-1,3,5,7-tetraene, C8H10, can display geometric isomerism.
+octa-1,3,5,7-tetraene
+CH2=CHCH=CHCH=CHCH=CH2
+How many isomers exist?
+A 2 B 3 C 4 D 8
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/w20_12/qp07.png  pages/w20_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w20_12/Q21  |  9701/12 O/N 2020 Q21  |  1 分
+考纲  13.1
+考法  含羟基最长链从近羟端编号
+
+[QP 7]
+21 What is the correct name for the compound shown?
+HO
+A 1,2,2-trimethylbutan-3-ol
+B 2-ethyl-2-methylbutan-2-ol
+C 3,3-dimethylpentan-2-ol
+D 4-hydroxy-3,3-dimethylpentane
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/w20_12/qp07.png  pages/w20_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w20_12/Q22  |  9701/12 O/N 2020 Q22  |  1 分
+考纲  20.1
+考法  残余双键反推丁二烯与氯乙烯
+
+[QP 7]
+22 A polymer has the following repeat unit. It is made from two different monomers.
+CH₂ CHCl CH₂ CH CH CH₂
+Which pair of monomers could be used to make this polymer?
+A CH2=CHCl and CH2=CH2
+B CH2=CHCl and CH2=CH–CH=CH2
+C CH3–CH2Cl and CH3–CH=CH–CH3
+D CH3–CH=CH–CH3 and CH2=CHCl
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/w20_12/qp07.png  pages/w20_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w20_12/Q23  |  9701/12 O/N 2020 Q23  |  1 分
+考纲  17.1
+考法  酸性重铬酸盐选择氧化醛基
+
+[QP 8]
+23 Compound X contains two functional groups.
+compound X
+O
+CH₃ C CHO
+Which reagent will react with only one of the functional groups?
+A acidified potassium dichromate(VI)
+B 2,4-DNPH reagent
+C hydrogen cyanide
+D NaBH4
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/w20_12/qp08.png  pages/w20_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w20_12/Q24  |  9701/12 O/N 2020 Q24  |  1 分
+考纲  16.1
+考法  比较乙醇脱水和制溴乙烷条件
+
+[QP 8]
+24 Ethanol can be converted into ethene in a single reaction.
+Ethanol can be converted into bromoethane in a single reaction.
+Under standard laboratory conditions, is a catalyst used in these reactions?
+ethanol to ethene ethanol to bromoethane
+A yes yes
+B yes no
+C no yes
+D no no
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/w20_12/qp08.png  pages/w20_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w20_12/Q25  |  9701/12 O/N 2020 Q25  |  1 分
+考纲  15.1 · 17.1
+考法  同碳二溴水解经二醇生成醛
+
+[QP 8]
+25 Diols in which both hydroxy groups are bonded to the same carbon atom can spontaneously
+eliminate a molecule of water to produce a carbonyl compound.
+Which compound, after complete hydrolysis, gives a silver mirror with Tollens’ reagent?
+A 1,1-dibromobutane
+B 1,2-dibromobutane
+C 1,3-dibromobutane
+D 2,2-dibromobutane
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/w20_12/qp08.png  pages/w20_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w20_12/Q26  |  9701/12 O/N 2020 Q26  |  1 分
+考纲  16.1
+考法  丁烷二位连羟基可给碘仿黄沉淀
+
+[QP 8]
+26 Which alcohol will give a yellow precipitate when warmed with alkaline aqueous iodine?
+A (CH3)2CHCH2OH
+B (CH3)3COH
+C CH3CH2C(OH)(CH3)2
+D CH3CH(OH)CH2CH3
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/w20_12/qp08.png  pages/w20_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w20_12/Q27  |  9701/12 O/N 2020 Q27  |  1 分
+考纲  13.4 · 17.1
+考法  斐林阳性戊醛按丁基骨架计数
+
+[QP 9]
+27 How many structural isomers are there of molecular formula C5H10O that give a red precipitate
+with Fehling’s solution?
+A 1 B 2 C 3 D 4
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/w20_12/qp09.png  pages/w20_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w20_12/Q28  |  9701/12 O/N 2020 Q28  |  1 分
+考纲  14.1
+考法  氮氧化物与烃光照成烟雾
+
+[QP 9]
+28 Which statement about the use of alkane fuels in internal combustion engines is correct?
+A C8H18 is used as fuel in internal combustion engines and reacts with oxygen and nitrogen
+from the air.
+B In limited oxygen, CO is produced which oxidises SO2 to SO3 in the atmosphere.
+C The catalytic converter removes polluting gases including NO2 and CO2.
+D Unburnt hydrocarbons and NO2 can react in sunlight to produce photochemical smog.
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/w20_12/qp09.png  pages/w20_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w20_12/Q29  |  9701/12 O/N 2020 Q29  |  1 分
+考纲  18.1
+考法  碳酸钠室温只中和游离羧基
+
+[QP 9]
+29 Compound Z is shown.
+compound Z
+HO CO₂H
+O
+HO O
+OH
+What is produced in good yield when compound Z is treated with an excess of sodium carbonate
+solution at room temperature?
+A B
+HO CO₂Na NaO CO₂Na
+O O
+HO O NaO O
+OH ONa
+C D
+NaO CO₂H HO CO₂Na
+O O
++
+NaO O HO OH HO
+ONa OH
+
+[P1 官方答案 · MS 3]
+A
+
+页图  pages/w20_12/qp09.png  pages/w20_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w20_12/Q30  |  9701/12 O/N 2020 Q30  |  1 分
+考纲  22.1
+考法  羰基强峰无羟基宽峰选丙酮
+
+[QP 10]
+30 The infra-red spectrum shown was obtained from compound G.
+100
+transmittance
+/% 50
+0
+4000 3000 2000 1500 1000 500
+wavenumber/cm⁻¹
+What could be compound G?
+A CH3COCH2OH
+B CH3CH2CO2H
+C CH3CO2CH3
+D CH3CHCHCH3
+
+[P1 官方答案 · MS 3]
+C
+
+页图  pages/w20_12/qp10.png  pages/w20_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w20_12/Q31  |  9701/12 O/N 2020 Q31  |  1 分
+考纲  1.1
+考法  磷钾离子电子中子均相同
+
+[共用条件 · QP 11]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 11]
+31 The symbol for a phosphorus ion is ³³₁₅P³⁻.
+The symbol for a potassium ion is ³⁷₁₉K⁺ .
+What do these two ions have in common?
+1 the same number of electrons
+2 the same number of neutrons
+3 the same number of protons
+
+[P1 官方答案 · MS 3]
+B
+
+页图  pages/w20_12/qp11.png  pages/w20_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w20_12/Q32  |  9701/12 O/N 2020 Q32  |  1 分
+考纲  3.6
+考法  含腈酯聚合物有偶极无氢键供体
+
+[共用条件 · QP 11]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 11]
+32 The repeat unit of a polymer is shown.
+H CN
+C C
+H CO₂C₂H₅ n
+Which types of intermolecular forces exist in the solid polymer?
+1 temporary dipole – induced dipole interactions
+2 permanent dipole – permanent dipole interactions
+3 hydrogen bonds
+
+[P1 官方答案 · MS 3]
+B
+
+页图  pages/w20_12/qp11.png  pages/w20_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w20_12/Q33  |  9701/12 O/N 2020 Q33  |  1 分
+考纲  5.2
+考法  能量循环沿箭头核对放热方向
+
+[共用条件 · QP 12]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 12]
+33 The diagram illustrates the enthalpy changes of a set of reactions.
+∆H = –134kJmol⁻¹
+R S
+∆H = +92kJmol⁻¹
+∆H = –75kJmol⁻¹
+T U
+Which statements are correct?
+1 The enthalpy change for the transformation U → R is +42kJmol⁻¹.
+2 The enthalpy change for the transformation T → S is endothermic.
+3 The enthalpy change for the transformation R → T is –33kJmol⁻¹.
+
+[P1 官方答案 · MS 3]
+D
+
+页图  pages/w20_12/qp12.png  pages/w20_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w20_12/Q34  |  9701/12 O/N 2020 Q34  |  1 分
+考纲  7.1
+考法  动态平衡宏观不变正逆速率相等
+
+[共用条件 · QP 12]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 12]
+34 Which statements about a reaction that has reached dynamic equilibrium are correct?
+1 The rate of the forward reaction equals the rate of the reverse reaction.
+2 There is no overall change in the concentrations of reactants and products.
+3 There is no change in the measurable properties of the system.
+
+[P1 官方答案 · MS 3]
+A
+
+页图  pages/w20_12/qp12.png  pages/w20_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w20_12/Q35  |  9701/12 O/N 2020 Q35  |  1 分
+考纲  10.1
+考法  沿族外推硫酸镭溶解度
+
+[共用条件 · QP 12]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 12]
+35 Group 2 elements and their compounds show trends in their physical and chemical properties.
+Barium is above radium in Group 2 of the Periodic Table.
+Which statements are likely to be correct?
+1 Barium hydroxide is less soluble than radium hydroxide.
+2 Barium reacts less vigorously with water than radium does.
+3 Barium sulfate is more soluble than radium sulfate.
+
+[P1 官方答案 · MS 3]
+A
+
+页图  pages/w20_12/qp12.png  pages/w20_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w20_12/Q36  |  9701/12 O/N 2020 Q36  |  1 分
+考纲  4.2
+考法  二氧化硅巨型结构仅写实验式
+
+[共用条件 · QP 12]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 13]
+36 Which statements are correct?
+1 The empirical formula of silicon(IV) oxide is SiO2.
+2 The molecular formula of phosphorus(V) oxide is P2O5.
+3 Silicon(IV) oxide and phosphorus(V) oxide are both simple molecular compounds.
+
+[P1 官方答案 · MS 3]
+D
+
+页图  pages/w20_12/qp12.png  pages/w20_12/qp13.png  pages/w20_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w20_12/Q37  |  9701/12 O/N 2020 Q37  |  1 分
+考纲  16.1
+考法  醇氧化可用酸性锰酸盐或重铬酸盐
+
+[共用条件 · QP 12]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 13]
+37 Which reagents could be used, under suitable conditions, to oxidise CH3CH2CH2OH to
+CH3CH2CHO?
+1 acidified potassium manganate(VII)
+2 acidified potassium dichromate(VI)
+3 Tollens’ reagent
+
+[P1 官方答案 · MS 3]
+B
+
+页图  pages/w20_12/qp12.png  pages/w20_12/qp13.png  pages/w20_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w20_12/Q38  |  9701/12 O/N 2020 Q38  |  1 分
+考纲  14.1
+考法  乙烷逐步氯代保留双碳自由基
+
+[共用条件 · QP 12]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 13]
+38 Which free radicals can be generated during a free-radical substitution reaction between chlorine
+and ethane?
+1 CH3•
+2 CH2ClCH2•
+3 CH3CCl2•
+
+[P1 官方答案 · MS 3]
+C
+
+页图  pages/w20_12/qp12.png  pages/w20_12/qp13.png  pages/w20_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w20_12/Q39  |  9701/12 O/N 2020 Q39  |  1 分
+考纲  13.1
+考法  酮醛烯醇逐个补氢核分子式
+
+[共用条件 · QP 12]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 13]
+39 Which substances have molecular formula C4H8O?
+1
+O
+2 O
+OH
+3
+
+[P1 官方答案 · MS 3]
+A
+
+页图  pages/w20_12/qp12.png  pages/w20_12/qp13.png  pages/w20_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w20_12/Q40  |  9701/12 O/N 2020 Q40  |  1 分
+考纲  21.1 · 18.1 · 16.1 · 18.2 · 19.2
+考法  戊酸甲酯与戊腈酸解都得戊酸仲醇氧化成酮
+
+[共用条件 · QP 12]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 13]
+40 Which reactions produce pentanoic acid?
+1 CH3CH2CH2CH(OH)CH3 + H⁺/MnO4⁻(aq)
+2 CH3OCO(CH2)3CH3 + HCl(aq)
+3 CH3(CH2)3CN + H2SO4(aq)
+
+[P1 官方答案 · MS 3]
+C
+
+页图  pages/w20_12/qp12.png  pages/w20_12/qp13.png  pages/w20_12/ms03.png

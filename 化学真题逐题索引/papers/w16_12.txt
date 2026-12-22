@@ -1,0 +1,852 @@
+9701/12 O/N 2016  |  P1  |  40 marks on QP
+QP  pdf/9701_w16_qp_12.pdf
+MS  pdf/9701_w16_ms_12.pdf
+题卷与 MS 由 PDF 文本层转写。结构式、弯箭头、上下标、分式、图谱及表格位置请核对页图。
+页码从 1 开始。页图路径相对索引根目录。〔数字〕为 MS 分值栏，题面分数保留原印刷值。
+
+────────────────────────────────────────────────────────────────────
+w16_12/Q1  |  9701/12 O/N 2016 Q1  |  1 分
+考纲  8.2
+考法  比较两温度能量分布峰位和高度
+
+[QP 2]
+1 The molecules of a gas at a constant temperature, T1, have the distribution of molecular energies
+shown in the diagram.
+proportion of
+molecules
+with a given T1
+energy
+00
+molecular energy
+When the temperature is increased to T2, the distribution of molecular energies changes.
+Which diagram correctly shows this change?
+A B
+T₂ T₂
+proportion of proportion of
+molecules molecules
+with a given T1 with a given T1
+energy energy
+00 00
+molecular energy molecular energy
+C D
+T₂ T
+proportion of proportion of 2
+molecules molecules
+with a given T1 with a given T1
+energy energy
+00 00
+molecular energy molecular energy
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/w16_12/qp02.png  pages/w16_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w16_12/Q2  |  9701/12 O/N 2016 Q2  |  1 分
+考纲  5.1
+考法  催化前后反应焓均取起终点差
+
+[QP 3]
+2 The diagram shows the pathways of a reaction, with and without a catalyst.
+Which letter represents the overall energy change for the reaction?
+B
+A D
+energy reactants
+C
+products
+extent of reaction
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/w16_12/qp03.png  pages/w16_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w16_12/Q3  |  9701/12 O/N 2016 Q3  |  1 分
+考纲  2.3
+考法  由食盐质量按钠的质量分数换算
+
+[QP 3]
+3 People are advised to eat less than 6.00g of salt (sodium chloride) per day for health reasons.
+Which mass of sodium is present in 6.00g of sodium chloride?
+A 0.261g B 2.36g C 3.64g D 3.88g
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/w16_12/qp03.png  pages/w16_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w16_12/Q4  |  9701/12 O/N 2016 Q4  |  1 分
+考纲  6.1
+考法  铜与硝酸生成一氧化氮按电子守恒配平
+
+[QP 3]
+4 When copper reacts with a 50% solution of nitric acid, nitrogen monoxide is evolved and a blue
+solution results.
+The balanced equation for this reaction is shown.
+pCu + qHNO3 → rCu(NO3)2 + sH2O + tNO
+What are the values of the integers p, q, r, s and t?
+p q r s t
+A 1 4 1 2 2
+B 2 6 2 3 2
+C 2 8 2 4 4
+D 3 8 3 4 2
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/w16_12/qp03.png  pages/w16_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w16_12/Q5  |  9701/12 O/N 2016 Q5  |  1 分
+考纲  1.3
+考法  镍二价离子先失去四s电子
+
+[QP 3]
+5 What is the electronic configuration of an isolated Ni²⁺ ion?
+A 1s²2s²2p⁶3s²3p⁶3d⁶4s²
+B 1s²2s²2p⁶3s²3p⁶3d⁸4s²
+C 1s²2s²2p⁶3s²3p⁶3d¹⁰4s²
+D 1s²2s²2p⁶3s²3p⁶3d⁸
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/w16_12/qp03.png  pages/w16_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w16_12/Q6  |  9701/12 O/N 2016 Q6  |  1 分
+考纲  3.4
+考法  氯化铝二聚体普通共价键和配位键并存
+
+[QP 4]
+6 When solid aluminium chloride is heated, Al2Cl6 is formed.
+Which bonding is present in Al2Cl6?
+A covalent and co-ordinate (dative covalent)
+B covalent only
+C ionic and co-ordinate (dative covalent)
+D ionic only
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/w16_12/qp04.png  pages/w16_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w16_12/Q7  |  9701/12 O/N 2016 Q7  |  1 分
+考纲  3.5
+考法  氨孤对压缩氢氮氢夹角
+
+[QP 4]
+7 In which hydride is the H–X–H bond angle the smallest?
+A BH3 B CH4 C C2H6 D NH3
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/w16_12/qp04.png  pages/w16_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w16_12/Q8  |  9701/12 O/N 2016 Q8  |  1 分
+考纲  4.1
+考法  注射器数据检验压强体积积与温度比
+
+[QP 4]
+8 In an experiment, a sample of a pure gas is put into a gas syringe at a temperature of 300K and
+pressure of 16kPa. The gas is compressed until the volume occupied by the gas is halved.
+After compression, the temperature of the gas in the syringe is 375K and the pressure is 40kPa.
+Which statement is correct?
+A Intermolecular forces between the gas molecules are significant.
+B It is possible to calculate the number of moles of gas present using these data alone.
+C The gas is behaving ideally.
+D The pressures used are too high for ideal gas behaviour.
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/w16_12/qp04.png  pages/w16_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w16_12/Q9  |  9701/12 O/N 2016 Q9  |  1 分
+考纲  5.1
+考法  量热求每克燃料放热保留三位有效数字
+
+[QP 4]
+9 In a calorimetric experiment 1.60g of a fuel are burnt. 45.0% of the energy released is absorbed
+by 200g of water. The temperature of the water rises from 18.0°C to 66.0°C.
+What is the total energy released per gram of fuel burnt (to 3 significant figures)?
+A 25100J B 55700J C 89200J D 143000J
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/w16_12/qp04.png  pages/w16_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w16_12/Q10  |  9701/12 O/N 2016 Q10  |  1 分
+考纲  7.1
+考法  用平衡余量写合成氨浓度常数
+
+[QP 5]
+10 Nitrogen reacts with hydrogen to produce ammonia.
+N2(g) + 3H2(g) 2NH3(g)
+A mixture of 2.00mol of nitrogen, 6.00mol of hydrogen and 2.40mol of ammonia is allowed to
+reach equilibrium in a sealed vessel of volume 1dm³. It was found that 2.32mol of nitrogen were
+present in the equilibrium mixture.
+What is the value of Kc?
+(1.76)²
+A ₃
+(2.32)(6.96)
+(1.76)²
+B ₃
+(2.32)(6.32)
+(2.08)²
+C ₃
+(2.32)(6.32)
+(2.40)²
+D ₃
+(2.32)(6.00)
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/w16_12/qp05.png  pages/w16_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w16_12/Q11  |  9701/12 O/N 2016 Q11  |  1 分
+考纲  7.1
+考法  扩容和锂消耗氮均降低平衡氨量
+
+[QP 5]
+11 Lithium reacts with nitrogen at room temperature to form solid Li3N.
+Three vessels of equal volume are connected by taps, A and B, as shown.
+evacuated N₂(g) + 3H₂(g) 2NH₃(g)
+A B
+Li
+At the start, A and B are closed, the left-hand vessel is evacuated, the middle vessel has the
+indicated reaction at equilibrium and the right-hand vessel contains lithium only.
+Which action would allow the equilibrium mixture to contain the most ammonia?
+A Keep both A and B closed.
+B Open both A and B.
+C Open A only.
+D Open B only.
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/w16_12/qp05.png  pages/w16_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w16_12/Q12  |  9701/12 O/N 2016 Q12  |  1 分
+考纲  1.4
+考法  第一电离能小幅下降辨认成对排斥
+
+[QP 6]
+12 The graph below shows the variation of the first ionisation energy with proton number for some
+elements. The letters used are not the usual symbols for the elements.
+P
+X
+first ionisation W
+energy/kJmol⁻¹
+U
+V
+R
+T
+S
+Q
+proton number
+Which statement about the elements is correct?
+A P and X are in the same period in the Periodic Table.
+B The general increase from Q to X is due to increasing atomic radius.
+C The small decrease from R to S is due to decreased shielding.
+D The small decrease from U to V is due to repulsion between paired electrons.
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/w16_12/qp06.png  pages/w16_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w16_12/Q13  |  9701/12 O/N 2016 Q13  |  1 分
+考纲  3.1
+考法  硼倾向形成共价化合物
+
+[QP 6]
+13 Which element shows the greatest tendency to form covalent compounds?
+A boron
+B magnesium
+C neon
+D potassium
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/w16_12/qp06.png  pages/w16_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w16_12/Q14  |  9701/12 O/N 2016 Q14  |  1 分
+考纲  9.2
+考法  硅钠氯化物水解酸碱性区分元素
+
+[QP 7]
+14 Elements Y and Z are both in Period 3.
+When the chloride of Y is added to water, it reacts and a solution of pH 2 is produced.
+When the chloride of Z is added to water, it dissolves and a solution of pH 7 is produced.
+Which statement explains these observations?
+A Both chlorides hydrolyse in water.
+B Y is magnesium and Z is sodium.
+C Y is phosphorus and Z is aluminium.
+D Y is silicon and Z is sodium.
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/w16_12/qp07.png  pages/w16_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w16_12/Q15  |  9701/12 O/N 2016 Q15  |  1 分
+考纲  11.4
+考法  热碱与氯气歧化生成氯酸根
+
+[QP 7]
+15 When chlorine reacts with hot aqueous sodium hydroxide, two chlorine-containing ions are
+formed. One of these is the chloride ion, Cl⁻.
+What is the other ion?
+A ClO⁻ B ClO2⁻ C ClO3⁻ D ClO4⁻
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/w16_12/qp07.png  pages/w16_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w16_12/Q16  |  9701/12 O/N 2016 Q16  |  1 分
+考纲  11.3
+考法  银盐溶于稀氨再酸化检出氯离子
+
+[QP 7]
+16 J is a salt of one of the halogens chlorine, bromine, iodine or astatine.
+The reaction scheme shows a series of reactions using a solution of J as the starting reagent.
+HNO₃(aq) an excess of a colourless
+J(aq) a precipitate solution
+AgNO₃(aq) dilute NH₃(aq)
+an excess of
+HNO₃(aq)
+a precipitate
+What could J be?
+A sodium chloride
+B sodium bromide
+C potassium iodide
+D potassium astatide
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/w16_12/qp07.png  pages/w16_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w16_12/Q17  |  9701/12 O/N 2016 Q17  |  1 分
+考纲  10.1
+考法  硝酸镁热解配平两种气体
+
+[QP 8]
+17 When heated, magnesium nitrate decomposes.
+Which equation for the thermal decomposition of magnesium nitrate is correct?
+A Mg(NO3)2 → MgO + NO2 + NO + O2
+B 2Mg(NO3)2 → 2MgO + 4NO + 3O2
+C 2Mg(NO3)2 → 2MgO + 4NO2 + O2
+D 3Mg(NO3)2 → Mg2N3 + MgO + 3NO + 7O2
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/w16_12/qp08.png  pages/w16_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w16_12/Q18  |  9701/12 O/N 2016 Q18  |  1 分
+考纲  11.1
+考法  溴瞬时偶极作用强故挥发性低
+
+[QP 8]
+18 Chlorine and bromine have different volatilities.
+Which row identifies the more volatile of the two elements, and gives the correct explanation?
+identity of the explanation for the
+more volatile element difference in volatility
+A bromine instantaneous dipole-induced dipole forces
+are greater in bromine than they are in chlorine
+B bromine instantaneous dipole-induced dipole forces
+are greater in chlorine than they are in bromine
+C chlorine instantaneous dipole-induced dipole forces
+are greater in bromine than they are in chlorine
+D chlorine instantaneous dipole-induced dipole forces
+are greater in chlorine than they are in bromine
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/w16_12/qp08.png  pages/w16_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w16_12/Q19  |  9701/12 O/N 2016 Q19  |  1 分
+考纲  7.2
+考法  水向氨提供质子充当酸
+
+[QP 8]
+19 Water and ammonia take part in a reaction that produces the ammonium ion.
+Which statement about this reaction is correct?
+A Neither the ammonia molecule nor the ammonium ion has a dipole moment.
+B The bond angle changes from 109.5° in the ammonia molecule to 107° in the ammonium ion.
+C The reaction is a redox reaction.
+D The water is acting as an acid.
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/w16_12/qp08.png  pages/w16_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w16_12/Q20  |  9701/12 O/N 2016 Q20  |  1 分
+考纲  14.2
+考法  柠檬烯两处双键按马氏规则加氯化氢
+
+[QP 9]
+20 Limonene is found in lemon and orange oils.
+limonene
+What will be the major product when limonene is reacted with an excess of dry hydrogen
+chloride?
+A B C D
+Cl Cl
+Cl Cl
+Cl
+Cl
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/w16_12/qp09.png  pages/w16_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w16_12/Q21  |  9701/12 O/N 2016 Q21  |  1 分
+考纲  13.1
+考法  双环烯酮按各碳四价补氢
+
+[QP 9]
+21 The compound rotundone is responsible for the peppery smell of pepper and is also found in
+some red wines.
+O
+rotundone
+How many hydrogen atoms are in one molecule of rotundone?
+A 15 B 19 C 22 D 24
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/w16_12/qp09.png  pages/w16_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w16_12/Q22  |  9701/12 O/N 2016 Q22  |  1 分
+考纲  15.1
+考法  氢氧根在取代反应中供电子对
+
+[QP 10]
+22 The reaction CH3CH2CH2CH2Br + OH⁻ → CH3CH2CH2CH2OH + Br⁻ proceeds via an SN2
+mechanism.
+The reaction (CH3)3CBr + OH⁻ → (CH3)3COH + Br⁻ proceeds via an SN1 mechanism.
+Which statement about these two reactions is correct?
+A Both reactions involve homolytic bond fission.
+B Both reactions involve hydroxide ions acting as electron pair donors.
+C Both reactions involve the formation of a positively-charged intermediate.
+D Both reactions occur in a single step.
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/w16_12/qp10.png  pages/w16_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w16_12/Q23  |  9701/12 O/N 2016 Q23  |  1 分
+考纲  12.1
+考法  尾气转化消耗氮氧化物减少光化学烟雾
+
+[QP 10]
+23 The equation shows a reaction that occurs between carbon monoxide and nitrogen monoxide in a
+catalytic converter.
+2CO(g) + 2NO(g) → 2CO2(g) + N2(g)
+Which statement is correct?
+A The catalyst used is finely divided iron.
+B The reaction prevents greenhouse gas emissions into the atmosphere.
+C The reaction reduces the possibility of the formation of photochemical smog.
+D The reaction results in increased ozone depletion.
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/w16_12/qp10.png  pages/w16_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w16_12/Q24  |  9701/12 O/N 2016 Q24  |  1 分
+考纲  13.4
+考法  立体异构体连接方式一致空间排列不同
+
+[QP 10]
+24 Which statement about stereoisomers is correct?
+A Cis-trans isomers are mirror images of each other.
+B Optical isomers must contain a double bond that restricts rotation.
+C Stereoisomers have the same structural formula as each other.
+D Stereoisomers must contain a chiral centre.
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/w16_12/qp10.png  pages/w16_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w16_12/Q25  |  9701/12 O/N 2016 Q25  |  1 分
+考纲  16.1
+考法  按支链酮羰基位置逆推仲醇
+
+[QP 10]
+25 Which compound can be oxidised by acidified potassium manganate(VII) to give
+3-methylpentan-2-one?
+A B C D
+OH O OH
+OH
+OH
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/w16_12/qp10.png  pages/w16_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w16_12/Q26  |  9701/12 O/N 2016 Q26  |  1 分
+考纲  18.2
+考法  过量乙酸使乙二醇两端均酯化
+
+[QP 11]
+26 Ethane-1,2-diol, HOCH2CH2OH, reacts with an excess of ethanoic acid, CH3CO2H, in the
+presence of an acid catalyst. A compound is formed with the molecular formula C6H10O4.
+What is the structure of this compound?
+A CH3OCOCH2CH2CO2CH3
+B CH3CO2CH2CH2CO2CH3
+C CH3CO2CH2CH2OCOCH3
+D HOCH2CH2COCH2OCOCH3
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/w16_12/qp11.png  pages/w16_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w16_12/Q27  |  9701/12 O/N 2016 Q27  |  1 分
+考纲  21.1 · 17.1 · 16.1 · 19.2
+考法  羟基丁腈逆向拆去氰基逆推丙醛及正丙醇
+
+[QP 11]
+27 Compound X is heated with a mild oxidising agent. One of the products of the reaction will react
+with hydrogen cyanide, forming 2-hydroxybutanenitrile.
+What is compound X?
+A butan-1-ol
+B butan-2-ol
+C propan-1-ol
+D propan-2-ol
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/w16_12/qp11.png  pages/w16_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w16_12/Q28  |  9701/12 O/N 2016 Q28  |  1 分
+考纲  17.1
+考法  醛酮均可还原仅醛易被重铬酸盐氧化
+
+[QP 11]
+28 Which row correctly describes the reactivity of aldehydes and ketones?
+with NaBH4 with H⁺/Cr2O7²⁻(aq)
+A both react both react
+B both react only aldehydes react
+C only ketones react both react
+D only ketones react only aldehydes react
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/w16_12/qp11.png  pages/w16_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w16_12/Q29  |  9701/12 O/N 2016 Q29  |  1 分
+考纲  18.2 · 18.1
+考法  羧酸中和与酯碱解都生成羧酸钠
+
+[QP 12]
+29 How many of the compounds shown will react with aqueous sodium hydroxide to form the sodium
+salt of a carboxylic acid?
+H₃C O H O
+C CH₂ CH₃ C CH₂ CH₃
+O O
+O O
+H C H₃C CH C
+O CH₂ CH₂ CH₃ CH₃ O H
+A 1 B 2 C 3 D 4
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/w16_12/qp12.png  pages/w16_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w16_12/Q30  |  9701/12 O/N 2016 Q30  |  1 分
+考纲  13.4
+考法  反式油脂双键两氢异侧且甘油碳手性
+
+[QP 12]
+30 Some vegetable oils contain ‘trans fats’ that are associated with undesirable increases in the
+amount of cholesterol in the blood. In these oils the word ‘trans’ describes, in the usual way, the
+arrangement of groups at a C=C double bond.
+In the diagrams below, R1 and R2 are different unbranched hydrocarbon chains.
+Which diagram correctly shows an optically active ‘trans fat’?
+A B
+H R₁CO₂CH₂ H R₁CO₂CH₂
+CH₃(CH₂)₆C C(CH₂)₇CO₂CH CH₃(CH₂)₆C C(CH₂)₇CO₂CH
+H R₁CO₂CH₂ H R₂CO₂CH₂
+C D
+H H R₁CO₂CH₂ H H R₁CO₂CH₂
+CH₃(CH₂)₆C C(CH₂)₇CO₂CH CH₃(CH₂)₆C C(CH₂)₇CO₂CH
+R₁CO₂CH₂ R₂CO₂CH₂
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/w16_12/qp12.png  pages/w16_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w16_12/Q31  |  9701/12 O/N 2016 Q31  |  1 分
+考纲  6.1
+考法  感光镜片氯离子给电子还原银离子
+
+[共用条件 · QP 13]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 13]
+31 Photochromic lenses in spectacles darken in sunlight because silver crystals are produced by the
+reaction shown.
+Ag⁺ + Cl⁻ → Ag + Cl
+Which statements are correct for this reaction?
+1 Both silver and chlorine atoms have an oxidation number of zero.
+2 The oxidation number of chlorine increases.
+3 Electrons are transferred from Cl⁻ ions to Ag⁺ ions.
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/w16_12/qp13.png  pages/w16_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w16_12/Q32  |  9701/12 O/N 2016 Q32  |  1 分
+考纲  3.6
+考法  纸板多羟基聚合物与水及自身形成氢键
+
+[共用条件 · QP 13]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 13]
+32 A cathedral in New Zealand has been constructed from cardboard. Cardboard contains polymer
+molecules. Part of one such polymer molecule is shown below.
+CH₂OH H OH
+O O
+H H OH H H
+OH H H H H
+O O
+H OH CH₂OH
+Which statements about this polymer are correct?
+1 The polymer molecules can form hydrogen bonds with each other.
+2 The polymer can form intermolecular forces with water molecules.
+3 The polymer will not burn easily because it is a secondary alcohol.
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/w16_12/qp13.png  pages/w16_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w16_12/Q33  |  9701/12 O/N 2016 Q33  |  1 分
+考纲  1.4
+考法  第四层且电离能高于钙筛溴和氪
+
+[共用条件 · QP 14]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 14]
+33 X is an element that has
+● its outer electrons in the 4th principal quantum shell,
+● a higher 1st ionisation energy than calcium.
+What could be the identity of X?
+1 bromine
+2 krypton
+3 xenon
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/w16_12/qp14.png  pages/w16_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w16_12/Q34  |  9701/12 O/N 2016 Q34  |  1 分
+考纲  8.2
+考法  甲醇合成升温增加有效碰撞
+
+[共用条件 · QP 14]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 14]
+34 Methanol, CH3OH, can be produced industrially by reacting CO with H2.
+CO(g) + 2H2(g) CH3OH(g) ∆H = –91kJmol⁻¹
+The process can be carried out at 4 × 10³kPa and 1150K.
+Which statements about this reaction are correct?
+1 Increasing the temperature will increase the rate of reaction because more effective
+collisions will occur.
+2 Lowering the temperature will reduce the rate of reaction because the forward reaction is
+exothermic.
+3 Increasing the pressure will reduce the rate of reaction because there are a larger number of
+moles on the left-hand side of the equation.
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/w16_12/qp14.png  pages/w16_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w16_12/Q35  |  9701/12 O/N 2016 Q35  |  1 分
+考纲  10.1
+考法  等质量镁钡碳酸盐热解比较失重
+
+[共用条件 · QP 14]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 14]
+35 Equal masses of barium carbonate and magnesium carbonate powders are mixed together. The
+mixture is then heated using a Bunsen burner flame until there is no further change. A gas is
+given off.
+Which statements are correct?
+1 The residue left after heating reacts with aqueous hydrochloric acid to produce carbon
+dioxide.
+2 The percentage decrease in mass after heating is 26% (to 2 significant figures).
+3 The gas given off during heating relights a glowing splint.
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/w16_12/qp14.png  pages/w16_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w16_12/Q36  |  9701/12 O/N 2016 Q36  |  1 分
+考纲  12.1
+考法  硫氮氧化物均参与酸雨形成
+
+[共用条件 · QP 14]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 15]
+36 Oxides of both sulfur and nitrogen are present in the atmosphere.
+Which statements are correct?
+1 Oxides of both sulfur and nitrogen can be formed in internal combustion engines.
+2 Oxides of both sulfur and nitrogen can be produced by direct combination of the elements.
+3 Oxides of both sulfur and nitrogen are involved in the formation of acid rain.
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/w16_12/qp14.png  pages/w16_12/qp15.png  pages/w16_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w16_12/Q37  |  9701/12 O/N 2016 Q37  |  1 分
+考纲  14.2
+考法  白蚁分泌物断烯键生成丙酮和二氧化碳
+
+[共用条件 · QP 14]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 15]
+37 A species of termite produces a chemical defence secretion which contains the molecule shown.
+CH₃ H CH₂
+H
+C C C CH₂
+H₃C C C C
+H
+H H H
+To help determine the structure of this compound, it is treated with hot, concentrated, acidified
+manganate(VII) ions.
+Which compounds are produced in this reaction?
+1 CO2
+2 CH3COCH3
+3 CH3CO2H
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/w16_12/qp14.png  pages/w16_12/qp15.png  pages/w16_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w16_12/Q38  |  9701/12 O/N 2016 Q38  |  1 分
+考纲  15.1
+考法  溴丙烷按溶剂区分丙烯和正丙醇
+
+[共用条件 · QP 14]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 15]
+38 1-bromopropane reacts with NaOH in different ways depending on the solvent used.
+Which statements about this reaction are correct?
+solvent used main organic product
+1 ethanol propene
+2 water propan-1-ol
+3 ethanol propane-1-2-diol
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/w16_12/qp14.png  pages/w16_12/qp15.png  pages/w16_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w16_12/Q39  |  9701/12 O/N 2016 Q39  |  1 分
+考纲  17.1
+考法  甲基酮兼醛基三种沉淀试验均阳性
+
+[共用条件 · QP 16]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 16]
+39 The compound shown is produced when sugar burns.
+O
+H₃C C CHO
+Which reagents would give a positive result with this compound?
+1 alkaline aqueous iodine
+2 2,4-dinitrophenylhydrazine
+3 Fehling’s solution
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/w16_12/qp16.png  pages/w16_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w16_12/Q40  |  9701/12 O/N 2016 Q40  |  1 分
+考纲  18.1 · 19.2 · 16.1
+考法  腈水解和伯醇氧化都能制羧酸
+
+[共用条件 · QP 16]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 16]
+40 Which statements about the formation of a carboxylic acid are correct?
+1 A carboxylic acid can be produced by hydrolysis of a nitrile.
+2 A carboxylic acid can be produced by oxidation of a primary alcohol.
+3 A carboxylic acid can be produced by reduction of an aldehyde.
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/w16_12/qp16.png  pages/w16_12/ms02.png

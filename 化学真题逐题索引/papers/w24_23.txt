@@ -1,0 +1,1163 @@
+9701/23 O/N 2024  |  P2  |  60 marks on QP
+QP  pdf/9701_w24_qp_23.pdf
+MS  pdf/9701_w24_ms_23.pdf
+题卷与 MS 由 PDF 文本层转写。结构式、弯箭头、上下标、分式、图谱及表格位置请核对页图。
+页码从 1 开始。页图路径相对索引根目录。〔数字〕为 MS 分值栏，题面分数保留原印刷值。
+
+────────────────────────────────────────────────────────────────────
+w24_23/Q1(a)(i)  |  9701/23 O/N 2024 Q1(a)(i)  |  1 分
+考纲  1.3
+考法  要展开[Ar]内层，写到3s²3p⁶，别添Co外层。
+同题  w24_21/Q1(a)(i)
+
+[共用条件 · QP 2]
+1 Cobalt, rhodium and iridium are metals in the same group of the Periodic Table.
+(a) The shorthand electronic configuration of cobalt is [Ar]3d⁷4s².
+
+[QP 2]
+(i) Identify what is meant by [Ar] by giving its full electronic configuration.
+… [1]
+
+[P2 评分标准 · MS 5]
+1(a)(i) 1s² 2s² 2p⁶ 3s² 3p⁶ 〔1〕
+
+页图  pages/w24_23/qp02.png  pages/w24_23/ms05.png
+
+────────────────────────────────────────────────────────────────────
+w24_23/Q1(a)(ii)  |  9701/23 O/N 2024 Q1(a)(ii)  |  1 分
+考纲  1.3
+考法  题问1s轨道，画球形电子云。
+同题  w24_21/Q1(a)(ii)
+
+[共用条件 · QP 2]
+1 Cobalt, rhodium and iridium are metals in the same group of the Periodic Table.
+(a) The shorthand electronic configuration of cobalt is [Ar]3d⁷4s².
+
+[QP 2]
+(ii) The lowest-energy electrons in cobalt are in the 1s orbital.
+Draw the shape of a 1s orbital.
+[1]
+
+[P2 评分标准 · MS 5]
+1(a)(ii) 〔1〕
+[答案为图示，见下方 MS 页图。]
+
+页图  pages/w24_23/qp02.png  pages/w24_23/ms05.png
+
+────────────────────────────────────────────────────────────────────
+w24_23/Q1(a)(iii)  |  9701/23 O/N 2024 Q1(a)(iii)  |  1 分
+考纲  1.3
+考法  3d⁷五轨道先单占再成对，余3个未成对电子，4s²已成对。
+同题  w24_21/Q1(a)(iii)
+
+[共用条件 · QP 2]
+1 Cobalt, rhodium and iridium are metals in the same group of the Periodic Table.
+(a) The shorthand electronic configuration of cobalt is [Ar]3d⁷4s².
+
+[QP 2]
+(iii) Deduce the number of unpaired electrons in a cobalt atom.
+… [1]
+
+[P2 评分标准 · MS 5]
+1(a)(iii) 3 (three) 〔1〕
+
+页图  pages/w24_23/qp02.png  pages/w24_23/ms05.png
+
+────────────────────────────────────────────────────────────────────
+w24_23/Q1(b)  |  9701/23 O/N 2024 Q1(b)  |  3 分
+考纲  1.2 · 1.1
+考法  铱两同位素均77质子，核子数减77得114、116个中子，周期对应占据电子层数。
+同题  w24_21/Q1(b)
+
+[共用条件 · QP 2]
+1 Cobalt, rhodium and iridium are metals in the same group of the Periodic Table.
+
+[QP 2]
+(b) Table 1.1 gives some details of the stable naturally occurring isotopes of rhodium and iridium.
+Table 1.1
+isotope number of number of total number of
+protons neutrons electron shells
+¹⁰³₄₅Rh 58
+¹⁹¹₇₇Ir 6
+¹⁹³₇₇Ir 6
+Complete Table 1.1.
+[3]
+
+[P2 评分标准 · MS 5]
+1(b) number of number of total number of 〔3〕
+isotope protons neutrons electron shells
+¹⁰³Rh ● 45 58 ● 5
+45
+¹⁹¹Ir ● 77 ● 114 6
+77
+¹⁹³Ir ● 77 ● 116 6
+77
+
+页图  pages/w24_23/qp02.png  pages/w24_23/ms05.png
+
+────────────────────────────────────────────────────────────────────
+w24_23/Q1(c)(i)  |  9701/23 O/N 2024 Q1(c)(i)  |  2 分
+考纲  2.1
+考法  相对同位素质量以一个该同位素原子的质量除以一个¹²C原子质量的1/12。
+同题  w24_21/Q1(c)(i)
+
+[共用条件 · QP 2, 3]
+1 Cobalt, rhodium and iridium are metals in the same group of the Periodic Table.
+(c) Table 1.2 shows the relative abundances of isotopes in a sample of an alloy containing
+rhodium and iridium only.
+Table 1.2
+isotope relative isotopic relative abundance
+mass in alloy
+¹⁰³₄₅Rh 102.91 50.00
+¹⁹¹₇₇Ir 190.96 15.18
+¹⁹³₇₇Ir 192.96 34.82
+
+[QP 3]
+(i) Define relative isotopic mass.
+… [2]
+
+[P2 评分标准 · MS 5]
+1(c) mass of an atom of an isotope 〔1〕
+compared to the mass of the unified atomic mass unit (amu ) 〔1〕
+OR
+on a scale on which a carbon-12 atom has a mass of exactly 12 units
+OR
+1
+divided by mass of a carbon-12 atom
+12
+
+页图  pages/w24_23/qp02.png  pages/w24_23/qp03.png  pages/w24_23/ms05.png
+
+────────────────────────────────────────────────────────────────────
+w24_23/Q1(c)(ii)  |  9701/23 O/N 2024 Q1(c)(ii)  |  2 分
+考纲  2.1 · 1.2
+考法  只求合金中Ir的Ar，丰度分母取15.18+34.82=50，保留两位得192.35。
+同题  w24_21/Q1(c)(ii)
+
+[共用条件 · QP 2, 3]
+1 Cobalt, rhodium and iridium are metals in the same group of the Periodic Table.
+(c) Table 1.2 shows the relative abundances of isotopes in a sample of an alloy containing
+rhodium and iridium only.
+Table 1.2
+isotope relative isotopic relative abundance
+mass in alloy
+¹⁰³₄₅Rh 102.91 50.00
+¹⁹¹₇₇Ir 190.96 15.18
+¹⁹³₇₇Ir 192.96 34.82
+
+[QP 3]
+(ii) Use Table 1.2 to calculate the relative atomic mass, Ar, of iridium in the alloy.
+Give your answer to two decimal places.
+relative atomic mass of iridium = … [2]
+
+[P2 评分标准 · MS 5]
+1(c)(ii) 190.96×15.18 + 192.96×34.82 〔1〕
+50.00
+= 192.35 〔1〕
+
+页图  pages/w24_23/qp02.png  pages/w24_23/qp03.png  pages/w24_23/ms05.png
+
+────────────────────────────────────────────────────────────────────
+w24_23/Q1(d)(i)  |  9701/23 O/N 2024 Q1(d)(i)  |  2 分
+考纲  2.3
+考法  20.5%为水占整份水合物的质量分数，79.5/209.4与20.5/18之比为1∶3。
+同题  w24_21/Q1(d)(i)
+
+[共用条件 · QP 2, 4]
+1 Cobalt, rhodium and iridium are metals in the same group of the Periodic Table.
+(d) Hydrated rhodium(III) chloride, RhCl₃•xH₂O, catalyses the conversion of ethene to
+but-2-ene.
+Both stereoisomers of but-2-ene are formed in the reaction.
+
+[QP 4]
+(i) Hydrated rhodium(III) chloride contains 20.5% by mass of water of crystallisation.
+Deduce the integer value of x in RhCl₃•xH₂O.
+Show your working.
+x = …
+[2]
+
+[P2 评分标准 · MS 6]
+1(d)(i) 79.5 20.5 〔1〕
+M1 : 18.0 = 0.380 : 1.14 = 1:3
+209.4
+OR
+18x / (102.9 + 3(35.5) + 18x) = 0.205
+x = 3
+OR
+(102.9 + 3(35.5)) / (209.4 + 18x) = 0.795
+x = 3
+M2 x = 3 〔1〕
+
+页图  pages/w24_23/qp02.png  pages/w24_23/qp04.png  pages/w24_23/ms06.png
+
+────────────────────────────────────────────────────────────────────
+w24_23/Q1(d)(ii)  |  9701/23 O/N 2024 Q1(d)(ii)  |  1 分
+考纲  13.4
+考法  结构式与分子式相同，原子或基团的空间排列不同。
+同题  w24_21/Q1(d)(ii)
+
+[共用条件 · QP 2, 4]
+1 Cobalt, rhodium and iridium are metals in the same group of the Periodic Table.
+(d) Hydrated rhodium(III) chloride, RhCl₃•xH₂O, catalyses the conversion of ethene to
+but-2-ene.
+Both stereoisomers of but-2-ene are formed in the reaction.
+
+[QP 4]
+(ii) Define stereoisomers.
+… [1]
+
+[P2 评分标准 · MS 6]
+1(d)(ii) molecules with the same structural formula and same molecular formula with different 3D / different spatial arrangement of 〔1〕
+atoms / groups
+
+页图  pages/w24_23/qp02.png  pages/w24_23/qp04.png  pages/w24_23/ms06.png
+
+────────────────────────────────────────────────────────────────────
+w24_23/Q1(d)(iii)  |  9701/23 O/N 2024 Q1(d)(iii)  |  1 分
+考纲  13.2
+考法  两个乙烯分子结合为一个分子，无其他产物，由此判加成。
+同题  w24_21/Q1(d)(iii)
+
+[共用条件 · QP 2, 4]
+1 Cobalt, rhodium and iridium are metals in the same group of the Periodic Table.
+(d) Hydrated rhodium(III) chloride, RhCl₃•xH₂O, catalyses the conversion of ethene to
+but-2-ene.
+Both stereoisomers of but-2-ene are formed in the reaction.
+
+[QP 4]
+(iii) Explain how the conversion of ethene to but-2-ene can be described as an addition
+reaction.
+… [1]
+
+[P2 评分标准 · MS 6]
+1(d)(iii) a single product is made 〔1〕
+
+页图  pages/w24_23/qp02.png  pages/w24_23/qp04.png  pages/w24_23/ms06.png
+
+────────────────────────────────────────────────────────────────────
+w24_23/Q1(d)(iv)  |  9701/23 O/N 2024 Q1(d)(iv)  |  2 分
+考纲  13.4
+考法  丁-2-烯两个甲基分别画在双键同侧、异侧，每端另接一个H。
+同题  w24_21/Q1(d)(iv)
+
+[共用条件 · QP 2, 4]
+1 Cobalt, rhodium and iridium are metals in the same group of the Periodic Table.
+(d) Hydrated rhodium(III) chloride, RhCl₃•xH₂O, catalyses the conversion of ethene to
+but-2-ene.
+Both stereoisomers of but-2-ene are formed in the reaction.
+
+[QP 4]
+(iv) Draw the two stereoisomers of but-2-ene.
+[2]
+
+[P2 评分标准 · MS 6]
+1(d)(iv) 〔1〕
+〔1〕
+[答案为图示，见下方 MS 页图。]
+
+页图  pages/w24_23/qp02.png  pages/w24_23/qp04.png  pages/w24_23/ms06.png
+
+────────────────────────────────────────────────────────────────────
+w24_23/Q2(a)(i)  |  9701/23 O/N 2024 Q2(a)(i)  |  1 分
+考纲  11.1
+考法  室温下氯黄绿，溴橙棕，碘灰黑，勿写碘蒸气紫色。
+同题  w24_21/Q2(a)(i)
+
+[共用条件 · QP 6]
+2 Chlorine is one of the elements in Group 17 of the Periodic Table.
+
+[QP 6]
+(a) (i) Describe the colours of the Group 17 elements, chlorine to iodine, at room temperature.
+… [1]
+
+[P2 评分标准 · MS 7]
+2(a)(i) chlorine = yellow-green 〔1〕
+bromine = orange / brown / red
+iodine = silver grey / black
+
+页图  pages/w24_23/qp06.png  pages/w24_23/ms07.png
+
+────────────────────────────────────────────────────────────────────
+w24_23/Q2(a)(ii)  |  9701/23 O/N 2024 Q2(a)(ii)  |  1 分
+考纲  11.2
+考法  氧化能力Cl₂>Br₂>I₂，卤离子还原性顺序相反。
+同题  w24_21/Q2(a)(ii)
+
+[共用条件 · QP 6]
+2 Chlorine is one of the elements in Group 17 of the Periodic Table.
+
+[QP 6]
+(ii) Describe the relative reactivity of the elements chlorine to iodine as oxidising agents.
+… [1]
+
+[P2 评分标准 · MS 7]
+2(a)(ii) oxidising strength decreases from chlorine to iodine 〔1〕
+
+页图  pages/w24_23/qp06.png  pages/w24_23/ms07.png
+
+────────────────────────────────────────────────────────────────────
+w24_23/Q2(a)(iii)  |  9701/23 O/N 2024 Q2(a)(iii)  |  1 分
+考纲  11.2
+考法  氯气与氢反应，写可见的绿色消失。
+同题  w24_21/Q2(a)(iii)
+
+[共用条件 · QP 6]
+2 Chlorine is one of the elements in Group 17 of the Periodic Table.
+
+[QP 6]
+(iii) State what is observed when chlorine reacts with hydrogen.
+… [1]
+
+[P2 评分标准 · MS 7]
+2(a)(iii) green colour disappears 〔1〕
+
+页图  pages/w24_23/qp06.png  pages/w24_23/ms07.png
+
+────────────────────────────────────────────────────────────────────
+w24_23/Q2(a)(iv)  |  9701/23 O/N 2024 Q2(a)(iv)  |  1 分
+考纲  11.2 · 3.6
+考法  向下H–X键变弱，氢卤化物热稳定性降低。
+同题  w24_21/Q2(a)(iv)
+
+[共用条件 · QP 6]
+2 Chlorine is one of the elements in Group 17 of the Periodic Table.
+
+[QP 6]
+(iv) Explain why the thermal stability of the hydrogen halides decreases down the group.
+… [1]
+
+[P2 评分标准 · MS 7]
+2(a)(iv) H—Hal covalent bond strength decreases down the group 〔1〕
+
+页图  pages/w24_23/qp06.png  pages/w24_23/ms07.png
+
+────────────────────────────────────────────────────────────────────
+w24_23/Q2(b)(i)  |  9701/23 O/N 2024 Q2(b)(i)  |  1 分
+考纲  13.2
+考法  自由基是含一个或更多未成对电子的粒子。
+同题  w24_21/Q2(b)(i)
+
+[共用条件 · QP 6]
+2 Chlorine is one of the elements in Group 17 of the Periodic Table.
+(b) The halogenoalkane CH₃CH₂Cl forms when chlorine reacts with C₂H₆ via a free-radical
+substitution mechanism.
+
+[QP 6]
+(i) Define free radical.
+… [1]
+
+[P2 评分标准 · MS 7]
+2(b)(i) a species with one or more unpaired electrons 〔1〕
+
+页图  pages/w24_23/qp06.png  pages/w24_23/ms07.png
+
+────────────────────────────────────────────────────────────────────
+w24_23/Q2(b)(ii)  |  9701/23 O/N 2024 Q2(b)(ii)  |  1 分
+考纲  14.1
+考法  室温启动乙烷氯代需要紫外光使Cl–Cl均裂。
+同题  w24_21/Q2(b)(ii)
+
+[共用条件 · QP 6]
+2 Chlorine is one of the elements in Group 17 of the Periodic Table.
+(b) The halogenoalkane CH₃CH₂Cl forms when chlorine reacts with C₂H₆ via a free-radical
+substitution mechanism.
+
+[QP 6]
+(ii) State the essential condition for chlorine to react with C₂H₆ at room temperature.
+… [1]
+
+[P2 评分标准 · MS 7]
+2(b)(ii) ultraviolet 〔1〕
+
+页图  pages/w24_23/qp06.png  pages/w24_23/ms07.png
+
+────────────────────────────────────────────────────────────────────
+w24_23/Q2(b)(iii)  |  9701/23 O/N 2024 Q2(b)(iii)  |  2 分
+考纲  14.1
+考法  Cl·抽氢生成乙基自由基，后者与Cl₂作用再生Cl·。只写两步传播。
+同题  w24_21/Q2(b)(iii)
+
+[共用条件 · QP 6]
+2 Chlorine is one of the elements in Group 17 of the Periodic Table.
+(b) The halogenoalkane CH₃CH₂Cl forms when chlorine reacts with C₂H₆ via a free-radical
+substitution mechanism.
+
+[QP 6]
+(iii) Write two equations to show the propagation steps in this reaction.
+1 …
+2 …
+[2]
+
+[P2 评分标准 · MS 7]
+2(b)(iii) C2H6 + Cl● → C2H5● + HCl 〔1〕
+C2H5● + Cl2 → C2H5Cl + Cl● 〔1〕
+
+页图  pages/w24_23/qp06.png  pages/w24_23/ms07.png
+
+────────────────────────────────────────────────────────────────────
+w24_23/Q2(c)(i)  |  9701/23 O/N 2024 Q2(c)(i)  |  1 分
+考纲  11.4
+考法  Cl₂制NaClO需冷的NaOH水溶液。
+同题  w24_21/Q2(c)(i)
+
+[共用条件 · QP 6]
+2 Chlorine is one of the elements in Group 17 of the Periodic Table.
+(c) CHCl₃ is another halogenoalkane. CHCl₃ forms when propanone reacts with NaClO.
+NaClO is made from chlorine in a disproportionation reaction.
+
+[QP 6]
+(i) Identify a reagent and conditions that can be used to convert chlorine to NaClO.
+… [1]
+
+[P2 评分标准 · MS 7]
+2(c)(i) cold NaOH(aq) 〔1〕
+
+页图  pages/w24_23/qp06.png  pages/w24_23/ms07.png
+
+────────────────────────────────────────────────────────────────────
+w24_23/Q2(c)(ii)  |  9701/23 O/N 2024 Q2(c)(ii)  |  1 分
+考纲  6.1
+考法  歧化定义强调同一物种在同一反应中同时被氧化和还原。
+同题  w24_21/Q2(c)(ii)
+
+[共用条件 · QP 6]
+2 Chlorine is one of the elements in Group 17 of the Periodic Table.
+(c) CHCl₃ is another halogenoalkane. CHCl₃ forms when propanone reacts with NaClO.
+NaClO is made from chlorine in a disproportionation reaction.
+
+[QP 6]
+(ii) Define disproportionation.
+… [1]
+
+[P2 评分标准 · MS 7]
+2(c)(ii) a reaction where a species / same species is both oxidised and reduced simultaneously / in the same reaction 〔1〕
+
+页图  pages/w24_23/qp06.png  pages/w24_23/ms07.png
+
+────────────────────────────────────────────────────────────────────
+w24_23/Q2(c)(iii)  |  9701/23 O/N 2024 Q2(c)(iii)  |  1 分
+考纲  2.3 · 17.1
+考法  先由CHCl₃确定3NaClO，余钠分配至乙酸钠和2NaOH。
+同题  w24_21/Q2(c)(iii)
+
+[共用条件 · QP 6]
+2 Chlorine is one of the elements in Group 17 of the Periodic Table.
+(c) CHCl₃ is another halogenoalkane. CHCl₃ forms when propanone reacts with NaClO.
+NaClO is made from chlorine in a disproportionation reaction.
+
+[QP 7]
+(iii) Write numbers in the boxes to balance the equation showing the reaction of propanone
+with NaClO.
+CH₃COCH₃ + NaClO → CHCl₃ + CH₃COONa + NaOH
+[1]
+
+[P2 评分标准 · MS 7]
+2(c)(iii) CH3COCH3 + 3NaClO → 1CHCl3 + 1CH3COONa + 2NaOH 〔1〕
+
+页图  pages/w24_23/qp06.png  pages/w24_23/qp07.png  pages/w24_23/ms07.png
+
+────────────────────────────────────────────────────────────────────
+w24_23/Q2(c)(iv)  |  9701/23 O/N 2024 Q2(c)(iv)  |  2 分
+考纲  15.1 · 11.3
+考法  按题设CHCl₃水解释出Cl⁻，再与Ag⁺形成AgCl白色沉淀。
+同题  w24_21/Q2(c)(iv)
+
+[共用条件 · QP 6]
+2 Chlorine is one of the elements in Group 17 of the Periodic Table.
+(c) CHCl₃ is another halogenoalkane. CHCl₃ forms when propanone reacts with NaClO.
+NaClO is made from chlorine in a disproportionation reaction.
+
+[QP 7]
+(iv) Aqueous AgNO₃ dissolved in ethanol reacts with an aqueous solution of CHCl₃.
+State what is observed in this reaction. Explain your answer.
+… [2]
+
+[P2 评分标准 · MS 7]
+2(c)(iv) M1 white precipitate/white ppt forms 〔1〕
+M2 CHCl3 is hydrolysed / chloride ions are released 〔1〕
+OR
+Cl⁻ / chloride ions which are released react with Ag⁺
+OR
+silver chloride / AgCl is formed
+
+页图  pages/w24_23/qp06.png  pages/w24_23/qp07.png  pages/w24_23/ms07.png
+
+────────────────────────────────────────────────────────────────────
+w24_23/Q3(a)(i)  |  9701/23 O/N 2024 Q3(a)(i)  |  3 分
+考纲  4.2
+考法  石墨和锡都是巨型结构且能导电，前者层内共价，后者为金属键。
+同题  w24_21/Q3(a)(i)
+
+[共用条件 · QP 8]
+3 The Group 14 elements show a change from non-metallic to metallic character down the group.
+(a) Table 3.1 shows some properties of two Group 14 elements, C and Sn, in their standard
+states. The table is incomplete.
+Table 3.1
+C (graphite) Sn
+state and appearance grey shiny solid silvery solid
+in standard state
+electrical conductivity good
+type of bonding metallic
+type of structure giant
+
+[QP 8]
+(i) Complete Table 3.1. [3]
+
+[P2 评分标准 · MS 8]
+3(a)(i) element C (graphite) Sn 〔3〕
+state and appearance grey shiny solid silvery solid
+electrical conductivity ● good/ good
+conductor
+type of bonding ● covalent metallic
+type of structure giant ● giant
+
+页图  pages/w24_23/qp08.png  pages/w24_23/ms08.png
+
+────────────────────────────────────────────────────────────────────
+w24_23/Q3(a)(ii)  |  9701/23 O/N 2024 Q3(a)(ii)  |  1 分
+考纲  4.2
+考法  石墨为巨型共价晶格，层间力弱并不使它成为简单分子。
+同题  w24_21/Q3(a)(ii)
+
+[共用条件 · QP 8]
+3 The Group 14 elements show a change from non-metallic to metallic character down the group.
+(a) Table 3.1 shows some properties of two Group 14 elements, C and Sn, in their standard
+states. The table is incomplete.
+Table 3.1
+C (graphite) Sn
+state and appearance grey shiny solid silvery solid
+in standard state
+electrical conductivity good
+type of bonding metallic
+type of structure giant
+
+[QP 8]
+(ii) Identify the lattice structure shown by graphite.
+… [1]
+
+[P2 评分标准 · MS 8]
+3(a)(ii) giant molecular 〔1〕
+
+页图  pages/w24_23/qp08.png  pages/w24_23/ms08.png
+
+────────────────────────────────────────────────────────────────────
+w24_23/Q3(a)(iii)  |  9701/23 O/N 2024 Q3(a)(iii)  |  1 分
+考纲  3.3
+考法  锡靠可自由移动的离域电子导电。
+同题  w24_21/Q3(a)(iii)
+
+[共用条件 · QP 8]
+3 The Group 14 elements show a change from non-metallic to metallic character down the group.
+(a) Table 3.1 shows some properties of two Group 14 elements, C and Sn, in their standard
+states. The table is incomplete.
+Table 3.1
+C (graphite) Sn
+state and appearance grey shiny solid silvery solid
+in standard state
+electrical conductivity good
+type of bonding metallic
+type of structure giant
+
+[QP 8]
+(iii) Explain why Sn has good electrical conductivity.
+… [1]
+
+[P2 评分标准 · MS 8]
+3(a)(iii) its delocalised electrons are free to move 〔1〕
+
+页图  pages/w24_23/qp08.png  pages/w24_23/ms08.png
+
+────────────────────────────────────────────────────────────────────
+w24_23/Q3(b)(i)  |  9701/23 O/N 2024 Q3(b)(i)  |  1 分
+考纲  10.1
+考法  MgCO₃消耗2HCl，产MgCl₂、H₂O和CO₂。
+同题  w24_21/Q3(b)(i)
+
+[共用条件 · QP 8]
+3 The Group 14 elements show a change from non-metallic to metallic character down the group.
+(b) Carbon is found in inorganic compounds such as carbonates.
+
+[QP 8]
+(i) Write an equation for the reaction of magnesium carbonate with dilute HCl(aq).
+… [1]
+
+[P2 评分标准 · MS 8]
+3(b)(i) MgCO3 + 2HCl → MgCl2 + CO2 + H2O 〔1〕
+
+页图  pages/w24_23/qp08.png  pages/w24_23/ms08.png
+
+────────────────────────────────────────────────────────────────────
+w24_23/Q3(b)(ii)  |  9701/23 O/N 2024 Q3(b)(ii)  |  1 分
+考纲  10.1
+考法  第二族碳酸盐热稳定性向下增强，分解所需温度升高。
+同题  w24_21/Q3(b)(ii)
+
+[共用条件 · QP 8]
+3 The Group 14 elements show a change from non-metallic to metallic character down the group.
+(b) Carbon is found in inorganic compounds such as carbonates.
+
+[QP 8]
+(ii) Describe the thermal stability of the carbonates down Group 2.
+… [1]
+
+[P2 评分标准 · MS 8]
+3(b)(ii) thermal stability increases down the group 〔1〕
+
+页图  pages/w24_23/qp08.png  pages/w24_23/ms08.png
+
+────────────────────────────────────────────────────────────────────
+w24_23/Q3(b)(iii)  |  9701/23 O/N 2024 Q3(b)(iii)  |  2 分
+考纲  7.2 · 12.1
+考法  (NH₄)₂CO₃遇碱，实际给质子的是NH₄⁺，OH⁻为受体。
+同题  w24_21/Q3(b)(iii)
+
+[共用条件 · QP 8]
+3 The Group 14 elements show a change from non-metallic to metallic character down the group.
+(b) Carbon is found in inorganic compounds such as carbonates.
+
+[QP 8]
+(iii) Ammonium carbonate undergoes an acid–base reaction with NaOH(aq).
+Explain this statement.
+… [2]
+
+[P2 评分标准 · MS 8]
+3(b)(iii) M1 NH4⁺ / ammonium ion / ammonium cation is a proton / H⁺ donor 〔2〕
+M2 OH⁻ is a proton / H⁺ acceptor
+OR
+the OH⁻ / NaOH is a stronger base than NH3
+
+页图  pages/w24_23/qp08.png  pages/w24_23/ms08.png
+
+────────────────────────────────────────────────────────────────────
+w24_23/Q3(c)(i)  |  9701/23 O/N 2024 Q3(c)(i)  |  2 分
+考纲  1.4
+考法  Si逐级电离能递增，移走四个价电子后第四到第五次跃升最大。
+同题  w24_21/Q3(c)(i)
+
+[共用条件 · QP 8, 9]
+3 The Group 14 elements show a change from non-metallic to metallic character down the group.
+(c) Fig. 3.1 shows a sketch of some of the ionisation energies of silicon, Si.
+ionisation energy
+1st 2nd 3rd 4th 5th 6th 7th 8th 9th 10th 11th 12th 13th 14th
+ionisation
+Fig. 3.1
+
+[QP 9]
+(i) Complete the graph in Fig. 3.1 to show the third to sixth ionisation energies of Si.
+[2]
+
+[P2 评分标准 · MS 8]
+3(c)(i) M1 general increase 〔1〕
+M2 increase in IE between IE4 and IE5 is noticeably the largest increase between IE’s shown 〔1〕
+
+页图  pages/w24_23/qp08.png  pages/w24_23/qp09.png  pages/w24_23/ms08.png
+
+────────────────────────────────────────────────────────────────────
+w24_23/Q3(c)(ii)  |  9701/23 O/N 2024 Q3(c)(ii)  |  1 分
+考纲  1.4
+考法  Si⁺(g)→Si²⁺(g)+e⁻，第二次从一价气态离子起。
+同题  w24_21/Q3(c)(ii)
+
+[共用条件 · QP 8, 9]
+3 The Group 14 elements show a change from non-metallic to metallic character down the group.
+(c) Fig. 3.1 shows a sketch of some of the ionisation energies of silicon, Si.
+ionisation energy
+1st 2nd 3rd 4th 5th 6th 7th 8th 9th 10th 11th 12th 13th 14th
+ionisation
+Fig. 3.1
+
+[QP 9]
+(ii) Construct an equation to represent the second ionisation energy of Si.
+… [1]
+
+[P2 评分标准 · MS 8]
+3(c)(ii) Si⁺(g) → Si²⁺(g) + e⁻ 〔1〕
+
+页图  pages/w24_23/qp08.png  pages/w24_23/qp09.png  pages/w24_23/ms08.png
+
+────────────────────────────────────────────────────────────────────
+w24_23/Q3(d)(i)  |  9701/23 O/N 2024 Q3(d)(i)  |  2 分
+考纲  3.6
+考法  同族非极性氢化物向下电子更多，瞬时偶极–诱导偶极作用增强，沸点升高。
+同题  w24_21/Q3(d)(i)
+
+[共用条件 · QP 8, 10]
+3 The Group 14 elements show a change from non-metallic to metallic character down the group.
+(d) Fig. 3.2 shows the boiling points of the simplest hydrides of the Group 14 elements, C to Pb.
+300
+250
+200
+boiling point/K 150
+100
+50
+0
+CH₄ SiH₄ GeH₄ SnH₄ PbH₄
+Fig. 3.2
+
+[QP 10]
+(i) Explain the trend in the boiling points of the Group 14 hydrides shown in Fig. 3.2.
+… [2]
+
+[P2 评分标准 · MS 9]
+3(d)(i) M1 molecules CH4 to PbH4 have greater number of electrons 〔1〕
+/ number of electrons increase
+M2 greater / stronger instantaneous dipole–induced forces / London forces / dispersion forces 〔1〕
+OR
+more energy required to overcome the instantaneous dipole–induced forces / London forces / dispersion forces
+
+页图  pages/w24_23/qp08.png  pages/w24_23/qp10.png  pages/w24_23/ms09.png
+
+────────────────────────────────────────────────────────────────────
+w24_23/Q3(d)(ii)  |  9701/23 O/N 2024 Q3(d)(ii)  |  1 分
+考纲  3.5
+考法  SiH₄中心四键无孤对，正四面体。
+同题  w24_21/Q3(d)(ii)
+
+[共用条件 · QP 8, 10]
+3 The Group 14 elements show a change from non-metallic to metallic character down the group.
+(d) Fig. 3.2 shows the boiling points of the simplest hydrides of the Group 14 elements, C to Pb.
+300
+250
+200
+boiling point/K 150
+100
+50
+0
+CH₄ SiH₄ GeH₄ SnH₄ PbH₄
+Fig. 3.2
+
+[QP 10]
+(ii) Deduce the shape of a molecule of SiH₄.
+… [1]
+
+[P2 评分标准 · MS 9]
+3(d)(ii) tetrahedral 〔1〕
+
+页图  pages/w24_23/qp08.png  pages/w24_23/qp10.png  pages/w24_23/ms09.png
+
+────────────────────────────────────────────────────────────────────
+w24_23/Q3(e)(i)  |  9701/23 O/N 2024 Q3(e)(i)  |  1 分
+考纲  9.2
+考法  Si与2Cl₂生成SiCl₄，注意氯单质为双原子。
+同题  w24_21/Q3(e)(i)
+
+[共用条件 · QP 8, 11]
+3 The Group 14 elements show a change from non-metallic to metallic character down the group.
+(e) Silicon readily reacts with elements of high electronegativity.
+
+[QP 11]
+(i) Write an equation for the formation of SiCl₄ from its constituent elements.
+… [1]
+
+[P2 评分标准 · MS 9]
+3(e)(i) Si + 2Cl2 → SiCl4 〔1〕
+
+页图  pages/w24_23/qp08.png  pages/w24_23/qp11.png  pages/w24_23/ms09.png
+
+────────────────────────────────────────────────────────────────────
+w24_23/Q3(e)(ii)  |  9701/23 O/N 2024 Q3(e)(ii)  |  1 分
+考纲  9.2
+考法  SiCl₄遇水水解可见白雾，题问观察。
+同题  w24_21/Q3(e)(ii)
+
+[共用条件 · QP 8, 11]
+3 The Group 14 elements show a change from non-metallic to metallic character down the group.
+(e) Silicon readily reacts with elements of high electronegativity.
+
+[QP 11]
+(ii) Describe what is observed when a small sample of SiCl₄ is added to water.
+… [1]
+
+[P2 评分标准 · MS 9]
+3(e)(ii) effervescence / misty / steamy fumes 〔1〕
+
+页图  pages/w24_23/qp08.png  pages/w24_23/qp11.png  pages/w24_23/ms09.png
+
+────────────────────────────────────────────────────────────────────
+w24_23/Q3(e)(iii)  |  9701/23 O/N 2024 Q3(e)(iii)  |  2 分
+考纲  4.2 · 9.2
+考法  熔化SiO₂破坏共价网络，SiCl₄只需克服分子间作用力，勿比较单键强度。
+同题  w24_21/Q3(e)(iii)
+
+[共用条件 · QP 8, 11]
+3 The Group 14 elements show a change from non-metallic to metallic character down the group.
+(e) Silicon readily reacts with elements of high electronegativity.
+
+[QP 11]
+(iii) SiO₂ is a white solid that melts above 1700 °C.
+SiCl₄ is a colourless liquid at room temperature.
+Explain the difference in the melting points of these two compounds with reference to
+their structure and bonding.
+… [2]
+
+[P2 评分标准 · MS 9]
+3(e)(iii) M1 SiO2 is giant covalent 〔2〕
+AND
+SiCl4 is simple covalent / simple molecular / molecular
+M2 so need less energy to overcome IMF’s in SiCl4, compared to the bonds in SiO2 ora
+
+页图  pages/w24_23/qp08.png  pages/w24_23/qp11.png  pages/w24_23/ms09.png
+
+────────────────────────────────────────────────────────────────────
+w24_23/Q3(f)  |  9701/23 O/N 2024 Q3(f)  |  1 分
+考纲  9.3 · 2.3
+考法  两性SnO₂与硫酸反应保留Sn(+4)，盐为Sn(SO₄)₂。
+同题  w24_21/Q3(f)
+
+[共用条件 · QP 8]
+3 The Group 14 elements show a change from non-metallic to metallic character down the group.
+
+[QP 11]
+(f) Tin forms an amphoteric oxide, SnO₂.
+Suggest the formula of the tin compound that forms when SnO₂ reacts with H₂SO₄ in an
+acid–base reaction.
+… [1]
+
+[P2 评分标准 · MS 9]
+3(f) Sn(SO4)2 〔1〕
+
+页图  pages/w24_23/qp08.png  pages/w24_23/qp11.png  pages/w24_23/ms09.png
+
+────────────────────────────────────────────────────────────────────
+w24_23/Q4(a)(i)  |  9701/23 O/N 2024 Q4(a)(i)  |  3 分
+考纲  17.1 · 19.2
+考法  CN⁻从碳端孤对进攻羰基碳，π电子移向氧，画O⁻中间体再质子化。
+同题  w24_21/Q4(a)(i)
+
+[共用条件 · QP 12]
+4 Propanone, CH₃COCH₃, is an important organic reagent. Fig. 4.1 shows some reactions of
+propanone and its derivatives.
+propanone A B
+O OH OH
+KCN and HCN
+CN COOH
+reaction 1 reaction 2
+2,4-DNPH [H]
+reaction 4 C
+reaction 3 OH
+products
+Fig. 4.1
+(a) Reaction 1 is a nucleophilic addition reaction.
+
+[QP 12]
+(i) Complete Fig. 4.2 to show the mechanism for the formation of A from propanone.
+Include charges, dipoles, lone pairs of electrons and curly arrows as appropriate.
+propanone A
+O OH
+C C
+H₃C CH₃ H₃C CH₃
+CN
+CN
+Fig. 4.2
+[3]
+
+[P2 评分标准 · MS 10]
+4(a)(i) 〔1〕
+• curly arrow from lone pair on C of CN⁻ to carbonyl C
+• correct dipole on C=O
+• curly arrow from C=O bond to O
+• correct intermediate (the lone pair(s) not needed for this bullet point)
+• curly arrow from lone pair on —O to (source of) H⁺
+〔1〕
+〔1〕
+
+页图  pages/w24_23/qp12.png  pages/w24_23/ms10.png
+
+────────────────────────────────────────────────────────────────────
+w24_23/Q4(a)(ii)  |  9701/23 O/N 2024 Q4(a)(ii)  |  1 分
+考纲  13.4
+考法  丙酮氰醇中心碳连两个甲基，无手性。
+同题  w24_21/Q4(a)(ii)
+
+[共用条件 · QP 12]
+4 Propanone, CH₃COCH₃, is an important organic reagent. Fig. 4.1 shows some reactions of
+propanone and its derivatives.
+propanone A B
+O OH OH
+KCN and HCN
+CN COOH
+reaction 1 reaction 2
+2,4-DNPH [H]
+reaction 4 C
+reaction 3 OH
+products
+Fig. 4.1
+(a) Reaction 1 is a nucleophilic addition reaction.
+
+[QP 12]
+(ii) Explain why A does not show optical isomerism.
+… [1]
+
+[P2 评分标准 · MS 10]
+4(a)(ii) A’s central carbon atom is not bonded to four different atoms/groups of atoms 〔1〕
+
+页图  pages/w24_23/qp12.png  pages/w24_23/ms10.png
+
+────────────────────────────────────────────────────────────────────
+w24_23/Q4(b)  |  9701/23 O/N 2024 Q4(b)  |  1 分
+考纲  19.2
+考法  氰醇的–CN用盐酸或硫酸水溶液水解为–COOH。
+同题  w24_21/Q4(b)
+
+[共用条件 · QP 12]
+4 Propanone, CH₃COCH₃, is an important organic reagent. Fig. 4.1 shows some reactions of
+propanone and its derivatives.
+propanone A B
+O OH OH
+KCN and HCN
+CN COOH
+reaction 1 reaction 2
+2,4-DNPH [H]
+reaction 4 C
+reaction 3 OH
+products
+Fig. 4.1
+
+[QP 12]
+(b) Suggest the reagents and conditions for reaction 2.
+… [1]
+
+[P2 评分标准 · MS 10]
+4(b) H2SO4(aq) or HCl(aq) 〔1〕
+
+页图  pages/w24_23/qp12.png  pages/w24_23/ms10.png
+
+────────────────────────────────────────────────────────────────────
+w24_23/Q4(c)(i)  |  9701/23 O/N 2024 Q4(c)(i)  |  1 分
+考纲  17.1
+考法  丙酮加2[H]生成CH₃CH(OH)CH₃，醇羟基留在中央碳。
+同题  w24_21/Q4(c)(i)
+
+[共用条件 · QP 12, 13]
+4 Propanone, CH₃COCH₃, is an important organic reagent. Fig. 4.1 shows some reactions of
+propanone and its derivatives.
+propanone A B
+O OH OH
+KCN and HCN
+CN COOH
+reaction 1 reaction 2
+2,4-DNPH [H]
+reaction 4 C
+reaction 3 OH
+products
+Fig. 4.1
+(c) Reaction 3 is a reduction reaction.
+
+[QP 13]
+(i) Construct an equation to represent reaction 3.
+Use [H] to represent one atom of hydrogen from the reducing agent.
+… [1]
+
+[P2 评分标准 · MS 10]
+4(c)(i) CH3COCH3 + 2[H] → CH3CH(OH)CH3 〔1〕
+
+页图  pages/w24_23/qp12.png  pages/w24_23/qp13.png  pages/w24_23/ms10.png
+
+────────────────────────────────────────────────────────────────────
+w24_23/Q4(c)(ii)  |  9701/23 O/N 2024 Q4(c)(ii)  |  1 分
+考纲  13.1 · 16.1
+考法  三碳仲醇命名propan-2-ol，写出羟基位次。
+同题  w24_21/Q4(c)(ii)
+
+[共用条件 · QP 12, 13]
+4 Propanone, CH₃COCH₃, is an important organic reagent. Fig. 4.1 shows some reactions of
+propanone and its derivatives.
+propanone A B
+O OH OH
+KCN and HCN
+CN COOH
+reaction 1 reaction 2
+2,4-DNPH [H]
+reaction 4 C
+reaction 3 OH
+products
+Fig. 4.1
+(c) Reaction 3 is a reduction reaction.
+
+[QP 13]
+(ii) Name C.
+… [1]
+
+[P2 评分标准 · MS 10]
+4(c)(ii) propan-2-ol 〔1〕
+
+页图  pages/w24_23/qp12.png  pages/w24_23/qp13.png  pages/w24_23/ms10.png
+
+────────────────────────────────────────────────────────────────────
+w24_23/Q4(d)  |  9701/23 O/N 2024 Q4(d)  |  1 分
+考纲  17.1
+考法  2,4-DNPH与丙酮反应，观察到有色沉淀，不能只写颜色。
+同题  w24_21/Q4(d)
+
+[共用条件 · QP 12]
+4 Propanone, CH₃COCH₃, is an important organic reagent. Fig. 4.1 shows some reactions of
+propanone and its derivatives.
+propanone A B
+O OH OH
+KCN and HCN
+CN COOH
+reaction 1 reaction 2
+2,4-DNPH [H]
+reaction 4 C
+reaction 3 OH
+products
+Fig. 4.1
+
+[QP 13]
+(d) State what is observed in reaction 4.
+… [1]
+
+[P2 评分标准 · MS 11]
+4(d) red / orange / yellow ppt 〔1〕
+
+页图  pages/w24_23/qp12.png  pages/w24_23/qp13.png  pages/w24_23/ms11.png
+
+────────────────────────────────────────────────────────────────────
+w24_23/Q4(e)  |  9701/23 O/N 2024 Q4(e)  |  1 分
+考纲  17.1
+考法  Fehling试剂不能将酮氧化，故丙酮阴性。
+同题  w24_21/Q4(e)
+
+[共用条件 · QP 12]
+4 Propanone, CH₃COCH₃, is an important organic reagent. Fig. 4.1 shows some reactions of
+propanone and its derivatives.
+propanone A B
+O OH OH
+KCN and HCN
+CN COOH
+reaction 1 reaction 2
+2,4-DNPH [H]
+reaction 4 C
+reaction 3 OH
+products
+Fig. 4.1
+
+[QP 13]
+(e) Explain why Fehling’s reagent does not react with propanone.
+… [1]
+
+[P2 评分标准 · MS 11]
+4(e) Fehling’s solution cannot oxidise ketones 〔1〕
+OR
+ketones are not easily oxidised
+
+页图  pages/w24_23/qp12.png  pages/w24_23/qp13.png  pages/w24_23/ms11.png
+
+────────────────────────────────────────────────────────────────────
+w24_23/Q4(f)(i)  |  9701/23 O/N 2024 Q4(f)(i)  |  1 分
+考纲  22.1
+考法  三种候选物共有C–H，2850–2950 cm⁻¹的信号无区分度。
+同题  w24_21/Q4(f)(i)
+
+[共用条件 · QP 12, 14]
+4 Propanone, CH₃COCH₃, is an important organic reagent. Fig. 4.1 shows some reactions of
+propanone and its derivatives.
+propanone A B
+O OH OH
+KCN and HCN
+CN COOH
+reaction 1 reaction 2
+2,4-DNPH [H]
+reaction 4 C
+reaction 3 OH
+products
+Fig. 4.1
+(f) Compounds A, B and C can be distinguished using infrared spectroscopy.
+A B C
+OH OH OH
+CN COOH
+Fig. 4.3 shows the infrared spectrum of one of the compounds.
+100
+%/
+50
+transmittance
+0
+4000 3000 2000 1500 1000 500
+wavenumber/cm⁻¹
+Fig. 4.3
+Table 4.1
+bond functional groups containing the bond characteristic infrared absorption range
+(in wavenumbers) / cm⁻¹
+C–O hydroxy, ester 1040–1300
+C=C aromatic compound, alkene 1500–1680
+amide 1640–1690
+C=O carbonyl, carboxyl 1670–1740
+ester 1710–1750
+C N nitrile 2200–2250
+C–H alkane 2850–2950
+N–H amine, amide 3300–3500
+O–H carboxyl 2500–3000
+hydroxy 3200–3600
+
+[QP 15]
+(i) Explain why the absorptions at 2850–2950 cm⁻¹ are not useful to help determine which
+of the compounds A, B or C produces the infrared spectrum in Fig. 4.3.
+Use Table 4.1 to answer this question.
+… [1]
+
+[P2 评分标准 · MS 11]
+4(f)(i) All three have a C—H 〔1〕
+OR
+CH bond
+
+页图  pages/w24_23/qp12.png  pages/w24_23/qp14.png  pages/w24_23/qp15.png  pages/w24_23/ms11.png
+
+────────────────────────────────────────────────────────────────────
+w24_23/Q4(f)(ii)  |  9701/23 O/N 2024 Q4(f)(ii)  |  1 分
+考纲  22.1 · 19.2
+考法  2200–2250 cm⁻¹指示C≡N，三种候选物中只A有腈基。
+同题  w24_21/Q4(f)(ii)
+
+[共用条件 · QP 12, 14]
+4 Propanone, CH₃COCH₃, is an important organic reagent. Fig. 4.1 shows some reactions of
+propanone and its derivatives.
+propanone A B
+O OH OH
+KCN and HCN
+CN COOH
+reaction 1 reaction 2
+2,4-DNPH [H]
+reaction 4 C
+reaction 3 OH
+products
+Fig. 4.1
+(f) Compounds A, B and C can be distinguished using infrared spectroscopy.
+A B C
+OH OH OH
+CN COOH
+Fig. 4.3 shows the infrared spectrum of one of the compounds.
+100
+%/
+50
+transmittance
+0
+4000 3000 2000 1500 1000 500
+wavenumber/cm⁻¹
+Fig. 4.3
+Table 4.1
+bond functional groups containing the bond characteristic infrared absorption range
+(in wavenumbers) / cm⁻¹
+C–O hydroxy, ester 1040–1300
+C=C aromatic compound, alkene 1500–1680
+amide 1640–1690
+C=O carbonyl, carboxyl 1670–1740
+ester 1710–1750
+C N nitrile 2200–2250
+C–H alkane 2850–2950
+N–H amine, amide 3300–3500
+O–H carboxyl 2500–3000
+hydroxy 3200–3600
+
+[QP 15]
+(ii) Identify which of compounds A, B or C produces the infrared spectrum in Fig. 4.3.
+Explain your answer.
+compound …
+explanation …
+[1]
+
+[P2 评分标准 · MS 11]
+4(f)(ii) compound A 〔1〕
+AND
+absorption at 2200–2250 cm⁻¹ indicates C≡N
+
+页图  pages/w24_23/qp12.png  pages/w24_23/qp14.png  pages/w24_23/qp15.png  pages/w24_23/ms11.png

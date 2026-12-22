@@ -1,0 +1,821 @@
+9701/14 O/N 2025  |  P1  |  40 marks on QP
+QP  pdf/9701_w25_qp_14.pdf
+MS  pdf/9701_w25_ms_14.pdf
+题卷与 MS 由 PDF 文本层转写。结构式、弯箭头、上下标、分式、图谱及表格位置请核对页图。
+页码从 1 开始。页图路径相对索引根目录。〔数字〕为 MS 分值栏，题面分数保留原印刷值。
+
+────────────────────────────────────────────────────────────────────
+w25_14/Q1  |  9701/14 O/N 2025 Q1  |  1 分
+考纲  1.1 · 1.2
+考法  ³₂He⁺有两个质子、一个中子、一个电子。上标3表示核子数。
+
+[QP 2]
+1 Helium forms an ion ³₂He⁺.
+Three statements about this ion are listed.
+1 It contains two protons.
+2 It contains three neutrons.
+3 It contains one electron.
+Which statements are correct?
+A 1, 2 and 3 B 1 and 3 only C 2 and 3 only D 2 only
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/w25_14/qp02.png  pages/w25_14/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w25_14/Q2  |  9701/14 O/N 2025 Q2  |  1 分
+考纲  1.4
+考法  第二次电离后突跃判断镁元素
+
+[QP 2]
+2 The table shows the first five ionisation energies of element X.
+ionisation energy/kJmol⁻¹
+element
+1st 2nd 3rd 4th 5th
+X 736 1450 7740 10500 13600
+Element X is in Period 3 of the Periodic Table.
+What is element X?
+A sodium
+B magnesium
+C silicon
+D argon
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/w25_14/qp02.png  pages/w25_14/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w25_14/Q3  |  9701/14 O/N 2025 Q3  |  1 分
+考纲  2.4
+考法  甲硫醇燃烧冷却扣水计算气体体积
+
+[QP 2]
+3 Methanethiol, CH3SH, burns as shown.
+CH3SH + 3O2 → CO2 + SO2 + 2H2O
+A sample of 10cm³ of methanethiol gas was reacted with 60cm³ of oxygen. Both samples were
+measured at room conditions.
+What would be the final volume of the resultant mixture of gases measured at room temperature?
+A 20cm³ B 30cm³ C 50cm³ D 70cm³
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/w25_14/qp02.png  pages/w25_14/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w25_14/Q4  |  9701/14 O/N 2025 Q4  |  1 分
+考纲  2.3
+考法  有机酸由中和量推式再约简
+
+[QP 2]
+4 A solution containing 4.4g of an organic acid is exactly neutralised by 25.0cm³ of 2.0moldm⁻³
+sodium hydroxide. The acid has one COOH group in each molecule.
+What is the empirical formula of the acid?
+A CH2O B C2H4O C C3H6O3 D C4H8O2
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/w25_14/qp02.png  pages/w25_14/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w25_14/Q5  |  9701/14 O/N 2025 Q5  |  1 分
+考纲  3.5
+考法  乙烯二氧化碳水各分子内原子共面
+
+[QP 3]
+5 In which set do all the molecules have all their atoms arranged in one plane?
+A AlCl3, BF3, PH3
+B AlCl3, CO2, NH3
+C BF3, C2H4, C3H6
+D C2H4, CO2, H2O
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/w25_14/qp03.png  pages/w25_14/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w25_14/Q6  |  9701/14 O/N 2025 Q6  |  1 分
+考纲  13.3
+考法  丙炔三键碳直线甲基碳四面体杂化
+
+[QP 3]
+6 The diagram shows the bonding in a molecule of propyne.
+H
+H C C C H
+H
+Which types of hybridisation are shown by the carbon atoms in propyne?
+A sp, sp² and sp³
+B sp and sp³ only
+C sp² and sp³ only
+D sp² only
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/w25_14/qp03.png  pages/w25_14/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w25_14/Q7  |  9701/14 O/N 2025 Q7  |  1 分
+考纲  3.6
+考法  水有分子间氢键沸点高于硫化氢
+
+[QP 3]
+7 The boiling point of water, H2O, is higher than that of hydrogen sulfide, H2S.
+Which statement explains this difference in boiling points?
+A The bond energy of O–H is greater than the bond energy of S–H.
+B The intermolecular forces in H2O are weaker than the intermolecular forces in H2S.
+C The S–H bond in H2S is longer than the O–H bond in H2O.
+D There is significant intermolecular hydrogen bonding in H2O but not in H2S.
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/w25_14/qp03.png  pages/w25_14/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w25_14/Q8  |  9701/14 O/N 2025 Q8  |  1 分
+考纲  4.2
+考法  二氧化硅不导电且难溶水
+
+[QP 3]
+8 Which row describes silicon dioxide?
+electrical
+conductivity solubility in water
+in liquid state
+A non-conductor insoluble
+B non-conductor soluble
+C conductor insoluble
+D conductor soluble
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/w25_14/qp03.png  pages/w25_14/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w25_14/Q9  |  9701/14 O/N 2025 Q9  |  1 分
+考纲  5.2
+考法  磷氧化物生成焓差求反应热
+
+[QP 4]
+9 The data shown are needed for this question.
+(P4O10(s)) = –3012kJmol⁻¹
+(H2O(l)) = –286kJmol⁻¹
+(H3PO4(s)) = –1279kJmol⁻¹
+What is ΔHo for the reaction shown?
+P4O10(s) + 6H2O(l) → 4H3PO4(s)
+A –9844kJmol⁻¹
+B –388kJmol⁻¹
+C –97kJmol⁻¹
+D +2019kJmol⁻¹
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/w25_14/qp04.png  pages/w25_14/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w25_14/Q10  |  9701/14 O/N 2025 Q10  |  1 分
+考纲  5.1
+考法  中和热按总质量和生成水量计算
+
+[QP 4]
+10 In an experiment to measure the enthalpy change of neutralisation of hydrochloric acid, 20cm³ of
+solution containing 0.04mol of HCl is placed in a plastic cup of negligible heat capacity.
+A 20cm³ sample of aqueous sodium hydroxide containing 0.04mol of NaOH, at the same initial
+temperature, is added and the temperature rises by 15K.
+If the heat capacity per unit volume of the final solution is 4.2JK⁻¹cm⁻³, what is the enthalpy
+change of neutralisation of hydrochloric acid?
+A 20 × 4.2 × 15 Jmol–1
+0.04
+B 40 × 4.2 × 15 × 0.08Jmol⁻¹
+C 40 × 4.2 × 15 Jmol–1
+0.04
+D 20 × 4.2 × 15 Jmol–1
+0.08
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/w25_14/qp04.png  pages/w25_14/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w25_14/Q11  |  9701/14 O/N 2025 Q11  |  1 分
+考纲  6.1
+考法  酸性高锰酸根氧化铁按电子数折算
+
+[QP 4]
+11 Acidified potassium manganate(VII) reacts with iron(II) ethanedioate, FeC2O4.
+The reactions taking place are shown.
+MnO4⁻ + 8H⁺ + 5e⁻ → Mn²⁺ + 4H2O
+Fe²⁺ → Fe³⁺ + e⁻
+C2O4²⁻ → 2CO2 + 2e⁻
+How many moles of iron(II) ethanedioate react with one mole of potassium manganate(VII)?
+A 0.60 B 1.67 C 2.50 D 5.00
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/w25_14/qp04.png  pages/w25_14/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w25_14/Q12  |  9701/14 O/N 2025 Q12  |  1 分
+考纲  7.1
+考法  二氧化氮分解平衡表达式注意平方
+
+[QP 5]
+12 Nitrogen dioxide decomposes on heating according to the equation shown.
+2NO2(g) 2NO(g) + O2(g)
+When 4mol of nitrogen dioxide were put into a 1dm³ container and heated to a constant
+temperature, the equilibrium mixture contained 0.8mol of oxygen.
+What is the value of the equilibrium constant, Kc, at the temperature of the experiment?
+0.8²×0.8 1.6×0.8 1.6²×0.8 1.6²×0.8
+A ₂ B ₂ C ₂ D ₂
+4 2.4 4 2.4
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/w25_14/qp05.png  pages/w25_14/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w25_14/Q13  |  9701/14 O/N 2025 Q13  |  1 分
+考纲  8.1
+考法  单步双粒子碰撞须能量足且取向合适
+
+[QP 5]
+13 One particle of X reacts with one particle of Y in a single-step reaction to produce two particles
+of Z.
+This reaction is exothermic and reversible.
+X + Y 2Z
+Three statements about the forward and reverse reactions are listed.
+1 The activation energy of the forward reaction is equal to the activation energy of the
+reverse reaction.
+2 At equilibrium, the frequency of collisions between one particle of X and one particle
+of Y is equal to the frequency of collisions between two particles of Z.
+3 At equilibrium, the frequency of effective collisions between one particle of X and
+one particle of Y is equal to the frequency of effective collisions between two
+particles of Z.
+Which statements are correct?
+A 1 only B 2 and 3 C 2 only D 3 only
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/w25_14/qp05.png  pages/w25_14/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w25_14/Q14  |  9701/14 O/N 2025 Q14  |  1 分
+考纲  8.2
+考法  混合溶液能量分布辨最概然能量
+
+[QP 5]
+14 When two aqueous solutions are mixed, the reaction between them is very slow.
+An effective catalyst is added to the mixture without any change in temperature.
+Which statement about this catalyst is correct?
+A It increases the average energy of the reactant particles.
+B It changes the distribution of energies of the reactant particles.
+C It allows a greater number of reactant particles to react per unit time.
+D It increases the number of reactant particles with the most probable energy.
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/w25_14/qp05.png  pages/w25_14/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w25_14/Q15  |  9701/14 O/N 2025 Q15  |  1 分
+考纲  8.2
+考法  升温提速关键是越过能垒比例增大
+
+[QP 6]
+15 A mixture of gases reacts faster as its temperature increases.
+Which row explains this?
+the activation more particles there is an increase
+energy remains have energy equal in the rate of
+unchanged to or above the successful collisions
+activation energy
+A false false false
+B true true true
+C false true true
+D true false false
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/w25_14/qp06.png  pages/w25_14/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w25_14/Q16  |  9701/14 O/N 2025 Q16  |  1 分
+考纲  9.2
+考法  第三周期氯化物由水解现象辨别
+
+[QP 6]
+16 A student investigated the chloride of a Period 3 element. This is what the student wrote down as
+their observations.
+The compound was a white crystalline solid. It dissolved easily in water to
+give a solution of pH12. When placed in a test-tube and heated in a
+roaring Bunsen flame, the compound melted after several minutes’
+heating.
+What can be deduced from these observations?
+A At least one of the recorded observations is not correct.
+B The compound was magnesium chloride, MgCl2.
+C The compound was phosphorus pentachloride, PCl5.
+D The compound was sodium chloride, NaCl.
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/w25_14/qp06.png  pages/w25_14/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w25_14/Q17  |  9701/14 O/N 2025 Q17  |  1 分
+考纲  9.1
+考法  镁铝硅磷熔点与电负性图配对
+
+[QP 7]
+17 Which graph shows the relative melting points of the elements Mg, Al, Si and P plotted against
+their relative electronegativities?
+A B
+Si
+Al
+melting point Mg Si melting point Mg Al
+P P
+electronegativity electronegativity
+C D
+Si
+Al
+melting point Al Mg melting point Mg
+Si
+P P
+electronegativity electronegativity
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/w25_14/qp07.png  pages/w25_14/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w25_14/Q18  |  9701/14 O/N 2025 Q18  |  1 分
+考纲  1.1
+考法  铯钡等电子离子半径铯大钡核电荷大
+
+[QP 7]
+18 Caesium and barium are in Period 6 of the Periodic Table.
+Which row is correct?
+the larger the higher
+ionic radius melting point
+A Ba²⁺ barium
+B Ba²⁺ caesium
+C Cs⁺ barium
+D Cs⁺ caesium
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/w25_14/qp07.png  pages/w25_14/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w25_14/Q19  |  9701/14 O/N 2025 Q19  |  1 分
+考纲  10.1
+考法  硝酸镁热分解两摩尔放一摩尔氧
+
+[QP 7]
+19 Magnesium nitrate, Mg(NO3)2, will decompose when heated to give a white solid and a mixture of
+gases. One of the gases released is oxygen.
+29.7g of anhydrous magnesium nitrate is heated until no further reaction takes place.
+Which mass of oxygen is produced?
+A 3.2g B 6.4g C 12.8g D 19.2g
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/w25_14/qp07.png  pages/w25_14/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w25_14/Q20  |  9701/14 O/N 2025 Q20  |  1 分
+考纲  10.1
+考法  向下比较二族两项物性增减方向
+
+[QP 8]
+20 Which row shows the trends in the named properties going down the Group 2 nitrates?
+volume of gas produced,
+thermal stability measured at room conditions,
+when 1.0g of anhydrous solid
+nitrate is thermally decomposed
+A increases increases
+B increases decreases
+C decreases increases
+D decreases decreases
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/w25_14/qp08.png  pages/w25_14/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w25_14/Q21  |  9701/14 O/N 2025 Q21  |  1 分
+考纲  11.2
+考法  卤素与卤化氢混合由置换结果反推
+
+[QP 8]
+21 X, Y and Z are three aqueous solutions. Equal volumes of pairs of the solutions are mixed and
+observations noted.
+X mixed with Y shows no reaction.
+X mixed with Z shows an immediate reaction.
+Z mixed with Y shows no reaction.
+What are X, Y and Z?
+X Y Z
+A Br2(aq) I2(aq) HBr(aq)
+B Cl2(aq) I2(aq) HBr(aq)
+C HCl(aq) HI(aq) Br2(aq)
+D HCl(aq) Br2(aq) HBr(aq)
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/w25_14/qp08.png  pages/w25_14/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w25_14/Q22  |  9701/14 O/N 2025 Q22  |  1 分
+考纲  11.4
+考法  热氢氧化钾通氯生成氯离子及氯酸根
+
+[QP 8]
+22 An excess of chlorine gas is bubbled into hot potassium hydroxide solution.
+Which chlorine-containing species are present in the final solution?
+A Cl⁻ and ClO⁻
+B Cl⁻ and ClO3⁻
+C ClO⁻ and ClO3⁻
+D ClO3⁻ only
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/w25_14/qp08.png  pages/w25_14/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w25_14/Q23  |  9701/14 O/N 2025 Q23  |  1 分
+考纲  12.1
+考法  一氧化氮二氧化氮大气污染反应
+
+[QP 9]
+23 The oxides of nitrogen, NO and NO2, act as pollutants in the Earth’s atmosphere in a number of
+different ways.
+Three statements about the oxides of nitrogen are listed.
+1 They react with oxygen and water vapour to form nitric acid, a constituent of
+acid rain.
+2 They react with carbon monoxide to form photochemical smog.
+3 They catalyse the oxidation of sulfur dioxide in the formation of sulfuric acid, another
+constituent of acid rain.
+Which statements are correct?
+A 1, 2 and 3 B 1 and 2 only C 1 and 3 only D 2 and 3 only
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/w25_14/qp09.png  pages/w25_14/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w25_14/Q24  |  9701/14 O/N 2025 Q24  |  1 分
+考纲  12.1
+考法  硫酸铵与碱加热释放氨气
+
+[QP 9]
+24 Which reagent, when mixed with ammonium sulfate and then heated, liberates ammonia?
+A aqueous bromine
+B dilute hydrochloric acid
+C aqueous calcium hydroxide
+D potassium dichromate(VI) in acidic solution
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/w25_14/qp09.png  pages/w25_14/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w25_14/Q25  |  9701/14 O/N 2025 Q25  |  1 分
+考纲  14.1 · 14.2
+考法  辨烯烃亲电加成和烷烃氯代终止
+
+[QP 9]
+25 Two hydrocarbons, CH3CHC(CH3)CH3 and CH3CH(CH3)CH2CH3, react separately with chlorine in
+the presence of ultraviolet light.
+In each reaction, free-radical substitution occurs.
+Which row is correct?
+identity of the hydrocarbon a termination stage of the free-radical
+that can also undergo substitution of the saturated hydrocarbon
+electrophilic addition
+A CH3CHC(CH3)CH3 CH3CH(CH3)CH2CH2• + Cl• → CH3CH(CH3)CH2CH2Cl
+B CH3CHC(CH3)CH3 CH3CHC(CH3)CH2• + Cl• → CH3CHC(CH3)CH2Cl
+C CH3CH(CH3)CH2CH3 CH3CH(CH3)CH2CH2• + Cl• → CH3CH(CH3)CH2CH2Cl
+D CH3CH(CH3)CH2CH3 CH3CHC(CH3)CH2• + Cl• → CH2CHC(CH3)CH2Cl
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/w25_14/qp09.png  pages/w25_14/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w25_14/Q26  |  9701/14 O/N 2025 Q26  |  1 分
+考纲  13.4
+考法  紫罗兰酮一手性一顺反共四种
+
+[QP 10]
+26 The structure of the compound γ-ionone is shown.
+γ-ionone
+O
+Including γ-ionone, how many stereoisomers exist with this molecular formula?
+A 1 B 2 C 4 D 8
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/w25_14/qp10.png  pages/w25_14/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w25_14/Q27  |  9701/14 O/N 2025 Q27  |  1 分
+考纲  15.1 · 13.4
+考法  两氯丁烷消去合并重复得三种烯
+
+[QP 10]
+27 Structural and stereoisomerism should be considered when answering this question.
+A mixture of 1-chlorobutane and 2-chlorobutane is heated with an excess of NaOH in ethanol.
+How many different organic molecules will be produced?
+A 1 B 2 C 3 D 4
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/w25_14/qp10.png  pages/w25_14/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w25_14/Q28  |  9701/14 O/N 2025 Q28  |  1 分
+考纲  13.1
+考法  睾酮按环和双键扣氢得十九碳二十八氢
+
+[QP 10]
+28 The diagram shows the skeletal formula of the hormone testosterone.
+OH
+O
+What is the molecular formula of testosterone?
+A C19H28O2 B C17H22O2 C C17H24O2 D C19H26O2
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/w25_14/qp10.png  pages/w25_14/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w25_14/Q29  |  9701/14 O/N 2025 Q29  |  1 分
+考纲  14.2
+考法  蒎烯环内外双键断裂区别是否失碳
+
+[QP 11]
+29 Pinenes are unsaturated compounds. The structures of two pinenes are shown.
+α-pinene β-pinene
+A mixture of these two pinenes reacts with hot concentrated acidified KMnO4.
+What are the molecular formulae of the organic products?
+A C9H14O and C10H16O3
+B C9H14O and C10H14O4
+C C9H16O2 and C10H16O3
+D C9H16O2 and C10H14O4
+
+[P1 官方答案 · MS 3]
+A
+
+页图  pages/w25_14/qp11.png  pages/w25_14/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w25_14/Q30  |  9701/14 O/N 2025 Q30  |  1 分
+考纲  13.2
+考法  带负电碳作亲核体进攻缺电子中心
+
+[QP 11]
+30 An organic ion containing a carbon atom with a negative charge is called a carbanion.
+An organic ion containing a carbon atom with a positive charge is called a carbocation.
+The reaction between NaOH(aq) and 1-bromobutane proceeds by an SN2 mechanism.
+What is the first step in the mechanism?
+A attack by a nucleophile on a carbon atom with a partial positive charge
+B heterolytic bond fission followed by attack by an electrophile on a carbanion
+C heterolytic bond fission followed by attack by a nucleophile on a carbocation
+D homolytic bond fission followed by attack by a nucleophile on a carbocation
+
+[P1 官方答案 · MS 3]
+A
+
+页图  pages/w25_14/qp11.png  pages/w25_14/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w25_14/Q31  |  9701/14 O/N 2025 Q31  |  1 分
+考纲  15.1
+考法  溴丙烷碳溴键弱取代快于氯丙烷
+
+[QP 11]
+31 2-chloropropane and 2-bromopropane react separately with aqueous NaOH.
+Which row is correct?
+comparison of explanation of the
+rates of reaction difference in reaction rates
+A 2-chloropropane chlorine is more
+reacts faster reactive than bromine
+B 2-chloropropane the C–Cl bond is more
+reacts faster polar than the C–Br bond
+C 2-bromopropane the first ionisation energy of
+reacts faster bromine is lower than chlorine’s
+D 2-bromopropane the C–Br bond is
+reacts faster weaker than the C–Cl bond
+
+[P1 官方答案 · MS 3]
+D
+
+页图  pages/w25_14/qp11.png  pages/w25_14/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w25_14/Q32  |  9701/14 O/N 2025 Q32  |  1 分
+考纲  16.1 · 15.1
+考法  环上三溴水解得仲醇再氧化成酮
+
+[QP 12]
+32 The diagram shows the structure of compound X.
+Br Br
+Br
+X
+X undergoes hydrolysis to form product Y in which all of the bromine atoms are replaced by
+hydroxyl groups. Product Z is formed by oxidation of Y.
+Two suggestions are listed.
+1 Y is a secondary alcohol.
+2 Z is a ketone.
+Which suggestions are correct?
+A both 1 and 2
+B 1 only
+C 2 only
+D neither 1 nor 2
+
+[P1 官方答案 · MS 3]
+A
+
+页图  pages/w25_14/qp12.png  pages/w25_14/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w25_14/Q33  |  9701/14 O/N 2025 Q33  |  1 分
+考纲  21.1 · 16.1 · 14.2
+考法  环己醇先消去再冷稀氧化得邻二醇
+
+[QP 12]
+33 Cyclohexanol is converted to cyclohexane-1,2-diol via a two-step synthesis that proceeds via
+intermediate Q.
+OH OH
+step 1 step 2
+Q
+OH
+Which row identifies the type of reaction in step 1 and in step 2?
+step 1 step 2
+A dehydration oxidation
+B dehydration nucleophilic substitution
+C reduction oxidation
+D reduction nucleophilic substitution
+
+[P1 官方答案 · MS 3]
+A
+
+页图  pages/w25_14/qp12.png  pages/w25_14/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w25_14/Q34  |  9701/14 O/N 2025 Q34  |  1 分
+考纲  17.1
+考法  羰基碘仿阳性银镜阴性辨二酮
+
+[QP 13]
+34 Three tests were performed on an unknown organic compound.
+test reagent test result
+2,4-DNPH reagent orange ppt
+Tollens’ reagent no change
+alkaline I2(aq) yellow ppt
+What is the organic compound tested?
+A B C D
+I
+I
+O O
+O O O
+
+[P1 官方答案 · MS 3]
+B
+
+页图  pages/w25_14/qp13.png  pages/w25_14/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w25_14/Q35  |  9701/14 O/N 2025 Q35  |  1 分
+考纲  17.1 · 19.2
+考法  氰根攻丁酮羰基氧负离子再取质子
+
+[QP 13]
+35 Butanone, CH3CH2COCH3, and HCN mixed with a little KCN react together in a nucleophilic
+addition reaction.
+Which description of the mechanism of this nucleophilic addition reaction is correct?
+A The π bond pair of C=O accepts H⁺ from HCN and then CN⁻ acts as a nucleophile.
+B A π bond pair from CN⁻ attacks the δ+ C and HCN then donates H⁺ to O.
+C The lone pair on O accepts H⁺ from HCN and then CN⁻ acts as a nucleophile.
+D A lone pair from CN⁻ attacks the δ+ C and then O⁻ accepts H⁺ from HCN.
+
+[P1 官方答案 · MS 3]
+D
+
+页图  pages/w25_14/qp13.png  pages/w25_14/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w25_14/Q36  |  9701/14 O/N 2025 Q36  |  1 分
+考纲  18.2
+考法  丙酸乙酯水解按羰基侧判丙酸
+
+[QP 13]
+36 The structural formula of compound P is CH3CH2COOCH2CH3.
+P can be formed by reacting together two organic compounds in the presence of a suitable
+catalyst.
+Which pair of compounds could react together to produce P?
+A ethanoic acid and propanoic acid
+B ethanoic acid and propan-1-ol
+C ethanol and propanoic acid
+D ethanol and propan-1-ol
+
+[P1 官方答案 · MS 3]
+C
+
+页图  pages/w25_14/qp13.png  pages/w25_14/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w25_14/Q37  |  9701/14 O/N 2025 Q37  |  1 分
+考纲  19.2 · 18.2
+考法  乙腈及乙酸甲酯酸解均生成乙酸
+
+[QP 14]
+37 The structures of three organic compounds are shown.
+H H H O H
+H C C O H C C N H C C O C H
+H H H H H
+1 2 3
+Which compounds produce ethanoic acid when heated with HCl(aq)?
+A 1, 2 and 3 B 1 and 2 only C 1 and 3 only D 2 and 3 only
+
+[P1 官方答案 · MS 3]
+D
+
+页图  pages/w25_14/qp14.png  pages/w25_14/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w25_14/Q38  |  9701/14 O/N 2025 Q38  |  1 分
+考纲  15.1
+考法  溴乙烷热乙醇碱主要发生消去
+
+[QP 14]
+38 When bromoethane, C2H5Br, is heated with NaOH in ethanol, which type of reaction occurs?
+A electrophilic substitution
+B elimination
+C nucleophilic substitution, mainly via an SN1 mechanism
+D nucleophilic substitution, mainly via an SN2 mechanism
+
+[P1 官方答案 · MS 3]
+B
+
+页图  pages/w25_14/qp14.png  pages/w25_14/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w25_14/Q39  |  9701/14 O/N 2025 Q39  |  1 分
+考纲  20.1
+考法  聚甲基丙烯酸甲酯主链两碳复原双键
+
+[QP 14]
+39 PMMA is a rigid polymer. The repeat unit of PMMA is shown.
+H CH₃
+C C
+H CO₂CH₃ n
+Which monomer is used to make PMMA?
+A B C D
+CH₃ CH₃ CH₃ CH₃
+OH OH O O
+H₃C H₂C H₃C CH₃ H₂C CH₃
+O O O O
+
+[P1 官方答案 · MS 3]
+D
+
+页图  pages/w25_14/qp14.png  pages/w25_14/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w25_14/Q40  |  9701/14 O/N 2025 Q40  |  1 分
+考纲  22.2
+考法  镓两同位素按丰度加权求相对原子量
+
+[QP 14]
+40 A sample of gallium contains two isotopes only.
+In every 10 atoms in the sample, there are 6 that have 38 neutrons and 4 that have 40 neutrons.
+What is the relative atomic mass, Ar, of the gallium in the sample?
+A 69.7 B 69.8 C 70.0 D 70.2
+
+[P1 官方答案 · MS 3]
+B
+
+页图  pages/w25_14/qp14.png  pages/w25_14/ms03.png

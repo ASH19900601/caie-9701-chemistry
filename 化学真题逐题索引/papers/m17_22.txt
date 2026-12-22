@@ -1,0 +1,886 @@
+9701/22 F/M 2017  |  P2  |  60 marks on QP
+QP  pdf/9701_m17_qp_22.pdf
+MS  pdf/9701_m17_ms_22.pdf
+题卷与 MS 由 PDF 文本层转写。结构式、弯箭头、上下标、分式、图谱及表格位置请核对页图。
+页码从 1 开始。页图路径相对索引根目录。〔数字〕为 MS 分值栏，题面分数保留原印刷值。
+
+────────────────────────────────────────────────────────────────────
+m17_22/Q1(a)(i)  |  9701/22 F/M 2017 Q1(a)(i)  |  1 分
+考纲  9.2
+考法  按最外层电子数填第三周期最高氧化数
+
+[共用条件 · QP 2]
+1 (a) The table shows information about some of the elements in the third period.
+element Na Mg Al P S Cl
+atomic radius / nm 0.186 0.160 0.143 0.110 0.104 0.099
+radius of most common ion / nm 0.095 0.065 0.050 0.212 0.184 0.181
+maximum oxidation number of +1 +7
+the element in its compounds
+
+[QP 2]
+(i) Complete the table to show the maximum oxidation number of each element in its
+compounds. [1]
+
+[P2 评分标准 · MS 2]
+1(a)(i) max 1
+O.N. +1 (+)2 (+)3 (+)5 (+)6 +7
+
+页图  pages/m17_22/qp02.png  pages/m17_22/ms02.png
+
+────────────────────────────────────────────────────────────────────
+m17_22/Q1(a)(ii)  |  9701/22 F/M 2017 Q1(a)(ii)  |  3 分
+考纲  9.1
+考法  核电荷增加屏蔽相似使钠至氯半径缩小
+
+[共用条件 · QP 2]
+1 (a) The table shows information about some of the elements in the third period.
+element Na Mg Al P S Cl
+atomic radius / nm 0.186 0.160 0.143 0.110 0.104 0.099
+radius of most common ion / nm 0.095 0.065 0.050 0.212 0.184 0.181
+maximum oxidation number of +1 +7
+the element in its compounds
+
+[QP 2]
+(ii) Explain why the atomic radius of elements in the third period decreases from Na to Cl.
+… [3]
+
+[P2 评分标准 · MS 2]
+1(a)(ii) (from Na to Cl) nuclear charge increases 1
+electrons are in the same shell/have same shielding 1
+greater/stronger attraction (of electrons to nucleus) 1
+
+页图  pages/m17_22/qp02.png  pages/m17_22/ms02.png
+
+────────────────────────────────────────────────────────────────────
+m17_22/Q1(a)(iii)  |  9701/22 F/M 2017 Q1(a)(iii)  |  2 分
+考纲  9.1
+考法  镁阳离子比硫阴离子少一电子层
+
+[共用条件 · QP 2]
+1 (a) The table shows information about some of the elements in the third period.
+element Na Mg Al P S Cl
+atomic radius / nm 0.186 0.160 0.143 0.110 0.104 0.099
+radius of most common ion / nm 0.095 0.065 0.050 0.212 0.184 0.181
+maximum oxidation number of +1 +7
+the element in its compounds
+
+[QP 2]
+(iii) The radius of the most common ion of Mg is much smaller than the radius of the most
+common ion of S.
+Identify both ions and explain the difference in their radii.
+… [2]
+
+[P2 评分标准 · MS 2]
+1(a)(iii) Mg²⁺ AND S²⁻ 1
+ion of Mg/Mg²⁺ has one fewer shell (than ion of S/S²⁻) 1
+
+页图  pages/m17_22/qp02.png  pages/m17_22/ms02.png
+
+────────────────────────────────────────────────────────────────────
+m17_22/Q1(b)(i)  |  9701/22 F/M 2017 Q1(b)(i)  |  1 分
+考纲  9.2
+考法  四原子磷完全燃烧消耗五份氧气
+
+[共用条件 · QP 3]
+(b) Phosphorus is a non-metal in the third period. It reacts vigorously with excess oxygen but
+slowly with chlorine.
+Some reactions of phosphorus are shown.
+excess O₂(g)
+phosphorus A(s)
+reaction 1
+Cl₂(g)
+reaction 2
+water
+PCl₅(s) B(aq) + HCl(aq)
+
+[QP 3]
+(i) Write an equation to represent reaction 1, the formation of compound A.
+… [1]
+
+[P2 评分标准 · MS 2]
+1(b)(i) P4 + 5O2 → P4O10/2P2O5 1
+
+页图  pages/m17_22/qp03.png  pages/m17_22/ms02.png
+
+────────────────────────────────────────────────────────────────────
+m17_22/Q1(b)(ii)  |  9701/22 F/M 2017 Q1(b)(ii)  |  2 分
+考纲  9.2
+考法  磷与氯气反应黄绿色褪去出现白烟
+
+[共用条件 · QP 3]
+(b) Phosphorus is a non-metal in the third period. It reacts vigorously with excess oxygen but
+slowly with chlorine.
+Some reactions of phosphorus are shown.
+excess O₂(g)
+phosphorus A(s)
+reaction 1
+Cl₂(g)
+reaction 2
+water
+PCl₅(s) B(aq) + HCl(aq)
+
+[QP 3]
+(ii) Give two observations you could make in reaction 2.
+1. …
+2. …
+[2]
+
+[P2 评分标准 · MS 2]
+1(b)(ii) any 2 from: 2
+• yellow/green colour (of chlorine gas) disappears
+• white flame
+• white solid
+• solid melts
+
+页图  pages/m17_22/qp03.png  pages/m17_22/ms02.png
+
+────────────────────────────────────────────────────────────────────
+m17_22/Q1(b)(iii)  |  9701/22 F/M 2017 Q1(b)(iii)  |  1 分
+考纲  9.2
+考法  氯化物与氧化物水解共同产物为磷酸
+
+[共用条件 · QP 3]
+(b) Phosphorus is a non-metal in the third period. It reacts vigorously with excess oxygen but
+slowly with chlorine.
+Some reactions of phosphorus are shown.
+excess O₂(g)
+phosphorus A(s)
+reaction 1
+Cl₂(g)
+reaction 2
+water
+PCl₅(s) B(aq) + HCl(aq)
+
+[QP 3]
+(iii) Name compound B.
+… [1]
+
+[P2 评分标准 · MS 2]
+1(b)(iii) phosphoric(V) acid 1
+
+页图  pages/m17_22/qp03.png  pages/m17_22/ms02.png
+
+────────────────────────────────────────────────────────────────────
+m17_22/Q1(c)(i)  |  9701/22 F/M 2017 Q1(c)(i)  |  2 分
+考纲  3.3
+考法  铈晶格画规则正离子和离域电子
+
+[共用条件 · QP 4]
+(c) Cerium is a lanthanoid metal that shows similar chemical reactions to some elements in the
+third period. Most of cerium’s compounds contain Ce³⁺ or Ce⁴⁺ ions.
+
+[QP 4]
+(i) Cerium shows the same structure and bonding as a typical metal.
+Draw a labelled diagram to show the structure and bonding in cerium.
+[2]
+
+[P2 评分标准 · MS 2]
+1(c)(i) 2
+diagram showing regular arrangement of (positive) ions 1
+surrounded by/sea of (delocalised) electrons 1
+
+页图  pages/m17_22/qp04.png  pages/m17_22/ms02.png
+
+────────────────────────────────────────────────────────────────────
+m17_22/Q1(c)(ii)  |  9701/22 F/M 2017 Q1(c)(ii)  |  2 分
+考纲  4.2
+考法  二氧化铈离子晶格推高熔点及熔融导电
+
+[共用条件 · QP 4]
+(c) Cerium is a lanthanoid metal that shows similar chemical reactions to some elements in the
+third period. Most of cerium’s compounds contain Ce³⁺ or Ce⁴⁺ ions.
+
+[QP 4]
+(ii) Cerium(IV) oxide, CeO₂, is a ceramic.
+Suggest two physical properties of cerium(IV) oxide.
+1. …
+2. …
+[2]
+
+[P2 评分标准 · MS 2]
+1(c)(ii) any 2 from: 2
+• high melting/boiling/sublimation point
+• electrical/thermal insulator
+• hard/rigid
+• retains strength at high temperature/pressure
+
+页图  pages/m17_22/qp04.png  pages/m17_22/ms02.png
+
+────────────────────────────────────────────────────────────────────
+m17_22/Q1(c)(iii)  |  9701/22 F/M 2017 Q1(c)(iii)  |  3 分
+考纲  1.2 · 2.1
+考法  补足第四种铈同位素丰度求平均
+
+[共用条件 · QP 4]
+(c) Cerium is a lanthanoid metal that shows similar chemical reactions to some elements in the
+third period. Most of cerium’s compounds contain Ce³⁺ or Ce⁴⁺ ions.
+
+[QP 5]
+(iii) A naturally occurring sample of cerium contains only four isotopes. Data for three of the
+isotopes are shown in the table.
+isotope ¹³⁶Ce ¹³⁸Ce ¹⁴⁰Ce ¹⁴²Ce
+relative 135.907 137.906 139.905 to be
+isotopic mass calculated
+percentage 0.185 0.251 88.450 to be
+abundance calculated
+The Ar of the sample is 140.116.
+Use these data to calculate the relative isotopic mass of the fourth isotope in this sample
+of cerium.
+Give your answer to three decimal places.
+relative isotopic mass = … [3]
+
+[P2 评分标准 · MS 3]
+1(c)(iii) M1 1
+% abundance of fourth isotope
+= 100 – (0.185 + 0.251 + 88.450) = 11.114
+M2 1
+(0.185×135.907)+(0.251×137.906)+(88.450×139.905)+(11.114×RIM)
+100
+= 140.116
+∴ (140.116 × 100) – 12434.35 = 1577.246 = 11.114 × RIM
+M3 1
+1577.246
+RIM = = 141.915
+11.114
+
+页图  pages/m17_22/qp04.png  pages/m17_22/qp05.png  pages/m17_22/ms03.png
+
+────────────────────────────────────────────────────────────────────
+m17_22/Q2(a)(i)  |  9701/22 F/M 2017 Q2(a)(i)  |  1 分
+考纲  3.6
+考法  极性键正负电荷中心不重合
+
+[共用条件 · QP 6]
+2 Hydrogen halides are compounds formed when halogens (Group 17 elements) react with hydrogen.
+The bond polarity of the hydrogen halides decreases from HF to HI.
+Some relevant data are shown in the table.
+hydrogen halide HF HCl HBr HI
+boiling point / °C 19 –85 –67 –35
+H–X bond energy / kJ mol⁻¹ 562 431 366 299
+
+[QP 6]
+(a) (i) Explain the meaning of the term bond polarity.
+… [1]
+
+[P2 评分标准 · MS 3]
+2(a)(i) bond in which the centres of positive and negative charges do not coincide 1
+OR electron distribution is asymmetric/unequal
+OR two (bonded) atoms are partially charged
+
+页图  pages/m17_22/qp06.png  pages/m17_22/ms03.png
+
+────────────────────────────────────────────────────────────────────
+m17_22/Q2(a)(ii)  |  9701/22 F/M 2017 Q2(a)(ii)  |  2 分
+考纲  3.6
+考法  氟化氢永久偶极强分子间形成氢键
+
+[共用条件 · QP 6]
+2 Hydrogen halides are compounds formed when halogens (Group 17 elements) react with hydrogen.
+The bond polarity of the hydrogen halides decreases from HF to HI.
+Some relevant data are shown in the table.
+hydrogen halide HF HCl HBr HI
+boiling point / °C 19 –85 –67 –35
+H–X bond energy / kJ mol⁻¹ 562 431 366 299
+
+[QP 6]
+(ii) Suggest why the boiling point of HF is much higher than the boiling points of the other
+hydrogen halides.
+… [2]
+
+[P2 评分标准 · MS 3]
+2(a)(ii) HF has the strongest (permanent) dipole–dipole/van der Waals’ 1
+(forces)/HF has hydrogen bonding
+requires more energy to overcome (than weaker (permanent) dipole–dipole/ 1
+van der Waals’ forces between other hydrogen halides)
+
+页图  pages/m17_22/qp06.png  pages/m17_22/ms03.png
+
+────────────────────────────────────────────────────────────────────
+m17_22/Q2(a)(iii)  |  9701/22 F/M 2017 Q2(a)(iii)  |  3 分
+考纲  11.2
+考法  氢卤键强度决定热稳定性
+
+[共用条件 · QP 6]
+2 Hydrogen halides are compounds formed when halogens (Group 17 elements) react with hydrogen.
+The bond polarity of the hydrogen halides decreases from HF to HI.
+Some relevant data are shown in the table.
+hydrogen halide HF HCl HBr HI
+boiling point / °C 19 –85 –67 –35
+H–X bond energy / kJ mol⁻¹ 562 431 366 299
+
+[QP 6]
+(iii) Describe and explain the relative thermal stabilities of the hydrogen halides.
+… [3]
+
+[P2 评分标准 · MS 3]
+2(a)(iii) thermal stability of the hydrogen halides decreases down group (17) 1
+larger (halogen) atoms/atomic radius (down group) / increased shielding 1
+bond energies decrease/less energy required to break H–X 1
+
+页图  pages/m17_22/qp06.png  pages/m17_22/ms03.png
+
+────────────────────────────────────────────────────────────────────
+m17_22/Q2(b)(i)  |  9701/22 F/M 2017 Q2(b)(i)  |  2 分
+考纲  7.2
+考法  氯离子接受质子及共轭酸识别
+
+[共用条件 · QP 6, 7]
+2 Hydrogen halides are compounds formed when halogens (Group 17 elements) react with hydrogen.
+The bond polarity of the hydrogen halides decreases from HF to HI.
+Some relevant data are shown in the table.
+hydrogen halide HF HCl HBr HI
+boiling point / °C 19 –85 –67 –35
+H–X bond energy / kJ mol⁻¹ 562 431 366 299
+(b) The equation for the preparation of hydrogen chloride using concentrated sulfuric acid is
+shown.
+H₂SO₄ + NaCl → NaHSO₄ + HCl
+
+[QP 7]
+(i) Use the Brønsted-Lowry theory of acids and bases to identify the base and its conjugate
+acid in this reaction. Explain your answer.
+Brønsted-Lowry base (base-I) = …
+conjugate acid (acid-II) = …
+[2]
+
+[P2 评分标准 · MS 3]
+2(b)(i) M1 1
+base is Cl⁻ AND conjugate acid is HCl
+OR
+base is HSO4⁻ AND conjugate acid is H2SO4
+M2 1
+Cl⁻/HSO4⁻/base is a proton acceptor
+OR
+HCl/H2SO4/(conjugate) acid has one more H⁺
+
+页图  pages/m17_22/qp06.png  pages/m17_22/qp07.png  pages/m17_22/ms03.png
+
+────────────────────────────────────────────────────────────────────
+m17_22/Q2(b)(ii)  |  9701/22 F/M 2017 Q2(b)(ii)  |  2 分
+考纲  11.3
+考法  浓硫酸氧化卤离子影响制气
+
+[共用条件 · QP 6, 7]
+2 Hydrogen halides are compounds formed when halogens (Group 17 elements) react with hydrogen.
+The bond polarity of the hydrogen halides decreases from HF to HI.
+Some relevant data are shown in the table.
+hydrogen halide HF HCl HBr HI
+boiling point / °C 19 –85 –67 –35
+H–X bond energy / kJ mol⁻¹ 562 431 366 299
+(b) The equation for the preparation of hydrogen chloride using concentrated sulfuric acid is
+shown.
+H₂SO₄ + NaCl → NaHSO₄ + HCl
+
+[QP 7]
+(ii) Explain why the reaction of concentrated sulfuric acid and sodium iodide is not suitable for
+the preparation of hydrogen iodide.
+… [2]
+
+[P2 评分标准 · MS 3]
+2(b)(ii) H2SO4 is (too strong) an oxidising agent 1
+I2 would be formed instead 1
+
+页图  pages/m17_22/qp06.png  pages/m17_22/qp07.png  pages/m17_22/ms03.png
+
+────────────────────────────────────────────────────────────────────
+m17_22/Q2(c)(i)  |  9701/22 F/M 2017 Q2(c)(i)  |  2 分
+考纲  5.2
+考法  氯化氢氧化由生成焓计算反应焓
+
+[共用条件 · QP 6, 8]
+2 Hydrogen halides are compounds formed when halogens (Group 17 elements) react with hydrogen.
+The bond polarity of the hydrogen halides decreases from HF to HI.
+Some relevant data are shown in the table.
+hydrogen halide HF HCl HBr HI
+boiling point / °C 19 –85 –67 –35
+H–X bond energy / kJ mol⁻¹ 562 431 366 299
+(c) Hydrogen chloride undergoes a reversible reaction with oxygen.
+4HCl (g) + O₂(g) 2Cl₂(g) + 2H₂O(g)
+The reaction is carried out at 400 °C in the presence of a copper(II) chloride catalyst.
+
+[QP 8]
+(i) Use the data in the table to calculate the overall enthalpy change of reaction.
+compound enthalpy change of
+formation / kJ mol⁻¹
+HCl (g) –92
+H₂O(g) –242
+enthalpy change of reaction = … kJ mol⁻¹ [2]
+
+[P2 评分标准 · MS 4]
+2(c)(i) ∆rH = ∆rH{products} – ∆rH{reactants} = 2 × (–242) – 4 × (–92) 1
+= –116 (sign AND answer) 1
+
+页图  pages/m17_22/qp06.png  pages/m17_22/qp08.png  pages/m17_22/ms04.png
+
+────────────────────────────────────────────────────────────────────
+m17_22/Q2(c)(ii)  |  9701/22 F/M 2017 Q2(c)(ii)  |  2 分
+考纲  8.3
+考法  非均相催化提供低活化能途径
+
+[共用条件 · QP 6, 8]
+2 Hydrogen halides are compounds formed when halogens (Group 17 elements) react with hydrogen.
+The bond polarity of the hydrogen halides decreases from HF to HI.
+Some relevant data are shown in the table.
+hydrogen halide HF HCl HBr HI
+boiling point / °C 19 –85 –67 –35
+H–X bond energy / kJ mol⁻¹ 562 431 366 299
+(c) Hydrogen chloride undergoes a reversible reaction with oxygen.
+4HCl (g) + O₂(g) 2Cl₂(g) + 2H₂O(g)
+The reaction is carried out at 400 °C in the presence of a copper(II) chloride catalyst.
+
+[QP 8]
+(ii) State the type of catalyst used in this reaction. Explain how a catalyst is able to increase
+the rate of a chemical reaction.
+… [2]
+
+[P2 评分标准 · MS 4]
+2(c)(ii) heterogeneous (catalyst) 1
+provides an alternative reaction pathway of lower activation energy 1
+
+页图  pages/m17_22/qp06.png  pages/m17_22/qp08.png  pages/m17_22/ms04.png
+
+────────────────────────────────────────────────────────────────────
+m17_22/Q2(c)(iii)  |  9701/22 F/M 2017 Q2(c)(iii)  |  2 分
+考纲  7.1
+考法  氯化氢氧化放热升温使产物比例下降
+
+[共用条件 · QP 6, 8]
+2 Hydrogen halides are compounds formed when halogens (Group 17 elements) react with hydrogen.
+The bond polarity of the hydrogen halides decreases from HF to HI.
+Some relevant data are shown in the table.
+hydrogen halide HF HCl HBr HI
+boiling point / °C 19 –85 –67 –35
+H–X bond energy / kJ mol⁻¹ 562 431 366 299
+(c) Hydrogen chloride undergoes a reversible reaction with oxygen.
+4HCl (g) + O₂(g) 2Cl₂(g) + 2H₂O(g)
+The reaction is carried out at 400 °C in the presence of a copper(II) chloride catalyst.
+
+[QP 8]
+(iii) The reaction exists in dynamic equilibrium.
+The reaction was repeated at 1000 °C and the same pressure.
+State and explain the effect on the composition of the equilibrium mixture of the change in
+temperature.
+… [2]
+
+[P2 评分标准 · MS 4]
+2(c)(iii) reaction is exothermic 1
+(increased temperature) shifts equilibrium to the left AND decreases yield of 1
+products (Cl2 and/or H2O)/less product formed
+
+页图  pages/m17_22/qp06.png  pages/m17_22/qp08.png  pages/m17_22/ms04.png
+
+────────────────────────────────────────────────────────────────────
+m17_22/Q2(c)(iv)  |  9701/22 F/M 2017 Q2(c)(iv)  |  3 分
+考纲  7.1
+考法  由氯气量扣消耗量再算氯气分压
+
+[共用条件 · QP 6, 8]
+2 Hydrogen halides are compounds formed when halogens (Group 17 elements) react with hydrogen.
+The bond polarity of the hydrogen halides decreases from HF to HI.
+Some relevant data are shown in the table.
+hydrogen halide HF HCl HBr HI
+boiling point / °C 19 –85 –67 –35
+H–X bond energy / kJ mol⁻¹ 562 431 366 299
+(c) Hydrogen chloride undergoes a reversible reaction with oxygen.
+4HCl (g) + O₂(g) 2Cl₂(g) + 2H₂O(g)
+The reaction is carried out at 400 °C in the presence of a copper(II) chloride catalyst.
+
+[QP 9]
+(iv) When 1.60 mol of HCl are mixed in a sealed container with 0.500 mol of O₂ at 400 °C,
+0.600 mol of Cl₂ and 0.600 mol of H₂O are formed.
+The total pressure inside the container is 1.50 × 10⁵ Pa.
+● Calculate the amounts, in mol, of HCl and O₂ in the equilibrium mixture.
+HCl = … mol
+O₂ = … mol
+● Calculate the mole fraction of Cl₂ and hence the partial pressure of Cl₂ in the
+equilibrium mixture.
+mole fraction of Cl₂ = …
+pCl = … Pa
+[3]
+
+[P2 评分标准 · MS 4]
+2(c)(iv) HCl O2 Cl2 H2O 3
+initial number 1.60 0.500 0 0
+of moles
+M1 eqm 1.60 – 0.500 –
+number of 2 × 0.600 ½ × 0.600
+moles = 0.400 = 0.200 0.600 0.600
+M2 mole 0.600
+fraction 1.80
+M3 partial 0.600
+pressure × ptot =
+1.80
+5.00 × 10⁴
+
+页图  pages/m17_22/qp06.png  pages/m17_22/qp08.png  pages/m17_22/qp09.png  pages/m17_22/ms04.png
+
+────────────────────────────────────────────────────────────────────
+m17_22/Q2(c)(v)  |  9701/22 F/M 2017 Q2(c)(v)  |  2 分
+考纲  7.1
+考法  氯气水蒸气分压平方氯化氢取四次方
+
+[共用条件 · QP 6, 8]
+2 Hydrogen halides are compounds formed when halogens (Group 17 elements) react with hydrogen.
+The bond polarity of the hydrogen halides decreases from HF to HI.
+Some relevant data are shown in the table.
+hydrogen halide HF HCl HBr HI
+boiling point / °C 19 –85 –67 –35
+H–X bond energy / kJ mol⁻¹ 562 431 366 299
+(c) Hydrogen chloride undergoes a reversible reaction with oxygen.
+4HCl (g) + O₂(g) 2Cl₂(g) + 2H₂O(g)
+The reaction is carried out at 400 °C in the presence of a copper(II) chloride catalyst.
+
+[QP 10]
+(v) In a separate experiment, an equilibrium reaction mixture was found to contain the four
+gases at the partial pressures shown in the table.
+gas HCl O₂ Cl₂ H₂O
+partial pressure / Pa 4.8 × 10⁴ 3.0 × 10⁴ 3.6 × 10⁴ 3.6 × 10⁴
+(pCl )² × (pHO)²
+Kp = ₄
+(pHCl ) × pO
+Use this information and the expression given for Kp to calculate a value for Kp. State the
+units of Kp.
+Kp = …
+units = …
+[2]
+
+[P2 评分标准 · MS 4]
+2(c)(v) 4 ² 4 ² 1
+(3.6×10 ) ×(3.6×10 ) –5
+Kp = ₄ = 1.05 × 10
+(4.8×10⁴) ×3.0×10⁴
+units = Pa⁻¹ 1
+
+页图  pages/m17_22/qp06.png  pages/m17_22/qp08.png  pages/m17_22/qp10.png  pages/m17_22/ms04.png
+
+────────────────────────────────────────────────────────────────────
+m17_22/Q2(c)(vi)  |  9701/22 F/M 2017 Q2(c)(vi)  |  1 分
+考纲  7.1
+考法  同温移除催化剂平衡常数不变
+
+[共用条件 · QP 6, 8]
+2 Hydrogen halides are compounds formed when halogens (Group 17 elements) react with hydrogen.
+The bond polarity of the hydrogen halides decreases from HF to HI.
+Some relevant data are shown in the table.
+hydrogen halide HF HCl HBr HI
+boiling point / °C 19 –85 –67 –35
+H–X bond energy / kJ mol⁻¹ 562 431 366 299
+(c) Hydrogen chloride undergoes a reversible reaction with oxygen.
+4HCl (g) + O₂(g) 2Cl₂(g) + 2H₂O(g)
+The reaction is carried out at 400 °C in the presence of a copper(II) chloride catalyst.
+
+[QP 10]
+(vi) The reaction is repeated without a catalyst.
+State the effect of this on Kp.
+… [1]
+
+[P2 评分标准 · MS 4]
+2(c)(vi) Kp would not change 1
+
+页图  pages/m17_22/qp06.png  pages/m17_22/qp08.png  pages/m17_22/qp10.png  pages/m17_22/ms04.png
+
+────────────────────────────────────────────────────────────────────
+m17_22/Q3(a)(i)  |  9701/22 F/M 2017 Q3(a)(i)  |  1 分
+考纲  15.1
+考法  溴丁烷经氰根取代增碳画戊腈展开式
+
+[共用条件 · QP 11]
+3 (a) A series of reactions starting from 1-bromobutane is shown.
+HCN and KCN reaction 1
+1-bromobutane P CH₃(CH₂)₃CO₂H
+OH⁻(aq) reaction 2
+but-1-ene polymer
+Q
+R
+
+[QP 11]
+(i) Draw the displayed formula of compound P.
+[1]
+
+[P2 评分标准 · MS 4]
+3(a)(i) 1
+
+页图  pages/m17_22/qp11.png  pages/m17_22/ms04.png
+
+────────────────────────────────────────────────────────────────────
+m17_22/Q3(a)(ii)  |  9701/22 F/M 2017 Q3(a)(ii)  |  2 分
+考纲  19.2 · 15.1
+考法  腈用盐酸加热水解溴代烷用醇碱消去
+
+[共用条件 · QP 11]
+3 (a) A series of reactions starting from 1-bromobutane is shown.
+HCN and KCN reaction 1
+1-bromobutane P CH₃(CH₂)₃CO₂H
+OH⁻(aq) reaction 2
+but-1-ene polymer
+Q
+R
+
+[QP 11]
+(ii) Identify the reagent(s) and conditions for reactions 1 and 2.
+reaction 1 …
+reaction 2 …
+[2]
+
+[P2 评分标准 · MS 4]
+3(a)(ii) reaction 1 = HCl(aq) 1
+reaction 2 = (conc.) NaOH/KOH AND ethanol 1
+
+页图  pages/m17_22/qp11.png  pages/m17_22/ms04.png
+
+────────────────────────────────────────────────────────────────────
+m17_22/Q3(a)(iii)  |  9701/22 F/M 2017 Q3(a)(iii)  |  2 分
+考纲  20.1
+考法  丁烯聚合重复单元保留乙基
+
+[共用条件 · QP 11]
+3 (a) A series of reactions starting from 1-bromobutane is shown.
+HCN and KCN reaction 1
+1-bromobutane P CH₃(CH₂)₃CO₂H
+OH⁻(aq) reaction 2
+but-1-ene polymer
+Q
+R
+
+[QP 11]
+(iii) Draw the structure of the repeat unit of polymer Q.
+[2]
+
+[P2 评分标准 · MS 5]
+3(a)(iii) 2
+C–C backbone with dangling bonds 1
+rest of structure 1
+
+页图  pages/m17_22/qp11.png  pages/m17_22/ms05.png
+
+────────────────────────────────────────────────────────────────────
+m17_22/Q3(b)  |  9701/22 F/M 2017 Q3(b)  |  3 分
+考纲  15.1
+考法  氢氧根进攻伯溴代烷同步断键
+
+[QP 12]
+(b) Complete the reaction scheme to show the mechanism of the reaction of 1-bromobutane with
+OH⁻(aq) to produce R.
+Include all necessary charges, dipoles, lone pairs and curly arrows and the structure of R.
+CH₃CH₂CH₂
+H C Br
+H
+⁻OH
+[3]
+
+[P2 评分标准 · MS 5]
+3(b) 3
+lone pair on O AND curly arrow from O to C of C–Br 1
+dipole on C–Br AND curly arrow from C–Br to Br 1
+product (butan-1-ol) 1
+
+页图  pages/m17_22/qp12.png  pages/m17_22/ms05.png
+
+────────────────────────────────────────────────────────────────────
+m17_22/Q3(c)(i)  |  9701/22 F/M 2017 Q3(c)(i)  |  1 分
+考纲  14.2
+考法  丁烯与蒸汽水合反应属加成
+
+[共用条件 · QP 12]
+(c) But-1-ene reacts with steam as shown to form a mixture of two structural isomers, S and T.
+reflux
+S 2– + U
+Cr₂O₇ /H
+major product
+but-1-ene + steam
+T
+minor product
+S can be oxidised with acidified potassium dichromate(VI) to form compound U.
+S and U both react with alkaline aqueous iodine.
+
+[QP 12]
+(i) Identify the type of reaction that occurs when but-1-ene reacts with steam.
+… [1]
+
+[P2 评分标准 · MS 5]
+3(c)(i) (electrophilic) addition 1
+
+页图  pages/m17_22/qp12.png  pages/m17_22/ms05.png
+
+────────────────────────────────────────────────────────────────────
+m17_22/Q3(c)(ii)  |  9701/22 F/M 2017 Q3(c)(ii)  |  1 分
+考纲  16.1
+考法  碘仿阳性锁定甲基连羟基碳结构
+
+[共用条件 · QP 12]
+(c) But-1-ene reacts with steam as shown to form a mixture of two structural isomers, S and T.
+reflux
+S 2– + U
+Cr₂O₇ /H
+major product
+but-1-ene + steam
+T
+minor product
+S can be oxidised with acidified potassium dichromate(VI) to form compound U.
+S and U both react with alkaline aqueous iodine.
+
+[QP 12]
+(ii) State what can be deduced about the structure of S from its reaction with alkaline aqueous
+iodine.
+… [1]
+
+[P2 评分标准 · MS 5]
+3(c)(ii) S has CH3CHOH OR methyl/CH3 group next to CHOH 1
+
+页图  pages/m17_22/qp12.png  pages/m17_22/ms05.png
+
+────────────────────────────────────────────────────────────────────
+m17_22/Q3(c)(iii)  |  9701/22 F/M 2017 Q3(c)(iii)  |  2 分
+考纲  14.2
+考法  更多烷基给电子稳定仲碳正离子
+
+[共用条件 · QP 12]
+(c) But-1-ene reacts with steam as shown to form a mixture of two structural isomers, S and T.
+reflux
+S 2– + U
+Cr₂O₇ /H
+major product
+but-1-ene + steam
+T
+minor product
+S can be oxidised with acidified potassium dichromate(VI) to form compound U.
+S and U both react with alkaline aqueous iodine.
+
+[QP 13]
+(iii) Explain why S is the major product of the reaction of but-1-ene with steam.
+… [2]
+
+[P2 评分标准 · MS 5]
+3(c)(iii) positive inductive effect of more alkyl groups/more alkyl groups donate 1
+electron density
+secondary carbocation/secondary intermediate is more stable (than 1
+primary)
+
+页图  pages/m17_22/qp12.png  pages/m17_22/qp13.png  pages/m17_22/ms05.png
+
+────────────────────────────────────────────────────────────────────
+m17_22/Q3(c)(iv)  |  9701/22 F/M 2017 Q3(c)(iv)  |  3 分
+考纲  16.1
+考法  区分两种丁醇及丁酮画键线式
+
+[共用条件 · QP 12]
+(c) But-1-ene reacts with steam as shown to form a mixture of two structural isomers, S and T.
+reflux
+S 2– + U
+Cr₂O₇ /H
+major product
+but-1-ene + steam
+T
+minor product
+S can be oxidised with acidified potassium dichromate(VI) to form compound U.
+S and U both react with alkaline aqueous iodine.
+
+[QP 13]
+(iv) Draw the skeletal formulae of S, T and U.
+S T
+U
+[3]
+
+[P2 评分标准 · MS 5]
+3(c)(iv) 1
+S =
+1
+T =
+1
+U =
+
+页图  pages/m17_22/qp12.png  pages/m17_22/qp13.png  pages/m17_22/ms05.png
+
+────────────────────────────────────────────────────────────────────
+m17_22/Q3(c)(v)  |  9701/22 F/M 2017 Q3(c)(v)  |  1 分
+考纲  16.1
+考法  仲丁醇氧化一份氧生成丁酮及水
+
+[共用条件 · QP 12]
+(c) But-1-ene reacts with steam as shown to form a mixture of two structural isomers, S and T.
+reflux
+S 2– + U
+Cr₂O₇ /H
+major product
+but-1-ene + steam
+T
+minor product
+S can be oxidised with acidified potassium dichromate(VI) to form compound U.
+S and U both react with alkaline aqueous iodine.
+
+[QP 13]
+(v) Write an equation to represent the oxidation of S to U by acidified potassium dichromate(VI).
+You should use [O] to represent the oxidising agent.
+… [1]
+
+[P2 评分标准 · MS 5]
+3(c)(v) CH3CHOHCH2CH3 + [O] → CH3COCH2CH3 + H2O 1
+
+页图  pages/m17_22/qp12.png  pages/m17_22/qp13.png  pages/m17_22/ms05.png
+
+────────────────────────────────────────────────────────────────────
+m17_22/Q3(d)(i)  |  9701/22 F/M 2017 Q3(d)(i)  |  1 分
+考纲  18.2
+考法  戊酸甲酯酸端和醇端命名
+
+[共用条件 · QP 14]
+(d) CH₃(CH₂)₃CO₂H is a colourless liquid with an unpleasant odour.
+It reacts with methanol in the presence of an acid catalyst to produce an organic product V,
+which has a pleasant fruity smell.
+
+[QP 14]
+(i) Name V.
+… [1]
+
+[P2 评分标准 · MS 5]
+3(d)(i) methyl pentanoate 1
+
+页图  pages/m17_22/qp14.png  pages/m17_22/ms05.png
+
+────────────────────────────────────────────────────────────────────
+m17_22/Q3(d)(ii)  |  9701/22 F/M 2017 Q3(d)(ii)  |  4 分
+考纲  22.1
+考法  由特征吸收峰匹配戊酸甲酯
+
+[共用条件 · QP 14]
+(d) CH₃(CH₂)₃CO₂H is a colourless liquid with an unpleasant odour.
+It reacts with methanol in the presence of an acid catalyst to produce an organic product V,
+which has a pleasant fruity smell.
+
+[QP 14, 15]
+(ii) A student analysed CH₃(CH₂)₃CO₂H, methanol and V using infra-red spectroscopy. The
+spectra were returned to the student without labels.
+Identify which of the infra-red spectra, X, Y or Z, corresponds to V.
+compound CH₃(CH₂)₃CO₂H methanol V
+spectrum
+Explain your answer with reference to relevant features of the three spectra in the region
+above 1500 cm⁻¹.
+… [4]
+infra-red spectrum X
+100
+transmittance
+50
+0
+4000 3000 2000 1500 1000 500
+wavenumber/cm⁻¹
+infra-red spectrum Y
+100
+transmittance
+50
+0
+4000 3000 2000 1500 1000 500
+wavenumber/cm⁻¹
+infra-red spectrum Z
+100
+transmittance
+50
+0
+4000 3000 2000 1500 1000 500
+wavenumber/cm⁻¹
+
+[P2 评分标准 · MS 5]
+3(d)(ii) (compound V is) spectrum X 1
+spectra X and Z show a C=O (stretch) at 1730 (cm⁻¹) 1
+spectra Y and Z show O–H (stretches) above 2500 (cm⁻¹) 1
+V has a C=O (bond) and no O–H (bond) 1
+
+页图  pages/m17_22/qp14.png  pages/m17_22/qp15.png  pages/m17_22/ms05.png

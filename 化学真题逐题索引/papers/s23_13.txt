@@ -1,0 +1,814 @@
+9701/13 M/J 2023  |  P1  |  40 marks on QP
+QP  pdf/9701_s23_qp_13.pdf
+MS  pdf/9701_s23_ms_13.pdf
+题卷与 MS 由 PDF 文本层转写。结构式、弯箭头、上下标、分式、图谱及表格位置请核对页图。
+页码从 1 开始。页图路径相对索引根目录。〔数字〕为 MS 分值栏，题面分数保留原印刷值。
+
+────────────────────────────────────────────────────────────────────
+s23_13/Q1  |  9701/13 M/J 2023 Q1  |  1 分
+考纲  18.1
+考法  丙酸加氢氧化钠中和不放气
+
+[QP 2]
+1 Propanoic acid is treated with reagent X at room temperature. The organic product of the reaction
+is sodium propanoate. No gas is produced during the reaction.
+What could be reagent X?
+A NaHCO₃(aq) B NaOH(aq) C Na₂CO₃(aq) D Na₂SO₄(aq)
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s23_13/qp02.png  pages/s23_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s23_13/Q2  |  9701/13 M/J 2023 Q2  |  1 分
+考纲  6.1
+考法  高锰酸根氧化碘离子配氢离子系数
+
+[QP 2]
+2 The ionic equation shows iodide ions reacting with manganate(VII) ions in acidic solution.
+uMnO ⁻ + vH⁺ + wI – → xMn²⁺ + yH O + zI
+4 2 2
+The letters u, v, w, x, y and z all represent whole numbers. Two or more of u, v, w, x, y and z are
+the same as each other.
+What is the lowest possible value of v?
+A 2 B 8 C 10 D 16
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s23_13/qp02.png  pages/s23_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s23_13/Q3  |  9701/13 M/J 2023 Q3  |  1 分
+考纲  2.4
+考法  岩石耗酸量反求碳酸钙纯度
+
+[QP 2]
+3 A piece of rock has a mass of 2.00g. It contains calcium carbonate, but no other basic substances.
+It neutralises exactly 36.0cm³ of 0.500moldm⁻³ hydrochloric acid.
+What is the percentage by mass of calcium carbonate in the 2.00g piece of rock?
+A 22.5% B 45.0% C 72.0% D 90.1%
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s23_13/qp02.png  pages/s23_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s23_13/Q4  |  9701/13 M/J 2023 Q4  |  1 分
+考纲  9.1
+考法  第三周期元素由性质限制反推位置
+
+[QP 2]
+4 L and M are elements in Period 3 of the Periodic Table. Neither element is argon.
+Information about the Pauling electronegativity values of L and M is given.
+element Pauling electronegativity value
+L the highest of the seven elements Na to Cl
+M the lowest of the seven elements Na to Cl
+Three statements about elements L and M are given.
+1 Element L contains covalent bonds.
+2 Element L has a higher atomic number than element M.
+3 A compound of L and M contains ionic bonds.
+Which statements are correct?
+A 1, 2 and 3 B 1 and 2 only C 1 and 3 only D 2 and 3 only
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s23_13/qp02.png  pages/s23_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s23_13/Q5  |  9701/13 M/J 2023 Q5  |  1 分
+考纲  3.5
+考法  铵离子无孤对四面体标准键角
+
+[QP 3]
+5 Ammonia reacts with acids to form the ammonium ion.
+NH₃ + H⁺ ⇌ NH₄⁺
+Which row is correct?
++ bond angle
+shape of NH₄ +
+in NH₄ /°
+A pyramidal 107
+B pyramidal 109.5
+C tetrahedral 107
+D tetrahedral 109.5
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s23_13/qp03.png  pages/s23_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s23_13/Q6  |  9701/13 M/J 2023 Q6  |  1 分
+考纲  6.1
+考法  按电负性定氧化数再识别歧化
+
+[QP 3]
+6 Electronegativity differences can be used to help determine the oxidation number of an atom in
+different species. A number of rules are used which include:
+• The more electronegative atom is given a negative oxidation number.
+• Hydrogen is more electronegative than Group 1 metals.
+• Oxygen is more electronegative than hydrogen.
+Which row is correct?
+equation of reaction | redox reaction | disproportionation reaction
+A 2CrO₄²⁻ + 2H⁺ → Cr₂O₇²⁻ + H₂O | ✓ | ✗
+B NaH + H₂O → NaOH + H₂ | ✓ | ✓
+C 3MnO₄²⁻ + 4H⁺ → MnO₂ + 2MnO₄⁻ | ✓ | ✓
+D VO₃⁻ + 2H⁺ → VO₂⁺ + H₂O | ✓ | ✗
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s23_13/qp03.png  pages/s23_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s23_13/Q7  |  9701/13 M/J 2023 Q7  |  1 分
+考纲  4.1
+考法  理想气体分子有质量忽略体积引力
+
+[QP 3]
+7 Which assumptions are made about ideal gases?
+1 Ideal gases contain molecules with no mass.
+2 Ideal gases contain molecules with no volume.
+3 Ideal gases have no intermolecular forces.
+A 1, 2 and 3 B 1 and 2 only C 1 and 3 only D 2 and 3 only
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s23_13/qp03.png  pages/s23_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s23_13/Q8  |  9701/13 M/J 2023 Q8  |  1 分
+考纲  2.4
+考法  水中溶解氧质量折算摩尔浓度
+
+[QP 4]
+8 A 200cm³ sample of water has an amount of oxygen gas dissolved in it.
+This amount of oxygen gas has a volume of 6.00cm³ when measured at 1.00 × 10⁵Pa and 35°C.
+What is the concentration of oxygen gas in the water? (You should assume that oxygen behaves
+as an ideal gas.)
+A 2.34 × 10⁻⁴moldm⁻³
+B 1.17 × 10⁻³moldm⁻³
+C 1.25 × 10⁻³moldm⁻³
+D 1.03 × 10⁻²moldm⁻²
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s23_13/qp04.png  pages/s23_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s23_13/Q9  |  9701/13 M/J 2023 Q9  |  1 分
+考纲  4.2
+考法  富勒烯分子间力弱石墨层内共价
+
+[QP 4]
+9 Which statement explains why buckminsterfullerene has a lower melting point than graphite?
+A Buckminsterfullerene exists as discrete molecules with weak intermolecular bonding.
+B Graphite is partly ionic as its structure contains mobile electrons and it conducts electricity.
+C The carbon–carbon bonds in buckminsterfullerene are shorter and more strained.
+D The mobile electrons in graphite mean it has a metallic structure.
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s23_13/qp04.png  pages/s23_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s23_13/Q10  |  9701/13 M/J 2023 Q10  |  1 分
+考纲  5.1
+考法  标准生成焓从标准态单质生成一摩尔
+
+[QP 4]
+10 Which equation represents the reaction whose standard enthalpy change is the standard enthalpy
+change of formation of water?
+A 2H₂(g) + O₂(g) → 2H₂O(l)
+B H₂(g) + O₂(g) → H₂O(l)
+C H⁺(aq) + OH⁻(aq) → H O(l)
+2
+D 2H(g) + O(g) → H₂O(l)
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s23_13/qp04.png  pages/s23_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s23_13/Q11  |  9701/13 M/J 2023 Q11  |  1 分
+考纲  2.4
+考法  酸碱混合恰生成一摩尔水配体积
+
+[QP 4]
+11 Which mixture will react to form exactly one mole of water?
+volume 2.00moldm⁻³ volume 1.00moldm⁻³
+H SO /cm³ NaOH/cm³
+2 4
+A 250 500
+B 250 1000
+C 500 500
+D 500 1000
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s23_13/qp04.png  pages/s23_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s23_13/Q12  |  9701/13 M/J 2023 Q12  |  1 分
+考纲  5.1
+考法  中和放热除总热容加初温
+
+[QP 5]
+12 The enthalpy change for neutralisation of HNO (aq) with NaOH(aq) is –57.0kJmol⁻¹.
+3
+In an experiment, 20.0cm³ of 4.00moldm⁻³ HNO is mixed with 30.0cm³ of 2.00moldm⁻³ NaOH
+3
+in an insulated container. The initial temperature of both solutions is 25.0 °C.
+It can be assumed that the heat capacity of the product mixture is 4.2Jcm⁻³°C⁻¹ and that there
+are no heat losses.
+What is the maximum final temperature of the mixture?
+A 41.3°C B 44.0°C C 46.7°C D 52.1°C
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s23_13/qp05.png  pages/s23_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s23_13/Q13  |  9701/13 M/J 2023 Q13  |  1 分
+考纲  5.1
+考法  平均键能按断键减成键计算
+
+[QP 5]
+13 Some bond energies are listed.
+bond bond energy
+/kJmol⁻¹
+H–H 436
+O–H 463
+O–O 146
+O=O 496
+One mole of hydrogen reacts with oxygen to give water vapour.
+Using the bond energy data, what is the value for the enthalpy change of this reaction?
+A +221kJmol⁻¹
+B +6kJmol⁻¹
+C –242kJmol⁻¹
+D –417kJmol⁻¹
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s23_13/qp05.png  pages/s23_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s23_13/Q14  |  9701/13 M/J 2023 Q14  |  1 分
+考纲  6.1
+考法  氮氢氟化物氟负一氢正一
+
+[QP 5]
+14 Which particle contains nitrogen in the same oxidation state as in the ion N O ²⁻?
+2 2
+A NH F B N O C NO ⁻ D HNF
+2 2 4 3 2
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s23_13/qp05.png  pages/s23_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s23_13/Q15  |  9701/13 M/J 2023 Q15  |  1 分
+考纲  7.1
+考法  二氧化硫氧化平衡按放热判变化
+
+[QP 6]
+15 Sulfur dioxide reacts with oxygen as shown.
+2SO (g) + O (g) ⇋ 2SO (g) ¨H⦵ = –197kJmol⁻¹
+2 2 3
+Which change will move the equilibrium position to the right side and change the value of the
+equilibrium constant, Kc?
+A the addition of a catalyst
+B increasing the pressure of the reaction
+C decreasing the temperature of the reaction
+D decreasing the concentration of product
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s23_13/qp06.png  pages/s23_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s23_13/Q16  |  9701/13 M/J 2023 Q16  |  1 分
+考纲  7.2
+考法  等浓度强弱酸碱按电离量辨别
+
+[QP 6]
+16 Solutions X and Y both have a concentration of 0.10moldm⁻³. A fixed volume of solution X is added
+to a conical flask, and solution Y is added from a burette to the conical flask. A titration is performed.
+The diagram shows the pH titration curve for the acid–base reaction between the solutions.
+14
+13
+12
+11
+10
+9
+8
+pH 7
+6
+5
+4
+3
+2
+1
+0 ₃
+volume of solution Y/cm
+What are solutions X and Y?
+solution X solution Y
+A ammonia nitric acid
+B ammonia ethanoic acid
+C potassium hydroxide nitric acid
+D potassium hydroxide ethanoic acid
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s23_13/qp06.png  pages/s23_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s23_13/Q17  |  9701/13 M/J 2023 Q17  |  1 分
+考纲  11.1
+考法  向下外推砹电负性和挥发性
+
+[QP 7]
+17 Which row shows the expected properties of the element astatine when compared to the properties
+of the element iodine?
+electronegativity volatility
+of astatine compared of astatine compared
+to iodine to iodine
+A less electronegative higher
+B more electronegative higher
+C less electronegative lower
+D more electronegative lower
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s23_13/qp07.png  pages/s23_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s23_13/Q18  |  9701/13 M/J 2023 Q18  |  1 分
+考纲  8.1
+考法  放热反应按浓度时间曲线比较快慢
+
+[QP 7]
+18 The rate of an exothermic reaction is followed by measuring the concentration of a reactant at
+regular time intervals.
+During the experiment the temperature of the reaction mixture is not controlled.
+Which graph shows the change in concentration of reactant against time?
+A B
+concentration concentration
+0 0
+0 time 0 time
+C D
+concentration concentration
+0 0
+0 time 0 time
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s23_13/qp07.png  pages/s23_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s23_13/Q19  |  9701/13 M/J 2023 Q19  |  1 分
+考纲  5.1
+考法  正逆活化能之差为正反应焓
+
+[QP 8]
+19 For a particular reversible reaction the backward reaction is endothermic.
+The activation energy of the backward reaction is 160kJmol⁻¹.
+It can be assumed that the backward reaction proceeds by a mechanism that is the exact reverse
+of the mechanism for the forward reaction.
+Which statement about the activation energy of the forward reaction is correct?
+A The activation energy of the forward reaction is equal to −160kJmol⁻¹.
+B The activation energy of the forward reaction is 0 kJ mol⁻¹but less than +160 kJ mol⁻¹.
+C The activation energy of the forward reaction is equal to +160kJmol⁻¹.
+D The activation energy of the forward reaction is greater than +160kJmol⁻¹.
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s23_13/qp08.png  pages/s23_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s23_13/Q20  |  9701/13 M/J 2023 Q20  |  1 分
+考纲  3.7
+考法  氰化氢与磷氮分子价电子总数相同
+
+[QP 8]
+20 HCN has been detected in interstellar gas. The molecules below have also been detected in
+interstellar gas.
+Which molecule contains the same total number of valence shell (outer shell) electrons as HCN?
+A HNO B NH₃ C NO D PN
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s23_13/qp08.png  pages/s23_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s23_13/Q21  |  9701/13 M/J 2023 Q21  |  1 分
+考纲  8.2
+考法  能量分布纵线辨活化能阈值
+
+[QP 8]
+21 The diagram shows the Boltzmann distribution of the energy of gaseous molecules at a particular
+temperature.
+proportion
+of molecules
+with energy E Y
+X
+00
+molecular energy E
+Which statement is correct?
+A If the temperature of the gas is raised, the height of the maximum of the curve increases.
+B If the temperature of the gas is raised, the maximum of the curve moves to the right.
+C The length of the line labelled X shows the activation energy for the reaction.
+D The length of the line labelled Y shows the enthalpy change of the reaction.
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s23_13/qp08.png  pages/s23_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s23_13/Q22  |  9701/13 M/J 2023 Q22  |  1 分
+考纲  9.2
+考法  镁磷反应产物结构和酸碱性比较
+
+[QP 9]
+22 The elements magnesium and phosphorus are reacted separately with an excess of oxygen to
+form their oxides. Each oxide is then added separately to water and the pH values of the resulting
+solutions are measured.
+The same two elements are reacted separately with an excess of chlorine to form their chlorides.
+Each chloride is then added separately to water and the pH values of the resulting solutions are
+measured.
+Which row is correct?
+oxide giving chloride giving
+the higher pH the higher pH
+A magnesium magnesium
+B magnesium phosphorus
+C phosphorus magnesium
+D phosphorus phosphorus
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s23_13/qp09.png  pages/s23_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s23_13/Q23  |  9701/13 M/J 2023 Q23  |  1 分
+考纲  10.1
+考法  等体积饱和二族盐液按溶解度比较
+
+[QP 9]
+23 Equal volumes of saturated solutions of magnesium hydroxide, calcium hydroxide and strontium
+hydroxide are completely neutralised with dilute sulfuric acid.
+The water is gently evaporated from each of the resulting solutions, leaving the corresponding solid
+sulfates.
+These solid sulfates are completely dissolved in the minimum volume of water needed to produce
+saturated solutions.
+Which statement about the volumes of water needed to dissolve the sulfates is correct?
+A The calcium sulfate will require the greatest volume of water.
+B The magnesium sulfate will require the greatest volume of water.
+C The strontium sulfate will require the greatest volume of water.
+D They will all require the same volume of water.
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s23_13/qp09.png  pages/s23_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s23_13/Q24  |  9701/13 M/J 2023 Q24  |  1 分
+考纲  11.2
+考法  卤素置换及卤盐还原能力辨析
+
+[QP 9]
+24 Which statement about the halogens is correct?
+A Iodine cannot behave as an oxidising agent.
+B The volatility of the elements increases from chlorine to iodine because of the increase in
+molecular size down the group.
+C When an equimolar mixture of chlorine and hydrogen is exploded, only one product is
+formed.
+D When concentrated sulfuric acid is added to solid sodium bromide, hydrogen sulfide is one of
+the products.
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s23_13/qp09.png  pages/s23_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s23_13/Q25  |  9701/13 M/J 2023 Q25  |  1 分
+考纲  11.3
+考法  溴离子还原性比氯离子强
+
+[QP 10]
+25 When concentrated sulfuric acid is added to solid sodium bromide, bromine gas is produced, along
+with a number of other products. However, when concentrated sulfuric acid is added to solid sodium
+chloride, only hydrogen chloride and sodium hydrogensulfate are produced.
+What is the reason for this difference?
+A Bromine is less volatile than chlorine.
+B Hydrochloric acid is a weak acid.
+C Sulfuric acid is not an oxidising agent.
+D The bromide ion is a stronger reducing agent than the chloride ion.
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s23_13/qp10.png  pages/s23_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s23_13/Q26  |  9701/13 M/J 2023 Q26  |  1 分
+考纲  12.1
+考法  氮氧化物形成及参与大气氧化
+
+[QP 10]
+26 Which statement about the oxides of nitrogen is correct?
+A During lightning storms, atmospheric oxygen and nitrogen combine to form oxides of nitrogen.
+B In a catalytic converter, nitrogen monoxide is removed by reaction with carbon dioxide.
+C In car engines, the restricted supply of oxygen eliminates the possibility of the formation of
+oxides of nitrogen.
+D In the atmosphere, nitrogen monoxide reacts with sulfur dioxide to produce sulfur trioxide.
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s23_13/qp10.png  pages/s23_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s23_13/Q27  |  9701/13 M/J 2023 Q27  |  1 分
+考纲  13.4
+考法  烃产物计数包含顺反异构
+
+[QP 10]
+27 Structural isomerism and stereoisomerism should be considered when answering this question.
+2-bromopentane is heated with an excess of ethanolic sodium hydroxide.
+How many different hydrocarbons are produced?
+A 1 B 2 C 3 D 4
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s23_13/qp10.png  pages/s23_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s23_13/Q28  |  9701/13 M/J 2023 Q28  |  1 分
+考纲  16.1
+考法  脱水得相对质量七十的烯找五碳仲醇
+
+[QP 10]
+28 Which compound is a secondary alcohol that can be dehydrated to form an alkene with Mr = 70?
+A A B B C C D D
+OH
+OH OH OH
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s23_13/qp10.png  pages/s23_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s23_13/Q29  |  9701/13 M/J 2023 Q29  |  1 分
+考纲  21.1 · 16.1 · 14.2
+考法  1-丙醇脱水再酸催化水合制仲醇
+
+[QP 11]
+29 The conversion of propan-1-ol into propan-2-ol can be completed in a two-stage synthesis.
+The first stage is to heat the propan-1-ol with concentrated sulfuric acid.
+Which reagent would be needed to complete the second stage?
+A cold dilute acidified manganate VII ions
+B hot concentrated acidified manganate VII ions
+C steam with phosphoric acid
+D aqueous sodium hydroxide
+
+[P1 官方答案 · MS 3]
+C
+
+页图  pages/s23_13/qp11.png  pages/s23_13/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s23_13/Q30  |  9701/13 M/J 2023 Q30  |  1 分
+考纲  15.1
+考法  2-溴代烷水解属亲核取代
+
+[QP 11]
+30 Which type of reaction happens during the hydrolysis of 2-bromopropane?
+A electrophilic addition
+B free radical substitution
+C nucleophilic addition
+D nucleophilic substitution
+
+[P1 官方答案 · MS 3]
+D
+
+页图  pages/s23_13/qp11.png  pages/s23_13/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s23_13/Q31  |  9701/13 M/J 2023 Q31  |  1 分
+考纲  14.1
+考法  过量氯逐步取代乙烷共九种
+
+[QP 11]
+31 A mixture of ethane and an excess of chlorine is exposed to UV light.
+How many different products, each containing only two carbon atoms and at least one chlorine
+atom per molecule, can be formed?
+A 8 B 9 C 10 D 12
+
+[P1 官方答案 · MS 3]
+B
+
+页图  pages/s23_13/qp11.png  pages/s23_13/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s23_13/Q32  |  9701/13 M/J 2023 Q32  |  1 分
+考纲  13.4 · 14.2
+考法  甲基环己烯加成后检查手性中心
+
+[QP 11]
+32 When 1-methylcyclohexene reacts with Br₂ the product is X.
+When 1-methylcyclohexene reacts with HBr the major product is Y.
+Br₂ HBr
+X Y
+Which statement is correct?
+A X is a mixture of two stereoisomers; Y does not have stereoisomers.
+B X is a mixture of two stereoisomers; Y is a mixture of four stereoisomers.
+C X is a mixture of four stereoisomers; Y does not have stereoisomers.
+D X is a mixture of four stereoisomers; Y is a mixture of four stereoisomers.
+
+[P1 官方答案 · MS 3]
+C
+
+页图  pages/s23_13/qp11.png  pages/s23_13/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s23_13/Q33  |  9701/13 M/J 2023 Q33  |  1 分
+考纲  2.3
+考法  碳质量分数结合官能团定位丁酮
+
+[QP 12]
+33 T is an organic compound which contains 66.7% by mass of carbon. T also contains one atom of
+oxygen per molecule.
+T reacts with alkaline I₂(aq) to produce a yellow precipitate.
+What is T?
+A methylpropan-2-ol
+B butan-2-ol
+C butanal
+D butanone
+
+[P1 官方答案 · MS 3]
+D
+
+页图  pages/s23_13/qp12.png  pages/s23_13/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s23_13/Q34  |  9701/13 M/J 2023 Q34  |  1 分
+考纲  17.1 · 13.4
+考法  丁酮还原得手性2-丁醇
+
+[QP 12]
+34 Which statement about butanone is correct?
+A Butanone can be dehydrated by concentrated sulfuric acid to give CH₂=CHCH=CH₂.
+B Butanone gives a positive result with Tollens’ reagent.
+C Butanone reacts with HCN by an electrophilic addition mechanism.
+D Butanone reacts with NaBH₄ to give a chiral product.
+
+[P1 官方答案 · MS 3]
+D
+
+页图  pages/s23_13/qp12.png  pages/s23_13/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s23_13/Q35  |  9701/13 M/J 2023 Q35  |  1 分
+考纲  21.1 · 14.2 · 15.1 · 19.2
+考法  烯加溴化氢再增碳水解定位支链
+
+[QP 12]
+35 Methylbut-2-ene reacts with HBr at room temperature to produce compound X as a major product.
+Compound X reacts with KCN in ethanol to produce compound Y.
+Compound Y is hydrolysed with acid to produce compound Z.
+What is compound Z?
+A 2,2-dimethylbutanoic acid
+B 2,3-dimethylbutanoic acid
+C 2-methylpentanoic acid
+D 3-methylpentanoic acid
+
+[P1 官方答案 · MS 3]
+A
+
+页图  pages/s23_13/qp12.png  pages/s23_13/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s23_13/Q36  |  9701/13 M/J 2023 Q36  |  1 分
+考纲  18.2
+考法  酯酸水解反推两端碳骨架
+
+[QP 12]
+36 Compound Q can be hydrolysed by HCl(aq). The two products of this hydrolysis have the same
+empirical formula.
+What could Q be?
+A CH₃CO₂CH₂CH₂OH
+B CH₃CO₂CH₂CH₂CO₂H
+C CH₃CH₂CO₂CH₂CH₂CH₃
+D CH₃CH₂CH(OH)CH(OH)CH₂CH₃
+
+[P1 官方答案 · MS 3]
+B
+
+页图  pages/s23_13/qp12.png  pages/s23_13/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s23_13/Q37  |  9701/13 M/J 2023 Q37  |  1 分
+考纲  18.2 · 13.4
+考法  顺式烯酸与异丙醇形成酯
+
+[QP 13]
+37 An unsaturated carboxylic acid reacts with alcohol X to form an ester.
+The structure of the ester is shown.
+2
+2
+Which geometrical isomer is shown in this ester and to which class of alcohol does X belong?
+geometrical isomer class of alcohol X
+A cis secondary
+B cis tertiary
+C trans secondary
+D trans tertiary
+
+[P1 官方答案 · MS 3]
+A
+
+页图  pages/s23_13/qp13.png  pages/s23_13/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s23_13/Q38  |  9701/13 M/J 2023 Q38  |  1 分
+考纲  21.1 · 16.1 · 14.2
+考法  环己醇脱水再冷稀氧化成邻二醇
+
+[QP 13]
+38 Which two-step process converts cyclohexanol into cyclohexane-1,2-diol?
+cyclohexanol cyclohexane-1,2-diol
+OH OH
+OH
+step 1 step 2
+A heat strongly with Al 2O₃ add cold dilute KMnO₄ and H₂SO₄
+B heat strongly with Al 2O₃ heat with steam and H₂SO₄
+C reflux with ethanolic NaOH add cold dilute KMnO₄ and H₂SO₄
+D reflux with ethanolic NaOH heat with steam and H₂SO₄
+
+[P1 官方答案 · MS 3]
+A
+
+页图  pages/s23_13/qp13.png  pages/s23_13/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s23_13/Q39  |  9701/13 M/J 2023 Q39  |  1 分
+考纲  20.1
+考法  主链每碳带一甲基反推2-丁烯单体
+
+[QP 14]
+39 In polymer G every carbon atom in the polymer chain is bonded to one hydrogen atom and one
+methyl group.
+Which alkene could be polymerised to make polymer G?
+A but-1-ene
+B but-2-ene
+C methylpropene
+D propene
+
+[P1 官方答案 · MS 3]
+B
+
+页图  pages/s23_13/qp14.png  pages/s23_13/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s23_13/Q40  |  9701/13 M/J 2023 Q40  |  1 分
+考纲  22.2
+考法  分子离子相邻峰比判断碳和卤素
+
+[QP 14]
+40 The mass spectrum of compound X has M, M+1 and M+2 peaks. Other peaks are also present.
+Peak M is the molecular ion peak, M⁺. Peak M has a relative abundance fifteen times that of peak
+M+1.
+Peaks M and M+2 are of equal height.
+What could be compound X?
+A 1-chloro-2,2-dimethylpentane
+B 2-chloro-3-methylpentane
+C 2-bromo-2-methylhexane
+D 3-bromo-2,2-dimethylbutane
+
+[P1 官方答案 · MS 3]
+D
+
+页图  pages/s23_13/qp14.png  pages/s23_13/ms03.png

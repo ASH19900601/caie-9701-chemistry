@@ -1,0 +1,774 @@
+9701/12 M/J 2018  |  P1  |  40 marks on QP
+QP  pdf/9701_s18_qp_12.pdf
+MS  pdf/9701_s18_ms_12.pdf
+题卷与 MS 由 PDF 文本层转写。结构式、弯箭头、上下标、分式、图谱及表格位置请核对页图。
+页码从 1 开始。页图路径相对索引根目录。〔数字〕为 MS 分值栏，题面分数保留原印刷值。
+
+────────────────────────────────────────────────────────────────────
+s18_12/Q1  |  9701/12 M/J 2018 Q1  |  1 分
+考纲  13.3
+考法  乙烯加聚后仍保留碳氢和碳碳σ键
+
+[QP 2]
+1 Which feature is present in both ethene and poly(ethene)?
+A bond angles of 109°
+B π covalent bonds
+C σ covalent bonds
+D sp³ orbitals
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s18_12/qp02.png  pages/s18_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s18_12/Q2  |  9701/12 M/J 2018 Q2  |  1 分
+考纲  1.3
+考法  硫六价电子中两个未成对
+
+[QP 2]
+2 The electronic configuration of an atom of sulfur is 1s²2s²2p⁶3s²3p⁴.
+How many valence shell and unpaired electrons are present in one sulfur atom?
+valence shell unpaired
+electrons electrons
+A 2 1
+B 4 2
+C 6 0
+D 6 2
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s18_12/qp02.png  pages/s18_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s18_12/Q3  |  9701/12 M/J 2018 Q3  |  1 分
+考纲  3.6
+考法  甲胺能形成氢键沸点高于乙烷
+
+[QP 2]
+3 In which pair does the second substance have a lower boiling point than the first substance?
+A C2H6 and C2H5Cl
+B CH3OCH3 and C2H5OH
+C Ne and Ar
+D CH3NH2 and C2H6
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s18_12/qp02.png  pages/s18_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s18_12/Q4  |  9701/12 M/J 2018 Q4  |  1 分
+考纲  2.3
+考法  燃烧测碳氢质量后差减求氧最简比
+
+[QP 2]
+4 Compound J burns in excess oxygen to give carbon dioxide and water only. When a 3.00g
+sample of compound J is burnt in excess oxygen, 4.40g of carbon dioxide and 1.80g of water are
+formed.
+What is the empirical formula of J?
+A CH B CHO C CH2 D CH2O
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s18_12/qp02.png  pages/s18_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s18_12/Q5  |  9701/12 M/J 2018 Q5  |  1 分
+考纲  7.1
+考法  缩容使气体少侧摩尔分数增加常数不变
+
+[QP 3]
+5 The gases X and Y react to form Z.
+X(g) + Y(g) Z(g)
+An equilibrium mixture of these three gases is compressed at constant temperature.
+What will be the changes in the mole fraction of Z and in Kp?
+mole fraction of Z Kp
+A increase increase
+B increase no change
+C no change increase
+D no change no change
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s18_12/qp03.png  pages/s18_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s18_12/Q6  |  9701/12 M/J 2018 Q6  |  1 分
+考纲  4.1
+考法  极性氯化氢分子作用较强偏离理想
+
+[QP 3]
+6 Which gas is likely to deviate most from ideal gas behaviour?
+A HCl B He C CH4 D N2
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s18_12/qp03.png  pages/s18_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s18_12/Q7  |  9701/12 M/J 2018 Q7  |  1 分
+考纲  5.1
+考法  强酸强碱中和按生成水摩尔数比较热量
+
+[QP 3]
+7 The enthalpy change of reaction 1 is –114kJmol⁻¹.
+2NaOH(aq) + H2SO4(aq) → Na2SO4(aq) + 2H2O(l) reaction 1
+By using this information, what is the most likely value for the enthalpy change of reaction 2?
+Ba(OH)2(aq) + 2HCl(aq) → BaCl2(aq) + 2H2O(l) reaction 2
+A –57kJmol⁻¹ B –76kJmol⁻¹ C –114kJmol⁻¹ D –228kJmol⁻¹
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s18_12/qp03.png  pages/s18_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s18_12/Q8  |  9701/12 M/J 2018 Q8  |  1 分
+考纲  6.1
+考法  硫遇浓硝酸升四价氮降一价
+
+[QP 3]
+8 Sulfur reacts with concentrated nitric acid in a redox reaction.
+S + 4HNO3 → SO2 + 4NO2 + 2H2O
+What are the changes in oxidation number of sulfur and of nitrogen in this reaction?
+sulfur nitrogen
+A +2 –3
+B +2 –1
+C +4 –3
+D +4 –1
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s18_12/qp03.png  pages/s18_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s18_12/Q9  |  9701/12 M/J 2018 Q9  |  1 分
+考纲  4.2
+考法  低熔点难溶不导电对应简单分子晶体
+
+[QP 4]
+9 Materials can be classified by their chemical structures. Four common types of structure are
+metallic, ionic, simple molecular and giant molecular.
+Some physical properties of four substances are shown in the table.
+Which substance has a simple molecular structure?
+melting point effect of electrical
+/°C adding water conductivity
+A 64 reacts good when solid
+B 113 insoluble always poor
+C 767 soluble good when solid
+D 1600 insoluble always poor
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s18_12/qp04.png  pages/s18_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s18_12/Q10  |  9701/12 M/J 2018 Q10  |  1 分
+考纲  7.1
+考法  产率随温压变化反推吸热增气反应
+
+[QP 4]
+10 In a particular reversible reaction the yield of product is increased
+● if the temperature is increased;
+● if the pressure is decreased.
+Which equation could describe this reversible reaction?
+A CH4(g) + H2O(g) 3H2(g) + CO(g) ∆H = +206kJmol⁻¹
+B 4NH3(g) + 3O2(g) 2N2(g) + 6H2O(g) ∆H = –227kJmol⁻¹
+C 2NO2(g) N2O4(g) ∆H = –58kJmol⁻¹
+D 3O2(g) 2O3(g) ∆H = +143kJmol⁻¹
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s18_12/qp04.png  pages/s18_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s18_12/Q11  |  9701/12 M/J 2018 Q11  |  1 分
+考纲  8.3
+考法  更换催化条件由速率变化判断能垒升高
+
+[QP 4]
+11 A chemical company used a catalyst in a chemical process. The company has now decided not
+to use the catalyst but to increase the temperature so that the rate of the reaction is the same as
+it was when the catalyst was used.
+Which statement about the new conditions compared to the original conditions is correct?
+A The activation energy has been decreased.
+B The activation energy has been increased.
+C There are fewer successful collisions per unit time.
+D There are more successful collisions per unit time.
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s18_12/qp04.png  pages/s18_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s18_12/Q12  |  9701/12 M/J 2018 Q12  |  1 分
+考纲  9.2
+考法  二氧化硅不与冷稀碱迅速反应
+
+[QP 4]
+12 Which oxide does not react with cold, dilute sodium hydroxide to produce a salt?
+A Al2O3 B P4O10 C SO2 D SiO2
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s18_12/qp04.png  pages/s18_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s18_12/Q13  |  9701/12 M/J 2018 Q13  |  1 分
+考纲  9.1
+考法  钠至氯电负性逐项升高识图
+
+[QP 5]
+13 The graphs show trends in four physical properties of elements in Period 3, excluding argon.
+Which graph has electronegativity on the y-axis?
+A B
+Na Mg Al Si P S Cl Na Mg Al Si P S Cl
+C D
+Na Mg Al Si P S Cl Na Mg Al Si P S Cl
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s18_12/qp05.png  pages/s18_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s18_12/Q14  |  9701/12 M/J 2018 Q14  |  1 分
+考纲  11.1
+考法  卤族向下瞬时偶极诱导作用增强
+
+[QP 5]
+14 In this question, X represents an atom of chlorine, bromine or iodine.
+Which explanation for the variation in volatility down Group 17 is correct?
+A Instantaneous dipole-induced dipole forces between molecules become stronger.
+B Permanent dipole-permanent dipole forces between molecules become stronger.
+C The bond energy of the X2 molecules decreases.
+D The first ionisation energy X(g) → X⁺(g) + e⁻ decreases.
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s18_12/qp05.png  pages/s18_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s18_12/Q15  |  9701/12 M/J 2018 Q15  |  1 分
+考纲  2.4
+考法  水泥生产合计石灰石分解与燃料排碳
+
+[QP 5]
+15 To manufacture cement, 1000 million tonnes of limestone are decomposed each year. To
+manufacture lime for agriculture, 200 million tonnes of limestone are decomposed each year.
+What is the total mass of carbon dioxide in million tonnes produced from these two processes in
+a year?
+A 440 B 528 C 660 D 880
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s18_12/qp05.png  pages/s18_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s18_12/Q16  |  9701/12 M/J 2018 Q16  |  1 分
+考纲  10.1
+考法  镁至钡硫酸盐溶解度递减
+
+[QP 6]
+16 In Group 2 of the Periodic Table, the properties of the elements and their compounds show
+regular change down the group.
+Which property shows a decrease from magnesium to barium?
+A the decomposition temperature of the carbonates
+B the decomposition temperature of the nitrates
+C the solubility of the hydroxides
+D the solubility of the sulfates
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s18_12/qp06.png  pages/s18_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s18_12/Q17  |  9701/12 M/J 2018 Q17  |  1 分
+考纲  11.3
+考法  溴离子还原性较强可还原浓硫酸
+
+[QP 6]
+17 When concentrated sulfuric acid is added to solid sodium bromide, bromine gas is produced,
+along with a number of other products. However when concentrated sulfuric acid is added to solid
+sodium chloride only hydrogen chloride and sodium hydrogensulfate are produced.
+What is the reason for this difference?
+A Bromine is less volatile than chlorine.
+B Hydrochloric acid is a weak acid.
+C Sulfuric acid is not an oxidising agent.
+D The bromide ion is a stronger reducing agent than the chloride ion.
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s18_12/qp06.png  pages/s18_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s18_12/Q18  |  9701/12 M/J 2018 Q18  |  1 分
+考纲  3.4
+考法  形成铵离子配位箭头由氮指向氢
+
+[QP 6]
+18 The dative covalent bond can be represented by an arrow, . The arrow points towards the
+atom receiving the lone pair.
+Which diagram of an ammonium ion is correct?
+A B C D
+H + H – H + H –
+H N H H N H H N H H N H
+H H H H
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s18_12/qp06.png  pages/s18_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s18_12/Q19  |  9701/12 M/J 2018 Q19  |  1 分
+考纲  12.1
+考法  一氧化氮被氧气氧化再生二氧化氮
+
+[QP 6]
+19 Sulfur dioxide can be catalytically oxidised by an oxide of nitrogen in the atmosphere.
+Which reaction shows the regeneration of the catalyst?
+A N2 + 2O2 2NO2
+B 4NH3 + 5O2 → 4NO + 6H2O
+C N2 + O2 → 2NO
+D NO + ½O₂ → NO2
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s18_12/qp06.png  pages/s18_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s18_12/Q20  |  9701/12 M/J 2018 Q20  |  1 分
+考纲  13.4 · 14.2
+考法  稠环烯全加氢后重数五个手性碳
+
+[QP 7]
+20 Compound Y is treated with an excess of hydrogen gas in the presence of a nickel catalyst. The
+product is fully saturated.
+compound Y
+What is the number of chiral carbon atoms in the product?
+A 5 B 6 C 7 D 8
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s18_12/qp07.png  pages/s18_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s18_12/Q21  |  9701/12 M/J 2018 Q21  |  1 分
+考纲  14.1
+考法  氯乙烷继续被氯自由基夺氢属链增长
+
+[QP 7]
+21 Which equation represents a valid propagation step in the chlorination of ethane?
+A C2H6 + Cl• → C2H5Cl + H•
+B C2H5Cl + Cl• → C2H4Cl• + HCl
+C C2H5Cl + H• → C2H5• + HCl
+D C2H5• + Cl• → C2H5Cl
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s18_12/qp07.png  pages/s18_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s18_12/Q22  |  9701/12 M/J 2018 Q22  |  1 分
+考纲  14.2
+考法  马来酸冷稀氧化双键变邻二醇
+
+[QP 7]
+22 Maleic acid is used in the food industry and for stabilising drugs. It is the cis-isomer of butenedioic
+acid and has the structural formula HO2CCH=CHCO2H.
+What is the product formed from the reaction of maleic acid with cold, dilute, acidified
+manganate(VII) ions?
+A HO2CCH(OH)CH(OH)CO2H
+B HO2CCO2H
+C HO2CCH2CH(OH)CO2H
+D HO2CCOCOCO2H
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s18_12/qp07.png  pages/s18_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s18_12/Q23  |  9701/12 M/J 2018 Q23  |  1 分
+考纲  15.1
+考法  伯卤代烷水解同时比较离去基和亲核体
+
+[QP 7]
+23 Primary halogenoalkanes undergo hydrolysis reactions.
+Which reaction would occur most rapidly if they are all warmed to the same temperature?
+A C2H5Br with H2O
+B C2H5Br with NaOH(aq)
+C C2H5Cl with H2O
+D C2H5Cl with NaOH(aq)
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s18_12/qp07.png  pages/s18_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s18_12/Q24  |  9701/12 M/J 2018 Q24  |  1 分
+考纲  15.1 · 13.4
+考法  手性氯戊烷消去恰得两烯筛支链
+
+[QP 8]
+24 Structural isomerism and stereoisomerism should be considered when answering this question.
+A colourless liquid, C5H11Cl, exists as a mixture of two optical isomers.
+When heated with sodium hydroxide in ethanol, a mixture of only two alkenes is formed.
+What could the colourless liquid be?
+A (CH3CH2)2CHCl
+B CH3CH2CH2CHClCH3
+C (CH3)2CHCHClCH3
+D CH3CH2CCl(CH3)2
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s18_12/qp08.png  pages/s18_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s18_12/Q25  |  9701/12 M/J 2018 Q25  |  1 分
+考纲  15.1 · 11.3
+考法  单分子水解且银盐黄色锁定叔碘代烷
+
+[QP 8]
+25 When warm water is added to halogenoalkane X, an SN1 reaction occurs.
+AgNO3(aq) is then added; a yellow precipitate is formed.
+What could be X?
+A 1-chlorobutane
+B 1-iodobutane
+C 2-chloro-2-methylpropane
+D 2-iodo-2-methylpropane
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s18_12/qp08.png  pages/s18_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s18_12/Q26  |  9701/12 M/J 2018 Q26  |  1 分
+考纲  16.1
+考法  六碳酮由同碳数仲醇氧化
+
+[QP 8]
+26 Which alcohol will react with an acidified solution of potassium dichromate(VI) to produce a
+ketone containing six carbon atoms?
+A 2,2-dimethylbutan-1-ol
+B 2-methylpentan-3-ol
+C 3,3-dimethylpentan-2-ol
+D 3-methylpentan-3-ol
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s18_12/qp08.png  pages/s18_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s18_12/Q27  |  9701/12 M/J 2018 Q27  |  1 分
+考纲  17.1 · 13.4
+考法  丁酮还原生成含手性碳的仲丁醇
+
+[QP 8]
+27 Which statement about butanone is correct?
+A Butanone can be dehydrated by concentrated sulfuric acid to give CH2=CHCH=CH2.
+B Butanone gives a positive result with Tollens’ reagent.
+C Butanone reacts with HCN by an electrophilic addition mechanism.
+D Butanone reacts with NaBH4 to give a chiral product.
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s18_12/qp08.png  pages/s18_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s18_12/Q28  |  9701/12 M/J 2018 Q28  |  1 分
+考纲  21.1 · 17.1 · 19.2 · 18.2
+考法  乙醛加氰水解再双酯化扣两水求最简式
+
+[QP 9]
+28 Ethanal, CH3CHO, is used to make product R in a three-stage synthesis.
+HCN H₂SO₄(aq), conc. H₂SO₄
+/NaCN reflux (a few drops)
+CH₃CHO product P product Q product R
+Two molecules of Q react to give one molecule of R plus two molecules of water.
+R has two ester functional groups in each molecule. R does not react with sodium.
+What is the empirical formula of R?
+A CHO B C3H4O2 C C3H5O2 D C6H10O5
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s18_12/qp09.png  pages/s18_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s18_12/Q29  |  9701/12 M/J 2018 Q29  |  1 分
+考纲  18.2
+考法  丁酸乙酯在过量烧碱中水解得丁酸钠
+
+[QP 9]
+29 The ester ethyl butanoate can be hydrolysed using an excess of dilute sodium hydroxide solution.
+Which substance is a product of this reaction?
+A CH3CH2CH2CO2Na
+B CH3CO2Na
+C CH3CH2ONa
+D H2O
+
+[P1 官方答案 · MS 3]
+A
+
+页图  pages/s18_12/qp09.png  pages/s18_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s18_12/Q30  |  9701/12 M/J 2018 Q30  |  1 分
+考纲  22.1 · 17.1
+考法  羰基强峰无羟基宽峰识别丙酮
+
+[QP 9]
+30 The infra-red spectrum of an organic compound is shown.
+100
+transmittance
+% 50
+0
+4000 3000 2000 1500 1000 500
+wavenumber/cm⁻¹
+Which compound could give this spectrum?
+A CH3CH2CO2H
+B CH3CH(OH)CH3
+C CH3COCH3
+D CH3COCH2OH
+
+[P1 官方答案 · MS 3]
+C
+
+页图  pages/s18_12/qp09.png  pages/s18_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s18_12/Q31  |  9701/12 M/J 2018 Q31  |  1 分
+考纲  2.4
+考法  乙炔乙醛等量燃烧耗氧相同
+
+[共用条件 · QP 10]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 10]
+31 For complete combustion, 1mol of an organic compound X requires 2.5mol of O2.
+Which compounds could be X?
+1 C2H5OH
+2 C2H2
+3 CH3CHO
+
+[P1 官方答案 · MS 3]
+C
+
+页图  pages/s18_12/qp10.png  pages/s18_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s18_12/Q32  |  9701/12 M/J 2018 Q32  |  1 分
+考纲  1.1
+考法  核电荷扣离子电荷比较等电子粒子
+
+[共用条件 · QP 10]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 10]
+32 In which pairs do both species have the same number of electrons?
+1 ³⁵Cl and ³⁷Cl
+2 ³⁵Cl⁻ and ⁴⁰Ar
+3 ⁴⁰Ar and ⁴⁰K⁺
+
+[P1 官方答案 · MS 3]
+A
+
+页图  pages/s18_12/qp10.png  pages/s18_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s18_12/Q33  |  9701/12 M/J 2018 Q33  |  1 分
+考纲  5.1
+考法  碳燃烧成二氧化碳同时符合生成焓定义
+
+[共用条件 · QP 10]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 10]
+33 For which reactions does the value of ∆Ho represent both a standard enthalpy change of
+combustion and a standard enthalpy change of formation?
+1 C(s) + O2(g) → CO2(g)
+2 2C(s) + O2(g) → 2CO(g)
+3 CO(g) + ½O₂(g) → CO2(g)
+
+[P1 官方答案 · MS 3]
+D
+
+页图  pages/s18_12/qp10.png  pages/s18_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s18_12/Q34  |  9701/12 M/J 2018 Q34  |  1 分
+考纲  8.2
+考法  升温增大平均动能及有效碰撞数
+
+[共用条件 · QP 10]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 11]
+34 The temperature of a reversible gas phase reaction is increased.
+Which statements are always correct?
+1 More product is present at equilibrium.
+2 The average speed of the particles increases.
+3 There are more successful collisions per unit time.
+
+[P1 官方答案 · MS 3]
+C
+
+页图  pages/s18_12/qp10.png  pages/s18_12/qp11.png  pages/s18_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s18_12/Q35  |  9701/12 M/J 2018 Q35  |  1 分
+考纲  11.4
+考法  等质量氯与氢气冷热碱反应分别算产量
+
+[共用条件 · QP 10]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 11]
+35 Three samples of chlorine gas each contain 0.710g of chlorine. Each sample is reacted with a
+reagent.
+● In the first reaction a sample is reacted completely with hydrogen gas.
+● In the second reaction a sample is reacted completely with cold NaOH(aq).
+● In the third reaction a sample is reacted completely with hot NaOH(aq).
+Which masses of the named products would be formed?
+1 Exactly 0.730g of HCl form in the first reaction.
+2 Exactly 0.585g of NaCl form in the second reaction.
+3 Exactly 0.975g of NaCl form in the third reaction.
+
+[P1 官方答案 · MS 3]
+A
+
+页图  pages/s18_12/qp10.png  pages/s18_12/qp11.png  pages/s18_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s18_12/Q36  |  9701/12 M/J 2018 Q36  |  1 分
+考纲  10.1
+考法  氧化钡遇硫酸铵放氨并析硫酸钡
+
+[共用条件 · QP 10]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 11]
+36 Solid barium oxide is added to some ammonium sulfate solution in a test-tube and the mixture is
+warmed. A piece of damp red litmus paper is held over the mouth of the test-tube.
+Which observations would be made?
+1 The damp litmus paper initially turns from red to blue.
+2 A white precipitate forms in the test-tube.
+3 A brown gas is evolved with strong heating.
+
+[P1 官方答案 · MS 3]
+B
+
+页图  pages/s18_12/qp10.png  pages/s18_12/qp11.png  pages/s18_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s18_12/Q37  |  9701/12 M/J 2018 Q37  |  1 分
+考纲  13.4
+考法  双键两端各接不同基团都有顺反异构
+
+[共用条件 · QP 10]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 11]
+37 Which compounds show geometrical (cis-trans) isomerism?
+1 CH3CH=C(CH3)C2H5
+2 CH3CH=CHCH2CH2CH3
+3 C2H5CH=CHC2H5
+
+[P1 官方答案 · MS 3]
+A
+
+页图  pages/s18_12/qp10.png  pages/s18_12/qp11.png  pages/s18_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s18_12/Q38  |  9701/12 M/J 2018 Q38  |  1 分
+考纲  16.1
+考法  碘仿区分异丙醇与叔丁醇等组合
+
+[共用条件 · QP 10]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 11]
+38 Which pairs of compounds may be distinguished from each other by testing with alkaline aqueous
+iodine?
+1 ethane-1,2-diol and ethanol
+2 propan-2-ol and methylpropan-2-ol
+3 ethanol and butan-2-ol
+
+[P1 官方答案 · MS 3]
+B
+
+页图  pages/s18_12/qp10.png  pages/s18_12/qp11.png  pages/s18_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s18_12/Q39  |  9701/12 M/J 2018 Q39  |  1 分
+考纲  14.1 · 16.1
+考法  加热固体催化装置可裂解石蜡或脱水乙醇
+
+[共用条件 · QP 12]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 12]
+39 The diagram shows an experimental set-up which can be used in several different experiments.
+silica, alumina
+or baked clay
+liquid X on
+mineral wool gas collected
+support
+strong
+gentle heat
+heat trough of
+water
+Which processes could be demonstrated by using the above apparatus?
+1 oxidation of ethanol (liquid X)
+2 dehydration of ethanol (liquid X)
+3 cracking of paraffin (liquid X)
+
+[P1 官方答案 · MS 3]
+C
+
+页图  pages/s18_12/qp12.png  pages/s18_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s18_12/Q40  |  9701/12 M/J 2018 Q40  |  1 分
+考纲  21.1 · 17.1 · 16.1 · 18.2
+考法  正丙醇或丙醛分路合成丙酸丙酯
+
+[共用条件 · QP 12]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 12]
+40 The ester C2H5CO2CH2CH2CH3 can be made in a school or college laboratory by a sequence of
+four reactions or fewer using compound Z as the only organic material.
+What might be the identity of compound Z?
+1 CH3CH2CH2OH
+2 CH3CH2CHO
+3 CH3COCH3
+
+[P1 官方答案 · MS 3]
+B
+
+页图  pages/s18_12/qp12.png  pages/s18_12/ms03.png

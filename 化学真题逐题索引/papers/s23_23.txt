@@ -1,0 +1,1062 @@
+9701/23 M/J 2023  |  P2  |  60 marks on QP
+QP  pdf/9701_s23_qp_23.pdf
+MS  pdf/9701_s23_ms_23.pdf
+题卷与 MS 由 PDF 文本层转写。结构式、弯箭头、上下标、分式、图谱及表格位置请核对页图。
+页码从 1 开始。页图路径相对索引根目录。〔数字〕为 MS 分值栏，题面分数保留原印刷值。
+
+────────────────────────────────────────────────────────────────────
+s23_23/Q1(a)(i)  |  9701/23 M/J 2023 Q1(a)(i)  |  1 分
+考纲  3.3
+考法  铜原子形成巨型金属晶格
+
+[共用条件 · QP 2]
+1 Copper is used in electrical equipment. It has a melting point of 1085 °C.
+
+[QP 2]
+(a) (i) Identify the lattice structure of copper.
+… [1]
+
+[P2 评分标准 · MS 6]
+1(a)(i) giant metallic 〔1〕
+
+页图  pages/s23_23/qp02.png  pages/s23_23/ms06.png
+
+────────────────────────────────────────────────────────────────────
+s23_23/Q1(a)(ii)  |  9701/23 M/J 2023 Q1(a)(ii)  |  1 分
+考纲  3.3
+考法  图示至少四个铜正离子并标出晶格中的离域电子
+
+[共用条件 · QP 2]
+1 Copper is used in electrical equipment. It has a melting point of 1085 °C.
+
+[QP 2]
+(ii) Draw a labelled diagram to show the bonding present in copper.
+[1]
+
+[P2 评分标准 · MS 6]
+1(a)(ii) 〔1〕
+delocalised electrons
+M1 diagram showing minimum of 4 particles
+· circles containing just a + do not have to be labelled
+· empty circles / circles with Cu must be labelled + ion / positive ion / cation / Cun+
+AND with the circles surrounded by electrons shown as e⁻ / – OR little circles labelled delocalised electrons
+
+页图  pages/s23_23/qp02.png  pages/s23_23/ms06.png
+
+────────────────────────────────────────────────────────────────────
+s23_23/Q1(b)(i)  |  9701/23 M/J 2023 Q1(b)(i)  |  1 分
+考纲  2.1
+考法  统一原子质量单位为一个碳12原子质量的十二分之一
+
+[共用条件 · QP 2]
+1 Copper is used in electrical equipment. It has a melting point of 1085 °C.
+(b) The relative isotopic masses and natural abundances of the two isotopes in a sample of
+copper are shown in Table 1.1.
+Table 1.1
+isotope relative isotopic mass % abundance
+⁶³Cu 62.930 69.15
+⁶⁵Cu 64.928 30.85
+
+[QP 2]
+(i) Define the unified atomic mass unit.
+… [1]
+
+[P2 评分标准 · MS 6]
+1(b)(i) (the mass of) one twelfth of the mass of a C-12 / ¹²C atom (or isotope) 〔1〕
+
+页图  pages/s23_23/qp02.png  pages/s23_23/ms06.png
+
+────────────────────────────────────────────────────────────────────
+s23_23/Q1(b)(ii)  |  9701/23 M/J 2023 Q1(b)(ii)  |  1 分
+考纲  2.1
+考法  相对原子质量为元素平均原子质量除统一原子质量单位
+
+[共用条件 · QP 2]
+1 Copper is used in electrical equipment. It has a melting point of 1085 °C.
+(b) The relative isotopic masses and natural abundances of the two isotopes in a sample of
+copper are shown in Table 1.1.
+Table 1.1
+isotope relative isotopic mass % abundance
+⁶³Cu 62.930 69.15
+⁶⁵Cu 64.928 30.85
+
+[QP 2]
+(ii) Define relative atomic mass, Ar , in terms of the unified atomic mass unit.
+… [1]
+
+[P2 评分标准 · MS 6]
+1(b)(ii) average mass of the isotopes of an element compared to the unified atomic mass unit 〔1〕
+
+页图  pages/s23_23/qp02.png  pages/s23_23/ms06.png
+
+────────────────────────────────────────────────────────────────────
+s23_23/Q1(b)(iii)  |  9701/23 M/J 2023 Q1(b)(iii)  |  1 分
+考纲  2.1
+考法  铜两种同位素质量分别乘0.6915和0.3085相加得63.55
+
+[共用条件 · QP 2]
+1 Copper is used in electrical equipment. It has a melting point of 1085 °C.
+(b) The relative isotopic masses and natural abundances of the two isotopes in a sample of
+copper are shown in Table 1.1.
+Table 1.1
+isotope relative isotopic mass % abundance
+⁶³Cu 62.930 69.15
+⁶⁵Cu 64.928 30.85
+
+[QP 2]
+(iii) Calculate the relative atomic mass, Ar , of copper in this sample using the data in
+Table 1.1.
+Show your working.
+Ar = … [1]
+
+[P2 评分标准 · MS 6]
+1(b)(iii) (62.93 × 69.15)÷100 + (64.928 × 30.85) ÷100 = 63.55 / 63.546 〔1〕
+
+页图  pages/s23_23/qp02.png  pages/s23_23/ms06.png
+
+────────────────────────────────────────────────────────────────────
+s23_23/Q1(c)  |  9701/23 M/J 2023 Q1(c)  |  1 分
+考纲  22.2
+考法  铜二价离子质荷比为质量数一半
+
+[共用条件 · QP 2]
+1 Copper is used in electrical equipment. It has a melting point of 1085 °C.
+
+[QP 3]
+(c) The mass spectrum of a sample of pure copper is shown in Fig. 1.1.
+50 46%
+40
+% abundance 30
+23% 21%
+20
+10%
+10
+0
+31.5 32.5 63 65
+m/e
+Fig. 1.1
+Identify the ion with an abundance of 23% in the sample.
+… [1]
+
+[P2 评分标准 · MS 6]
+1(c) ⁶³Cu²⁺ 〔1〕
+
+页图  pages/s23_23/qp02.png  pages/s23_23/qp03.png  pages/s23_23/ms06.png
+
+────────────────────────────────────────────────────────────────────
+s23_23/Q1(d)(i)  |  9701/23 M/J 2023 Q1(d)(i)  |  1 分
+考纲  6.1
+考法  铜离子与碘离子二比四生成两CuI和一I₂
+
+[共用条件 · QP 2, 3]
+1 Copper is used in electrical equipment. It has a melting point of 1085 °C.
+(d) When KI(aq) is added to CuSO₄(aq) the blue-coloured solution turns brown and a white
+precipitate of CuI(s) is seen.
+The reaction between copper ions and iodide forms only two products.
+
+[QP 3]
+(i) Complete the equation for this reaction.
+… Cu²⁺ + … I⁻ → … CuI + …
+[1]
+
+[P2 评分标准 · MS 6]
+1(d)(i) 2Cu²⁺ + 4I— → 2CuI + I2 〔1〕
+
+页图  pages/s23_23/qp02.png  pages/s23_23/qp03.png  pages/s23_23/ms06.png
+
+────────────────────────────────────────────────────────────────────
+s23_23/Q1(d)(ii)  |  9701/23 M/J 2023 Q1(d)(ii)  |  1 分
+考纲  6.1
+考法  二价铜从碘离子取得电子，故为氧化剂
+
+[共用条件 · QP 2, 3]
+1 Copper is used in electrical equipment. It has a melting point of 1085 °C.
+(d) When KI(aq) is added to CuSO₄(aq) the blue-coloured solution turns brown and a white
+precipitate of CuI(s) is seen.
+The reaction between copper ions and iodide forms only two products.
+
+[QP 3]
+(ii) Identify the oxidising agent in this reaction. Explain your answer in terms of electron
+transfer.
+… [1]
+
+[P2 评分标准 · MS 6]
+1(d)(ii) Cu²⁺ OR CuSO4 AND copper (species / ion) has gained / taken electron(s) from iodide (ion) 〔1〕
+
+页图  pages/s23_23/qp02.png  pages/s23_23/qp03.png  pages/s23_23/ms06.png
+
+────────────────────────────────────────────────────────────────────
+s23_23/Q1(d)(iii)  |  9701/23 M/J 2023 Q1(d)(iii)  |  1 分
+考纲  1.3
+考法  铜二价离子排布为3d九电子4s空
+
+[共用条件 · QP 2, 3]
+1 Copper is used in electrical equipment. It has a melting point of 1085 °C.
+(d) When KI(aq) is added to CuSO₄(aq) the blue-coloured solution turns brown and a white
+precipitate of CuI(s) is seen.
+The reaction between copper ions and iodide forms only two products.
+
+[QP 3]
+(iii) State the full electronic configuration of Cu²⁺.
+… [1]
+
+[P2 评分标准 · MS 6]
+1(d)(iii) 1s² 2s² 2p⁶ 3s² 3p⁶ 3d⁹(4s⁰) 〔1〕
+
+页图  pages/s23_23/qp02.png  pages/s23_23/qp03.png  pages/s23_23/ms06.png
+
+────────────────────────────────────────────────────────────────────
+s23_23/Q2(a)(i)  |  9701/23 M/J 2023 Q2(a)(i)  |  1 分
+考纲  9.2
+考法  氧化铝不溶于水且不与水反应，形成保护层
+
+[共用条件 · QP 4]
+2 (a) The reaction of pure aluminium is only observed if the aluminium oxide layer is removed first.
+When pure aluminium is added to cold water, bubbles of gas are seen.
+
+[QP 4]
+(i) State one property of aluminium oxide that explains why an aluminium object does not
+react with cold water until the aluminium oxide layer is removed.
+… [1]
+
+[P2 评分标准 · MS 7]
+2(a)(i) it / aluminium oxide is insoluble (in water) 〔1〕
+OR
+it / aluminium oxide does not react (with water)
+
+页图  pages/s23_23/qp04.png  pages/s23_23/ms07.png
+
+────────────────────────────────────────────────────────────────────
+s23_23/Q2(a)(ii)  |  9701/23 M/J 2023 Q2(a)(ii)  |  2 分
+考纲  9.2
+考法  Al₂O₃(s)加两份NaOH(aq)三水生成2NaAl(OH)₄(aq)
+
+[共用条件 · QP 4]
+2 (a) The reaction of pure aluminium is only observed if the aluminium oxide layer is removed first.
+When pure aluminium is added to cold water, bubbles of gas are seen.
+
+[QP 4]
+(ii) Write an equation, with state symbols, for the reaction of aluminium oxide with an excess
+of NaOH(aq).
+… [2]
+
+[P2 评分标准 · MS 7]
+2(a)(ii) M1 correct state of correct aluminium product 〔2〕
+M2 balanced equation for reaction of aluminium oxide with NaOH
+Al2O3 + 2NaOH + 3H2O → 2NaAl(OH)4(aq)
+OR
+Al2O3 + 2NaOH → 2NaAlO2(aq) + H2O
+
+页图  pages/s23_23/qp04.png  pages/s23_23/ms07.png
+
+────────────────────────────────────────────────────────────────────
+s23_23/Q2(a)(iii)  |  9701/23 M/J 2023 Q2(a)(iii)  |  1 分
+考纲  9.2
+考法  第三周期钠遇冷水明显放出氢气泡
+
+[共用条件 · QP 4]
+2 (a) The reaction of pure aluminium is only observed if the aluminium oxide layer is removed first.
+When pure aluminium is added to cold water, bubbles of gas are seen.
+
+[QP 4]
+(iii) Name one other Period 3 element that also produces bubbles of gas when added to cold
+water.
+… [1]
+
+[P2 评分标准 · MS 7]
+2(a)(iii) sodium (only) 〔1〕
+
+页图  pages/s23_23/qp04.png  pages/s23_23/ms07.png
+
+────────────────────────────────────────────────────────────────────
+s23_23/Q2(b)  |  9701/23 M/J 2023 Q2(b)  |  1 分
+考纲  10.1
+考法  镁硝酸盐加热也生成棕色气体
+
+[QP 4]
+(b) Aluminium nitrate is a white soluble salt. On heating aluminium nitrate, thermal decomposition
+occurs and a brown gas is seen.
+State the formula of the salt of another element in Period 3 which also decomposes on
+heating to produce a brown gas.
+… [1]
+
+[P2 评分标准 · MS 7]
+2(b) Mg(NO3)2 〔1〕
+
+页图  pages/s23_23/qp04.png  pages/s23_23/ms07.png
+
+────────────────────────────────────────────────────────────────────
+s23_23/Q2(c)(i)  |  9701/23 M/J 2023 Q2(c)(i)  |  1 分
+考纲  9.2
+考法  铝最高氧化数正三，磷最高氧化数正五
+
+[共用条件 · QP 4]
+(c) Aluminium chloride and phosphorus chloride are both white solids.
+
+[QP 4]
+(i) State the maximum oxidation number of aluminium and of phosphorus in these solid
+chloride salts.
+maximum oxidation number of aluminium …
+maximum oxidation number of phosphorus …
+[1]
+
+[P2 评分标准 · MS 7]
+2(c)(i) Al (+)3 / III AND P (+)5 / V 〔1〕
+
+页图  pages/s23_23/qp04.png  pages/s23_23/ms07.png
+
+────────────────────────────────────────────────────────────────────
+s23_23/Q2(c)(ii)  |  9701/23 M/J 2023 Q2(c)(ii)  |  1 分
+考纲  9.2
+考法  铝磷最外层电子数不同，决定可达最高正价不同
+
+[共用条件 · QP 4]
+(c) Aluminium chloride and phosphorus chloride are both white solids.
+
+[QP 4]
+(ii) State why the maximum oxidation number of aluminium is different from that of
+phosphorus.
+… [1]
+
+[P2 评分标准 · MS 7]
+2(c)(ii) different number of valence/outer shell electrons 〔1〕
+
+页图  pages/s23_23/qp04.png  pages/s23_23/ms07.png
+
+────────────────────────────────────────────────────────────────────
+s23_23/Q2(c)(iii)  |  9701/23 M/J 2023 Q2(c)(iii)  |  1 分
+考纲  9.2
+考法  固态五氯化磷加四水生成磷酸及五氯化氢
+
+[共用条件 · QP 4]
+(c) Aluminium chloride and phosphorus chloride are both white solids.
+
+[QP 4]
+(iii) Write an equation for the reaction of solid phosphorus chloride and excess water.
+… [1]
+
+[P2 评分标准 · MS 7]
+2(c)(iii) PCl5 + 4H2O → H3PO4 + 5HCl 〔1〕
+
+页图  pages/s23_23/qp04.png  pages/s23_23/ms07.png
+
+────────────────────────────────────────────────────────────────────
+s23_23/Q2(c)(iv)  |  9701/23 M/J 2023 Q2(c)(iv)  |  1 分
+考纲  9.2
+考法  氯化铝与水反应归为水解或取代
+
+[共用条件 · QP 4]
+(c) Aluminium chloride and phosphorus chloride are both white solids.
+
+[QP 5]
+(iv) Name the type of reaction that occurs when aluminium chloride is added to water.
+… [1]
+
+[P2 评分标准 · MS 7]
+2(c)(iv) hydrolysis / substitution 〔1〕
+
+页图  pages/s23_23/qp04.png  pages/s23_23/qp05.png  pages/s23_23/ms07.png
+
+────────────────────────────────────────────────────────────────────
+s23_23/Q2(c)(v)  |  9701/23 M/J 2023 Q2(c)(v)  |  1 分
+考纲  9.2
+考法  生成的氯化氢溶于水形成盐酸，使溶液呈酸性
+
+[共用条件 · QP 4]
+(c) Aluminium chloride and phosphorus chloride are both white solids.
+
+[QP 5]
+(v) Explain why the solution produced after aluminium chloride is added to water has a pH
+of 1–2.
+… [1]
+
+[P2 评分标准 · MS 7]
+2(c)(v) HCl(g) dissolves in water to make (hydrochloric) acid 〔1〕
+
+页图  pages/s23_23/qp04.png  pages/s23_23/qp05.png  pages/s23_23/ms07.png
+
+────────────────────────────────────────────────────────────────────
+s23_23/Q3(a)  |  9701/23 M/J 2023 Q3(a)  |  2 分
+考纲  5.1
+考法  中和焓以水溶液中酸碱生成一摩尔水计
+
+[共用条件 · QP 6]
+3 A neutralisation reaction occurs when NaOH(aq) is added to H₂SO₄(aq).
+equation 1 2NaOH(aq) + H₂SO₄(aq) → Na₂SO₄(aq) + 2H₂O(l)
+
+[QP 6]
+(a) Define enthalpy change of neutralisation, ∆Hneut .
+… [2]
+
+[P2 评分标准 · MS 8]
+3(a) M1 (energy change) when 1 mole of water is formed 〔2〕
+M2 from an (aqueous) acid and an alkali / aqueous base
+
+页图  pages/s23_23/qp06.png  pages/s23_23/ms08.png
+
+────────────────────────────────────────────────────────────────────
+s23_23/Q3(b)(i)  |  9701/23 M/J 2023 Q3(b)(i)  |  1 分
+考纲  2.4
+考法  由碱的物质的量除二得中和硫酸0.050摩尔
+
+[共用条件 · QP 6]
+3 A neutralisation reaction occurs when NaOH(aq) is added to H₂SO₄(aq).
+equation 1 2NaOH(aq) + H₂SO₄(aq) → Na₂SO₄(aq) + 2H₂O(l)
+(b) In an experiment, 50.0 cm³ of 2.00 mol dm⁻³ NaOH(aq) is added to 60.0 cm³ of 1.00 mol dm⁻³
+H₂SO₄(aq) in a polystyrene cup and stirred. Both solutions have a temperature of 21.4 °C
+before mixing. The maximum temperature of the mixture is measured.
+
+[QP 6]
+(i) Use equation 1 to calculate the amount, in mol, of H₂SO₄(aq) that is neutralised in the
+experiment.
+amount of H₂SO₄ neutralised = … mol [1]
+
+[P2 评分标准 · MS 8]
+3(b)(i) 0.05 mol (H2SO4(aq)) 〔1〕
+
+页图  pages/s23_23/qp06.png  pages/s23_23/ms08.png
+
+────────────────────────────────────────────────────────────────────
+s23_23/Q3(b)(ii)  |  9701/23 M/J 2023 Q3(b)(ii)  |  3 分
+考纲  5.1
+考法  按0.10摩尔水放热及110克混合液求温升，加21.4得33.8℃
+
+[共用条件 · QP 6]
+3 A neutralisation reaction occurs when NaOH(aq) is added to H₂SO₄(aq).
+equation 1 2NaOH(aq) + H₂SO₄(aq) → Na₂SO₄(aq) + 2H₂O(l)
+(b) In an experiment, 50.0 cm³ of 2.00 mol dm⁻³ NaOH(aq) is added to 60.0 cm³ of 1.00 mol dm⁻³
+H₂SO₄(aq) in a polystyrene cup and stirred. Both solutions have a temperature of 21.4 °C
+before mixing. The maximum temperature of the mixture is measured.
+
+[QP 6]
+(ii) Calculate the theoretical maximum temperature of the mixture in this experiment.
+Assume that:
+• enthalpy change of neutralisation, ∆Hneut , of NaOH(aq) and H₂SO₄(aq)
+is –57.1 kJ mol⁻¹
+• full dissociation of H₂SO₄(aq) occurs
+• the specific heat capacity of the final solution is 4.18 J g⁻¹ K⁻¹
+• 1.00 cm³ of the final solution has a mass of 1.00 g
+• there is no heat loss to the surroundings
+• the experiment takes place at constant pressure.
+Show your working.
+theoretical maximum temperature = … °C [3]
+
+[P2 评分标准 · MS 8]
+3(b)(ii) M1 correct value for Q (using 0.1 mol H2O/OR 2× (b)(i)) (and Q in Joules) 〔3〕
+M2 calculate ∆T (using their Q AND 110)
+Q/mc=∆T = (Q) ÷ (4.18 × 110) = 12.42 (ºC)
+M3 use ∆T and initial temperature to find temperature of final solution
+21.4 + M2 = 33.8 (ºC)
+[M3 ∆T + 21.4 = Tmax]
+
+页图  pages/s23_23/qp06.png  pages/s23_23/ms08.png
+
+────────────────────────────────────────────────────────────────────
+s23_23/Q3(c)(i)  |  9701/23 M/J 2023 Q3(c)(i)  |  1 分
+考纲  18.1
+考法  乙酸加烧碱等量中和，产物CH₃COONa和水
+
+[共用条件 · QP 6, 7]
+3 A neutralisation reaction occurs when NaOH(aq) is added to H₂SO₄(aq).
+equation 1 2NaOH(aq) + H₂SO₄(aq) → Na₂SO₄(aq) + 2H₂O(l)
+(c) The enthalpy change of neutralisation of CH₃COOH(aq) and NaOH(aq) is –55.2 kJ mol⁻¹.
+
+[QP 7]
+(i) Complete the equation for the reaction.
+… CH₃COOH + … NaOH → … [1]
+
+[P2 评分标准 · MS 8]
+3(c)(i) CH3COOH + NaOH → CH3COONa + H2O 〔1〕
+
+页图  pages/s23_23/qp06.png  pages/s23_23/qp07.png  pages/s23_23/ms08.png
+
+────────────────────────────────────────────────────────────────────
+s23_23/Q3(c)(ii)  |  9701/23 M/J 2023 Q3(c)(ii)  |  1 分
+考纲  5.1
+考法  弱酸乙酸完全电离另需能量，故中和放热较少
+
+[共用条件 · QP 6, 7]
+3 A neutralisation reaction occurs when NaOH(aq) is added to H₂SO₄(aq).
+equation 1 2NaOH(aq) + H₂SO₄(aq) → Na₂SO₄(aq) + 2H₂O(l)
+(c) The enthalpy change of neutralisation of CH₃COOH(aq) and NaOH(aq) is –55.2 kJ mol⁻¹.
+
+[QP 7]
+(ii) Values for the enthalpy change of neutralisation, ∆Hneut , are shown in Table 3.1.
+Table 3.1
+reagents ∆Hneut / kJ mol⁻¹
+NaOH + HCl –57.1
+NaOH + CH₃COOH –55.2
+Suggest why the value for ∆Hneut of the weak acid, CH₃COOH, reacting with NaOH is
+different to the value obtained using the strong acid, HCl. Assume that the values are
+determined under the same conditions.
+… [1]
+
+[P2 评分标准 · MS 8]
+3(c)(ii) (additional) energy is involved / required to fully ionise / dissociate (weak / ethanoic acid) 〔1〕
+OR
+(additional) energy is involved / required to donate/ release H⁺ ions
+
+页图  pages/s23_23/qp06.png  pages/s23_23/qp07.png  pages/s23_23/ms08.png
+
+────────────────────────────────────────────────────────────────────
+s23_23/Q4(a)(i)  |  9701/23 M/J 2023 Q4(a)(i)  |  1 分
+考纲  11.3
+考法  氯化钾与浓硫酸按一比一生成硫酸氢钾和氯化氢
+
+[共用条件 · QP 8]
+4 (a) Hydrogen chloride gas is made in the laboratory by adding concentrated sulfuric acid to
+potassium chloride.
+
+[QP 8]
+(i) Construct an equation for this reaction.
+… [1]
+
+[P2 评分标准 · MS 8]
+4(a)(i) 2KCl + H2SO4 → K2SO4 + 2HCl 〔1〕
+OR
+KCl + H2SO4 → KHSO4 + HCl
+
+页图  pages/s23_23/qp08.png  pages/s23_23/ms08.png
+
+────────────────────────────────────────────────────────────────────
+s23_23/Q4(a)(ii)  |  9701/23 M/J 2023 Q4(a)(ii)  |  2 分
+考纲  11.3
+考法  HI还原浓硫酸产生二氧化硫等杂质，无法制纯HI
+
+[共用条件 · QP 8]
+4 (a) Hydrogen chloride gas is made in the laboratory by adding concentrated sulfuric acid to
+potassium chloride.
+
+[QP 8]
+(ii) Explain why hydrogen iodide is not prepared by adding concentrated sulfuric acid to
+sodium iodide.
+… [2]
+
+[P2 评分标准 · MS 9]
+4(a)(ii) M1 HI(g) is not the only gaseous product 〔2〕
+OR
+SO2 and / or H2S and / or I2(g) is (also) made
+M2 HI / iodide (ion) is oxidised
+OR
+H2SO4 oxidises HI
+OR
+HI reduces sulfuric acid
+
+页图  pages/s23_23/qp08.png  pages/s23_23/ms09.png
+
+────────────────────────────────────────────────────────────────────
+s23_23/Q4(b)(i)  |  9701/23 M/J 2023 Q4(b)(i)  |  1 分
+考纲  7.1
+考法  无色碘化氢分解生成碘蒸气，平衡混合物变紫
+
+[共用条件 · QP 8]
+(b) A sample of HI(g) is added to a 2.00 dm³ sealed vessel at 764 K and allowed to reach
+equilibrium.
+reaction 1 2HI(g) ⇌ H₂(g) + I₂(g) Kc = 0.0217 at 764 K
+At equilibrium the mixture contains 1.70 mol of HI(g).
+
+[QP 8]
+(i) State one difference in the appearance of the initial reaction mixture compared to the
+mixture at equilibrium.
+… [1]
+
+[P2 评分标准 · MS 9]
+4(b)(i) (from colourless) to purple 〔1〕
+
+页图  pages/s23_23/qp08.png  pages/s23_23/ms09.png
+
+────────────────────────────────────────────────────────────────────
+s23_23/Q4(b)(ii)  |  9701/23 M/J 2023 Q4(b)(ii)  |  1 分
+考纲  7.1
+考法  写Kc=[H₂][I₂]/[HI]²，分母须平方
+
+[共用条件 · QP 8]
+(b) A sample of HI(g) is added to a 2.00 dm³ sealed vessel at 764 K and allowed to reach
+equilibrium.
+reaction 1 2HI(g) ⇌ H₂(g) + I₂(g) Kc = 0.0217 at 764 K
+At equilibrium the mixture contains 1.70 mol of HI(g).
+
+[QP 8]
+(ii) Deduce the expression for equilibrium constant Kc for reaction 1.
+Kc =
+[1]
+
+[P2 评分标准 · MS 9]
+4(b)(ii) KC = [H2][I2] / [HI]² OR 0.0217 = [H2][I2] / [HI]² 〔1〕
+
+页图  pages/s23_23/qp08.png  pages/s23_23/ms09.png
+
+────────────────────────────────────────────────────────────────────
+s23_23/Q4(b)(iii)  |  9701/23 M/J 2023 Q4(b)(iii)  |  3 分
+考纲  7.1
+考法  碘化氢浓度0.85乘常数平方根得碘浓度0.125
+
+[共用条件 · QP 8]
+(b) A sample of HI(g) is added to a 2.00 dm³ sealed vessel at 764 K and allowed to reach
+equilibrium.
+reaction 1 2HI(g) ⇌ H₂(g) + I₂(g) Kc = 0.0217 at 764 K
+At equilibrium the mixture contains 1.70 mol of HI(g).
+
+[QP 8]
+(iii) Calculate the concentration of I₂ present in the reaction mixture at equilibrium.
+Show your working.
+concentration of I₂ = … mol dm⁻³ [3]
+
+[P2 评分标准 · MS 9]
+4(b)(iii) M1 [HI] at equilibrium = 1.7 / 2 = 0.85 〔3〕
+M2 idea that [H2] = [I2] in equilibrium mixture
+M3 correct calculation based on correct rearrangement of equation in (b)(ii), 0.0217 and their M1
+= 0.125
+
+页图  pages/s23_23/qp08.png  pages/s23_23/ms09.png
+
+────────────────────────────────────────────────────────────────────
+s23_23/Q4(c)(i)  |  9701/23 M/J 2023 Q4(c)(i)  |  1 分
+考纲  7.1
+考法  降至500K后氢和碘的平衡含量都减少
+
+[共用条件 · QP 9]
+(c) The experiment is repeated at 500 K. The value of Kc under these conditions is 0.00625.
+
+[QP 9]
+(i) Describe the difference in the composition of the equilibrium mixture at 500 K compared
+to 764 K.
+… [1]
+
+[P2 评分标准 · MS 9]
+4(c)(i) new mixture will have a lower / smaller conc / amount of H2 and I2 〔1〕
+
+页图  pages/s23_23/qp09.png  pages/s23_23/ms09.png
+
+────────────────────────────────────────────────────────────────────
+s23_23/Q4(c)(ii)  |  9701/23 M/J 2023 Q4(c)(ii)  |  1 分
+考纲  7.1
+考法  降温偏向放热逆反应，故碘化氢分解吸热
+
+[共用条件 · QP 9]
+(c) The experiment is repeated at 500 K. The value of Kc under these conditions is 0.00625.
+
+[QP 9]
+(ii) Use Le Chatelier’s principle to deduce whether the decomposition of HI(g) is endothermic
+or exothermic. Explain your answer.
+… [1]
+
+[P2 评分标准 · MS 9]
+4(c)(ii) endothermic AND decrease in temperature causes position of equilibrium to shift in exothermic direction 〔1〕
+
+页图  pages/s23_23/qp09.png  pages/s23_23/ms09.png
+
+────────────────────────────────────────────────────────────────────
+s23_23/Q5(a)  |  9701/23 M/J 2023 Q5(a)  |  1 分
+考纲  2.3
+考法  二醇分子式约简求实验式
+
+[共用条件 · QP 10]
+5 Y is formed from X in a single-step reaction, as shown in Fig. 5.1.
+X Y
+OH
+HO OH
+O O
+Fig. 5.1
+
+[QP 10]
+(a) Deduce the empirical formula of Y.
+… [1]
+
+[P2 评分标准 · MS 10]
+5(a) C3H7O 〔1〕
+
+页图  pages/s23_23/qp10.png  pages/s23_23/ms10.png
+
+────────────────────────────────────────────────────────────────────
+s23_23/Q5(b)(i)  |  9701/23 M/J 2023 Q5(b)(i)  |  1 分
+考纲  18.1
+考法  C₆H₁₀O₃加6[H]还原成C₆H₁₄O₂及一水
+
+[共用条件 · QP 10]
+5 Y is formed from X in a single-step reaction, as shown in Fig. 5.1.
+X Y
+OH
+HO OH
+O O
+Fig. 5.1
+(b) The formation of Y from X requires the addition of a suitable reducing agent.
+
+[QP 10]
+(i) Construct an equation using molecular formulae and [H] for the reaction in Fig. 5.1. Use
+[H] to represent one atom of hydrogen from the reducing agent.
+… [1]
+
+[P2 评分标准 · MS 10]
+5(b)(i) C6H10O3 + [6H] → C6H14O2 + H2O 〔1〕
+
+页图  pages/s23_23/qp10.png  pages/s23_23/ms10.png
+
+────────────────────────────────────────────────────────────────────
+s23_23/Q5(b)(ii)  |  9701/23 M/J 2023 Q5(b)(ii)  |  1 分
+考纲  18.1
+考法  需要非气态强还原剂，选干醚中LiAlH₄
+
+[共用条件 · QP 10]
+5 Y is formed from X in a single-step reaction, as shown in Fig. 5.1.
+X Y
+OH
+HO OH
+O O
+Fig. 5.1
+(b) The formation of Y from X requires the addition of a suitable reducing agent.
+
+[QP 10]
+(ii) Identify a suitable non-gaseous reducing agent for the formation of Y from X.
+… [1]
+
+[P2 评分标准 · MS 10]
+5(b)(ii) LiAlH4 (in dry ether) 〔1〕
+
+页图  pages/s23_23/qp10.png  pages/s23_23/ms10.png
+
+────────────────────────────────────────────────────────────────────
+s23_23/Q5(c)  |  9701/23 M/J 2023 Q5(c)  |  2 分
+考纲  13.3
+考法  还原前后碳原子杂化类型计数
+
+[共用条件 · QP 10]
+5 Y is formed from X in a single-step reaction, as shown in Fig. 5.1.
+X Y
+OH
+HO OH
+O O
+Fig. 5.1
+
+[QP 10]
+(c) Complete Table 5.1 to show the number of sp² and sp³ hybridised carbon atoms in a molecule
+of X.
+Table 5.1
+type of hybridisation sp² sp³
+number of carbon
+atoms in X
+[2]
+
+[P2 评分标准 · MS 10]
+5(c) ₂ ₃ 〔2〕
+type of hybridisation sp sp
+number of carbon atoms in X 2 4
+
+页图  pages/s23_23/qp10.png  pages/s23_23/ms10.png
+
+────────────────────────────────────────────────────────────────────
+s23_23/Q5(d)  |  9701/23 M/J 2023 Q5(d)  |  3 分
+考纲  17.1 · 18.1 · 16.1
+考法  酮酸和二醇均碘仿阳性另两试验有别
+
+[共用条件 · QP 10]
+5 Y is formed from X in a single-step reaction, as shown in Fig. 5.1.
+X Y
+OH
+HO OH
+O O
+Fig. 5.1
+
+[QP 11]
+(d) Complete Table 5.2 with the expected observations that occur when the reagents shown are
+added to separate solutions of X and Y. Do not refer to temperature changes in your answer.
+Table 5.2
+reagent observation on addition to X observation on addition to Y
+aqueous sodium carbonate
+2,4-dinitrophenylhydrazine
+(2,4-DNPH reagent)
+alkaline aqueous iodine
+[3]
+
+[P2 评分标准 · MS 10]
+5(d) 〔3〕
+reagent observation on observation on
+addition to X addition to Y
+sodium carbonate solution effervescence no change
+2,4-DNPH orange no change
+precipitate
+alkaline aqueous iodine yellow precipitate yellow precipitate
+Two correct for one mark, four correct for two marks, six correct for three marks
+
+页图  pages/s23_23/qp10.png  pages/s23_23/qp11.png  pages/s23_23/ms10.png
+
+────────────────────────────────────────────────────────────────────
+s23_23/Q6(a)  |  9701/23 M/J 2023 Q6(a)  |  1 分
+考纲  20.1
+考法  丙烯腈重复单元腈基留作侧基
+
+[共用条件 · QP 12]
+6 Compound W, CH₂=CHCN, is used to make an addition polymer which is present in carbon fibres.
+
+[QP 12]
+(a) Draw one repeat unit of the addition polymer of W.
+[1]
+
+[P2 评分标准 · MS 10]
+6(a) 〔1〕
+[答案为图示，见下方 MS 页图。]
+
+页图  pages/s23_23/qp12.png  pages/s23_23/ms10.png
+
+────────────────────────────────────────────────────────────────────
+s23_23/Q6(b)(i)  |  9701/23 M/J 2023 Q6(b)(i)  |  1 分
+考纲  17.1
+考法  乙醛与氰化氢反应机理为亲核加成
+
+[共用条件 · QP 12]
+6 Compound W, CH₂=CHCN, is used to make an addition polymer which is present in carbon fibres.
+(b) CH₃CHO is used in a two-step synthetic route to form W, as shown in Fig. 6.1.
+In step 1, CH₃CHO is heated with HCN in the presence of KCN.
+W
+step 1 step 2
+CH₃CHO CH₃CH(OH)CN CH₂=CHCN
+Fig. 6.1
+
+[QP 12]
+(i) Name the mechanism for the reaction in step 1 in Fig. 6.1.
+… [1]
+
+[P2 评分标准 · MS 10]
+6(b)(i) nucleophilic addition 〔1〕
+
+页图  pages/s23_23/qp12.png  pages/s23_23/ms10.png
+
+────────────────────────────────────────────────────────────────────
+s23_23/Q6(b)(ii)  |  9701/23 M/J 2023 Q6(b)(ii)  |  3 分
+考纲  17.1
+考法  氰根碳孤对攻羰基，电子归氧后氧负离子取质子
+
+[共用条件 · QP 12]
+6 Compound W, CH₂=CHCN, is used to make an addition polymer which is present in carbon fibres.
+(b) CH₃CHO is used in a two-step synthetic route to form W, as shown in Fig. 6.1.
+In step 1, CH₃CHO is heated with HCN in the presence of KCN.
+W
+step 1 step 2
+CH₃CHO CH₃CH(OH)CN CH₂=CHCN
+Fig. 6.1
+
+[QP 12]
+(ii) Complete Fig. 6.2 to show the mechanism for the reaction in step 1.
+Include all products, charges, dipoles, lone pairs of electrons and curly arrows, as
+appropriate.
+O
+C
+H CH₃
+N C
+Fig. 6.2
+[3]
+
+[P2 评分标准 · MS 11]
+6(b)(ii) 〔3〕
+H CN
+–
+O O
+OH
+C C C –
+H₃C H H₃C H H C H NC
+NC ³
+NC
+–
+NC
+OR
+M1 correct dipole on C=O AND curly arrow from C=O bond to O AND from lone pair of electrons on C of :CN—
+M2 correct intermediate (charge on O or overall)
+M3 curly arrow from lone pair of electrons on O to H⁺ AND correct organic product (+ CN─)
+
+页图  pages/s23_23/qp12.png  pages/s23_23/ms11.png
+
+────────────────────────────────────────────────────────────────────
+s23_23/Q6(b)(iii)  |  9701/23 M/J 2023 Q6(b)(iii)  |  1 分
+考纲  16.1
+考法  羟基腈浓酸加热脱水成烯腈
+
+[共用条件 · QP 12]
+6 Compound W, CH₂=CHCN, is used to make an addition polymer which is present in carbon fibres.
+(b) CH₃CHO is used in a two-step synthetic route to form W, as shown in Fig. 6.1.
+In step 1, CH₃CHO is heated with HCN in the presence of KCN.
+W
+step 1 step 2
+CH₃CHO CH₃CH(OH)CN CH₂=CHCN
+Fig. 6.1
+
+[QP 12]
+(iii) Suggest a suitable reagent and conditions for step 2 in Fig. 6.1.
+… [1]
+
+[P2 评分标准 · MS 11]
+6(b)(iii) heat + conc. sulfuric acid / conc. phosphoric acid OR heat + Al2O3 〔1〕
+
+页图  pages/s23_23/qp12.png  pages/s23_23/ms11.png
+
+────────────────────────────────────────────────────────────────────
+s23_23/Q6(b)(iv)  |  9701/23 M/J 2023 Q6(b)(iv)  |  1 分
+考纲  22.1
+考法  分辨腈基三键和烯键吸收峰
+
+[共用条件 · QP 12]
+6 Compound W, CH₂=CHCN, is used to make an addition polymer which is present in carbon fibres.
+(b) CH₃CHO is used in a two-step synthetic route to form W, as shown in Fig. 6.1.
+In step 1, CH₃CHO is heated with HCN in the presence of KCN.
+W
+step 1 step 2
+CH₃CHO CH₃CH(OH)CN CH₂=CHCN
+Fig. 6.1
+
+[QP 13]
+(iv) Fig. 6.3 shows the infrared spectrum of W, CH₂=CHCN.
+100
+transmittance/% 50
+S T
+0
+3000 2000 1000
+wavenumber/cm⁻¹
+Fig. 6.3
+Table 6.1
+bond functional groups containing characteristic infrared absorption
+the bond range (in wavenumbers) / cm⁻¹
+C–O hydroxy, ester 1040–1300
+C=C aromatic compound, alkene 1500–1680
+C=O amide 1640–1690
+carbonyl, carboxyl 1670–1740
+ester 1710–1750
+C≡N nitrile 2200–2250
+C–H alkane 2850–2950
+N–H amine, amide 3300–3500
+O–H carboxyl 2500–3000
+hydroxy 3200–3600
+Use Table 6.1 to identify the bonds responsible for the absorptions marked S and T on
+Fig. 6.3.
+S …
+T …
+[1]
+
+[P2 评分标准 · MS 11]
+6(b)(iv) S C≡N AND T C=C 〔1〕
+
+页图  pages/s23_23/qp12.png  pages/s23_23/qp13.png  pages/s23_23/ms11.png
+
+────────────────────────────────────────────────────────────────────
+s23_23/Q6(c)(i)  |  9701/23 M/J 2023 Q6(c)(i)  |  1 分
+考纲  13.4
+考法  立体异构指连接方式相同而基团空间排列不同
+
+[共用条件 · QP 12, 14]
+6 Compound W, CH₂=CHCN, is used to make an addition polymer which is present in carbon fibres.
+(c) Molecules of W, CH₂=CHCN, do not show stereoisomerism.
+
+[QP 14]
+(i) Describe stereoisomerism.
+… [1]
+
+[P2 评分标准 · MS 11]
+6(c)(i) (molecules / compounds with the) same structural formula (and same molecular formula) with different arrangement of 〔1〕
+atoms / groups in space
+
+页图  pages/s23_23/qp12.png  pages/s23_23/qp14.png  pages/s23_23/ms11.png
+
+────────────────────────────────────────────────────────────────────
+s23_23/Q6(c)(ii)  |  9701/23 M/J 2023 Q6(c)(ii)  |  2 分
+考纲  13.4
+考法  双键限制旋转且两端各连不同基团，端烯两个氢不符
+
+[共用条件 · QP 12, 14]
+6 Compound W, CH₂=CHCN, is used to make an addition polymer which is present in carbon fibres.
+(c) Molecules of W, CH₂=CHCN, do not show stereoisomerism.
+
+[QP 14]
+(ii) Describe the two essential features of an alkene molecule that cause it to show
+geometrical stereoisomerism.
+… [2]
+
+[P2 评分标准 · MS 11]
+6(c)(ii) M1 restricted rotation of C=C (bond) 〔2〕
+M2 each C of the double bond has two different groups / two different atoms (attached)
+
+页图  pages/s23_23/qp12.png  pages/s23_23/qp14.png  pages/s23_23/ms11.png
+
+────────────────────────────────────────────────────────────────────
+s23_23/Q6(d)  |  9701/23 M/J 2023 Q6(d)  |  1 分
+考纲  13.4
+考法  乳腈中心碳连氢羟甲基和腈基，楔线画不可重合镜像
+
+[共用条件 · QP 12]
+6 Compound W, CH₂=CHCN, is used to make an addition polymer which is present in carbon fibres.
+
+[QP 14]
+(d) Molecules of CH₃CH(OH)CN exist as a pair of optical isomers.
+Draw three-dimensional diagrams in the boxes to show the optical isomers of CH₃CH(OH)CN.
+isomer 1 isomer 2
+[1]
+
+[P2 评分标准 · MS 12]
+6(d) 〔1〕
+A pair of molecules of 2-hydroxypropanenitrile with bonds represented in 3-d
+AND the pair of molecules are non-superimposable images
+
+页图  pages/s23_23/qp12.png  pages/s23_23/qp14.png  pages/s23_23/ms12.png
+
+────────────────────────────────────────────────────────────────────
+s23_23/Q6(e)  |  9701/23 M/J 2023 Q6(e)  |  1 分
+考纲  19.2
+考法  丙腈催化加两分子氢制丙胺
+
+[共用条件 · QP 12]
+6 Compound W, CH₂=CHCN, is used to make an addition polymer which is present in carbon fibres.
+
+[QP 14]
+(e) Propanenitrile is heated with hydrogen gas and a platinum catalyst. The only product is
+propylamine.
+Construct an equation for this reaction.
+… [1]
+
+[P2 评分标准 · MS 12]
+6(e) CH3CH2CN + 2H2 → CH3CH2CH2NH2 〔1〕
+
+页图  pages/s23_23/qp12.png  pages/s23_23/qp14.png  pages/s23_23/ms12.png
+
+────────────────────────────────────────────────────────────────────
+s23_23/Q6(f)(i)  |  9701/23 M/J 2023 Q6(f)(i)  |  1 分
+考纲  16.1
+考法  氯化亚砜将丙醇羟基换氯
+
+[共用条件 · QP 12, 15]
+6 Compound W, CH₂=CHCN, is used to make an addition polymer which is present in carbon fibres.
+(f) Propylamine can also be formed in a two-step synthesis from propan-1-ol, as shown in
+Fig. 6.4.
+step 1 step 2
+CH₃CH₂CH₂OH CH₃CH₂CH₂Cl CH₃CH₂CH₂NH₂
+SOCl₂
+Fig. 6.4
+
+[QP 15]
+(i) Name the type of reaction in step 1 in Fig. 6.4.
+… [1]
+
+[P2 评分标准 · MS 12]
+6(f)(i) substitution 〔1〕
+
+页图  pages/s23_23/qp12.png  pages/s23_23/qp15.png  pages/s23_23/ms12.png
+
+────────────────────────────────────────────────────────────────────
+s23_23/Q6(f)(ii)  |  9701/23 M/J 2023 Q6(f)(ii)  |  2 分
+考纲  15.1
+考法  氯丙烷与氨醇溶液加压制胺
+
+[共用条件 · QP 12, 15]
+6 Compound W, CH₂=CHCN, is used to make an addition polymer which is present in carbon fibres.
+(f) Propylamine can also be formed in a two-step synthesis from propan-1-ol, as shown in
+Fig. 6.4.
+step 1 step 2
+CH₃CH₂CH₂OH CH₃CH₂CH₂Cl CH₃CH₂CH₂NH₂
+SOCl₂
+Fig. 6.4
+
+[QP 15]
+(ii) Identify the reagent and conditions for step 2 in Fig. 6.4.
+… [2]
+
+[P2 评分标准 · MS 12]
+6(f)(ii) M1 ammonia / NH3 〔2〕
+M2 heat + (M1 in ethanol) under pressure
+
+页图  pages/s23_23/qp12.png  pages/s23_23/qp15.png  pages/s23_23/ms12.png

@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.env
+.env.*
+*_profile/
+.DS_Store
+/复习笔记/主题9_*
+/复习笔记/主题10_*
+/复习笔记/_vm_work/C9/
+/复习笔记/_vm_work/C10/
+/复习笔记/_vm_work/*/qa/
+/Chemistry.pdf

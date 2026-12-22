@@ -1,0 +1,859 @@
+9701/11 M/J 2025  |  P1  |  40 marks on QP
+QP  pdf/9701_s25_qp_11.pdf
+MS  pdf/9701_s25_ms_11.pdf
+题卷与 MS 由 PDF 文本层转写。结构式、弯箭头、上下标、分式、图谱及表格位置请核对页图。
+页码从 1 开始。页图路径相对索引根目录。〔数字〕为 MS 分值栏，题面分数保留原印刷值。
+
+────────────────────────────────────────────────────────────────────
+s25_11/Q1  |  9701/11 M/J 2025 Q1  |  1 分
+考纲  6.1
+考法  三氯化碘遇水按碘价变配系数
+
+[QP 2]
+1 ICl3 reacts with water in a redox reaction.
+vICl3 + wH2O → xHCl + yHI + zHIO3 + zHClO3
+What are the numbers v, x and z in the correctly balanced equation?
+v x z
+A 2 8 1
+B 2 5 1
+C 3 8 1
+D 3 5 1
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s25_11/qp02.png  pages/s25_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s25_11/Q2  |  9701/11 M/J 2025 Q2  |  1 分
+考纲  8.1
+考法  金属与过量酸按气量时间求速率
+
+[QP 2]
+2 The rate of the reaction between a reactive metal and an excess of a dilute acid is investigated.
+The total volume of hydrogen gas produced is recorded every 30 seconds for 3 minutes.
+time/s total volume of
+hydrogen gas/cm³
+0 0
+30 64
+60 105
+90 132
+120 151
+150 161
+180 167
+The average rate of reaction during the first 30 seconds is P.
+The average rate of reaction during the last 30 seconds is Q.
+What is the value of P – Q?
+A 1.21cm³s⁻¹ B 1.93cm³s⁻¹ C 2.13cm³s⁻¹ D 3.43cm³s⁻¹
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s25_11/qp02.png  pages/s25_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s25_11/Q3  |  9701/11 M/J 2025 Q3  |  1 分
+考纲  8.1
+考法  比较过氧化氢曲线斜率与终气量
+
+[QP 3]
+3 In the diagram, curve X was obtained by measuring the volume of oxygen produced during the
+decomposition of 100cm³ of 1.0moldm⁻³ hydrogen peroxide. A catalyst of manganese(IV) oxide
+was used.
+Y
+X
+volume of
+oxygen formed
+0
+0 time
+Which alteration to the original experimental conditions would produce curve Y?
+A adding more manganese(IV) oxide
+B adding some 0.1moldm⁻³ hydrogen peroxide
+C adding water
+D raising the temperature
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s25_11/qp03.png  pages/s25_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s25_11/Q4  |  9701/11 M/J 2025 Q4  |  1 分
+考纲  1.4
+考法  第六次后突跃定位氧价电子排布
+
+[QP 3]
+4 The first seven ionisation energies of an element between lithium and neon in the Periodic Table
+are shown.
+1310 3390 5320 7450 11000 13300 71000 kJmol⁻¹
+What is the outer electronic configuration of the element?
+A 2s² B 2s²2p¹ C 2s²2p⁴ D 2s²2p⁶
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s25_11/qp03.png  pages/s25_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s25_11/Q5  |  9701/11 M/J 2025 Q5  |  1 分
+考纲  5.2
+考法  氢燃烧两摩尔水按生成焓乘二
+
+[QP 3]
+5 The reaction of hydrogen with oxygen is shown.
+2H2(g) + O2(g) → 2H2O(l)
+Which expression corresponds to the standard enthalpy change of this reaction?
+A 2 × (H2O)
+B (H2O) – (H2)
+C (H2)
+D 2 × (H2O) + 2 × (H2)
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s25_11/qp03.png  pages/s25_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s25_11/Q6  |  9701/11 M/J 2025 Q6  |  1 分
+考纲  2.3
+考法  燃烧产物碳氢比及含氧量推丁酸
+
+[QP 4]
+6 P is a compound that burns in an excess of oxygen to give carbon dioxide and water only.
+2.20g of P contains 1.20g of carbon and 0.20g of hydrogen.
+When P is added to a solution of sodium carbonate, bubbles of gas are seen.
+What is P?
+A CH3CHO
+B CH3CO2H
+C CH3COCH2CH2OH
+D CH3CH2CH2CO2H
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s25_11/qp04.png  pages/s25_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s25_11/Q7  |  9701/11 M/J 2025 Q7  |  1 分
+考纲  4.2
+考法  据熔沸点和导电性判固体结构
+
+[QP 4]
+7 Substance W has the physical properties shown.
+electrical conductivity
+m.p./°C b.p./°C
+of solid of liquid in water
+2072 2980 poor good insoluble
+What is substance W?
+A aluminium oxide
+B iron
+C silicon dioxide
+D sodium fluoride
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s25_11/qp04.png  pages/s25_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s25_11/Q8  |  9701/11 M/J 2025 Q8  |  1 分
+考纲  4.2
+考法  氯化钠点阵异号交替氯离子较大
+
+[QP 5]
+8 Which diagram represents the lattice structure of sodium chloride?
+A B
+Na Cl Na Cl + – + –
+key
+Cl Na Cl Na – + – +
+Cl = chlorine atom
+Na Cl Na Cl + – + – Na = sodium atom
+– = chloride ion
+Cl Na Cl Na – + – + + = sodium ion
+C D
+– – ⁻
+– + – + + + + +
+– – – –
+–
++ – + – + + + +
+– – ⁻ ⁻
++ ⁻
+– + – + + + +
+– – –
++ – + – + – + + – +
+– ⁻
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s25_11/qp05.png  pages/s25_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s25_11/Q9  |  9701/11 M/J 2025 Q9  |  1 分
+考纲  7.2
+考法  弱酸溶液变化比较电离与氢离子浓度
+
+[QP 5]
+9 An aqueous solution X contains substance HQ which behaves as a weak acid.
+HQ(aq) H⁺(aq) + Q⁻(aq)
+The soluble salt NaQ is added to X.
+What happens to the [H⁺(aq)] and the pH in X?
+[H⁺(aq)] pH
+A decreases decreases
+B decreases increases
+C increases decreases
+D increases increases
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s25_11/qp05.png  pages/s25_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s25_11/Q10  |  9701/11 M/J 2025 Q10  |  1 分
+考纲  7.1
+考法  四氧化二氮吸热解离升温利分解
+
+[QP 6]
+10 Dinitrogen tetroxide, N2O4, decomposes reversibly.
+N2O4 2NO2 ΔH = +58.0kJmol⁻¹
+An equilibrium mixture of N2O4 and NO2 gases is placed in a closed container under standard
+conditions.
+Kc = 1.15 × 10⁻¹moldm⁻³
+The conditions are changed.
+Under the new conditions, Kc = 1.70 × 10³moldm⁻³.
+Which change in conditions occurs?
+A The pressure increases.
+B The pressure decreases.
+C The temperature increases.
+D The temperature decreases.
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s25_11/qp06.png  pages/s25_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s25_11/Q11  |  9701/11 M/J 2025 Q11  |  1 分
+考纲  5.1
+考法  硫酸中和按两倍酸量核算每摩尔水
+
+[QP 6]
+11 50cm³ of 1.0moldm⁻³ H2SO4 is added to 100cm³ of 1.0moldm⁻³ NaOH in an insulated vessel.
+Both solutions are at a temperature of 20°C before mixing. After mixing, the temperature rises
+and the highest temperature reached is 29°C.
+Assume that:
+● all the energy released in the reaction goes into raising the temperature of the
+aqueous reaction mixture
+● the specific heat capacity of the mixture is 4.2Jcm⁻³K⁻¹.
+What is the value of the enthalpy of neutralisation determined from this experiment?
+A –113.4kJmol⁻¹
+B –56.7kJmol⁻¹
+C –37.8kJmol⁻¹
+D –18.9kJmol⁻¹
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s25_11/qp06.png  pages/s25_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s25_11/Q12  |  9701/11 M/J 2025 Q12  |  1 分
+考纲  2.4
+考法  连二硫酸钡浓度计入两分子结晶水
+
+[QP 7]
+12 Barium dithionate, BaS2O6•2H2O, is soluble in water.
+S2O6²⁻ ions slowly decompose in acidic solution.
+S2O6²⁻(aq) → SO2(g) + SO4²⁻(aq)
+3.513g of BaS2O6•2H2O is dissolved in water in a 100cm³ volumetric flask and the solution made
+up to the mark with HCl(aq).
+At time xmin, a white precipitate of mass 0.661g is present in the flask.
+What is the concentration of BaS2O6 in the volumetric flask at time xmin?
+A 0.0077moldm⁻³
+B 0.0090moldm⁻³
+C 0.077moldm⁻³
+D 0.090moldm⁻³
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s25_11/qp07.png  pages/s25_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s25_11/Q13  |  9701/11 M/J 2025 Q13  |  1 分
+考纲  4.1
+考法  两甲烷容器连通按总体积算压强
+
+[QP 7]
+13 The diagram shows two containers of methane connected by a closed tap.
+Each container has a volume of 1.00m³.
+16g methane tap 96g methane
+at 100kPa at 200kPa
+The tap is opened. The temperature of the system is changed to 800K.
+The system reaches constant pressure.
+What is the pressure of methane within the system?
+A 23.3kPa B 46.6kPa C 186kPa D 372kPa
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s25_11/qp07.png  pages/s25_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s25_11/Q14  |  9701/11 M/J 2025 Q14  |  1 分
+考纲  1.3
+考法  磷基态三个同能轨道各占一个电子
+
+[QP 7]
+14 Which statement about a 3p orbital is correct?
+A It can hold a maximum of six electrons.
+B It has the highest energy of the orbitals with principal quantum number 3.
+C It is at a higher energy level than a 3s orbital but has the same shape.
+D It is occupied by one electron in an isolated phosphorus atom.
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s25_11/qp07.png  pages/s25_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s25_11/Q15  |  9701/11 M/J 2025 Q15  |  1 分
+考纲  3.5
+考法  电子域和孤对共同确定同形分子
+
+[QP 8]
+15 In which pair do both species:
+● have the same shape
+● have the same number of covalent bonds?
+A methane and the ammonium ion
+B carbon dioxide and nitrogen
+C boron trifluoride and ammonia
+D water and oxygen
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s25_11/qp08.png  pages/s25_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s25_11/Q16  |  9701/11 M/J 2025 Q16  |  1 分
+考纲  7.2
+考法  铵离子向氢氧根供质子辨共轭对
+
+[QP 8]
+16 A reaction involving ammonium ions is shown.
+NH4⁺ + OH⁻ NH3 + H2O
+Four statements about this reaction are listed.
+1 The ammonium ions are reduced.
+2 In the reverse reaction, ammonia acts as a Brønsted–Lowry base.
+3 The ammonium ion and the ammonia molecule have the same bond angle.
+4 This reaction is not a redox reaction.
+Which statements are correct?
+A 1 and 2 B 1 and 3 C 2 and 4 D 3 and 4
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s25_11/qp08.png  pages/s25_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s25_11/Q17  |  9701/11 M/J 2025 Q17  |  1 分
+考纲  14.1
+考法  催化转化器表面还原氮氧化物
+
+[QP 8]
+17 Which reduction process occurs on the surface of a catalytic converter?
+A reduction of carbon dioxide and nitrogen oxides
+B reduction of carbon dioxide only
+C reduction of nitrogen oxides only
+D reduction of carbon monoxide
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s25_11/qp08.png  pages/s25_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s25_11/Q18  |  9701/11 M/J 2025 Q18  |  1 分
+考纲  11.2
+考法  氯溴碘反应性趋势逐项核对
+
+[QP 8]
+18 Three statements about the halogens, chlorine, bromine and iodine and their compounds are
+listed.
+1 The halogen with the highest boiling point has atoms which form the strongest bond
+to hydrogen.
+2 The halogen with the strongest instantaneous dipole (id–id) attractions forms the
+most thermally stable hydrogen halide.
+3 The most volatile element most rapidly oxidises hydrogen.
+Which statements are correct?
+A 1 and 2 B 1 only C 2 and 3 D 3 only
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s25_11/qp08.png  pages/s25_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s25_11/Q19  |  9701/11 M/J 2025 Q19  |  1 分
+考纲  11.4
+考法  热浓氢氧化钠使氯升至正五价
+
+[QP 9]
+19 Which reagent or reagents and conditions will oxidise chlorine, Cl2, into a compound containing
+chlorine in the +5 oxidation state?
+A AgNO3(aq) followed by NH3(aq) at room temperature
+B concentrated H2SO4 at room temperature
+C cold dilute NaOH(aq)
+D hot concentrated NaOH(aq)
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s25_11/qp09.png  pages/s25_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s25_11/Q20  |  9701/11 M/J 2025 Q20  |  1 分
+考纲  9.1
+考法  电负性首电离作图注意铝低于镁
+
+[QP 9]
+20 Which diagram shows the electronegativity of the elements Na, Mg, Al and Si plotted against
+their first ionisation energies?
+A B
+Si Si
+Al Al
+electronegativity electronegativity
+Mg Mg
+Na Na
+first ionisation energy first ionisation energy
+C D
+Na Na
+Al Mg
+electronegativity electronegativity
+Mg Al
+Si Si
+first ionisation energy first ionisation energy
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s25_11/qp09.png  pages/s25_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s25_11/Q21  |  9701/11 M/J 2025 Q21  |  1 分
+考纲  10.1
+考法  按二族规律外推硝酸镭热分解
+
+[QP 9]
+21 Radium is an element below barium in Group 2 of the Periodic Table.
+Which equation shows what happens when solid radium nitrate, Ra(NO3)2, is heated strongly?
+A 2Ra(NO3)2(s) → 2RaO(s) + 4NO2(g) + O2(g)
+B 2Ra(NO3)2(s) → 2RaO(s) + 2N2(g) + 5O2(g)
+C Ra(NO3)2(s) → RaO(s) + N2O(g) + 2O2(g)
+D 4Ra(NO3)2(s) → 2Ra2O(s) + 8NO2(g) + 3O2(g)
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s25_11/qp09.png  pages/s25_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s25_11/Q22  |  9701/11 M/J 2025 Q22  |  1 分
+考纲  9.1
+考法  周期元素物性数据核对趋势
+
+[QP 10]
+22 The table shows some data for the elements in Period 3 of the Periodic Table.
+melting electrical
+point/K conductivity
+sodium 371 good
+magnesium 922 good
+aluminium 933 good
+silicon 1693 poor
+phosphorus 317 does not conduct
+sulfur 386 does not conduct
+chlorine 172 does not conduct
+argon 84 does not conduct
+Which statements are correct?
+1 All the elements in the table with a giant structure have a higher melting point than
+each of the elements in the table with a simple molecular structure.
+2 Magnesium has a higher melting point than sodium because it has more delocalised
+electrons and stronger electrostatic attraction between the delocalised electrons and
+the metal ions.
+3 Phosphorus and sulfur do not conduct electricity because they are simple molecular
+solids at room conditions.
+A 1, 2 and 3 B 1 and 2 only C 1 and 3 only D 2 and 3 only
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s25_11/qp10.png  pages/s25_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s25_11/Q23  |  9701/11 M/J 2025 Q23  |  1 分
+考纲  10.1
+考法  双碳酸盐矿物按二族组成比较
+
+[QP 10]
+23 Each mineral listed behaves as a mixture of two carbonate compounds. They can be used as
+fire retardants because they decompose in the heat, producing CO2. This gas smothers the fire.
+barytocite, BaCa(CO3)2
+dolomite, CaMg(CO3)2
+huntite, Mg3Ca(CO3)4
+What is the order of effectiveness as fire retardants, from best to worst?
+best worst
+A dolomite barytocite huntite
+B dolomite huntite barytocite
+C huntite barytocite dolomite
+D huntite dolomite barytocite
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s25_11/qp10.png  pages/s25_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s25_11/Q24  |  9701/11 M/J 2025 Q24  |  1 分
+考纲  9.2
+考法  第三周期二元化合物反推镁磷
+
+[QP 11]
+24 Compound X contains two Period 3 elements, Y and Z.
+Compound X reacts with water to form only two products: a slightly soluble hydroxide and
+compound Q.
+Q is a compound of element Z and hydrogen.
+Compound Q burns in moist air to produce an oxide and water. The oxidation number of
+element Z in the oxide is +5.
+Which row identifies element Y and element Z?
+element Y element Z
+A Mg P
+B Na S
+C Na P
+D Mg S
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s25_11/qp11.png  pages/s25_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s25_11/Q25  |  9701/11 M/J 2025 Q25  |  1 分
+考纲  18.1
+考法  乙酸与碳酸盐及碱形成乙酸根
+
+[QP 11]
+25 Three reagents are listed.
+1 aqueous sodium carbonate
+2 LiAlH4
+3 water
+Which reagents react with pure ethanoic acid to give a solution containing ethanoate ions?
+A 1 and 2 B 1 and 3 C 1 only D 2 and 3
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s25_11/qp11.png  pages/s25_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s25_11/Q26  |  9701/11 M/J 2025 Q26  |  1 分
+考纲  2.3
+考法  完全燃烧由碳氢比排除醛类
+
+[QP 11]
+26 Complete combustion of compound T produces carbon dioxide and water only. Compound T
+produces steamy fumes with PCl5. Compound T does not give any visible product with
+2,4-dinitrophenylhydrazine reagent.
+What can be deduced with certainty from this information?
+A Compound T is a carboxylic acid.
+B Compound T is a hydrocarbon.
+C Compound T is an alcohol.
+D Compound T is not an aldehyde.
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s25_11/qp11.png  pages/s25_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s25_11/Q27  |  9701/11 M/J 2025 Q27  |  1 分
+考纲  17.1
+考法  羰基物检验组合筛选丁酮
+
+[QP 12]
+27 Information about carbonyl compound X is given.
+● Compound X reacts with LiAlH4 to produce a secondary alcohol.
+● Compound X reacts with alkaline I2(aq) to give a yellow precipitate.
+What is compound X?
+A butanal
+B butanone
+C ethanal
+D pentan-3-one
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s25_11/qp12.png  pages/s25_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s25_11/Q28  |  9701/11 M/J 2025 Q28  |  1 分
+考纲  16.1 · 18.1
+考法  有机物遇过量钠按活泼氢算气量
+
+[QP 12]
+28 An organic compound J reacts with an excess of sodium to produce an organic ion with a charge
+of –3. J reacts with an excess of NaOH(aq) to produce an organic ion with a charge of –1.
+What is the structural formula of J?
+A HOCH2CH(OH)CH2CO2H
+B HO2CCH(OH)CH2CHO
+C HO2CCH(OH)CH2CO2H
+D HOCH2COCH2CHO
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s25_11/qp12.png  pages/s25_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s25_11/Q29  |  9701/11 M/J 2025 Q29  |  1 分
+考纲  18.2
+考法  酯化产物羰基侧保留丙酸骨架
+
+[QP 12]
+29 Which formula represents the organic compound formed by the reaction of propanoic acid with
+methanol in the presence of concentrated sulfuric acid as a catalyst?
+A CH3CH2COCH3
+B CH3CH2CO2CH3
+C CH3CO2CH2CH3
+D CH3CH2CH2CO2CH3
+
+[P1 官方答案 · MS 3]
+B
+
+页图  pages/s25_11/qp12.png  pages/s25_11/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s25_11/Q30  |  9701/11 M/J 2025 Q30  |  1 分
+考纲  13.4
+考法  六碳不饱和产物计位置及立体异构
+
+[QP 12]
+30 Structural isomerism and stereoisomerism should be considered when answering this question.
+2,5-dibromohexane is heated under reflux with ethanolic KOH.
+How many isomeric compounds are formed with molecular formula C6H10?
+A 3 B 5 C 6 D 7
+
+[P1 官方答案 · MS 3]
+C
+
+页图  pages/s25_11/qp12.png  pages/s25_11/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s25_11/Q31  |  9701/11 M/J 2025 Q31  |  1 分
+考纲  13.4 · 16.1
+考法  五碳醇按伯仲叔分类四三一
+
+[QP 13]
+31 Considering only structural isomers, what is the number of alcohols of each type with the formula
+C5H12O?
+primary secondary tertiary
+A 3 3 2
+B 4 2 2
+C 4 3 1
+D 5 2 1
+
+[P1 官方答案 · MS 3]
+C
+
+页图  pages/s25_11/qp13.png  pages/s25_11/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s25_11/Q32  |  9701/11 M/J 2025 Q32  |  1 分
+考纲  20.1
+考法  聚氯乙烯链段核对每两碳一氯
+
+[QP 13]
+32 Which structure represents part of the polymer chain of PVC?
+A B
+H Cl H H H Cl H Cl H Cl H Cl
+C C C C C C C C C C C C
+H H H Cl H H Cl H Cl H Cl H
+C D
+H Cl H H H Cl Cl Cl Cl Cl Cl Cl
+C C C C C C C C C C C C
+H H H H H H H H H H H H
+
+[P1 官方答案 · MS 3]
+A
+
+页图  pages/s25_11/qp13.png  pages/s25_11/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s25_11/Q33  |  9701/11 M/J 2025 Q33  |  1 分
+考纲  15.1
+考法  叔卤水解放热双峰首步能垒大
+
+[QP 14]
+33 A possible mechanism for the exothermic hydrolysis of 2-chloro-2-methylpropane is shown.
+CH₃ CH₃
+slow + –
+CH₃ C Cl CH₃ C + Cl
+CH₃ CH₃
+CH₃ CH₃
+⁺ OH⁻ fast CH C OH
+CH₃ C + ₃
+CH₃ CH₃
+Which diagram represents the reaction pathway diagram for this mechanism?
+A B
+energy energy
+reaction pathway reaction pathway
+C D
+energy energy
+reaction pathway reaction pathway
+
+[P1 官方答案 · MS 3]
+B
+
+页图  pages/s25_11/qp14.png  pages/s25_11/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s25_11/Q34  |  9701/11 M/J 2025 Q34  |  1 分
+考纲  19.2 · 13.1
+考法  盐酸水解得丙酸原腈连腈碳共三碳
+
+[QP 14]
+34 Compound W contains atoms of carbon, nitrogen and hydrogen.
+Compound W reacts with HCl(aq) to produce propanoic acid.
+Which row is correct?
+functional group name of
+in compound W compound W
+A amine ethylamine
+B nitrile ethanenitrile
+C amine propylamine
+D nitrile propanenitrile
+
+[P1 官方答案 · MS 3]
+D
+
+页图  pages/s25_11/qp14.png  pages/s25_11/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s25_11/Q35  |  9701/11 M/J 2025 Q35  |  1 分
+考纲  15.1
+考法  叔溴烷取代结合温度比较反应速率
+
+[QP 15]
+35 Two reactions are described.
+1 2-bromo-2-methylbutane heated with NaOH(aq)
+2 2-chloro-2-methylbutane heated with NaOH(aq)
+In both reactions, the conditions are the same and NaOH(aq) is in excess.
+30.18g of 2-bromo-2-methylbutane forms 12.32g of product X.
+[Mr: 2-bromo-2-methylbutane, 150.9; 2-chloro-2-methylbutane, 106.5]
+Which row is correct?
+percentage yield relative rate
+of product X/% of reaction
+A 41 1 is faster than 2
+B 41 2 is faster than 1
+C 70 1 is faster than 2
+D 70 2 is faster than 1
+
+[P1 官方答案 · MS 3]
+C
+
+页图  pages/s25_11/qp15.png  pages/s25_11/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s25_11/Q36  |  9701/11 M/J 2025 Q36  |  1 分
+考纲  14.2
+考法  由热浓氧化片段拼回原烯双键
+
+[QP 15]
+36 An alkene P reacts with an excess of hot concentrated acidified KMnO4(aq).
+Methylpropanoic acid is the only organic product.
+What is alkene P?
+A 2,5-dimethylhex-3-ene
+B 2-methylbut-2-ene
+C methylpropene
+D oct-4-ene, C8H16
+
+[P1 官方答案 · MS 3]
+A
+
+页图  pages/s25_11/qp15.png  pages/s25_11/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s25_11/Q37  |  9701/11 M/J 2025 Q37  |  1 分
+考纲  14.1
+考法  烷烃反应按取代和裂化辨可能产物
+
+[QP 15]
+37 Three substances are listed.
+1 butane
+2 hydrogen
+3 hydrogen bromide
+Which substances are possible products of the free-radical substitution reaction between ethane
+and bromine?
+A 1, 2 and 3 B 1 and 2 only C 1 and 3 only D 2 and 3 only
+
+[P1 官方答案 · MS 3]
+C
+
+页图  pages/s25_11/qp15.png  pages/s25_11/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s25_11/Q38  |  9701/11 M/J 2025 Q38  |  1 分
+考纲  13.4 · 13.1
+考法  睾酮数六手性碳区分酮与仲醇
+
+[QP 16]
+38 The structure of the testosterone molecule is shown.
+CH OH
+³ C2
+CH₃
+O
+C1
+Which statements are correct?
+1 Carbon atoms C1 and C2 can be oxidised with acidified K2Cr2O7.
+2 There are fewer than 27 hydrogen atoms in one testosterone molecule.
+3 There are six chiral carbon atoms in one testosterone molecule.
+A 1 only B 2 and 3 C 2 only D 3 only
+
+[P1 官方答案 · MS 3]
+D
+
+页图  pages/s25_11/qp16.png  pages/s25_11/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s25_11/Q39  |  9701/11 M/J 2025 Q39  |  1 分
+考纲  13.3
+考法  累积双键中心碳为直线杂化须扣除
+
+[QP 16]
+39 The structural formula of hept-1,4,5-triene is shown.
+CH2CHCH2CHCCHCH3
+How many of the carbon atoms in one molecule of hept-1,4,5-triene are sp² hybridised?
+A 4 B 5 C 6 D 7
+
+[P1 官方答案 · MS 3]
+A
+
+页图  pages/s25_11/qp16.png  pages/s25_11/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s25_11/Q40  |  9701/11 M/J 2025 Q40  |  1 分
+考纲  22.2
+考法  相邻峰比得五碳单环烃分子量七十
+
+[QP 16]
+40 Hydrocarbon X is saturated. Each molecule contains one ring of carbon atoms.
+The mass spectrum of hydrocarbon X is measured.
+The peak representing the M+ ion is 14mm high.
+The peak representing the [M+1]⁺ ion is 0.77mm high.
+What is the m/e value for the M+ ion of X?
+A 56 B 58 C 70 D 72
+
+[P1 官方答案 · MS 3]
+C
+
+页图  pages/s25_11/qp16.png  pages/s25_11/ms03.png

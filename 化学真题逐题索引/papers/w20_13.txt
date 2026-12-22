@@ -1,0 +1,831 @@
+9701/13 O/N 2020  |  P1  |  40 marks on QP
+QP  pdf/9701_w20_qp_13.pdf
+MS  pdf/9701_w20_ms_13.pdf
+题卷与 MS 由 PDF 文本层转写。结构式、弯箭头、上下标、分式、图谱及表格位置请核对页图。
+页码从 1 开始。页图路径相对索引根目录。〔数字〕为 MS 分值栏，题面分数保留原印刷值。
+
+────────────────────────────────────────────────────────────────────
+w20_13/Q1  |  9701/13 O/N 2020 Q1  |  1 分
+考纲  2.1
+考法  区分氯同位素质量与分子质量
+同题  w20_11/Q1
+
+[QP 2]
+1 Which statement is correct?
+A Cl has a relative isotopic mass of 35.5.
+B Cl2 has a relative molecular mass of 70.
+C ICl has a relative molecular mass of 162.4.
+D NaCl has a relative molecular mass of 58.5.
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/w20_13/qp02.png  pages/w20_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w20_13/Q2  |  9701/13 O/N 2020 Q2  |  1 分
+考纲  2.4
+考法  氧化锶还原按配平方程求产量
+同题  w20_11/Q2
+
+[QP 2]
+2 Strontium metal can be extracted from strontium oxide, SrO, by reduction with aluminium. One of
+the possible reactions is shown.
+6SrO + 2Al → 3Sr + Sr3Al2O6
+What is the maximum mass of strontium metal that can be produced from the reduction of 100g
+of strontium oxide using this reaction?
+A 41.3g B 42.3g C 84.6g D 169.2g
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/w20_13/qp02.png  pages/w20_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w20_13/Q3  |  9701/13 O/N 2020 Q3  |  1 分
+考纲  1.1
+考法  核反应守恒质量数与电荷数
+同题  w20_11/Q3
+
+[QP 2]
+3 A single ³²P nucleus can be produced when a single ³²S nucleus joins with particle X. In the
+process a proton is emitted.
+What is particle X?
+A a deuteron, ²H+
+1
+B an electron
+C a neutron
+D a proton
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/w20_13/qp02.png  pages/w20_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w20_13/Q4  |  9701/13 O/N 2020 Q4  |  1 分
+考纲  3.6
+考法  液溴粒子间只有分子间力
+同题  w20_11/Q4
+
+[QP 2]
+4 In which of the following, when in liquid form, are there only intermolecular forces based on
+temporary dipoles between the particles?
+A bromine
+B ethanol
+C hydrogen chloride
+D water
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/w20_13/qp02.png  pages/w20_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w20_13/Q5  |  9701/13 O/N 2020 Q5  |  1 分
+考纲  3.3
+考法  铜离子实与离域电子静电吸引
+同题  w20_11/Q5
+
+[QP 3]
+5 Copper has a high melting point.
+What is the reason for the high melting point of copper?
+A strong attractive forces between copper atoms only
+B strong attractive forces between copper ions and delocalised electrons
+C strong attractive forces between copper ions only
+D strong attractive forces between copper atoms and delocalised electrons
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/w20_13/qp03.png  pages/w20_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w20_13/Q6  |  9701/13 O/N 2020 Q6  |  1 分
+考纲  5.1
+考法  按标准态及一摩尔核对焓定义
+同题  w20_11/Q6
+
+[QP 3]
+6 Which pair of standard enthalpy changes are numerically equal?
+A atomisation of CH4(g) and formation of CH4(g)
+B combustion of CH3OH(l) and combustion of graphite + 2(combustion of H2(g))
+C combustion of graphite and formation of CO2(g)
+D neutralisation of HCl(aq) with NaOH(aq) and formation of H2O(l)
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/w20_13/qp03.png  pages/w20_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w20_13/Q7  |  9701/13 O/N 2020 Q7  |  1 分
+考纲  5.2
+考法  溴氟键能须按生成键总数分摊
+同题  w20_11/Q7
+
+[QP 3]
+7 An energy cycle is drawn for the following reaction.
+Br2(l) + 3F2(g) → 2BrF3(l)
+2Br(g) + 6F(g)
++698kJ 2BrF₃(g)
+Br₂(l) + 3F₂(g) 2BrF₃(l)
+The standard enthalpy of formation of BrF3(l) = –301kJmol⁻¹.
+The enthalpy change of BrF3(l) to BrF3(g) is +44kJmol⁻¹.
+What is the average bond energy of the Br–F bond in BrF3?
+A 152kJmol⁻¹ B 202kJmol⁻¹ C 304kJmol⁻¹ D 404kJmol⁻¹
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/w20_13/qp03.png  pages/w20_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w20_13/Q8  |  9701/13 O/N 2020 Q8  |  1 分
+考纲  6.1
+考法  比较各反应硫氧化数变化幅度
+同题  w20_11/Q8
+
+[QP 3]
+8 In which reaction does the greatest change in the oxidation number of sulfur occur?
+A S(s) + O2(g) → SO2(g)
+B SO2(g) + ½O2(g) ⇌ SO3(g)
+C SO3(g) + H2SO4(l) → H2S2O7(l)
+D H2S2O7(l) + H2O(l) → 2H2SO4(l)
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/w20_13/qp03.png  pages/w20_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w20_13/Q9  |  9701/13 O/N 2020 Q9  |  1 分
+考纲  6.1
+考法  氯气得电子识别被还原物
+同题  w20_11/Q9
+
+[QP 4]
+9 The first stage in the chloride process for the manufacture of titanium consists of the following
+reaction.
+2TiO2 + 4Cl2 + 3C → 2TiCl4 + 2CO + CO2
+What is reduced in this reaction?
+A carbon
+B chlorine
+C oxygen
+D titanium
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/w20_13/qp04.png  pages/w20_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w20_13/Q10  |  9701/13 O/N 2020 Q10  |  1 分
+考纲  7.1
+考法  硫酸第二步电离计入已有氢离子
+同题  w20_11/Q10
+
+[QP 4]
+10 In aqueous solution, sulfuric acid dissociates as shown.
+H2SO4 → HSO4⁻ + H⁺ This reaction goes to completion.
+HSO4⁻ ⇌ SO4²⁻ + H⁺ This reaction reaches equilibrium with constant Kc.
+Analysis of a 2.00moldm⁻³ solution of H2SO4 found the HSO4⁻ concentration to be
+1.988moldm⁻³.
+What is Kc?
+A 1.381 × 10⁵dm³mol⁻¹
+B 82.34dm³mol⁻¹
+C 1.214 × 10⁻²moldm⁻³
+D 7.244 × 10⁻⁵moldm⁻³
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/w20_13/qp04.png  pages/w20_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w20_13/Q11  |  9701/13 O/N 2020 Q11  |  1 分
+考纲  8.1
+考法  自催化速率先升后降选曲线
+同题  w20_11/Q11
+
+[QP 4]
+11 An autocatalytic reaction is a reaction in which one of the products catalyses the reaction.
+Which curve would be obtained if the rate of an autocatalytic reaction is plotted against time?
+A B C D
+rate rate rate rate
+00 00 00 00
+time time time time
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/w20_13/qp04.png  pages/w20_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w20_13/Q12  |  9701/13 O/N 2020 Q12  |  1 分
+考纲  9.2
+考法  两性氧化物锁定铝再配硫化物
+同题  w20_11/Q12
+
+[QP 5]
+12 X and Y are two elements in Period 3 of the Periodic Table. They combine to form compound Z.
+X forms a soluble acidic oxide. The oxidation number of X in this oxide is +4.
+Y forms an amphoteric oxide.
+What is the formula of compound Z?
+A AlP B Al2S3 C Si2P5 D SiS2
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/w20_13/qp05.png  pages/w20_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w20_13/Q13  |  9701/13 O/N 2020 Q13  |  1 分
+考纲  10.1
+考法  由族内趋势判断原子半径和活性
+同题  w20_11/Q13
+
+[QP 5]
+13 This question is about two elements in Group 2, Q and R.
+Three of the statements shown are correct for metal Q.
+The one remaining statement is correct for metal R.
+Which statement applies to R?
+A A saturated solution of the hydroxide of this metal has the higher pH value.
+B This metal has a carbonate that is used in agriculture to reduce the acidity of soil.
+C This metal has the greater atomic radius.
+D This metal reacts more quickly with cold water.
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/w20_13/qp05.png  pages/w20_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w20_13/Q14  |  9701/13 O/N 2020 Q14  |  1 分
+考纲  11.2
+考法  电子排布辨氟单质氧化性最强
+同题  w20_11/Q14
+
+[QP 5]
+14 The electronic arrangement for atoms of four elements is given.
+Which element is the strongest oxidising agent?
+A 1s²2s²2p⁵
+B 1s²2s²2p⁶3s²
+C 1s²2s²2p⁶3s²3p⁵
+D 1s²2s²2p⁶3s²3p⁶4s²
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/w20_13/qp05.png  pages/w20_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w20_13/Q15  |  9701/13 O/N 2020 Q15  |  1 分
+考纲  10.1
+考法  钙遇水及钡盐遇硫酸根析白固体
+同题  w20_11/Q15
+
+[QP 5]
+15 A student mixes pairs of chemicals together in separate test-tubes.
+● excess calcium (s) + water (l)
+● barium chloride (aq) + strontium hydroxide (aq)
+● calcium carbonate (s) + excess hydrochloric acid (aq)
+● magnesium sulfate (aq) + barium nitrate (aq)
+How many of the mixtures produce a white, solid product?
+A 0 B 1 C 2 D 3
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/w20_13/qp05.png  pages/w20_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w20_13/Q16  |  9701/13 O/N 2020 Q16  |  1 分
+考纲  11.3
+考法  浓硫酸遇溴化钠兼显酸性氧化性
+同题  w20_11/Q16
+
+[QP 6]
+16 With which compound does concentrated sulfuric acid react both as a strong acid and as an
+oxidising agent?
+A magnesium carbonate
+B potassium chloride
+C sodium bromide
+D sulfur trioxide
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/w20_13/qp06.png  pages/w20_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w20_13/Q17  |  9701/13 O/N 2020 Q17  |  1 分
+考纲  3.5
+考法  铵离子和甲烷同为正四面体
+同题  w20_11/Q17
+
+[QP 6]
+17 Ammonia can undergo an acid–base reaction with hydrogen chloride to form ammonium chloride.
+Which statement is correct?
+A The ammonium ion is basic.
+B The hydrogen atom from HCl donates a lone pair of electrons to the nitrogen atom.
+C The H–N–H bond angle in ammonia is the same as the H–N–H bond angle in the ammonium
+ion.
+D The H–N–H bond angle in the ammonium ion is the same as the H–C–H bond angle in
+methane.
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/w20_13/qp06.png  pages/w20_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w20_13/Q18  |  9701/13 O/N 2020 Q18  |  1 分
+考纲  10.1
+考法  镁至钡两项性质分别判断趋势
+同题  w20_11/Q18
+
+[QP 6]
+18 What are the trends in the stated properties as Group 2 is descended from magnesium to
+barium?
+decomposition
+temperature of the first ionisation energy
+carbonate
+A decreases increases
+B decreases decreases
+C increases increases
+D increases decreases
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/w20_13/qp06.png  pages/w20_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w20_13/Q19  |  9701/13 O/N 2020 Q19  |  1 分
+考纲  12.1
+考法  二氧化硫通石灰水先得亚硫酸钙
+同题  w20_11/Q19
+
+[QP 6]
+19 Sulfur dioxide, SO2, reacts with calcium hydroxide in aqueous solution.
+What is the main product that is first formed?
+A Ca(HSO4)2 B CaS C CaSO3 D CaSO4
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/w20_13/qp06.png  pages/w20_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w20_13/Q20  |  9701/13 O/N 2020 Q20  |  1 分
+考纲  13.4
+考法  氯丙醇异构体计数含对映体
+同题  w20_11/Q20
+
+[QP 7]
+20 Structural and stereoisomerism should be considered when answering this question.
+Compounds X, Y and Z are shown.
+X Y Z
+HO HO Cl
+H H
+Cl Cl OH
+How many other isomers of C3H7ClO are there that are alcohols?
+A 2 B 3 C 4 D 5
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/w20_13/qp07.png  pages/w20_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w20_13/Q21  |  9701/13 O/N 2020 Q21  |  1 分
+考纲  14.2
+考法  端烯无顺反且溴优先加到多取代碳
+同题  w20_11/Q21
+
+[QP 7]
+21 Two students each make a statement about 2-methylbut-1-ene.
+Student 1 states that 2-methylbut-1-ene has geometrical isomers.
+Student 2 states that 2-methylbut-1-ene reacts with HBr in an addition reaction to give
+1-bromo-2-methylbutane as the main product.
+Which students are correct?
+A both 1 and 2
+B 1 only
+C 2 only
+D neither 1 nor 2
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/w20_13/qp07.png  pages/w20_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w20_13/Q22  |  9701/13 O/N 2020 Q22  |  1 分
+考纲  20.1
+考法  聚氯乙烯完全燃烧仍产生酸性气体
+同题  w20_11/Q22
+
+[QP 7]
+22 Which statement is correct when referring to the complete combustion of PVC?
+A A gas is made which contributes to global warming.
+B Carbon dioxide and water are the only products.
+C If water is used to clean the exhaust gases, the water becomes alkaline.
+D There is no need to treat the exhaust gases as the products are non-hazardous.
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/w20_13/qp07.png  pages/w20_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w20_13/Q23  |  9701/13 O/N 2020 Q23  |  1 分
+考纲  15.1 · 11.3
+考法  碘乙烷亲核取代后析黄色碘化银
+同题  w20_11/Q23
+
+[QP 7]
+23 Iodoethane, CH3CH2I, reacts with aqueous silver nitrate at 50°C. A precipitate forms during this
+reaction.
+Which row of the table is correct about this reaction?
+type of organic reaction colour of precipitate
+A electrophilic substitution cream
+B electrophilic substitution yellow
+C nucleophilic substitution cream
+D nucleophilic substitution yellow
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/w20_13/qp07.png  pages/w20_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w20_13/Q24  |  9701/13 O/N 2020 Q24  |  1 分
+考纲  19.2 · 15.1
+考法  卤代丙烷用醇溶氰化钾增碳
+同题  w20_11/Q24
+
+[QP 8]
+24 A student converts 1-iodopropane, C3H7I, into butanoic acid, C3H7CO2H, by a two-stage chemical
+synthesis.
+In the first of the two stages, which reagent is reacted with 1-iodopropane?
+A aqueous sodium hydroxide
+B ethanolic ammonia
+C ethanolic potassium cyanide
+D ethanolic sodium hydroxide
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/w20_13/qp08.png  pages/w20_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w20_13/Q25  |  9701/13 O/N 2020 Q25  |  1 分
+考纲  15.1
+考法  三级卤代烃中间体碳带单位正电
+同题  w20_11/Q25
+
+[QP 8]
+25 1-chloro-1-methylcyclohexane is hydrolysed by heating with NaOH(aq).
+CH₃ CH₃
++ OH⁻ → + Cl⁻
+Cl OH
+The reaction pathway is shown.
+energy Z
+reaction pathway
+One carbon atom in 1-chloro-1-methylcyclohexane is bonded to three other carbon atoms.
+What is the charge on this carbon atom at point Z?
+A 1– B δ– C δ+ D 1+
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/w20_13/qp08.png  pages/w20_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w20_13/Q26  |  9701/13 O/N 2020 Q26  |  1 分
+考纲  16.1
+考法  氧化性与支链位置筛选戊醇
+同题  w20_11/Q26
+
+[QP 8]
+26 An alcohol with the molecular formula C5H12O decolourises warm acidified potassium
+manganate(VII). The alcohol also gives a yellow precipitate with alkaline aqueous iodine.
+What could be the identity of the alcohol?
+A 2-methylbutan-2-ol
+B 3-methylbutan-2-ol
+C pentan-1-ol
+D pentan-3-ol
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/w20_13/qp08.png  pages/w20_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w20_13/Q27  |  9701/13 O/N 2020 Q27  |  1 分
+考纲  17.1
+考法  羰基阳性再用醛检验排除醛
+同题  w20_11/Q27
+
+[QP 9]
+27 Which pair of test results would prove that a substance, X, is a ketone?
+A X has no reaction with Tollens’ reagent. X reacts with alkaline aqueous iodine.
+B X is reduced by lithium aluminium hydride. X is oxidised by acidified dichromate(VI).
+C X reacts with 2,4-DNPH reagent. X has no reaction with Fehling’s reagent.
+D X reacts with hydrogen cyanide. X is reduced by lithium aluminium hydride.
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/w20_13/qp09.png  pages/w20_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w20_13/Q28  |  9701/13 O/N 2020 Q28  |  1 分
+考纲  17.1
+考法  硼氢化钠还原香芹酮保留双键
+同题  w20_11/Q28
+
+[QP 9]
+28 Carvone is found in spearmint oil.
+carvone
+O
+Which product is formed when carvone is reacted with NaBH4?
+A B C D
+OH O O OH
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/w20_13/qp09.png  pages/w20_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w20_13/Q29  |  9701/13 O/N 2020 Q29  |  1 分
+考纲  13.4 · 18.1
+考法  同时检查手性碳和游离羧基
+同题  w20_11/Q29
+
+[QP 9]
+29 Which compound is chiral and reacts with Na2CO3 to give CO2?
+A B C D
+CH₃ OH CH2Br CH(Br)CO₂H
+H CO₂H
+C HCO₂CH
+CH₂
+C CH3
+H CO₂H CH³
+
+[P1 官方答案 · MS 3]
+D
+
+页图  pages/w20_13/qp09.png  pages/w20_13/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w20_13/Q30  |  9701/13 O/N 2020 Q30  |  1 分
+考纲  13.1
+考法  键线式数十碳并扣两处双键氢
+同题  w20_11/Q30
+
+[QP 9]
+30 The skeletal formula of compound X is shown.
+compound X
+HO
+What is the molecular formula of compound X?
+A C10H18O B C10H20O C C11H22O D C11H24O
+
+[P1 官方答案 · MS 3]
+A
+
+页图  pages/w20_13/qp09.png  pages/w20_13/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w20_13/Q31  |  9701/13 O/N 2020 Q31  |  1 分
+考纲  5.2
+考法  用氮氧化物生成焓判断放热方向
+同题  w20_11/Q31
+
+[共用条件 · QP 10]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 10]
+31 Nitrogen forms a number of oxides. Their enthalpies of formation are given.
+[NO(g)] = +90kJmol⁻¹
+[N2O(g)] = +82kJmol⁻¹
+[NO2(g)] = +33kJmol⁻¹
+Which statements are correct?
+1 If N2O(g) is oxidised by O2(g) to NO2(g), 16kJ is released per mole of N2O.
+2 The decomposition of N2O(g) to N2(g) and O2(g) is exothermic.
+3 The reaction between NO and oxygen is exothermic.
+
+[P1 官方答案 · MS 3]
+A
+
+页图  pages/w20_13/qp10.png  pages/w20_13/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w20_13/Q32  |  9701/13 O/N 2020 Q32  |  1 分
+考纲  5.1
+考法  氢燃烧与液态水生成焓相同
+同题  w20_11/Q32
+
+[共用条件 · QP 10]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 10]
+32 Which statements are correct?
+1 enthalpy of combustion of H2 = enthalpy of formation of H2O
+2 enthalpy of formation of H2 = –(enthalpy of atomisation of H2)
+3 enthalpy of solution of HCl = enthalpy of hydration of H⁺ + enthalpy of hydration of Cl⁻
+
+[P1 官方答案 · MS 3]
+D
+
+页图  pages/w20_13/qp10.png  pages/w20_13/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w20_13/Q33  |  9701/13 O/N 2020 Q33  |  1 分
+考纲  7.1
+考法  由平衡常数单位反推系数差
+同题  w20_11/Q33
+
+[共用条件 · QP 10]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 10]
+33 The units of Kc for an equilibrium reaction are mol⁻¹dm³.
+What could be the equation for the equilibrium?
+1 A(aq) + B(aq) ⇌ C(s) + D(aq)
+2 P(aq) + Q(aq) ⇌ R(aq)
+3 W(aq) + 2X(aq) ⇌ Y(aq) + Z(aq)
+
+[P1 官方答案 · MS 3]
+A
+
+页图  pages/w20_13/qp10.png  pages/w20_13/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w20_13/Q34  |  9701/13 O/N 2020 Q34  |  1 分
+考纲  7.1
+考法  合成甲醇区分速率与平衡产率
+同题  w20_11/Q34
+
+[共用条件 · QP 10]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 11]
+34 Methanol, CH3OH, can be produced industrially by reacting CO with H2.
+CO(g) + 2H2(g) ⇌ CH3OH(g) ΔH = –91kJmol⁻¹
+The process can be carried out at 4 × 10³kPa and 1150K.
+Which statements about this reaction are correct?
+1 Increasing the temperature will increase the rate of reaction because more effective
+collisions will occur.
+2 Lowering the temperature will reduce the rate of reaction because the forward reaction is
+exothermic.
+3 Increasing the pressure will reduce the rate of reaction because there are a larger number of
+moles on the left-hand side of the equation.
+
+[P1 官方答案 · MS 3]
+D
+
+页图  pages/w20_13/qp10.png  pages/w20_13/qp11.png  pages/w20_13/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w20_13/Q35  |  9701/13 O/N 2020 Q35  |  1 分
+考纲  9.1
+考法  第三周期导电性比较注意硅
+同题  w20_11/Q35
+
+[共用条件 · QP 10]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 11]
+35 Which rows correctly show the relative electrical conductivities of the sets of three Period 3
+elements?
+greatest least
+conductivity conductivity
+1 sodium silicon chlorine
+2 aluminium magnesium phosphorus
+3 sulfur silicon phosphorus
+
+[P1 官方答案 · MS 3]
+B
+
+页图  pages/w20_13/qp10.png  pages/w20_13/qp11.png  pages/w20_13/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w20_13/Q36  |  9701/13 O/N 2020 Q36  |  1 分
+考纲  9.2
+考法  氯化钠中性硅铝氯化物水解显酸
+同题  w20_11/Q36
+
+[共用条件 · QP 10]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 11]
+36 Three test-tubes, X, Y and Z, each contain water.
+● A small amount of NaCl is added to test-tube X.
+● A small amount of SiCl4 is added to test-tube Y.
+● A small amount of AlCl3 is added to test-tube Z.
+After a short time, two drops of universal indicator solution are added to each test-tube.
+Which statements can be correct?
+1 The pH in test-tube X is 7.
+2 The pH in test-tube Y is 2.
+3 The pH in test-tube Z is 2.
+
+[P1 官方答案 · MS 3]
+A
+
+页图  pages/w20_13/qp10.png  pages/w20_13/qp11.png  pages/w20_13/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w20_13/Q37  |  9701/13 O/N 2020 Q37  |  1 分
+考纲  22.1
+考法  酮酸两处羰基强峰及羧羟基宽峰
+同题  w20_11/Q37
+
+[共用条件 · QP 12]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 12]
+37 The structure of compound R is shown.
+compound R
+O
+OH
+O
+Which statements about compound R are correct?
+1 It has an Mr of 116.
+2 It contains two groups that show strong absorptions between 1640 and 1740cm⁻¹ in its
+infrared spectrum.
+3 Its only infrared absorption between 2500 and 3000cm⁻¹ is sharp and strong.
+
+[P1 官方答案 · MS 3]
+B
+
+页图  pages/w20_13/qp12.png  pages/w20_13/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w20_13/Q38  |  9701/13 O/N 2020 Q38  |  1 分
+考纲  14.1
+考法  溴化自由基偶合反推支链骨架
+同题  w20_11/Q38
+
+[共用条件 · QP 12]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 12]
+38 During the bromination of methane, the free radical CH3• is generated. A possible termination
+step of this reaction is the formation of C2H6 by the combination of two free radicals.
+What could be produced in a termination step during the bromination of propane?
+1 CH3CH2CH(CH3)CH2CH3
+2 CH3CH(CH3)CH(CH3)2
+3 CH3CH2CH2CH(CH3)2
+
+[P1 官方答案 · MS 3]
+C
+
+页图  pages/w20_13/qp12.png  pages/w20_13/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w20_13/Q39  |  9701/13 O/N 2020 Q39  |  1 分
+考纲  16.1
+考法  伯醇氧化取代脱水均可生成水
+同题  w20_11/Q39
+
+[共用条件 · QP 12]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 13]
+39 Three reactions of primary alcohols are listed.
+Which reactions give water as one of the products?
+1 reaction with ethanoic acid
+2 reaction with concentrated HBr
+3 passing the alcohol vapour over heated Al2O3
+
+[P1 官方答案 · MS 3]
+A
+
+页图  pages/w20_13/qp12.png  pages/w20_13/qp13.png  pages/w20_13/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w20_13/Q40  |  9701/13 O/N 2020 Q40  |  1 分
+考纲  18.2 · 20.1
+考法  聚合物侧链酯基能酸碱水解
+同题  w20_11/Q40
+
+[共用条件 · QP 12]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 13]
+40 The diagram shows part of the structure of polymer X.
+CH₃ H CH₃ H CH₃ H
+C C C C C C
+H CO₂CH₃ H CO₂CH₃ H CO₂CH₃
+Which reagents react with polymer X?
+1 aqueous sulfuric acid
+2 aqueous sodium hydroxide
+3 sodium
+
+[P1 官方答案 · MS 3]
+B
+
+页图  pages/w20_13/qp12.png  pages/w20_13/qp13.png  pages/w20_13/ms03.png

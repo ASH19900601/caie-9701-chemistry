@@ -1,0 +1,809 @@
+9701/12 F/M 2019  |  P1  |  40 marks on QP
+QP  pdf/9701_m19_qp_12.pdf
+MS  pdf/9701_m19_ms_12.pdf
+题卷与 MS 由 PDF 文本层转写。结构式、弯箭头、上下标、分式、图谱及表格位置请核对页图。
+页码从 1 开始。页图路径相对索引根目录。〔数字〕为 MS 分值栏，题面分数保留原印刷值。
+
+────────────────────────────────────────────────────────────────────
+m19_12/Q1  |  9701/12 F/M 2019 Q1  |  1 分
+考纲  8.2
+考法  温度改变时分布峰高度位置反向变化
+
+[QP 2]
+1 The Boltzmann distribution is shown for a sample of gas at an initial temperature, T1.
+T₁
+proportion of
+molecules with
+energy, E
+0
+0 molecular energy, E
+The sample of gas was heated to temperature, T2.
+What is the correct distribution for the higher temperature, T2?
+T₂
+proportion of
+molecules with
+A energy, E
+0
+0 molecular energy, E
+proportion of T2
+molecules with
+B energy, E
+0
+0 molecular energy, E
+T₂
+proportion of
+molecules with
+C energy, E
+0
+0 molecular energy, E
+T₂
+proportion of
+molecules with
+D energy, E
+0
+0 molecular energy, E
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/m19_12/qp02.png  pages/m19_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+m19_12/Q2  |  9701/12 F/M 2019 Q2  |  1 分
+考纲  2.4
+考法  碳酸铜过量按限量盐酸求气体体积
+
+[QP 3]
+2 A 3.7g sample of copper(II) carbonate is added to 25cm³ of 2.0moldm⁻³ hydrochloric acid.
+Which volume of gas is produced under room conditions?
+A 0.60dm³ B 0.72dm³ C 1.20dm³ D 2.40dm³
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/m19_12/qp03.png  pages/m19_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+m19_12/Q3  |  9701/12 F/M 2019 Q3  |  1 分
+考纲  1.3
+考法  磷基态三个三p轨道各有一个电子
+
+[QP 3]
+3 Which statement about a 3p orbital is correct?
+A It can hold a maximum of 6 electrons.
+B It has the highest energy of the orbitals with principal quantum number 3.
+C It is at a higher energy level than a 3s orbital but has the same shape.
+D It is occupied by one electron in an isolated phosphorus atom.
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/m19_12/qp03.png  pages/m19_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+m19_12/Q4  |  9701/12 F/M 2019 Q4  |  1 分
+考纲  3.5
+考法  氨三角锥与三氟化硼平面三角不同
+
+[QP 3]
+4 The eight species that follow all have covalent bonds.
+In which pair do the species have different shapes from each other?
+A BeCl2 and CO2
+B CH4 and NH4⁺
+C NH3 and BF3
+D SCl2 and H2O
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/m19_12/qp03.png  pages/m19_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+m19_12/Q5  |  9701/12 F/M 2019 Q5  |  1 分
+考纲  3.5
+考法  组氨酸平面碳胺氮饱和碳键角比较
+
+[QP 3]
+5 Histidine is an amino acid.
+histidine
+H H 2 H
+1 H N O
+C
+H
+N C C C C
+3
+C N H H O H
+H
+What are the approximate bond angles 1, 2, and 3?
+1 2 3
+A 109.5 107 90
+B 120 107 109.5
+C 120 120 90
+D 120 120 109.5
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/m19_12/qp03.png  pages/m19_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+m19_12/Q6  |  9701/12 F/M 2019 Q6  |  1 分
+考纲  4.1
+考法  厘米立方和摄氏度换算求气体摩尔数
+
+[QP 4]
+6 A sample of gas occupies 240cm³ at 37°C and 100kPa.
+How many moles of gas are present in the sample?
+A 9.32 × 10⁻⁶ B 9.32 × 10⁻³ C 0.0781 D 78.1
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/m19_12/qp04.png  pages/m19_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+m19_12/Q7  |  9701/12 F/M 2019 Q7  |  1 分
+考纲  4.2
+考法  碳结构图区分巨型晶体和离散分子
+
+[QP 4]
+7 P, Q and R represent three different structures of an element.
+P Q R
+Which structures are giant molecular?
+A P, Q and R
+B P and Q only
+C P and R only
+D Q and R only
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/m19_12/qp04.png  pages/m19_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+m19_12/Q8  |  9701/12 F/M 2019 Q8  |  1 分
+考纲  5.2
+考法  碳和两份氢气燃烧焓减甲醇燃烧焓
+
+[QP 4]
+8 The standard enthalpy changes of combustion of carbon, hydrogen and methanol are shown.
+C(s) + O2(g) → CO2(g) = –394kJmol⁻¹
+H2(g) + ½ O2(g) → H2O(l) = –286kJmol⁻¹
+CH3OH(l) + 1¹ O2(g) → CO2(g) + 2H2O(l) = –726kJmol⁻¹
+2
+Which expression gives the standard enthalpy change of formation of methanol in kJmol⁻¹?
+A –394 + (–286) – (–726)
+B –394 + (–286 × 2) – 726
+C –394 + (–286 × 2) – (–726)
+D –726 – (–394) – (–286 × 2)
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/m19_12/qp04.png  pages/m19_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+m19_12/Q9  |  9701/12 F/M 2019 Q9  |  1 分
+考纲  5.1
+考法  标准反应焓按方程六摩尔氟化氢定义
+
+[QP 5]
+9 The equation for a chemical reaction is shown. All substances are in their standard states.
+XeF6 + 3H2O → XeO3 + 6HF
+Which statement describes the standard enthalpy change of reaction for this reaction?
+A the enthalpy change when a total of one mole of products is produced
+B the enthalpy change when a total of one mole of reactants is reacted
+C the enthalpy change when one mole of water reacts
+D the enthalpy change when six moles of hydrogen fluoride are produced
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/m19_12/qp05.png  pages/m19_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+m19_12/Q10  |  9701/12 F/M 2019 Q10  |  1 分
+考纲  6.1
+考法  乙二酸亚铁阴阳离子合计失三电子
+
+[QP 5]
+10 Acidified potassium manganate(VII) reacts with iron(II) ethanedioate, FeC2O4.
+The reactions taking place are shown.
+MnO4⁻ + 8H⁺ + 5e⁻ → Mn²⁺ + 4H2O
+Fe²⁺ → Fe³⁺ + e⁻
+C2O4²⁻ → 2CO2 + 2e⁻
+How many moles of iron(II) ethanedioate react with one mole of potassium manganate(VII)?
+A 0.60 B 1.67 C 2.50 D 5.00
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/m19_12/qp05.png  pages/m19_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+m19_12/Q11  |  9701/12 F/M 2019 Q11  |  1 分
+考纲  7.1
+考法  铜银平衡略固体再开方求银离子浓度
+
+[QP 5]
+11 When copper is added to a solution of silver ions, the following equilibrium is established.
+Cu(s) + 2Ag⁺(aq) Cu²⁺(aq) + 2Ag(s) Kc = 1.0 × 10⁵
+What is the concentration of silver ions at equilibrium when [Cu²⁺] = 0.10moldm⁻³?
+A 5.0 × 10⁻⁷moldm⁻³
+B 5.0 × 10⁻⁴moldm⁻³
+C 1.0 × 10⁻³moldm⁻³
+D 1.0 × 10²moldm⁻³
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/m19_12/qp05.png  pages/m19_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+m19_12/Q12  |  9701/12 F/M 2019 Q12  |  1 分
+考纲  9.2
+考法  氧化物酸碱性和氯化物水解辨铝镁
+
+[QP 6]
+12 X, Y and Z are elements in Period 3 of the Periodic Table. The results of some experiments
+carried out with compounds of these elements are shown.
+result of adding result of adding result of adding
+element the oxide of the the chloride of the the oxide of the
+element to H2O(l) element to H2O(l) element to HCl(aq)
+X no reaction hydrolyses forms chloride salt
+Y forms hydroxide dissolves forms chloride salt
+Z forms acid hydrolyses hydrolyses
+Which statement could be correct?
+A X is Al and Y is Mg.
+B X is Si and Y is Na.
+C Y is Al and Z is P.
+D Y is Na and Z is Al.
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/m19_12/qp06.png  pages/m19_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+m19_12/Q13  |  9701/12 F/M 2019 Q13  |  1 分
+考纲  9.2
+考法  固态第三周期单质生成酸性氧化物推磷
+
+[QP 6]
+13 A solid Period 3 element, Q, is reacted with oxygen gas. Compound R is formed.
+When R is added to water the pH decreases.
+What could be the empirical formula of R?
+A Q2O4 B Q2O5 C Q4O10 D Q5O2
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/m19_12/qp06.png  pages/m19_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+m19_12/Q14  |  9701/12 F/M 2019 Q14  |  1 分
+考纲  10.1
+考法  金属与水后加入硫酸沉淀辨钡
+
+[QP 6]
+14 Metal T reacts with water to produce a colourless solution. A white precipitate is produced when
+this colourless solution is mixed with aqueous sulfuric acid.
+What is metal T?
+A barium
+B magnesium
+C potassium
+D sodium
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/m19_12/qp06.png  pages/m19_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+m19_12/Q15  |  9701/12 F/M 2019 Q15  |  1 分
+考纲  10.1
+考法  硝酸钙热解按半量氧气换算体积
+
+[QP 6]
+15 When calcium nitrate thermally decomposes, oxygen is one of the products.
+Which volume of oxygen is produced under room conditions when 0.50mol of calcium nitrate
+thermally decomposes?
+A 6.0dm³ B 12.0dm³ C 18.0dm³ D 30.0dm³
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/m19_12/qp06.png  pages/m19_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+m19_12/Q16  |  9701/12 F/M 2019 Q16  |  1 分
+考纲  10.1
+考法  根据活性和氢氧化物溶解度排钡锶钙
+
+[QP 7]
+16 L, M and N are Group 2 metals. L reacts more vigorously with dilute hydrochloric acid than N
+does. M(OH)2 is more soluble than N(OH)2.
+What could be the identities of L, M and N?
+L M N
+A Ba Ca Sr
+B Ba Sr Ca
+C Ca Ba Sr
+D Sr Ca Ba
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/m19_12/qp07.png  pages/m19_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+m19_12/Q17  |  9701/12 F/M 2019 Q17  |  1 分
+考纲  11.3
+考法  浓硫酸反应放硫化氢提示碘化钠
+
+[QP 7]
+17 The table shows some reactions of a white compound, G.
+test observation
+silver nitrate is added to a solution of G a precipitate is formed which does
+followed by aqueous ammonia not dissolve when the ammonia is added
+solid G is warmed with a mixture of gases is formed
+concentrated sulfuric acid including hydrogen sulfide
+What could be the identity of G?
+A caesium chloride
+B lithium bromide
+C potassium sulfate
+D sodium iodide
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/m19_12/qp07.png  pages/m19_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+m19_12/Q18  |  9701/12 F/M 2019 Q18  |  1 分
+考纲  11.2
+考法  氯水能氧化溴离子析溴
+
+[QP 7]
+18 Under standard conditions, which statement is correct?
+A Cl2(aq) can oxidise Br⁻(aq).
+B Cl2(aq) can reduce Br⁻(aq).
+C Cl⁻(aq) can oxidise Br2(aq).
+D Cl⁻(aq) can reduce Br2(aq).
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/m19_12/qp07.png  pages/m19_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+m19_12/Q19  |  9701/12 F/M 2019 Q19  |  1 分
+考纲  12.1
+考法  氮三键使合成氨活化能较高
+
+[QP 7]
+19 Ammonia, NH3, and hydrazine, NH2NH2, are two compounds of nitrogen, N2.
+Which statement is correct?
+A The N–N bond in NH2NH2 is polar.
+B NH3 and NH2NH2 have lone pairs of electrons but N2 does not.
+C The oxidation number of each nitrogen in NH2NH2 is +2.
+D The reaction of nitrogen with hydrogen has a high activation energy.
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/m19_12/qp07.png  pages/m19_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+m19_12/Q20  |  9701/12 F/M 2019 Q20  |  1 分
+考纲  13.4
+考法  三氯丙烷两端等价去重得五种
+
+[QP 8]
+20 How many structural isomers are there of trichloropropane, C3H5Cl3?
+A 3 B 4 C 5 D 6
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/m19_12/qp08.png  pages/m19_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+m19_12/Q21  |  9701/12 F/M 2019 Q21  |  1 分
+考纲  14.2
+考法  从二酮酸逆推环内双键和支链末端双键
+
+[QP 8]
+21 Compound L has the molecular formula C10H16.
+A sample of L reacted with an excess of hot, concentrated, acidified potassium manganate(VII).
+Compound M is produced.
+M
+O
+O
+OH
+O
+What could be the structure of compound L?
+A B C D
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/m19_12/qp08.png  pages/m19_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+m19_12/Q22  |  9701/12 F/M 2019 Q22  |  1 分
+考纲  14.1
+考法  催化转化器氧化烃生成二氧化碳和水
+
+[QP 8]
+22 Many reactions take place in the engine and catalytic converter of a car.
+Which pair of substances is produced both by the reactions in a car engine and in a catalytic
+converter?
+A carbon dioxide and unburnt hydrocarbons
+B carbon dioxide and water
+C carbon monoxide and nitrogen
+D carbon monoxide and unburnt hydrocarbons
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/m19_12/qp08.png  pages/m19_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+m19_12/Q23  |  9701/12 F/M 2019 Q23  |  1 分
+考纲  15.1 · 13.4
+考法  仲溴戊烷消去算顺反共三种烯
+
+[QP 8]
+23 Structural isomerism and stereoisomerism should be considered when answering this question.
+2-bromopentane is heated with an excess of ethanolic sodium hydroxide.
+How many different hydrocarbons are produced?
+A 1 B 2 C 3 D 4
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/m19_12/qp08.png  pages/m19_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+m19_12/Q24  |  9701/12 F/M 2019 Q24  |  1 分
+考纲  15.1
+考法  溴丙烷遇水生成正丙醇属水解
+
+[QP 9]
+24 Bromopropane reacts with water as shown.
+CH3CH2CH2Br + H2O → CH3CH2CH2OH + HBr
+Which statement is correct?
+A This is an elimination reaction.
+B This is a hydrolysis reaction.
+C This is a redox reaction.
+D This reaction tends to proceed via the SN1 mechanism.
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/m19_12/qp09.png  pages/m19_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+m19_12/Q25  |  9701/12 F/M 2019 Q25  |  1 分
+考纲  16.1
+考法  三醇回流氧化伯成酸仲成酮叔保留
+
+[QP 9]
+25 Which product is formed when 3-methylpentane-1,3,4-triol is heated under reflux with an excess
+of acidified potassium dichromate(VI)?
+A HO2CCH2C(CH3)(OH)COCH3
+B HO2CCH2COC(OH)(CH3)2
+C OHCCH2C(CH3)(OH)COCH3
+D HO2CCH2CO(CH3)COCH3
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/m19_12/qp09.png  pages/m19_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+m19_12/Q26  |  9701/12 F/M 2019 Q26  |  1 分
+考纲  16.1
+考法  薄荷醇脱水双键必须经过原羟基碳
+
+[QP 9]
+26 Menthol is a naturally occurring alcohol.
+menthol
+OH
+When menthol is heated with concentrated sulfuric acid it reacts. The products formed include
+compound T.
+What could be the structure of compound T?
+A B C D
+O
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/m19_12/qp09.png  pages/m19_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+m19_12/Q27  |  9701/12 F/M 2019 Q27  |  1 分
+考纲  16.1
+考法  戊醇异构中两种含甲基仲醇结构
+
+[QP 10]
+27 Structural isomerism only should be considered when answering this question.
+All the isomeric alcohols with the molecular formula C5H12O are added separately to warm
+alkaline aqueous iodine.
+How many of the isomers give a yellow precipitate?
+A 0 B 1 C 2 D 3
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/m19_12/qp10.png  pages/m19_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+m19_12/Q28  |  9701/12 F/M 2019 Q28  |  1 分
+考纲  17.1 · 16.1
+考法  氧化产物羰基阳性银镜阴性推环己醇
+
+[QP 10]
+28 When compound X is heated with Cr2O7²⁻/H⁺, a colour change from orange to green is observed.
+Two tests are carried out on the organic product of this reaction.
+test result
+Tollens’ reagent no change
+2,4-dinitrophenylhydrazine orange precipitate
+What could be compound X?
+A B C D
+O O OH OH
+H O
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/m19_12/qp10.png  pages/m19_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+m19_12/Q29  |  9701/12 F/M 2019 Q29  |  1 分
+考纲  18.1
+考法  乙二酸与钠及碳酸钠放气等量
+
+[QP 10]
+29 1 mole of each of the following four compounds is reacted separately with:
+● an excess of sodium
+● an excess of sodium carbonate.
+Which compound produces the same volume of gas with each of the two reagents?
+A B C D
+OH O O O
+OH
+OH H HO
+HO HO HO O
+
+[P1 官方答案 · MS 3]
+D
+
+页图  pages/m19_12/qp10.png  pages/m19_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+m19_12/Q30  |  9701/12 F/M 2019 Q30  |  1 分
+考纲  22.1
+考法  三千宽峰配羰基强峰识别丙酸
+
+[QP 11]
+30 An infra-red spectrum shows a broad peak at 3000cm⁻¹ and a strong peak at 1710cm⁻¹.
+Which substance could have produced this spectrum?
+A methyl propanoate
+B propan-2-ol
+C propanoic acid
+D propanone
+
+[P1 官方答案 · MS 3]
+C
+
+页图  pages/m19_12/qp11.png  pages/m19_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+m19_12/Q31  |  9701/12 F/M 2019 Q31  |  1 分
+考纲  2.4
+考法  燃烧气体体积比确定二碳一氮
+
+[共用条件 · QP 12]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 12]
+31 In an experiment, 10cm³ of an organic compound, J, in the gaseous state is reacted with an
+excess of oxygen. Steam, 20cm³ of carbon dioxide and 5cm³ of nitrogen are the only products.
+All gas volumes were measured at the same temperature and pressure.
+What could be the identity of J?
+1 C2H6N2
+2 C2H3N
+3 C2H7N
+
+[P1 官方答案 · MS 3]
+C
+
+页图  pages/m19_12/qp12.png  pages/m19_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+m19_12/Q32  |  9701/12 F/M 2019 Q32  |  1 分
+考纲  1.3
+考法  离子逐个排布核对p未成对电子数
+
+[共用条件 · QP 12]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 12]
+32 In which pairs do both species have the same number of unpaired electrons in p orbitals?
+1 O and Cl⁺
+2 F⁺ and Ga⁻
+3 N and Kr³⁺
+
+[P1 官方答案 · MS 3]
+A
+
+页图  pages/m19_12/qp12.png  pages/m19_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+m19_12/Q33  |  9701/12 F/M 2019 Q33  |  1 分
+考纲  6.1
+考法  追踪下划线物质价态下降识别还原
+
+[共用条件 · QP 12]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 12]
+33 In which reactions is the underlined element or compound reduced?
+1 NaClO + H2O2 → O2 + NaCl + H2O
+2 2NH3 + 2Li → 2LiNH2 + H2
+3 3CH3CH2OH + K2Cr2O7 + 4H2SO4 → 3CH3CHO + Cr2(SO4)3 + K2SO4 + 7H2O
+
+[P1 官方答案 · MS 3]
+D
+
+页图  pages/m19_12/qp12.png  pages/m19_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+m19_12/Q34  |  9701/12 F/M 2019 Q34  |  1 分
+考纲  8.3
+考法  尾气用不同催化金属不改反应焓
+
+[共用条件 · QP 12]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 13]
+34 Some polluting gases are removed from car exhaust fumes using a catalytic converter.
+Platinum or palladium can be used as the catalyst. The reactions are faster when platinum is the
+catalyst than they are when palladium is the catalyst.
+Which statements are correct?
+1 Platinum acts as a heterogeneous catalyst in these reactions.
+2 The palladium-catalysed reactions have higher activation energies than the
+platinum-catalysed reactions.
+3 The platinum-catalysed reactions are more exothermic than the palladium-catalysed
+reactions.
+
+[P1 官方答案 · MS 3]
+B
+
+页图  pages/m19_12/qp12.png  pages/m19_12/qp13.png  pages/m19_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+m19_12/Q35  |  9701/12 F/M 2019 Q35  |  1 分
+考纲  X
+考法  陶瓷高熔点强度大且绝缘
+
+[共用条件 · QP 12]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 13]
+35 Which statements about ceramics are correct?
+1 Ceramics are good electrical conductors.
+2 Ceramics are strong materials.
+3 Ceramics have high melting points.
+
+[P1 官方答案 · MS 3]
+C
+
+页图  pages/m19_12/qp12.png  pages/m19_12/qp13.png  pages/m19_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+m19_12/Q36  |  9701/12 F/M 2019 Q36  |  1 分
+考纲  3.4
+考法  碳酸铵含离子共价及配位键
+
+[共用条件 · QP 12]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 13]
+36 Which types of bonding are present in ammonium carbonate, (NH4)2CO3?
+1 ionic
+2 covalent
+3 co-ordinate (dative covalent)
+
+[P1 官方答案 · MS 3]
+A
+
+页图  pages/m19_12/qp12.png  pages/m19_12/qp13.png  pages/m19_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+m19_12/Q37  |  9701/12 F/M 2019 Q37  |  1 分
+考纲  16.1
+考法  胆固醇含仲醇且仅一个双键
+
+[共用条件 · QP 12]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 13]
+37 The diagram shows the structure of cholesterol.
+cholesterol
+CH₃
+CH₃
+CH₃
+HO
+Which statements about cholesterol are correct?
+1 The molecule contains a secondary alcohol group.
+2 The molecule contains two π bonds.
+3 All carbon atoms in the four rings lie in the same plane.
+
+[P1 官方答案 · MS 3]
+D
+
+页图  pages/m19_12/qp12.png  pages/m19_12/qp13.png  pages/m19_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+m19_12/Q38  |  9701/12 F/M 2019 Q38  |  1 分
+考纲  15.1
+考法  氟氯烃碳氯键均裂释放氯自由基
+
+[共用条件 · QP 14]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 14]
+38 Chlorine atoms in the upper atmosphere cause the breakdown of ozone.
+Cl + O3 → O2 + ClO
+ClO + O → Cl + O2
+Which statements about these chlorine atoms are correct?
+1 The chlorine atoms act as catalysts.
+2 The chlorine atoms are free radicals.
+3 The chlorine atoms are formed by heterolytic fission of a covalent bond in
+chlorofluorocarbons.
+
+[P1 官方答案 · MS 3]
+B
+
+页图  pages/m19_12/qp14.png  pages/m19_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+m19_12/Q39  |  9701/12 F/M 2019 Q39  |  1 分
+考纲  17.1 · 13.4 · 19.2
+考法  醛与不对称酮加氰得到手性中心
+
+[共用条件 · QP 14]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 14]
+39 The compounds listed are reacted with hydrogen cyanide.
+Which compounds produce a molecule containing a chiral centre?
+1 butanal
+2 butanone
+3 pentan-2-one
+
+[P1 官方答案 · MS 3]
+A
+
+页图  pages/m19_12/qp14.png  pages/m19_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+m19_12/Q40  |  9701/12 F/M 2019 Q40  |  1 分
+考纲  18.1 · 19.2 · 18.2
+考法  腈和酯酸解制酸核对羧基碳归属
+
+[共用条件 · QP 14]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 14]
+40 Carboxylic acids can be prepared from alcohols, nitriles or esters.
+Which statements are correct?
+1 Both primary and secondary alcohols can be oxidised to carboxylic acids.
+2 Carboxylic acids can be made from nitriles by hydrolysis.
+3 Ethyl propanoate gives propanoic acid when reacted with hydrochloric acid.
+
+[P1 官方答案 · MS 3]
+C
+
+页图  pages/m19_12/qp14.png  pages/m19_12/ms03.png

@@ -1,0 +1,803 @@
+9701/12 O/N 2023  |  P1  |  40 marks on QP
+QP  pdf/9701_w23_qp_12.pdf
+MS  pdf/9701_w23_ms_12.pdf
+题卷与 MS 由 PDF 文本层转写。结构式、弯箭头、上下标、分式、图谱及表格位置请核对页图。
+页码从 1 开始。页图路径相对索引根目录。〔数字〕为 MS 分值栏，题面分数保留原印刷值。
+
+────────────────────────────────────────────────────────────────────
+w23_12/Q1  |  9701/12 O/N 2023 Q1  |  1 分
+考纲  1.1
+考法  八质子九中子十电子写氧负离子
+
+[QP 2]
+1 Which particle contains 8 protons, 9 neutrons and 10 electrons?
+A B C D
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/w23_12/qp02.png  pages/w23_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w23_12/Q2  |  9701/12 O/N 2023 Q2  |  1 分
+考纲  1.4
+考法  氧正离子半满使第二电离能反常
+
+[QP 2]
+2 The second ionisation energy of oxygen is greater than the second ionisation energy of fluorine.
+Which factor explains this difference?
+A The atomic radius of an oxygen atom is smaller than that of fluorine.
+B The covalent bond in a fluorine molecule is weaker than the bond in an oxygen molecule.
+C A spin-paired electron is removed from fluorine but not from oxygen.
+D Fluorine has more electrons in total than oxygen. This causes a greater shielding of the
+nuclear attraction in fluorine.
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/w23_12/qp02.png  pages/w23_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w23_12/Q3  |  9701/12 O/N 2023 Q3  |  1 分
+考纲  6.1
+考法  锌与硝酸由电子守恒推一氧化氮
+
+[QP 2]
+3 Zinc reacts with concentrated nitric acid giving three products only: zinc nitrate, an oxide of nitrogen
+and water.
+3.0 moles of zinc react with 8.0 moles of nitric acid. Zinc nitrate contains Zn²⁺ ions.
+What could be the formula of the oxide of nitrogen?
+A N₂O B NO C N₂O₃ D NO₂
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/w23_12/qp02.png  pages/w23_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w23_12/Q4  |  9701/12 O/N 2023 Q4  |  1 分
+考纲  2.4
+考法  碳酸铜过量按酸量算气体体积
+
+[QP 2]
+4 A 3.7g sample of copper(II) carbonate is added to 25cm³ of 2.0moldm⁻³ hydrochloric acid.
+Which volume of gas is produced at room conditions?
+A 0.60dm³ B 0.72dm³ C 1.20dm³ D 2.40dm³
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/w23_12/qp02.png  pages/w23_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w23_12/Q5  |  9701/12 O/N 2023 Q5  |  1 分
+考纲  3.4
+考法  氨氮向质子提供孤对形成铵离子
+
+[QP 2]
+5 Ammonium ions, NH ⁺, are formed when ammonia gas reacts with hydrogen chloride gas.
+4
+Which statement about the changes that occur in this reaction is correct?
+A The dipole moment of an ammonium ion is greater than the dipole moment of an ammonia
+molecule.
+B The H−N−H bond angle decreases when an ammonium ion is formed.
+C The hybridisation of nitrogen does not change.
+D There is electron transfer from nitrogen to chlorine.
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/w23_12/qp02.png  pages/w23_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w23_12/Q6  |  9701/12 O/N 2023 Q6  |  1 分
+考纲  13.3
+考法  乙烯加聚前后均有共价单键
+
+[QP 3]
+6 Which feature is present in both ethene and poly(ethene)?
+A bond angles of 109.5°
+B covalent bonds
+C covalent bonds
+D sp³ orbitals
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/w23_12/qp03.png  pages/w23_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w23_12/Q7  |  9701/12 O/N 2023 Q7  |  1 分
+考纲  3.5
+考法  硼氢根四面体三配位硼平面三角
+
+[QP 3]
+7 Two compounds of boron are sodium borohydride, NaBH₄, and boron trifluoride, BF₃.
+What are the shapes of the borohydride ion and the boron trifluoride molecule?
+borohydride ion boron trifluoride
+A square planar pyramidal
+B square planar trigonal planar
+C tetrahedral pyramidal
+D tetrahedral trigonal planar
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/w23_12/qp03.png  pages/w23_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w23_12/Q8  |  9701/12 O/N 2023 Q8  |  1 分
+考纲  2.4
+考法  丙醇完全燃烧按剩余气体算体积
+
+[QP 3]
+8 In an experiment, 0.100mol of propan-1-ol is burnt completely in 12.0dm³ of oxygen, measured at
+room conditions.
+What is the final volume of gas, measured at room conditions?
+A 7.20dm³ B 8.40dm³ C 16.80dm³ D 18.00dm³
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/w23_12/qp03.png  pages/w23_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w23_12/Q9  |  9701/12 O/N 2023 Q9  |  1 分
+考纲  4.1
+考法  高温低压硫蒸气由摩尔质量推单原子
+
+[QP 3]
+9 At a temperature of 2500K and a pressure of 1.00 × 10⁻⁴Pa, a sample of 0.321g of sulfur vapour
+has a volume of 2.08 × 10⁶m³.
+What is the molecular formula of sulfur under these conditions?
+A S B S₂ C S₄ D S₈
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/w23_12/qp03.png  pages/w23_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w23_12/Q10  |  9701/12 O/N 2023 Q10  |  1 分
+考纲  4.2
+考法  二氧化硅硅连四氧氧连二硅
+
+[QP 4]
+10 In the structure of solid SiO₂
+each silicon atom is bonded to x oxygen atoms
+each oxygen atom is bonded to y silicon atoms
+each bond is a z type bond.
+What is the correct combination of x, y and z in these statements?
+x y z
+A 2 1 covalent
+B 2 1 ionic
+C 4 2 covalent
+D 4 2 ionic
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/w23_12/qp04.png  pages/w23_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w23_12/Q11  |  9701/12 O/N 2023 Q11  |  1 分
+考纲  5.2
+考法  氨氧化制硝酸按焓表折算
+
+[QP 4]
+11 Nitric acid is made industrially by the oxidation of ammonia. The overall equation for the process
+is shown.
+equation 1 NH₃ + 2O₂ → HNO₃ + H₂O
+The process happens in three stages. The equations and enthalpy changes for these stages are
+given.
+stage 1 4NH₃ + 5O₂ → 4NO + 6H₂O H = −904kJmol⁻¹
+stage 2 2NO + O₂ → 2NO₂ H = −114kJmol⁻¹
+stage 3 4NO₂ + O₂ + 2H₂O → 4HNO₃ H = −348kJmol⁻¹
+What is the enthalpy change of the process shown in equation 1?
+A −1480kJmol⁻¹
+B −370kJmol⁻¹
+C −341.5kJmol⁻¹
+D +82kJmol⁻¹
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/w23_12/qp04.png  pages/w23_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w23_12/Q12  |  9701/12 O/N 2023 Q12  |  1 分
+考纲  6.1
+考法  氯气置换溴区分氧化还原与歧化
+
+[QP 5]
+12 Chlorine reacts with sodium bromide.
+Cl 2 + NaBr → NaCl + Br₂
+Which words correctly describe this reaction?
+1 redox
+2 displacement
+3 disproportionation
+A 1, 2 and 3
+B 1 and 2 only
+C 1 only
+D 2 only
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/w23_12/qp05.png  pages/w23_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w23_12/Q13  |  9701/12 O/N 2023 Q13  |  1 分
+考纲  6.1
+考法  铜离子与碘离子反应铜降至正一
+
+[QP 5]
+13 The equation for the reaction between aqueous copper ions and aqueous iodide ions is as follows.
+2Cu²⁺(aq) + 4I⁻(aq) → 2CuI(s) + I (aq)
+2
+What is the change in oxidation state of copper?
+A +2 to –1 B +2 to 0 C +2 to +1 D +4 to +2
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/w23_12/qp05.png  pages/w23_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w23_12/Q14  |  9701/12 O/N 2023 Q14  |  1 分
+考纲  7.1
+考法  三气混合按摩尔分数反算总压
+
+[QP 5]
+14 A mixture of the three gases, oxygen, nitrogen and argon, is at a total pressure of 500kPa. There
+is a total of 1.2 moles of gas in the mixture.
+If the oxygen gas alone occupied the entire volume of the mixture, it would exert a pressure of
+150kPa.
+At room conditions the amount of nitrogen gas in the mixture would occupy a volume of 5.76dm³.
+What is the partial pressure of the argon gas in the mixture?
+A 150kPa
+B 200kPa
+C 250kPa
+D 300kPa
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/w23_12/qp05.png  pages/w23_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w23_12/Q15  |  9701/12 O/N 2023 Q15  |  1 分
+考纲  7.1
+考法  二氧化硫氧化代平衡浓度求常数单位
+
+[QP 6]
+15 0.200mol of sulfur dioxide and 0.200mol of oxygen are placed in a 1.00dm³ sealed container. The
+gases are allowed to react until equilibrium is reached.
+2SO₂ + O₂ ⇋ 2SO₃
+At equilibrium there is 0.100mol of SO₃ in the container.
+What is the value of Kc?
+A 0.150moldm⁻³
+B 0.800moldm⁻³
+C 1.25mol⁻¹dm³
+D 6.67mol⁻¹dm³
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/w23_12/qp06.png  pages/w23_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w23_12/Q16  |  9701/12 O/N 2023 Q16  |  1 分
+考纲  8.3
+考法  二氧化锰粒度与温度影响分解速率
+
+[QP 6]
+16 The decomposition of hydrogen peroxide in the presence of MnO₂ produces water and oxygen
+gas.
+2H₂O₂(aq) → 2H₂O(l) + O₂(g)
+The volume of gas collected when 0.2g of MnO₂ is added to two different hydrogen peroxide
+solutions at 20°C is shown on the graph as curves X and Y.
+X
+Y
+volume
+of gas
+0
+0 time
+Which row shows the conditions that will result in curves X and Y?
+curve X curve Y
+volume of concentration form of volume of concentration form of
+H O /cm³ of H²O² MnO H O /cm³ of H²O² MnO
+2 2 –3 2 2 2 –3 2
+/ mol dm / mol dm
+A 50 0.1 lumps 50 0.2 powder
+B 25 0.2 powder 25 0.1 lumps
+C 50 0.1 lumps 20 0.2 powder
+D 20 0.2 powder 40 0.1 lumps
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/w23_12/qp06.png  pages/w23_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w23_12/Q17  |  9701/12 O/N 2023 Q17  |  1 分
+考纲  8.1
+考法  活塞移动结合浓度温度判断碰撞
+
+[QP 7]
+17 The diagram shows a gas syringe with a free-moving piston. The syringe contains gaseous hydrogen,
+gaseous iodine and gaseous hydrogen iodide at equilibrium.
+gaseous hydrogen, gaseous iodine
+and gaseous hydrogen iodide
+sealed end piston
+H₂(g) + I₂(g) ⇋ 2HI(g)
+Three changes are listed.
+1 increasing the total pressure by adding an inert gas and keeping the volume constant
+2 increasing the pressure by adding more gaseous hydrogen iodide and keeping the
+volume constant
+3 decreasing the volume by pushing the piston to the left
+Which changes will result in an equilibrium position at which the rate of the forward reaction has
+increased?
+A 2 only B 1 and 2 C 1 and 3 D 2 and 3
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/w23_12/qp07.png  pages/w23_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w23_12/Q18  |  9701/12 O/N 2023 Q18  |  1 分
+考纲  9.1
+考法  第三周期熔点峰在硅首电离总体升
+
+[QP 7]
+18 Which row gives the best description of the variations in the melting points and the first ionisation
+energies of the elements in Period 3 from sodium to argon?
+melting points first ionisation energies
+A increase up to a peak at aluminium then decrease generally decrease
+B increase up to a peak at aluminium then decrease generally increase
+C increase up to a peak at silicon then decrease generally decrease
+D increase up to a peak at silicon then decrease generally increase
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/w23_12/qp07.png  pages/w23_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w23_12/Q19  |  9701/12 O/N 2023 Q19  |  1 分
+考纲  9.1
+考法  第三周期元素按价层特征辨非金属
+
+[QP 8]
+19 X and Y are atoms of different elements in Period 3 of the Periodic Table. Neither X nor Y is argon.
+X is a non-metal.
+X has a greater atomic radius than Y.
+Which statement is correct?
+A X has more occupied electron shells than Y.
+B X has more protons in each atom than Y.
+C X has the same number of outer electrons in each atom as Y.
+D Y is a non-metal.
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/w23_12/qp08.png  pages/w23_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w23_12/Q20  |  9701/12 O/N 2023 Q20  |  1 分
+考纲  9.2
+考法  等质量周期化合物入水比较酸碱性
+
+[QP 8]
+20 Four mixtures are added to four separate 50cm³ samples of water and stirred.
+Which mixture results in a solution with the highest pH?
+A 1.0g of aluminium oxide and 1.0g of aluminium chloride
+B 1.0g of magnesium oxide and 1.0g of magnesium chloride
+C 1.0g of phosphorus oxide and 1.0g of phosphorus chloride
+D 1.0g of silicon dioxide and 1.0g of silicon chloride
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/w23_12/qp08.png  pages/w23_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w23_12/Q21  |  9701/12 O/N 2023 Q21  |  1 分
+考纲  10.1
+考法  镁条与冷水反应极缓慢
+
+[QP 8]
+21 What happens when a piece of magnesium ribbon is placed in cold water?
+A A vigorous effervescence occurs.
+B Bubbles of gas form slowly on the magnesium.
+C The magnesium floats on the surface of the water and reacts quickly.
+D The magnesium glows and a white solid is produced.
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/w23_12/qp08.png  pages/w23_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w23_12/Q22  |  9701/12 O/N 2023 Q22  |  1 分
+考纲  10.1
+考法  二族化合物热稳定与溶解度配对
+
+[QP 9]
+22 The table gives some data for compounds of two elements from Group 2 of the Periodic Table.
+decomposition solubility of sulfate solubility of hydroxide
+element temperature of in mol/100g in mol/100g
+carbonate/°C of water of water
+calcium 840 4.66 × 10⁻³ 1.53 × 10⁻³
+Z ? ? 2.00 × 10⁻⁵
+What is the missing data for element Z?
+decomposition solubility of sulfate
+temperature of in mol/100g
+carbonate/°C of water
+A 350 1.83 × 10⁻¹
+B 350 7.11 × 10⁻⁵
+C 1100 1.83 × 10⁻¹
+D 1100 7.11 × 10⁻⁵
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/w23_12/qp09.png  pages/w23_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w23_12/Q23  |  9701/12 O/N 2023 Q23  |  1 分
+考纲  10.1
+考法  混合物受热产物反推镁钙硝酸盐
+
+[QP 9]
+23 Q is a mixture of two compounds of Group 2 elements.
+Q undergoes thermal decomposition to produce a white solid and only two gaseous products. One
+of the gaseous products relights a glowing splint.
+What could be the components of mixture Q?
+A MgCl 2 and CaCO₃
+B MgCO₃ and Ca(NO₃)₂
+C Mg(NO₃)₂ and Ca(NO₃)₂
+D MgO and CaO
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/w23_12/qp09.png  pages/w23_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w23_12/Q24  |  9701/12 O/N 2023 Q24  |  1 分
+考纲  11.1
+考法  碘电子云大瞬时偶极作用强
+
+[QP 9]
+24 Iodine has a higher melting point than chlorine.
+What is the reason for this?
+A Iodine has stronger covalent bonds than chlorine.
+B Iodine molecules have stronger permanent dipoles than chlorine molecules.
+C Iodine is more volatile than chlorine.
+D Iodine has stronger instantaneous dipole–induced dipole forces than chlorine.
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/w23_12/qp09.png  pages/w23_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w23_12/Q25  |  9701/12 O/N 2023 Q25  |  1 分
+考纲  11.3
+考法  卤盐遇浓硫酸比较离子易氧化性
+
+[QP 10]
+25 When concentrated sulfuric acid is added to solid sodium chloride, HCl is formed but not Cl 2.
+When concentrated sulfuric acid is added to solid sodium iodide, I₂ is formed.
+Which statement explains these observations?
+A Sulfuric acid is an oxidising agent and chloride ions are more easily oxidised than iodide
+ions.
+B Sulfuric acid is an oxidising agent and iodide ions are more easily oxidised than chloride
+ions.
+C Sulfuric acid is a reducing agent and chloride ions are more easily reduced than iodide ions.
+D Sulfuric acid is a reducing agent and iodide ions are more easily reduced than chloride ions.
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/w23_12/qp10.png  pages/w23_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w23_12/Q26  |  9701/12 O/N 2023 Q26  |  1 分
+考纲  12.1
+考法  氯化铵加碱放氨辨质子转移
+
+[QP 10]
+26 NaOH(aq) is added to NH₄Cl(aq). The mixture is warmed.
+The gas that is produced turns damp red litmus paper blue.
+Which row is correct?
+behaviour of the ammonium behaviour of the water present
+ion in NH₄Cl on the litmus paper
+A Brønsted–Lowry acid Brønsted–Lowry base
+B Brønsted–Lowry acid Brønsted–Lowry acid
+C Brønsted–Lowry base Brønsted–Lowry acid
+D Brønsted–Lowry base Brønsted–Lowry base
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/w23_12/qp10.png  pages/w23_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w23_12/Q27  |  9701/12 O/N 2023 Q27  |  1 分
+考纲  13.4
+考法  青蒿素桥环逐碳查四异基得七处
+
+[QP 10]
+27 Artemisinin is a powerful anti-malarial drug.
+artemisinin
+CH₃
+O O
+CH₃ O
+O
+O
+CH₃
+How many chiral centres are there in each molecule of artemisinin?
+A 4 B 6 C 7 D 8
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/w23_12/qp10.png  pages/w23_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w23_12/Q28  |  9701/12 O/N 2023 Q28  |  1 分
+考纲  13.1
+考法  最长链低位编号溴连叔碳
+
+[QP 11]
+28 Which row shows the correct name and classification of the halogenoalkane shown?
+CH₃(CH₂)₂CBr(CH₃)CH₂CH₃
+name classification of
+halogenoalkane
+A 3-bromo-3-methylhexane secondary
+B 3-bromo-3-methylhexane tertiary
+C 3-bromo-4-methylhexane tertiary
+D 4-bromo-5-methylhexane secondary
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/w23_12/qp11.png  pages/w23_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w23_12/Q29  |  9701/12 O/N 2023 Q29  |  1 分
+考纲  13.4
+考法  对称己二烯顺反互换去重得三种
+
+[QP 11]
+29 How many geometrical (cis/trans) isomers are there of hex-2,4-diene, CH₃CH=CHCH=CHCH₃?
+A none; hex-2,4-diene does not show geometric isomerism
+B 2
+C 3
+D 4
+
+[P1 官方答案 · MS 3]
+C
+
+页图  pages/w23_12/qp11.png  pages/w23_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w23_12/Q30  |  9701/12 O/N 2023 Q30  |  1 分
+考纲  14.2
+考法  二烯加两溴化氢分别定位主产物
+
+[QP 11]
+30 The structure of compound X is shown.
+compound X
+One mole of compound X reacts completely with two moles of hydrogen bromide.
+What is the structure of the major product of this reaction?
+A B
+Br
+Br Br
+Br
+C D
+Br Br Br
+Br
+
+[P1 官方答案 · MS 3]
+A
+
+页图  pages/w23_12/qp11.png  pages/w23_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w23_12/Q31  |  9701/12 O/N 2023 Q31  |  1 分
+考纲  13.1 · 17.1 · 14.2
+考法  烯醇以双键褪溴水丁醛还原银氨试剂
+
+[QP 12]
+31 The formulae of three compounds are shown.
+C₃H₇CHO C₂H₅COCH₃ CH₂CHCH₂CH₂OH
+Only one of these compounds will decolourise bromine water. Only one of these compounds will
+produce a silver mirror with Tollens’ reagent.
+Which row shows the correct results?
+decolourises bromine water forms a silver mirror with
+Tollens’ reagent
+A C₃H₇CHO C₂H₅COCH₃
+B C₂H₅COCH₃ C₃H₇CHO
+C CH₂CHCH₂CH₂OH C₂H₅COCH₃
+D CH₂CHCH₂CH₂OH C₃H₇CHO
+
+[P1 官方答案 · MS 3]
+D
+
+页图  pages/w23_12/qp12.png  pages/w23_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w23_12/Q32  |  9701/12 O/N 2023 Q32  |  1 分
+考纲  14.1
+考法  甲烷氯代偶合产物仍为饱和结构
+
+[QP 12]
+32 Which list contains a compound that is not made during the free radical substitution of methane
+with chlorine?
+A CH₃Cl, CCl 4, C₂H₆
+B Cl 2, CH₂Cl 2, CCl 4
+C CH₃Cl, CH₂Cl 2, CHCl 3
+D CH₃Cl, CHCl 3, C₂H₂Cl 2
+
+[P1 官方答案 · MS 3]
+D
+
+页图  pages/w23_12/qp12.png  pages/w23_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w23_12/Q33  |  9701/12 O/N 2023 Q33  |  1 分
+考纲  21.1 · 18.1 · 16.1
+考法  丙酸强还原成醇再浓酸脱水
+
+[QP 12]
+33 Propanoic acid can be used to make propene by a two-stage synthesis.
+Which row shows suitable reagents for this synthesis?
+reagent for first stage reagent for second stage
+A LiAlH₄ conc. H₂SO₄
+B LiAlH₄ NaOH in ethanol
+C NaBH₄ conc. H₂SO₄
+D NaBH₄ NaOH in ethanol
+
+[P1 官方答案 · MS 3]
+A
+
+页图  pages/w23_12/qp12.png  pages/w23_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w23_12/Q34  |  9701/12 O/N 2023 Q34  |  1 分
+考纲  16.1
+考法  异丙醇碘仿反应伴生乙酸根
+
+[QP 13]
+34 Which alcohol reacts with alkaline I₂(aq) to produce ethanoate ions?
+A ethanol
+B methylpropan-2-ol
+C propan-2-ol
+D butan-2-ol
+
+[P1 官方答案 · MS 3]
+C
+
+页图  pages/w23_12/qp13.png  pages/w23_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w23_12/Q35  |  9701/12 O/N 2023 Q35  |  1 分
+考纲  16.1
+考法  二醇回流伯醇成酸仲醇成酮
+
+[QP 13]
+35 Heating compound X, C₇H₁₄O₂, under reflux with an excess of acidified potassium dichromate(VI)
+produces compound Y.
+Compound Y produces hydrogen gas with sodium metal and forms orange crystals with 2,4-DNPH
+reagent.
+What could X be?
+A B C D
+CH₂OH OH CH₃ OH (CH₃)₂C(OH)CH₂CH₂CH₂CHO
+CH₃
+CH₂OH
+OH OH
+
+[P1 官方答案 · MS 3]
+A
+
+页图  pages/w23_12/qp13.png  pages/w23_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w23_12/Q36  |  9701/12 O/N 2023 Q36  |  1 分
+考纲  17.1 · 19.2
+考法  氰化氢加羰基为亲核加成
+
+[QP 13]
+36 Which reaction takes place by a nucleophilic addition mechanism?
+A propene reacting with hydrogen bromide
+B 2-bromopropane reacting with sodium hydroxide in ethanol
+C propanone reacting with hydrogen cyanide
+D methane reacting with chlorine
+
+[P1 官方答案 · MS 3]
+C
+
+页图  pages/w23_12/qp13.png  pages/w23_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w23_12/Q37  |  9701/12 O/N 2023 Q37  |  1 分
+考纲  18.1
+考法  乙酸与金属碳酸盐配平注意二价镁
+
+[QP 13]
+37 Three equations are shown.
+1 CH₃COOH + MgCO₃ → CH₃COOMg + CO₂ + H₂O
+2 CH₃CH₂COOH + Na → CH₃CH₂COONa + H₂
+3 CH₃CH₂COOH + 2Ba(OH)₂ → CH₃CH₂COOBa₂ + 2H₂O
+Which of the equations are correct?
+A 1, 2 and 3 B 1 and 2 only C 2 only D 3 only
+
+[P1 官方答案 · MS 3]
+C
+
+页图  pages/w23_12/qp13.png  pages/w23_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w23_12/Q38  |  9701/12 O/N 2023 Q38  |  1 分
+考纲  13.4 · 18.2
+考法  五碳酯仅限伯醇来源分配支链
+
+[QP 14]
+38 How many esters with the molecular formula C₅H₁₀O₂ can be made by reacting a primary alcohol
+with a carboxylic acid?
+A 4 B 5 C 6 D 8
+
+[P1 官方答案 · MS 3]
+C
+
+页图  pages/w23_12/qp14.png  pages/w23_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w23_12/Q39  |  9701/12 O/N 2023 Q39  |  1 分
+考纲  18.2
+考法  丙酸乙酯皂化得丙酸钠及乙醇
+
+[QP 14]
+39 The diagram shows an ester. It is heated under reflux with an excess of NaOH(aq).
+O
+O
+Which row shows the 2 products of the reaction?
+product 1 product 2
+A O
+OH
+OH
+B O
+ONa
+OH
+C O
+OH
+ONa
+D O
+ONa
+ONa
+
+[P1 官方答案 · MS 3]
+C
+
+页图  pages/w23_12/qp14.png  pages/w23_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w23_12/Q40  |  9701/12 O/N 2023 Q40  |  1 分
+考纲  22.2
+考法  氧三种同位素组合合并同质荷比峰
+
+[QP 14]
+40 Oxygen has three stable isotopes, ¹⁶O, ¹⁷O and ¹⁸O. All three isotopes are present in a sample of
+oxygen gas, O₂, which was analysed using a mass spectrometer.
+How many peaks associated with the O ⁺ ion would be expected?
+2
+A 3 B 5 C 6 D 9
+
+[P1 官方答案 · MS 3]
+B
+
+页图  pages/w23_12/qp14.png  pages/w23_12/ms03.png

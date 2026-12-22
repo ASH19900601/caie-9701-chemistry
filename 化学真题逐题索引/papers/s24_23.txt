@@ -1,0 +1,940 @@
+9701/23 M/J 2024  |  P2  |  60 marks on QP
+QP  pdf/9701_s24_qp_23.pdf
+MS  pdf/9701_s24_ms_23.pdf
+题卷与 MS 由 PDF 文本层转写。结构式、弯箭头、上下标、分式、图谱及表格位置请核对页图。
+页码从 1 开始。页图路径相对索引根目录。〔数字〕为 MS 分值栏，题面分数保留原印刷值。
+
+────────────────────────────────────────────────────────────────────
+s24_23/Q1(a)(i)  |  9701/23 M/J 2024 Q1(a)(i)  |  2 分
+考纲  12.1 · 3.4
+考法  N₂惰性须并列写三键强、分子非极性。
+
+[QP 2]
+1 (a) (i) Explain the lack of reactivity of nitrogen gas, N₂(g).
+… [2]
+
+[P2 评分标准 · MS 6]
+1(a)(i) M1 (N2 molecules /molecule(s) of N2) have a strong triple (covalent) bond 〔2〕
+M2 (N2 molecules /molecule(s) of N2) are non-polar
+
+页图  pages/s24_23/qp02.png  pages/s24_23/ms06.png
+
+────────────────────────────────────────────────────────────────────
+s24_23/Q1(a)(ii)  |  9701/23 M/J 2024 Q1(a)(ii)  |  4 分
+考纲  3.4
+考法  三键含1σ和2π，成键轨道沿轴重叠及两组侧向重叠。
+
+[QP 2]
+(ii) Covalent bonds can be σ bonds or π bonds.
+Complete Table 1.1 to show the number of σ and π bonds in a molecule of N₂ and to
+describe how the orbitals overlap to form σ and π bonds.
+Table 1.1
+σ bond π bond
+number of bonds in N₂
+how the orbitals overlap
+[4]
+
+[P2 评分标准 · MS 6]
+1(a)(ii) 〔4〕
+𝜎 bond 𝜋 bond
+no of bonds 1 2
+how orbitals direct (orbital overlap) sideways (overlap
+overlap of adjacent p orbitals)
+
+页图  pages/s24_23/qp02.png  pages/s24_23/ms06.png
+
+────────────────────────────────────────────────────────────────────
+s24_23/Q1(b)(i)  |  9701/23 M/J 2024 Q1(b)(i)  |  1 分
+考纲  9.2 · 6.1
+考法  铝在过量氯气中反应，AlCl₃内铝为+3。
+
+[QP 2]
+(b) (i) A sample of Al reacts with an excess of Cl₂.
+State the oxidation number of Al in the product of the reaction.
+oxidation number of Al … [1]
+
+[P2 评分标准 · MS 6]
+1(b)(i) (+)III 〔1〕
+
+页图  pages/s24_23/qp02.png  pages/s24_23/ms06.png
+
+────────────────────────────────────────────────────────────────────
+s24_23/Q1(b)(ii)  |  9701/23 M/J 2024 Q1(b)(ii)  |  1 分
+考纲  9.2
+考法  氧化物中元素最高氧化数由可用于成键的价电子数决定。
+
+[QP 2]
+(ii) State what determines the maximum oxidation number of the Period 3 elements in their
+oxides.
+… [1]
+
+[P2 评分标准 · MS 6]
+1(b)(ii) number of outer / valence electrons 〔1〕
+
+页图  pages/s24_23/qp02.png  pages/s24_23/ms06.png
+
+────────────────────────────────────────────────────────────────────
+s24_23/Q1(c)(i)  |  9701/23 M/J 2024 Q1(c)(i)  |  1 分
+考纲  9.2
+考法  室温下Al₂O₃与P₄O₁₀均为固体，不能由分子结构就判气体。
+
+[共用条件 · QP 3]
+(c) Separate samples of aluminium oxide, Al ₂O₃, and phosphorus(V) oxide, P₄O₁₀, react with an
+excess of NaOH(aq) at room temperature.
+
+[QP 3]
+(i) Give the state of Al ₂O₃ and P₄O₁₀ at room temperature.
+Al ₂O₃ …
+P₄O₁₀ …
+[1]
+
+[P2 评分标准 · MS 6]
+1(c)(i) both states shown as solid 〔1〕
+
+页图  pages/s24_23/qp03.png  pages/s24_23/ms06.png
+
+────────────────────────────────────────────────────────────────────
+s24_23/Q1(c)(ii)  |  9701/23 M/J 2024 Q1(c)(ii)  |  2 分
+考纲  9.2
+考法  过量NaOH分别给[Al(OH)₄]⁻和PO₄³⁻，前式耗3H₂O，后式产6H₂O。
+
+[共用条件 · QP 3]
+(c) Separate samples of aluminium oxide, Al ₂O₃, and phosphorus(V) oxide, P₄O₁₀, react with an
+excess of NaOH(aq) at room temperature.
+
+[QP 3]
+(ii) Write an equation for the reaction of each oxide with an excess of NaOH(aq) at room
+temperature.
+Al ₂O₃ + …
+P₄O₁₀ + …
+[2]
+
+[P2 评分标准 · MS 6]
+1(c)(ii) M1 correctly balanced equation for aluminium oxide 〔2〕
+Al2O3 + 2NaOH + 3H2O → 2NaAl (OH)4
+M2 correctly balanced equation for P4O10 and an excess of NaOH
+P4O10 + 12NaOH → 4Na3PO4 + 6H2O
+
+页图  pages/s24_23/qp03.png  pages/s24_23/ms06.png
+
+────────────────────────────────────────────────────────────────────
+s24_23/Q1(d)(i)  |  9701/23 M/J 2024 Q1(d)(i)  |  1 分
+考纲  6.1
+考法  CaSiO₃由Ca(+2)和3O(−2)反推Si(+4)。
+
+[共用条件 · QP 3]
+(d) The oxide of silicon reacts with calcium oxide in an addition reaction to produce calcium
+silicate, CaSiO₃. The oxidation number of calcium in CaSiO₃ is +II.
+
+[QP 3]
+(i) Deduce the oxidation number of silicon in calcium silicate.
+oxidation number of silicon … [1]
+
+[P2 评分标准 · MS 6]
+1(d)(i) (+)IV 〔1〕
+
+页图  pages/s24_23/qp03.png  pages/s24_23/ms06.png
+
+────────────────────────────────────────────────────────────────────
+s24_23/Q1(d)(ii)  |  9701/23 M/J 2024 Q1(d)(ii)  |  1 分
+考纲  10.1
+考法  碳酸钙制氧化钙属于热分解。
+
+[共用条件 · QP 3]
+(d) The oxide of silicon reacts with calcium oxide in an addition reaction to produce calcium
+silicate, CaSiO₃. The oxidation number of calcium in CaSiO₃ is +II.
+
+[QP 3]
+(ii) Calcium oxide can be made from calcium carbonate in a single-step reaction.
+Identify the type of reaction that occurs.
+… [1]
+
+[P2 评分标准 · MS 6]
+1(d)(ii) thermal decomposition 〔1〕
+
+页图  pages/s24_23/qp03.png  pages/s24_23/ms06.png
+
+────────────────────────────────────────────────────────────────────
+s24_23/Q2(a)  |  9701/23 M/J 2024 Q2(a)  |  1 分
+考纲  7.1 · 8.3 · 12.1
+考法  加Fe只加速到达平衡，平衡产率仍为58%。
+
+[共用条件 · QP 4]
+2 N₂(g) reacts with H₂(g) in the Haber process, as shown in reaction 1.
+reaction 1 N₂(g) + 3H₂(g) ⇌ 2NH₃(g) ΔH = –x kJ mol⁻¹
+Table 2.1 shows the different conditions used to produce three equilibrium mixtures, A, B and C.
+Table 2.1
+A B C
+initial molar ratio of N₂ : H₂ added 1 : 3 1 : 3 1 : 3
+temperature / °C 500 500 1000
+pressure / atm 1000 1000 1000
+iron present in mixture no yes no
+percentage yield of NH₃(g) at equilibrium 58 x y
+
+[QP 4]
+(a) Describe and explain the change, if any, to the percentage yield of NH₃(g) produced in B
+compared to A.
+… [1]
+
+[P2 评分标准 · MS 7]
+2(a) 58% / no change / stays the same AND catalysts don’t affect yield / iron is a catalyst 〔1〕
+
+页图  pages/s24_23/qp04.png  pages/s24_23/ms07.png
+
+────────────────────────────────────────────────────────────────────
+s24_23/Q2(b)(i)  |  9701/23 M/J 2024 Q2(b)(i)  |  1 分
+考纲  7.1 · 12.1
+考法  升温有利吸热方向，放热的合成氨反应平衡产率下降。
+
+[共用条件 · QP 4]
+2 N₂(g) reacts with H₂(g) in the Haber process, as shown in reaction 1.
+reaction 1 N₂(g) + 3H₂(g) ⇌ 2NH₃(g) ΔH = –x kJ mol⁻¹
+Table 2.1 shows the different conditions used to produce three equilibrium mixtures, A, B and C.
+Table 2.1
+A B C
+initial molar ratio of N₂ : H₂ added 1 : 3 1 : 3 1 : 3
+temperature / °C 500 500 1000
+pressure / atm 1000 1000 1000
+iron present in mixture no yes no
+percentage yield of NH₃(g) at equilibrium 58 x y
+
+[QP 4]
+(b) (i) Describe and explain the change, if any, to the percentage yield of NH₃(g) produced in C
+compared to A.
+… [1]
+
+[P2 评分标准 · MS 7]
+2(b)(i) less yield (in C than A) AND (as) exothermic (forward reaction) 〔1〕
+
+页图  pages/s24_23/qp04.png  pages/s24_23/ms07.png
+
+────────────────────────────────────────────────────────────────────
+s24_23/Q2(b)(ii)  |  9701/23 M/J 2024 Q2(b)(ii)  |  2 分
+考纲  8.2 · 8.1
+考法  升温令更多粒子能量超过Ea，单位时间有效碰撞增多，初始正反应加快。
+
+[共用条件 · QP 4]
+2 N₂(g) reacts with H₂(g) in the Haber process, as shown in reaction 1.
+reaction 1 N₂(g) + 3H₂(g) ⇌ 2NH₃(g) ΔH = –x kJ mol⁻¹
+Table 2.1 shows the different conditions used to produce three equilibrium mixtures, A, B and C.
+Table 2.1
+A B C
+initial molar ratio of N₂ : H₂ added 1 : 3 1 : 3 1 : 3
+temperature / °C 500 500 1000
+pressure / atm 1000 1000 1000
+iron present in mixture no yes no
+percentage yield of NH₃(g) at equilibrium 58 x y
+
+[QP 4]
+(ii) Describe and explain the change to the rate of the forward reaction that occurs to
+establish the equilibrium in C compared to A.
+You do not need to refer to the Boltzmann distribution in your answer.
+… [2]
+
+[P2 评分标准 · MS 7]
+2(b)(ii) (increase in temperature / energy from A to C (so)) 〔2〕
+M1 more collisions with particles that have E > Ea AND increase frequency of effective collisions
+M2 (initial) rate (of the forward reaction) increases
+
+页图  pages/s24_23/qp04.png  pages/s24_23/ms07.png
+
+────────────────────────────────────────────────────────────────────
+s24_23/Q2(c)(i)  |  9701/23 M/J 2024 Q2(c)(i)  |  2 分
+考纲  7.1
+考法  生成氨系数进分压指数，Kp单位由2−1−3得atm⁻²。
+
+[共用条件 · QP 4]
+2 N₂(g) reacts with H₂(g) in the Haber process, as shown in reaction 1.
+reaction 1 N₂(g) + 3H₂(g) ⇌ 2NH₃(g) ΔH = –x kJ mol⁻¹
+Table 2.1 shows the different conditions used to produce three equilibrium mixtures, A, B and C.
+Table 2.1
+A B C
+initial molar ratio of N₂ : H₂ added 1 : 3 1 : 3 1 : 3
+temperature / °C 500 500 1000
+pressure / atm 1000 1000 1000
+iron present in mixture no yes no
+percentage yield of NH₃(g) at equilibrium 58 x y
+
+[QP 5]
+(c) (i) Write an expression for the equilibrium constant, Kp, for reaction 1. State the units.
+Kp =
+units …
+[2]
+
+[P2 评分标准 · MS 7]
+2(c)(i) M1 Kp = (pNH3)² / (pN2)(pH2)³ 〔2〕
+M2 atm⁻²
+
+页图  pages/s24_23/qp04.png  pages/s24_23/qp05.png  pages/s24_23/ms07.png
+
+────────────────────────────────────────────────────────────────────
+s24_23/Q2(c)(ii)  |  9701/23 M/J 2024 Q2(c)(ii)  |  2 分
+考纲  7.1 · 2.4
+考法  生成1.16 mol NH₃后余0.42 mol N₂和1.26 mol H₂，氨摩尔分数为1.16/2.84。
+
+[共用条件 · QP 4]
+2 N₂(g) reacts with H₂(g) in the Haber process, as shown in reaction 1.
+reaction 1 N₂(g) + 3H₂(g) ⇌ 2NH₃(g) ΔH = –x kJ mol⁻¹
+Table 2.1 shows the different conditions used to produce three equilibrium mixtures, A, B and C.
+Table 2.1
+A B C
+initial molar ratio of N₂ : H₂ added 1 : 3 1 : 3 1 : 3
+temperature / °C 500 500 1000
+pressure / atm 1000 1000 1000
+iron present in mixture no yes no
+percentage yield of NH₃(g) at equilibrium 58 x y
+
+[QP 5]
+(ii) Equilibrium mixture D is made when 1.0 mol of N₂(g) and 3.0 mol of H₂(g) are added to
+a sealed container at 750 °C and 1000 atm and left to reach equilibrium. This mixture
+contains 1.16 mol of NH₃(g).
+Calculate the mole fraction of NH₃(g) in D.
+mole fraction of NH₃(g) = … [2]
+
+[P2 评分标准 · MS 7]
+2(c)(ii) M1 correct amount N2 at equilibrium = 1 – 1.16 / 2 = 0.42 〔2〕
+AND correct amount H2 at equilibrium = 3.0 – (1.16 × 3 / 2) = 1.26
+M2 express amount of ammonia as a mol fraction in terms of total amount of N2+H2+NH3 at equilibrium = 1.16 / (N2 + H2 +
+1.16) = 0.408 OR 0.41
+
+页图  pages/s24_23/qp04.png  pages/s24_23/qp05.png  pages/s24_23/ms07.png
+
+────────────────────────────────────────────────────────────────────
+s24_23/Q2(c)(iii)  |  9701/23 M/J 2024 Q2(c)(iii)  |  1 分
+考纲  7.1
+考法  新混合物已给N₂摩尔分数，分压直接用0.625×1000=625 atm。
+
+[共用条件 · QP 4]
+2 N₂(g) reacts with H₂(g) in the Haber process, as shown in reaction 1.
+reaction 1 N₂(g) + 3H₂(g) ⇌ 2NH₃(g) ΔH = –x kJ mol⁻¹
+Table 2.1 shows the different conditions used to produce three equilibrium mixtures, A, B and C.
+Table 2.1
+A B C
+initial molar ratio of N₂ : H₂ added 1 : 3 1 : 3 1 : 3
+temperature / °C 500 500 1000
+pressure / atm 1000 1000 1000
+iron present in mixture no yes no
+percentage yield of NH₃(g) at equilibrium 58 x y
+
+[QP 5]
+(iii) The mole fraction of N₂(g) is 0.625 in a new equilibrium mixture, E.
+Calculate the partial pressure of N₂(g) in E when the total pressure is 1000 atm.
+partial pressure of N₂(g) = … atm [1]
+
+[P2 评分标准 · MS 7]
+2(c)(iii) 0.625 × 1000 = 625 (atm) 〔1〕
+
+页图  pages/s24_23/qp04.png  pages/s24_23/qp05.png  pages/s24_23/ms07.png
+
+────────────────────────────────────────────────────────────────────
+s24_23/Q2(d)(i)  |  9701/23 M/J 2024 Q2(d)(i)  |  3 分
+考纲  12.1 · 8.3
+考法  写NO₂氧化SO₂、NO被O₂氧化再生NO₂两式，补SO₃与水成酸。
+
+[共用条件 · QP 4, 6]
+2 N₂(g) reacts with H₂(g) in the Haber process, as shown in reaction 1.
+reaction 1 N₂(g) + 3H₂(g) ⇌ 2NH₃(g) ΔH = –x kJ mol⁻¹
+Table 2.1 shows the different conditions used to produce three equilibrium mixtures, A, B and C.
+Table 2.1
+A B C
+initial molar ratio of N₂ : H₂ added 1 : 3 1 : 3 1 : 3
+temperature / °C 500 500 1000
+pressure / atm 1000 1000 1000
+iron present in mixture no yes no
+percentage yield of NH₃(g) at equilibrium 58 x y
+(d) When oxides of nitrogen escape into the atmosphere they may be involved in:
+• formation of acid rain from sulfur dioxide
+• formation of photochemical smog.
+
+[QP 6]
+(i) Identify the role of NO and NO₂ in the formation of H₂SO₄ from SO₂ in the atmosphere to
+produce acid rain.
+Use relevant equations to support your answer.
+… [3]
+
+[P2 评分标准 · MS 7]
+2(d)(i) M1 catalyst 〔3〕
+M2 2 equations to show the catalytic activity of NO2 in formation of SO3 from SO2
+· SO2 + NO2 → NO + SO3
+· 2NO + O2 → 2NO2
+M3 describe production of H2SO4 from SO3 and water (can be shown in an equation).
+SO3 then reacts with (rain)water / moisture / water vapour to make sulfuric acid / H2SO4 OR SO3 + H2O → H2SO4
+
+页图  pages/s24_23/qp04.png  pages/s24_23/qp06.png  pages/s24_23/ms07.png
+
+────────────────────────────────────────────────────────────────────
+s24_23/Q2(d)(ii)  |  9701/23 M/J 2024 Q2(d)(ii)  |  2 分
+考纲  12.1
+考法  NOₓ与未燃烃作用生成PAN，引起光化学烟雾。
+
+[共用条件 · QP 4, 6]
+2 N₂(g) reacts with H₂(g) in the Haber process, as shown in reaction 1.
+reaction 1 N₂(g) + 3H₂(g) ⇌ 2NH₃(g) ΔH = –x kJ mol⁻¹
+Table 2.1 shows the different conditions used to produce three equilibrium mixtures, A, B and C.
+Table 2.1
+A B C
+initial molar ratio of N₂ : H₂ added 1 : 3 1 : 3 1 : 3
+temperature / °C 500 500 1000
+pressure / atm 1000 1000 1000
+iron present in mixture no yes no
+percentage yield of NH₃(g) at equilibrium 58 x y
+(d) When oxides of nitrogen escape into the atmosphere they may be involved in:
+• formation of acid rain from sulfur dioxide
+• formation of photochemical smog.
+
+[QP 6]
+(ii) Outline how NO and NO₂ may contribute to the formation of photochemical smog.
+… [2]
+
+[P2 评分标准 · MS 7]
+2(d)(ii) M1 unburned hydrocarbons combine with NO and / NO2 〔2〕
+M2 to form PAN / peroxyac(et)yl nitrate
+
+页图  pages/s24_23/qp04.png  pages/s24_23/qp06.png  pages/s24_23/ms07.png
+
+────────────────────────────────────────────────────────────────────
+s24_23/Q3(a)  |  9701/23 M/J 2024 Q3(a)  |  2 分
+考纲  5.1
+考法  标准态H₂(g)与½O₂(g)生成1 mol液态水，注意水的状态。
+
+[QP 7]
+3 (a) Write an equation to show the reaction for the standard enthalpy change of formation of H₂O.
+Include state symbols.
+… [2]
+
+[P2 评分标准 · MS 8]
+3(a) H2 (g) + ½O2 (g) → H2O(l) 〔2〕
+M1 correct equation only
+M2 correct state symbols based on this equation
+
+页图  pages/s24_23/qp07.png  pages/s24_23/ms08.png
+
+────────────────────────────────────────────────────────────────────
+s24_23/Q3(b)  |  9701/23 M/J 2024 Q3(b)  |  2 分
+考纲  5.2
+考法  B₂O₃与2NH₃生成2BN和3H₂O，四个生成焓均要带系数，净值+230 kJ mol⁻¹。
+
+[QP 7]
+(b) Water is one of the products in the reaction of B₂O₃ and NH₃, as shown in reaction 2.
+reaction 2 B₂O₃ + 2NH₃ → 2BN + 3H₂O
+Table 3.1 shows information about the standard enthalpy change of formation, ΔH o, of some
+f
+substances.
+Table 3.1
+substance ΔH o / kJ mol⁻¹
+f
+B₂O₃ –1264
+NH₃ – 46
+BN –134
+H₂O –286
+Calculate the enthalpy change, ∆H, for reaction 2 using the data from Table 3.1.
+∆H = … kJ mol⁻¹ [2]
+
+[P2 评分标准 · MS 8]
+3(b) ∆H = –(–1264) – (2 × –46) + (2 × –134) + (3 × –286) = (+)230 kJ mol⁻¹ 〔2〕
+M1 correct expression in terms of all 4 enthalpy changes of formation AND correct stoichiometry (as described in given
+equation)
+M2 correct calculation based on figures given
+
+页图  pages/s24_23/qp07.png  pages/s24_23/ms08.png
+
+────────────────────────────────────────────────────────────────────
+s24_23/Q3(c)(i)  |  9701/23 M/J 2024 Q3(c)(i)  |  1 分
+考纲  4.2
+考法  极硬且高熔点的碳化硼判作巨型共价晶体。
+
+[共用条件 · QP 8]
+(c) Boron carbide is a hard crystalline solid that has a melting point greater than 2000 °C.
+
+[QP 8]
+(i) Suggest the structure and bonding in boron carbide.
+… [1]
+
+[P2 评分标准 · MS 8]
+3(c)(i) giant (molecular and) covalent 〔1〕
+
+页图  pages/s24_23/qp08.png  pages/s24_23/ms08.png
+
+────────────────────────────────────────────────────────────────────
+s24_23/Q3(c)(ii)  |  9701/23 M/J 2024 Q3(c)(ii)  |  2 分
+考纲  2.3
+考法  按100 g取B 78.26 g，余量为C，分别除相对原子质量得4∶1，即B₄C。
+
+[共用条件 · QP 8]
+(c) Boron carbide is a hard crystalline solid that has a melting point greater than 2000 °C.
+
+[QP 8]
+(ii) 100 g of pure boron carbide contains 78.26 g of boron.
+Calculate the empirical formula of boron carbide.
+Show your working.
+empirical formula of boron carbide … [2]
+
+[P2 评分标准 · MS 8]
+3(c)(ii) M1 give correct expression or calculate mol B compared to mol C 〔2〕
+78.26 / 10.8 (= 7.246 / 7.25 mol B) AND 21.74 / 12 (=1.81(2) mol C)
+M2 Find B : C ratio AND use this to state empirical formula
+7.246 to 7.25 / 1.817 to 1.82 = 3.99 to 3.98 mol B : 1 mol C
+(so) B4C OR CB4
+
+页图  pages/s24_23/qp08.png  pages/s24_23/ms08.png
+
+────────────────────────────────────────────────────────────────────
+s24_23/Q4(a)  |  9701/23 M/J 2024 Q4(a)  |  2 分
+考纲  3.7 · 3.4 · 3.2
+考法  NH₄Cl中离子间标电荷，铵根四个N–H中一对成键电子都来自N。
+
+[QP 9]
+4 (a) NH₃(g) reacts with HCl (g) to produce NH₄Cl (s), as shown.
+NH₃(g) + HCl (g) → NH₄Cl (s)
+Draw a diagram to show the ionic, covalent and coordinate bonding present in a formula unit
+of NH₄Cl .
+[2]
+
+[P2 评分标准 · MS 9]
+4(a) 〔2〕
+OR
+Correct representation or label showing
+M1 (ionic bond between) NH4+ and Cl⁻ AND 4 N—H covalent bonds OR 4 shared pairs of electrons in NH4
+M2 1 N—H coordinate bond OR arrow on bond/line in correct direction or only 1 bonding pair using the same symbol for
+electrons1
+
+页图  pages/s24_23/qp09.png  pages/s24_23/ms09.png
+
+────────────────────────────────────────────────────────────────────
+s24_23/Q4(b)(i)  |  9701/23 M/J 2024 Q4(b)(i)  |  1 分
+考纲  7.2 · 12.1
+考法  NH₄⁺向OH⁻给出质子，反应类型为酸碱反应。
+
+[共用条件 · QP 9]
+(b) An exothermic reaction occurs when NH₄⁺(aq) is added to OH⁻(aq).
+
+[QP 9]
+(i) Identify the type of reaction.
+… [1]
+
+[P2 评分标准 · MS 9]
+4(b)(i) acid–base reaction 〔1〕
+
+页图  pages/s24_23/qp09.png  pages/s24_23/ms09.png
+
+────────────────────────────────────────────────────────────────────
+s24_23/Q4(b)(ii)  |  9701/23 M/J 2024 Q4(b)(ii)  |  1 分
+考纲  7.2 · 12.1
+考法  净离子式NH₄⁺+OH⁻→NH₃+H₂O，注意电荷抵消。
+
+[共用条件 · QP 9]
+(b) An exothermic reaction occurs when NH₄⁺(aq) is added to OH⁻(aq).
+
+[QP 9]
+(ii) Construct an ionic equation for the reaction of NH₄⁺ and OH⁻.
+… [1]
+
+[P2 评分标准 · MS 9]
+4(b)(ii) NH4+ + OH⁻ → NH3 + H2O 〔1〕
+
+页图  pages/s24_23/qp09.png  pages/s24_23/ms09.png
+
+────────────────────────────────────────────────────────────────────
+s24_23/Q4(c)(i)  |  9701/23 M/J 2024 Q4(c)(i)  |  1 分
+考纲  13.2 · 15.1
+考法  NH₃与OH⁻均以孤对进攻缺电子的碳，角色是亲核试剂。
+
+[共用条件 · QP 9]
+(c) Substitution reactions of NH₃ and OH⁻ with halogenoalkanes both involve a lone pair of
+electrons.
+
+[QP 9]
+(i) Name the role of NH₃ and OH⁻ in these reactions.
+… [1]
+
+[P2 评分标准 · MS 9]
+4(c)(i) nucleophile 〔1〕
+
+页图  pages/s24_23/qp09.png  pages/s24_23/ms09.png
+
+────────────────────────────────────────────────────────────────────
+s24_23/Q4(c)(ii)  |  9701/23 M/J 2024 Q4(c)(ii)  |  1 分
+考纲  15.1 · 3.1
+考法  OH⁻的负电荷可增强对Cδ⁺的吸引，MS也接受以N电负性较低解释NH₃的给电子能力。
+
+[共用条件 · QP 9]
+(c) Substitution reactions of NH₃ and OH⁻ with halogenoalkanes both involve a lone pair of
+electrons.
+
+[QP 9]
+(ii) Suggest which species, NH₃ or OH⁻, is more reactive during these reactions. Explain
+your answer.
+… [1]
+
+[P2 评分标准 · MS 9]
+4(c)(ii) OH⁻ (more reactive because) negatively charged species more attracted to halogenoalkane and / or Cδ⁺ and / or 〔1〕
+intermediate and / or C⁺
+OR NH3 (more reactive because) N electrons less tightly held
+OR N is more able to donate (lp) electrons (to make the covalent bond)
+OR N is less electronegative
+ORA
+
+页图  pages/s24_23/qp09.png  pages/s24_23/ms09.png
+
+────────────────────────────────────────────────────────────────────
+s24_23/Q4(d)  |  9701/23 M/J 2024 Q4(d)  |  2 分
+考纲  15.1 · 5.1
+考法  SN2按题设较慢，同起终点只画一个峰，峰高超过原SN1两峰。
+
+[QP 10]
+(d) When 2-bromo-2-methylpropane reacts with OH⁻, two mechanisms, SN1 and SN2, both
+occur. The SN2 mechanism has a slower rate.
+Fig. 4.1 shows the reaction pathway diagram for the SN1 mechanism.
+Sketch a graph on Fig. 4.1 to show the reaction pathway for the SN2 mechanism.
+-1 reactants
+energy/kJ mol
+intermediate
+products
+progress of reaction
+Fig. 4.1
+[2]
+
+[P2 评分标准 · MS 10]
+4(d) 〔2〕
+M1 same start energy and finishing energy AND single hump
+M2 transition state / activation energy shown in answer is higher than both transition state energies shown in reaction profile
+(as the reaction is slower)
+
+页图  pages/s24_23/qp10.png  pages/s24_23/ms10.png
+
+────────────────────────────────────────────────────────────────────
+s24_23/Q4(e)(i)  |  9701/23 M/J 2024 Q4(e)(i)  |  3 分
+考纲  15.1 · 19.1
+考法  溴代物异裂后NH₃以孤对进攻C⁺，脱质子时N–H键电子回N。
+
+[QP 10]
+(e) (i) Complete Fig. 4.2 to show the mechanism for the SN1 reaction that occurs when
+CH₃CHBrC₂H₅ reacts with NH₃ to produce CH₃CH(NH₂)C₂H₅.
+Include charges, dipoles, lone pairs of electrons and curly arrows, as appropriate.
+H H H H
+Br C C₂H₅ C⁺ C₂H₅ H N⁺ C C₂H₅
+CH₃ CH₃ H CH₃
+H
+H₂N C C₂H₅
+CH₃
+Fig. 4.2
+[3]
+
+[P2 评分标准 · MS 10]
+4(e)(i) 〔3〕
+M1 dipole and correct arrow on C—Br of 2-bromobutane
+M2 lone pair on NH3 attacking C(+) of the intermediate drawn
+M3 curly arrow showing bond between N—H breaking and pointing towards the N
+
+页图  pages/s24_23/qp10.png  pages/s24_23/ms10.png
+
+────────────────────────────────────────────────────────────────────
+s24_23/Q4(e)(ii)  |  9701/23 M/J 2024 Q4(e)(ii)  |  1 分
+考纲  19.1 · 15.1
+考法  另一分子NH₃接受质子，副产物为NH₄Br。
+
+[QP 11]
+(ii) Identify the inorganic product that forms in the reaction in Fig. 4.2.
+… [1]
+
+[P2 评分标准 · MS 10]
+4(e)(ii) NH4Br / ammonium bromide 〔1〕
+
+页图  pages/s24_23/qp11.png  pages/s24_23/ms10.png
+
+────────────────────────────────────────────────────────────────────
+s24_23/Q4(e)(iii)  |  9701/23 M/J 2024 Q4(e)(iii)  |  1 分
+考纲  13.1 · 19.1
+考法  确定四碳链与氨基位置，命名butan-2-amine。
+
+[QP 11]
+(iii) Give the systematic name for the organic product CH₃CH(NH₂)C₂H₅.
+… [1]
+
+[P2 评分标准 · MS 10]
+4(e)(iii) butan-2-amine OR butyl-2-amine 〔1〕
+
+页图  pages/s24_23/qp11.png  pages/s24_23/ms10.png
+
+────────────────────────────────────────────────────────────────────
+s24_23/Q4(f)(i)  |  9701/23 M/J 2024 Q4(f)(i)  |  1 分
+考纲  15.1
+考法  C–Br异裂得到(CH₃)₃C⁺，正电荷在中心碳。所附MS结构栏空白。
+
+[QP 11]
+(f) (i) Complete Table 4.1 by drawing the structural formula of the intermediate that is formed
+when 2-bromo-2-methylpropane reacts in an SN1 reaction.
+Table 4.1
+2-bromobutane 2-bromo-2-methylpropane
+H
+structural formula of
+intermediate in S 1 C⁺ C2H5
+N
+reaction
+CH₃
+[1]
+
+[MS 答案栏缺图 · 结构按题面推导 · MS 10]
+4(f)(i) 〔1〕
+[按 QP 推导] (CH₃)₃C⁺，正电荷标在连三个甲基的碳上。
+
+页图  pages/s24_23/qp11.png  pages/s24_23/ms10.png
+
+────────────────────────────────────────────────────────────────────
+s24_23/Q4(f)(ii)  |  9701/23 M/J 2024 Q4(f)(ii)  |  2 分
+考纲  15.1
+考法  三个烷基供电子稳定叔碳正离子，故叔溴代物比仲溴代物更偏向SN1。
+
+[QP 11]
+(ii) Identify the halogenoalkane in Table 4.1 that has the greater tendency to react using the
+SN1 mechanism. Explain your answer.
+… [2]
+
+[P2 评分标准 · MS 10]
+4(f)(ii) M1 2-bromo-2-methylpropane AND more stable carbocation / C⁺ 〔2〕
+M2 alkyl groups have an inductive effect (of alkyl groups)
+AND 2-bromo-2-methylpropane has more / most alkyl groups attached (to C⁺) / carbocation contains more alkyl groups
+
+页图  pages/s24_23/qp11.png  pages/s24_23/ms10.png
+
+────────────────────────────────────────────────────────────────────
+s24_23/Q5(a)  |  9701/23 M/J 2024 Q5(a)  |  1 分
+考纲  14.2
+考法  冷稀KMnO₄一步将环己烯变成邻二醇。
+
+[QP 12]
+5 (a) M reacts to form R by the addition of one reagent, as shown in Fig. 5.1.
+M R
+HO
+reagent
+HO
+Fig. 5.1
+Identify the reagent and conditions for this reaction.
+… [1]
+
+[P2 评分标准 · MS 11]
+5(a) cold dilute KMnO4 OR cold dilute potassium manganate(VII) 〔1〕
+
+页图  pages/s24_23/qp12.png  pages/s24_23/ms11.png
+
+────────────────────────────────────────────────────────────────────
+s24_23/Q5(b)(i)  |  9701/23 M/J 2024 Q5(b)(i)  |  2 分
+考纲  21.1 · 14.2 · 15.1
+考法  先Br₂避光亲电加成，再以热水溶NaOH将两个Br换为OH。
+
+[共用条件 · QP 12]
+(b) R is also made from M by two steps, as shown in Fig. 5.2.
+M Q R
+Br HO
+step 1 step 2
+Br HO
+Fig. 5.2
+
+[QP 12]
+(i) Identify the reagents and conditions for steps 1 and 2 in Fig. 5.2.
+step 1 …
+step 2 …
+[2]
+
+[P2 评分标准 · MS 11]
+5(b)(i) step 1 …..Br2 (in the dark) 〔2〕
+step 2 …..NaOH(aq) + heat
+
+页图  pages/s24_23/qp12.png  pages/s24_23/ms11.png
+
+────────────────────────────────────────────────────────────────────
+s24_23/Q5(b)(ii)  |  9701/23 M/J 2024 Q5(b)(ii)  |  1 分
+考纲  14.2
+考法  题问第一步加Br₂机理，写electrophilic addition。
+
+[共用条件 · QP 12]
+(b) R is also made from M by two steps, as shown in Fig. 5.2.
+M Q R
+Br HO
+step 1 step 2
+Br HO
+Fig. 5.2
+
+[QP 12]
+(ii) Name the mechanism for step 1 in Fig. 5.2.
+… [1]
+
+[P2 评分标准 · MS 11]
+5(b)(ii) electrophilic addition 〔1〕
+
+页图  pages/s24_23/qp12.png  pages/s24_23/ms11.png
+
+────────────────────────────────────────────────────────────────────
+s24_23/Q5(c)  |  9701/23 M/J 2024 Q5(c)  |  2 分
+考纲  22.1
+考法  C–H吸收在两者都有，R新增的是约3200–3600 cm⁻¹的醇O–H宽峰。
+
+[QP 13]
+(c) The infrared spectrum of R is shown in Fig. 5.3.
+100
+80
+transmittance 60
+/%
+40
+20
+0
+4000 3500 3000 2500 2000 1500 1000 500
+wavenumber/cm⁻¹
+Fig. 5.3
+Table 5.1
+bond functional groups containing the bond characteristic infrared absorption range
+(in wavenumbers)/cm⁻¹
+C–O hydroxy, ester 1040–1300
+C=C aromatic compound, alkene 1500–1680
+C=O amide 1640–1690
+carbonyl, carboxyl 1670–1740
+ester 1710–1750
+C≡N nitrile 2200–2250
+C–H alkane 2850–2950
+N–H amine, amide 3300–3500
+O–H carboxyl 2500–3000
+hydroxy 3200–3650
+Use the absorptions in the region above 1500 cm⁻¹ in Table 5.1 when answering this question.
+• Add F to Fig. 5.3 to identify the peak that is present in an infrared spectrum of both Q
+and R. Identify the bond that corresponds to the absorption for F.
+• Add G to Fig. 5.3 to identify the peak that is not present in an infrared spectrum of Q.
+Identify the bond that corresponds to the absorption for G.
+[2]
+
+[P2 评分标准 · MS 11]
+5(c) 〔2〕
+G
+F
+M1 peak shown around 2850–2950 labelled F AND (corresponds to) C—H
+M2 peak shown around 3200–3600 labelled G AND (corresponds to) O—H (in hydroxy(l) / alcohol)
+
+页图  pages/s24_23/qp13.png  pages/s24_23/ms11.png
+
+────────────────────────────────────────────────────────────────────
+s24_23/Q5(d)(i)  |  9701/23 M/J 2024 Q5(d)(i)  |  1 分
+考纲  19.2 · 15.1
+考法  环上相邻两个Br各换成–C≡N，W为环己烷-1,2-二甲腈，共8个碳。原MS结构栏空白。
+
+[共用条件 · QP 14]
+(d) Y is made from Q in a three-step reaction.
+Q W X
+Br OH
+O
+step 1 step 2 HO
+Br
+KCN in O
+ethanol/
+heat
+step 3 reducing
+agent Z
+Y
+OH
+HO
+Fig. 5.4
+
+[QP 14]
+(i) Draw the structure of W in the box in Fig. 5.4. [1]
+
+[MS 答案栏缺图 · 结构按题面推导 · MS 11]
+5(d)(i) 〔1〕
+W =
+[按 QP 图 5.4 推导] W = 1,2-dicyanocyclohexane，环己烷相邻两碳各连一个 –C≡N。
+
+页图  pages/s24_23/qp14.png  pages/s24_23/ms11.png
+
+────────────────────────────────────────────────────────────────────
+s24_23/Q5(d)(ii)  |  9701/23 M/J 2024 Q5(d)(ii)  |  1 分
+考纲  19.2
+考法  腈用盐酸水解，氮以NH₄Cl形式存在。
+
+[共用条件 · QP 14]
+(d) Y is made from Q in a three-step reaction.
+Q W X
+Br OH
+O
+step 1 step 2 HO
+Br
+KCN in O
+ethanol/
+heat
+step 3 reducing
+agent Z
+Y
+OH
+HO
+Fig. 5.4
+
+[QP 14]
+(ii) In step 2, W is heated with HCl (aq) to produce X and an inorganic product.
+Identify the formula of the inorganic product.
+… [1]
+
+[P2 评分标准 · MS 11]
+5(d)(ii) NH4Cl 〔1〕
+
+页图  pages/s24_23/qp14.png  pages/s24_23/ms11.png
+
+────────────────────────────────────────────────────────────────────
+s24_23/Q5(d)(iii)  |  9701/23 M/J 2024 Q5(d)(iii)  |  1 分
+考纲  18.1 · 2.3
+考法  两个–COOH还原为–CH₂OH总耗8[H]，生成C₈H₁₆O₂和2H₂O。
+
+[共用条件 · QP 14]
+(d) Y is made from Q in a three-step reaction.
+Q W X
+Br OH
+O
+step 1 step 2 HO
+Br
+KCN in O
+ethanol/
+heat
+step 3 reducing
+agent Z
+Y
+OH
+HO
+Fig. 5.4
+
+[QP 14]
+(iii) In step 3, X reacts with reducing agent Z to produce Y.
+Complete the equation for the reaction of X with Z.
+Use a molecular formula to represent the organic product.
+Use [H] to represent one atom of hydrogen from Z.
+…… C₈H₁₂O₄ + ……[H] … [1]
+
+[P2 评分标准 · MS 11]
+5(d)(iii) C8H12O4 + 8[H] → C8H16O2 + 2H2O 〔1〕
+
+页图  pages/s24_23/qp14.png  pages/s24_23/ms11.png
+
+────────────────────────────────────────────────────────────────────
+s24_23/Q5(d)(iv)  |  9701/23 M/J 2024 Q5(d)(iv)  |  1 分
+考纲  18.1
+考法  羧酸还原至伯醇选LiAlH₄，NaBH₄不能完成此步。
+
+[共用条件 · QP 14]
+(d) Y is made from Q in a three-step reaction.
+Q W X
+Br OH
+O
+step 1 step 2 HO
+Br
+KCN in O
+ethanol/
+heat
+step 3 reducing
+agent Z
+Y
+OH
+HO
+Fig. 5.4
+
+[QP 14]
+(iv) Identify Z.
+… [1]
+
+[P2 评分标准 · MS 11]
+5(d)(iv) LiAlH4 〔1〕
+
+页图  pages/s24_23/qp14.png  pages/s24_23/ms11.png

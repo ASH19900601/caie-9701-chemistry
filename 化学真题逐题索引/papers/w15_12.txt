@@ -1,0 +1,831 @@
+9701/12 O/N 2015  |  P1  |  40 marks on QP
+QP  pdf/9701_w15_qp_12.pdf
+MS  pdf/9701_w15_ms_12.pdf
+题卷与 MS 由 PDF 文本层转写。结构式、弯箭头、上下标、分式、图谱及表格位置请核对页图。
+页码从 1 开始。页图路径相对索引根目录。〔数字〕为 MS 分值栏，题面分数保留原印刷值。
+
+────────────────────────────────────────────────────────────────────
+w15_12/Q1  |  9701/12 O/N 2015 Q1  |  1 分
+考纲  3.2
+考法  单质中排除阴阳离子间成键
+
+[QP 2]
+1 Which type of bonding is never found in elements?
+A covalent
+B ionic
+C metallic
+D van der Waals’ forces
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/w15_12/qp02.png  pages/w15_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w15_12/Q2  |  9701/12 O/N 2015 Q2  |  1 分
+考纲  2.3
+考法  三氯化砷和硼氢化钠按元素守恒配平
+
+[QP 2]
+2 Arsenic chloride, AsCl3, reacts with sodium borohydride, NaBH4.
+pAsCl3 + qNaBH4 → rAsH3 + sNaCl + tBCl3
+What are the numbers p, q, r, s and t when this equation is balanced correctly?
+p q r s t
+A 2 3 2 3 1
+B 3 3 3 3 2
+C 4 3 4 3 3
+D 4 4 4 4 3
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/w15_12/qp02.png  pages/w15_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w15_12/Q3  |  9701/12 O/N 2015 Q3  |  1 分
+考纲  4.2
+考法  用熔融导电性和水解区分三类晶体
+
+[QP 2]
+3 Three substances have the physical properties shown in the table.
+melting point boiling point conductivity conductivity conductivity
+substance /°C /°C (solid) (liquid) (aqueous)
+U 420 907 good good insoluble
+V 993 1695 poor good good
+W –70 58 poor poor hydrolyses, resulting
+solution conducts well
+What could be the identities of U, V and W?
+U V W
+A Na KCl SiCl4
+B Na NaF C2H5Br
+C Zn KCl HCl
+D Zn NaF SiCl4
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/w15_12/qp02.png  pages/w15_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w15_12/Q4  |  9701/12 O/N 2015 Q4  |  1 分
+考纲  4.1
+考法  恒温连通容器按总体积重算气压
+
+[QP 3]
+4 Flask X contains 5dm³ of helium at 12kPa pressure and flask Y contains 10dm³ of neon at 6kPa
+pressure.
+If the flasks are connected at constant temperature, what is the final pressure?
+A 8kPa B 9kPa C 10kPa D 11kPa
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/w15_12/qp03.png  pages/w15_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w15_12/Q5  |  9701/12 O/N 2015 Q5  |  1 分
+考纲  2.3
+考法  由碳化钙离子电荷推水解生成乙炔
+
+[QP 3]
+5 Calcium forms an ionic compound with carbon, called calcium carbide. The oxidation number of
+carbon in calcium carbide is –1.
+Calcium carbide is readily hydrolysed by water giving two products only.
+What could be the formulae of calcium carbide and the two products of hydrolysis?
+calcium carbide products
+A Ca2C CaO and C2H4
+B Ca2C Ca(OH)2 and C2H2
+C CaC2 CaO and C2H4
+D CaC2 Ca(OH)2 and C2H2
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/w15_12/qp03.png  pages/w15_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w15_12/Q6  |  9701/12 O/N 2015 Q6  |  1 分
+考纲  5.1
+考法  经气态原子路径断键能减成键能
+
+[QP 3]
+6 Hess’ law may be used to determine enthalpy changes using average bond energies, as shown
+in the diagram.
+isolated gaseous atoms
+U V
+W
+reactants products
+U is the sum of the average bond energies of the reactants, and V is the sum of the average
+bond energies of the products.
+For the reaction shown below, which expression will give a value for W, the enthalpy change of
+combustion of methane?
+CH4 + 2O2 → CO2 + 2H2O
+A U – V B U + V C 2(U – V) D V – U
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/w15_12/qp03.png  pages/w15_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w15_12/Q7  |  9701/12 O/N 2015 Q7  |  1 分
+考纲  X
+考法  铜精炼及铝电解分别写阳极氧化式
+
+[QP 4]
+7 The process of electrolysis can be used to purify copper, and to extract aluminium from an
+aluminium oxide/cryolite mixture.
+What are the reactions at the anode in each of these processes?
+purification of copper extraction of aluminium
+A Cu²⁺ + 2e⁻ → Cu 2O²⁻ → O2 + 4e⁻
+B Cu²⁺ + 2e⁻ → Cu 4OH⁻ → O2 + 2H2O + 4e⁻
+C Cu → Cu²⁺ + 2e⁻ 2O²⁻ → O2 + 4e⁻
+D Cu → Cu²⁺ + 2e⁻ 4OH⁻ → O2 + 2H2O + 4e⁻
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/w15_12/qp04.png  pages/w15_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w15_12/Q8  |  9701/12 O/N 2015 Q8  |  1 分
+考纲  7.1
+考法  甲烷蒸汽重整低压高温增氢
+
+[QP 4]
+8 Hydrogen can be obtained by reacting methane with steam.
+CH4(g) + H2O(g) ⇌ CO(g) + 3H2(g) ΔHo = +210kJmol⁻¹
+Which conditions of pressure and temperature will give the greatest equilibrium yield of hydrogen?
+pressure temperature
+A high high
+B high low
+C low high
+D low low
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/w15_12/qp04.png  pages/w15_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w15_12/Q9  |  9701/12 O/N 2015 Q9  |  1 分
+考纲  7.1
+考法  一氧化氮氧化两种氮氧化物分压平方
+
+[QP 4]
+9 Nitrogen monoxide reacts with oxygen in a reversible reaction according to the equation shown
+below.
+2NO(g) + O2(g) ⇌ 2NO2(g)
+The partial pressures of each of the components in an equilibrium mixture are shown in the table.
+partial pressure NO/kPa partial pressure O2/kPa partial pressure NO2/kPa
+10 30 20
+What is the numerical value of the equilibrium constant, Kp, for this equilibrium?
+A 6.67 × 10⁻² B 1.33 × 10⁻¹ C 7.50 D 15.0
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/w15_12/qp04.png  pages/w15_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w15_12/Q10  |  9701/12 O/N 2015 Q10  |  1 分
+考纲  8.2
+考法  六氟化硫分解焓等于正逆能垒差
+
+[QP 5]
+10 The decomposition reaction SF6(g) → SF4(g) + F2(g) can be described by the reaction
+pathway diagram shown.
+Y
+X SF₄(g) + F₂(g)
+energy
+SF₆(g)
+extent of reaction
+What are the values of ΔHo and Ea for this reaction?
+ΔHo Ea
+A X X + Y
+B X Y
+C X – Y X
+D Y – X X
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/w15_12/qp05.png  pages/w15_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w15_12/Q11  |  9701/12 O/N 2015 Q11  |  1 分
+考纲  8.2
+考法  降温减少有效碰撞而活化能不变
+
+[QP 5]
+11 Which row correctly describes what happens when the temperature of a chemical reaction is
+decreased?
+activation energy number of
+(Ea) successful collisions
+A decreases decreases
+B decreases increases
+C remains the same decreases
+D remains the same increases
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/w15_12/qp05.png  pages/w15_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w15_12/Q12  |  9701/12 O/N 2015 Q12  |  1 分
+考纲  10.1
+考法  二族向下碳酸盐愈难热解
+
+[QP 5]
+12 Which property decreases on descending Group II?
+A radius of the cation, M²⁺
+B reactivity of the element with water
+C shielding of outermost electrons
+D the ease of thermal decomposition of the carbonates, MCO3
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/w15_12/qp05.png  pages/w15_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w15_12/Q13  |  9701/12 O/N 2015 Q13  |  1 分
+考纲  2.4
+考法  硝酸钡和铝按配平系数算气量
+
+[QP 6]
+13 Use of the Data Booklet is relevant to this question.
+The reaction between aluminium powder and anhydrous barium nitrate is used as the propellant
+in some fireworks. The metal oxides and nitrogen are the only products.
+Which volume of nitrogen, measured under room conditions, is produced when 0.783g of
+anhydrous barium nitrate reacts with an excess of aluminium?
+A 46.8cm³ B 72.0cm³ C 93.6cm³ D 144cm³
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/w15_12/qp06.png  pages/w15_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w15_12/Q14  |  9701/12 O/N 2015 Q14  |  1 分
+考纲  9.2
+考法  氯化钠溶水中性其余氯化物比较水解
+
+[QP 6]
+14 Which chloride of a Period 3 element dissolves in water to form a solution with a pH of 7?
+A aluminium chloride
+B phosphorus(V) chloride
+C silicon(IV) chloride
+D sodium chloride
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/w15_12/qp06.png  pages/w15_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w15_12/Q15  |  9701/12 O/N 2015 Q15  |  1 分
+考纲  9.1
+考法  铝导电较强但第一电离能比镁低
+
+[QP 6]
+15 Use of the Data Booklet is relevant to this question.
+Which row correctly compares the electrical conductivity and first ionisation energy of magnesium
+and aluminium?
+higher electrical higher first
+conductivity ionisation energy
+A aluminium aluminium
+B aluminium magnesium
+C magnesium aluminium
+D magnesium magnesium
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/w15_12/qp06.png  pages/w15_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w15_12/Q16  |  9701/12 O/N 2015 Q16  |  1 分
+考纲  X
+考法  盐水电解按氯氢和碱比例换算质量
+
+[QP 7]
+16 Use of the Data Booklet is relevant to this question.
+Brine is concentrated aqueous sodium chloride.
+In the commercial electrolysis of brine, the products are chlorine, hydrogen and sodium
+hydroxide.
+What is the maximum yield of each of these products when 58.5kg of sodium chloride are
+electrolysed as brine?
+yield of yield of yield of sodium
+chlorine/kg hydrogen/kg hydroxide/kg
+A 35.5 1 40
+B 35.5 2 40
+C 71 1 40
+D 71 2 80
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/w15_12/qp07.png  pages/w15_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w15_12/Q17  |  9701/12 O/N 2015 Q17  |  1 分
+考纲  11.3
+考法  浓硫酸能氧化碘离子但不能氧化氯离子
+
+[QP 7]
+17 A student observed the reactions when sodium chloride and sodium iodide were each reacted
+separately with concentrated sulfuric acid and with concentrated phosphoric acid. Some
+observations are recorded in the table.
+sodium chloride sodium iodide
+conc. H2SO4 colourless acidic gas formed purple vapour formed
+conc. H3PO4 colourless acidic gas formed colourless acidic gas formed
+Which deduction can be made from these observations?
+A Concentrated phosphoric acid is a stronger oxidising agent than concentrated sulfuric acid.
+B Concentrated phosphoric acid is a stronger oxidising agent than iodine.
+C Concentrated sulfuric acid is a stronger oxidising agent than chlorine.
+D Concentrated sulfuric acid is a stronger oxidising agent than iodine.
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/w15_12/qp07.png  pages/w15_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w15_12/Q18  |  9701/12 O/N 2015 Q18  |  1 分
+考纲  11.3
+考法  混合银盐加浓氨只余黄色碘化银
+
+[QP 7]
+18 A white powder is a mixture of sodium chloride and sodium iodide. It is dissolved in water in a
+test-tube. Excess aqueous silver nitrate is added to the test-tube. A precipitate, X, is observed.
+Excess concentrated ammonia is then added to the test-tube containing X. After the test-tube has
+been shaken, a precipitate, Y, is observed.
+Which statement about X or Y is correct?
+A X is a pure white colour.
+B X is pure silver iodide.
+C Y is pure silver chloride.
+D Y is yellow.
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/w15_12/qp07.png  pages/w15_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w15_12/Q19  |  9701/12 O/N 2015 Q19  |  1 分
+考纲  12.1
+考法  铵盐加碱由氨气量反推硝酸铵
+
+[QP 8]
+19 Use of the Data Booklet is relevant to this question.
+4.70g of an ammonium salt is heated with excess aqueous sodium hydroxide. The volume of
+ammonia gas given off, measured at room temperature and pressure, is 1.41dm³.
+Which ammonium salt was used?
+A ammonium bromide (Mr = 97.9)
+B ammonium carbonate (Mr = 96)
+C ammonium nitrate (Mr = 80)
+D ammonium sulfate (Mr = 132.1)
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/w15_12/qp08.png  pages/w15_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w15_12/Q20  |  9701/12 O/N 2015 Q20  |  1 分
+考纲  18.2
+考法  丁酸和乙醇酯化按酸醇来源命名
+
+[QP 8]
+20 Which ester is formed when the alcohol CH3CH2OH is reacted with CH3CH2CH2CO2H?
+A butyl ethanoate
+B ethyl butanoate
+C ethyl propanoate
+D propyl ethanoate
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/w15_12/qp08.png  pages/w15_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w15_12/Q21  |  9701/12 O/N 2015 Q21  |  1 分
+考纲  13.4
+考法  邻二氯丙烷中间碳连四种基团
+
+[QP 8]
+21 Which compound shows optical isomerism?
+A 2-chloropropane
+B 1,2-dichloropropane
+C 1,3-dichloropropane
+D 2,2-dichloropropane
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/w15_12/qp08.png  pages/w15_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w15_12/Q22  |  9701/12 O/N 2015 Q22  |  1 分
+考纲  17.1 · 18.1
+考法  甲酸和丙醛都能还原斐林试剂
+
+[QP 8]
+22 Methanoic acid, HCO2H, has acidic properties similar to those of other carboxylic acids. In
+addition it can be oxidised by the same oxidising agents that are capable of oxidising aldehydes.
+Which pair consists of two compounds that will give the same observations with Fehling’s
+reagent?
+A HCO2H and CH3CO2H
+B HCO2H and CH3CO2CH3
+C HCO2H and CH3CH2COCH3
+D HCO2H and CH3CH2CHO
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/w15_12/qp08.png  pages/w15_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w15_12/Q23  |  9701/12 O/N 2015 Q23  |  1 分
+考纲  13.2 · 14.2 · 17.1
+考法  烯酮双键亲电加成而羰基亲核加成
+
+[QP 9]
+23 Compound Q can be made from propanone.
+O
+Q
+Which types of reaction will Q undergo?
+A nucleophilic addition and electrophilic addition
+B nucleophilic addition and nucleophilic substitution
+C nucleophilic addition only
+D nucleophilic substitution and electrophilic addition
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/w15_12/qp09.png  pages/w15_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w15_12/Q24  |  9701/12 O/N 2015 Q24  |  1 分
+考纲  X
+考法  按氯原子数比较氟氯烃破坏臭氧
+
+[QP 9]
+24 The depletion of the ozone layer in the upper atmosphere reduces the Earth’s natural protection
+from harmful ultraviolet radiation.
+Which compound would cause the most depletion of the ozone layer?
+A CCl3F B CF4 C CO2 D SO2
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/w15_12/qp09.png  pages/w15_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w15_12/Q25  |  9701/12 O/N 2015 Q25  |  1 分
+考纲  15.1 · 16.1
+考法  水解糖上碳氯键后重新分类醇羟基
+
+[QP 10]
+25 Compound X has been investigated for use as an artificial sweetener.
+OH
+Cl O O
+OH OH
+O Cl
+OH OH
+X
+The two C–Cl bonds can be hydrolysed by hot NaOH(aq). The C-O-C bonds cannot be
+hydrolysed by hot NaOH(aq).
+What are the numbers of specified types of –OH groups before and after hydrolysing the two
+C–Cl bonds?
+before after hydrolysis
+hydrolysis
+secondary primary secondary tertiary
+A 0 1 2 4
+B 0 2 1 4
+C 4 1 5 1
+D 4 2 4 1
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/w15_12/qp10.png  pages/w15_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w15_12/Q26  |  9701/12 O/N 2015 Q26  |  1 分
+考纲  16.1
+考法  植物醇中仅叔醇不使重铬酸盐变色
+
+[QP 10]
+26 The compounds below are all produced by plants.
+Each compound is warmed with acidified potassium dichromate(VI).
+Which compound will give a different observation to the other three?
+A B C D
+OH
+OH
+OH OH
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/w15_12/qp10.png  pages/w15_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w15_12/Q27  |  9701/12 O/N 2015 Q27  |  1 分
+考纲  17.1 · 19.2
+考法  氰离子碳端进攻乙醛再质子化
+
+[QP 11]
+27 What is the mechanism for the reaction of ethanal, CH3CHO, with hydrogen cyanide, HCN, in the
+presence of a base?
+O O⁻ O
+A CH₃ C H CH₃ C H CH₃ C + H⁻
+CN⁻ CN CN
+O ⁻O H C N OH
+B CH₃ C H CH₃ C H CH₃ C H + CN⁻
+CN⁻ CN CN
+O H C N OH OH
++
+C CH₃ C H CH₃ C H CH₃ C H
+CN⁻ CN
+D initiation HCN H• + •CN
+O O•
+propagation CH₃C + •CN CH₃C H
+H CN
+O• OH
+CH₃C H + H CN CH₃C H + •CN
+CN CN
+O• OH
+termination CH₃C H + H• CH₃C H
+CN CN
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/w15_12/qp11.png  pages/w15_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w15_12/Q28  |  9701/12 O/N 2015 Q28  |  1 分
+考纲  17.1
+考法  硼氢化钠将薄荷酮还原为薄荷醇
+
+[QP 12]
+28 Menthol and menthone are both found in peppermint oil.
+OH O
+menthol menthone
+Which statement about these compounds is correct?
+A Both compounds can undergo mild oxidation.
+B Both compounds will give an orange precipitate with 2,4-dinitrophenylhydrazine reagent.
+C Menthol can be formed from menthone by reaction with NaBH4.
+D Menthone gives a positive test when warmed with Tollens’ reagent.
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/w15_12/qp12.png  pages/w15_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w15_12/Q29  |  9701/12 O/N 2015 Q29  |  1 分
+考纲  13.1
+考法  羟基端起编号定位二甲基戊醇
+
+[QP 12]
+29 What is the skeletal formula of 2-methylpentan-1-ol?
+A B C D
+OH OH
+OH OH
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/w15_12/qp12.png  pages/w15_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w15_12/Q30  |  9701/12 O/N 2015 Q30  |  1 分
+考纲  X · 18.2
+考法  阿斯巴甜碱解同时断酰胺键和酯键
+
+[QP 12]
+30 The structure of aspartame, which is used as an artificial sweetener, is shown.
+C₆H₅
+O
+1 2 OCH
+O ₃
+N
+H
+OH NH₂ O
+aspartame
+If aspartame is warmed in aqueous alkali, which of bonds 1 and 2 will be broken?
+A both bond 1 and bond 2
+B bond 1 only
+C bond 2 only
+D neither bond 1 nor bond 2
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/w15_12/qp12.png  pages/w15_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w15_12/Q31  |  9701/12 O/N 2015 Q31  |  1 分
+考纲  1.2
+考法  氯同位素半径相同核子数不同
+
+[共用条件 · QP 13]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 13]
+31 The relative molecular mass, Mr, of a particular sample of chlorine is 72.0.
+Which properties of the atoms in this sample will be the same for all of the atoms?
+1 radius
+2 nucleon number
+3 isotopic mass
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/w15_12/qp13.png  pages/w15_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w15_12/Q32  |  9701/12 O/N 2015 Q32  |  1 分
+考纲  1.4
+考法  电离能受屏蔽核电荷及距离共同影响
+
+[共用条件 · QP 13]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 13]
+32 Which of the following influence the size of the ionisation energy of an atom?
+1 the amount of shielding by the inner electrons
+2 the charge on the nucleus
+3 the distance between the outer electrons and the nucleus
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/w15_12/qp13.png  pages/w15_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w15_12/Q33  |  9701/12 O/N 2015 Q33  |  1 分
+考纲  4.1
+考法  状态方程以密度除摩尔质量替代浓度
+
+[共用条件 · QP 13]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 13]
+33 Which equations can apply to an ideal gas?
+[p = pressure, V = volume, M = molar mass, ρ = density, c = concentration, R = gas constant,
+T = temperature]
+1 p = ρRT 2 pV = cRT 3 pV = MRT
+M M
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/w15_12/qp13.png  pages/w15_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w15_12/Q34  |  9701/12 O/N 2015 Q34  |  1 分
+考纲  6.1
+考法  氯气与氨反应仅部分氮被氧化
+
+[共用条件 · QP 14]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 14]
+34 Ammonia and chlorine react in the gas phase.
+8NH3 + 3Cl2 → N2 + 6NH4Cl
+Which statements are correct?
+1 Each nitrogen atom is oxidised.
+2 Each chlorine atom is reduced.
+3 Ammonia behaves as a base.
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/w15_12/qp14.png  pages/w15_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w15_12/Q35  |  9701/12 O/N 2015 Q35  |  1 分
+考纲  10.1
+考法  钙锶盐溶解度及热稳定性方向
+
+[共用条件 · QP 14]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 14]
+35 Which statements about calcium and strontium compounds are correct?
+1 When calcium oxide and strontium oxide are added to water they both produce alkalis.
+2 Calcium hydroxide is more soluble than strontium hydroxide.
+3 Calcium sulfate is less soluble than strontium sulfate.
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/w15_12/qp14.png  pages/w15_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w15_12/Q36  |  9701/12 O/N 2015 Q36  |  1 分
+考纲  3.5
+考法  铵离子十电子四键正四面体
+
+[共用条件 · QP 14]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 14]
+36 Which descriptions of the ammonium ion are correct?
+1 It contains ten electrons.
+2 It has a bond angle of 109.5°.
+3 It has only three bonding pairs of electrons.
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/w15_12/qp14.png  pages/w15_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w15_12/Q37  |  9701/12 O/N 2015 Q37  |  1 分
+考纲  13.4 · 14.2 · 16.1
+考法  环烯水合后形成两个手性中心及叔醇
+
+[共用条件 · QP 14]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 14]
+37 Compound Q is obtained by adding H2O across the double bond in compound P.
+OH
+P Q
+Which statements about these two compounds are correct?
+1 P shows cis-trans isomerism.
+2 Q contains two chiral centres.
+3 Q is a tertiary alcohol.
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/w15_12/qp14.png  pages/w15_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w15_12/Q38  |  9701/12 O/N 2015 Q38  |  1 分
+考纲  11.3 · 15.1
+考法  银盐不溶稀氨排除氯代烷
+
+[共用条件 · QP 14]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 15]
+38 X is an organic compound. X gives a precipitate with aqueous silver nitrate. Some or all of this
+precipitate remains undissolved when excess dilute aqueous ammonia is added.
+What could be the identity of X?
+1 2-chlorobutane
+2 2-bromobutane
+3 iodomethane
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/w15_12/qp14.png  pages/w15_12/qp15.png  pages/w15_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w15_12/Q39  |  9701/12 O/N 2015 Q39  |  1 分
+考纲  16.1
+考法  环二醇脱水检查相邻碳等价性
+
+[共用条件 · QP 14]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 15]
+39 Which compounds, on heating with excess concentrated sulfuric acid, produce only one product
+with molecular formula C7H10?
+1 2 3
+OH
+OH
+OH
+OH OH OH
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/w15_12/qp14.png  pages/w15_12/qp15.png  pages/w15_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w15_12/Q40  |  9701/12 O/N 2015 Q40  |  1 分
+考纲  14.2
+考法  按酮酸和二氧化碳反推环烯双键位置
+
+[共用条件 · QP 14]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 15]
+40 Compound Z is heated with concentrated acidified potassium manganate(VII). This produces an
+equimolar mixture of CO2 and CH3COCH2CH2CH(COCH3)CH2CO2H.
+What could be the structural formula of Z?
+1 2 3
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/w15_12/qp14.png  pages/w15_12/qp15.png  pages/w15_12/ms02.png

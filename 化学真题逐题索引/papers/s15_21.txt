@@ -1,0 +1,693 @@
+9701/21 M/J 2015  |  P2  |  60 marks on QP
+QP  pdf/9701_s15_qp_21.pdf
+MS  pdf/9701_s15_ms_21.pdf
+题卷与 MS 由 PDF 文本层转写。结构式、弯箭头、上下标、分式、图谱及表格位置请核对页图。
+页码从 1 开始。页图路径相对索引根目录。〔数字〕为 MS 分值栏，题面分数保留原印刷值。
+
+────────────────────────────────────────────────────────────────────
+s15_21/Q1(a)  |  9701/21 M/J 2015 Q1(a)  |  3 分
+考纲  1.1
+考法  三种亚原子粒子相对质量和电荷
+
+[QP 2]
+1 (a) Chemists recognise that atoms are made of three types of particle.
+Complete the following table with their names and properties.
+name of particle relative mass relative charge
+0
+1/1836
+[3]
+
+[P2 评分标准 · MS 2]
+1 (a)
+sub-atomic particle relative mass relative charge
+neutron 1 0 [1]
+electron 1/1836 –1 [1]
+proton 1 +1 [1] [3]
+
+页图  pages/s15_21/qp02.png  pages/s15_21/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s15_21/Q1(b)(i)  |  9701/21 M/J 2015 Q1(b)(i)  |  3 分
+考纲  2.1 · 1.2
+考法  平均质量基准和同质子不同中子判据
+
+[共用条件 · QP 2]
+(b) The relative atomic mass of an element can be determined using data from its mass spectrum.
+The mass spectrum of element X is shown, with the percentage abundance of each isotope
+labelled.
+60
+50 49.61
+40
+percentage
+abundance 30
+23.77
+20
+10 9.37 7.63 8.73
+0.89
+0
+73 74 75 76 77 78 79 80 81 82 83
+m/e
+
+[QP 2]
+(i) Define the terms relative atomic mass and isotope.
+relative atomic mass …
+isotope …
+[3]
+
+[P2 评分标准 · MS 2]
+(b) (i) RAM = mean/average mass of the isotopes/an atom(s) [1]
+relative to 1/12 the mass of an atom of ¹²C/on a scale where an [1]
+atom of ¹²C is (exactly) 12 (units)
+isotope = atoms with the same number of protons/atomic number/proton
+number with different mass numbers/numbers of
+neutrons/nucleon number [1] [3]
+(0.89×74)+(9.37×76)+(7.63×77)+(23.77×78)+(49.61×80)+(8.73×82)
+
+页图  pages/s15_21/qp02.png  pages/s15_21/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s15_21/Q1(b)(ii)  |  9701/21 M/J 2015 Q1(b)(ii)  |  2 分
+考纲  22.2 · 2.1
+考法  用谱峰丰度加权得79.04识别硒
+
+[共用条件 · QP 2]
+(b) The relative atomic mass of an element can be determined using data from its mass spectrum.
+The mass spectrum of element X is shown, with the percentage abundance of each isotope
+labelled.
+60
+50 49.61
+40
+percentage
+abundance 30
+23.77
+20
+10 9.37 7.63 8.73
+0.89
+0
+73 74 75 76 77 78 79 80 81 82 83
+m/e
+
+[QP 3]
+(ii) Use the data in the mass spectrum to calculate the relative atomic mass, Ar, of X.
+Give your answer to two decimal places and suggest the identity of X.
+Ar of X …
+identity of X …
+[2]
+
+[P2 评分标准 · MS 2]
+(ii) [1]
+100
+= 79.04 (2 d.p.) AND Se [1] [2]
+
+页图  pages/s15_21/qp02.png  pages/s15_21/qp03.png  pages/s15_21/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s15_21/Q1(c)(i)  |  9701/21 M/J 2015 Q1(c)(i)  |  3 分
+考纲  2.3
+考法  质量百分比求碲氯化物分子式
+
+[共用条件 · QP 3]
+(c) The element tellurium, Te, reacts with chlorine to form a single solid product, with a relative
+formula mass of 270. The product contains 52.6% chlorine by mass.
+
+[QP 3]
+(i) Calculate the molecular formula of this chloride.
+molecular formula … [3]
+
+[P2 评分标准 · MS 2]
+(c) (i) Te Cl
+47.4 52.6
+[1]
+128 35.5
+0.370 1.48
+0.370 0.370
+1 4 so EF = TeCl4 [1]
+Empirical Formula Mass = 270 so MF = TeCl4 [1] [3]
+
+页图  pages/s15_21/qp03.png  pages/s15_21/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s15_21/Q1(c)(ii)  |  9701/21 M/J 2015 Q1(c)(ii)  |  2 分
+考纲  4.2
+考法  由低熔点判断简单共价分子
+
+[共用条件 · QP 3]
+(c) The element tellurium, Te, reacts with chlorine to form a single solid product, with a relative
+formula mass of 270. The product contains 52.6% chlorine by mass.
+
+[QP 3]
+(ii) This chloride melts at 224 °C and reacts vigorously with water.
+State the type of bonding and structure present in this chloride and explain your reasoning.
+… [2]
+
+[P2 评分标准 · MS 2]
+(c) (ii) Covalent AND simple/molecular [1]
+low melting point/reaction with water [1] [2]
+
+页图  pages/s15_21/qp03.png  pages/s15_21/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s15_21/Q1(c)(iii)  |  9701/21 M/J 2015 Q1(c)(iii)  |  1 分
+考纲  9.3
+考法  类推四氯化碲水解生成盐酸
+
+[共用条件 · QP 3]
+(c) The element tellurium, Te, reacts with chlorine to form a single solid product, with a relative
+formula mass of 270. The product contains 52.6% chlorine by mass.
+
+[QP 3]
+(iii) Suggest an equation for the reaction of this chloride with water.
+… [1]
+
+[P2 评分标准 · MS 2]
+(iii) TeCl4 + 3H2O → H2TeO3 + 4HCl
+OR TeCl4 + 2H2O → TeO2 + 4HCl [1] [1]
+
+页图  pages/s15_21/qp03.png  pages/s15_21/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s15_21/Q1(d)(i)  |  9701/21 M/J 2015 Q1(d)(i)  |  2 分
+考纲  9.2
+考法  钠在氯气中燃烧的火焰和白烟
+
+[共用条件 · QP 4]
+(d) Sodium and silicon also react directly with chlorine to produce the chlorides shown.
+chloride melting difference between the
+point / °C electronegativities of the elements
+NaCl 801 2.2
+SiCl₄ –69 1.3
+
+[QP 4]
+(i) Describe what you would see during the reaction between sodium and chlorine.
+… [2]
+
+[P2 评分标准 · MS 2]
+(d) (i) Yellow/orange flame [1]
+White fumes/solid [1]
+Yellow/green gas disappears [1] [max 2]
+
+页图  pages/s15_21/qp04.png  pages/s15_21/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s15_21/Q1(d)(ii)  |  9701/21 M/J 2015 Q1(d)(ii)  |  4 分
+考纲  3.1 · 4.2
+考法  电负性差解释钠硅氯化物结构
+
+[共用条件 · QP 4]
+(d) Sodium and silicon also react directly with chlorine to produce the chlorides shown.
+chloride melting difference between the
+point / °C electronegativities of the elements
+NaCl 801 2.2
+SiCl₄ –69 1.3
+
+[QP 4]
+(ii) Explain the differences between the melting points of these two chlorides in terms of their
+structure and bonding. You should refer to the difference between the electronegativities
+of the elements in your answer.
+NaCl structure and bonding …
+SiCl₄ structure and bonding …
+explanation …
+… [4]
+
+[P2 评分标准 · MS 3]
+(ii) NaCl giant/lattice AND ionic [1]
+SiCl4 simple/molecular AND covalent [1]
+For NaCl large difference in electronegativity
+(of sodium/Na and chlorine/Cl/Cl2) (indicates electron transfer/ions) [1]
+For SiCl4 smaller difference (indicates sharing/covalency) with (weak)
+van der Waals’/IM forces (between molecules) ora
+[1] [4]
+[20]
+
+页图  pages/s15_21/qp04.png  pages/s15_21/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s15_21/Q2(a)(i)  |  9701/21 M/J 2015 Q2(a)(i)  |  1 分
+考纲  4.1
+考法  理想气体直线从相同截距水平延伸
+
+[共用条件 · QP 5]
+2 The relationship pV = nRT can be derived from the laws of mechanics by assuming ideal behaviour
+for gases.
+(a) The graph represents the relationship between pV and p for a real gas at three different
+temperatures, T₁, T₂ and T₃.
+T₁ T₂
+T₃
+pV
+p
+
+[QP 5]
+(i) Draw one line on the graph to show what the relationship should be for the same amount
+of an ideal gas. [1]
+
+[P2 评分标准 · MS 3]
+2 (a) (i) Straight line drawn horizontally from same intercept [1] [1]
+
+页图  pages/s15_21/qp05.png  pages/s15_21/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s15_21/Q2(a)(ii)  |  9701/21 M/J 2015 Q2(a)(ii)  |  1 分
+考纲  4.1
+考法  偏离理想线最远的曲线对应最低温
+
+[共用条件 · QP 5]
+2 The relationship pV = nRT can be derived from the laws of mechanics by assuming ideal behaviour
+for gases.
+(a) The graph represents the relationship between pV and p for a real gas at three different
+temperatures, T₁, T₂ and T₃.
+T₁ T₂
+T₃
+pV
+p
+
+[QP 5]
+(ii) State and explain, with reference to the graph, which of T₁, T₂ or T₃ is the lowest temperature.
+… [1]
+
+[P2 评分标准 · MS 3]
+(ii) T1 because it shows greatest deviation/furthest from ideal [1] [1]
+
+页图  pages/s15_21/qp05.png  pages/s15_21/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s15_21/Q2(a)(iii)  |  9701/21 M/J 2015 Q2(a)(iii)  |  1 分
+考纲  4.1
+考法  降温使动能减小粒子间吸引更显著
+
+[共用条件 · QP 5]
+2 The relationship pV = nRT can be derived from the laws of mechanics by assuming ideal behaviour
+for gases.
+(a) The graph represents the relationship between pV and p for a real gas at three different
+temperatures, T₁, T₂ and T₃.
+T₁ T₂
+T₃
+pV
+p
+
+[QP 5]
+(iii) Explain your answer to (ii) with reference to intermolecular forces.
+… [1]
+
+[P2 评分标准 · MS 3]
+(iii) reducing T (reduces KE of particles) so intermolecular forces of attraction
+become more significant [1]
+[1]
+
+页图  pages/s15_21/qp05.png  pages/s15_21/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s15_21/Q2(a)(iv)  |  9701/21 M/J 2015 Q2(a)(iv)  |  2 分
+考纲  4.1
+考法  高压压缩气体使粒子自身体积占比上升
+
+[共用条件 · QP 5]
+2 The relationship pV = nRT can be derived from the laws of mechanics by assuming ideal behaviour
+for gases.
+(a) The graph represents the relationship between pV and p for a real gas at three different
+temperatures, T₁, T₂ and T₃.
+T₁ T₂
+T₃
+pV
+p
+
+[QP 5]
+(iv) State and explain the effect of pressure on the extent to which a gas deviates from ideal
+behaviour.
+… [2]
+
+[P2 评分标准 · MS 3]
+(iv) greatest deviation is at high pressure [1]
+increasing pressure decreases volume so volume of particles becomes
+more significant ora [1]
+[2]
+
+页图  pages/s15_21/qp05.png  pages/s15_21/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s15_21/Q2(b)  |  9701/21 M/J 2015 Q2(b)  |  4 分
+考纲  4.1
+考法  扣除瓶内空气质量再求气体摩尔质量
+
+[共用条件 · QP 5]
+2 The relationship pV = nRT can be derived from the laws of mechanics by assuming ideal behaviour
+for gases.
+
+[QP 6]
+(b) A flask with a volume of 100 cm³ was first weighed with air fi lling the flask, and then with
+another gas, Y, fi lling the flask. The results, measured at 26 °C and 1.00 × 10⁵ Pa, are shown.
+Mass of flask containing air = 47.930 g
+Mass of flask containing Y = 47.989 g
+Density of air = 0.00118 g cm⁻³
+Calculate the relative molecular mass, Mr, of Y.
+Mr of Y = … [4]
+
+[P2 评分标准 · MS 3]
+(b) Mass of air = 100 × 0.00118 = 0.118g
+Mass of flask = 47.930 – 0.118 = 47.812g [1]
+Mass of Y = 47.989 – 47.812 = 0.177g [1]
+pV = nRT = m RT
+Mr
+mRT 0.177×8.31×299 [1]
+Mr = = ₅ −₆
+pV 1×10 ×100×10
+= 44.0 (43.979 to 2 or more sf) [1] [4]
+
+页图  pages/s15_21/qp05.png  pages/s15_21/qp06.png  pages/s15_21/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s15_21/Q2(c)(i)  |  9701/21 M/J 2015 Q2(c)(i)  |  1 分
+考纲  12.1
+考法  氮分子三键强难以断裂故反应慢
+
+[共用条件 · QP 5, 6]
+2 The relationship pV = nRT can be derived from the laws of mechanics by assuming ideal behaviour
+for gases.
+(c) Although nitrogen gas makes up about 79% of the atmosphere it does not easily form
+compounds.
+
+[QP 6]
+(i) Explain why nitrogen is so unreactive.
+… [1]
+
+[P2 评分标准 · MS 3]
+(c) (i) strong triple bond [1] [1]
+
+页图  pages/s15_21/qp05.png  pages/s15_21/qp06.png  pages/s15_21/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s15_21/Q2(c)(ii)  |  9701/21 M/J 2015 Q2(c)(ii)  |  1 分
+考纲  12.1
+考法  发动机高温使空气中氮氧直接反应
+
+[共用条件 · QP 5, 6]
+2 The relationship pV = nRT can be derived from the laws of mechanics by assuming ideal behaviour
+for gases.
+(c) Although nitrogen gas makes up about 79% of the atmosphere it does not easily form
+compounds.
+
+[QP 6]
+(ii) Explain why the conditions in a car engine lead to the production of oxides of nitrogen.
+… [1]
+
+[P2 评分标准 · MS 3]
+(ii) high temperature (needed for reaction between N2 and O2) [1] [1]
+
+页图  pages/s15_21/qp05.png  pages/s15_21/qp06.png  pages/s15_21/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s15_21/Q2(c)(iii)  |  9701/21 M/J 2015 Q2(c)(iii)  |  1 分
+考纲  12.1
+考法  一氧化碳还原一氧化氮成氮气
+
+[共用条件 · QP 5, 6]
+2 The relationship pV = nRT can be derived from the laws of mechanics by assuming ideal behaviour
+for gases.
+(c) Although nitrogen gas makes up about 79% of the atmosphere it does not easily form
+compounds.
+
+[QP 6, 7]
+(iii) Give an equation for a reaction involved in the removal of nitrogen monoxide, NO, from a
+car’s exhaust gases, in the catalytic converter.
+… [1]
+One of the main reasons for reducing the amounts of oxides of nitrogen in the atmosphere is
+their contribution to the formation of acid rain.
+
+[P2 评分标准 · MS 3]
+(iii) 2NO + 2CO → N2 + 2CO2 [1]
+OR 2NO + C → N2 + CO2 [1]
+
+页图  pages/s15_21/qp05.png  pages/s15_21/qp06.png  pages/s15_21/qp07.png  pages/s15_21/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s15_21/Q2(c)(iv)  |  9701/21 M/J 2015 Q2(c)(iv)  |  1 分
+考纲  12.1
+考法  二氧化氮与氧气和水合成硝酸
+
+[共用条件 · QP 5, 6]
+2 The relationship pV = nRT can be derived from the laws of mechanics by assuming ideal behaviour
+for gases.
+(c) Although nitrogen gas makes up about 79% of the atmosphere it does not easily form
+compounds.
+
+[QP 7]
+(iv) Write an equation for the formation of nitric acid from nitrogen dioxide, NO₂, in the
+atmosphere.
+… [1]
+
+[P2 评分标准 · MS 3]
+(iv) 4NO2 + 2H2O + O2 → 4HNO3 [1] [1]
+
+页图  pages/s15_21/qp05.png  pages/s15_21/qp06.png  pages/s15_21/qp07.png  pages/s15_21/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s15_21/Q2(c)(v)  |  9701/21 M/J 2015 Q2(c)(v)  |  2 分
+考纲  12.1
+考法  一氧化氮先氧化再由二氧化硫还原再生
+
+[共用条件 · QP 5, 6]
+2 The relationship pV = nRT can be derived from the laws of mechanics by assuming ideal behaviour
+for gases.
+(c) Although nitrogen gas makes up about 79% of the atmosphere it does not easily form
+compounds.
+
+[QP 7]
+(v) Write equations showing the catalytic role of nitrogen monoxide, NO, in the oxidation of
+atmospheric sulfur dioxide, SO₂.
+… [2]
+
+[P2 评分标准 · MS 3]
+(v) NO + ½O2 → NO2 [1]
+NO2 + SO2 → NO + SO3 [1]
+OR NO2 + SO2 + H2O → NO + H2SO4 [2]
+[15]
+
+页图  pages/s15_21/qp05.png  pages/s15_21/qp06.png  pages/s15_21/qp07.png  pages/s15_21/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s15_21/Q3(a)  |  9701/21 M/J 2015 Q3(a)  |  3 分
+考纲  5.1
+考法  键能法计算羰基加成焓变
+
+[共用条件 · QP 8]
+3 Ethanal reacts with hydrogen cyanide, in the presence of a small amount of NaCN, as shown.
+CH₃CHO + HCN → CH₃CH(OH)CN
+
+[QP 8]
+(a) Use bond energies from the Data Booklet to calculate the enthalpy change for this reaction.
+Include a sign with your answer.
+enthalpy change = … kJ mol⁻¹ [3]
+
+[P2 评分标准 · MS 4]
+3 (a) Bond breaking = C=O = 740
+C–H = 410 = 1150kJ [1]
+Bond forming = C–C = 350
+C–O = 360
+O–H = 460 = 1170kJ [1]
+Enthalpy change = 1150 – 1170 = –20 kJmol⁻¹ [1] [3]
+
+页图  pages/s15_21/qp08.png  pages/s15_21/ms04.png
+
+────────────────────────────────────────────────────────────────────
+s15_21/Q3(b)(i)  |  9701/21 M/J 2015 Q3(b)(i)  |  2 分
+考纲  13.4
+考法  立体异构与连接四种基团的手性中心
+
+[共用条件 · QP 8]
+3 Ethanal reacts with hydrogen cyanide, in the presence of a small amount of NaCN, as shown.
+CH₃CHO + HCN → CH₃CH(OH)CN
+(b) The product of this reaction shows stereoisomerism as it contains a chiral centre. This reaction
+produces an equimolar mixture of two optical isomers.
+
+[QP 8]
+(i) Explain the meanings of the terms stereoisomerism and chiral centre.
+stereoisomerism …
+chiral centre …
+[2]
+
+[P2 评分标准 · MS 4]
+(b) (i) Stereoisomerism = (molecules with the same molecular formula and)
+same structural formula but different spatial
+arrangements of atoms [1]
+Chiral centre = atom with four different atoms/groups attached [1] [2]
+
+页图  pages/s15_21/qp08.png  pages/s15_21/ms04.png
+
+────────────────────────────────────────────────────────────────────
+s15_21/Q3(b)(ii)  |  9701/21 M/J 2015 Q3(b)(ii)  |  1 分
+考纲  17.1 · 13.4
+考法  平面羰基两面等概率受进攻形成等量镜像
+
+[共用条件 · QP 8]
+3 Ethanal reacts with hydrogen cyanide, in the presence of a small amount of NaCN, as shown.
+CH₃CHO + HCN → CH₃CH(OH)CN
+(b) The product of this reaction shows stereoisomerism as it contains a chiral centre. This reaction
+produces an equimolar mixture of two optical isomers.
+
+[QP 8]
+(ii) Suggest why the two optical isomers are produced in equal amounts by this reaction.
+… [1]
+
+[P2 评分标准 · MS 4]
+(ii) (Planar) carbonyl so (equal chance of nucleophile) attacking either side [1] [1]
+
+页图  pages/s15_21/qp08.png  pages/s15_21/ms04.png
+
+────────────────────────────────────────────────────────────────────
+s15_21/Q3(c)(i)  |  9701/21 M/J 2015 Q3(c)(i)  |  5 分
+考纲  17.1
+考法  氰根碳端孤对进攻羰基再标负氧取氢
+
+[共用条件 · QP 8]
+3 Ethanal reacts with hydrogen cyanide, in the presence of a small amount of NaCN, as shown.
+CH₃CHO + HCN → CH₃CH(OH)CN
+
+[QP 9]
+(c) (i) Complete the diagram to show the mechanism of this reaction. Include all necessary
+charges, partial charges, lone pairs and curly arrows and show the structure of the
+intermediate.
+N C⁻
+H CN
+H₃C C H₃C C H +
+O OH
+H C N
+[5]
+
+[P2 评分标准 · MS 4]
+3 (c) (i)
+M1 = lone pair AND curly arrow from lone pair to carbonyl C [1]
+M2 = partial charges on C=O AND curly arrow from bond (=) to Oδ⁻ [1]
+M3 = structure of intermediate including charge [1]
+M4 = lone pair AND two correct curly arrows (from lone pair to H AND from [1]
+H—C to C)
+M5 = CN⁻ [1] [5]
+
+页图  pages/s15_21/qp08.png  pages/s15_21/qp09.png  pages/s15_21/ms04.png
+
+────────────────────────────────────────────────────────────────────
+s15_21/Q3(c)(ii)  |  9701/21 M/J 2015 Q3(c)(ii)  |  1 分
+考纲  8.3
+考法  氰根在质子转移后再生故为催化剂
+
+[共用条件 · QP 8]
+3 Ethanal reacts with hydrogen cyanide, in the presence of a small amount of NaCN, as shown.
+CH₃CHO + HCN → CH₃CH(OH)CN
+
+[QP 9]
+(ii) With reference to your mechanism in (i), explain the role of the NaCN in this reaction.
+… [1]
+
+[P2 评分标准 · MS 4]
+(ii) (CN⁻ regenerated so) catalyst [1] [1]
+[12]
+
+页图  pages/s15_21/qp08.png  pages/s15_21/qp09.png  pages/s15_21/ms04.png
+
+────────────────────────────────────────────────────────────────────
+s15_21/Q4(a)  |  9701/21 M/J 2015 Q4(a)  |  7 分
+考纲  13.4
+考法  补画异构体并判相连各对异构类型
+
+[共用条件 · QP 10]
+4 There are four alcohols, A, B, C and D, which are structural isomers with the molecular formula
+C₄H₁₀O.
+Alcohol A does not react with acidifi ed potassium dichromate(VI) solution but B, C and D do.
+All four alcohols react with hot, concentrated sulfuric acid to form products with the molecular
+formula C₄H₈. A, C and D each give a single product in this reaction. B gives a mixture of two
+structural isomers, one of which shows stereoisomerism.
+
+[QP 10]
+(a) Give the skeletal formula for each of the four alcohols and complete the diagram with the
+names of the types of structural isomerism shown by each linked pair of compounds.
+A B
+isomerism
+isomerism
+C D
+isomerism
+[7]
+
+[P2 评分标准 · MS 5]
+4 (a)
+[1]
+[1]
+[1]
+[1]
+[1]
+[1]
+[1]
+[7]
+
+页图  pages/s15_21/qp10.png  pages/s15_21/ms05.png
+
+────────────────────────────────────────────────────────────────────
+s15_21/Q4(b)(i)  |  9701/21 M/J 2015 Q4(b)(i)  |  2 分
+考纲  16.1
+考法  仲丁醇脱水得到两种位置异构体
+
+[共用条件 · QP 10]
+4 There are four alcohols, A, B, C and D, which are structural isomers with the molecular formula
+C₄H₁₀O.
+Alcohol A does not react with acidifi ed potassium dichromate(VI) solution but B, C and D do.
+All four alcohols react with hot, concentrated sulfuric acid to form products with the molecular
+formula C₄H₈. A, C and D each give a single product in this reaction. B gives a mixture of two
+structural isomers, one of which shows stereoisomerism.
+
+[QP 11]
+(b) (i) Give the names of the two structural isomers produced by the reaction of B with hot,
+concentrated sulfuric acid
+… … [2]
+
+[P2 评分标准 · MS 5]
+(b) (i) but-1-ene/1-butene [1]
+but-2-ene/2-butene [1] [2]
+
+页图  pages/s15_21/qp10.png  pages/s15_21/qp11.png  pages/s15_21/ms05.png
+
+────────────────────────────────────────────────────────────────────
+s15_21/Q4(b)(ii)  |  9701/21 M/J 2015 Q4(b)(ii)  |  2 分
+考纲  13.4
+考法  双键不能旋转且各碳接两种基团
+
+[共用条件 · QP 10]
+4 There are four alcohols, A, B, C and D, which are structural isomers with the molecular formula
+C₄H₁₀O.
+Alcohol A does not react with acidifi ed potassium dichromate(VI) solution but B, C and D do.
+All four alcohols react with hot, concentrated sulfuric acid to form products with the molecular
+formula C₄H₈. A, C and D each give a single product in this reaction. B gives a mixture of two
+structural isomers, one of which shows stereoisomerism.
+
+[QP 11]
+(ii) State which of these two isomers shows stereoisomerism. Explain why this molecule is
+capable of showing stereoisomerism.
+… [2]
+
+[P2 评分标准 · MS 5]
+(ii) but-2-ene AND two different groups on each carbon (of C=C) [1]
+double bond means no free rotation [1] [2]
+
+页图  pages/s15_21/qp10.png  pages/s15_21/qp11.png  pages/s15_21/ms05.png
+
+────────────────────────────────────────────────────────────────────
+s15_21/Q4(b)(iii)  |  9701/21 M/J 2015 Q4(b)(iii)  |  2 分
+考纲  13.4
+考法  丁烯两甲基同侧异侧分别画全展开式
+
+[共用条件 · QP 10]
+4 There are four alcohols, A, B, C and D, which are structural isomers with the molecular formula
+C₄H₁₀O.
+Alcohol A does not react with acidifi ed potassium dichromate(VI) solution but B, C and D do.
+All four alcohols react with hot, concentrated sulfuric acid to form products with the molecular
+formula C₄H₈. A, C and D each give a single product in this reaction. B gives a mixture of two
+structural isomers, one of which shows stereoisomerism.
+
+[QP 11]
+(iii) Draw displayed formulae to show the two stereoisomers.
+stereoisomer 1 stereoisomer 2
+[2]
+
+[P2 评分标准 · MS 5]
+(iii)
+[1+1]
+and (either way round) [2]
+[13]
+
+页图  pages/s15_21/qp10.png  pages/s15_21/qp11.png  pages/s15_21/ms05.png

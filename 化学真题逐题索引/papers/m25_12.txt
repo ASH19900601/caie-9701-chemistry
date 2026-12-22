@@ -1,0 +1,841 @@
+9701/12 F/M 2025  |  P1  |  40 marks on QP
+QP  pdf/9701_m25_qp_12.pdf
+MS  pdf/9701_m25_ms_12.pdf
+题卷与 MS 由 PDF 文本层转写。结构式、弯箭头、上下标、分式、图谱及表格位置请核对页图。
+页码从 1 开始。页图路径相对索引根目录。〔数字〕为 MS 分值栏，题面分数保留原印刷值。
+
+────────────────────────────────────────────────────────────────────
+m25_12/Q1  |  9701/12 F/M 2025 Q1  |  1 分
+考纲  8.2
+考法  能量分布图辨温变对应峰位和面积
+
+[QP 2]
+1 A Boltzmann distribution for a sample of a reacting gas at a constant temperature is shown. The
+activation energy, EA, for the reaction is marked.
+Point × shows the number of particles whose energy is equal to the activation energy.
+The temperature of the sample of gas is decreased. The shape of the distribution curve changes.
+Which point could show the number of particles whose energy is the same as the activation
+energy at the new temperature?
+number of B
+particles A C
+D
+EA
+energy
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/m25_12/qp02.png  pages/m25_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+m25_12/Q2  |  9701/12 F/M 2025 Q2  |  1 分
+考纲  2.4
+考法  硝酸铜制晶体按限量及水合质量求产量
+
+[QP 2]
+2 Crystals of copper(II) nitrate are prepared by adding an excess of malachite to nitric acid.
+The formula of malachite is Cu(OH)2•CuCO3. (Mr = 221.0)
+12.0g of malachite is added to 30.0cm³ of 1.50moldm⁻³ nitric acid.
+Which mass of malachite is left unreacted when the reaction is complete?
+A 2.05g B 2.49g C 7.03g D 9.51g
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/m25_12/qp02.png  pages/m25_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+m25_12/Q3  |  9701/12 F/M 2025 Q3  |  1 分
+考纲  1.4
+考法  同族连续电离能比较推氟氯
+
+[QP 2]
+3 X and Y are elements from the same group of the Periodic Table.
+The 5th to 9th ionisation energies for X and Y are shown.
+ionisation energy/kJmol⁻¹
+5th 6th 7th 8th 9th
+element X 11020 15160 17870 92040 106437
+element Y 6540 9360 11020 33360 38600
+Which row identifies elements X and Y?
+element X element Y
+A argon neon
+B chlorine fluorine
+C fluorine chlorine
+D neon argon
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/m25_12/qp02.png  pages/m25_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+m25_12/Q4  |  9701/12 F/M 2025 Q4  |  1 分
+考纲  1.1
+考法  二负离子十电子对应八质子再加中子
+
+[QP 3]
+4 An ion with a charge of 2– contains 10 electrons and 14 neutrons.
+What is its nucleon number?
+A 14 B 22 C 24 D 26
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/m25_12/qp03.png  pages/m25_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+m25_12/Q5  |  9701/12 F/M 2025 Q5  |  1 分
+考纲  3.5
+考法  组胺键角氨基氮小于饱和碳小于环碳
+
+[QP 3]
+5 The structure of the hormone histamine is shown.
+histamine
+H
+H H H N C
+x N yC C C N
+z H
+H C
+H H
+H
+Which row contains the bond angles x, y and z in histamine in the correct order from the smallest
+to the largest?
+smallest largest
+bond angle bond angle
+A x y z
+B y x z
+C y z x
+D z y x
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/m25_12/qp03.png  pages/m25_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+m25_12/Q6  |  9701/12 F/M 2025 Q6  |  1 分
+考纲  7.1
+考法  酯化平衡按反应量扣除剩余酸醇
+
+[QP 3]
+6 When an organic acid reacts with an alcohol, a reversible reaction takes place producing an ester
+and water.
+0.40mol of an organic acid and 0.30mol of an alcohol are mixed and allowed to stand at 25°C
+until equilibrium is reached.
+At equilibrium, 0.20mol of ester is produced.
+What is the value of the equilibrium constant, Kc, under the conditions used?
+A 0.33 B 0.50 C 2.0 D 10
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/m25_12/qp03.png  pages/m25_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+m25_12/Q7  |  9701/12 F/M 2025 Q7  |  1 分
+考纲  4.2
+考法  物性配对辨巨型与简单分子结构
+
+[QP 4]
+7 Information about two substances is given.
+substance electrical conductivity effect of adding to water melting point/K
+P good when solid reacts vigorously to 454
+and when molten produce an alkaline solution
+Q does not conduct reacts vigorously to 317
+in any state produce an acidic solution
+Which row describes the structure and bonding in substances P and Q?
+P Q
+A giant metallic simple molecular
+B simple molecular giant metallic
+C giant ionic simple molecular
+D giant metallic giant ionic
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/m25_12/qp04.png  pages/m25_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+m25_12/Q8  |  9701/12 F/M 2025 Q8  |  1 分
+考纲  2.4
+考法  锌与过量酸问题按氢气量求酸体积
+
+[QP 4]
+8 An excess of zinc reacts with xcm³ of 2.00moldm⁻³ hydrochloric acid.
+The gas produced is dried and collected.
+The gas occupies 1.534dm³ at 101000Pa and 293K.
+The gas produced behaves as an ideal gas.
+What is the value of x?
+A 31.8cm³ B 34.7cm³ C 63.6cm³ D 69.4cm³
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/m25_12/qp04.png  pages/m25_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+m25_12/Q9  |  9701/12 F/M 2025 Q9  |  1 分
+考纲  8.1
+考法  过氧化氢分解由氧气量求平均速率
+
+[QP 4]
+9 An aqueous solution of hydrogen peroxide is placed in a flask and decomposes, as shown.
+2H2O2(aq) → 2H2O(l) + O2(g)
+The total volume of oxygen gas evolved is 180cm³ after 90 seconds, measured under room
+conditions.
+The rate of the reaction is calculated using the equation shown.
+changeinmolesof H₂O₂
+rate =
+time
+What is the average rate of the reaction, measured in molmin⁻¹, over the duration of the
+experiment?
+A 8.33 × 10⁻⁵ B 1.67 × 10⁻⁴ C 0.0050 D 0.010
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/m25_12/qp04.png  pages/m25_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+m25_12/Q10  |  9701/12 F/M 2025 Q10  |  1 分
+考纲  7.1
+考法  二氧化碳合成甲醇加压利产物
+
+[QP 5]
+10 Methanol is manufactured by reacting carbon dioxide and hydrogen together.
+CO2(g) + 3H2(g) CH3OH(g) + H2O(g) ΔH = –49kJmol⁻¹
+What increases the equilibrium yield of methanol in this process?
+A increasing the pressure
+B adding an excess of steam
+C adding a catalyst
+D increasing the temperature
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/m25_12/qp05.png  pages/m25_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+m25_12/Q11  |  9701/12 F/M 2025 Q11  |  1 分
+考纲  6.1
+考法  氯酸钾歧化生成正七价高氯酸盐
+
+[QP 5]
+11 The equation for a reaction of KClO3 is shown.
+4KClO3 → KCl + 3KClO4
+Which row is correct?
+disproportionation oxidation number
+reaction of chlorine in KClO4
+A yes +4
+B yes +7
+C no +4
+D no +7
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/m25_12/qp05.png  pages/m25_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+m25_12/Q12  |  9701/12 F/M 2025 Q12  |  1 分
+考纲  5.1
+考法  中和量热注意总溶液质量和单位
+
+[QP 5]
+12 A student mixes 25.0cm³ of 0.100moldm⁻³ sodium hydroxide solution with 25.0cm³ of
+0.100moldm⁻³ hydrochloric acid and the student records a temperature rise of 2.50°C.
+What is the enthalpy change of the reaction per mole of NaOH?
+A –209kJmol⁻¹
+B –104.5kJmol⁻¹
+C –209Jmol⁻¹
+D –522.5Jmol⁻¹
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/m25_12/qp05.png  pages/m25_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+m25_12/Q13  |  9701/12 F/M 2025 Q13  |  1 分
+考纲  5.2
+考法  一氧化碳甲醇合成按生成焓相减
+
+[QP 6]
+13 Carbon monoxide and methanol can react together to form ethanoic acid.
+CO(g) + CH3OH(l) CH3CO2H(l)
+Standard enthalpy changes of combustion are given in the table.
+compound standard enthalpy change
+of combustion,
+CO –283.0kJmol⁻¹
+CH3OH –726.0kJmol⁻¹
+CH3CO2H –874.1kJmol⁻¹
+What is the value for for the reaction between carbon monoxide and methanol?
+A –1883.1kJmol⁻¹
+B –134.9kJmol⁻¹
+C +134.9kJmol⁻¹
+D +1883.1kJmol⁻¹
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/m25_12/qp06.png  pages/m25_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+m25_12/Q14  |  9701/12 F/M 2025 Q14  |  1 分
+考纲  6.1
+考法  铜与硝酸由得失电子推氮正二价
+
+[QP 6]
+14 Copper reacts with nitric acid under certain conditions. The products are copper(II) nitrate, water
+and an oxide of nitrogen.
+3mol of copper reacts with exactly 8mol of nitric acid.
+What is the oxidation state of nitrogen in the oxide produced?
+A +1 B +2 C +3 D +4
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/m25_12/qp06.png  pages/m25_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+m25_12/Q15  |  9701/12 F/M 2025 Q15  |  1 分
+考纲  5.1
+考法  放热反应气态产物成键释能更多
+
+[QP 6]
+15 All the reactants and products of an exothermic reaction are gaseous.
+Which statement about this reaction is correct?
+A The total bond energy of the products is less than the total bond energy of the reactants, and
+ΔH for the reaction is negative.
+B The total bond energy of the products is less than the total bond energy of the reactants, and
+ΔH for the reaction is positive.
+C The total bond energy of the products is more than the total bond energy of the reactants,
+and ΔH for the reaction is negative.
+D The total bond energy of the products is more than the total bond energy of the reactants,
+and ΔH for the reaction is positive.
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/m25_12/qp06.png  pages/m25_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+m25_12/Q16  |  9701/12 F/M 2025 Q16  |  1 分
+考纲  3.4
+考法  丙烯氰化氢二氧化碳比较多重键
+
+[QP 7]
+16 Propene, hydrogen cyanide and carbon dioxide each contain π bonds.
+Which molecules contain two π bonds?
+A carbon dioxide and hydrogen cyanide
+B carbon dioxide and propene
+C hydrogen cyanide and propene
+D hydrogen cyanide only
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/m25_12/qp07.png  pages/m25_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+m25_12/Q17  |  9701/12 F/M 2025 Q17  |  1 分
+考纲  9.1
+考法  第三周期连续元素定位硅磷硫
+
+[QP 7]
+17 Q, R and S are consecutive elements in Period 3 of the Periodic Table. Element R has the
+highest first ionisation energy and the lowest melting point of these three elements.
+What are the identities of Q, R and S?
+Q R S
+A Na Mg Al
+B Mg Al Si
+C Al Si P
+D Si P S
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/m25_12/qp07.png  pages/m25_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+m25_12/Q18  |  9701/12 F/M 2025 Q18  |  1 分
+考纲  10.1
+考法  二族反应路线由产物比较族内趋势
+
+[QP 7]
+18 A reaction scheme for a Group 2 metal, M, is shown.
+reacts with reacts with reacts with
+oxygen water sulfuric acid
+M X Y Z
+Which row is correct as M descends Group 2 from Mg to Ba?
+solubility of Y solubility of Z
+in water in water
+A decreases decreases
+B decreases increases
+C increases decreases
+D increases increases
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/m25_12/qp07.png  pages/m25_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+m25_12/Q19  |  9701/12 F/M 2025 Q19  |  1 分
+考纲  11.2
+考法  卤素置换表反推卤离子还原性次序
+
+[QP 8]
+19 U, V and W represent different halogens. The table shows the results of nine experiments in
+which aqueous solutions of U2, V2 and W2 were separately added to separate aqueous solutions
+containing U⁻, V⁻ and W⁻ ions.
+U⁻(aq) V⁻(aq) W⁻(aq)
+U2(aq) no reaction no reaction no reaction
+V2(aq) U2 formed no reaction W2 formed
+W2(aq) U2 formed no reaction no reaction
+Which row contains the ions U⁻, V⁻ and W⁻ in order of their decreasing strength as reducing
+agents?
+strongest weakest
+A U⁻ V⁻ W⁻
+B U⁻ W⁻ V⁻
+C V⁻ W⁻ U⁻
+D W⁻ U⁻ V⁻
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/m25_12/qp08.png  pages/m25_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+m25_12/Q20  |  9701/12 F/M 2025 Q20  |  1 分
+考纲  9.2
+考法  由入水反应辨铝镁氯化物和硅化合物
+
+[QP 8]
+20 J is either MgCl2 or AlCl3.
+K is either SiO2 or SiCl4.
+add drops of aqueous white add an excess of aqueous precipitate
+J(aq) precipitate dissolves
+sodium hydroxide sodium hydroxide
+add water misty white fumes and a
+K white precipitate in a solution
+with pH less than 7
+Which row is correct?
+identity of J identity of K
+A AlCl3 SiCl4
+B AlCl3 SiO2
+C MgCl2 SiCl4
+D MgCl2 SiO2
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/m25_12/qp08.png  pages/m25_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+m25_12/Q21  |  9701/12 F/M 2025 Q21  |  1 分
+考纲  12.1
+考法  河水铵污染治理用碳酸钙调酸度
+
+[QP 8]
+21 River water in an agricultural area contains NH4⁺, CO3²⁻, HCO3⁻, Cl⁻ and NO3⁻ ions. This water is
+treated by adding a calculated quantity of calcium hydroxide.
+What is precipitated from the river water when calcium hydroxide is added?
+A CaCl2 B CaCO3 C Ca(NO3)2 D NH4OH
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/m25_12/qp08.png  pages/m25_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+m25_12/Q22  |  9701/12 F/M 2025 Q22  |  1 分
+考纲  14.1
+考法  光化学烟雾过氧乙酰硝酸酯的前体
+
+[QP 9]
+22 Four atmospheric pollutants are listed.
+1 nitrogen oxides
+2 carbon monoxide
+3 unburnt hydrocarbons
+4 sulfur dioxide
+Which pair of pollutants react to form peroxyacetyl nitrate, PAN?
+A 1 and 3 B 1 and 4 C 2 and 3 D 2 and 4
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/m25_12/qp09.png  pages/m25_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+m25_12/Q23  |  9701/12 F/M 2025 Q23  |  1 分
+考纲  11.2
+考法  卤素及卤化氢键能图注意氟例外
+
+[QP 9]
+23 Which graph correctly describes a trend found in Group 17?
+[X represents a halogen atom.]
+A B
+bond strength of
+length van der Waals’
+in X₂ forces
+Cl₂ Br₂ I₂ Cl₂ Br₂ I₂
+C D
+boiling bond
+point energy
+of X₂ of HX
+Cl₂ Br₂ I₂ HCl HBr HI
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/m25_12/qp09.png  pages/m25_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+m25_12/Q24  |  9701/12 F/M 2025 Q24  |  1 分
+考纲  12.1
+考法  氯化铵与氧化钙酸碱反应放氨
+
+[QP 9]
+24 Gas M is produced when NH4Cl(aq) is heated with CaO(s).
+Which row is correct?
+type of reaction identity of M
+A acid–base N2
+B redox NH3
+C acid–base NH3
+D redox N2
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/m25_12/qp09.png  pages/m25_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+m25_12/Q25  |  9701/12 F/M 2025 Q25  |  1 分
+考纲  9.3
+考法  两种硝酸盐按分解气体及系数辨认
+
+[QP 10]
+25 Two nitrates decompose on heating according to the equations shown.
+2Pb(NO3)2(s) → 2PbO(s) + 4NO2(g) + O2(g)
+2NH4NO3(s) → 2N2(g) + O2(g) + 4H2O(l)
+One mole of each nitrate is heated separately. The gas produced in each reaction is bubbled
+through NaOH(aq).
+The volume of any gas that does not react with NaOH(aq) is then collected and measured.
+Which nitrate:
+● shows the greater percentage loss in mass
+● produces the greater volume of gas collected?
+greater percentage greater volume
+loss of mass of gas collected
+A NH4NO3 NH4NO3
+B NH4NO3 Pb(NO3)2
+C Pb(NO3)2 NH4NO3
+D Pb(NO3)2 Pb(NO3)2
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/m25_12/qp10.png  pages/m25_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+m25_12/Q26  |  9701/12 F/M 2025 Q26  |  1 分
+考纲  2.3
+考法  实验式约简丁酸与乙醛相同
+
+[QP 10]
+26 Organic compound X has the empirical formula C2H4O.
+Compound X is reduced by LiAlH4, but not by NaBH4.
+What is compound X?
+A ethanoic acid
+B ethanal
+C butan-1-ol
+D butanoic acid
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/m25_12/qp10.png  pages/m25_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+m25_12/Q27  |  9701/12 F/M 2025 Q27  |  1 分
+考纲  17.1 · 19.2
+考法  丙酮与氰化氢发生亲核加成
+
+[QP 10]
+27 What is the mechanism of the reaction of hydrogen cyanide with propanone?
+A electrophilic addition
+B electrophilic substitution
+C nucleophilic addition
+D nucleophilic substitution
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/m25_12/qp10.png  pages/m25_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+m25_12/Q28  |  9701/12 F/M 2025 Q28  |  1 分
+考纲  14.2
+考法  烯烃加溴只能得邻二溴化物
+
+[QP 11]
+28 Which compound may be synthesised from an alkene, with formula C4H8, by an addition
+reaction?
+A 1,1-dibromobutane
+B 1,2-dibromobutane
+C 1,3-dibromobutane
+D 1,3-dibromomethylpropane
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/m25_12/qp11.png  pages/m25_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+m25_12/Q29  |  9701/12 F/M 2025 Q29  |  1 分
+考纲  20.1
+考法  氰基丙烯酸酯加聚腈和酯均留侧链
+
+[QP 11]
+29 The structure of compound G is shown.
+C N
+CH₂ C
+C OCH₃
+O
+Compound G undergoes addition polymerisation.
+Which diagram shows the repeat unit of the polymer formed?
+A B C D
+C N H C N C N
+CH C C CH C C N CH₂ C C CH₂
+O CO₂CH₃ CO₂CH₃ CO₂CH₃
+
+[P1 官方答案 · MS 3]
+C
+
+页图  pages/m25_12/qp11.png  pages/m25_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+m25_12/Q30  |  9701/12 F/M 2025 Q30  |  1 分
+考纲  17.1
+考法  羰基碘仿氧化检验组合辨甲基酮
+
+[QP 11]
+30 Compound T is tested with three reagents and gives the results shown.
+reagent result
+2,4-DNPH orange precipitate
+Fehling’s solution no reaction
+acidified K2Cr2O7 no reaction
+What is compound T?
+A (CH3)2CHCHO
+B (CH3)2CHCH2OH
+C CH3CH(OH)COCH3
+D (CH3)2CHCOCH3
+
+[P1 官方答案 · MS 3]
+D
+
+页图  pages/m25_12/qp11.png  pages/m25_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+m25_12/Q31  |  9701/12 F/M 2025 Q31  |  1 分
+考纲  16.1
+考法  异构醇用碘仿检验甲基仲醇
+
+[QP 12]
+31 Reagent X is added separately to 2-methylbutan-1-ol and 3-methylbutan-2-ol.
+The visible results are different.
+What is reagent X?
+A Na(s)
+B alkaline I2(aq)
+C PCl5
+D acidified KMnO4
+
+[P1 官方答案 · MS 3]
+B
+
+页图  pages/m25_12/qp12.png  pages/m25_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+m25_12/Q32  |  9701/12 F/M 2025 Q32  |  1 分
+考纲  15.1 · 11.3
+考法  氯化银溶稀氨且能消去须邻碳有氢
+
+[QP 12]
+32 Compound Y is hydrolysed by warm aqueous silver nitrate to form a precipitate that is soluble in
+dilute aqueous ammonia.
+Compound Y undergoes an elimination reaction to form an alkene.
+What is the skeletal formula of compound Y?
+A B C D
+Br I Cl Cl
+
+[P1 官方答案 · MS 3]
+C
+
+页图  pages/m25_12/qp12.png  pages/m25_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+m25_12/Q33  |  9701/12 F/M 2025 Q33  |  1 分
+考纲  21.1 · 16.1 · 14.2
+考法  异丙醇磷酸脱水再加氯化氢
+
+[QP 12]
+33 Propan-2-ol can be converted into 2-chloropropane using reagent M followed by reagent N.
+Which row is correct?
+reagent M reagent N
+A concentrated NaOH Cl2
+B concentrated H2SO4 Cl2
+C concentrated H3PO4 HCl
+D concentrated NaOH HCl
+
+[P1 官方答案 · MS 3]
+C
+
+页图  pages/m25_12/qp12.png  pages/m25_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+m25_12/Q34  |  9701/12 F/M 2025 Q34  |  1 分
+考纲  19.2 · 18.2
+考法  丙酸乙酯丙腈均可酸解制丙酸
+
+[QP 12]
+34 Skeletal formulae of four organic compounds are shown.
+O O
+O N
+O O
+1 2 3 4
+Which two compounds when separately heated with dilute sulfuric acid produce propanoic acid
+as one of the products?
+A 1 and 2 B 1 and 4 C 2 and 3 D 3 and 4
+
+[P1 官方答案 · MS 3]
+C
+
+页图  pages/m25_12/qp12.png  pages/m25_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+m25_12/Q35  |  9701/12 F/M 2025 Q35  |  1 分
+考纲  15.1
+考法  叔溴代烷水解机理及反应时间比较
+
+[QP 13]
+35 1-chloro-2-methylpropane and 2-bromo-2-methylbutane react separately with aqueous
+silver nitrate in ethanol.
+Both reactions proceed via nucleophilic substitution and a precipitate is formed.
+The time taken for 1-chloro-2-methylpropane to form a precipitate is T1.
+The time taken for 2-bromo-2-methylbutane to form a precipitate is T2.
+Which row is correct?
+compound main reaction time taken for
+mechanism precipitate to appear
+A 1-chloro-2-methylpropane SN1 T2 > T1
+B 1-chloro-2-methylpropane SN2 T1 > T2
+C 2-bromo-2-methylbutane SN1 T2 > T1
+D 2-bromo-2-methylbutane SN2 T1 > T2
+
+[P1 官方答案 · MS 3]
+B
+
+页图  pages/m25_12/qp13.png  pages/m25_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+m25_12/Q36  |  9701/12 F/M 2025 Q36  |  1 分
+考纲  13.4
+考法  孕酮补氢并逐环检查六处手性中心
+
+[QP 13]
+36 The diagram shows the structure of progesterone.
+progesterone
+O
+O
+Which statement about progesterone is correct?
+A One molecule contains four chiral carbon atoms only; the molecular formula is C19H26O2.
+B One molecule contains four chiral carbon atoms only; the molecular formula is C21H30O2.
+C One molecule contains six chiral carbon atoms; the molecular formula is C19H26O2.
+D One molecule contains six chiral carbon atoms; the molecular formula is C21H30O2.
+
+[P1 官方答案 · MS 3]
+D
+
+页图  pages/m25_12/qp13.png  pages/m25_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+m25_12/Q37  |  9701/12 F/M 2025 Q37  |  1 分
+考纲  14.1
+考法  己烷裂化保碳氢并核对不饱和度
+
+[QP 14]
+37 A molecule of hexane can be cracked in a number of different ways.
+Three compounds are listed.
+1 C3H8
+2 C4H8
+3 C5H12
+Which compounds are found in the mixture of products from the cracking of hexane molecules?
+A 1, 2 and 3 B 1 and 2 only C 1 and 3 only D 2 and 3 only
+
+[P1 官方答案 · MS 3]
+B
+
+页图  pages/m25_12/qp14.png  pages/m25_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+m25_12/Q38  |  9701/12 F/M 2025 Q38  |  1 分
+考纲  13.4 · 18.1
+考法  顺反二酸还原羧基后仍保留顺反
+
+[QP 14]
+38 The diagrams show the structures of two isomeric dicarboxylic acids, X and Y.
+O
+O O HO
+HO OH C H
+C C
+C C
+C C
+H C
+H H OH
+O
+X Y
+X can be reduced to compound P with empirical formula C2H5O.
+Y can be reduced to compound Q, also with empirical formula C2H5O.
+Which statement is correct?
+A X is a cis isomer; compound P and compound Q are identical.
+B X is a cis isomer; compound P and compound Q are isomers of each other.
+C X is a trans isomer; compound P and compound Q are identical.
+D X is a trans isomer; compound P and compound Q are isomers of each other.
+
+[P1 官方答案 · MS 3]
+A
+
+页图  pages/m25_12/qp14.png  pages/m25_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+m25_12/Q39  |  9701/12 F/M 2025 Q39  |  1 分
+考纲  13.3
+考法  2-丁烯两甲基共八个四面体杂化轨道
+
+[QP 14]
+39 What is the total number of sp³ hybridised atomic orbitals used in the bonding of but-2-ene?
+A 2 B 4 C 6 D 8
+
+[P1 官方答案 · MS 3]
+D
+
+页图  pages/m25_12/qp14.png  pages/m25_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+m25_12/Q40  |  9701/12 F/M 2025 Q40  |  1 分
+考纲  22.2
+考法  相邻峰比百分之十一反推十个碳
+
+[QP 15]
+40 Compound L contains carbon atoms. It is analysed in a mass spectrometer.
+The table shows the relative abundance of the only two peaks recorded with m/e greater than
+127.
+m/e relative abundance
+128 50
+129 5.5
+How many carbon atoms are present in one molecule of compound L?
+A 5 B 7 C 8 D 10
+
+[P1 官方答案 · MS 3]
+D
+
+页图  pages/m25_12/qp15.png  pages/m25_12/ms03.png

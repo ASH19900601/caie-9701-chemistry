@@ -1,0 +1,785 @@
+9701/23 M/J 2021  |  P2  |  60 marks on QP
+QP  pdf/9701_s21_qp_23.pdf
+MS  pdf/9701_s21_ms_23.pdf
+题卷与 MS 由 PDF 文本层转写。结构式、弯箭头、上下标、分式、图谱及表格位置请核对页图。
+页码从 1 开始。页图路径相对索引根目录。〔数字〕为 MS 分值栏，题面分数保留原印刷值。
+
+────────────────────────────────────────────────────────────────────
+s21_23/Q1(a)(i)  |  9701/23 M/J 2021 Q1(a)(i)  |  1 分
+考纲  11.1
+考法  氯到碘分子间范德华力增强
+
+[共用条件 · QP 2]
+1 The elements in Group 17 are known as the halogens.
+(a) Between the molecules of Group 17 elements van der Waals’ forces exist.
+
+[QP 2]
+(i) State the trend in the relative strength of van der Waals’ forces down Group 17.
+… [1]
+
+[P2 评分标准 · MS 5]
+1(a)(i) increases 〔1〕
+
+页图  pages/s21_23/qp02.png  pages/s21_23/ms05.png
+
+────────────────────────────────────────────────────────────────────
+s21_23/Q1(a)(ii)  |  9701/23 M/J 2021 Q1(a)(ii)  |  1 分
+考纲  11.1
+考法  室温氯气态溴液态碘固态
+
+[共用条件 · QP 2]
+1 The elements in Group 17 are known as the halogens.
+(a) Between the molecules of Group 17 elements van der Waals’ forces exist.
+
+[QP 2]
+(ii) State the physical state of each of the halogens under room conditions.
+chlorine …
+bromine …
+iodine …
+[1]
+
+[P2 评分标准 · MS 5]
+1(a)(ii) chlorine gas 〔1〕
+bromine liquid
+iodine solid
+
+页图  pages/s21_23/qp02.png  pages/s21_23/ms05.png
+
+────────────────────────────────────────────────────────────────────
+s21_23/Q1(b)  |  9701/23 M/J 2021 Q1(b)  |  3 分
+考纲  11.2
+考法  卤素置换前后颜色判断反应
+
+[共用条件 · QP 2]
+1 The elements in Group 17 are known as the halogens.
+
+[QP 2]
+(b) A solution of aqueous bromide ions, Br ⁻(aq), is added to separate samples of Cl₂(aq) and
+I₂(aq).
+Describe what is observed in each reaction. Explain your answer in terms of the relative
+reactivity of these elements as oxidising agents.
+observation on addition to Cl₂(aq) …
+observation on addition to I₂(aq) …
+explanation …
+[3]
+
+[P2 评分标准 · MS 5]
+1(b) M1 observation with Cl2(aq) (colourless / pale green to) orange / brown 〔1〕
+M2 observation with I2(aq) no visible change 〔1〕
+M3 explanation chlorine is a stronger oxidising agent (than bromine) AND iodine is a weaker oxidising agent 〔1〕
+
+页图  pages/s21_23/qp02.png  pages/s21_23/ms05.png
+
+────────────────────────────────────────────────────────────────────
+s21_23/Q1(c)  |  9701/23 M/J 2021 Q1(c)  |  1 分
+考纲  11.4
+考法  氯气冷碱歧化制漂白液
+
+[共用条件 · QP 2]
+1 The elements in Group 17 are known as the halogens.
+
+[QP 2]
+(c) Bleach is made by reacting Cl₂ with cold NaOH(aq).
+Write an equation for the reaction of Cl₂ with cold NaOH.
+… [1]
+
+[P2 评分标准 · MS 5]
+1(c) Cl2 + 2NaOH → NaCl + NaClO + H2O 〔1〕
+
+页图  pages/s21_23/qp02.png  pages/s21_23/ms05.png
+
+────────────────────────────────────────────────────────────────────
+s21_23/Q1(d)(i)  |  9701/23 M/J 2021 Q1(d)(i)  |  1 分
+考纲  7.2
+考法  布朗斯特碱定义为质子受体
+
+[共用条件 · QP 2, 3]
+1 The elements in Group 17 are known as the halogens.
+(d) When Cl O⁻(aq) is added to water, it behaves as a Brønsted-Lowry base.
+
+[QP 3]
+(i) Define the term Brønsted-Lowry base.
+… [1]
+
+[P2 评分标准 · MS 5]
+1(d)(i) proton / H⁺ acceptor 〔1〕
+
+页图  pages/s21_23/qp02.png  pages/s21_23/qp03.png  pages/s21_23/ms05.png
+
+────────────────────────────────────────────────────────────────────
+s21_23/Q1(d)(ii)  |  9701/23 M/J 2021 Q1(d)(ii)  |  1 分
+考纲  7.2
+考法  次氯酸根从水接受质子生成次氯酸和氢氧根
+
+[共用条件 · QP 2, 3]
+1 The elements in Group 17 are known as the halogens.
+(d) When Cl O⁻(aq) is added to water, it behaves as a Brønsted-Lowry base.
+
+[QP 3]
+(ii) Write an ionic equation for the reaction between Cl O⁻ and H₂O.
+… [1]
+
+[P2 评分标准 · MS 5]
+1(d)(ii) ClO⁻ + H2O → HClO + OH⁻ 〔1〕
+
+页图  pages/s21_23/qp02.png  pages/s21_23/qp03.png  pages/s21_23/ms05.png
+
+────────────────────────────────────────────────────────────────────
+s21_23/Q1(e)  |  9701/23 M/J 2021 Q1(e)  |  3 分
+考纲  2.4
+考法  由氧体积反推漂白液质量浓度
+
+[共用条件 · QP 2]
+1 The elements in Group 17 are known as the halogens.
+
+[QP 3]
+(e) The concentration of NaCl O in bleach S is x g dm⁻³.
+NaCl O reacts with H₂O₂(aq) as shown.
+H₂O₂(aq) + NaCl O(aq) → H₂O(l) + NaCl (aq) + O₂(g)
+A 5.00 cm³ sample of S completely reacts with H₂O₂(aq). The volume of O₂(g) produced is
+24.0 cm³ under room conditions.
+Assume that only the NaCl O in S reacts with H₂O₂(aq).
+Calculate x. Show your working.
+x = … g dm⁻³
+[3]
+
+[P2 评分标准 · MS 5]
+1(e) M1 Use volume O2 to express / find no mol O2 produced 24 / 24 000 mol O2 produced = 1 × 10⁻³ (mol) 〔1〕
+M2 Use 1:1 ratio to deduce no mol NaClO in 1000 cm³ sample M1 × 1000 / 5 = 0.2 (mol dm⁻³) 〔1〕
+M3 Use amount of NaClO and its molecular mass (74.5) to find the mass of NaClO added ⁻24 / 24 000 × 1000 / 5 × 74.5 = 〔1〕
+14.9 (g dm⁻³)
+
+页图  pages/s21_23/qp02.png  pages/s21_23/qp03.png  pages/s21_23/ms05.png
+
+────────────────────────────────────────────────────────────────────
+s21_23/Q1(f)  |  9701/23 M/J 2021 Q1(f)  |  2 分
+考纲  6.1
+考法  按氧化数配次氯酸根与盐酸离子式
+
+[共用条件 · QP 2]
+1 The elements in Group 17 are known as the halogens.
+
+[QP 3]
+(f) Sodium chlorate(I), NaCl O, oxidises dilute hydrochloric acid to form three products. The
+products which contain chlorine have chlorine species with oxidation number –1 or 0.
+No other species changes its oxidation number during the reaction.
+Use this information to complete the ionic equation.
+… Cl O⁻ + … HCl → … + … + … [2]
+
+[P2 评分标准 · MS 5]
+1(f) M1 products contain Cl⁻ AND Cl2 〔1〕
+M2 correct balanced equation ClO⁻ + 2HCl → Cl⁻ + H2O + Cl2 〔1〕
+
+页图  pages/s21_23/qp02.png  pages/s21_23/qp03.png  pages/s21_23/ms05.png
+
+────────────────────────────────────────────────────────────────────
+s21_23/Q2(a)  |  9701/23 M/J 2021 Q2(a)  |  3 分
+考纲  3.6
+考法  水与甲醇分子间氢键标孤对偶极
+
+[共用条件 · QP 4]
+2 Methanol, CH₃OH, is soluble in water because it forms hydrogen bonds with water molecules.
+
+[QP 4]
+(a) Draw a fully labelled diagram to show how a hydrogen bond forms between a water molecule
+and a methanol molecule.
+[3]
+
+[P2 评分标准 · MS 6]
+2(a) M1 H-bond between an O and an H in OH groups in water and methanol molecules 〔1〕
+M2 minimum three partial charges (in sequence) over one water and one methanol molecule, i.e.: 〔1〕
+M3 either δ–O—Hδ+ δ–O or Hδ+ δ–O—Hδ+ 〔1〕
+lone pair of electrons on O of H-bond, in line with H-bond
+
+页图  pages/s21_23/qp04.png  pages/s21_23/ms06.png
+
+────────────────────────────────────────────────────────────────────
+s21_23/Q2(b)(i)  |  9701/23 M/J 2021 Q2(b)(i)  |  2 分
+考纲  X
+考法  蒸气压为气液平衡时甲醇蒸气施加的压强
+
+[共用条件 · QP 4]
+2 Methanol, CH₃OH, is soluble in water because it forms hydrogen bonds with water molecules.
+(b) Methanol has a melting point of –97.6 °C and a boiling point of 64.7 °C.
+A sample of pure liquid methanol is added to a flask and then sealed. The sealed flask is left
+for several days at constant temperature. The vapour pressure is then measured as 17 kPa.
+
+[QP 4]
+(i) Describe what is meant by the term vapour pressure of methanol.
+… [2]
+
+[P2 评分标准 · MS 6]
+2(b)(i) M1 (methanol) gas (particles / molecules) in equilibrium with liquid 〔1〕
+M2 (methanol) gas (particles) exert a pressure (on the walls of a container / on the surface of the liquid) 〔1〕
+
+页图  pages/s21_23/qp04.png  pages/s21_23/ms06.png
+
+────────────────────────────────────────────────────────────────────
+s21_23/Q2(b)(ii)  |  9701/23 M/J 2021 Q2(b)(ii)  |  1 分
+考纲  X
+考法  表面高能分子克服吸引力逸出液体
+
+[共用条件 · QP 4]
+2 Methanol, CH₃OH, is soluble in water because it forms hydrogen bonds with water molecules.
+(b) Methanol has a melting point of –97.6 °C and a boiling point of 64.7 °C.
+A sample of pure liquid methanol is added to a flask and then sealed. The sealed flask is left
+for several days at constant temperature. The vapour pressure is then measured as 17 kPa.
+
+[QP 4]
+(ii) Explain why some of the liquid becomes a vapour.
+… [1]
+
+[P2 评分标准 · MS 6]
+2(b)(ii) (liquid) particles (at the surface) have enough energy (to overcome attractive forces / evaporate / to become a vapour) 〔1〕
+
+页图  pages/s21_23/qp04.png  pages/s21_23/ms06.png
+
+────────────────────────────────────────────────────────────────────
+s21_23/Q2(b)(iii)  |  9701/23 M/J 2021 Q2(b)(iii)  |  2 分
+考纲  3.6
+考法  氢键数差异解释甲醇与水沸点
+
+[共用条件 · QP 4]
+2 Methanol, CH₃OH, is soluble in water because it forms hydrogen bonds with water molecules.
+(b) Methanol has a melting point of –97.6 °C and a boiling point of 64.7 °C.
+A sample of pure liquid methanol is added to a flask and then sealed. The sealed flask is left
+for several days at constant temperature. The vapour pressure is then measured as 17 kPa.
+
+[QP 4]
+(iii) Suggest and explain why the vapour pressure of water at room temperature is lower than
+the vapour pressure of methanol at room temperature. Refer to the correct intermolecular
+forces in your answer.
+… [2]
+
+[P2 评分标准 · MS 6]
+2(b)(iii) M1 (liquid) H2O molecules are held by stronger hydrogen bonding 〔1〕
+OR it takes more energy to break the hydrogen bonds between water molecules (in the liquid state)
+OR each water molecule forms two hydrogen bonds (whereas methanol can (only) form one per molecule
+M2 fewer H2O liquid molecules (able to) escape / become gaseous ora 〔1〕
+
+页图  pages/s21_23/qp04.png  pages/s21_23/ms06.png
+
+────────────────────────────────────────────────────────────────────
+s21_23/Q2(c)(i)  |  9701/23 M/J 2021 Q2(c)(i)  |  2 分
+考纲  7.1
+考法  密闭体系正逆速率相等即动态平衡
+
+[共用条件 · QP 4, 5]
+2 Methanol, CH₃OH, is soluble in water because it forms hydrogen bonds with water molecules.
+(c) Methanol is made by reacting carbon monoxide with hydrogen.
+CO(g) + 2H₂(g) CH₃OH(g)
+Carbon monoxide and hydrogen react at 1.0 × 10⁷ Pa and 200 °C. Eventually the reaction
+mixture reaches dynamic equilibrium.
+The table shows the amounts of each species present in the mixture.
+CO(g) H₂(g) CH₃OH(g)
+initial amount / mol 1.0 2.0 0
+equilibrium amount / mol 0.030 0.060 0.97
+
+[QP 5]
+(i) Explain what is meant by dynamic equilibrium.
+… [2]
+
+[P2 评分标准 · MS 6]
+2(c)(i) M1 rates of forward and reverse / backward reactions are equal 〔1〕
+M2 closed / sealed system / container 〔1〕
+OR
+no change in measurable properties / no change in macroscopic properties
+
+页图  pages/s21_23/qp04.png  pages/s21_23/qp05.png  pages/s21_23/ms06.png
+
+────────────────────────────────────────────────────────────────────
+s21_23/Q2(c)(ii)  |  9701/23 M/J 2021 Q2(c)(ii)  |  2 分
+考纲  7.1
+考法  甲醇摩尔分数0.97除1.06乘总压得9.2×10⁶帕
+
+[共用条件 · QP 4, 5]
+2 Methanol, CH₃OH, is soluble in water because it forms hydrogen bonds with water molecules.
+(c) Methanol is made by reacting carbon monoxide with hydrogen.
+CO(g) + 2H₂(g) CH₃OH(g)
+Carbon monoxide and hydrogen react at 1.0 × 10⁷ Pa and 200 °C. Eventually the reaction
+mixture reaches dynamic equilibrium.
+The table shows the amounts of each species present in the mixture.
+CO(g) H₂(g) CH₃OH(g)
+initial amount / mol 1.0 2.0 0
+equilibrium amount / mol 0.030 0.060 0.97
+
+[QP 5]
+(ii) Calculate the partial pressure of methanol vapour at equilibrium under these conditions.
+Show your working.
+… Pa [2]
+
+[P2 评分标准 · MS 6]
+2(c)(ii) M1 mol fraction = 0.97 / (0.030 + 0.060 + 0.97) = 0.97 / 1.06 = (0.9151) 〔1〕
+M2 M1 × 1.0 × 10⁷ = 9.2 × 10⁶ (Pa) ✓✓ 〔1〕
+
+页图  pages/s21_23/qp04.png  pages/s21_23/qp05.png  pages/s21_23/ms06.png
+
+────────────────────────────────────────────────────────────────────
+s21_23/Q2(c)(iii)  |  9701/23 M/J 2021 Q2(c)(iii)  |  2 分
+考纲  7.1
+考法  甲醇分压除以CO分压和氢分压平方之积，单位Pa⁻²
+
+[共用条件 · QP 4, 5]
+2 Methanol, CH₃OH, is soluble in water because it forms hydrogen bonds with water molecules.
+(c) Methanol is made by reacting carbon monoxide with hydrogen.
+CO(g) + 2H₂(g) CH₃OH(g)
+Carbon monoxide and hydrogen react at 1.0 × 10⁷ Pa and 200 °C. Eventually the reaction
+mixture reaches dynamic equilibrium.
+The table shows the amounts of each species present in the mixture.
+CO(g) H₂(g) CH₃OH(g)
+initial amount / mol 1.0 2.0 0
+equilibrium amount / mol 0.030 0.060 0.97
+
+[QP 5]
+(iii) Write an expression for the equilibrium constant, Kp, for this reaction. State the units in
+your answer.
+Kp =
+units = … [2]
+
+[P2 评分标准 · MS 6]
+2(c)(iii) expression for Kp 〔1〕
+M1 Kp = p(CH3OH) / p(CO) × p(H2)²
+M2 units = Pa⁻² 〔1〕
+
+页图  pages/s21_23/qp04.png  pages/s21_23/qp05.png  pages/s21_23/ms06.png
+
+────────────────────────────────────────────────────────────────────
+s21_23/Q3(a)(i)  |  9701/23 M/J 2021 Q3(a)(i)  |  4 分
+考纲  9.2
+考法  R碱性钡碱，S中性食盐，T冒雾SiCl₄，U酸性P₄O₁₀
+
+[共用条件 · QP 6]
+3 Separate samples of R, S, T and U are added to cold water. The identity of each sample is unknown.
+However, each sample is known to be pure and can only be one of Ba(OH)₂, NaCl, P₄O₁₀ or SiCl₄.
+
+[QP 6]
+(a) (i) Use the observations in the table to identify each sample as one of Ba(OH)₂, NaCl, P₄O₁₀
+and SiCl₄. Write your answers in the table.
+state at room observations on addition identity of sample
+temperature of sample to water
+R solid alkaline, colourless solution is produced,
+some white solid remains
+S solid white solid disappears,
+solution is neutral
+T liquid misty fumes produced,
+white solid is made in vigorous reaction
+U solid acidic, colourless solution produced in
+vigorous reaction
+[4]
+
+[P2 评分标准 · MS 7]
+3(a)(i) state at room temp observations on add’n of sample to identity of sample 〔4〕
+water
+R solid alkaline, colourless solution is M1 Ba(OH)2
+made but some white solid remains OR
+barium hydroxide
+S solid white solid disappears, M2 NaCl
+solution is neutral OR
+sodium chloride
+T liquid misty fumes, M3 SiCl4
+white solid is made in vigorous OR
+reaction silicon(IV) chloride
+U solid acidic, colourless solution is made M4 P4O10
+in vigorous reaction OR
+phosphorus(V) oxide
+
+页图  pages/s21_23/qp06.png  pages/s21_23/ms07.png
+
+────────────────────────────────────────────────────────────────────
+s21_23/Q3(a)(ii)  |  9701/23 M/J 2021 Q3(a)(ii)  |  1 分
+考纲  9.2
+考法  四氯化硅水解白固体为二氧化硅
+
+[共用条件 · QP 6]
+3 Separate samples of R, S, T and U are added to cold water. The identity of each sample is unknown.
+However, each sample is known to be pure and can only be one of Ba(OH)₂, NaCl, P₄O₁₀ or SiCl₄.
+
+[QP 6]
+(ii) Identify the formula of the white solid made when sample T reacts with water.
+… [1]
+
+[P2 评分标准 · MS 7]
+3(a)(ii) SiO2 〔1〕
+
+页图  pages/s21_23/qp06.png  pages/s21_23/ms07.png
+
+────────────────────────────────────────────────────────────────────
+s21_23/Q3(a)(iii)  |  9701/23 M/J 2021 Q3(a)(iii)  |  1 分
+考纲  9.2
+考法  五氧化二磷遇过量水生成磷酸
+
+[共用条件 · QP 6]
+3 Separate samples of R, S, T and U are added to cold water. The identity of each sample is unknown.
+However, each sample is known to be pure and can only be one of Ba(OH)₂, NaCl, P₄O₁₀ or SiCl₄.
+
+[QP 6]
+(iii) Name the solution formed when sample U reacts with water.
+… [1]
+
+[P2 评分标准 · MS 7]
+3(a)(iii) phosphoric acid / phosphoric(V)acid 〔1〕
+
+页图  pages/s21_23/qp06.png  pages/s21_23/ms07.png
+
+────────────────────────────────────────────────────────────────────
+s21_23/Q3(b)(i)  |  9701/23 M/J 2021 Q3(b)(i)  |  1 分
+考纲  4.2
+考法  陶瓷材料可举高温仍保持强度
+
+[共用条件 · QP 6]
+3 Separate samples of R, S, T and U are added to cold water. The identity of each sample is unknown.
+However, each sample is known to be pure and can only be one of Ba(OH)₂, NaCl, P₄O₁₀ or SiCl₄.
+(b) Magnesium oxide and aluminium oxide have properties typical of ceramic materials.
+
+[QP 6]
+(i) Name one physical property typical of ceramic materials.
+… [1]
+
+[P2 评分标准 · MS 7]
+3(b)(i) any one physical property typical of ceramic materials from: 〔1〕
+• strong / retain strength (over certain temperatures / conditions)
+• non-conductors of electricity / electrical insulators
+• high melting points
+
+页图  pages/s21_23/qp06.png  pages/s21_23/ms07.png
+
+────────────────────────────────────────────────────────────────────
+s21_23/Q3(b)(ii)  |  9701/23 M/J 2021 Q3(b)(ii)  |  1 分
+考纲  4.2
+考法  第三周期其他陶瓷氧化物可选SiO₂
+
+[共用条件 · QP 6]
+3 Separate samples of R, S, T and U are added to cold water. The identity of each sample is unknown.
+However, each sample is known to be pure and can only be one of Ba(OH)₂, NaCl, P₄O₁₀ or SiCl₄.
+(b) Magnesium oxide and aluminium oxide have properties typical of ceramic materials.
+
+[QP 6]
+(ii) Give the formula of another Period 3 oxide which behaves as a ceramic material.
+… [1]
+
+[P2 评分标准 · MS 7]
+3(b)(ii) SiO2 〔1〕
+
+页图  pages/s21_23/qp06.png  pages/s21_23/ms07.png
+
+────────────────────────────────────────────────────────────────────
+s21_23/Q3(c)  |  9701/23 M/J 2021 Q3(c)  |  3 分
+考纲  2.3
+考法  由钨质量分数求氧化物实验式
+
+[共用条件 · QP 6]
+3 Separate samples of R, S, T and U are added to cold water. The identity of each sample is unknown.
+However, each sample is known to be pure and can only be one of Ba(OH)₂, NaCl, P₄O₁₀ or SiCl₄.
+
+[QP 7]
+(c) Tungsten oxide, WxOy, is used to give colour to ceramic materials.
+A sample of WxOy contains 79.29% tungsten by mass.
+Calculate the empirical formula of WxOy.
+Show your working.
+empirical formula = …
+[3]
+
+[P2 评分标准 · MS 8]
+3(c) % of O 〔1〕
+M1 100 – 79.29 (= 20.71)
+M2 express W and O as mol by / 183.8 and / 16 respectively 〔1〕
+M3 divide each by smallest number to give empirical formula 〔1〕
+WO3
+
+页图  pages/s21_23/qp06.png  pages/s21_23/qp07.png  pages/s21_23/ms08.png
+
+────────────────────────────────────────────────────────────────────
+s21_23/Q4(a)(i)  |  9701/23 M/J 2021 Q4(a)(i)  |  1 分
+考纲  13.1
+考法  对称二氯代酮命名1,3-二氯丙-2-酮
+
+[共用条件 · QP 8]
+4 (a) 1,3-dichloropropan-2-ol can be made by reacting M.
+M 1,3-dichloropropan-2-ol
+Cl Cl
+O HO
+Cl Cl
+
+[QP 8]
+(i) Give the systematic name of M.
+… [1]
+
+[P2 评分标准 · MS 8]
+4(a)(i) 1,3-dichloropropan(-2-)one 〔1〕
+
+页图  pages/s21_23/qp08.png  pages/s21_23/ms08.png
+
+────────────────────────────────────────────────────────────────────
+s21_23/Q4(a)(ii)  |  9701/23 M/J 2021 Q4(a)(ii)  |  1 分
+考纲  17.1
+考法  转化中改变的是酮羰基
+
+[共用条件 · QP 8]
+4 (a) 1,3-dichloropropan-2-ol can be made by reacting M.
+M 1,3-dichloropropan-2-ol
+Cl Cl
+O HO
+Cl Cl
+
+[QP 8]
+(ii) Name the functional group present in M that changes during this reaction.
+… [1]
+
+[P2 评分标准 · MS 8]
+4(a)(ii) carbonyl / ketone 〔1〕
+
+页图  pages/s21_23/qp08.png  pages/s21_23/ms08.png
+
+────────────────────────────────────────────────────────────────────
+s21_23/Q4(a)(iii)  |  9701/23 M/J 2021 Q4(a)(iii)  |  1 分
+考纲  17.1
+考法  硼氢化钠还原羰基保留两端碳氯键
+
+[共用条件 · QP 8]
+4 (a) 1,3-dichloropropan-2-ol can be made by reacting M.
+M 1,3-dichloropropan-2-ol
+Cl Cl
+O HO
+Cl Cl
+
+[QP 8]
+(iii) State a suitable reagent for this reaction.
+… [1]
+
+[P2 评分标准 · MS 8]
+4(a)(iii) NaBH4 OR LiAlH4 〔1〕
+
+页图  pages/s21_23/qp08.png  pages/s21_23/ms08.png
+
+────────────────────────────────────────────────────────────────────
+s21_23/Q4(b)  |  9701/23 M/J 2021 Q4(b)  |  4 分
+考纲  17.1 · 18.1
+考法  羰基沉淀与碳酸盐放气区分酮酸
+
+[QP 8]
+(b) Separate samples of 1,3-dichloropropan-2-ol and 3-chloropropane-1,2-diol are heated with
+excess acidified Cr₂O₇²⁻ until there is no further reaction.
+In each reaction, a different organic product, Q or R, is made.
+1,3-dichloropropan-2-ol 3-chloropropane-1,2-diol
+Cl Cl
+Q R
+HO HO
+Cl OH
+Q and R are tested separately with 2,4-dinitrophenylhydrazine solution, 2,4-DNPH, and
+sodium carbonate solution, Na₂CO₃(aq).
+Complete the table to give any relevant observations.
+If no reaction occurs, write ‘no visible change’.
+reagent observation with Q observation with R
+2,4-DNPH
+Na₂CO₃(aq)
+[4]
+
+[P2 评分标准 · MS 8]
+4(b) reagent observation with Q observation with R 〔4〕
+2,4-DNPH M1 red / orange / yellow AND M2 red / orange / yellow AND
+precipitate / solid / crystals precipitate / solid / crystals
+Na2CO3(aq) M3 no visible change M4 fizz / effervescence
+
+页图  pages/s21_23/qp08.png  pages/s21_23/ms08.png
+
+────────────────────────────────────────────────────────────────────
+s21_23/Q4(c)  |  9701/23 M/J 2021 Q4(c)  |  5 分
+考纲  17.1 · 15.1 · 19.2
+考法  制柠檬酸分清羰基加氰与卤素换氰
+
+[QP 9]
+(c) Citric acid can be made from M in a four-step reaction.
+M
+Cl Cl Cl O
+N
+O step 1 step 2
+OH
+HO HO
+Cl Cl Cl
+step 3
+citric acid
+O O
+HO OH N O
+O step 4 OH
+OH
+OH HO N
+Complete the table for each step of the reaction sequence to identify:
+● the reagents and conditions required
+● the type of reaction.
+step reagent and conditions type of reaction
+1
+2 dilute sulfuric acid
+3
+4 dilute sulfuric acid
+[5]
+
+[P2 评分标准 · MS 8]
+4(c) step reagent and conditions type of rxn 〔5〕
+1 M1 HCN and (trace) KCN / NaCN M3 Addition
+2 dilute sulfuric acid Hydrolysis
+3 M2 KCN/NaCN in ethanol / alcohol M4 Substitution
+4 dilute sulfuric acid Hydrolysis
+M5 type of reaction for step 2 AND step 4
+
+页图  pages/s21_23/qp09.png  pages/s21_23/ms08.png
+
+────────────────────────────────────────────────────────────────────
+s21_23/Q5(a)  |  9701/23 M/J 2021 Q5(a)  |  3 分
+考纲  18.1
+考法  柠檬酸三羧基中和保留醇羟基
+
+[共用条件 · QP 10]
+5 Compound X contains the same functional groups as citric acid.
+citric acid
+O O
+HO OH
+O
+OH
+OH
+The table describes some of the similarities and differences between citric acid and compound X.
+citric acid X
+chiral centre no yes
+reaction with Na fizzing fizzing
+reaction with H⁺ / Cr₂O₇²⁻ remains orange orange to green
+
+[QP 10]
+(a) Complete the equation to show the reaction of excess sodium with citric acid. Show the skeletal
+structure of the product.
+O O
+HO OH
+O + … Na
+OH
+OH
+[3]
+
+[P2 评分标准 · MS 9]
+5(a) M1all 3 COOH form COONa / CO2Na / COO⁻Na⁺ 〔1〕
+M2 the OH group forms CONa / CO⁻Na⁺ 〔1〕
+M3 equation describes H2 as a product and equation balanced correctly 〔1〕
++4Na + 2H2 ✓✓✓
+OR
+C(CH2COOH)2(COOH)(OH) + 4Na → C(CH2COONa)2(COONa)(ONa) + 2H2 ✓✓✓
+
+页图  pages/s21_23/qp10.png  pages/s21_23/ms09.png
+
+────────────────────────────────────────────────────────────────────
+s21_23/Q5(b)(i)  |  9701/23 M/J 2021 Q5(b)(i)  |  2 分
+考纲  13.1
+考法  由试验推乳酸，键线式在丙酸二号碳连羟基
+
+[共用条件 · QP 10]
+5 Compound X contains the same functional groups as citric acid.
+citric acid
+O O
+HO OH
+O
+OH
+OH
+The table describes some of the similarities and differences between citric acid and compound X.
+citric acid X
+chiral centre no yes
+reaction with Na fizzing fizzing
+reaction with H⁺ / Cr₂O₇²⁻ remains orange orange to green
+
+[QP 10]
+(b) (i) Use the information in the table to deduce the skeletal formula of X, C₃H₆O₃. Draw the
+skeletal formula of X in the box. Label the chiral centre of compound X with an asterisk (*).
+[2]
+
+[P2 评分标准 · MS 9]
+5(b)(i) M1 skeletal formula of 2-hydroxypropanoic acid / similar chiral isomer that meet the criteria in table 〔1〕
+M2 chiral carbon marked with * 〔1〕
+
+页图  pages/s21_23/qp10.png  pages/s21_23/ms09.png
+
+────────────────────────────────────────────────────────────────────
+s21_23/Q5(b)(ii)  |  9701/23 M/J 2021 Q5(b)(ii)  |  2 分
+考纲  16.1
+考法  乳酸仲醇可氧化而柠檬酸叔醇难氧化
+
+[共用条件 · QP 10]
+5 Compound X contains the same functional groups as citric acid.
+citric acid
+O O
+HO OH
+O
+OH
+OH
+The table describes some of the similarities and differences between citric acid and compound X.
+citric acid X
+chiral centre no yes
+reaction with Na fizzing fizzing
+reaction with H⁺ / Cr₂O₇²⁻ remains orange orange to green
+
+[QP 10]
+(ii) Explain why compound X reacts with acidified Cr₂O₇²⁻ but citric acid does not.
+… [2]
+
+[P2 评分标准 · MS 9]
+5(b)(ii) M1 citric acid has a tertiary alcohol group so is not oxidised 〔1〕
+M2 X has a secondary alcohol group which is oxidised (to a ketone) 〔1〕
+
+页图  pages/s21_23/qp10.png  pages/s21_23/ms09.png
+
+────────────────────────────────────────────────────────────────────
+s21_23/Q5(c)  |  9701/23 M/J 2021 Q5(c)  |  2 分
+考纲  13.4
+考法  乳酸手性碳连四种基团，两镜像不能重合
+
+[共用条件 · QP 10]
+5 Compound X contains the same functional groups as citric acid.
+citric acid
+O O
+HO OH
+O
+OH
+OH
+The table describes some of the similarities and differences between citric acid and compound X.
+citric acid X
+chiral centre no yes
+reaction with Na fizzing fizzing
+reaction with H⁺ / Cr₂O₇²⁻ remains orange orange to green
+
+[QP 11]
+(c) Compound X is one of a pair of stereoisomers.
+Stereoisomerism occurs when a molecule has at least one of two key features.
+State the two key features that give rise to stereoisomerism.
+1 …
+2 …
+[2]
+
+[P2 评分标准 · MS 9]
+5(c) M1 chiral centre / non superimposable mirror image / has a C attached to 4 different groups 〔1〕
+M2 C=C where each C is attached to (two) different groups 〔1〕
+
+页图  pages/s21_23/qp10.png  pages/s21_23/qp11.png  pages/s21_23/ms09.png
+
+────────────────────────────────────────────────────────────────────
+s21_23/Q5(d)  |  9701/23 M/J 2021 Q5(d)  |  1 分
+考纲  13.4
+考法  结构异构体分子式相同而连接方式不同
+
+[共用条件 · QP 10]
+5 Compound X contains the same functional groups as citric acid.
+citric acid
+O O
+HO OH
+O
+OH
+OH
+The table describes some of the similarities and differences between citric acid and compound X.
+citric acid X
+chiral centre no yes
+reaction with Na fizzing fizzing
+reaction with H⁺ / Cr₂O₇²⁻ remains orange orange to green
+
+[QP 11]
+(d) A structural isomer of compound X does not fizz when added to sodium.
+Explain what is meant by structural isomer.
+… [1]
+
+[P2 评分标准 · MS 9]
+5(d) (molecules / isomers with) the same molecular formula / same number of atoms of each element 〔1〕
+AND different structural formulae / different structures
+
+页图  pages/s21_23/qp10.png  pages/s21_23/qp11.png  pages/s21_23/ms09.png

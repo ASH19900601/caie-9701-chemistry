@@ -1,0 +1,955 @@
+9701/22 O/N 2016  |  P2  |  60 marks on QP
+QP  pdf/9701_w16_qp_22.pdf
+MS  pdf/9701_w16_ms_22.pdf
+题卷与 MS 由 PDF 文本层转写。结构式、弯箭头、上下标、分式、图谱及表格位置请核对页图。
+页码从 1 开始。页图路径相对索引根目录。〔数字〕为 MS 分值栏，题面分数保留原印刷值。
+
+────────────────────────────────────────────────────────────────────
+w16_22/Q1(a)  |  9701/22 O/N 2016 Q1(a)  |  1 分
+考纲  2.4
+考法  初始盐酸体积乘浓度得四十毫摩尔
+
+[共用条件 · QP 2]
+1 A 0.50 g sample of a Group 2 metal, M, was added to 40.0 cm³ of 1.00 mol dm⁻³ hydrochloric acid
+(an excess).
+equation 1 M(s) + 2HCl (aq) → MCl₂(aq) + H₂(g)
+
+[QP 2]
+(a) Calculate the amount, in moles, of hydrochloric acid present in 40.0 cm³ of 1.00 mol dm⁻³ HCl.
+amount = … mol [1]
+
+[P2 评分标准 · MS 2]
+1(a) 0.04OR 4×10⁻² 1
+
+页图  pages/w16_22/qp02.png  pages/w16_22/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w16_22/Q1(b)(i)  |  9701/22 O/N 2016 Q1(b)(i)  |  1 分
+考纲  2.3
+考法  碳酸钠耗两份盐酸生成氯化钠水和气体
+
+[共用条件 · QP 2]
+1 A 0.50 g sample of a Group 2 metal, M, was added to 40.0 cm³ of 1.00 mol dm⁻³ hydrochloric acid
+(an excess).
+equation 1 M(s) + 2HCl (aq) → MCl₂(aq) + H₂(g)
+(b) When the reaction had finished, the resulting solution was made up to 100 cm³ in a volumetric
+flask.
+A 10.0 cm³ sample of the solution from the volumetric flask required 15.0 cm³ of 0.050 mol dm⁻³
+sodium carbonate solution, Na₂CO₃, for complete neutralisation of the remaining
+hydrochloric acid.
+
+[QP 2]
+(i) Write the equation for the complete reaction of sodium carbonate with hydrochloric acid.
+… [1]
+
+[P2 评分标准 · MS 2]
+1(b)(i) Na2CO3 + 2HCl → 2NaCl + CO2 + H2O 1
+
+页图  pages/w16_22/qp02.png  pages/w16_22/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w16_22/Q1(b)(ii)  |  9701/22 O/N 2016 Q1(b)(ii)  |  1 分
+考纲  2.4
+考法  滴定碳酸钠体积换升乘浓度求量
+
+[共用条件 · QP 2]
+1 A 0.50 g sample of a Group 2 metal, M, was added to 40.0 cm³ of 1.00 mol dm⁻³ hydrochloric acid
+(an excess).
+equation 1 M(s) + 2HCl (aq) → MCl₂(aq) + H₂(g)
+(b) When the reaction had finished, the resulting solution was made up to 100 cm³ in a volumetric
+flask.
+A 10.0 cm³ sample of the solution from the volumetric flask required 15.0 cm³ of 0.050 mol dm⁻³
+sodium carbonate solution, Na₂CO₃, for complete neutralisation of the remaining
+hydrochloric acid.
+
+[QP 2]
+(ii) Calculate the amount, in moles, of sodium carbonate needed to react with the
+hydrochloric acid in the 10.0 cm³ sample from the volumetric flask.
+amount = … mol [1]
+
+[P2 评分标准 · MS 2]
+1(b)(ii) 0.00075OR7.5 × 10⁻⁴ 1
+
+页图  pages/w16_22/qp02.png  pages/w16_22/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w16_22/Q1(b)(iii)  |  9701/22 O/N 2016 Q1(b)(iii)  |  1 分
+考纲  2.4
+考法  碳酸钠用量乘二得取样剩余酸量
+
+[共用条件 · QP 2]
+1 A 0.50 g sample of a Group 2 metal, M, was added to 40.0 cm³ of 1.00 mol dm⁻³ hydrochloric acid
+(an excess).
+equation 1 M(s) + 2HCl (aq) → MCl₂(aq) + H₂(g)
+(b) When the reaction had finished, the resulting solution was made up to 100 cm³ in a volumetric
+flask.
+A 10.0 cm³ sample of the solution from the volumetric flask required 15.0 cm³ of 0.050 mol dm⁻³
+sodium carbonate solution, Na₂CO₃, for complete neutralisation of the remaining
+hydrochloric acid.
+
+[QP 2]
+(iii) Calculate the amount, in moles, of hydrochloric acid in the 10.0 cm³ sample.
+amount = … mol [1]
+
+[P2 评分标准 · MS 2]
+1(b)(iii) 0.0015OR1.5 × 10⁻³ 1
+
+页图  pages/w16_22/qp02.png  pages/w16_22/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w16_22/Q1(b)(iv)  |  9701/22 O/N 2016 Q1(b)(iv)  |  1 分
+考纲  2.4
+考法  剩余酸按总体积与取样比放大十倍
+
+[共用条件 · QP 2]
+1 A 0.50 g sample of a Group 2 metal, M, was added to 40.0 cm³ of 1.00 mol dm⁻³ hydrochloric acid
+(an excess).
+equation 1 M(s) + 2HCl (aq) → MCl₂(aq) + H₂(g)
+(b) When the reaction had finished, the resulting solution was made up to 100 cm³ in a volumetric
+flask.
+A 10.0 cm³ sample of the solution from the volumetric flask required 15.0 cm³ of 0.050 mol dm⁻³
+sodium carbonate solution, Na₂CO₃, for complete neutralisation of the remaining
+hydrochloric acid.
+
+[QP 2]
+(iv) Calculate the total amount, in moles, of hydrochloric acid remaining after the reaction
+shown in equation 1.
+amount = … mol [1]
+
+[P2 评分标准 · MS 2]
+1(b)(iv) 0.015OR1.5 × 10⁻² 1
+
+页图  pages/w16_22/qp02.png  pages/w16_22/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w16_22/Q1(b)(v)  |  9701/22 O/N 2016 Q1(b)(v)  |  1 分
+考纲  2.4
+考法  初始酸减总剩余酸得二十五毫摩尔
+
+[共用条件 · QP 2]
+1 A 0.50 g sample of a Group 2 metal, M, was added to 40.0 cm³ of 1.00 mol dm⁻³ hydrochloric acid
+(an excess).
+equation 1 M(s) + 2HCl (aq) → MCl₂(aq) + H₂(g)
+(b) When the reaction had finished, the resulting solution was made up to 100 cm³ in a volumetric
+flask.
+A 10.0 cm³ sample of the solution from the volumetric flask required 15.0 cm³ of 0.050 mol dm⁻³
+sodium carbonate solution, Na₂CO₃, for complete neutralisation of the remaining
+hydrochloric acid.
+
+[QP 3]
+(v) Use your answers to (a) and (b)(iv) to calculate the amount, in moles, of hydrochloric acid
+that reacted with the 0.50 g sample of M.
+amount = … mol [1]
+
+[P2 评分标准 · MS 2]
+1(b)(v) 0.025OR2.5 × 10⁻² 1
+
+页图  pages/w16_22/qp02.png  pages/w16_22/qp03.png  pages/w16_22/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w16_22/Q1(b)(vi)  |  9701/22 O/N 2016 Q1(b)(vi)  |  1 分
+考纲  2.4
+考法  金属与酸一比二故金属量为耗酸量一半
+
+[共用条件 · QP 2]
+1 A 0.50 g sample of a Group 2 metal, M, was added to 40.0 cm³ of 1.00 mol dm⁻³ hydrochloric acid
+(an excess).
+equation 1 M(s) + 2HCl (aq) → MCl₂(aq) + H₂(g)
+(b) When the reaction had finished, the resulting solution was made up to 100 cm³ in a volumetric
+flask.
+A 10.0 cm³ sample of the solution from the volumetric flask required 15.0 cm³ of 0.050 mol dm⁻³
+sodium carbonate solution, Na₂CO₃, for complete neutralisation of the remaining
+hydrochloric acid.
+
+[QP 3]
+(vi) Use your answer to (v) and equation 1 to calculate the amount, in moles, of M in the 0.50 g
+sample.
+amount = … mol [1]
+
+[P2 评分标准 · MS 2]
+1(b)(vi) 0.0125OR1.25 × 10⁻²OR 0.013OR1.3 × 10⁻² 1
+
+页图  pages/w16_22/qp02.png  pages/w16_22/qp03.png  pages/w16_22/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w16_22/Q1(b)(vii)  |  9701/22 O/N 2016 Q1(b)(vii)  |  2 分
+考纲  2.4
+考法  金属质量除物质的量得四十识别钙
+
+[共用条件 · QP 2]
+1 A 0.50 g sample of a Group 2 metal, M, was added to 40.0 cm³ of 1.00 mol dm⁻³ hydrochloric acid
+(an excess).
+equation 1 M(s) + 2HCl (aq) → MCl₂(aq) + H₂(g)
+(b) When the reaction had finished, the resulting solution was made up to 100 cm³ in a volumetric
+flask.
+A 10.0 cm³ sample of the solution from the volumetric flask required 15.0 cm³ of 0.050 mol dm⁻³
+sodium carbonate solution, Na₂CO₃, for complete neutralisation of the remaining
+hydrochloric acid.
+
+[QP 3]
+(vii) Calculate the relative atomic mass, Ar, of M and identify M.
+Ar of M = …
+identity of M = …
+[2]
+
+[P2 评分标准 · MS 2]
+1(b)(vii) 40 1
+Ca/calcium 1
+
+页图  pages/w16_22/qp02.png  pages/w16_22/qp03.png  pages/w16_22/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w16_22/Q2(a)  |  9701/22 O/N 2016 Q2(a)  |  2 分
+考纲  5.1
+考法  吸热曲线上标正向活化能与反应焓
+
+[共用条件 · QP 4]
+2 Dinitrogen tetraoxide, N₂O₄, and nitrogen dioxide, NO₂, exist in dynamic equilibrium with each other.
+N₂O₄(g) 2NO₂(g) ∆H = +54 kJ mol⁻¹
+The energy profile for this reaction is shown.
+energy 2NO₂(g)
+N₂O₄(g)
+reaction pathway
+
+[QP 4]
+(a) Add labelled arrows to the energy profile to indicate
+• the enthalpy change of the reaction, ∆H,
+• the activation energy of the forward reaction, Ea.
+[2]
+
+[P2 评分标准 · MS 3]
+2(a) Arrow vertically up from N2O4 line to 2NO2 line labelled enthalpy change/∆H 1
+Arrow vertically up from N O line to dashed line from peak labelled activation energy/E 1
+2 4 a
+
+页图  pages/w16_22/qp04.png  pages/w16_22/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w16_22/Q2(b)(i)  |  9701/22 O/N 2016 Q2(b)(i)  |  2 分
+考纲  4.1
+考法  气体状态方程求混合物平均摩尔质量
+
+[共用条件 · QP 4]
+2 Dinitrogen tetraoxide, N₂O₄, and nitrogen dioxide, NO₂, exist in dynamic equilibrium with each other.
+N₂O₄(g) 2NO₂(g) ∆H = +54 kJ mol⁻¹
+The energy profile for this reaction is shown.
+energy 2NO₂(g)
+N₂O₄(g)
+reaction pathway
+(b) 0.0500 mol of N₂O₄ was placed in a sealed vessel of volume 1.00 dm³, at a temperature of 50 °C
+and a pressure of 1.68 × 10⁵ Pa. The mass of the resulting equilibrium mixture was 4.606 g.
+
+[QP 4]
+(i) Calculate the average molecular mass, Mr, of the resulting equilibrium mixture. Give your
+answer to three significant figures.
+Mr = … [2]
+
+[P2 评分标准 · MS 3]
+2(b)(i) m×R×T ⎛= 4.606×8.31×323 ⎞ 1
+Mr = ⎜⎝ ₅ −₃ ⎟⎠
+p×V 1.68×10 ×1×10
+= 73.6 1
+
+页图  pages/w16_22/qp04.png  pages/w16_22/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w16_22/Q2(b)(ii)  |  9701/22 O/N 2016 Q2(b)(ii)  |  1 分
+考纲  7.1
+考法  解离一份四氧化二氮生成两份二氧化氮
+
+[共用条件 · QP 4]
+2 Dinitrogen tetraoxide, N₂O₄, and nitrogen dioxide, NO₂, exist in dynamic equilibrium with each other.
+N₂O₄(g) 2NO₂(g) ∆H = +54 kJ mol⁻¹
+The energy profile for this reaction is shown.
+energy 2NO₂(g)
+N₂O₄(g)
+reaction pathway
+(b) 0.0500 mol of N₂O₄ was placed in a sealed vessel of volume 1.00 dm³, at a temperature of 50 °C
+and a pressure of 1.68 × 10⁵ Pa. The mass of the resulting equilibrium mixture was 4.606 g.
+
+[QP 4, 5]
+(ii) The number of moles of N₂O₄ that dissociated can be represented by n.
+State, in terms of n, the amount, in moles, of NO₂ in the equilibrium mixture.
+moles of NO₂ = … [1]
+The number of moles of N₂O₄ remaining at equilibrium is (0.05 – n).
+
+[P2 评分标准 · MS 3]
+2(b)(ii) 2n 1
+
+页图  pages/w16_22/qp04.png  pages/w16_22/qp05.png  pages/w16_22/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w16_22/Q2(b)(iii)  |  9701/22 O/N 2016 Q2(b)(iii)  |  1 分
+考纲  7.1
+考法  平衡总量等于初始量加已解离量
+
+[共用条件 · QP 4]
+2 Dinitrogen tetraoxide, N₂O₄, and nitrogen dioxide, NO₂, exist in dynamic equilibrium with each other.
+N₂O₄(g) 2NO₂(g) ∆H = +54 kJ mol⁻¹
+The energy profile for this reaction is shown.
+energy 2NO₂(g)
+N₂O₄(g)
+reaction pathway
+(b) 0.0500 mol of N₂O₄ was placed in a sealed vessel of volume 1.00 dm³, at a temperature of 50 °C
+and a pressure of 1.68 × 10⁵ Pa. The mass of the resulting equilibrium mixture was 4.606 g.
+
+[QP 5]
+(iii) State, in terms of n, the total amount, in moles, of gas in the equilibrium mixture.
+[1]
+
+[P2 评分标准 · MS 3]
+2(b)(iii) 0.05 – n + 2n OR 0.05 + n 1
+
+页图  pages/w16_22/qp04.png  pages/w16_22/qp05.png  pages/w16_22/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w16_22/Q2(b)(iv)  |  9701/22 O/N 2016 Q2(b)(iv)  |  1 分
+考纲  7.1
+考法  二氧化氮摩尔分数为生成量除平衡总量
+
+[共用条件 · QP 4]
+2 Dinitrogen tetraoxide, N₂O₄, and nitrogen dioxide, NO₂, exist in dynamic equilibrium with each other.
+N₂O₄(g) 2NO₂(g) ∆H = +54 kJ mol⁻¹
+The energy profile for this reaction is shown.
+energy 2NO₂(g)
+N₂O₄(g)
+reaction pathway
+(b) 0.0500 mol of N₂O₄ was placed in a sealed vessel of volume 1.00 dm³, at a temperature of 50 °C
+and a pressure of 1.68 × 10⁵ Pa. The mass of the resulting equilibrium mixture was 4.606 g.
+
+[QP 5]
+(iv) State, in terms of n, the mole fraction of NO₂ in the equilibrium mixture.
+[1]
+In this equilibrium mixture, the mole fraction of NO₂ is 0.400.
+
+[P2 评分标准 · MS 3]
+2(b)(iv) 2n 1
+(0.05 + n)
+
+页图  pages/w16_22/qp04.png  pages/w16_22/qp05.png  pages/w16_22/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w16_22/Q2(b)(v)  |  9701/22 O/N 2016 Q2(b)(v)  |  2 分
+考纲  7.1
+考法  解得解离量后分算剩余物与生成物
+
+[共用条件 · QP 4]
+2 Dinitrogen tetraoxide, N₂O₄, and nitrogen dioxide, NO₂, exist in dynamic equilibrium with each other.
+N₂O₄(g) 2NO₂(g) ∆H = +54 kJ mol⁻¹
+The energy profile for this reaction is shown.
+energy 2NO₂(g)
+N₂O₄(g)
+reaction pathway
+(b) 0.0500 mol of N₂O₄ was placed in a sealed vessel of volume 1.00 dm³, at a temperature of 50 °C
+and a pressure of 1.68 × 10⁵ Pa. The mass of the resulting equilibrium mixture was 4.606 g.
+
+[QP 5]
+(v) Use your answers to (ii) and (iv) to calculate the amount in moles of each gas in the
+equilibrium mixture. Give your answers to three significant figures.
+amount of N₂O₄ = … mol
+amount of NO₂ = … mol
+[2]
+
+[P2 评分标准 · MS 3]
+2(b)(v) N2O4 = 0.0375 1
+NO2 = 0.0250 1
+
+页图  pages/w16_22/qp04.png  pages/w16_22/qp05.png  pages/w16_22/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w16_22/Q2(b)(vi)  |  9701/22 O/N 2016 Q2(b)(vi)  |  1 分
+考纲  7.1
+考法  分压式二氧化氮平方除四氧化二氮
+
+[共用条件 · QP 4]
+2 Dinitrogen tetraoxide, N₂O₄, and nitrogen dioxide, NO₂, exist in dynamic equilibrium with each other.
+N₂O₄(g) 2NO₂(g) ∆H = +54 kJ mol⁻¹
+The energy profile for this reaction is shown.
+energy 2NO₂(g)
+N₂O₄(g)
+reaction pathway
+(b) 0.0500 mol of N₂O₄ was placed in a sealed vessel of volume 1.00 dm³, at a temperature of 50 °C
+and a pressure of 1.68 × 10⁵ Pa. The mass of the resulting equilibrium mixture was 4.606 g.
+
+[QP 5]
+(vi) Write the expression for the equilibrium constant, Kp, for this equilibrium.
+Kp =
+[1]
+
+[P2 评分标准 · MS 3]
+2(b)(vi) Kp = pNO2² 1
+pN2O4
+
+页图  pages/w16_22/qp04.png  pages/w16_22/qp05.png  pages/w16_22/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w16_22/Q2(b)(vii)  |  9701/22 O/N 2016 Q2(b)(vii)  |  3 分
+考纲  7.1
+考法  摩尔分数乘总压代入常数单位帕
+
+[共用条件 · QP 4]
+2 Dinitrogen tetraoxide, N₂O₄, and nitrogen dioxide, NO₂, exist in dynamic equilibrium with each other.
+N₂O₄(g) 2NO₂(g) ∆H = +54 kJ mol⁻¹
+The energy profile for this reaction is shown.
+energy 2NO₂(g)
+N₂O₄(g)
+reaction pathway
+(b) 0.0500 mol of N₂O₄ was placed in a sealed vessel of volume 1.00 dm³, at a temperature of 50 °C
+and a pressure of 1.68 × 10⁵ Pa. The mass of the resulting equilibrium mixture was 4.606 g.
+
+[QP 5]
+(vii) Use the total pressure of the mixture, 1.68 × 10⁵ Pa, to calculate the value of the equilibrium
+constant, Kp, and give its units.
+Kp = …
+units = …
+[3]
+
+[P2 评分标准 · MS 4]
+2(b)(vii) (0.4 ×1.68 ×10⁵)²/(0.6 ×1.68 ×10⁵) OR 0.4² × 1.68 × 10⁵/0.6 1
+44800 OR 44.8 1
+Pa OR kPa 1
+
+页图  pages/w16_22/qp04.png  pages/w16_22/qp05.png  pages/w16_22/ms04.png
+
+────────────────────────────────────────────────────────────────────
+w16_22/Q3(a)(i)  |  9701/22 O/N 2016 Q3(a)(i)  |  2 分
+考纲  1.4
+考法  同周期核电荷增大核吸引增强
+
+[共用条件 · QP 6]
+3 The Periodic Table is arranged such that the properties of the elements show a number of trends.
+(a) A plot of the first ionisation energies for the first 18 elements is shown.
+2500
+2000
+ionisation 1500
+energy
+/kJmol⁻¹ 1000
+500
+0
+2 4 6 8 10 12 14 16 18
+atomic number
+
+[QP 6]
+(i) Explain why the values show a general increase from atomic number 11 to 18.
+… [2]
+
+[P2 评分标准 · MS 4]
+3(a)(i) Increasing nuclear attraction 1
+Increasing nuclear charge/number of protons AND constant/similar shielding/same shell 1
+
+页图  pages/w16_22/qp06.png  pages/w16_22/ms04.png
+
+────────────────────────────────────────────────────────────────────
+w16_22/Q3(a)(ii)  |  9701/22 O/N 2016 Q3(a)(ii)  |  4 分
+考纲  1.4
+考法  镁铝亚层改变与磷硫电子配对分别解释
+
+[共用条件 · QP 6]
+3 The Periodic Table is arranged such that the properties of the elements show a number of trends.
+(a) A plot of the first ionisation energies for the first 18 elements is shown.
+2500
+2000
+ionisation 1500
+energy
+/kJmol⁻¹ 1000
+500
+0
+2 4 6 8 10 12 14 16 18
+atomic number
+
+[QP 6]
+(ii) Explain the decreases in first ionisation energies between
+• atomic numbers 12 and 13,
+• atomic numbers 15 and 16.
+[4]
+
+[P2 评分标准 · MS 4]
+3(a)(ii) From 12/Mg to 13/Al:
+(Outer) electron in ‘13’/Al in (3)p (whereas outer electron in ‘12’/Mg in (3)s) 1
+(3p =) higher energy level/more shielded 1
+From 15/P to 16/S
+electron repulsion 1
+(‘16’/S has a) pair of electrons in a (3)p orbital/a (3)p orbital is full ORA 1
+
+页图  pages/w16_22/qp06.png  pages/w16_22/ms04.png
+
+────────────────────────────────────────────────────────────────────
+w16_22/Q3(a)(iii)  |  9701/22 O/N 2016 Q3(a)(iii)  |  2 分
+考纲  1.4
+考法  稀有气体向下屏蔽与距离增大电离能下降
+
+[共用条件 · QP 6]
+3 The Periodic Table is arranged such that the properties of the elements show a number of trends.
+(a) A plot of the first ionisation energies for the first 18 elements is shown.
+2500
+2000
+ionisation 1500
+energy
+/kJmol⁻¹ 1000
+500
+0
+2 4 6 8 10 12 14 16 18
+atomic number
+
+[QP 6]
+(iii) Suggest an explanation for the trend in the first ionisation energies of the elements with
+atomic numbers 2, 10 and 18.
+… [2]
+
+[P2 评分标准 · MS 4]
+3(a)(iii) (decreasing IE down Group 0) due to decreasing nuclear attraction 1
+increasing shielding/increasing number of shells/energy levels/increasing distance of (outer) electrons (from
+nucleus) 1
+
+页图  pages/w16_22/qp06.png  pages/w16_22/ms04.png
+
+────────────────────────────────────────────────────────────────────
+w16_22/Q3(b)(i)  |  9701/22 O/N 2016 Q3(b)(i)  |  2 分
+考纲  9.1
+考法  钠到镁离域电子增多金属键增强
+
+[共用条件 · QP 6, 7]
+3 The Periodic Table is arranged such that the properties of the elements show a number of trends.
+(b) A plot of the melting points of the elements across the third period is shown.
+1800
+1600
+1400
+1200
+melting 1000
+point/K 800
+600
+400
+200
+0
+11 12 13 14 15 16 17 18
+atomic number
+
+[QP 7]
+(i) Explain the increase in melting point from atomic number 11 to 12.
+… [2]
+
+[P2 评分标准 · MS 5]
+3(b)(i) Increasing strength of/more energy needed to break (metallic) bonding/increasing strength of attraction between
+(cat)ion/nucleus and delocalised/free/sea of/cloud of electrons 1
+Increasing number of delocalised electrons/decreasing (cat)ion size/increasing charge/charge density of (cat)ion 1
+
+页图  pages/w16_22/qp06.png  pages/w16_22/qp07.png  pages/w16_22/ms05.png
+
+────────────────────────────────────────────────────────────────────
+w16_22/Q3(b)(ii)  |  9701/22 O/N 2016 Q3(b)(ii)  |  1 分
+考纲  9.1
+考法  铝吸引电子较强限制完全离域
+
+[共用条件 · QP 6, 7]
+3 The Periodic Table is arranged such that the properties of the elements show a number of trends.
+(b) A plot of the melting points of the elements across the third period is shown.
+1800
+1600
+1400
+1200
+melting 1000
+point/K 800
+600
+400
+200
+0
+11 12 13 14 15 16 17 18
+atomic number
+
+[QP 7]
+(ii) Suggest a reason why the increase from atomic number 12 to 13 is much smaller than the
+increase from atomic number 11 to 12.
+… [1]
+
+[P2 评分标准 · MS 5]
+3(b)(ii) Attraction for electrons too strong to fully delocalise all 3 in Al OR 1
+difference in size between 12/Mg²⁺ and 13/Al³⁺ is less than difference in size between 11/Na⁺ and 12/Mg²⁺ OR
+magnitude of increase in charge is less from 2+ to 3+ than from 1+ to 2+
+
+页图  pages/w16_22/qp06.png  pages/w16_22/qp07.png  pages/w16_22/ms05.png
+
+────────────────────────────────────────────────────────────────────
+w16_22/Q3(b)(iii)  |  9701/22 O/N 2016 Q3(b)(iii)  |  3 分
+考纲  9.1
+考法  磷硫氯看分子大小判色散力先强后弱
+
+[共用条件 · QP 6, 7]
+3 The Periodic Table is arranged such that the properties of the elements show a number of trends.
+(b) A plot of the melting points of the elements across the third period is shown.
+1800
+1600
+1400
+1200
+melting 1000
+point/K 800
+600
+400
+200
+0
+11 12 13 14 15 16 17 18
+atomic number
+
+[QP 7]
+(iii) State and explain the pattern of the melting points from atomic number 15 to 18.
+… [3]
+
+[P2 评分标准 · MS 5]
+3(b)(iii) Increase (15/P to 16/S) then decrease (to 17/Cl and 18/Ar) 1
+OR
+general decrease (from 15/P to 18/Ar) with an increase from 15/P to 16/S OR
+S(8)>P(4)>Cl(2)>Ar
+(melting point depends on strength of) VdW/IMFs 1
+The greater the number of electrons in the molecule (atom for Ar) the greater the strength of VdW/IMFs OR the 1
+greater the melting point ora
+
+页图  pages/w16_22/qp06.png  pages/w16_22/qp07.png  pages/w16_22/ms05.png
+
+────────────────────────────────────────────────────────────────────
+w16_22/Q3(b)(iv)  |  9701/22 O/N 2016 Q3(b)(iv)  |  1 分
+考纲  9.1
+考法  硅巨型共价网络熔化需破坏大量强键
+
+[共用条件 · QP 6, 7]
+3 The Periodic Table is arranged such that the properties of the elements show a number of trends.
+(b) A plot of the melting points of the elements across the third period is shown.
+1800
+1600
+1400
+1200
+melting 1000
+point/K 800
+600
+400
+200
+0
+11 12 13 14 15 16 17 18
+atomic number
+
+[QP 7]
+(iv) Explain why the element with atomic number 14 has a melting point so much higher than
+the rest of the elements in the third period.
+… [1]
+
+[P2 评分标准 · MS 5]
+3(b)(iv) Giant covalent (structure)/many (strong) covalent bonds (need breaking) 1
+
+页图  pages/w16_22/qp06.png  pages/w16_22/qp07.png  pages/w16_22/ms05.png
+
+────────────────────────────────────────────────────────────────────
+w16_22/Q4(a)(i)  |  9701/22 O/N 2016 Q4(a)(i)  |  1 分
+考纲  13.1
+考法  直链四碳从溴较近端编号为2-溴丁烷
+
+[共用条件 · QP 8]
+4 In each section of this question the structural formula of an organic compound is shown. For each
+compound answer the questions about it.
+(a) CH₃CH₂CHBrCH₃
+
+[QP 8]
+(i) Name this compound.
+… [1]
+
+[P2 评分标准 · MS 6]
+4(a)(i) 2–bromobutane 1
+
+页图  pages/w16_22/qp08.png  pages/w16_22/ms06.png
+
+────────────────────────────────────────────────────────────────────
+w16_22/Q4(a)(ii)  |  9701/22 O/N 2016 Q4(a)(ii)  |  2 分
+考纲  13.4
+考法  2-溴丁烷手性碳两种镜像用楔线画
+
+[共用条件 · QP 8]
+4 In each section of this question the structural formula of an organic compound is shown. For each
+compound answer the questions about it.
+(a) CH₃CH₂CHBrCH₃
+
+[QP 8]
+(ii) This compound shows stereoisomerism.
+Draw the two stereoisomers in the conventional way.
+[2]
+
+[P2 评分标准 · MS 6]
+4(a)(ii) e.g. of mirror images
+CH₃ CH₃
+C H C
+H
+H CCH CHCH 1+1
+³ ² Br Br ² ³
+e.g. of swapped groups
+CH₃ CH₃
+C H C
+Br
+H₃CCH₂ Br H₃CCH₂ H
+
+页图  pages/w16_22/qp08.png  pages/w16_22/ms06.png
+
+────────────────────────────────────────────────────────────────────
+w16_22/Q4(a)(iii)  |  9701/22 O/N 2016 Q4(a)(iii)  |  3 分
+考纲  13.4
+考法  其余结构含一款直链两款支链溴代物
+
+[共用条件 · QP 8]
+4 In each section of this question the structural formula of an organic compound is shown. For each
+compound answer the questions about it.
+(a) CH₃CH₂CHBrCH₃
+
+[QP 8]
+(iii) Give the structures of three other structural isomers of C₄H₉Br.
+[3]
+
+[P2 评分标准 · MS 6]
+4(a)(iii) CH3CH2CH2CH2Br 1
+(CH3)2CHCH2Br 1
+(CH3)3CBr 1
+
+页图  pages/w16_22/qp08.png  pages/w16_22/ms06.png
+
+────────────────────────────────────────────────────────────────────
+w16_22/Q4(b)(i)  |  9701/22 O/N 2016 Q4(b)(i)  |  1 分
+考纲  13.1
+考法  三级溴代烷选最长链命名
+
+[共用条件 · QP 8]
+4 In each section of this question the structural formula of an organic compound is shown. For each
+compound answer the questions about it.
+(b) (C₂H₅)₃CBr
+
+[QP 8]
+(i) Name this compound.
+… [1]
+
+[P2 评分标准 · MS 6]
+4(b)(i) 3-bromo-3-ethylpentane 1
+
+页图  pages/w16_22/qp08.png  pages/w16_22/ms06.png
+
+────────────────────────────────────────────────────────────────────
+w16_22/Q4(b)(ii)  |  9701/22 O/N 2016 Q4(b)(ii)  |  3 分
+考纲  15.1
+考法  先断碳溴键再由氢氧根进攻正碳
+
+[共用条件 · QP 8]
+4 In each section of this question the structural formula of an organic compound is shown. For each
+compound answer the questions about it.
+(b) (C₂H₅)₃CBr
+
+[QP 8]
+(ii) (C₂H₅)₃CBr reacts with aqueous OH⁻.
+Complete the mechanism for this reaction including all necessary curly arrows, charges,
+partial charges and lone pairs.
+CH₃CH₂
+CH₃CH₂C Br
+CH₃CH₂
+[3]
+
+[P2 评分标准 · MS 6]
+4(b)(ii) H₃CCH₂ H3CCH2
+δ+ δ− +
+H₃CCH₂C Br H₃CCH₂C
+H₃CCH₂ H3CCH₂ HO⁻
+M1 = dipole and curly arrow from bond to (or just beyond) Br 1
+M2 = correct carbocation 1
+M3 = OH⁻ with curly arrow from lone pair on O to C(+) 1
+
+页图  pages/w16_22/qp08.png  pages/w16_22/ms06.png
+
+────────────────────────────────────────────────────────────────────
+w16_22/Q4(b)(iii)  |  9701/22 O/N 2016 Q4(b)(iii)  |  1 分
+考纲  15.1
+考法  叔溴代烃经碳正离子属单分子亲核取代
+
+[共用条件 · QP 8]
+4 In each section of this question the structural formula of an organic compound is shown. For each
+compound answer the questions about it.
+(b) (C₂H₅)₃CBr
+
+[QP 8]
+(iii) What type of mechanism occurs in (ii)?
+… [1]
+
+[P2 评分标准 · MS 6]
+4(b)(iii) SN1/nucleophilic substitution 1
+
+页图  pages/w16_22/qp08.png  pages/w16_22/ms06.png
+
+────────────────────────────────────────────────────────────────────
+w16_22/Q4(c)(i)  |  9701/22 O/N 2016 Q4(c)(i)  |  2 分
+考纲  15.1
+考法  溴戊烷用氢氧化钾乙醇溶液加热
+
+[共用条件 · QP 8, 9]
+4 In each section of this question the structural formula of an organic compound is shown. For each
+compound answer the questions about it.
+(c) CH₃CH₂CH₂CHBrCH₃
+
+[QP 9]
+(i) Give the reagents and conditions necessary for the conversion of this compound into a
+mixture of alkenes.
+… [2]
+
+[P2 评分标准 · MS 7]
+4(c)(i) Sodium/potassium hydroxide 1
+Ethanol/alcohol AND heat 1
+
+页图  pages/w16_22/qp08.png  pages/w16_22/qp09.png  pages/w16_22/ms07.png
+
+────────────────────────────────────────────────────────────────────
+w16_22/Q4(c)(ii)  |  9701/22 O/N 2016 Q4(c)(ii)  |  1 分
+考纲  15.1
+考法  邻碳失氢同时脱溴生成双键属消去
+
+[共用条件 · QP 8, 9]
+4 In each section of this question the structural formula of an organic compound is shown. For each
+compound answer the questions about it.
+(c) CH₃CH₂CH₂CHBrCH₃
+
+[QP 9]
+(ii) Give the name of the mechanism for the conversion in (i).
+… [1]
+
+[P2 评分标准 · MS 7]
+4(c)(ii) elimination 1
+
+页图  pages/w16_22/qp08.png  pages/w16_22/qp09.png  pages/w16_22/ms07.png
+
+────────────────────────────────────────────────────────────────────
+w16_22/Q4(c)(iii)  |  9701/22 O/N 2016 Q4(c)(iii)  |  3 分
+考纲  13.4 · 15.1
+考法  末端戊烯及内双键顺反共画三种
+
+[共用条件 · QP 8, 9]
+4 In each section of this question the structural formula of an organic compound is shown. For each
+compound answer the questions about it.
+(c) CH₃CH₂CH₂CHBrCH₃
+
+[QP 9]
+(iii) Draw the skeletal formulae of the three alkenes produced by the conversion in (i).
+[3]
+
+[P2 评分标准 · MS 7]
+4(c)(iii)
+1
+1
+1
+
+页图  pages/w16_22/qp08.png  pages/w16_22/qp09.png  pages/w16_22/ms07.png
+
+────────────────────────────────────────────────────────────────────
+w16_22/Q5(a)(i)  |  9701/22 O/N 2016 Q5(a)(i)  |  1 分
+考纲  13.2
+考法  氯甲烷均裂生成甲基自由基和氯自由基
+
+[共用条件 · QP 10]
+5 In each section of this question choose the answer or answers from the options listed.
+(a) Six particles are listed.
+H• H⁺ Cl• Cl⁻ •CH₃ ⁺CH₃
+
+[QP 10]
+(i) Identify two particles produced during the reaction of methane and chlorine in the presence
+of UV light.
+… [1]
+
+[P2 评分标准 · MS 8]
+5(a)(i) Cl● and ●CH3 1
+
+页图  pages/w16_22/qp10.png  pages/w16_22/ms08.png
+
+────────────────────────────────────────────────────────────────────
+w16_22/Q5(a)(ii)  |  9701/22 O/N 2016 Q5(a)(ii)  |  1 分
+考纲  13.2
+考法  异裂电子归氯生成甲基正离子与氯离子
+
+[共用条件 · QP 10]
+5 In each section of this question choose the answer or answers from the options listed.
+(a) Six particles are listed.
+H• H⁺ Cl• Cl⁻ •CH₃ ⁺CH₃
+
+[QP 10]
+(ii) Identify the two particles produced by the heterolytic fission of a bond in chloromethane.
+… [1]
+
+[P2 评分标准 · MS 8]
+5(a)(ii) Cl ⁻ and ⁺CH3/CH3⁺ 1
+
+页图  pages/w16_22/qp10.png  pages/w16_22/ms08.png
+
+────────────────────────────────────────────────────────────────────
+w16_22/Q5(b)(i)  |  9701/22 O/N 2016 Q5(b)(i)  |  1 分
+考纲  13.2
+考法  银镜反应中醛氧化银离子还原
+
+[共用条件 · QP 10]
+5 In each section of this question choose the answer or answers from the options listed.
+(b) Seven reaction types are listed.
+addition substitution oxidation elimination
+hydrolysis condensation reduction
+
+[QP 10]
+(i) Name the type of reaction involved when Tollens’ reagent is used to identify an aldehyde.
+… [1]
+
+[P2 评分标准 · MS 8]
+5(b)(i) Oxidation OR reduction 1
+
+页图  pages/w16_22/qp10.png  pages/w16_22/ms08.png
+
+────────────────────────────────────────────────────────────────────
+w16_22/Q5(b)(ii)  |  9701/22 O/N 2016 Q5(b)(ii)  |  1 分
+考纲  13.2
+考法  羰基与二硝基苯肼脱水属缩合
+
+[共用条件 · QP 10]
+5 In each section of this question choose the answer or answers from the options listed.
+(b) Seven reaction types are listed.
+addition substitution oxidation elimination
+hydrolysis condensation reduction
+
+[QP 10]
+(ii) Name the type of reaction involved in the test for a carbonyl group using 2,4-DNPH.
+… [1]
+
+[P2 评分标准 · MS 8]
+5(b)(ii) Condensation 1
+
+页图  pages/w16_22/qp10.png  pages/w16_22/ms08.png
+
+────────────────────────────────────────────────────────────────────
+w16_22/Q5(b)(iii)  |  9701/22 O/N 2016 Q5(b)(iii)  |  1 分
+考纲  13.2
+考法  硼氢化钠使酮加氢还原成醇
+
+[共用条件 · QP 10]
+5 In each section of this question choose the answer or answers from the options listed.
+(b) Seven reaction types are listed.
+addition substitution oxidation elimination
+hydrolysis condensation reduction
+
+[QP 10]
+(iii) Name the type of reaction involved in the reaction of a ketone with NaBH₄.
+… [1]
+
+[P2 评分标准 · MS 8]
+5(b)(iii) Reduction OR oxidation OR addition 1
+
+页图  pages/w16_22/qp10.png  pages/w16_22/ms08.png
+
+────────────────────────────────────────────────────────────────────
+w16_22/Q5(b)(iv)  |  9701/22 O/N 2016 Q5(b)(iv)  |  1 分
+考纲  13.2
+考法  醛与氰化氢生成羟基腈属加成
+
+[共用条件 · QP 10]
+5 In each section of this question choose the answer or answers from the options listed.
+(b) Seven reaction types are listed.
+addition substitution oxidation elimination
+hydrolysis condensation reduction
+
+[QP 10]
+(iv) Name the type of reaction involved in the reaction of an aldehyde with HCN.
+… [1]
+
+[P2 评分标准 · MS 8]
+5(b)(iv) Addition 1
+
+页图  pages/w16_22/qp10.png  pages/w16_22/ms08.png

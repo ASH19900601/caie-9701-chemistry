@@ -1,0 +1,816 @@
+9701/13 M/J 2017  |  P1  |  40 marks on QP
+QP  pdf/9701_s17_qp_13.pdf
+MS  pdf/9701_s17_ms_13.pdf
+题卷与 MS 由 PDF 文本层转写。结构式、弯箭头、上下标、分式、图谱及表格位置请核对页图。
+页码从 1 开始。页图路径相对索引根目录。〔数字〕为 MS 分值栏，题面分数保留原印刷值。
+
+────────────────────────────────────────────────────────────────────
+s17_13/Q1  |  9701/13 M/J 2017 Q1  |  1 分
+考纲  1.1
+考法  三负离子十八电子反推十五质子
+
+[QP 2]
+1 The ion Y³⁻ contains 18 electrons and has a mass number of 31.
+How many protons and neutrons does Y³⁻ contain?
+protons neutrons
+A 15 16
+B 15 18
+C 18 13
+D 21 10
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s17_13/qp02.png  pages/s17_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s17_13/Q2  |  9701/13 M/J 2017 Q2  |  1 分
+考纲  2.4
+考法  铝化物产气燃烧按二氧化碳量算碳铝比
+
+[QP 2]
+2 A 0.216g sample of an aluminium compound X reacts with an excess of water to produce a
+single hydrocarbon gas. This gas burns completely in O2 to form H2O and CO2 only. The volume
+of CO2 at room temperature and pressure is 108cm³.
+What is the formula of X?
+A Al2C3 B Al3C2 C Al3C4 D Al4C3
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s17_13/qp02.png  pages/s17_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s17_13/Q3  |  9701/13 M/J 2017 Q3  |  1 分
+考纲  2.3
+考法  单烯烃完全燃烧耗氧为碳数一点五倍
+
+[QP 2]
+3 Which equation correctly describes the complete combustion of an alkene, CnH2n?
+A CnH2n + ³₂ nO2 → nCO2 + 2nH2O
+B CnH2n + ³₂ nO2 → nCO2 + nH2O
+C CnH2n + 2nO2 → nCO2 + nH2O
+D CnH2n + 2nO2 → nCO2 + 2nH2O
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s17_13/qp02.png  pages/s17_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s17_13/Q4  |  9701/13 M/J 2017 Q4  |  1 分
+考纲  3.5
+考法  铵失质子和乙烯加氢键角都减小
+
+[QP 3]
+4 Two conversions are shown.
+NH4⁺ → NH3
+C2H4 → C2H6
+Which similar feature do these two conversions have?
+A change in oxidation state of an element
+B decrease in bond angle
+C formation of a lone pair of electrons
+D loss of a π bond
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s17_13/qp03.png  pages/s17_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s17_13/Q5  |  9701/13 M/J 2017 Q5  |  1 分
+考纲  4.1
+考法  同压选高温弱分子间作用的氖
+
+[QP 3]
+5 All gases listed are at the same pressure.
+Which gas will most closely approach ideal behaviour?
+A ammonia at 100K
+B ammonia at 500K
+C neon at 100K
+D neon at 500K
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s17_13/qp03.png  pages/s17_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s17_13/Q6  |  9701/13 M/J 2017 Q6  |  1 分
+考纲  5.2
+考法  氧化铁还原焓折算一摩尔铁需减半
+
+[QP 3]
+6 The following data are needed for this question.
+(CO(g)) = –111kJmol⁻¹
+(CO2(g)) = –394kJmol⁻¹
+(Fe2O3(s)) = –822kJmol⁻¹
+Carbon monoxide reacts with iron(III) oxide.
+3CO(g) + Fe2O3(s) → 3CO2(g) + 2Fe(s)
+What is the enthalpy change when 55.8g of iron are produced by this reaction?
+A –27.0kJ B –13.5kJ C +13.5kJ D +27.0kJ
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s17_13/qp03.png  pages/s17_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s17_13/Q7  |  9701/13 M/J 2017 Q7  |  1 分
+考纲  6.1
+考法  钒生成三价硫酸盐失三个电子
+
+[QP 3]
+7 Vanadium reacts with dilute sulfuric acid to form V2(SO4)3 and hydrogen gas.
+What happens to vanadium atoms in this reaction?
+A They lose three electrons and are oxidised.
+B They lose three electrons and are reduced.
+C They lose two electrons and are oxidised.
+D They lose two electrons and are reduced.
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s17_13/qp03.png  pages/s17_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s17_13/Q8  |  9701/13 M/J 2017 Q8  |  1 分
+考纲  6.1
+考法  硫代硫酸根中硫平均正二价
+
+[QP 4]
+8 Na2S2O3 reacts with HCl as shown.
+Na2S2O3(aq) + 2HCl(aq) → 2NaCl(aq) + H2O(l) + SO2(g) + S(s)
+When calculating the oxidation number of sulfur in Na2S2O3, the average oxidation number of the
+two sulfur atoms should be found.
+What is the oxidation number of sulfur in each of Na2S2O3, SO2, and S?
+Na2S2O3 SO2 S
+A +2 +2 +1
+B +2 +4 0
+C +4 +4 0
+D +5 +4 0
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s17_13/qp04.png  pages/s17_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s17_13/Q9  |  9701/13 M/J 2017 Q9  |  1 分
+考纲  7.1
+考法  合成氨升温加快速率降低平衡产率
+
+[QP 4]
+9 Ammonia is produced by the Haber process.
+N2 + 3H2 2NH3 ∆Ho = –92kJmol⁻¹
+A fault in the temperature control during the process resulted in the temperature changing to
+600°C for two hours.
+What effect did this have on the ammonia production during this time?
+A Ammonia was formed faster. The equilibrium yield decreased.
+B Ammonia was formed faster. The equilibrium yield increased.
+C Ammonia was formed slower. The equilibrium yield decreased.
+D Ammonia was formed slower. The equilibrium yield increased.
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s17_13/qp04.png  pages/s17_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s17_13/Q10  |  9701/13 M/J 2017 Q10  |  1 分
+考纲  7.1
+考法  四氧化二氮解离由总压求二氧化氮分压
+
+[QP 4]
+10 For the reaction shown, an equilibrium is established at a temperature of 700K.
+The equilibrium constant, Kp, for the reaction is 9.80kPa. The partial pressure of N2O4 at
+equilibrium is 80.0kPa.
+N2O4(g) 2NO2(g)
+What is the partial pressure of NO2 at equilibrium?
+A 8.16kPa B 28.0kPa C 66.6kPa D 784kPa
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s17_13/qp04.png  pages/s17_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s17_13/Q11  |  9701/13 M/J 2017 Q11  |  1 分
+考纲  8.2
+考法  升温分布峰移向较高能量
+
+[QP 5]
+11 The diagram shows the Boltzmann distribution of the energy of gaseous molecules at a particular
+temperature.
+proportion
+of molecules
+with energy E Y
+X
+00
+molecular energy E
+Which statement is correct?
+A If the temperature of the gas is raised, the height of the maximum of the curve increases.
+B If the temperature of the gas is raised, the maximum of the curve moves to the right.
+C The length of the line labelled X shows the activation energy for the reaction.
+D The length of the line labelled Y shows the enthalpy change of the reaction.
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s17_13/qp05.png  pages/s17_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s17_13/Q12  |  9701/13 M/J 2017 Q12  |  1 分
+考纲  9.2
+考法  氯化镁微酸四氯化硅水解显强酸性
+
+[QP 5]
+12 Magnesium chloride, MgCl2, and silicon tetrachloride, SiCl4, are separately added to water.
+What are the approximate pH values of the solutions formed?
+MgCl2 SiCl4
+A 0–3 0–3
+B 0–3 6–7
+C 6–7 0–3
+D 6–7 6–7
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s17_13/qp05.png  pages/s17_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s17_13/Q13  |  9701/13 M/J 2017 Q13  |  1 分
+考纲  9.1
+考法  镁铝硅磷熔点与第一电离能配对
+
+[QP 6]
+13 Which graph correctly shows the relative melting points of the elements Mg, Al, Si and P plotted
+against their relative first ionisation energies?
+A B
+Si
+Al
+Si
+melting point Mg Al melting point Mg
+P P
+first ionisation energy first ionisation energy
+C D
+Si Si
+Al
+melting point Al Mg melting point Mg
+P
+P
+first ionisation energy first ionisation energy
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s17_13/qp06.png  pages/s17_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s17_13/Q14  |  9701/13 M/J 2017 Q14  |  1 分
+考纲  10.1
+考法  碳酸钙难溶可煅烧加水制熟石灰
+
+[QP 6]
+14 The table gives information about calcium carbonate and calcium hydroxide.
+Which row is correct?
+calcium hydroxide
+calcium carbonate can be manufactured
+is more soluble than using calcium
+calcium hydroxide carbonate as a
+starting material
+A no no
+B no yes
+C yes no
+D yes yes
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s17_13/qp06.png  pages/s17_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s17_13/Q15  |  9701/13 M/J 2017 Q15  |  1 分
+考纲  10.1
+考法  锶比钙与冷水反应更剧烈
+
+[QP 7]
+15 Which row correctly describes the reactions of calcium and strontium with water?
+substance reduced substance oxidised more vigorous reaction
+A calcium or strontium water calcium + water
+B calcium or strontium water strontium + water
+C water calcium or strontium calcium + water
+D water calcium or strontium strontium + water
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s17_13/qp07.png  pages/s17_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s17_13/Q16  |  9701/13 M/J 2017 Q16  |  1 分
+考纲  11.4
+考法  冷热碱与氯气反应合计四种氯价态
+
+[QP 7]
+16 Chlorine gas is added to cold, aqueous sodium hydroxide.
+In a separate experiment, chlorine gas is added to hot, aqueous sodium hydroxide.
+Which oxidation states of chlorine are found in the reactants and products of the two reactions
+that take place?
+A 0, –1, +1 and +5
+B 0, –1 and +1 only
+C 0, –1 and +5 only
+D 0, +1 and +5 only
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s17_13/qp07.png  pages/s17_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s17_13/Q17  |  9701/13 M/J 2017 Q17  |  1 分
+考纲  11.2
+考法  碘化氢热解比溴化氢易出现紫气
+
+[QP 7]
+17 A test-tube of HBr(g) and a separate test-tube of HI(g) are heated to the same temperature.
+Which combination of observations is possible?
+test-tube of HBr(g) test-tube of HI(g)
+A a brown vapour appears no change
+B a purple vapour appears no change
+C no change a brown vapour appears
+D no change a purple vapour appears
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s17_13/qp07.png  pages/s17_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s17_13/Q18  |  9701/13 M/J 2017 Q18  |  1 分
+考纲  7.2
+考法  稀氨水中氨分子与铵离子共存
+
+[QP 7]
+18 Ammonia exists as simple covalent molecules, NH3. Ammonia can react with suitable reagents to
+form products containing ammonium ions, NH4⁺. Ammonia can also react with suitable reagents
+to form products containing amide ions, NH2⁻.
+Which of these nitrogen-containing species are present in an aqueous solution of ammonia?
+A ammonia molecules and amide ions only
+B ammonia molecules and ammonium ions only
+C ammonia molecules only
+D ammonium ions only
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s17_13/qp07.png  pages/s17_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s17_13/Q19  |  9701/13 M/J 2017 Q19  |  1 分
+考纲  12.1
+考法  尾气一氧化氮还原按计量算两气体质量
+
+[QP 8]
+19 What would be produced when 60g of nitrogen monoxide react with an excess of carbon
+monoxide in a catalytic converter?
+A 12g of carbon and 92g of nitrogen dioxide
+B 24g of carbon and 92g of nitrogen dioxide
+C 88g of carbon dioxide and 28g of nitrogen
+D 88g of carbon dioxide and 56g of nitrogen
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s17_13/qp08.png  pages/s17_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s17_13/Q20  |  9701/13 M/J 2017 Q20  |  1 分
+考纲  13.4
+考法  排查氯代丙烷手性确定唯一结构
+
+[QP 8]
+20 Structural isomerism and stereoisomerism should be considered when answering this question.
+Which formula identifies a single substance?
+A CH3CHClCH2CHO
+B CH3CHCHCH3
+C CH2ClCH2CHCl2
+D C4H10
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s17_13/qp08.png  pages/s17_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s17_13/Q21  |  9701/13 M/J 2017 Q21  |  1 分
+考纲  13.4
+考法  五元环叔醇计支链位置及对映异构
+
+[QP 8]
+21 Structural isomerism and stereoisomerism should be considered when answering this question.
+If a molecule contains two non-identical chiral carbon atoms, four optical isomers exist.
+How many isomers are there with
+● molecular formula C7H14O and
+● a five-membered ring and
+● a tertiary alcohol group?
+A 4 B 5 C 9 D 13
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s17_13/qp08.png  pages/s17_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s17_13/Q22  |  9701/13 M/J 2017 Q22  |  1 分
+考纲  17.1 · 14.2
+考法  末端烯醇褪溴水醛给银镜
+
+[QP 9]
+22 The formulae of three compounds are shown.
+C3H7CHO C2H5COCH3 CH2CHCH2CH2OH
+Only one of these compounds will decolourise bromine water. Only one of these compounds will
+produce a silver mirror with Tollens’ reagent.
+Which row shows the correct results?
+decolourises forms a silver mirror
+bromine water with Tollens’ reagent
+A C3H7CHO C2H5COCH3
+B C2H5COCH3 C3H7CHO
+C CH2CHCH2CH2OH C2H5COCH3
+D CH2CHCH2CH2OH C3H7CHO
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s17_13/qp09.png  pages/s17_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s17_13/Q23  |  9701/13 M/J 2017 Q23  |  1 分
+考纲  18.1
+考法  丙酸铵加稀硫酸释放丙酸
+
+[QP 9]
+23 Carboxylic acids may be prepared by several different methods.
+In which reaction would propanoic acid be formed?
+A adding ammonium propanoate to dilute sulfuric acid
+B heating ethyl propanoate with aqueous sodium hydroxide
+C heating propan-2-ol with acidified potassium manganate(VII) under reflux
+D heating propyl ethanoate with dilute sulfuric acid
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s17_13/qp09.png  pages/s17_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s17_13/Q24  |  9701/13 M/J 2017 Q24  |  1 分
+考纲  20.1 · 15.1
+考法  邻二氯乙烯先加聚再水解得多羟基链
+
+[QP 9]
+24 The diagram represents the structure of a polymer.
+OH OH OH OH OH OH
+C C C C C C
+H H H H H H
+By which method might this polymer be made?
+A polymerise ethene followed by hydration
+B polymerise ethene followed by oxidation with cold, acidified KMnO4
+C polymerise 1,2-dichloroethene followed by hydrolysis
+D polymerise 1,2-dichloroethene followed by oxidation with cold, acidified KMnO4
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s17_13/qp09.png  pages/s17_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s17_13/Q25  |  9701/13 M/J 2017 Q25  |  1 分
+考纲  14.2
+考法  乙烯加溴中间体能接受电子对
+
+[QP 10]
+25 Bromine reacts with ethene in the dark.
+Which description of the organic intermediate in this reaction is correct?
+A It has a negative charge.
+B It is a free radical.
+C It is a nucleophile.
+D It is an electrophile.
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s17_13/qp10.png  pages/s17_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s17_13/Q26  |  9701/13 M/J 2017 Q26  |  1 分
+考纲  16.1
+考法  叔醇不能和伯仲醇一样氧化成羰基
+
+[QP 10]
+26 Which statement about butan-1-ol, butan-2-ol, and 2-methylbutan-2-ol is not correct?
+A They all react with methanoic acid to form an ester.
+B They all react with sodium.
+C They can all be dehydrated to form an alkene.
+D They can all be oxidised to a carbonyl compound.
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s17_13/qp10.png  pages/s17_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s17_13/Q27  |  9701/13 M/J 2017 Q27  |  1 分
+考纲  16.1
+考法  仲丁醇兼具重铬酸盐与碘仿阳性
+
+[QP 10]
+27 Which compound will react with acidified potassium dichromate(VI) and with alkaline aqueous
+iodine?
+A CH3COCH2CH3
+B CH3CH(OH)CH2CH3
+C CH3CH2CH2CHO
+D CH3CH2CH2CH2OH
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s17_13/qp10.png  pages/s17_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s17_13/Q28  |  9701/13 M/J 2017 Q28  |  1 分
+考纲  18.1
+考法  室温碳酸钠只中和绿原酸羧基
+
+[QP 11]
+28 Chlorogenic acid is found in green coffee beans and is used in treatments for weight loss.
+HO CO₂H
+O R = C₆H₅O₂ and takes
+no part in the reaction
+with sodium carbonate.
+HO O R
+OH
+chlorogenic acid
+What is produced in good yield when chlorogenic acid is treated with an excess of sodium
+carbonate solution at room temperature?
+A B
+HO CO₂Na NaO CO₂Na
+O O
+HO O R NaO O R
+OH ONa
+C D
+NaO CO₂H HO CO₂Na
+O O
++
+NaO O R HO OH HO R
+ONa OH
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s17_13/qp11.png  pages/s17_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s17_13/Q29  |  9701/13 M/J 2017 Q29  |  1 分
+考纲  21.1 · 15.1 · 19.2
+考法  溴丙烷先氰化增碳再酸解制丁酸
+
+[QP 12]
+29 Butanoic acid can be produced from 1-bromopropane using reagents X and Y as shown.
+reagent X reagent Y
+1-bromopropane compound Q butanoic acid
+What could be reagents X and Y?
+X Y
+A KCN in ethanol HCl(aq)
+B KCN in ethanol NaOH(aq)
+C NH3 in ethanol HCl(aq)
+D NaOH(aq) H⁺/Cr2O7²⁻(aq)
+
+[P1 官方答案 · MS 3]
+A
+
+页图  pages/s17_13/qp12.png  pages/s17_13/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s17_13/Q30  |  9701/13 M/J 2017 Q30  |  1 分
+考纲  13.4 · 18.2
+考法  五碳酯限定伯醇拆分碳数计六种
+
+[QP 12]
+30 How many esters with the molecular formula C5H10O2 can be made by reacting a primary alcohol
+with a carboxylic acid?
+A 4 B 5 C 6 D 8
+
+[P1 官方答案 · MS 3]
+C
+
+页图  pages/s17_13/qp12.png  pages/s17_13/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s17_13/Q31  |  9701/13 M/J 2017 Q31  |  1 分
+考纲  1.1
+考法  钠镁指定同位素中子相同均可还原
+
+[共用条件 · QP 13]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 13]
+31 Which statements about the atoms ²³Na and ²⁴Mg are correct?
+1 They have the same number of filled electron orbitals.
+2 They have the same number of neutrons.
+3 They are both reducing agents.
+
+[P1 官方答案 · MS 3]
+C
+
+页图  pages/s17_13/qp13.png  pages/s17_13/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s17_13/Q32  |  9701/13 M/J 2017 Q32  |  1 分
+考纲  3.4
+考法  氯化铝和氨内部均有共价键
+
+[共用条件 · QP 13]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 13]
+32 Which compounds contain covalent bonds?
+1 aluminium chloride
+2 ammonia
+3 calcium fluoride
+
+[P1 官方答案 · MS 3]
+B
+
+页图  pages/s17_13/qp13.png  pages/s17_13/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s17_13/Q33  |  9701/13 M/J 2017 Q33  |  1 分
+考纲  3.6
+考法  乙二醇通过羟基与水形成氢键
+
+[共用条件 · QP 13]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 13]
+33 Ethylene glycol, HOCH2CH2OH, is used as a de-icer. It allows ice to melt at temperatures below
+0°C.
+Which statements are correct?
+1 Ethylene glycol changes the extensive network of hydrogen bonds in ice.
+2 Ethylene glycol molecules form hydrogen bonds with other ethylene glycol molecules.
+3 Ethylene glycol molecules will dissolve in the water formed from the ice.
+
+[P1 官方答案 · MS 3]
+A
+
+页图  pages/s17_13/qp13.png  pages/s17_13/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s17_13/Q34  |  9701/13 M/J 2017 Q34  |  1 分
+考纲  8.3
+考法  二氧化锰粒度影响分解速率不改能垒
+
+[共用条件 · QP 14]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 14]
+34 A student carried out two experiments using MnO2 as a catalyst to decompose hydrogen
+peroxide. The equation for this reaction is shown.
+2H2O2(aq) → 2H2O(l) + O2(g)
+The student’s results are recorded in the table.
+mass MnO2 conditions vol H2O2 final vol O2 time taken
+experiment 1 0.25g room conditions 10.0cm³ 480cm³ 200s
+experiment 2 0.25g room conditions 10.0cm³ 480cm³ 500s
+Which statements are correct?
+1 The activation energy was the same for both experiments.
+2 The concentration of the hydrogen peroxide solution used was 4.0moldm⁻³.
+3 The MnO2 used in experiment 1 was in larger pieces than the MnO2 used in experiment 2.
+
+[P1 官方答案 · MS 3]
+B
+
+页图  pages/s17_13/qp14.png  pages/s17_13/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s17_13/Q35  |  9701/13 M/J 2017 Q35  |  1 分
+考纲  10.1
+考法  水合硝酸镁加热同时观察水滴和棕气
+
+[共用条件 · QP 14]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 14]
+35 The formula of a solid magnesium compound is Mg(NO3)2.6H2O. When the solid compound is
+heated in a hard-glass test-tube, one or more changes are observed.
+Which statements are correct?
+1 Strong heating produces a basic residue.
+2 Strong heating produces a brown gas.
+3 Gentle heating produces colourless droplets of liquid on the upper parts of the test-tube.
+
+[P1 官方答案 · MS 3]
+A
+
+页图  pages/s17_13/qp14.png  pages/s17_13/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s17_13/Q36  |  9701/13 M/J 2017 Q36  |  1 分
+考纲  12.1
+考法  二氧化硫参与氮氧循环和石灰石腐蚀
+
+[共用条件 · QP 14]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 14]
+36 Sulfur dioxide is an atmospheric pollutant.
+What might result from the release of sulfur dioxide gas into the atmosphere?
+1 reduction of NO2 to NO
+2 depletion of aquatic life
+3 corrosion of limestone statues
+
+[P1 官方答案 · MS 3]
+A
+
+页图  pages/s17_13/qp14.png  pages/s17_13/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s17_13/Q37  |  9701/13 M/J 2017 Q37  |  1 分
+考纲  13.2 · 14.2 · 15.1 · 14.1
+考法  由丙烷氯代到烯烃加溴辨两种取代与亲电加成
+
+[共用条件 · QP 14]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 15]
+37 Which mechanisms are represented in this sequence of reactions?
+CH3CH2CH3 → CH3CH2CH2Cl → CH3CH2CH2OH → CH3CHCH2 → CH3CHBrCH2Br
+1 electrophilic addition
+2 nucleophilic substitution
+3 free radical substitution
+
+[P1 官方答案 · MS 3]
+A
+
+页图  pages/s17_13/qp14.png  pages/s17_13/qp15.png  pages/s17_13/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s17_13/Q38  |  9701/13 M/J 2017 Q38  |  1 分
+考纲  15.1
+考法  仲溴丁烷两侧消去得不同烯烃
+
+[共用条件 · QP 14]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 15]
+38 Which compounds, on heating with ethanolic NaOH, produce more than one product with
+molecular formula C4H8?
+1 2-bromobutane
+2 2-bromo-2-methylpropane
+3 1-bromo-2-methylpropane
+
+[P1 官方答案 · MS 3]
+D
+
+页图  pages/s17_13/qp14.png  pages/s17_13/qp15.png  pages/s17_13/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s17_13/Q39  |  9701/13 M/J 2017 Q39  |  1 分
+考纲  18.2 · 16.1
+考法  酯碱解生成乙醇或异丙醇能给碘仿
+
+[共用条件 · QP 14]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 15]
+39 Substance M is refluxed with aqueous sodium hydroxide. One of the products of this reaction
+reacts with alkaline aqueous iodine to give a pale yellow precipitate.
+Which compounds could be substance M?
+1 CH3CO2CH3
+2 CH3CO2CH2CH3
+3 HCO2CH(CH3)2
+
+[P1 官方答案 · MS 3]
+C
+
+页图  pages/s17_13/qp14.png  pages/s17_13/qp15.png  pages/s17_13/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s17_13/Q40  |  9701/13 M/J 2017 Q40  |  1 分
+考纲  17.1 · 13.4 · 19.2
+考法  氰根进攻丙醛生成带手性中心的羟腈
+
+[共用条件 · QP 14]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 15]
+40 Propanal will react with hydrogen cyanide to form 2-hydroxybutanenitrile. A suitable catalyst for
+this reaction is sodium cyanide.
+NaCN
+CH3CH2CHO + HCN CH3CH2CH(OH)CN
+Which statements about this reaction of propanal with hydrogen cyanide are correct?
+1 The CN⁻ ion attacks the propanal molecule to form an intermediate ion.
+2 The product of the reaction has a chiral carbon atom.
+3 The CN⁻ ion is a stronger electrophile than the HCN molecule.
+
+[P1 官方答案 · MS 3]
+B
+
+页图  pages/s17_13/qp14.png  pages/s17_13/qp15.png  pages/s17_13/ms03.png

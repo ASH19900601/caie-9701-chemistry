@@ -1,0 +1,939 @@
+9701/22 F/M 2025  |  P2  |  60 marks on QP
+QP  pdf/9701_m25_qp_22.pdf
+MS  pdf/9701_m25_ms_22.pdf
+题卷与 MS 由 PDF 文本层转写。结构式、弯箭头、上下标、分式、图谱及表格位置请核对页图。
+页码从 1 开始。页图路径相对索引根目录。〔数字〕为 MS 分值栏，题面分数保留原印刷值。
+
+────────────────────────────────────────────────────────────────────
+m25_22/Q1(a)(i)  |  9701/22 F/M 2025 Q1(a)(i)  |  2 分
+考纲  6.1
+考法  两种磷氯化物中磷氯氧化数
+
+[共用条件 · QP 2]
+1 Phosphorus and chlorine are elements in Period 3 of the Periodic Table.
+(a) Chlorine forms three different compounds with phosphorus.
+The most common compounds are PCl₃ and PCl₅.
+
+[QP 2]
+(i) Complete Table 1.1.
+Table 1.1
+compound oxidation number of P oxidation number of Cl
+PCl₃
+PCl₅
+[2]
+
+[P2 评分标准 · MS 5]
+1(a)(i) ● (+)3 / III ● –1 / I 〔2〕
+● (+)5 / V ● –1 / I
+
+页图  pages/m25_22/qp02.png  pages/m25_22/ms05.png
+
+────────────────────────────────────────────────────────────────────
+m25_22/Q1(a)(ii)  |  9701/22 F/M 2025 Q1(a)(ii)  |  2 分
+考纲  7.1
+考法  低温高压提高五氯化磷平衡收率
+
+[共用条件 · QP 2]
+1 Phosphorus and chlorine are elements in Period 3 of the Periodic Table.
+(a) Chlorine forms three different compounds with phosphorus.
+The most common compounds are PCl₃ and PCl₅.
+
+[QP 2]
+(ii) In a closed system, PCl₃ and PCl₅ exist in an equilibrium mixture as shown in reaction 1.
+reaction 1 PCl₃(l) + Cl₂(g) ⇌ PCl₅(s) ΔH = –124 kJ mol⁻¹
+Deduce two conditions that favour the production of PCl₅ in reaction 1.
+1 …
+2 …
+[2]
+
+[P2 评分标准 · MS 5]
+1(a)(ii) high pressure 〔2〕
+low temperature
+
+页图  pages/m25_22/qp02.png  pages/m25_22/ms05.png
+
+────────────────────────────────────────────────────────────────────
+m25_22/Q1(a)(iii)  |  9701/22 F/M 2025 Q1(a)(iii)  |  2 分
+考纲  2.3
+考法  磷氯摩尔比一比二再求分子式
+
+[共用条件 · QP 2]
+1 Phosphorus and chlorine are elements in Period 3 of the Periodic Table.
+(a) Chlorine forms three different compounds with phosphorus.
+The most common compounds are PCl₃ and PCl₅.
+
+[QP 2]
+(iii) The third compound of phosphorus and chlorine, W, has a relative molecular mass, Mr,
+between that of PCl₃ and PCl₅. The compound contains 69.6% by mass of chlorine.
+Determine the molecular formula of W.
+molecular formula of W = … [2]
+
+[P2 评分标准 · MS 5]
+1(a)(iii) 30.4 69.6 〔2〕
+ratio of moles of P : Cl = : = 0.98 : 1.96 (= 1 : 2)
+31.0 35.5
+molecular formula = P2Cl4
+
+页图  pages/m25_22/qp02.png  pages/m25_22/ms05.png
+
+────────────────────────────────────────────────────────────────────
+m25_22/Q1(a)(iv)  |  9701/22 F/M 2025 Q1(a)(iv)  |  2 分
+考纲  4.2
+考法  常温液态推简单分子结构
+
+[共用条件 · QP 2]
+1 Phosphorus and chlorine are elements in Period 3 of the Periodic Table.
+(a) Chlorine forms three different compounds with phosphorus.
+The most common compounds are PCl₃ and PCl₅.
+
+[QP 2]
+(iv) W is a liquid at room temperature and pressure. It reacts vigorously with water to form an
+acidic solution.
+Suggest the structure and bonding in W. Explain your answer.
+… [2]
+
+[P2 评分标准 · MS 5]
+1(a)(iv) (structure =) simple / molecular because low melting point / weak intermolecular forces 〔2〕
+(bonding =) covalent because hydrolysed
+
+页图  pages/m25_22/qp02.png  pages/m25_22/ms05.png
+
+────────────────────────────────────────────────────────────────────
+m25_22/Q1(b)(i)  |  9701/22 F/M 2025 Q1(b)(i)  |  1 分
+考纲  9.2
+考法  磷消耗氯气，观察到黄绿色气体褪色
+
+[共用条件 · QP 2, 3]
+1 Phosphorus and chlorine are elements in Period 3 of the Periodic Table.
+(b) Fig. 1.1 shows a reaction scheme involving P₄ and Cl₂.
+Cl₂(g) C
+P PCl Cl
+4 5 Cl
+reaction 2 reaction 6
+excess O₂(g) H₂O
+reaction 3 reaction 4
+H₂O
+A(s) B(aq)
+reaction 5
+Fig. 1.1
+
+[QP 3]
+(i) Suggest what is observed in reaction 2.
+… [1]
+
+[P2 评分标准 · MS 5]
+1(b)(i) green colour (of gas) disappears 〔1〕
+
+页图  pages/m25_22/qp02.png  pages/m25_22/qp03.png  pages/m25_22/ms05.png
+
+────────────────────────────────────────────────────────────────────
+m25_22/Q1(b)(ii)  |  9701/22 F/M 2025 Q1(b)(ii)  |  1 分
+考纲  3.5
+考法  五氯化磷分子呈三角双锥
+
+[共用条件 · QP 2, 3]
+1 Phosphorus and chlorine are elements in Period 3 of the Periodic Table.
+(b) Fig. 1.1 shows a reaction scheme involving P₄ and Cl₂.
+Cl₂(g) C
+P PCl Cl
+4 5 Cl
+reaction 2 reaction 6
+excess O₂(g) H₂O
+reaction 3 reaction 4
+H₂O
+A(s) B(aq)
+reaction 5
+Fig. 1.1
+
+[QP 3]
+(ii) Predict the shape of a molecule of PCl₅.
+… [1]
+
+[P2 评分标准 · MS 5]
+1(b)(ii) trigonal bipyramid(al) 〔1〕
+
+页图  pages/m25_22/qp02.png  pages/m25_22/qp03.png  pages/m25_22/ms05.png
+
+────────────────────────────────────────────────────────────────────
+m25_22/Q1(b)(iii)  |  9701/22 F/M 2025 Q1(b)(iii)  |  1 分
+考纲  9.2
+考法  磷燃烧写P₄+5O₂→P₄O₁₀
+
+[共用条件 · QP 2, 3]
+1 Phosphorus and chlorine are elements in Period 3 of the Periodic Table.
+(b) Fig. 1.1 shows a reaction scheme involving P₄ and Cl₂.
+Cl₂(g) C
+P PCl Cl
+4 5 Cl
+reaction 2 reaction 6
+excess O₂(g) H₂O
+reaction 3 reaction 4
+H₂O
+A(s) B(aq)
+reaction 5
+Fig. 1.1
+
+[QP 3]
+(iii) Write an equation for the formation of A in reaction 3.
+… [1]
+
+[P2 评分标准 · MS 5]
+1(b)(iii) P4 + 5O2 → P4O10 〔1〕
+
+页图  pages/m25_22/qp02.png  pages/m25_22/qp03.png  pages/m25_22/ms05.png
+
+────────────────────────────────────────────────────────────────────
+m25_22/Q1(b)(iv)  |  9701/22 F/M 2025 Q1(b)(iv)  |  1 分
+考纲  9.2
+考法  两条水解路线所得B均为磷酸，磷正五价
+
+[共用条件 · QP 2, 3]
+1 Phosphorus and chlorine are elements in Period 3 of the Periodic Table.
+(b) Fig. 1.1 shows a reaction scheme involving P₄ and Cl₂.
+Cl₂(g) C
+P PCl Cl
+4 5 Cl
+reaction 2 reaction 6
+excess O₂(g) H₂O
+reaction 3 reaction 4
+H₂O
+A(s) B(aq)
+reaction 5
+Fig. 1.1
+
+[QP 3]
+(iv) Name B, which is formed in both reactions 4 and 5.
+… [1]
+
+[P2 评分标准 · MS 5]
+1(b)(iv) phosphoric(V) acid 〔1〕
+
+页图  pages/m25_22/qp02.png  pages/m25_22/qp03.png  pages/m25_22/ms05.png
+
+────────────────────────────────────────────────────────────────────
+m25_22/Q1(b)(v)  |  9701/22 F/M 2025 Q1(b)(v)  |  1 分
+考纲  16.1 · 15.1
+考法  两个相邻碳各以OH替换Cl，反推乙二醇HOCH₂CH₂OH。
+
+[共用条件 · QP 2, 3]
+1 Phosphorus and chlorine are elements in Period 3 of the Periodic Table.
+(b) Fig. 1.1 shows a reaction scheme involving P₄ and Cl₂.
+Cl₂(g) C
+P PCl Cl
+4 5 Cl
+reaction 2 reaction 6
+excess O₂(g) H₂O
+reaction 3 reaction 4
+H₂O
+A(s) B(aq)
+reaction 5
+Fig. 1.1
+
+[QP 3]
+(v) Draw the structure of C, used in reaction 6.
+[1]
+
+[P2 评分标准 · MS 5]
+1(b)(v) 〔1〕
+[答案为图示，见下方 MS 页图。]
+
+页图  pages/m25_22/qp02.png  pages/m25_22/qp03.png  pages/m25_22/ms05.png
+
+────────────────────────────────────────────────────────────────────
+m25_22/Q1(c)(i)  |  9701/22 F/M 2025 Q1(c)(i)  |  1 分
+考纲  13.1
+考法  不饱和烃含碳碳双键或其他碳碳多重键
+
+[共用条件 · QP 2, 4]
+1 Phosphorus and chlorine are elements in Period 3 of the Periodic Table.
+(c) 1,2-dichloroethane, Cl CH₂CH₂Cl, reacts with NaOH to produce an unsaturated compound,
+C₂H₃Cl, as shown in reaction 7.
+reaction 7 Cl CH₂CH₂Cl + NaOH → C₂H₃Cl + H₂O + NaCl
+
+[QP 4]
+(i) State what is meant by unsaturated.
+… [1]
+
+[P2 评分标准 · MS 5]
+1(c)(i) contains a(/ one or more) C=C / double / multiple bonds 〔1〕
+
+页图  pages/m25_22/qp02.png  pages/m25_22/qp04.png  pages/m25_22/ms05.png
+
+────────────────────────────────────────────────────────────────────
+m25_22/Q1(c)(ii)  |  9701/22 F/M 2025 Q1(c)(ii)  |  1 分
+考纲  15.1
+考法  第七步用乙醇作溶剂并加热促消去
+
+[共用条件 · QP 2, 4]
+1 Phosphorus and chlorine are elements in Period 3 of the Periodic Table.
+(c) 1,2-dichloroethane, Cl CH₂CH₂Cl, reacts with NaOH to produce an unsaturated compound,
+C₂H₃Cl, as shown in reaction 7.
+reaction 7 Cl CH₂CH₂Cl + NaOH → C₂H₃Cl + H₂O + NaCl
+
+[QP 4]
+(ii) State the conditions for reaction 7.
+… [1]
+
+[P2 评分标准 · MS 5]
+1(c)(ii) ethanol (solvent) AND heat 〔1〕
+
+页图  pages/m25_22/qp02.png  pages/m25_22/qp04.png  pages/m25_22/ms05.png
+
+────────────────────────────────────────────────────────────────────
+m25_22/Q1(d)(i)  |  9701/22 F/M 2025 Q1(d)(i)  |  1 分
+考纲  22.2
+考法  氯35和氯37丰度约三比一，解释相隔两单位的峰高比
+
+[共用条件 · QP 2, 4]
+1 Phosphorus and chlorine are elements in Period 3 of the Periodic Table.
+(d) Compound D contains carbon, hydrogen and chlorine only.
+Fig. 1.2 shows the mass spectrum of D.
+1
+100
+80
+60
+abundance/%
+40 2
+20
+0
+20 30 40 50 60
+m/e
+Fig. 1.2
+
+[QP 4]
+(i) Explain the relative abundance of peaks 1 and 2 in the mass spectrum in Fig. 1.2.
+… [1]
+
+[P2 评分标准 · MS 5]
+1(d)(i) (relative) abundance is 3:1 / 100:33 AND link to two isotopes of Cl 〔1〕
+
+页图  pages/m25_22/qp02.png  pages/m25_22/qp04.png  pages/m25_22/ms05.png
+
+────────────────────────────────────────────────────────────────────
+m25_22/Q1(d)(ii)  |  9701/22 F/M 2025 Q1(d)(ii)  |  1 分
+考纲  22.2
+考法  结合单氯峰组及不饱和度画Cl–C≡C–H
+
+[共用条件 · QP 2, 4]
+1 Phosphorus and chlorine are elements in Period 3 of the Periodic Table.
+(d) Compound D contains carbon, hydrogen and chlorine only.
+Fig. 1.2 shows the mass spectrum of D.
+1
+100
+80
+60
+abundance/%
+40 2
+20
+0
+20 30 40 50 60
+m/e
+Fig. 1.2
+
+[QP 4]
+(ii) Suggest the structure of D.
+[1]
+
+[P2 评分标准 · MS 5]
+1(d)(ii) D is 〔1〕
+
+页图  pages/m25_22/qp02.png  pages/m25_22/qp04.png  pages/m25_22/ms05.png
+
+────────────────────────────────────────────────────────────────────
+m25_22/Q2(a)  |  9701/22 F/M 2025 Q2(a)  |  2 分
+考纲  3.3
+考法  金属键是正离子与离域电子间吸引
+
+[QP 5]
+2 (a) The Group 2 elements show metallic bonding.
+Define metallic bonding.
+… [2]
+
+[P2 评分标准 · MS 6]
+2(a) electrostatic attraction 〔2〕
+between positive metal ions / cations and delocalised electrons
+
+页图  pages/m25_22/qp05.png  pages/m25_22/ms06.png
+
+────────────────────────────────────────────────────────────────────
+m25_22/Q2(b)(i)  |  9701/22 F/M 2025 Q2(b)(i)  |  2 分
+考纲  1.1
+考法  同族向下电子层增加离子变大
+
+[共用条件 · QP 5]
+(b) The Group 2 elements form stable 2+ cations.
+
+[QP 5]
+(i) State and explain the variation in ionic radius of the Group 2 elements down the group.
+… [2]
+
+[P2 评分标准 · MS 6]
+2(b)(i) ionic radius increases / ions larger (down the group) 〔2〕
+extra shell (of electrons)
+
+页图  pages/m25_22/qp05.png  pages/m25_22/ms06.png
+
+────────────────────────────────────────────────────────────────────
+m25_22/Q2(b)(ii)  |  9701/22 F/M 2025 Q2(b)(ii)  |  2 分
+考纲  1.4
+考法  连续电离后核对余电子吸引增强
+
+[共用条件 · QP 5]
+(b) The Group 2 elements form stable 2+ cations.
+
+[QP 5]
+(ii) Table 2.1 shows successive ionisation energy values for beryllium, Be.
+Table 2.1
+1st 2nd 3rd 4th
+ionisation energy / kJ mol⁻¹ 900 1760 14 800 21 000
+Use Table 2.1 to state and explain:
+• the general trend in these values
+• the significance of the large difference between the 2nd and 3rd ionisation energies.
+… [2]
+
+[P2 评分标准 · MS 6]
+2(b)(ii) ionisation energies increase because less shielding / successive ionic radii are smaller / greater attraction (of electron) to 〔2〕
+nucleus
+(large difference between 2nd and 3rd IE)
+because 3rd e⁻ coming from an inner shell / lower energy level
+
+页图  pages/m25_22/qp05.png  pages/m25_22/ms06.png
+
+────────────────────────────────────────────────────────────────────
+m25_22/Q2(c)(i)  |  9701/22 F/M 2025 Q2(c)(i)  |  2 分
+考纲  1.1
+考法  铍9质量集中于原子核，因为质子和中子均在核内
+
+[共用条件 · QP 6]
+(c) All the Group 2 elements except beryllium have more than one stable isotope.
+
+[QP 6]
+(i) Beryllium exists as the single isotope ⁹₄Be.
+Describe the distribution of mass within an atom of ⁹₄Be.
+… [2]
+
+[P2 评分标准 · MS 6]
+2(c)(i) most of the mass is in the nucleus 〔2〕
+because protons and neutrons / nucleons are found in the nucleus
+
+页图  pages/m25_22/qp06.png  pages/m25_22/ms06.png
+
+────────────────────────────────────────────────────────────────────
+m25_22/Q2(c)(ii)  |  9701/22 F/M 2025 Q2(c)(ii)  |  2 分
+考纲  1.2
+考法  镁24、25、26均十二质子，中子数依次十二十三十四
+
+[共用条件 · QP 6]
+(c) All the Group 2 elements except beryllium have more than one stable isotope.
+
+[QP 6]
+(ii) Complete Table 2.2 to show the numbers of protons and neutrons in the isotopes of
+magnesium.
+Table 2.2
+isotope number of protons number of neutrons
+magnesium-24
+magnesium-25
+magnesium-26
+[2]
+
+[P2 评分标准 · MS 6]
+2(c)(ii) 〔2〕
+isotope number of protons number of neutrons
+magnesium-24 12 12
+magnesium-25 12 13
+magnesium-26 12 14
+
+页图  pages/m25_22/qp06.png  pages/m25_22/ms06.png
+
+────────────────────────────────────────────────────────────────────
+m25_22/Q2(c)(iii)  |  9701/22 F/M 2025 Q2(c)(iii)  |  3 分
+考纲  1.1
+考法  中子水平直行，电子向下偏且偏转程度大于质子
+
+[共用条件 · QP 6]
+(c) All the Group 2 elements except beryllium have more than one stable isotope.
+
+[QP 6]
+(iii) Fig. 2.1 shows the behaviour of a beam of protons in an electric field.
+Complete Fig. 2.1 to show the behaviour of separate beams of neutrons and electrons in
+the same electric field.
+Label your diagram clearly. Assume that the beams of each particle are moving at the
+same velocity.
+beam of protons
+source
+Fig. 2.1
+[3]
+
+[P2 评分标准 · MS 6]
+2(c)(iii) neutron beam horizontal straight line from same source 〔3〕
+electron beam downwards curving line from same source
+line deflected more than proton beam
+
+页图  pages/m25_22/qp06.png  pages/m25_22/ms06.png
+
+────────────────────────────────────────────────────────────────────
+m25_22/Q2(d)(i)  |  9701/22 F/M 2025 Q2(d)(i)  |  2 分
+考纲  10.1
+考法  稀盐酸使两种白固体消失，碳酸钡另有气泡
+
+[QP 7]
+(d) (i) State what is observed when dilute hydrochloric acid is added to separate samples of
+barium oxide and barium carbonate.
+barium oxide …
+barium carbonate …
+[2]
+
+[P2 评分标准 · MS 6]
+2(d)(i) barium oxide (white) solid disappears / dissolves 〔2〕
+barium carbonate effervescence AND (white) solid disappears / dissolves
+
+页图  pages/m25_22/qp07.png  pages/m25_22/ms06.png
+
+────────────────────────────────────────────────────────────────────
+m25_22/Q2(d)(ii)  |  9701/22 F/M 2025 Q2(d)(ii)  |  1 分
+考纲  10.1
+考法  锶与两份水反应得到氢氧化锶和氢气
+
+[QP 7]
+(ii) Write an equation for the reaction of strontium, Sr, with an excess of cold water.
+… [1]
+
+[P2 评分标准 · MS 7]
+2(d)(ii) Sr + 2H2O → Sr(OH)2 + H2 〔1〕
+
+页图  pages/m25_22/qp07.png  pages/m25_22/ms07.png
+
+────────────────────────────────────────────────────────────────────
+m25_22/Q2(d)(iii)  |  9701/22 F/M 2025 Q2(d)(iii)  |  1 分
+考纲  10.1
+考法  二族硫酸盐溶解度沿族向下减小
+
+[QP 7]
+(iii) State the variation in solubility of the Group 2 sulfates down the group.
+… [1]
+
+[P2 评分标准 · MS 7]
+2(d)(iii) decreases (down the group) 〔1〕
+
+页图  pages/m25_22/qp07.png  pages/m25_22/ms07.png
+
+────────────────────────────────────────────────────────────────────
+m25_22/Q3(a)(i)  |  9701/22 F/M 2025 Q3(a)(i)  |  1 分
+考纲  11.1
+考法  室温溴为红棕色液体，碘为灰黑色固体
+
+[共用条件 · QP 8]
+3 The halogens chlorine, bromine and iodine show trends in chemical and physical properties down
+the group.
+Table 3.1 shows some properties of chlorine, bromine and iodine.
+Table 3.1
+property chlorine bromine iodine
+colour and state at room temperature green gas
+bond energy / kJ mol⁻¹ 242 193 151
+electronegativity 3.0 2.8 2.5
+formula of sodium halide NaCl NaBr NaI
+
+[QP 8]
+(a) (i) Complete Table 3.1. [1]
+
+[P2 评分标准 · MS 7]
+3(a)(i) bromine: (dark / red-)brown liquid 〔1〕
+iodine: grey / black solid
+
+页图  pages/m25_22/qp08.png  pages/m25_22/ms07.png
+
+────────────────────────────────────────────────────────────────────
+m25_22/Q3(a)(ii)  |  9701/22 F/M 2025 Q3(a)(ii)  |  2 分
+考纲  11.2
+考法  氯到碘原子增大，成键轨道重叠减小，卤卤键减弱
+
+[共用条件 · QP 8]
+3 The halogens chlorine, bromine and iodine show trends in chemical and physical properties down
+the group.
+Table 3.1 shows some properties of chlorine, bromine and iodine.
+Table 3.1
+property chlorine bromine iodine
+colour and state at room temperature green gas
+bond energy / kJ mol⁻¹ 242 193 151
+electronegativity 3.0 2.8 2.5
+formula of sodium halide NaCl NaBr NaI
+
+[QP 8]
+(ii) The bond energy values in Table 3.1 refer to the X—X bond where X is the halogen.
+Explain the trend in the bond strength of the X—X bond in the halogens.
+… [2]
+
+[P2 评分标准 · MS 7]
+3(a)(ii) • atoms larger (down the group) 〔2〕
+• distance between electron pair and nucleus greater / longer bond length / lesser orbital overlap
+• weaker attraction
+
+页图  pages/m25_22/qp08.png  pages/m25_22/ms07.png
+
+────────────────────────────────────────────────────────────────────
+m25_22/Q3(b)  |  9701/22 F/M 2025 Q3(b)  |  2 分
+考纲  11.4
+考法  氯溶于水生成次氯酸杀菌
+
+[共用条件 · QP 8]
+3 The halogens chlorine, bromine and iodine show trends in chemical and physical properties down
+the group.
+Table 3.1 shows some properties of chlorine, bromine and iodine.
+Table 3.1
+property chlorine bromine iodine
+colour and state at room temperature green gas
+bond energy / kJ mol⁻¹ 242 193 151
+electronegativity 3.0 2.8 2.5
+formula of sodium halide NaCl NaBr NaI
+
+[QP 8]
+(b) Explain, with the use of an equation, how chlorine, Cl₂, is used in water purification.
+State the role of the active species produced.
+… [2]
+
+[P2 评分标准 · MS 7]
+3(b) Cl2 + H2O → HCl + HOCl 〔2〕
+ClO⁻ / HOCl kills bacteria
+
+页图  pages/m25_22/qp08.png  pages/m25_22/ms07.png
+
+────────────────────────────────────────────────────────────────────
+m25_22/Q3(c)(i)  |  9701/22 F/M 2025 Q3(c)(i)  |  1 分
+考纲  11.3
+考法  浓硫酸被深度还原时选还原性强的碘化钠
+
+[共用条件 · QP 8]
+3 The halogens chlorine, bromine and iodine show trends in chemical and physical properties down
+the group.
+Table 3.1 shows some properties of chlorine, bromine and iodine.
+Table 3.1
+property chlorine bromine iodine
+colour and state at room temperature green gas
+bond energy / kJ mol⁻¹ 242 193 151
+electronegativity 3.0 2.8 2.5
+formula of sodium halide NaCl NaBr NaI
+(c) The sodium halides in Table 3.1 also show trends in chemical properties.
+
+[QP 8]
+(i) Identify the sodium halide that reacts with concentrated H₂SO₄ to form H₂S.
+… [1]
+
+[P2 评分标准 · MS 7]
+3(c)(i) sodium iodide / NaI 〔1〕
+
+页图  pages/m25_22/qp08.png  pages/m25_22/ms07.png
+
+────────────────────────────────────────────────────────────────────
+m25_22/Q3(c)(ii)  |  9701/22 F/M 2025 Q3(c)(ii)  |  1 分
+考纲  11.3
+考法  氯化钠与浓硫酸只发生质子转移
+
+[共用条件 · QP 8]
+3 The halogens chlorine, bromine and iodine show trends in chemical and physical properties down
+the group.
+Table 3.1 shows some properties of chlorine, bromine and iodine.
+Table 3.1
+property chlorine bromine iodine
+colour and state at room temperature green gas
+bond energy / kJ mol⁻¹ 242 193 151
+electronegativity 3.0 2.8 2.5
+formula of sodium halide NaCl NaBr NaI
+(c) The sodium halides in Table 3.1 also show trends in chemical properties.
+
+[QP 8]
+(ii) Identify the sodium halide that only undergoes a Brønsted–Lowry acid–base reaction
+with concentrated H₂SO₄.
+… [1]
+
+[P2 评分标准 · MS 7]
+3(c)(ii) sodium chloride / NaCl 〔1〕
+
+页图  pages/m25_22/qp08.png  pages/m25_22/ms07.png
+
+────────────────────────────────────────────────────────────────────
+m25_22/Q3(c)(iii)  |  9701/22 F/M 2025 Q3(c)(iii)  |  1 分
+考纲  11.3
+考法  加硝酸银析出乳黄色溴化银沉淀
+
+[共用条件 · QP 8]
+3 The halogens chlorine, bromine and iodine show trends in chemical and physical properties down
+the group.
+Table 3.1 shows some properties of chlorine, bromine and iodine.
+Table 3.1
+property chlorine bromine iodine
+colour and state at room temperature green gas
+bond energy / kJ mol⁻¹ 242 193 151
+electronegativity 3.0 2.8 2.5
+formula of sodium halide NaCl NaBr NaI
+(c) The sodium halides in Table 3.1 also show trends in chemical properties.
+
+[QP 8]
+(iii) A student adds a few drops of AgNO₃(aq) to a solution of NaBr(aq). State what is
+observed.
+… [1]
+
+[P2 评分标准 · MS 7]
+3(c)(iii) cream(-coloured) / off-white precipitate / solid forms 〔1〕
+
+页图  pages/m25_22/qp08.png  pages/m25_22/ms07.png
+
+────────────────────────────────────────────────────────────────────
+m25_22/Q3(d)(i)  |  9701/22 F/M 2025 Q3(d)(i)  |  1 分
+考纲  3.6
+考法  一溴化碘兼有永久偶极与色散力
+
+[共用条件 · QP 8, 9]
+3 The halogens chlorine, bromine and iodine show trends in chemical and physical properties down
+the group.
+Table 3.1 shows some properties of chlorine, bromine and iodine.
+Table 3.1
+property chlorine bromine iodine
+colour and state at room temperature green gas
+bond energy / kJ mol⁻¹ 242 193 151
+electronegativity 3.0 2.8 2.5
+formula of sodium halide NaCl NaBr NaI
+(d) Iodine monobromide, IBr, is a dark red solid that melts near room temperature.
+IBr reacts with propene. The mechanism for this reaction is the same as the mechanism for
+that of HBr with propene.
+
+[QP 9]
+(i) Identify all the intermolecular forces that exist between molecules of IBr.
+… [1]
+
+[P2 评分标准 · MS 7]
+3(d)(i) instantaneous dipole—induced dipole / id—id / London / dispersion (forces) 〔1〕
+AND permanent dipole—permanent dipole / pd—pd (forces)
+
+页图  pages/m25_22/qp08.png  pages/m25_22/qp09.png  pages/m25_22/ms07.png
+
+────────────────────────────────────────────────────────────────────
+m25_22/Q3(d)(ii)  |  9701/22 F/M 2025 Q3(d)(ii)  |  1 分
+考纲  14.2
+考法  丙烯双键与极性IBr发生亲电加成
+
+[共用条件 · QP 8, 9]
+3 The halogens chlorine, bromine and iodine show trends in chemical and physical properties down
+the group.
+Table 3.1 shows some properties of chlorine, bromine and iodine.
+Table 3.1
+property chlorine bromine iodine
+colour and state at room temperature green gas
+bond energy / kJ mol⁻¹ 242 193 151
+electronegativity 3.0 2.8 2.5
+formula of sodium halide NaCl NaBr NaI
+(d) Iodine monobromide, IBr, is a dark red solid that melts near room temperature.
+IBr reacts with propene. The mechanism for this reaction is the same as the mechanism for
+that of HBr with propene.
+
+[QP 9]
+(ii) Name the mechanism involved in the reaction of IBr with propene.
+… [1]
+
+[P2 评分标准 · MS 7]
+3(d)(ii) electrophilic addition 〔1〕
+
+页图  pages/m25_22/qp08.png  pages/m25_22/qp09.png  pages/m25_22/ms07.png
+
+────────────────────────────────────────────────────────────────────
+m25_22/Q3(d)(iii)  |  9701/22 F/M 2025 Q3(d)(iii)  |  2 分
+考纲  14.2 · 13.4
+考法  I与Br互换加成位置，画CH₃CH(I)CH₂Br和CH₃CH(Br)CH₂I。
+
+[共用条件 · QP 8, 9]
+3 The halogens chlorine, bromine and iodine show trends in chemical and physical properties down
+the group.
+Table 3.1 shows some properties of chlorine, bromine and iodine.
+Table 3.1
+property chlorine bromine iodine
+colour and state at room temperature green gas
+bond energy / kJ mol⁻¹ 242 193 151
+electronegativity 3.0 2.8 2.5
+formula of sodium halide NaCl NaBr NaI
+(d) Iodine monobromide, IBr, is a dark red solid that melts near room temperature.
+IBr reacts with propene. The mechanism for this reaction is the same as the mechanism for
+that of HBr with propene.
+
+[QP 9]
+(iii) The reaction of IBr with propene forms two structural isomers.
+Draw the two structural isomers shown by these molecules.
+[2]
+
+[P2 评分标准 · MS 7]
+3(d)(iii) 〔2〕
+[答案为图示，见下方 MS 页图。]
+
+页图  pages/m25_22/qp08.png  pages/m25_22/qp09.png  pages/m25_22/ms07.png
+
+────────────────────────────────────────────────────────────────────
+m25_22/Q3(d)(iv)  |  9701/22 F/M 2025 Q3(d)(iv)  |  1 分
+考纲  13.4
+考法  卤素位置不同属于位置异构
+
+[共用条件 · QP 8, 9]
+3 The halogens chlorine, bromine and iodine show trends in chemical and physical properties down
+the group.
+Table 3.1 shows some properties of chlorine, bromine and iodine.
+Table 3.1
+property chlorine bromine iodine
+colour and state at room temperature green gas
+bond energy / kJ mol⁻¹ 242 193 151
+electronegativity 3.0 2.8 2.5
+formula of sodium halide NaCl NaBr NaI
+(d) Iodine monobromide, IBr, is a dark red solid that melts near room temperature.
+IBr reacts with propene. The mechanism for this reaction is the same as the mechanism for
+that of HBr with propene.
+
+[QP 9]
+(iv) Identify the type of structural isomerism shown by the molecules in (d)(iii).
+… [1]
+
+[P2 评分标准 · MS 7]
+3(d)(iv) position(al) / regio- (isomerism) 〔1〕
+
+页图  pages/m25_22/qp08.png  pages/m25_22/qp09.png  pages/m25_22/ms07.png
+
+────────────────────────────────────────────────────────────────────
+m25_22/Q3(d)(v)  |  9701/22 F/M 2025 Q3(d)(v)  |  2 分
+考纲  14.2
+考法  碘先接末端碳使正电留在仲碳，烷基供电子稳定中间体
+
+[共用条件 · QP 8, 9]
+3 The halogens chlorine, bromine and iodine show trends in chemical and physical properties down
+the group.
+Table 3.1 shows some properties of chlorine, bromine and iodine.
+Table 3.1
+property chlorine bromine iodine
+colour and state at room temperature green gas
+bond energy / kJ mol⁻¹ 242 193 151
+electronegativity 3.0 2.8 2.5
+formula of sodium halide NaCl NaBr NaI
+(d) Iodine monobromide, IBr, is a dark red solid that melts near room temperature.
+IBr reacts with propene. The mechanism for this reaction is the same as the mechanism for
+that of HBr with propene.
+
+[QP 9]
+(v) Explain why the two structural isomers do not form in equal amounts.
+… [2]
+
+[P2 评分标准 · MS 8]
+3(d)(v) • secondary (carbo)(cat)ion/intermediate is more stable / [CH3CHCH2I]⁺ is preferred 〔2〕
+• electrophile approaches with I nearest / Iδ⁺ / I⁺ attacks first
+• I and Br have different electronegativities / IBr is a polar molecule
+
+页图  pages/m25_22/qp08.png  pages/m25_22/qp09.png  pages/m25_22/ms08.png
+
+────────────────────────────────────────────────────────────────────
+m25_22/Q4(a)  |  9701/22 F/M 2025 Q4(a)  |  5 分
+考纲  17.1 · 16.1
+考法  羰基碘仿重铬酸盐与钠试验交叉判断
+
+[共用条件 · QP 10]
+4 Fig. 4.1 shows compounds J to M, each of which contains four carbon atoms.
+J K L M
+O O OH O
+H OH
+Fig. 4.1
+
+[QP 10]
+(a) Table 4.1 gives details of tests on J to M. In each test, only two compounds give a positive
+result.
+Complete Table 4.1.
+Table 4.1
+reagent observation of positive compounds that give a
+result positive result
+acidified K₂Cr₂O₇(aq) J and L
+alkaline I₂(aq) yellow precipitate
+orange precipitate J and K
+Na(s)
+[5]
+
+[P2 评分标准 · MS 8]
+4(a) 〔5〕
+acidified K2Cr2O7(aq) (solution) turns (from J and L
+orange to) green
+yellow precipitate K and L
+alkaline I2(aq) forms
+2,4-dinitrophenylhydrazine orange precipitate J and K
+/ 2,4-DNPH forms
+Na(s) effervescence L and M
+
+页图  pages/m25_22/qp10.png  pages/m25_22/ms08.png
+
+────────────────────────────────────────────────────────────────────
+m25_22/Q4(b)(i)  |  9701/22 F/M 2025 Q4(b)(i)  |  4 分
+考纲  17.1
+考法  从氰根碳孤对指向羰基碳，双键电子归氧后质子化
+
+[共用条件 · QP 10, 11]
+4 Fig. 4.1 shows compounds J to M, each of which contains four carbon atoms.
+J K L M
+O O OH O
+H OH
+Fig. 4.1
+(b) K reacts with HCN in the presence of a KCN catalyst, forming N.
+
+[QP 11]
+(i) Complete Fig. 4.2 to show the mechanism for this reaction.
+Include charges, dipoles, lone pairs of electrons and curly arrows, as appropriate.
+K N
+O OH
+C H₃C C C₂H₅
+H₃C C₂H₅
+CN
+CN
+Fig. 4.2
+[4]
+
+[P2 评分标准 · MS 8]
+4(b)(i) 〔4〕
+• curly arrow from lone pair on :CN to C(δ+)
+• curly arrow from C=O to O(δ–) AND correct dipole
+• correct intermediate
+• curly arrow from lone pair on O:⁻ to H⁺
+
+页图  pages/m25_22/qp10.png  pages/m25_22/qp11.png  pages/m25_22/ms08.png
+
+────────────────────────────────────────────────────────────────────
+m25_22/Q4(b)(ii)  |  9701/22 F/M 2025 Q4(b)(ii)  |  1 分
+考纲  19.2
+考法  产物同一碳上连接羟基和腈基，归为羟基腈
+
+[共用条件 · QP 10, 11]
+4 Fig. 4.1 shows compounds J to M, each of which contains four carbon atoms.
+J K L M
+O O OH O
+H OH
+Fig. 4.1
+(b) K reacts with HCN in the presence of a KCN catalyst, forming N.
+
+[QP 11]
+(ii) Identify the class of compound of which N is a member.
+… [1]
+
+[P2 评分标准 · MS 9]
+4(b)(ii) hydroxynitrile 〔1〕
+
+页图  pages/m25_22/qp10.png  pages/m25_22/qp11.png  pages/m25_22/ms09.png
+
+────────────────────────────────────────────────────────────────────
+m25_22/Q4(b)(iii)  |  9701/22 F/M 2025 Q4(b)(iii)  |  1 分
+考纲  13.4
+考法  手性中心连接四种不同基团
+
+[共用条件 · QP 10, 11]
+4 Fig. 4.1 shows compounds J to M, each of which contains four carbon atoms.
+J K L M
+O O OH O
+H OH
+Fig. 4.1
+(b) K reacts with HCN in the presence of a KCN catalyst, forming N.
+
+[QP 11]
+(iii) N has a chiral centre.
+Explain what is meant by a chiral centre.
+… [1]
+
+[P2 评分标准 · MS 9]
+4(b)(iii) atom / carbon with four different atoms / (functional) groups attached / bonded 〔1〕
+
+页图  pages/m25_22/qp10.png  pages/m25_22/qp11.png  pages/m25_22/ms09.png

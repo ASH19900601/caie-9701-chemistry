@@ -1,0 +1,765 @@
+9701/23 O/N 2017  |  P2  |  60 marks on QP
+QP  pdf/9701_w17_qp_23.pdf
+MS  pdf/9701_w17_ms_23.pdf
+题卷与 MS 由 PDF 文本层转写。结构式、弯箭头、上下标、分式、图谱及表格位置请核对页图。
+页码从 1 开始。页图路径相对索引根目录。〔数字〕为 MS 分值栏，题面分数保留原印刷值。
+
+────────────────────────────────────────────────────────────────────
+w17_23/Q1(a)(i)  |  9701/23 O/N 2017 Q1(a)(i)  |  2 分
+考纲  5.1
+考法  键能按气态断一摩尔指定化学键定义
+同题  w17_21/Q1(a)(i)
+
+[共用条件 · QP 2]
+1 Ammonia, NH₃, is manufactured from nitrogen and hydrogen by the Haber process.
+N₂(g) + 3H₂(g) 2NH₃(g) ΔH = –92 kJ mol⁻¹
+(a) Some bond energies are given.
+N≡N = 944 kJ mol⁻¹
+H–H = 436 kJ mol⁻¹
+
+[QP 2]
+(i) Explain the meaning of the term bond energy.
+… [2]
+
+[P2 评分标准 · MS 2]
+1(a)(i) energy needed/required to break a mole of (covalent) bonds 〔1〕
+(All) in the gaseous state 〔1〕
+
+页图  pages/w17_23/qp02.png  pages/w17_23/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w17_23/Q1(a)(ii)  |  9701/23 O/N 2017 Q1(a)(ii)  |  2 分
+考纲  5.1
+考法  断一氮三键三氢单键再除所成六个氮氢键
+同题  w17_21/Q1(a)(ii)
+
+[共用条件 · QP 2]
+1 Ammonia, NH₃, is manufactured from nitrogen and hydrogen by the Haber process.
+N₂(g) + 3H₂(g) 2NH₃(g) ΔH = –92 kJ mol⁻¹
+(a) Some bond energies are given.
+N≡N = 944 kJ mol⁻¹
+H–H = 436 kJ mol⁻¹
+
+[QP 2]
+(ii) Use the data to calculate a value for the N–H bond energy.
+You must show your working.
+N–H bond energy = … kJ mol⁻¹ [2]
+
+[P2 评分标准 · MS 2]
+1(a)(ii) –92 = {944 + 3(436)} – 6E(N–H) 〔1〕
+E(N–H) = (+)390.7/390.67/391 〔1〕
+
+页图  pages/w17_23/qp02.png  pages/w17_23/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w17_23/Q1(b)(i)  |  9701/23 O/N 2017 Q1(b)(i)  |  2 分
+考纲  8.2
+考法  高温曲线峰值右移降低总面积不变
+同题  w17_21/Q1(b)(i)
+
+[共用条件 · QP 2]
+1 Ammonia, NH₃, is manufactured from nitrogen and hydrogen by the Haber process.
+N₂(g) + 3H₂(g) 2NH₃(g) ΔH = –92 kJ mol⁻¹
+(b) The Haber process is usually carried out at a temperature of approximately 400 °C in the
+presence of a catalyst. Changing the temperature affects both the rate of production of
+ammonia and the yield of ammonia.
+The Boltzmann distribution for a mixture of nitrogen and hydrogen at 400 °C is shown.
+Ea represents the activation energy for the reaction.
+proportion
+of molecules
+with a given
+energy
+Ea
+molecular energy
+
+[QP 2]
+(i) Using the same axes, sketch a second curve to indicate the Boltzmann distribution at a
+higher temperature. [2]
+
+[P2 评分标准 · MS 2]
+1(b)(i) general shape of the curve and peak are displaced to right of original line and starts at origin 〔1〕
+the peak is lower and curve crosses once only finishing above original line 〔1〕
+
+页图  pages/w17_23/qp02.png  pages/w17_23/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w17_23/Q1(b)(ii)  |  9701/23 O/N 2017 Q1(b)(ii)  |  3 分
+考纲  8.2
+考法  活化能以上比例提高使合成氨速率增加
+同题  w17_21/Q1(b)(ii)
+
+[共用条件 · QP 2]
+1 Ammonia, NH₃, is manufactured from nitrogen and hydrogen by the Haber process.
+N₂(g) + 3H₂(g) 2NH₃(g) ΔH = –92 kJ mol⁻¹
+(b) The Haber process is usually carried out at a temperature of approximately 400 °C in the
+presence of a catalyst. Changing the temperature affects both the rate of production of
+ammonia and the yield of ammonia.
+The Boltzmann distribution for a mixture of nitrogen and hydrogen at 400 °C is shown.
+Ea represents the activation energy for the reaction.
+proportion
+of molecules
+with a given
+energy
+Ea
+molecular energy
+
+[QP 3]
+(ii) With reference to the Boltzmann distribution, state and explain the effect of increasing
+temperature on the rate of production of ammonia.
+… [3]
+
+[P2 评分标准 · MS 2]
+1(b)(ii) rate increases AND explanation in terms of collisions 〔1〕
+(at higher T) area above Ea is greater 〔1〕
+OR
+(at higher T) more molecules with E ⩾Ea
+higher frequency of successful collisions 〔1〕
+OR
+more successful collisions per unit time/higher chance of successful collisions per unit time/higher proportion of successful
+collisions per unit time
+
+页图  pages/w17_23/qp02.png  pages/w17_23/qp03.png  pages/w17_23/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w17_23/Q1(b)(iii)  |  9701/23 O/N 2017 Q1(b)(iii)  |  3 分
+考纲  7.1
+考法  合成氨放热升温使平衡氨产率下降
+同题  w17_21/Q1(b)(iii)
+
+[共用条件 · QP 2]
+1 Ammonia, NH₃, is manufactured from nitrogen and hydrogen by the Haber process.
+N₂(g) + 3H₂(g) 2NH₃(g) ΔH = –92 kJ mol⁻¹
+(b) The Haber process is usually carried out at a temperature of approximately 400 °C in the
+presence of a catalyst. Changing the temperature affects both the rate of production of
+ammonia and the yield of ammonia.
+The Boltzmann distribution for a mixture of nitrogen and hydrogen at 400 °C is shown.
+Ea represents the activation energy for the reaction.
+proportion
+of molecules
+with a given
+energy
+Ea
+molecular energy
+
+[QP 3]
+(iii) State and explain the effect of increasing temperature on the yield of ammonia.
+Use Le Chatelier’s principle to explain your answer.
+… [3]
+
+[P2 评分标准 · MS 3]
+1(b)(iii) reduces yield (of ammonia). 〔1〕
+(increasing T) shifts equilibrium (reaction) to the left/in the reverse direction/towards N2 and H2/towards reactants/in 〔1〕
+endothermic direction
+to oppose the change OR oppose the increase in temperature OR to absorb the (additional) heat/energy OR decrease the 〔1〕
+temperature
+
+页图  pages/w17_23/qp02.png  pages/w17_23/qp03.png  pages/w17_23/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w17_23/Q1(c)(i)  |  9701/23 O/N 2017 Q1(c)(i)  |  2 分
+考纲  7.1
+考法  由氨生成量按一比三扣去已耗氮氢
+同题  w17_21/Q1(c)(i)
+
+[共用条件 · QP 2, 3]
+1 Ammonia, NH₃, is manufactured from nitrogen and hydrogen by the Haber process.
+N₂(g) + 3H₂(g) 2NH₃(g) ΔH = –92 kJ mol⁻¹
+(c) At a pressure of 2.00 × 10⁷ Pa, 1.00 mol of nitrogen, N₂(g), was mixed with 3.00 mol of hydrogen,
+H₂(g). The final equilibrium mixture formed contained 0.300 mol of ammonia, NH₃(g).
+
+[QP 3]
+(i) Calculate the amounts, in mol, of N₂(g) and H₂(g) in the equilibrium mixture.
+N₂(g) = … mol
+H₂(g) = … mol
+[2]
+
+[P2 评分标准 · MS 3]
+1(c)(i) N2 = 0.850 (mol) 〔1〕
+H2 = 2.55 (mol) 〔1〕
+
+页图  pages/w17_23/qp02.png  pages/w17_23/qp03.png  pages/w17_23/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w17_23/Q1(c)(ii)  |  9701/23 O/N 2017 Q1(c)(ii)  |  3 分
+考纲  7.1
+考法  平衡总量为三点七摩尔用摩尔分数求分压
+同题  w17_21/Q1(c)(ii)
+
+[共用条件 · QP 2, 3]
+1 Ammonia, NH₃, is manufactured from nitrogen and hydrogen by the Haber process.
+N₂(g) + 3H₂(g) 2NH₃(g) ΔH = –92 kJ mol⁻¹
+(c) At a pressure of 2.00 × 10⁷ Pa, 1.00 mol of nitrogen, N₂(g), was mixed with 3.00 mol of hydrogen,
+H₂(g). The final equilibrium mixture formed contained 0.300 mol of ammonia, NH₃(g).
+
+[QP 3]
+(ii) Calculate the partial pressure of ammonia, pNH₃, in the equilibrium mixture.
+Give your answer to three significant figures.
+pNH₃ = … Pa [3]
+
+[P2 评分标准 · MS 3]
+1(c)(ii) nTOTAL = 3.7mol 〔1〕
+mol fraction of NH3 = 0.3/3.7 〔1〕
+pNH3 = 2 × 10⁷ × (0.3/3.7) = 1.62 × 10⁶ 〔1〕
+
+页图  pages/w17_23/qp02.png  pages/w17_23/qp03.png  pages/w17_23/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w17_23/Q1(d)(i)  |  9701/23 O/N 2017 Q1(d)(i)  |  1 分
+考纲  7.1
+考法  氨分压平方除氮分压与氢分压三次方之积
+同题  w17_21/Q1(d)(i)
+
+[共用条件 · QP 2, 4]
+1 Ammonia, NH₃, is manufactured from nitrogen and hydrogen by the Haber process.
+N₂(g) + 3H₂(g) 2NH₃(g) ΔH = –92 kJ mol⁻¹
+(d) In another equilibrium mixture the partial pressures are as shown.
+substance partial pressure / Pa
+N₂(g) 2.20 × 10⁶
+H₂(g) 9.62 × 10⁵
+NH₃(g) 1.40 × 10⁴
+
+[QP 4]
+(i) Write the expression for the equilibrium constant, Kp, for the production of ammonia from
+nitrogen and hydrogen.
+Kp =
+[1]
+
+[P2 评分标准 · MS 3]
+1(d)(i) pNH ² 〔1〕
+K = ³
+p pN pH× ³
+2 2
+
+页图  pages/w17_23/qp02.png  pages/w17_23/qp04.png  pages/w17_23/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w17_23/Q1(d)(ii)  |  9701/23 O/N 2017 Q1(d)(ii)  |  2 分
+考纲  7.1
+考法  代入帕作分压单位常数单位帕的负二次方
+同题  w17_21/Q1(d)(ii)
+
+[共用条件 · QP 2, 4]
+1 Ammonia, NH₃, is manufactured from nitrogen and hydrogen by the Haber process.
+N₂(g) + 3H₂(g) 2NH₃(g) ΔH = –92 kJ mol⁻¹
+(d) In another equilibrium mixture the partial pressures are as shown.
+substance partial pressure / Pa
+N₂(g) 2.20 × 10⁶
+H₂(g) 9.62 × 10⁵
+NH₃(g) 1.40 × 10⁴
+
+[QP 4]
+(ii) Calculate the value of Kp for this reaction.
+State the units.
+Kp = …
+units = …
+[2]
+
+[P2 评分标准 · MS 3]
+1(d)(ii) Kp = 1.(00)× 10⁻¹⁶ 〔1〕
+Pa⁻² 〔1〕
+
+页图  pages/w17_23/qp02.png  pages/w17_23/qp04.png  pages/w17_23/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w17_23/Q1(d)(iii)  |  9701/23 O/N 2017 Q1(d)(iii)  |  2 分
+考纲  7.1
+考法  恒温增压氨产率提高平衡常数不变
+同题  w17_21/Q1(d)(iii)
+
+[共用条件 · QP 2, 4]
+1 Ammonia, NH₃, is manufactured from nitrogen and hydrogen by the Haber process.
+N₂(g) + 3H₂(g) 2NH₃(g) ΔH = –92 kJ mol⁻¹
+(d) In another equilibrium mixture the partial pressures are as shown.
+substance partial pressure / Pa
+N₂(g) 2.20 × 10⁶
+H₂(g) 9.62 × 10⁵
+NH₃(g) 1.40 × 10⁴
+
+[QP 4]
+(iii) This reaction is repeated with the same starting amounts of nitrogen and hydrogen. The
+same temperature is used but the container has a smaller volume.
+State the effects, if any, of this change on the yield of ammonia and on the value of Kp.
+effect on yield of ammonia …
+effect on value of Kp …
+[2]
+
+[P2 评分标准 · MS 3]
+1(d)(iii) (yield of ammonia) increases 〔1〕
+(value of Kp) stays the same 〔1〕
+
+页图  pages/w17_23/qp02.png  pages/w17_23/qp04.png  pages/w17_23/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w17_23/Q2(a)(i)  |  9701/23 O/N 2017 Q2(a)(i)  |  2 分
+考纲  1.4
+考法  第三周期同层电子受核吸引增强
+同题  w17_21/Q2(a)(i)
+
+[共用条件 · QP 5]
+2 The elements in the third period, and their compounds, show trends in their physical and chemical
+properties.
+(a) A sketch graph of the first ionisation energies of five successive elements in the third period is
+shown.
+ionisation P S
+energy
+Mg Si
+Al
+atomic number
+
+[QP 5]
+(i) Explain why there is a general increase in the first ionisation energy across the third period.
+… [2]
+
+[P2 评分标准 · MS 4]
+2(a)(i) due to increasing nuclear attraction (for electrons) 〔1〕
+due to increasing nuclear charge/atomic/proton number AND similar shielding/same (outer/number of) shell/energy level 〔1〕
+
+页图  pages/w17_23/qp05.png  pages/w17_23/ms04.png
+
+────────────────────────────────────────────────────────────────────
+w17_23/Q2(a)(ii)  |  9701/23 O/N 2017 Q2(a)(ii)  |  2 分
+考纲  1.4
+考法  在镁左侧补画氖高点和钠低点
+同题  w17_21/Q2(a)(ii)
+
+[共用条件 · QP 5]
+2 The elements in the third period, and their compounds, show trends in their physical and chemical
+properties.
+(a) A sketch graph of the first ionisation energies of five successive elements in the third period is
+shown.
+ionisation P S
+energy
+Mg Si
+Al
+atomic number
+
+[QP 5]
+(ii) Sketch, on the graph, the position of the ionisation energies of the two elements that come
+before Mg in this sequence. [2]
+
+[P2 评分标准 · MS 4]
+2(a)(ii) Cross shown on first vertical line from the y-axis (Group 0/Ne) is clearly higher than all shown 〔1〕
+Cross shown on second vertical line from the y-axis (Group 1/Na) lower than all shown 〔1〕
+
+页图  pages/w17_23/qp05.png  pages/w17_23/ms04.png
+
+────────────────────────────────────────────────────────────────────
+w17_23/Q2(a)(iii)  |  9701/23 O/N 2017 Q2(a)(iii)  |  4 分
+考纲  1.4
+考法  铝失较高能亚层电子硫失成对电子
+同题  w17_21/Q2(a)(iii)
+
+[共用条件 · QP 5]
+2 The elements in the third period, and their compounds, show trends in their physical and chemical
+properties.
+(a) A sketch graph of the first ionisation energies of five successive elements in the third period is
+shown.
+ionisation P S
+energy
+Mg Si
+Al
+atomic number
+
+[QP 5]
+(iii) Explain, with reference to electron arrangements, the decreases in first ionisation energy
+between Mg and Al and between P and S.
+Mg and Al …
+P and S …
+[4]
+
+[P2 评分标准 · MS 4]
+2(a)(iii) Al (the outer/valence) electron (which is lost) is in (3)p sub-shell (Mg is in (3)s subshell) 〔1〕
+OR
+Al (the outer/valence) electron (which is lost) is in higher energy sub-shell ora
+(electron to be removed) is more shielded/experiences greater screening effect 〔1〕
+ora
+S has a pair of electrons in (a) (3)p orbital/(a 3)p orbital is full ora 〔1〕
+electron pair repulsion 〔1〕
+
+页图  pages/w17_23/qp05.png  pages/w17_23/ms04.png
+
+────────────────────────────────────────────────────────────────────
+w17_23/Q2(b)(i)  |  9701/23 O/N 2017 Q2(b)(i)  |  3 分
+考纲  9.2
+考法  高熔点白色晶体溶水性质锁定氯化镁
+同题  w17_21/Q2(b)(i)
+
+[共用条件 · QP 5, 6]
+2 The elements in the third period, and their compounds, show trends in their physical and chemical
+properties.
+(b) The chlorides of the elements in the third period behave in different ways when added to water,
+depending on their structure and bonding.
+L and M are each a chloride of an element in Period 3. A student investigated L and M and their
+results are given.
+L is a white crystalline solid with a melting point of 987 K. L dissolves in water to form an
+approximately neutral solution. Addition of NaOH(aq) to an aqueous solution of L produces a
+white precipitate.
+M is a liquid with a boiling point of 331 K. M is hydrolysed rapidly by cold water to form a
+strongly acidic solution, a white solid and white fumes.
+Identify L and M.
+Explain any properties and observations described.
+Give equations where appropriate.
+
+[QP 6]
+(i) L is …
+… [3]
+
+[P2 评分标准 · MS 4]
+2(b)(i) (L=) MgCl2/magnesium chloride 〔1〕
+Any two from 〔2〕
+(giant) ionic (with strong attractions)
+Mg²⁺(aq)/Mg(H2O)6²⁺(aq)is neutral/undergoes (partial) hydrolysis
+Mg(OH)2 is the white precipitate/solid/insoluble/partially soluble
+MgCl2 + 2NaOH → Mg(OH)2 + 2NaCl
+
+页图  pages/w17_23/qp05.png  pages/w17_23/qp06.png  pages/w17_23/ms04.png
+
+────────────────────────────────────────────────────────────────────
+w17_23/Q2(b)(ii)  |  9701/23 O/N 2017 Q2(b)(ii)  |  3 分
+考纲  9.2
+考法  分子液体遇水水解放白雾锁定四氯化硅
+同题  w17_21/Q2(b)(ii)
+
+[共用条件 · QP 5, 6]
+2 The elements in the third period, and their compounds, show trends in their physical and chemical
+properties.
+(b) The chlorides of the elements in the third period behave in different ways when added to water,
+depending on their structure and bonding.
+L and M are each a chloride of an element in Period 3. A student investigated L and M and their
+results are given.
+L is a white crystalline solid with a melting point of 987 K. L dissolves in water to form an
+approximately neutral solution. Addition of NaOH(aq) to an aqueous solution of L produces a
+white precipitate.
+M is a liquid with a boiling point of 331 K. M is hydrolysed rapidly by cold water to form a
+strongly acidic solution, a white solid and white fumes.
+Identify L and M.
+Explain any properties and observations described.
+Give equations where appropriate.
+
+[QP 6]
+(ii) M is …
+… [3]
+
+[P2 评分标准 · MS 4]
+2(b)(ii) (M=) SiCl4/silicon chloride 〔1〕
+Any two from 〔2〕
+(simple) molecular/simple covalent
+hydrolysis possible due to available d orbitals
+forms HCl (aq)/hydrochloric acid/solution and/or HCl gas/fumes
+white solid is (hydrated) SiO2
+SiCl4 + 2H2O → SiO2 + 4HCl
+
+页图  pages/w17_23/qp05.png  pages/w17_23/qp06.png  pages/w17_23/ms04.png
+
+────────────────────────────────────────────────────────────────────
+w17_23/Q3(a)  |  9701/23 O/N 2017 Q3(a)  |  6 分
+考纲  15.1 · 16.1 · 19.2
+考法  溴丁烷经醇或腈制不同碳数羧酸
+同题  w17_21/Q3(a)
+
+[共用条件 · QP 7]
+3 Some reactions based on 1-bromobutane, CH₃(CH₂)₃Br, are shown.
+reaction 1 reaction 2
+CH₃(CH₂)₃OH CH₃(CH₂)₃Br CH₃CH₂CH=CH₂
+reaction 5 reaction 3
+CH₃(CH₂)₂CHO CH₃(CH₂)₃C≡N
+reaction 6 reaction 4
+CH₃(CH₂)₂COOH CH₃(CH₂)₃COOH
+
+[QP 7]
+(a) For each of the reactions state the reagent(s), the particular conditions required, if any, and the
+type of reaction.
+For the type of reaction choose from the list.
+Each type may be used once, more than once or not at all.
+Each reaction may be described by more than one type.
+elimination hydrolysis substitution
+oxidation addition condensation
+reaction reagent(s) and conditions type(s) of reaction
+1
+2
+3
+4
+5
+6
+[6]
+
+[P2 评分标准 · MS 5]
+3(a) reaction reagent(s) and conditions reaction type(s) 〔6〕
+1 aqueous/aq/dilute NaOH/KOH substitution
+OR water OR hydrolysis
+2 alcoholic/ethanolic NaOH/KOH elimination
+3 NaCN/KCN in ethanol/alcohol substitution
+4 aqueous/dilute H SO /H⁺(aq) hydrolysis OR substitution
+² ⁴ OR addition-elimination
+acidified/H⁺ (with) K2Cr2O7/Cr2O7²⁻
+5 (and distil) NOT reflux oxidation OR elimination
+acidified/H⁺ K2Cr2O7/Cr2O7 ²⁻
+6 Fehling’s/Tollens’/Benedict’s (reagent) oxidation
+
+页图  pages/w17_23/qp07.png  pages/w17_23/ms05.png
+
+────────────────────────────────────────────────────────────────────
+w17_23/Q3(b)  |  9701/23 O/N 2017 Q3(b)  |  2 分
+考纲  15.1
+考法  双分子取代同步成键断键弯箭
+同题  w17_21/Q3(b)
+
+[共用条件 · QP 7]
+3 Some reactions based on 1-bromobutane, CH₃(CH₂)₃Br, are shown.
+reaction 1 reaction 2
+CH₃(CH₂)₃OH CH₃(CH₂)₃Br CH₃CH₂CH=CH₂
+reaction 5 reaction 3
+CH₃(CH₂)₂CHO CH₃(CH₂)₃C≡N
+reaction 6 reaction 4
+CH₃(CH₂)₂COOH CH₃(CH₂)₃COOH
+
+[QP 8]
+(b) Complete the diagram to show the SN2 mechanism of reaction 1. R represents the CH₃(CH₂)₂
+group.
+Include all necessary charges, dipoles, lone pairs and curly arrows.
+H H
+R C Br R C O H
+H H
+[2]
+
+[P2 评分标准 · MS 5]
+3(b) 〔2〕
+M1 lone pair on O of ⁻OH AND curly arrow from lone pair to C(—Br)
+M2 correct dipole on Cδ⁺—Brδ⁻ AND curly arrow from bond to Br
+
+页图  pages/w17_23/qp07.png  pages/w17_23/qp08.png  pages/w17_23/ms05.png
+
+────────────────────────────────────────────────────────────────────
+w17_23/Q3(c)(i)  |  9701/23 O/N 2017 Q3(c)(i)  |  4 分
+考纲  13.4
+考法  结构异构定义须写相同分子式
+同题  w17_21/Q3(c)(i)
+
+[共用条件 · QP 7, 8]
+3 Some reactions based on 1-bromobutane, CH₃(CH₂)₃Br, are shown.
+reaction 1 reaction 2
+CH₃(CH₂)₃OH CH₃(CH₂)₃Br CH₃CH₂CH=CH₂
+reaction 5 reaction 3
+CH₃(CH₂)₂CHO CH₃(CH₂)₃C≡N
+reaction 6 reaction 4
+CH₃(CH₂)₂COOH CH₃(CH₂)₃COOH
+(c) 2-bromo-2-methylpropane is a tertiary halogenoalkane that is a structural isomer of
+1-bromobutane.
+
+[QP 8]
+(i) Define the term structural isomer and name the three different types of structural isomerism.
+definition …
+types of structural isomerism
+1 …
+2 …
+3 …
+[4]
+
+[P2 评分标准 · MS 6]
+3(c)(i) (different molecules) with same molecular formula/same numbers of atoms of (each type) of element 〔1〕
+different structural formulae/displayed formulae 〔1〕
+chain/skeletal 〔2〕
+functional group
+position(al)/regioisomerism
+two types correct = 1 mark, all three correct = 2 marks
+
+页图  pages/w17_23/qp07.png  pages/w17_23/qp08.png  pages/w17_23/ms06.png
+
+────────────────────────────────────────────────────────────────────
+w17_23/Q3(c)(ii)  |  9701/23 O/N 2017 Q3(c)(ii)  |  3 分
+考纲  15.1
+考法  比较伯仲溴代烷取代机理
+同题  w17_21/Q3(c)(ii)
+
+[共用条件 · QP 7, 8]
+3 Some reactions based on 1-bromobutane, CH₃(CH₂)₃Br, are shown.
+reaction 1 reaction 2
+CH₃(CH₂)₃OH CH₃(CH₂)₃Br CH₃CH₂CH=CH₂
+reaction 5 reaction 3
+CH₃(CH₂)₂CHO CH₃(CH₂)₃C≡N
+reaction 6 reaction 4
+CH₃(CH₂)₂COOH CH₃(CH₂)₃COOH
+(c) 2-bromo-2-methylpropane is a tertiary halogenoalkane that is a structural isomer of
+1-bromobutane.
+
+[QP 8]
+(ii) 2-bromo-2-methylpropane is treated with the same reagents as in reaction 1.
+Methylpropan-2-ol is formed.
+Identify the mechanism for this reaction.
+Explain why this reaction proceeds via a different mechanism from that of reaction 1.
+mechanism …
+explanation …
+[3]
+
+[P2 评分标准 · MS 6]
+3(c)(ii) SN/nucleophilic substitution 〔1〕
+((CH3)3CBr/tertiary halogenoalkane) forms a stable (carbo)cation/stable intermediate (as charge density on cation is 〔1〕
+reduced)
+OR
+(in) 1-bromobutane/primary halogenoalkane there is no (stable) (carbo)cation/intermediate formed
+(because) there are (3 /more) alkyl/methyl groups AND (+) I/(greater) inductive effect 〔1〕
+OR
+(because) there is only one/fewer alkyl/methyl group(s) (compared to reaction with 2-bromo-2-methyl propane/tertiary
+halogenoalkane) AND limited (+) I/(less) inductive effect
+
+页图  pages/w17_23/qp07.png  pages/w17_23/qp08.png  pages/w17_23/ms06.png
+
+────────────────────────────────────────────────────────────────────
+w17_23/Q3(d)(i)  |  9701/23 O/N 2017 Q3(d)(i)  |  2 分
+考纲  13.4
+考法  立体异构同结构式但空间排列不同
+同题  w17_21/Q3(d)(i)
+
+[共用条件 · QP 7, 9]
+3 Some reactions based on 1-bromobutane, CH₃(CH₂)₃Br, are shown.
+reaction 1 reaction 2
+CH₃(CH₂)₃OH CH₃(CH₂)₃Br CH₃CH₂CH=CH₂
+reaction 5 reaction 3
+CH₃(CH₂)₂CHO CH₃(CH₂)₃C≡N
+reaction 6 reaction 4
+CH₃(CH₂)₂COOH CH₃(CH₂)₃COOH
+(d) The product of reaction 2, but-1-ene, does not show stereoisomerism. However, but-1-ene
+reacts with HCl to form a mixture of structural isomers X and Y.
+X (exists as a pair of stereoisomers and
+is produced in higher yield than Y)
+but-1-ene + HCl
+Y (does not show stereoisomerism)
+
+[QP 9]
+(i) Explain the meaning of the term stereoisomers.
+… [2]
+
+[P2 评分标准 · MS 6]
+3(d)(i) (different molecules) with the same (molecular and) structural formula/ 〔1〕
+with different arrangements of atoms in space/spatial arrangement of atoms 〔1〕
+
+页图  pages/w17_23/qp07.png  pages/w17_23/qp09.png  pages/w17_23/ms06.png
+
+────────────────────────────────────────────────────────────────────
+w17_23/Q3(d)(ii)  |  9701/23 O/N 2017 Q3(d)(ii)  |  2 分
+考纲  13.4
+考法  一丁烯无不对称碳且末端双键有两个氢
+同题  w17_21/Q3(d)(ii)
+
+[共用条件 · QP 7, 9]
+3 Some reactions based on 1-bromobutane, CH₃(CH₂)₃Br, are shown.
+reaction 1 reaction 2
+CH₃(CH₂)₃OH CH₃(CH₂)₃Br CH₃CH₂CH=CH₂
+reaction 5 reaction 3
+CH₃(CH₂)₂CHO CH₃(CH₂)₃C≡N
+reaction 6 reaction 4
+CH₃(CH₂)₂COOH CH₃(CH₂)₃COOH
+(d) The product of reaction 2, but-1-ene, does not show stereoisomerism. However, but-1-ene
+reacts with HCl to form a mixture of structural isomers X and Y.
+X (exists as a pair of stereoisomers and
+is produced in higher yield than Y)
+but-1-ene + HCl
+Y (does not show stereoisomerism)
+
+[QP 9]
+(ii) Give two reasons why but-1-ene does not show stereoisomerism.
+… [2]
+
+[P2 评分标准 · MS 6]
+3(d)(ii) mirror images are super(im)posable/no chiral carbon/no chiral centre/it is achiral 〔1〕
+(one) C of double bond has identical groups/H (atoms) (attached) 〔1〕
+OR
+(one) end of double bond has identical groups/2 H (atoms) (attached)
+
+页图  pages/w17_23/qp07.png  pages/w17_23/qp09.png  pages/w17_23/ms06.png
+
+────────────────────────────────────────────────────────────────────
+w17_23/Q3(d)(iii)  |  9701/23 O/N 2017 Q3(d)(iii)  |  2 分
+考纲  13.1
+考法  氯化氢两种加成方向对应1-和2-氯丁烷
+同题  w17_21/Q3(d)(iii)
+
+[共用条件 · QP 7, 9]
+3 Some reactions based on 1-bromobutane, CH₃(CH₂)₃Br, are shown.
+reaction 1 reaction 2
+CH₃(CH₂)₃OH CH₃(CH₂)₃Br CH₃CH₂CH=CH₂
+reaction 5 reaction 3
+CH₃(CH₂)₂CHO CH₃(CH₂)₃C≡N
+reaction 6 reaction 4
+CH₃(CH₂)₂COOH CH₃(CH₂)₃COOH
+(d) The product of reaction 2, but-1-ene, does not show stereoisomerism. However, but-1-ene
+reacts with HCl to form a mixture of structural isomers X and Y.
+X (exists as a pair of stereoisomers and
+is produced in higher yield than Y)
+but-1-ene + HCl
+Y (does not show stereoisomerism)
+
+[QP 9]
+(iii) Name X and Y.
+X …
+Y …
+[2]
+
+[P2 评分标准 · MS 6]
+3(d)(iii) X = 2-chlorobutane 〔1〕
+Y = 1-chlorobutane 〔1〕
+
+页图  pages/w17_23/qp07.png  pages/w17_23/qp09.png  pages/w17_23/ms06.png
+
+────────────────────────────────────────────────────────────────────
+w17_23/Q3(d)(iv)  |  9701/23 O/N 2017 Q3(d)(iv)  |  1 分
+考纲  13.4
+考法  二号碳手性故2-氯丁烷有光学异构
+同题  w17_21/Q3(d)(iv)
+
+[共用条件 · QP 7, 9]
+3 Some reactions based on 1-bromobutane, CH₃(CH₂)₃Br, are shown.
+reaction 1 reaction 2
+CH₃(CH₂)₃OH CH₃(CH₂)₃Br CH₃CH₂CH=CH₂
+reaction 5 reaction 3
+CH₃(CH₂)₂CHO CH₃(CH₂)₃C≡N
+reaction 6 reaction 4
+CH₃(CH₂)₂COOH CH₃(CH₂)₃COOH
+(d) The product of reaction 2, but-1-ene, does not show stereoisomerism. However, but-1-ene
+reacts with HCl to form a mixture of structural isomers X and Y.
+X (exists as a pair of stereoisomers and
+is produced in higher yield than Y)
+but-1-ene + HCl
+Y (does not show stereoisomerism)
+
+[QP 9]
+(iv) Name the type of stereoisomerism shown by X.
+… [1]
+
+[P2 评分标准 · MS 7]
+3(d)(iv) optical (isomerism) 〔1〕
+
+页图  pages/w17_23/qp07.png  pages/w17_23/qp09.png  pages/w17_23/ms07.png
+
+────────────────────────────────────────────────────────────────────
+w17_23/Q3(d)(v)  |  9701/23 O/N 2017 Q3(d)(v)  |  2 分
+考纲  13.4
+考法  楔线画仲氯丁烷氯氢甲基乙基镜像
+同题  w17_21/Q3(d)(v)
+
+[共用条件 · QP 7, 9]
+3 Some reactions based on 1-bromobutane, CH₃(CH₂)₃Br, are shown.
+reaction 1 reaction 2
+CH₃(CH₂)₃OH CH₃(CH₂)₃Br CH₃CH₂CH=CH₂
+reaction 5 reaction 3
+CH₃(CH₂)₂CHO CH₃(CH₂)₃C≡N
+reaction 6 reaction 4
+CH₃(CH₂)₂COOH CH₃(CH₂)₃COOH
+(d) The product of reaction 2, but-1-ene, does not show stereoisomerism. However, but-1-ene
+reacts with HCl to form a mixture of structural isomers X and Y.
+X (exists as a pair of stereoisomers and
+is produced in higher yield than Y)
+but-1-ene + HCl
+Y (does not show stereoisomerism)
+
+[QP 9]
+(v) Use the conventional representation to draw the two stereoisomers of X.
+[2]
+
+[P2 评分标准 · MS 7]
+3(d)(v) one acceptable 3D structure of 2-chlorobutane 〔1〕
+the 2nd optical isomer EITHER drawn as a mirror image of the first 〔1〕
+OR
+the same bond pattern is shown but two of the groups swap positions.
+
+页图  pages/w17_23/qp07.png  pages/w17_23/qp09.png  pages/w17_23/ms07.png

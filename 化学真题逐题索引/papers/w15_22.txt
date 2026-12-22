@@ -1,0 +1,839 @@
+9701/22 O/N 2015  |  P2  |  60 marks on QP
+QP  pdf/9701_w15_qp_22.pdf
+MS  pdf/9701_w15_ms_22.pdf
+题卷与 MS 由 PDF 文本层转写。结构式、弯箭头、上下标、分式、图谱及表格位置请核对页图。
+页码从 1 开始。页图路径相对索引根目录。〔数字〕为 MS 分值栏，题面分数保留原印刷值。
+
+────────────────────────────────────────────────────────────────────
+w15_22/Q1(a)  |  9701/22 O/N 2015 Q1(a)  |  5 分
+考纲  1.2 · 1.3
+考法  核素离子符号及亚铁电子排布
+
+[QP 2]
+1 (a) Fill the gaps in the table for each of the given particles.
+name type charge symbol electron
+of isotope of particle configuration
+carbon-13 1s²2s²2p²
+–1 ³⁷₁₇Cl⁻
+sulfur-34 atom 0
+iron-54 cation 1s²2s²2p⁶3s²3p⁶3d⁶
+[5]
+
+[P2 评分标准 · MS 2]
+1 (a)
+name of type of charge symbol electron configuration
+isotope particle
+carbon-13 atom 0 ¹³C 1s²2s²2p²
+6
+chloride(-37) anion 1− Cl 1s²2s²2p⁶3s²3p⁶ [5] [5]
+sulfur-34 atom 0 ³⁴S 1s²2s²2p⁶3s²3p⁴
+16
+iron-54 cation 2+ ⁵⁴Fe⁽²⁺⁾ 1s²2s²2p⁶3s²3p⁶3d⁶
+26
+
+页图  pages/w15_22/qp02.png  pages/w15_22/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w15_22/Q1(b)(i)  |  9701/22 O/N 2015 Q1(b)(i)  |  2 分
+考纲  3.1
+考法  电负性指原子吸引共用电子对的能力
+
+[共用条件 · QP 2]
+(b) One of the factors that determines the type of bonding present between the particles of a
+substance is the relative electronegativities of the bonded particles.
+
+[QP 2]
+(i) Explain the meaning of the term electronegativity.
+… [2]
+
+[P2 评分标准 · MS 2]
+(b) (i) ability/tendency/power of an atom/nucleus to attract/pull electron(s) [1]
+in a covalent bond/shared pair of electrons/bonding pair of electrons [1] [2]
+
+页图  pages/w15_22/qp02.png  pages/w15_22/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w15_22/Q1(b)(ii)  |  9701/22 O/N 2015 Q1(b)(ii)  |  2 分
+考纲  3.4
+考法  电负性相近可共用电子对形成共价键
+
+[共用条件 · QP 2]
+(b) One of the factors that determines the type of bonding present between the particles of a
+substance is the relative electronegativities of the bonded particles.
+
+[QP 2]
+(ii) Name and describe the type of bonding you would expect to find between particles with
+equal electronegativities.
+… [2]
+
+[P2 评分标准 · MS 2]
+(ii) Covalent [1]
+overlap of orbitals OR shared pair(s) (of electrons) [1]
+OR [2]
+metallic [1]
+positive ions/cations surrounded by delocalised electrons [1]
+
+页图  pages/w15_22/qp02.png  pages/w15_22/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w15_22/Q1(b)(iii)  |  9701/22 O/N 2015 Q1(b)(iii)  |  2 分
+考纲  3.2
+考法  离子键为相反电荷离子间静电吸引
+
+[共用条件 · QP 2]
+(b) One of the factors that determines the type of bonding present between the particles of a
+substance is the relative electronegativities of the bonded particles.
+
+[QP 2]
+(iii) Name and describe the type of bonding you would expect to find between particles with
+very different electronegativities.
+… [2]
+
+[P2 评分标准 · MS 2]
+(iii) Ionic/electrovalent [1] [2]
+(electrostatic) Attraction between oppositely charged/+ve and –ve ions [1]
+
+页图  pages/w15_22/qp02.png  pages/w15_22/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w15_22/Q1(c)(i)  |  9701/22 O/N 2015 Q1(c)(i)  |  2 分
+考纲  3.6
+考法  氟分子与氩色散力相近沸点接近
+
+[共用条件 · QP 3]
+(c) The boiling points of some molecules with equal numbers of electrons are given.
+substance fl uorine argon hydrogen methanol
+chloride
+formula F₂ Ar HCl CH₃OH
+boiling point / K 85 87 188 338
+
+[QP 3]
+(i) Explain why the boiling points of fl uorine and argon are so similar.
+… [2]
+
+[P2 评分标准 · MS 2]
+(c) (i) similar strength/amount/number of intermolecular forces/induced dipole/van der Waals’/VdW/London [1]
+forces/LDF/dispersion forces [2]
+therefore similar energy needed [1]
+
+页图  pages/w15_22/qp03.png  pages/w15_22/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w15_22/Q1(c)(ii)  |  9701/22 O/N 2015 Q1(c)(ii)  |  2 分
+考纲  3.6
+考法  氯化氢永久偶极使沸点高于氟
+
+[共用条件 · QP 3]
+(c) The boiling points of some molecules with equal numbers of electrons are given.
+substance fl uorine argon hydrogen methanol
+chloride
+formula F₂ Ar HCl CH₃OH
+boiling point / K 85 87 188 338
+
+[QP 3]
+(ii) Explain why the boiling point of hydrogen chloride is higher than that of fl uorine.
+… [2]
+
+[P2 评分标准 · MS 3]
+(ii) M1 HCl polar/has a dipole AND F2 non-polar/has no dipole [1]
+OR
+(permanent) dipole (-dipole) attractions/forces between HCl (molecules) AND induced dipole (-induced dipole)
+attractions/forces/LDFs between F2 (molecules)
+M2 more energy needed for HCl than F2 [1] [2]
+OR
+pd-pd forces stronger than id-id forces
+OR
+IMFs/VdWs in HCl stronger than in F2
+
+页图  pages/w15_22/qp03.png  pages/w15_22/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w15_22/Q1(c)(iii)  |  9701/22 O/N 2015 Q1(c)(iii)  |  2 分
+考纲  3.6
+考法  甲醇分子间能形成氢键故沸点最高
+
+[共用条件 · QP 3]
+(c) The boiling points of some molecules with equal numbers of electrons are given.
+substance fl uorine argon hydrogen methanol
+chloride
+formula F₂ Ar HCl CH₃OH
+boiling point / K 85 87 188 338
+
+[QP 3]
+(iii) Explain why methanol has the highest boiling point of all these molecules.
+… [2]
+
+[P2 评分标准 · MS 3]
+(iii) Hydrogen bonding (between methanol molecules) [1]
+[2]
+Stronger than IMFs/van der Waals’ in other three/is the strongest intermolecular force [1]
+[17]
+
+页图  pages/w15_22/qp03.png  pages/w15_22/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w15_22/Q2(a)  |  9701/22 O/N 2015 Q2(a)  |  2 分
+考纲  5.1
+考法  标准状态恒压按反应方程所示量定义焓变
+
+[共用条件 · QP 4]
+2 Chemical reactions are accompanied by enthalpy changes.
+
+[QP 4]
+(a) Explain the meaning of the term standard enthalpy change of reaction.
+… [2]
+
+[P2 评分标准 · MS 3]
+2 (a) M1 Heat (energy) change (or Hprod – Hreact) measured at constant pressure [1]
+OR
+enthalpy change when the amount/moles of reactants as shown in a (reaction) equation react together to give
+products
+M2 measured at standard conditions [1] [2]
+
+页图  pages/w15_22/qp04.png  pages/w15_22/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w15_22/Q2(b)(i)  |  9701/22 O/N 2015 Q2(b)(i)  |  1 分
+考纲  5.1
+考法  水质量乘比热容及温升求焦耳数
+
+[共用条件 · QP 4]
+2 Chemical reactions are accompanied by enthalpy changes.
+(b) The enthalpy change of hydration of anhydrous magnesium sulfate, ∆Hhyd MgSO₄, can be
+calculated by carrying out two separate experiments.
+In the first experiment 45.00 g of water was weighed into a polystyrene cup and 3.01 g of
+MgSO₄ was added and stirred until it was completely dissolved. The temperature of the water
+rose from 23.4 °C to 34.7 °C.
+
+[QP 4]
+(i) Calculate the amount of heat energy transferred to the water during this dissolving process.
+You can assume that the specific heat capacity of the solution is the same as that of water,
+4.18 J g⁻¹ K⁻¹.
+heat energy = … J [1]
+
+[P2 评分标准 · MS 3]
+(b) (i) q = 2125.53 [1] [1]
+
+页图  pages/w15_22/qp04.png  pages/w15_22/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w15_22/Q2(b)(ii)  |  9701/22 O/N 2015 Q2(b)(ii)  |  1 分
+考纲  2.4
+考法  无水硫酸镁质量除式量求溶解量
+
+[共用条件 · QP 4]
+2 Chemical reactions are accompanied by enthalpy changes.
+(b) The enthalpy change of hydration of anhydrous magnesium sulfate, ∆Hhyd MgSO₄, can be
+calculated by carrying out two separate experiments.
+In the first experiment 45.00 g of water was weighed into a polystyrene cup and 3.01 g of
+MgSO₄ was added and stirred until it was completely dissolved. The temperature of the water
+rose from 23.4 °C to 34.7 °C.
+
+[QP 4]
+(ii) Calculate the amount, in moles, of MgSO₄ dissolved.
+amount = … mol [1]
+
+[P2 评分标准 · MS 3]
+(ii) amount = 0.025(0) [1] [1]
+
+页图  pages/w15_22/qp04.png  pages/w15_22/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w15_22/Q2(b)(iii)  |  9701/22 O/N 2015 Q2(b)(iii)  |  1 分
+考纲  5.1
+考法  放热取负并按每摩尔换成千焦
+
+[共用条件 · QP 4]
+2 Chemical reactions are accompanied by enthalpy changes.
+(b) The enthalpy change of hydration of anhydrous magnesium sulfate, ∆Hhyd MgSO₄, can be
+calculated by carrying out two separate experiments.
+In the first experiment 45.00 g of water was weighed into a polystyrene cup and 3.01 g of
+MgSO₄ was added and stirred until it was completely dissolved. The temperature of the water
+rose from 23.4 °C to 34.7 °C.
+
+[QP 5]
+(iii) Calculate the enthalpy change of solution, ∆Hsoln, of MgSO₄(s).
+You must include a sign with your answer.
+∆Hsoln, of MgSO₄(s) = … kJ mol⁻¹ [1]
+In the second experiment, the enthalpy change of solution for the hydrated salt, MgSO₄.7H₂O(s),
+was calculated and found to be +9.60 kJ mol⁻¹.
+
+[P2 评分标准 · MS 3]
+(iii) ‒85.(0) [1] [1]
+
+页图  pages/w15_22/qp04.png  pages/w15_22/qp05.png  pages/w15_22/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w15_22/Q2(b)(iv)  |  9701/22 O/N 2015 Q2(b)(iv)  |  1 分
+考纲  5.2
+考法  两种固体溶解路径终点均为硫酸镁溶液
+
+[共用条件 · QP 4]
+2 Chemical reactions are accompanied by enthalpy changes.
+(b) The enthalpy change of hydration of anhydrous magnesium sulfate, ∆Hhyd MgSO₄, can be
+calculated by carrying out two separate experiments.
+In the first experiment 45.00 g of water was weighed into a polystyrene cup and 3.01 g of
+MgSO₄ was added and stirred until it was completely dissolved. The temperature of the water
+rose from 23.4 °C to 34.7 °C.
+
+[QP 5]
+(iv) Use the equation below for the hydration of anhydrous magnesium sulfate to construct a
+suitable, fully labelled energy cycle that will allow you to calculate the enthalpy change for
+this reaction, ∆Hhyd MgSO₄.
+MgSO₄(s) + 7H₂O(l) → MgSO₄.7H₂O(s)
+[1]
+
+[P2 评分标准 · MS 4]
+(iv) ( MgSO4(s) + 7H2O(l) → MgSO4.7H2O(s) )
+−85.0 (kJmol⁻¹) (+)9.60 (kJmol⁻¹) [1] [1]
+MgSO4(aq)
+
+页图  pages/w15_22/qp04.png  pages/w15_22/qp05.png  pages/w15_22/ms04.png
+
+────────────────────────────────────────────────────────────────────
+w15_22/Q2(b)(v)  |  9701/22 O/N 2015 Q2(b)(v)  |  1 分
+考纲  5.2
+考法  无水盐溶解焓减七水盐溶解焓
+
+[共用条件 · QP 4]
+2 Chemical reactions are accompanied by enthalpy changes.
+(b) The enthalpy change of hydration of anhydrous magnesium sulfate, ∆Hhyd MgSO₄, can be
+calculated by carrying out two separate experiments.
+In the first experiment 45.00 g of water was weighed into a polystyrene cup and 3.01 g of
+MgSO₄ was added and stirred until it was completely dissolved. The temperature of the water
+rose from 23.4 °C to 34.7 °C.
+
+[QP 5]
+(v) Calculate the enthalpy change for this reaction, ∆Hhyd MgSO₄. Include a sign in your
+answer.
+∆Hhyd MgSO₄ = … kJ mol⁻¹ [1]
+
+[P2 评分标准 · MS 4]
+(v) ∆H + 9.6 = ‒85.0 [1] [1]
+∆H = ‒85.0 – 9.6 = ‒94.6 (kJmol⁻¹)
+[7]
+
+页图  pages/w15_22/qp04.png  pages/w15_22/qp05.png  pages/w15_22/ms04.png
+
+────────────────────────────────────────────────────────────────────
+w15_22/Q3(a)(i)  |  9701/22 O/N 2015 Q3(a)(i)  |  2 分
+考纲  9.2
+考法  写钠镁磷硫燃烧生成氧化物化学式
+
+[共用条件 · QP 6]
+3 The elements in Period 3, Na, Mg, Al, P and S, all react with oxygen when heated in air.
+
+[QP 6]
+(a) (i) Give the formula of the oxide formed when each element is heated in air. One has been
+completed for you.
+Na = … Mg = … Al = Al₂O₃
+P = … S = …
+[2]
+
+[P2 评分标准 · MS 4]
+3 (a) (i) Na2O or Na2O2; MgO; [1] [2]
+P4O10 or P4O6 ; SO2 [1]
+
+页图  pages/w15_22/qp06.png  pages/w15_22/ms04.png
+
+────────────────────────────────────────────────────────────────────
+w15_22/Q3(a)(ii)  |  9701/22 O/N 2015 Q3(a)(ii)  |  4 分
+考纲  9.2
+考法  钠黄焰白固体及硫蓝焰熔化
+
+[共用条件 · QP 6]
+3 The elements in Period 3, Na, Mg, Al, P and S, all react with oxygen when heated in air.
+
+[QP 6]
+(ii) Describe what you would see when sodium and sulfur are each heated separately in air
+and give an equation for each reaction.
+Na …
+equation …
+S …
+equation …
+[4]
+
+[P2 评分标准 · MS 4]
+(ii) Na: Yellow/orange/gold flame/white solid/powder/smoke [1]
+4Na + O2 → 2Na2O or 2Na + O2 → Na2O2 [1]
+S: Blue flame/(yellow) solid melts/turns red/amber/white fumes [1]
+S + O2 → SO2 [1] [4]
+
+页图  pages/w15_22/qp06.png  pages/w15_22/ms04.png
+
+────────────────────────────────────────────────────────────────────
+w15_22/Q3(b)(i)  |  9701/22 O/N 2015 Q3(b)(i)  |  2 分
+考纲  9.2
+考法  按碱性两性酸性归类第三周期氧化物
+
+[共用条件 · QP 6]
+3 The elements in Period 3, Na, Mg, Al, P and S, all react with oxygen when heated in air.
+(b) The oxides show variations in their behaviour when added to water, acids and alkalis.
+
+[QP 6]
+(i) Place the symbols of the elements in (a)(i) in the appropriate row of the table to indicate
+this behaviour.
+acidic
+amphoteric
+basic
+[2]
+
+[P2 评分标准 · MS 4]
+(b) (i) acidic P and S [1] [2]
+amphoteric Al and basic Na and Mg [1]
+
+页图  pages/w15_22/qp06.png  pages/w15_22/ms04.png
+
+────────────────────────────────────────────────────────────────────
+w15_22/Q3(b)(ii)  |  9701/22 O/N 2015 Q3(b)(ii)  |  2 分
+考纲  9.2
+考法  碱性氧化物为离子型酸性为共价型
+
+[共用条件 · QP 6]
+3 The elements in Period 3, Na, Mg, Al, P and S, all react with oxygen when heated in air.
+(b) The oxides show variations in their behaviour when added to water, acids and alkalis.
+
+[QP 6]
+(ii) State the bonding present in acidic and basic oxides.
+acidic …
+basic …
+[2]
+
+[P2 评分标准 · MS 4]
+(ii) acidic: covalent (bonding) [1]
+[2]
+basic: ionic (bonding) [1]
+
+页图  pages/w15_22/qp06.png  pages/w15_22/ms04.png
+
+────────────────────────────────────────────────────────────────────
+w15_22/Q3(b)(iii)  |  9701/22 O/N 2015 Q3(b)(iii)  |  2 分
+考纲  9.2
+考法  氧化铝与盐酸及强碱分别配平
+
+[共用条件 · QP 6]
+3 The elements in Period 3, Na, Mg, Al, P and S, all react with oxygen when heated in air.
+(b) The oxides show variations in their behaviour when added to water, acids and alkalis.
+
+[QP 6]
+(iii) Write equations for the reaction of aluminium oxide with each of hydrochloric acid, HCl,
+and sodium hydroxide, NaOH.
+with HCl …
+with NaOH …
+[2]
+
+[P2 评分标准 · MS 5]
+(iii) Al2O3 + 6HCl → 2AlCl3 + 3H2O OR [1]
+Al2O3 + 6H⁺ → 2Al³⁺ + 3H2O
+Al2O3 + 2NaOH + 7H2O → 2NaAl (OH)4(H2O)2 OR [1]
+Al2O3 + 2NaOH + 3H2O → 2NaAl (OH)4 OR [2]
+Al2O3 + 2NaOH → 2NaAlO2 + H2O OR
+Al2O3 + 2OH‒ + 7H2O → 2[Al(OH)4(H2O)2]‒ OR
+Al2O3 + 2OH‒ + 3H2O → 2[Al(OH)4]‒ OR
+Al2O3 + 2OH⁻ → 2AlO2⁻ + H2O
+
+页图  pages/w15_22/qp06.png  pages/w15_22/ms05.png
+
+────────────────────────────────────────────────────────────────────
+w15_22/Q3(c)  |  9701/22 O/N 2015 Q3(c)  |  2 分
+考纲  12.1
+考法  燃料硫杂质燃烧形成酸雨
+
+[共用条件 · QP 6]
+3 The elements in Period 3, Na, Mg, Al, P and S, all react with oxygen when heated in air.
+
+[QP 6]
+(c) Explain how the presence of an impurity in carbonaceous fuels can give rise to acid rain.
+name of impurity …
+… [2]
+
+[P2 评分标准 · MS 5]
+(c) sulfur [1]
+forms SO2/SO2 +/mixes H2O → H2SO3 or in words [1]
+OR [2]
+SO2 +/mixes H2O (→acid) / or in words
+OR
+SO2 +/mixes H2O + (1/2O2) →H2SO4/or in words
+[14]
+
+页图  pages/w15_22/qp06.png  pages/w15_22/ms05.png
+
+────────────────────────────────────────────────────────────────────
+w15_22/Q4(a)(i)  |  9701/22 O/N 2015 Q4(a)(i)  |  1 分
+考纲  15.1
+考法  仲溴丁烷水解机理为亲核取代
+
+[共用条件 · QP 8]
+4 Halogenoalkanes are useful intermediates in the synthesis of a wide variety of compounds.
+(a) 2-bromobutane reacts in two different ways with sodium hydroxide depending on the conditions.
+When warmed with aqueous sodium hydroxide, 2-bromobutane produces an alcohol that
+exists as a pair of optical isomers.
+
+[QP 8]
+(i) Give the name of the mechanism of the reaction between 2-bromobutane and aqueous
+sodium hydroxide.
+… [1]
+
+[P2 评分标准 · MS 5]
+4 (a) (i) Nucleophilic Substitution [1] [1]
+
+页图  pages/w15_22/qp08.png  pages/w15_22/ms05.png
+
+────────────────────────────────────────────────────────────────────
+w15_22/Q4(a)(ii)  |  9701/22 O/N 2015 Q4(a)(ii)  |  1 分
+考纲  13.4
+考法  仲丁醇羟基碳连接四种不同基团
+
+[共用条件 · QP 8]
+4 Halogenoalkanes are useful intermediates in the synthesis of a wide variety of compounds.
+(a) 2-bromobutane reacts in two different ways with sodium hydroxide depending on the conditions.
+When warmed with aqueous sodium hydroxide, 2-bromobutane produces an alcohol that
+exists as a pair of optical isomers.
+
+[QP 8]
+(ii) Explain why the alcohol produced exists as a pair of optical isomers.
+… [1]
+
+[P2 评分标准 · MS 5]
+(ii) Has a chiral centre/carbon OR has a carbon/C attached to 4 different groups/atoms/chains
+OR [1] [1]
+has no plane/line of symmetry
+
+页图  pages/w15_22/qp08.png  pages/w15_22/ms05.png
+
+────────────────────────────────────────────────────────────────────
+w15_22/Q4(a)(iii)  |  9701/22 O/N 2015 Q4(a)(iii)  |  2 分
+考纲  13.4
+考法  楔线画仲丁醇两种不能重叠的镜像
+
+[共用条件 · QP 8]
+4 Halogenoalkanes are useful intermediates in the synthesis of a wide variety of compounds.
+(a) 2-bromobutane reacts in two different ways with sodium hydroxide depending on the conditions.
+When warmed with aqueous sodium hydroxide, 2-bromobutane produces an alcohol that
+exists as a pair of optical isomers.
+
+[QP 8]
+(iii) Draw the three-dimensional structure of the two optical isomers of the alcohol produced in
+(ii).
+[2]
+Heating 2-bromobutane with ethanolic sodium hydroxide produces a mixture of three alkenes,
+two of which are a pair of geometrical isomers.
+
+[P2 评分标准 · MS 5]
+(iii)
+[1+1] [2]
+
+页图  pages/w15_22/qp08.png  pages/w15_22/ms05.png
+
+────────────────────────────────────────────────────────────────────
+w15_22/Q4(a)(iv)  |  9701/22 O/N 2015 Q4(a)(iv)  |  1 分
+考纲  15.1
+考法  仲溴丁烷醇碱中脱卤化氢属消去
+
+[共用条件 · QP 8]
+4 Halogenoalkanes are useful intermediates in the synthesis of a wide variety of compounds.
+(a) 2-bromobutane reacts in two different ways with sodium hydroxide depending on the conditions.
+When warmed with aqueous sodium hydroxide, 2-bromobutane produces an alcohol that
+exists as a pair of optical isomers.
+
+[QP 8]
+(iv) Give the name of the mechanism of the reaction between 2-bromobutane and ethanolic
+sodium hydroxide.
+… [1]
+
+[P2 评分标准 · MS 5]
+(iv) Elimination [1] [1]
+
+页图  pages/w15_22/qp08.png  pages/w15_22/ms05.png
+
+────────────────────────────────────────────────────────────────────
+w15_22/Q4(a)(v)  |  9701/22 O/N 2015 Q4(a)(v)  |  2 分
+考纲  13.4
+考法  内双键丁烯画顺反并分别命名
+
+[共用条件 · QP 8]
+4 Halogenoalkanes are useful intermediates in the synthesis of a wide variety of compounds.
+(a) 2-bromobutane reacts in two different ways with sodium hydroxide depending on the conditions.
+When warmed with aqueous sodium hydroxide, 2-bromobutane produces an alcohol that
+exists as a pair of optical isomers.
+
+[QP 9]
+(v) Draw and name the structures of the pair of geometrical isomers formed by reaction of
+2-bromobutane with ethanolic sodium hydroxide.
+name …
+name …
+[2]
+
+[P2 评分标准 · MS 6]
+(v)
+[1] [2]
+[1]
+
+页图  pages/w15_22/qp08.png  pages/w15_22/qp09.png  pages/w15_22/ms06.png
+
+────────────────────────────────────────────────────────────────────
+w15_22/Q4(a)(vi)  |  9701/22 O/N 2015 Q4(a)(vi)  |  2 分
+考纲  13.4
+考法  末端双键丁烯同一碳有两氢故无顺反
+
+[共用条件 · QP 8]
+4 Halogenoalkanes are useful intermediates in the synthesis of a wide variety of compounds.
+(a) 2-bromobutane reacts in two different ways with sodium hydroxide depending on the conditions.
+When warmed with aqueous sodium hydroxide, 2-bromobutane produces an alcohol that
+exists as a pair of optical isomers.
+
+[QP 9]
+(vi) Name the third alkene produced by reaction of 2-bromobutane with ethanolic sodium
+hydroxide and explain why it does not show geometrical isomerism.
+… [2]
+
+[P2 评分标准 · MS 6]
+(vi) But-1-ene [1]
+2 Hs on one of the double-bonded Cs [1] [2]
+OR
+does not have 2 different groups on both atoms/each atom in C=C
+
+页图  pages/w15_22/qp08.png  pages/w15_22/qp09.png  pages/w15_22/ms06.png
+
+────────────────────────────────────────────────────────────────────
+w15_22/Q4(b)(i)  |  9701/22 O/N 2015 Q4(b)(i)  |  1 分
+考纲  15.1
+考法  溴代烷与氨反应生成胺
+
+[共用条件 · QP 8, 10]
+4 Halogenoalkanes are useful intermediates in the synthesis of a wide variety of compounds.
+(b) Some reactions involving 2-bromopropane are shown.
+reaction 1 reaction 2
+CH₃CHBrCH₃ CH₃CH(NH₂)CH₃ X
+2-bromopropane
+reaction 3
+reaction 6 hydrolysis
+HBr
+reaction 5 reaction 4
+Y CH₃CH₂CH₂OH CH₃CH₂CO₂H
+(and CH₃CH(NH₂)CH₃
+which is removed)
+
+[QP 10]
+(i) State the reagent needed for reaction 1.
+… [1]
+
+[P2 评分标准 · MS 6]
+(b) (i) ammonia/NH3 [1] [1]
+
+页图  pages/w15_22/qp08.png  pages/w15_22/qp10.png  pages/w15_22/ms06.png
+
+────────────────────────────────────────────────────────────────────
+w15_22/Q4(b)(ii)  |  9701/22 O/N 2015 Q4(b)(ii)  |  1 分
+考纲  X
+考法  由酰胺中三碳酰基选择丙酰氯
+
+[共用条件 · QP 8, 10]
+4 Halogenoalkanes are useful intermediates in the synthesis of a wide variety of compounds.
+(b) Some reactions involving 2-bromopropane are shown.
+reaction 1 reaction 2
+CH₃CHBrCH₃ CH₃CH(NH₂)CH₃ X
+2-bromopropane
+reaction 3
+reaction 6 hydrolysis
+HBr
+reaction 5 reaction 4
+Y CH₃CH₂CH₂OH CH₃CH₂CO₂H
+(and CH₃CH(NH₂)CH₃
+which is removed)
+
+[QP 10]
+(ii) State the reagent needed for reaction 2.
+… [1]
+
+[P2 评分标准 · MS 6]
+(ii) propanoyl chloride/C2H5COCl [1] [1]
+
+页图  pages/w15_22/qp08.png  pages/w15_22/qp10.png  pages/w15_22/ms06.png
+
+────────────────────────────────────────────────────────────────────
+w15_22/Q4(b)(iii)  |  9701/22 O/N 2015 Q4(b)(iii)  |  1 分
+考纲  X
+考法  生成酰胺保留异丙基与一个氮氢键
+
+[共用条件 · QP 8, 10]
+4 Halogenoalkanes are useful intermediates in the synthesis of a wide variety of compounds.
+(b) Some reactions involving 2-bromopropane are shown.
+reaction 1 reaction 2
+CH₃CHBrCH₃ CH₃CH(NH₂)CH₃ X
+2-bromopropane
+reaction 3
+reaction 6 hydrolysis
+HBr
+reaction 5 reaction 4
+Y CH₃CH₂CH₂OH CH₃CH₂CO₂H
+(and CH₃CH(NH₂)CH₃
+which is removed)
+
+[QP 10]
+(iii) Give the structural formula of X.
+[1]
+
+[P2 评分标准 · MS 6]
+(iii) CH3CH(NHCOC2H5)CH3 [1] [1]
+
+页图  pages/w15_22/qp08.png  pages/w15_22/qp10.png  pages/w15_22/ms06.png
+
+────────────────────────────────────────────────────────────────────
+w15_22/Q4(b)(iv)  |  9701/22 O/N 2015 Q4(b)(iv)  |  2 分
+考纲  21.1
+考法  氢化铝锂还原反应及试剂
+
+[共用条件 · QP 8, 10]
+4 Halogenoalkanes are useful intermediates in the synthesis of a wide variety of compounds.
+(b) Some reactions involving 2-bromopropane are shown.
+reaction 1 reaction 2
+CH₃CHBrCH₃ CH₃CH(NH₂)CH₃ X
+2-bromopropane
+reaction 3
+reaction 6 hydrolysis
+HBr
+reaction 5 reaction 4
+Y CH₃CH₂CH₂OH CH₃CH₂CO₂H
+(and CH₃CH(NH₂)CH₃
+which is removed)
+
+[QP 10]
+(iv) Name the type of reaction involved in reaction 4 and suggest a suitable reagent.
+… [2]
+
+[P2 评分标准 · MS 6]
+(iv) Reduction (1) [1]
+LiAlH /lithium aluminium hydride/lithium tetrahydridoaluminate [1] [2]
+4
+
+页图  pages/w15_22/qp08.png  pages/w15_22/qp10.png  pages/w15_22/ms06.png
+
+────────────────────────────────────────────────────────────────────
+w15_22/Q4(b)(v)  |  9701/22 O/N 2015 Q4(b)(v)  |  1 分
+考纲  16.1
+考法  氧化铝催化醇脱水生成烯烃
+
+[共用条件 · QP 8, 10]
+4 Halogenoalkanes are useful intermediates in the synthesis of a wide variety of compounds.
+(b) Some reactions involving 2-bromopropane are shown.
+reaction 1 reaction 2
+CH₃CHBrCH₃ CH₃CH(NH₂)CH₃ X
+2-bromopropane
+reaction 3
+reaction 6 hydrolysis
+HBr
+reaction 5 reaction 4
+Y CH₃CH₂CH₂OH CH₃CH₂CO₂H
+(and CH₃CH(NH₂)CH₃
+which is removed)
+
+[QP 10]
+(v) State the name of a solid catalyst for reaction 5.
+… [1]
+
+[P2 评分标准 · MS 6]
+(v) aluminium oxide [1] [1]
+
+页图  pages/w15_22/qp08.png  pages/w15_22/qp10.png  pages/w15_22/ms06.png
+
+────────────────────────────────────────────────────────────────────
+w15_22/Q4(b)(vi)  |  9701/22 O/N 2015 Q4(b)(vi)  |  4 分
+考纲  14.2
+考法  双键向氢画箭头氢溴键电子归溴
+
+[共用条件 · QP 8, 10]
+4 Halogenoalkanes are useful intermediates in the synthesis of a wide variety of compounds.
+(b) Some reactions involving 2-bromopropane are shown.
+reaction 1 reaction 2
+CH₃CHBrCH₃ CH₃CH(NH₂)CH₃ X
+2-bromopropane
+reaction 3
+reaction 6 hydrolysis
+HBr
+reaction 5 reaction 4
+Y CH₃CH₂CH₂OH CH₃CH₂CO₂H
+(and CH₃CH(NH₂)CH₃
+which is removed)
+
+[QP 11]
+(vi) Complete the mechanism for the production of 2-bromopropane from Y in reaction 6
+shown below.
+Include the structure of Y and any necessary lone pairs, curly arrows, charges and partial
+charges.
+Y intermediate
+Br
+H₃C C CH₃
+H
+H
+Br
+[4]
+
+[P2 评分标准 · MS 7]
+(vi)
+[4]
+M1 = correct structure of Y and curly arrow from double bond to H [1]
+M2 = dipole and curly arrow from H-Br bond to Br [1]
+M3 = correct intermediate [1]
+M4 = Br⁻ with lone pair and curly arrow from lone pair to C(+) [1]
+
+页图  pages/w15_22/qp08.png  pages/w15_22/qp10.png  pages/w15_22/qp11.png  pages/w15_22/ms07.png
+
+────────────────────────────────────────────────────────────────────
+w15_22/Q4(b)(vii)  |  9701/22 O/N 2015 Q4(b)(vii)  |  1 分
+考纲  14.2
+考法  丙烯加溴化氢机理属亲电加成
+
+[共用条件 · QP 8, 10]
+4 Halogenoalkanes are useful intermediates in the synthesis of a wide variety of compounds.
+(b) Some reactions involving 2-bromopropane are shown.
+reaction 1 reaction 2
+CH₃CHBrCH₃ CH₃CH(NH₂)CH₃ X
+2-bromopropane
+reaction 3
+reaction 6 hydrolysis
+HBr
+reaction 5 reaction 4
+Y CH₃CH₂CH₂OH CH₃CH₂CO₂H
+(and CH₃CH(NH₂)CH₃
+which is removed)
+
+[QP 11]
+(vii) Give the name of the mechanism in (vi).
+… [1]
+
+[P2 评分标准 · MS 7]
+(vii) electrophilic addition [1] [1]
+
+页图  pages/w15_22/qp08.png  pages/w15_22/qp10.png  pages/w15_22/qp11.png  pages/w15_22/ms07.png
+
+────────────────────────────────────────────────────────────────────
+w15_22/Q4(b)(viii)  |  9701/22 O/N 2015 Q4(b)(viii)  |  2 分
+考纲  14.2
+考法  仲碳正离子受两个烷基给电子更稳定
+
+[共用条件 · QP 8, 10]
+4 Halogenoalkanes are useful intermediates in the synthesis of a wide variety of compounds.
+(b) Some reactions involving 2-bromopropane are shown.
+reaction 1 reaction 2
+CH₃CHBrCH₃ CH₃CH(NH₂)CH₃ X
+2-bromopropane
+reaction 3
+reaction 6 hydrolysis
+HBr
+reaction 5 reaction 4
+Y CH₃CH₂CH₂OH CH₃CH₂CO₂H
+(and CH₃CH(NH₂)CH₃
+which is removed)
+
+[QP 11]
+(viii) 1-bromopropane is a minor product of reaction 6.
+Explain why 2-bromopropane is the major product of reaction 6.
+… [2]
+
+[P2 评分标准 · MS 7]
+(viii) secondary carbocation more stable than primary [1] [2]
+due to electron releasing character/(positive) inductive effect of alkyl groups [1]
+[22]
+
+页图  pages/w15_22/qp08.png  pages/w15_22/qp10.png  pages/w15_22/qp11.png  pages/w15_22/ms07.png

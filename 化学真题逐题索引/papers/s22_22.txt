@@ -1,0 +1,1028 @@
+9701/22 M/J 2022  |  P2  |  60 marks on QP
+QP  pdf/9701_s22_qp_22.pdf
+MS  pdf/9701_s22_ms_22.pdf
+题卷与 MS 由 PDF 文本层转写。结构式、弯箭头、上下标、分式、图谱及表格位置请核对页图。
+页码从 1 开始。页图路径相对索引根目录。〔数字〕为 MS 分值栏，题面分数保留原印刷值。
+
+────────────────────────────────────────────────────────────────────
+s22_22/Q1(a)  |  9701/22 M/J 2022 Q1(a)  |  2 分
+考纲  3.3 · 4.2
+考法  镁金属键与熔点和导电性
+
+[QP 2]
+1 (a) Magnesium has a melting point of 650 °C and high electrical conductivity.
+Explain these properties of magnesium by referring to its structure and bonding.
+… [2]
+
+[P2 评分标准 · MS 5]
+1(a) M1 comment explaining high melting point of Mg in terms of 〔2〕
+many strong metallic bonds
+OR
+many strong (electrostatic) attractions between cations and delocalised electrons
+OR
+strong bonds in giant metallic structure.
+M2 comment explaining electrical conductivity of Mg in terms of movement of delocalised electrons
+delocalised electrons can move through the structure
+
+页图  pages/s22_22/qp02.png  pages/s22_22/ms05.png
+
+────────────────────────────────────────────────────────────────────
+s22_22/Q1(b)(i)  |  9701/22 M/J 2022 Q1(b)(i)  |  1 分
+考纲  6.1
+考法  氮化镁中镁正二氮负三，价态总和为零
+
+[共用条件 · QP 2]
+(b) When magnesium is heated in air, magnesium oxide, MgO, is the major product. Smaller
+amounts of magnesium nitride, Mg₃N₂, are also made.
+
+[QP 2]
+(i) Calculate the oxidation number for magnesium and for the nitrogen species in Mg₃N₂ to
+complete Table 1.1.
+Table 1.1
+species magnesium in Mg₃N₂ nitrogen in Mg₃N₂
+oxidation number
+[1]
+
+[P2 评分标准 · MS 5]
+1(b)(i) species magnesium in Mg N nitrogen in Mg N 〔1〕
+3 2 3 2
+oxidation number 2(+) / (+)II 3– / –III
+
+页图  pages/s22_22/qp02.png  pages/s22_22/ms05.png
+
+────────────────────────────────────────────────────────────────────
+s22_22/Q1(b)(ii)  |  9701/22 M/J 2022 Q1(b)(ii)  |  1 分
+考纲  6.1
+考法  镁失电子被氧化氮得电子被还原，据此判氧化还原
+
+[共用条件 · QP 2]
+(b) When magnesium is heated in air, magnesium oxide, MgO, is the major product. Smaller
+amounts of magnesium nitride, Mg₃N₂, are also made.
+
+[QP 2]
+(ii) Identify the type of reaction which takes place between magnesium and nitrogen.
+Explain your answer.
+… [1]
+
+[P2 评分标准 · MS 5]
+1(b)(ii) · redox 〔1〕
+· Mg loses electrons / Mg increases ox no / Mg is oxidised
+· N gains electrons / N reduces ox no / N is reduced
+
+页图  pages/s22_22/qp02.png  pages/s22_22/ms05.png
+
+────────────────────────────────────────────────────────────────────
+s22_22/Q1(b)(iii)  |  9701/22 M/J 2022 Q1(b)(iii)  |  2 分
+考纲  5.1
+考法  生成焓以各元素标准态生成一摩尔化合物计
+
+[共用条件 · QP 2]
+(b) When magnesium is heated in air, magnesium oxide, MgO, is the major product. Smaller
+amounts of magnesium nitride, Mg₃N₂, are also made.
+
+[QP 2]
+(iii) Define enthalpy change of formation.
+… [2]
+
+[P2 评分标准 · MS 5]
+1(b)(iii) M1 (enthalpy change / energy change) when one mole of a compound / substance is formed 〔2〕
+M2 from its elements in their standard states
+
+页图  pages/s22_22/qp02.png  pages/s22_22/ms05.png
+
+────────────────────────────────────────────────────────────────────
+s22_22/Q1(b)(iv)  |  9701/22 M/J 2022 Q1(b)(iv)  |  3 分
+考纲  5.1
+考法  镁3.645克为0.15摩尔，热量按0.05摩尔氮化镁折算
+
+[共用条件 · QP 2]
+(b) When magnesium is heated in air, magnesium oxide, MgO, is the major product. Smaller
+amounts of magnesium nitride, Mg₃N₂, are also made.
+
+[QP 2, 3]
+(iv) When 3.645 g of Mg(s) burns in excess N₂(g) to form Mg₃N₂(s), 23.05 kJ of energy is
+released.
+Calculate the enthalpy change of formation, ∆Hf, of Mg₃N₂. Show your working.
+∆Hf (Mg₃N₂) = … [3]
+Question 2 starts on the next page.
+
+[P2 评分标准 · MS 5]
+1(b)(iv) M1 correct method to find amount Mg3N2 formed in reaction 〔3〕
+3.645 ÷ 24.3 mol Mg produces 0.15 ÷ 3 mol of Mg3N2 OR 0.05 mol of Mg3N2
+M2 use M1 in correct expression to find energy released by 1 mol Mg3N2
+23.05 ÷ M1 OR 23.05 ÷ mol Mg3N2
+OR 23 050 ÷ M1 OR 23 050 ÷ Mg3N2
+M3 calculate value from M2 expression correctly
+∆H = –(M2) = –461(.0) kJ mol⁻¹ OR –461 000 J mol⁻¹
+
+页图  pages/s22_22/qp02.png  pages/s22_22/qp03.png  pages/s22_22/ms05.png
+
+────────────────────────────────────────────────────────────────────
+s22_22/Q2(a)  |  9701/22 M/J 2022 Q2(a)  |  1 分
+考纲  3.2
+考法  氯化镭由二价镭和氯离子组成巨型离子晶格
+
+[共用条件 · QP 4]
+2 Radium, Ra, is an element found in Group 2 of the Periodic Table. It is a crystalline solid at room
+temperature and conducts electricity.
+Radium chloride, RaCl₂, has a melting point of 900 °C and is soluble in water.
+
+[QP 4]
+(a) Predict the lattice structure of RaCl₂(s) based on the properties described.
+… [1]
+
+[P2 评分标准 · MS 6]
+2(a) giant ionic 〔1〕
+
+页图  pages/s22_22/qp04.png  pages/s22_22/ms06.png
+
+────────────────────────────────────────────────────────────────────
+s22_22/Q2(b)  |  9701/22 M/J 2022 Q2(b)  |  1 分
+考纲  3.7
+考法  镭离子外层不画点，两个氯离子各八电子并标电荷
+
+[共用条件 · QP 4]
+2 Radium, Ra, is an element found in Group 2 of the Periodic Table. It is a crystalline solid at room
+temperature and conducts electricity.
+Radium chloride, RaCl₂, has a melting point of 900 °C and is soluble in water.
+
+[QP 4]
+(b) Draw a dot-and-cross diagram to show the arrangement of outer electrons in RaCl₂.
+[1]
+
+[P2 评分标准 · MS 6]
+2(b) Ra²⁺ and 2 x Cl⁻ 0 electrons surrounding 2Ra AND 8 electrons surrounding Cl 〔1〕
+Ra
+
+页图  pages/s22_22/qp04.png  pages/s22_22/ms06.png
+
+────────────────────────────────────────────────────────────────────
+s22_22/Q2(c)(i)  |  9701/22 M/J 2022 Q2(c)(i)  |  1 分
+考纲  10.1
+考法  镭加两水生成Ra(OH)₂和氢气
+
+[共用条件 · QP 4]
+2 Radium, Ra, is an element found in Group 2 of the Periodic Table. It is a crystalline solid at room
+temperature and conducts electricity.
+Radium chloride, RaCl₂, has a melting point of 900 °C and is soluble in water.
+(c) Solid Ra and Ca show similar reactions with H₂O, but the reactions occur at different rates.
+Separate samples, each containing a single piece of solid Ra or Ca, are added to equal
+volumes of cold water.
+Each sample contains equal numbers of moles of solid and the H₂O is in excess.
+
+[QP 4]
+(i) Construct an equation for the reaction of Ra with H₂O.
+… [1]
+
+[P2 评分标准 · MS 6]
+2(c)(i) Ra + 2H2O → Ra(OH)2 + H2 〔1〕
+
+页图  pages/s22_22/qp04.png  pages/s22_22/ms06.png
+
+────────────────────────────────────────────────────────────────────
+s22_22/Q2(c)(ii)  |  9701/22 M/J 2022 Q2(c)(ii)  |  1 分
+考纲  10.1
+考法  镭比钙反应快，单位时间产生更多气泡
+
+[共用条件 · QP 4]
+2 Radium, Ra, is an element found in Group 2 of the Periodic Table. It is a crystalline solid at room
+temperature and conducts electricity.
+Radium chloride, RaCl₂, has a melting point of 900 °C and is soluble in water.
+(c) Solid Ra and Ca show similar reactions with H₂O, but the reactions occur at different rates.
+Separate samples, each containing a single piece of solid Ra or Ca, are added to equal
+volumes of cold water.
+Each sample contains equal numbers of moles of solid and the H₂O is in excess.
+
+[QP 4]
+(ii) Identify which element, Ra or Ca, reacts with H₂O at a faster rate. Suggest how the
+observations of each reaction would differ.
+… [1]
+
+[P2 评分标准 · MS 6]
+2(c)(ii) Ra – more bubbles per unit time 〔1〕
+OR
+With Ra solid disappears more quickly
+OR
+Ra is the first to stop fizzing
+ora
+
+页图  pages/s22_22/qp04.png  pages/s22_22/ms06.png
+
+────────────────────────────────────────────────────────────────────
+s22_22/Q2(c)(iii)  |  9701/22 M/J 2022 Q2(c)(iii)  |  2 分
+考纲  10.1
+考法  镭原子半径较大、屏蔽强，电离能低更易失电子
+
+[共用条件 · QP 4]
+2 Radium, Ra, is an element found in Group 2 of the Periodic Table. It is a crystalline solid at room
+temperature and conducts electricity.
+Radium chloride, RaCl₂, has a melting point of 900 °C and is soluble in water.
+(c) Solid Ra and Ca show similar reactions with H₂O, but the reactions occur at different rates.
+Separate samples, each containing a single piece of solid Ra or Ca, are added to equal
+volumes of cold water.
+Each sample contains equal numbers of moles of solid and the H₂O is in excess.
+
+[QP 4]
+(iii) Suggest why these reactions occur at different rates.
+… [2]
+
+[P2 评分标准 · MS 7]
+2(c)(iii) option 1 〔2〕
+suggest why these reactions occur at different rates (collision theory)
+M1 difference in activation energy / ionisation energy
+M2 affects the frequency of effective collisions (between particles / molecules)
+OR
+affects the proportion of particles with energy greater than activation energy
+option 2
+suggest why the elements have different reactivity in terms of atomic structure (which results in a different rate)
+M1 ionisation energies are different
+M2 a decrease in nuclear attraction due to
+EITHER
+increase in shielding
+OR
+increase in distance of outer electron from nucleus
+OR
+increase in number of shells of electrons ora
+
+页图  pages/s22_22/qp04.png  pages/s22_22/ms07.png
+
+────────────────────────────────────────────────────────────────────
+s22_22/Q2(c)(iv)  |  9701/22 M/J 2022 Q2(c)(iv)  |  2 分
+考纲  10.1
+考法  两液均碱性，氢氧化镭更易溶故pH高于钙液
+
+[共用条件 · QP 4]
+2 Radium, Ra, is an element found in Group 2 of the Periodic Table. It is a crystalline solid at room
+temperature and conducts electricity.
+Radium chloride, RaCl₂, has a melting point of 900 °C and is soluble in water.
+(c) Solid Ra and Ca show similar reactions with H₂O, but the reactions occur at different rates.
+Separate samples, each containing a single piece of solid Ra or Ca, are added to equal
+volumes of cold water.
+Each sample contains equal numbers of moles of solid and the H₂O is in excess.
+
+[QP 5]
+(iv) One of the solutions is cloudy when the reaction has finished.
+At the end of each reaction, universal indicator is added to each reaction mixture.
+Suggest pH values of the solutions made in both reactions. Explain your answer.
+… [2]
+
+[P2 评分标准 · MS 7]
+2(c)(iv) M1 〔2〕
+· pH value (or values) for each solution must be greater > 7
+AND
+· pH value (or range values) identified for solution made from Ra must be greater than pH values (or range of values)
+stated for Ca
+M2 any one from:
+· solubility of group 2 hydroxides increases down the group
+· Ra(OH)2 is more soluble
+· greater concentration of OH⁻(aq) in the solution involving Ra
+· more OH⁻ (aq) in the solutioninvolvingRa
+
+页图  pages/s22_22/qp04.png  pages/s22_22/qp05.png  pages/s22_22/ms07.png
+
+────────────────────────────────────────────────────────────────────
+s22_22/Q2(d)  |  9701/22 M/J 2022 Q2(d)  |  3 分
+考纲  11.3
+考法  银盐颜色再用氨水区分三种卤离子
+
+[共用条件 · QP 4]
+2 Radium, Ra, is an element found in Group 2 of the Periodic Table. It is a crystalline solid at room
+temperature and conducts electricity.
+Radium chloride, RaCl₂, has a melting point of 900 °C and is soluble in water.
+
+[QP 5]
+(d) A sample of aqueous calcium halide, CaX₂(aq), contains either chloride, bromide or iodide
+ions.
+Complete Table 2.1 to describe a two-step process that could be used to identify the halide ion
+present.
+Table 2.1
+step method observation observation observation
+with CaCl₂ with CaBr₂ with CaI₂
+step 1
+step 2
+[3]
+
+[P2 评分标准 · MS 8]
+2(d) step method observation with CaCl observation with CaBr 〔3〕
+2 2 observation with CaI2
+step 1 AgNO3(aq) white ppt cream OR off-white ppt (pale) yellow ppt
+(+HNO3(aq)
+NH3 (aq) (ppt) (ppt) partly soluble / slightly soluble (ppt) insoluble / solid remains
+dissolves / (completely) (in dilute or conc) (in dilute or concentrated)
+step 2 soluble (in dilute or conc) ALLOW (ppt) dissolves in excess
+OR (forms) colourless (in dilute or conc)
+solution ALLOW (ppt) soluble in conc.NH3
+M1 step 1 AgNO3(aq) / silver nitrate solution AND step 2 NH3(aq) / ammonia solution / dilute NH3 / concentrated NH3
+M2 ALL solid / precipitate AND correct colours described in row 1
+M3 correct observations on addition of ammonia
+
+页图  pages/s22_22/qp04.png  pages/s22_22/qp05.png  pages/s22_22/ms08.png
+
+────────────────────────────────────────────────────────────────────
+s22_22/Q3(a)(i)  |  9701/22 M/J 2022 Q3(a)(i)  |  2 分
+考纲  7.1
+考法  动态平衡正逆速率相等，反应物产物浓度各自不变
+
+[共用条件 · QP 6]
+3 (a) 0.025 mol of HI(g) is added to a closed vessel and left to reach dynamic equilibrium. The total
+pressure of the vessel is 100 kPa.
+equation 1 2HI(g) H₂(g) + I₂(g)
+
+[QP 6]
+(i) Explain what is meant by dynamic equilibrium.
+… [2]
+
+[P2 评分标准 · MS 9]
+3(a)(i) M1 rate(s) of forward and reverse / backward reactions are equal / are the same 〔2〕
+M2 no change in measurable properties OR concentration of reactants and products remain constant
+
+页图  pages/s22_22/qp06.png  pages/s22_22/ms09.png
+
+────────────────────────────────────────────────────────────────────
+s22_22/Q3(a)(ii)  |  9701/22 M/J 2022 Q3(a)(ii)  |  1 分
+考纲  7.1
+考法  起初碘化氢无色，平衡时碘蒸气使混合物呈紫色
+
+[共用条件 · QP 6]
+3 (a) 0.025 mol of HI(g) is added to a closed vessel and left to reach dynamic equilibrium. The total
+pressure of the vessel is 100 kPa.
+equation 1 2HI(g) H₂(g) + I₂(g)
+
+[QP 6]
+(ii) Describe one difference in the initial appearance of the reaction mixture compared to the
+mixture at equilibrium.
+… [1]
+
+[P2 评分标准 · MS 9]
+3(a)(ii) (colourless gas) becomes purple (gas) 〔1〕
+
+页图  pages/s22_22/qp06.png  pages/s22_22/ms09.png
+
+────────────────────────────────────────────────────────────────────
+s22_22/Q3(a)(iii)  |  9701/22 M/J 2022 Q3(a)(iii)  |  1 分
+考纲  7.1
+考法  氢和碘的分压之积除以碘化氢分压平方
+
+[共用条件 · QP 6]
+3 (a) 0.025 mol of HI(g) is added to a closed vessel and left to reach dynamic equilibrium. The total
+pressure of the vessel is 100 kPa.
+equation 1 2HI(g) H₂(g) + I₂(g)
+
+[QP 6]
+(iii) Write an expression for Kp for the reaction described in equation 1.
+Kp =
+[1]
+
+[P2 评分标准 · MS 9]
+3(a)(iii) (pH²)(pI²) 〔1〕
+K =p ₂
+(pHI)
+
+页图  pages/s22_22/qp06.png  pages/s22_22/ms09.png
+
+────────────────────────────────────────────────────────────────────
+s22_22/Q3(a)(iv)  |  9701/22 M/J 2022 Q3(a)(iv)  |  2 分
+考纲  7.1
+考法  总气量不变，0.025乘86.4/100得0.0216摩尔HI
+
+[共用条件 · QP 6]
+3 (a) 0.025 mol of HI(g) is added to a closed vessel and left to reach dynamic equilibrium. The total
+pressure of the vessel is 100 kPa.
+equation 1 2HI(g) H₂(g) + I₂(g)
+
+[QP 6]
+(iv) At equilibrium the partial pressure of HI(g) is 86.4 kPa.
+Calculate the amount of HI(g) present in the mixture at equilibrium. Show your working.
+amount of HI(g) = … mol [2]
+
+[P2 评分标准 · MS 9]
+3(a)(iv) M1 use correct expression for finding amount of HI used up in reaction 〔2〕
+86.4 = 100 × (0.025 – x) / 0.025 – x + x / 2 + x / 2) where x = HImol used up
+OR
+86.4 = 100 × (0.025 – 2x) / (0.025 – 2x + x + x) where 2x = HImol used up
+M2 correct calculation to find amount of HI(mol) at equilibrium based on
+HI(mol) at eq’m = 0.025 – HI(mol) used = 0.025 – 0.0034 = 0.0216 OR 0.022 (mol)
+alternative method
+M1 use the pp H2 and pp I2 at equilibrium (= 13.6) to calculate no mol H2 & I2 at equilibrium
+(either 0.0034 in total OR 0.0017 each)
+M2 use value for no mol H2 + I2 in expression to find no mol HI
+0.025 – (no mol H2 + I2) = 0.0216
+
+页图  pages/s22_22/qp06.png  pages/s22_22/ms09.png
+
+────────────────────────────────────────────────────────────────────
+s22_22/Q3(b)  |  9701/22 M/J 2022 Q3(b)  |  2 分
+考纲  5.1
+考法  氢碘键断裂和单质成键估焓
+
+[QP 7]
+(b) Use equation 1 and the bond energy values in Table 3.1 to calculate the change in enthalpy,
+∆H, for the thermal decomposition of 1 mole of HI(g). Show your working.
+Table 3.1
+bond bond energy / kJ mol⁻¹
+H–H 436
+I–I 151
+H–I 299
+∆H = … kJ mol⁻¹ [2]
+
+[P2 评分标准 · MS 9]
+3(b) evaluation, to give a value, based on calculation using: 〔2〕
+· all three correct bond energies [HI = 299, H2 = 436, I2 = 151]
+· correct use of stoichiometry to calculate ∆H for 1 mol HI
+x = 1 and y = ½
+· calculate a value for ∆H correctly
+i.e. x(299) – y(436 + 151)
+∆H = (+)5.5 kJ mol⁻¹
+
+页图  pages/s22_22/qp07.png  pages/s22_22/ms09.png
+
+────────────────────────────────────────────────────────────────────
+s22_22/Q3(c)  |  9701/22 M/J 2022 Q3(c)  |  1 分
+考纲  7.1
+考法  气相两侧总系数相等，加压不改变平衡组成
+
+[QP 7]
+(c) Describe the effect of increasing pressure on the value of Kp for the decomposition of HI(g).
+… [1]
+
+[P2 评分标准 · MS 9]
+3(c) none / no change 〔1〕
+
+页图  pages/s22_22/qp07.png  pages/s22_22/ms09.png
+
+────────────────────────────────────────────────────────────────────
+s22_22/Q3(d)(i)  |  9701/22 M/J 2022 Q3(d)(i)  |  1 分
+考纲  11.3
+考法  碘化钠先从浓硫酸得质子生成HI，属酸碱反应
+
+[共用条件 · QP 7]
+(d) HCl (g) is prepared by adding NaCl (s) to concentrated H₂SO₄.
+HI(g) is not prepared by adding NaI(s) to concentrated H₂SO₄ because the HI(g) produced
+also reacts with concentrated H₂SO₄.
+
+[QP 7]
+(i) Identify the type of reaction that occurs when NaI(s) reacts with concentrated H₂SO₄ to
+form HI(g).
+… [1]
+
+[P2 评分标准 · MS 9]
+3(d)(i) acid-base 〔1〕
+
+页图  pages/s22_22/qp07.png  pages/s22_22/ms09.png
+
+────────────────────────────────────────────────────────────────────
+s22_22/Q3(d)(ii)  |  9701/22 M/J 2022 Q3(d)(ii)  |  1 分
+考纲  11.3
+考法  八份HI还原一份硫酸得四份碘、一份硫化氢及四份水
+
+[共用条件 · QP 7]
+(d) HCl (g) is prepared by adding NaCl (s) to concentrated H₂SO₄.
+HI(g) is not prepared by adding NaI(s) to concentrated H₂SO₄ because the HI(g) produced
+also reacts with concentrated H₂SO₄.
+
+[QP 7]
+(ii) Write an equation for the reaction of HI(g) and concentrated H₂SO₄.
+… [1]
+
+[P2 评分标准 · MS 10]
+3(d)(ii) 8HI + H2SO4 → 4I2 + H2S + 4H2O 〔1〕
+OR
+8H⁺ + 8I⁻ + H2SO4 → 4I2 + H2S + 4H2O
+
+页图  pages/s22_22/qp07.png  pages/s22_22/ms10.png
+
+────────────────────────────────────────────────────────────────────
+s22_22/Q3(d)(iii)  |  9701/22 M/J 2022 Q3(d)(iii)  |  1 分
+考纲  11.3
+考法  碘离子比氯离子更易失电子，故HI能进一步还原浓硫酸
+
+[共用条件 · QP 7]
+(d) HCl (g) is prepared by adding NaCl (s) to concentrated H₂SO₄.
+HI(g) is not prepared by adding NaI(s) to concentrated H₂SO₄ because the HI(g) produced
+also reacts with concentrated H₂SO₄.
+
+[QP 7]
+(iii) Explain why HI(g) reacts with concentrated H₂SO₄ whereas HCl does not.
+… [1]
+
+[P2 评分标准 · MS 10]
+3(d)(iii) explanation in terms of comparison of reducing nature of HI to HCl 〔1〕
+i.e. HI / I⁻ is stronger reducing agent compared to Cl⁻ / HCl
+OR
+explanation in terms of additional behaviour of HI (compared to HCl)
+i.e. HI / I⁻ reduces S (in sulfuric acid) / (concentrated) sulfuric acid
+
+页图  pages/s22_22/qp07.png  pages/s22_22/ms10.png
+
+────────────────────────────────────────────────────────────────────
+s22_22/Q4(a)(i)  |  9701/22 M/J 2022 Q4(a)(i)  |  2 分
+考纲  13.1
+考法  直链丁烷端位和次端位接溴，分别命名1-溴丁烷和2-溴丁烷
+
+[共用条件 · QP 8]
+4 (a) Bromine reacts with butane in the presence of ultraviolet light to form bromobutane.
+Two structural isomers with the molecular formula C₄H₉Br are produced during this reaction.
+
+[QP 8]
+(i) Draw the two structural isomers and state the systematic name of each isomer.
+structural isomer 1 structural isomer 2
+name … name …
+[2]
+
+[P2 评分标准 · MS 10]
+4(a)(i) 〔2〕
+CH3(CH2)2CH2Br CH3CH2CH(Br)CH3
+OR OR OR OR
+name: 1-bromobutane name: 2-bromobutane
+M1 structure of isomer 1 AND name
+M2 structure of isomer 2 AND name (in any order)
+
+页图  pages/s22_22/qp08.png  pages/s22_22/ms10.png
+
+────────────────────────────────────────────────────────────────────
+s22_22/Q4(a)(ii)  |  9701/22 M/J 2022 Q4(a)(ii)  |  1 分
+考纲  13.4
+考法  碳骨架相同仅溴所在位置不同，归为位置异构
+
+[共用条件 · QP 8]
+4 (a) Bromine reacts with butane in the presence of ultraviolet light to form bromobutane.
+Two structural isomers with the molecular formula C₄H₉Br are produced during this reaction.
+
+[QP 8]
+(ii) Identify the type of structural isomerism shown in (a)(i).
+… [1]
+
+[P2 评分标准 · MS 10]
+4(a)(ii) positional 〔1〕
+
+页图  pages/s22_22/qp08.png  pages/s22_22/ms10.png
+
+────────────────────────────────────────────────────────────────────
+s22_22/Q4(b)(i)  |  9701/22 M/J 2022 Q4(b)(i)  |  1 分
+考纲  13.4
+考法  氟烷标记连四种基团的碳
+
+[共用条件 · QP 8]
+(b) Halothane is an anaesthetic.
+halothane
+F Cl
+F C C H
+F Br
+Fig. 4.1
+
+[QP 8]
+(i) Identify the chiral centre in halothane and mark it with an asterisk (*). [1]
+When halothane reacts in ultraviolet light, homolytic fission occurs and the C–Br bond is
+broken.
+
+[P2 评分标准 · MS 10]
+4(b)(i) 〔1〕
+[答案为图示，见下方 MS 页图。]
+
+页图  pages/s22_22/qp08.png  pages/s22_22/ms10.png
+
+────────────────────────────────────────────────────────────────────
+s22_22/Q4(b)(ii)  |  9701/22 M/J 2022 Q4(b)(ii)  |  1 分
+考纲  13.2
+考法  碳溴键均裂两片各带一个单电子
+
+[共用条件 · QP 8]
+(b) Halothane is an anaesthetic.
+halothane
+F Cl
+F C C H
+F Br
+Fig. 4.1
+
+[QP 8]
+(ii) Construct an equation to show the homolytic fission of halothane, CF₃CHBrCl.
+… [1]
+
+[P2 评分标准 · MS 11]
+4(b)(ii) CF3CBrClH → CF3CHCl(•) + Br(•) 〔1〕
+
+页图  pages/s22_22/qp08.png  pages/s22_22/ms11.png
+
+────────────────────────────────────────────────────────────────────
+s22_22/Q4(b)(iii)  |  9701/22 M/J 2022 Q4(b)(iii)  |  1 分
+考纲  1.3
+考法  溴自由基价电子轨道占据
+
+[共用条件 · QP 8]
+(b) Halothane is an anaesthetic.
+halothane
+F Cl
+F C C H
+F Br
+Fig. 4.1
+
+[QP 9]
+(iii) Complete Fig. 4.2 to show the arrangement of electrons in a bromine atom using the
+electrons in boxes notation.
+[Ar]
+3d 4s 4p
+Fig. 4.2
+[1]
+
+[P2 评分标准 · MS 11]
+4(b)(iii) [Ar] 〔1〕
+
+页图  pages/s22_22/qp08.png  pages/s22_22/qp09.png  pages/s22_22/ms11.png
+
+────────────────────────────────────────────────────────────────────
+s22_22/Q4(c)(i)  |  9701/22 M/J 2022 Q4(c)(i)  |  1 分
+考纲  20.1
+考法  主链两碳复原双键，保留氯甲基侧链得CH₂=CHCH₂Cl
+
+[共用条件 · QP 9]
+(c) X is an addition polymer.
+X
+Cl
+n
+Fig. 4.3
+
+[QP 9]
+(i) Draw the monomer of X.
+[1]
+
+[P2 评分标准 · MS 11]
+4(c)(i) 〔1〕
+[答案为图示，见下方 MS 页图。]
+
+页图  pages/s22_22/qp09.png  pages/s22_22/ms11.png
+
+────────────────────────────────────────────────────────────────────
+s22_22/Q4(c)(ii)  |  9701/22 M/J 2022 Q4(c)(ii)  |  1 分
+考纲  20.1
+考法  含氯聚合物难生物降解，焚烧还会释放氯化氢
+
+[共用条件 · QP 9]
+(c) X is an addition polymer.
+X
+Cl
+n
+Fig. 4.3
+
+[QP 9]
+(ii) Suggest one reason why the disposal of items made from X is difficult.
+… [1]
+
+[P2 评分标准 · MS 11]
+4(c)(ii) non-biodegradable 〔1〕
+OR
+poisonous / harmful HCl made when burnt
+
+页图  pages/s22_22/qp09.png  pages/s22_22/ms11.png
+
+────────────────────────────────────────────────────────────────────
+s22_22/Q5(a)  |  9701/22 M/J 2022 Q5(a)  |  6 分
+考纲  15.1
+考法  水碱取代制醇，醇氨取代制胺，热醇碱消去成烯
+
+[共用条件 · QP 10]
+5 Fig. 5.1 shows three reactions of 2-bromopropane, CH₃CH(Br)CH₃.
+CH₃CH(Br)CH₃
+reaction 1 reaction 3
+reaction 2
+CH₃CH(OH)CH₃ CH₃CH(NH₂)CH₃ H₂C=CHCH₃
+Fig. 5.1
+
+[QP 10]
+(a) Complete Table 5.1 for each reaction, by:
+● stating the reagent and conditions used
+● identifying the type of reaction that occurs.
+Table 5.1
+reaction reagent and conditions type of reaction
+1
+2
+3
+[6]
+
+[P2 评分标准 · MS 11]
+5(a) reaction reagent and conditions type of reaction 〔6〕
+1 NaOH(aq) [M1] substitution
+2 NH3 [M2] substitution
+in ethanol AND heat under pressure [M3]
+3 NaOH in ethanol elimination
+AND heat [M4]
+M5 and M6 types of reaction
+[3 correct types = 2 marks and 2 correct types = 1 mark]
+All reagents can be identified as (correct) formula or in words
+
+页图  pages/s22_22/qp10.png  pages/s22_22/ms11.png
+
+────────────────────────────────────────────────────────────────────
+s22_22/Q5(b)  |  9701/22 M/J 2022 Q5(b)  |  2 分
+考纲  15.1
+考法  碳碘键较弱使水解活化能低，碘丙烷反应更快
+
+[共用条件 · QP 10]
+5 Fig. 5.1 shows three reactions of 2-bromopropane, CH₃CH(Br)CH₃.
+CH₃CH(Br)CH₃
+reaction 1 reaction 3
+reaction 2
+CH₃CH(OH)CH₃ CH₃CH(NH₂)CH₃ H₂C=CHCH₃
+Fig. 5.1
+
+[QP 10]
+(b) A sample of 2-iodopropane, CH₃CH(I)CH₃, reacts under the same conditions as reaction 1 to
+produce CH₃CH(OH)CH₃.
+Explain why 2-iodopropane reacts at a faster rate than 2-bromopropane.
+… [2]
+
+[P2 评分标准 · MS 12]
+5(b) M1 C–I (covalent bond) is weaker ora 〔2〕
+M2 lower activation energy / lower Ea (with 2-iodopropane)
+OR
+M2 explain in terms of the SN1 mechanism (that is dominant / preferred / occurring with 2-iodopropane is fast(er))
+(identical) carbocation is made (more) quickly (with 2-iodopropane)
+OR
+low / less energy is required to make the (same)carbocation / intermediate (from 2-iodopropane)
+OR
+M2 iodine / I (of C–I) has weaker attraction of nucleus to bonding / shared pair (of electrons) due to
+any one of:
+· more / high shielding (of electrons from inner shells)
+· more / 5 electron shells in iodine
+· C-I greater distance from nuclei (to bonding pair of electrons)
+
+页图  pages/s22_22/qp10.png  pages/s22_22/ms12.png
+
+────────────────────────────────────────────────────────────────────
+s22_22/Q5(c)(i)  |  9701/22 M/J 2022 Q5(c)(i)  |  2 分
+考纲  15.1
+考法  氰根碳端进攻伯溴丙烷箭头
+
+[共用条件 · QP 10, 11]
+5 Fig. 5.1 shows three reactions of 2-bromopropane, CH₃CH(Br)CH₃.
+CH₃CH(Br)CH₃
+reaction 1 reaction 3
+reaction 2
+CH₃CH(OH)CH₃ CH₃CH(NH₂)CH₃ H₂C=CHCH₃
+Fig. 5.1
+(c) Fig. 5.2 shows how butan-1-ol can be made from 1-bromopropane in three steps.
+HO HO
+N
+Br step 1 step 2 step 3
+O
+Fig. 5.2
+
+[QP 11]
+(i) In step 1, 1-bromopropane reacts with CN⁻ to form butanenitrile.
+Complete Fig. 5.3 to show the mechanism for step 1. Include charges, dipoles, lone pairs
+of electrons and curly arrows as appropriate.
+H H H H H H
+H C C C Br H C C C C N
+H H H H H H
+Br⁻
+C⁻
+N
+Fig. 5.3
+[2]
+
+[P2 评分标准 · MS 12]
+5(c)(i) 〔2〕
+M1 dipole Cδ⁺–Brδ⁻ AND curly arrow from C–Br bond to Br δ⁻
+M2 lone pair on C of ⁻CN AND curly arrow from lone pair to C (on C-1 of bromopropane)
+
+页图  pages/s22_22/qp10.png  pages/s22_22/qp11.png  pages/s22_22/ms12.png
+
+────────────────────────────────────────────────────────────────────
+s22_22/Q5(c)(ii)  |  9701/22 M/J 2022 Q5(c)(ii)  |  1 分
+考纲  19.2
+考法  丁腈盐酸水解配平铵盐
+
+[共用条件 · QP 10, 11]
+5 Fig. 5.1 shows three reactions of 2-bromopropane, CH₃CH(Br)CH₃.
+CH₃CH(Br)CH₃
+reaction 1 reaction 3
+reaction 2
+CH₃CH(OH)CH₃ CH₃CH(NH₂)CH₃ H₂C=CHCH₃
+Fig. 5.1
+(c) Fig. 5.2 shows how butan-1-ol can be made from 1-bromopropane in three steps.
+HO HO
+N
+Br step 1 step 2 step 3
+O
+Fig. 5.2
+
+[QP 11]
+(ii) In step 2, butanenitrile is heated with HCl (aq). A hydrolysis reaction occurs.
+Construct an equation for the reaction in step 2.
+… [1]
+
+[P2 评分标准 · MS 13]
+5(c)(ii) CN(CH2)2CH3 + 2H2O + HCl → HOOC(CH2)2CH3 + NH4Cl 〔1〕
+OR
++ 2H2O + HCl → + NH4Cl
+
+页图  pages/s22_22/qp10.png  pages/s22_22/qp11.png  pages/s22_22/ms13.png
+
+────────────────────────────────────────────────────────────────────
+s22_22/Q5(c)(iii)  |  9701/22 M/J 2022 Q5(c)(iii)  |  1 分
+考纲  18.1
+考法  丁酸加4[H]得丁醇和一分子水
+
+[共用条件 · QP 10, 11]
+5 Fig. 5.1 shows three reactions of 2-bromopropane, CH₃CH(Br)CH₃.
+CH₃CH(Br)CH₃
+reaction 1 reaction 3
+reaction 2
+CH₃CH(OH)CH₃ CH₃CH(NH₂)CH₃ H₂C=CHCH₃
+Fig. 5.1
+(c) Fig. 5.2 shows how butan-1-ol can be made from 1-bromopropane in three steps.
+HO HO
+N
+Br step 1 step 2 step 3
+O
+Fig. 5.2
+
+[QP 11]
+(iii) Step 3 is a reduction reaction.
+Construct an equation for the reduction reaction in step 3. Use [H] to represent one atom
+of hydrogen from the reducing agent.
+… [1]
+
+[P2 评分标准 · MS 13]
+5(c)(iii) HOOC(CH2)2CH3 + 4[H] → HO(CH2)3CH3 + H2O 〔1〕
+OR
++ 4[H] → + H2O
+
+页图  pages/s22_22/qp10.png  pages/s22_22/qp11.png  pages/s22_22/ms13.png
+
+────────────────────────────────────────────────────────────────────
+s22_22/Q5(c)(iv)  |  9701/22 M/J 2022 Q5(c)(iv)  |  1 分
+考纲  18.1
+考法  羧基还原成伯醇用乙醚中LiAlH₄
+
+[共用条件 · QP 10, 11]
+5 Fig. 5.1 shows three reactions of 2-bromopropane, CH₃CH(Br)CH₃.
+CH₃CH(Br)CH₃
+reaction 1 reaction 3
+reaction 2
+CH₃CH(OH)CH₃ CH₃CH(NH₂)CH₃ H₂C=CHCH₃
+Fig. 5.1
+(c) Fig. 5.2 shows how butan-1-ol can be made from 1-bromopropane in three steps.
+HO HO
+N
+Br step 1 step 2 step 3
+O
+Fig. 5.2
+
+[QP 11]
+(iv) State the identity of a suitable reducing agent in step 3.
+… [1]
+
+[P2 评分标准 · MS 13]
+5(c)(iv) LiAlH4 OR lithium tetrahydridoaluminate (in ether) 〔1〕
+
+页图  pages/s22_22/qp10.png  pages/s22_22/qp11.png  pages/s22_22/ms13.png
+
+────────────────────────────────────────────────────────────────────
+s22_22/Q6(a)  |  9701/22 M/J 2022 Q6(a)  |  2 分
+考纲  14.2 · 18.1
+考法  溴褪色碳酸盐放气判不饱和酸
+
+[共用条件 · QP 12]
+6 Z is a molecule which contains the elements carbon, hydrogen and oxygen only.
+Z contains only alkene and carboxyl functional groups.
+
+[QP 12]
+(a) Complete Table 6.1 by describing the observations that occur when two different reagents are
+added to separate samples of Z(aq).
+Table 6.1
+reagent added observation
+to Z(aq)
+Br₂(aq)
+Na₂CO₃(s)
+[2]
+
+[P2 评分标准 · MS 13]
+6(a) Br (aq) orange to colourless OR orange disappears 〔2〕
+2
+Na2CO3(s) fizzing OR bubbles OR effervescence
+
+页图  pages/s22_22/qp12.png  pages/s22_22/ms13.png
+
+────────────────────────────────────────────────────────────────────
+s22_22/Q6(b)  |  9701/22 M/J 2022 Q6(b)  |  1 分
+考纲  2.3
+考法  质量分数除原子量求最简比
+
+[共用条件 · QP 12]
+6 Z is a molecule which contains the elements carbon, hydrogen and oxygen only.
+Z contains only alkene and carboxyl functional groups.
+
+[QP 12]
+(b) Table 6.2 shows the percentage by mass of each element present in Z.
+Table 6.2
+element percentage by mass / %
+carbon 41.38
+hydrogen 3.45
+oxygen 55.17
+Using the data in Table 6.2, demonstrate that the empirical formula of Z is CHO.
+Show your working.
+[1]
+
+[P2 评分标准 · MS 13]
+6(b) C : H : O 〔1〕
+41.38 / 12 3.45 / 1 55.17 / 16
+3.45 3.45 3.45 (so C(1)H(1)O(1))
+
+页图  pages/s22_22/qp12.png  pages/s22_22/ms13.png
+
+────────────────────────────────────────────────────────────────────
+s22_22/Q6(c)(i)  |  9701/22 M/J 2022 Q6(c)(i)  |  1 分
+考纲  22.2
+考法  分子峰116除实验式CHO式量29得四倍，分子式C₄H₄O₄
+
+[共用条件 · QP 12, 13]
+6 Z is a molecule which contains the elements carbon, hydrogen and oxygen only.
+Z contains only alkene and carboxyl functional groups.
+(c) Fig. 6.1 shows the mass spectrum of Z.
+100 ⁴⁵
+80
+relative 60
+abundance 40
+71
+20 ₁₁₆
+117
+0
+10 20 30 40 50 60 70 80 90 100 110 120
+m/e
+Fig. 6.1
+
+[QP 13]
+(i) Deduce the molecular formula of Z. Explain your answer by referring to the molecular ion
+peak in Fig. 6.1 and the empirical formula of Z.
+[1]
+
+[P2 评分标准 · MS 13]
+6(c)(i) Look for some reference to 116 as the mass of the molecular ion AND mass of C(1)H(1)O(1) = 29 to conclude molecular 〔1〕
+formula is C4H4O4
+116 / 29 = 4 so C4H4O4
+
+页图  pages/s22_22/qp12.png  pages/s22_22/qp13.png  pages/s22_22/ms13.png
+
+────────────────────────────────────────────────────────────────────
+s22_22/Q6(c)(ii)  |  9701/22 M/J 2022 Q6(c)(ii)  |  2 分
+考纲  22.2
+考法  质荷比45写COOH⁺，71写C₃H₃O₂⁺，均须带正电
+
+[共用条件 · QP 12, 13]
+6 Z is a molecule which contains the elements carbon, hydrogen and oxygen only.
+Z contains only alkene and carboxyl functional groups.
+(c) Fig. 6.1 shows the mass spectrum of Z.
+100 ⁴⁵
+80
+relative 60
+abundance 40
+71
+20 ₁₁₆
+117
+0
+10 20 30 40 50 60 70 80 90 100 110 120
+m/e
+Fig. 6.1
+
+[QP 13]
+(ii) Use Fig. 6.1 to suggest the formulae of the fragments with m/e peaks at 45 and at 71.
+m/e 45 …
+m/e 71 …
+[2]
+
+[P2 评分标准 · MS 13]
+6(c)(ii) M1 m / e 45: ⁺COOH OR ⁺CHO2 〔2〕
+M2 m / e 71: C3H3O2+
+
+页图  pages/s22_22/qp12.png  pages/s22_22/qp13.png  pages/s22_22/ms13.png
+
+────────────────────────────────────────────────────────────────────
+s22_22/Q6(c)(iii)  |  9701/22 M/J 2022 Q6(c)(iii)  |  1 分
+考纲  22.2
+考法  由四碳双羧及不饱和度画HOOCCH=CHCOOH，顺反均可
+
+[共用条件 · QP 12, 13]
+6 Z is a molecule which contains the elements carbon, hydrogen and oxygen only.
+Z contains only alkene and carboxyl functional groups.
+(c) Fig. 6.1 shows the mass spectrum of Z.
+100 ⁴⁵
+80
+relative 60
+abundance 40
+71
+20 ₁₁₆
+117
+0
+10 20 30 40 50 60 70 80 90 100 110 120
+m/e
+Fig. 6.1
+
+[QP 13]
+(iii) Suggest the structure of Z using relevant information from Table 6.1, (b) and (c).
+[1]
+
+[P2 评分标准 · MS 14]
+6(c)(iii) 〔1〕
+OR
+
+页图  pages/s22_22/qp12.png  pages/s22_22/qp13.png  pages/s22_22/ms14.png

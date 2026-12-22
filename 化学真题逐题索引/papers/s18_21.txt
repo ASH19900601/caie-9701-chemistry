@@ -1,0 +1,813 @@
+9701/21 M/J 2018  |  P2  |  60 marks on QP
+QP  pdf/9701_s18_qp_21.pdf
+MS  pdf/9701_s18_ms_21.pdf
+题卷与 MS 由 PDF 文本层转写。结构式、弯箭头、上下标、分式、图谱及表格位置请核对页图。
+页码从 1 开始。页图路径相对索引根目录。〔数字〕为 MS 分值栏，题面分数保留原印刷值。
+
+────────────────────────────────────────────────────────────────────
+s18_21/Q1(a)(i)  |  9701/21 M/J 2018 Q1(a)(i)  |  2 分
+考纲  8.3
+考法  催化剂加快反应且反应后化学性质不变
+
+[共用条件 · QP 2]
+1 Sulfuric acid is manufactured by the Contact process.
+One stage in this process is the conversion of sulfur dioxide into sulfur trioxide in the presence of a
+heterogeneous catalyst of vanadium(V) oxide, V₂O₅.
+O
+= –1
+2O=S=O(g) + O=O(g) 2O=S=O(g) ΔH = –196kJmol
+
+[QP 2]
+(a) (i) State the effect of a catalyst on a reaction.
+Explain how a catalyst causes this effect.
+… [2]
+
+[P2 评分标准 · MS 4]
+1(a)(i) (It is a substance that) speeds up a reaction 〔1〕
+(by creating an alternative pathway/mechanism with) lower Ea 〔1〕
+
+页图  pages/s18_21/qp02.png  pages/s18_21/ms04.png
+
+────────────────────────────────────────────────────────────────────
+s18_21/Q1(a)(ii)  |  9701/21 M/J 2018 Q1(a)(ii)  |  1 分
+考纲  8.3
+考法  非均相催化剂与反应物处于不同相
+
+[共用条件 · QP 2]
+1 Sulfuric acid is manufactured by the Contact process.
+One stage in this process is the conversion of sulfur dioxide into sulfur trioxide in the presence of a
+heterogeneous catalyst of vanadium(V) oxide, V₂O₅.
+O
+= –1
+2O=S=O(g) + O=O(g) 2O=S=O(g) ΔH = –196kJmol
+
+[QP 2]
+(ii) State the meaning of the term heterogeneous as applied to catalysts.
+… [1]
+
+[P2 评分标准 · MS 4]
+1(a)(ii) (a heterogeneous catalyst is in a) different state/phase (to the reactants) 〔1〕
+
+页图  pages/s18_21/qp02.png  pages/s18_21/ms04.png
+
+────────────────────────────────────────────────────────────────────
+s18_21/Q1(b)  |  9701/21 M/J 2018 Q1(b)  |  2 分
+考纲  5.1
+考法  由接触法反应焓反算硫氧键能
+
+[共用条件 · QP 2]
+1 Sulfuric acid is manufactured by the Contact process.
+One stage in this process is the conversion of sulfur dioxide into sulfur trioxide in the presence of a
+heterogeneous catalyst of vanadium(V) oxide, V₂O₅.
+O
+= –1
+2O=S=O(g) + O=O(g) 2O=S=O(g) ΔH = –196kJmol
+
+[QP 2, 3]
+(b) Some bond energies are given.
+bond bond energy / kJ mol⁻¹
+S=O (in SO₂) 534
+O=O 496
+Use the data, and the enthalpy change for the conversion of sulfur dioxide into sulfur trioxide,
+to calculate a value for the S=O bond energy in SO₃.
+S=O bond energy in SO₃ = … kJ mol⁻¹ [2]
+The Contact process is usually carried out at a temperature of about 400 °C and a pressure just
+above atmospheric pressure. Using a higher or lower temperature and pressure would affect both
+the rate of production of sulfur trioxide and the yield of sulfur trioxide.
+
+[P2 评分标准 · MS 4]
+1(b) −196 + 6S=O = (4 × 534) + 496 〔1〕
+S=O = 2828/6 = 471(.3) 〔1〕
+
+页图  pages/s18_21/qp02.png  pages/s18_21/qp03.png  pages/s18_21/ms04.png
+
+────────────────────────────────────────────────────────────────────
+s18_21/Q1(c)  |  9701/21 M/J 2018 Q1(c)  |  3 分
+考纲  5.1 · 8.3
+考法  双路径图辨反向催化首步活化能
+
+[共用条件 · QP 2]
+1 Sulfuric acid is manufactured by the Contact process.
+One stage in this process is the conversion of sulfur dioxide into sulfur trioxide in the presence of a
+heterogeneous catalyst of vanadium(V) oxide, V₂O₅.
+O
+= –1
+2O=S=O(g) + O=O(g) 2O=S=O(g) ΔH = –196kJmol
+
+[QP 3, 4]
+(c) A reaction pathway diagram for both the catalysed and uncatalysed reactions between SO₂
+and O₂ is shown.
+A
+energy C E
+2SO₂ + O₂
+D
+B
+2SO₃
+progress of reaction
+The letters A–E represent energy changes.
+Complete the table by stating which letter, A–E, represents the energy change described.
+energy change letter
+the energy change for the production of SO₃
+the activation energy for the production of SO₃ in the absence
+of a catalyst
+the activation energy for the first step in the decomposition of
+SO₃ in the presence of a catalyst
+[3]
+The equation for this stage of the Contact Process is shown.
+2SO₂(g) + O₂(g) 2SO₃(g) ΔH = –196 kJ mol⁻¹
+
+[P2 评分标准 · MS 4]
+1(c) 1 = B 〔1〕
+2 = A 〔1〕
+3 = D 〔1〕
+
+页图  pages/s18_21/qp02.png  pages/s18_21/qp03.png  pages/s18_21/qp04.png  pages/s18_21/ms04.png
+
+────────────────────────────────────────────────────────────────────
+s18_21/Q1(d)(i)  |  9701/21 M/J 2018 Q1(d)(i)  |  3 分
+考纲  8.1
+考法  气体浓度改变碰撞频率与速率
+
+[共用条件 · QP 2]
+1 Sulfuric acid is manufactured by the Contact process.
+One stage in this process is the conversion of sulfur dioxide into sulfur trioxide in the presence of a
+heterogeneous catalyst of vanadium(V) oxide, V₂O₅.
+O
+= –1
+2O=S=O(g) + O=O(g) 2O=S=O(g) ΔH = –196kJmol
+
+[QP 4]
+(d) (i) State and explain the effect of increasing temperature on the rate of production of SO₃.
+… [3]
+
+[P2 评分标准 · MS 4]
+1(d)(i) Increases rate AND explanation re collisions 〔1〕
+By increasing number/proportion of/more molecules/particles/species with E ⩾ Ea 〔1〕
+(So) increases frequency of successful collisions/more successful collisions per unit time/higher chance of successful 〔1〕
+collisions per unit time/higher proportion of successful collisions per unit time
+
+页图  pages/s18_21/qp02.png  pages/s18_21/qp04.png  pages/s18_21/ms04.png
+
+────────────────────────────────────────────────────────────────────
+s18_21/Q1(d)(ii)  |  9701/21 M/J 2018 Q1(d)(ii)  |  3 分
+考纲  7.1
+考法  升温降低三氧化硫平衡产率
+
+[共用条件 · QP 2]
+1 Sulfuric acid is manufactured by the Contact process.
+One stage in this process is the conversion of sulfur dioxide into sulfur trioxide in the presence of a
+heterogeneous catalyst of vanadium(V) oxide, V₂O₅.
+O
+= –1
+2O=S=O(g) + O=O(g) 2O=S=O(g) ΔH = –196kJmol
+
+[QP 4]
+(ii) State and explain the effect of increasing temperature on the yield of SO₃.
+… [3]
+
+[P2 评分标准 · MS 4]
+1(d)(ii) (Increasing T) decreases yield (of SO3) 〔1〕
+(Forward) reaction is exothermic (or reverse argument) 〔1〕
+So increasing T shifts (equilibrium) reaction to left/towards reactants/in endothermic direction (to oppose the change in T) 〔1〕
+
+页图  pages/s18_21/qp02.png  pages/s18_21/qp04.png  pages/s18_21/ms04.png
+
+────────────────────────────────────────────────────────────────────
+s18_21/Q1(e)  |  9701/21 M/J 2018 Q1(e)  |  1 分
+考纲  X
+考法  发烟硫酸加水制硫酸配平
+
+[共用条件 · QP 2]
+1 Sulfuric acid is manufactured by the Contact process.
+One stage in this process is the conversion of sulfur dioxide into sulfur trioxide in the presence of a
+heterogeneous catalyst of vanadium(V) oxide, V₂O₅.
+O
+= –1
+2O=S=O(g) + O=O(g) 2O=S=O(g) ΔH = –196kJmol
+
+[QP 4]
+(e) The SO₃ produced is converted to sulfuric acid in two stages. In the first stage the SO₃ is
+reacted with concentrated sulfuric acid to produce oleum, H₂S₂O₇.
+The oleum is then reacted with water to form sulfuric acid.
+Suggest an equation for the reaction of oleum, H₂S₂O₇, with water to form sulfuric acid.
+… [1]
+
+[P2 评分标准 · MS 4]
+1(e) H2S2O7 + H2O → 2H2SO4 〔1〕
+
+页图  pages/s18_21/qp02.png  pages/s18_21/qp04.png  pages/s18_21/ms04.png
+
+────────────────────────────────────────────────────────────────────
+s18_21/Q1(f)(i)  |  9701/21 M/J 2018 Q1(f)(i)  |  1 分
+考纲  3.7
+考法  SO₂按评分图画两处S=O，S一孤对，每个O两孤对。
+
+[共用条件 · QP 2, 5]
+1 Sulfuric acid is manufactured by the Contact process.
+One stage in this process is the conversion of sulfur dioxide into sulfur trioxide in the presence of a
+heterogeneous catalyst of vanadium(V) oxide, V₂O₅.
+O
+= –1
+2O=S=O(g) + O=O(g) 2O=S=O(g) ΔH = –196kJmol
+(f) SO₂ reacts with water to form sulfurous acid.
+Sulfurous acid is a weak Brønsted‑Lowry acid, while sulfuric acid is a strong Brønsted‑Lowry
+acid.
+
+[QP 5]
+(i) Complete the ‘dot‑and‑cross’ diagram to show the bonding in a molecule of SO₂. Show
+outer electrons only.
+[1]
+
+[P2 评分标准 · MS 5]
+1(f)(i) 〔1〕
+[答案为图示，见下方 MS 页图。]
+
+页图  pages/s18_21/qp02.png  pages/s18_21/qp05.png  pages/s18_21/ms05.png
+
+────────────────────────────────────────────────────────────────────
+s18_21/Q1(f)(ii)  |  9701/21 M/J 2018 Q1(f)(ii)  |  2 分
+考纲  7.2
+考法  强酸在水中完全电离提供质子
+
+[共用条件 · QP 2, 5]
+1 Sulfuric acid is manufactured by the Contact process.
+One stage in this process is the conversion of sulfur dioxide into sulfur trioxide in the presence of a
+heterogeneous catalyst of vanadium(V) oxide, V₂O₅.
+O
+= –1
+2O=S=O(g) + O=O(g) 2O=S=O(g) ΔH = –196kJmol
+(f) SO₂ reacts with water to form sulfurous acid.
+Sulfurous acid is a weak Brønsted‑Lowry acid, while sulfuric acid is a strong Brønsted‑Lowry
+acid.
+
+[QP 5]
+(ii) State the meaning of the term strong Brønsted‑Lowry acid.
+… [2]
+
+[P2 评分标准 · MS 5]
+1(f)(ii) fully ionises/dissociates 〔1〕
+(Brønsted-Lowry acid is a) proton/H⁺ donor 〔1〕
+
+页图  pages/s18_21/qp02.png  pages/s18_21/qp05.png  pages/s18_21/ms05.png
+
+────────────────────────────────────────────────────────────────────
+s18_21/Q1(f)(iii)  |  9701/21 M/J 2018 Q1(f)(iii)  |  2 分
+考纲  7.2
+考法  硫酸向水给质子生成水合氢和硫酸氢根
+
+[共用条件 · QP 2, 5]
+1 Sulfuric acid is manufactured by the Contact process.
+One stage in this process is the conversion of sulfur dioxide into sulfur trioxide in the presence of a
+heterogeneous catalyst of vanadium(V) oxide, V₂O₅.
+O
+= –1
+2O=S=O(g) + O=O(g) 2O=S=O(g) ΔH = –196kJmol
+(f) SO₂ reacts with water to form sulfurous acid.
+Sulfurous acid is a weak Brønsted‑Lowry acid, while sulfuric acid is a strong Brønsted‑Lowry
+acid.
+
+[QP 5]
+(iii) Write an equation to show the acid‑base behaviour of sulfuric acid with water. Include
+state symbols.
+… [2]
+
+[P2 评分标准 · MS 5]
+1(f)(iii) H2SO4(l)/(aq) + H2O(l) → HSO4⁻(aq) + H3O⁺(aq)
+species and balancing 〔1〕
+correct state symbols on left hand side; all products aqueous 〔1〕
+
+页图  pages/s18_21/qp02.png  pages/s18_21/qp05.png  pages/s18_21/ms05.png
+
+────────────────────────────────────────────────────────────────────
+s18_21/Q2(a)  |  9701/21 M/J 2018 Q2(a)  |  2 分
+考纲  X
+考法  石油分馏依据各烃沸点不同
+
+[共用条件 · QP 6]
+2 Crude oil is a complex mixture of hydrocarbon molecules.
+The hydrocarbon molecules in crude oil are separated by fractional distillation. Fractional distillation
+is used because the different hydrocarbon molecules in crude oil have different boiling points.
+
+[QP 6]
+(a) Explain why the hydrocarbon molecules in crude oil have different boiling points.
+… [2]
+
+[P2 评分标准 · MS 5]
+2(a) Different (hydrocarbon) molecules have different numbers of electrons 〔1〕
+so different strengths/numbers/amount of VdW/IMFs/id-id 〔1〕
+
+页图  pages/s18_21/qp06.png  pages/s18_21/ms05.png
+
+────────────────────────────────────────────────────────────────────
+s18_21/Q2(b)  |  9701/21 M/J 2018 Q2(b)  |  1 分
+考纲  14.1
+考法  裂化将长链烃转化为更有价值的小分子
+
+[共用条件 · QP 6]
+2 Crude oil is a complex mixture of hydrocarbon molecules.
+The hydrocarbon molecules in crude oil are separated by fractional distillation. Fractional distillation
+is used because the different hydrocarbon molecules in crude oil have different boiling points.
+
+[QP 6]
+(b) Some of the hydrocarbon molecules obtained from crude oil are processed further by cracking.
+Suggest why some hydrocarbon molecules are processed further by cracking.
+… [1]
+
+[P2 评分标准 · MS 5]
+2(b) Produces more useful/more valuable/higher demand substances/alkanes/alkenes 〔1〕
+
+页图  pages/s18_21/qp06.png  pages/s18_21/ms05.png
+
+────────────────────────────────────────────────────────────────────
+s18_21/Q2(c)(i)  |  9701/21 M/J 2018 Q2(c)(i)  |  1 分
+考纲  14.1
+考法  十二烷裂化得一份辛烷和两份乙烯
+
+[共用条件 · QP 6]
+2 Crude oil is a complex mixture of hydrocarbon molecules.
+The hydrocarbon molecules in crude oil are separated by fractional distillation. Fractional distillation
+is used because the different hydrocarbon molecules in crude oil have different boiling points.
+(c) Cracking one mole of dodecane, C₁₂H₂₆, produces two moles of ethene and one mole of another
+hydrocarbon molecule.
+
+[QP 6]
+(i) Write the equation for this cracking reaction.
+… [1]
+The ethene can be used in the production of poly(ethene).
+
+[P2 评分标准 · MS 5]
+2(c)(i) C12H26 → 2C2H4 + C8H18 〔1〕
+
+页图  pages/s18_21/qp06.png  pages/s18_21/ms05.png
+
+────────────────────────────────────────────────────────────────────
+s18_21/Q2(c)(ii)  |  9701/21 M/J 2018 Q2(c)(ii)  |  1 分
+考纲  20.1
+考法  乙烯转成聚乙烯应写加成聚合
+
+[共用条件 · QP 6]
+2 Crude oil is a complex mixture of hydrocarbon molecules.
+The hydrocarbon molecules in crude oil are separated by fractional distillation. Fractional distillation
+is used because the different hydrocarbon molecules in crude oil have different boiling points.
+(c) Cracking one mole of dodecane, C₁₂H₂₆, produces two moles of ethene and one mole of another
+hydrocarbon molecule.
+
+[QP 6]
+(ii) Give the full name of the process used to produce poly(ethene) from ethene.
+… [1]
+
+[P2 评分标准 · MS 5]
+2(c)(ii) addition polymerisation 〔1〕
+
+页图  pages/s18_21/qp06.png  pages/s18_21/ms05.png
+
+────────────────────────────────────────────────────────────────────
+s18_21/Q2(c)(iii)  |  9701/21 M/J 2018 Q2(c)(iii)  |  2 分
+考纲  20.1
+考法  回收聚合物节省填埋空间及原料
+
+[共用条件 · QP 6]
+2 Crude oil is a complex mixture of hydrocarbon molecules.
+The hydrocarbon molecules in crude oil are separated by fractional distillation. Fractional distillation
+is used because the different hydrocarbon molecules in crude oil have different boiling points.
+(c) Cracking one mole of dodecane, C₁₂H₂₆, produces two moles of ethene and one mole of another
+hydrocarbon molecule.
+
+[QP 7]
+(iii) Give two reasons why poly(ethene) should be reused or recycled rather than just thrown
+away.
+… [2]
+
+[P2 评分标准 · MS 6]
+2(c)(iii) two from 〔2〕
+save space in landfill
+avoid litter
+prevent eyesore
+non-biodegradable
+conserves non-renewable resources
+harmful incineration products
+harmful to wildlife
+
+页图  pages/s18_21/qp06.png  pages/s18_21/qp07.png  pages/s18_21/ms06.png
+
+────────────────────────────────────────────────────────────────────
+s18_21/Q2(c)(iv)  |  9701/21 M/J 2018 Q2(c)(iv)  |  2 分
+考纲  20.1
+考法  截取两个主链碳恢复双键画单体展开式
+
+[共用条件 · QP 6]
+2 Crude oil is a complex mixture of hydrocarbon molecules.
+The hydrocarbon molecules in crude oil are separated by fractional distillation. Fractional distillation
+is used because the different hydrocarbon molecules in crude oil have different boiling points.
+(c) Cracking one mole of dodecane, C₁₂H₂₆, produces two moles of ethene and one mole of another
+hydrocarbon molecule.
+
+[QP 7]
+(iv) Part of a polymer chain, produced by the same type of process as poly(ethene), is shown.
+COOCH₃ COOCH₃ COOCH₃
+CH₂ C CH₂ C CH₂ C
+CH₃ CH₃ CH₃
+Give the displayed formula of the monomer used to produce this polymer.
+[2]
+
+[P2 评分标准 · MS 6]
+2(c)(iv)
+correct monomer 〔1〕
+fully displayed 〔1〕
+
+页图  pages/s18_21/qp06.png  pages/s18_21/qp07.png  pages/s18_21/ms06.png
+
+────────────────────────────────────────────────────────────────────
+s18_21/Q3(a)(i)  |  9701/21 M/J 2018 Q3(a)(i)  |  2 分
+考纲  9.1
+考法  同周期核电荷增加屏蔽近似半径减小
+
+[共用条件 · QP 8]
+3 The elements in the third period exhibit periodicity in both their chemical and physical properties.
+(a) A graph of the atomic and ionic radii across the third period is shown.
+= atomic radius/nm = ionic radius/nm
+0.25
+0.20
+atomic or 0.15
+ionic radius
+/nm 0.10
+0.05
+0.00
+Na Na⁺ Mg Mg²⁺ Al Al³⁺ Si Si⁴⁺ P P³⁻ S S²⁻ Cl Cl⁻
+atoms and ions
+
+[QP 8]
+(i) Explain the decrease in atomic radius across the third period.
+… [2]
+
+[P2 评分标准 · MS 6]
+3(a)(i) increasing attraction between nucleus and (outer) electrons 〔1〕
+increasing nuclear charge with similar shielding/(electrons in) same (outer) shell 〔1〕
+
+页图  pages/s18_21/qp08.png  pages/s18_21/ms06.png
+
+────────────────────────────────────────────────────────────────────
+s18_21/Q3(a)(ii)  |  9701/21 M/J 2018 Q3(a)(ii)  |  1 分
+考纲  9.1
+考法  钠至硅形成阳离子失最外层半径缩小
+
+[共用条件 · QP 8]
+3 The elements in the third period exhibit periodicity in both their chemical and physical properties.
+(a) A graph of the atomic and ionic radii across the third period is shown.
+= atomic radius/nm = ionic radius/nm
+0.25
+0.20
+atomic or 0.15
+ionic radius
+/nm 0.10
+0.05
+0.00
+Na Na⁺ Mg Mg²⁺ Al Al³⁺ Si Si⁴⁺ P P³⁻ S S²⁻ Cl Cl⁻
+atoms and ions
+
+[QP 8]
+(ii) Explain why, for sodium to silicon, the ionic radii are less than the atomic radii.
+… [1]
+
+[P2 评分标准 · MS 6]
+3(a)(ii) (ions of Na to Si have) lost outer shell/outer electrons 〔1〕
+OR
+atoms have one more shell than (corresponding) ions
+OR
+effective nuclear charge is greater for the ion
+
+页图  pages/s18_21/qp08.png  pages/s18_21/ms06.png
+
+────────────────────────────────────────────────────────────────────
+s18_21/Q3(a)(iii)  |  9701/21 M/J 2018 Q3(a)(iii)  |  2 分
+考纲  9.1
+考法  磷至氯形成阴离子电子排斥增强半径增大
+
+[共用条件 · QP 8]
+3 The elements in the third period exhibit periodicity in both their chemical and physical properties.
+(a) A graph of the atomic and ionic radii across the third period is shown.
+= atomic radius/nm = ionic radius/nm
+0.25
+0.20
+atomic or 0.15
+ionic radius
+/nm 0.10
+0.05
+0.00
+Na Na⁺ Mg Mg²⁺ Al Al³⁺ Si Si⁴⁺ P P³⁻ S S²⁻ Cl Cl⁻
+atoms and ions
+
+[QP 8]
+(iii) Explain why, for phosphorus to chlorine, the ionic radii are greater than the atomic radii.
+… [2]
+
+[P2 评分标准 · MS 7]
+3(a)(iii) (P to Cl form ions by) gaining electrons (to the same outer shell/p sub-shell) 〔1〕
+Increased repulsion between electrons in same/outer shell/p sub-shell 〔1〕
+
+页图  pages/s18_21/qp08.png  pages/s18_21/ms07.png
+
+────────────────────────────────────────────────────────────────────
+s18_21/Q3(b)(i)  |  9701/21 M/J 2018 Q3(b)(i)  |  2 分
+考纲  1.4
+考法  铝失能量较高的三层哑铃轨道电子
+
+[共用条件 · QP 8]
+3 The elements in the third period exhibit periodicity in both their chemical and physical properties.
+(b) The first ionisation energies of the elements across the third period show a general increase.
+Aluminium and sulfur do not follow this general trend.
+
+[QP 8]
+(i) Explain why aluminium has a lower first ionisation energy than magnesium.
+… [2]
+
+[P2 评分标准 · MS 7]
+3(b)(i) (outer) electron removed from 3p subshell/orbital 〔1〕
+(3p) higher in energy/more shielded/further from the nucleus 〔1〕
+
+页图  pages/s18_21/qp08.png  pages/s18_21/ms07.png
+
+────────────────────────────────────────────────────────────────────
+s18_21/Q3(b)(ii)  |  9701/21 M/J 2018 Q3(b)(ii)  |  2 分
+考纲  1.4
+考法  硫的成对电子相斥使电离能低于磷
+
+[共用条件 · QP 8]
+3 The elements in the third period exhibit periodicity in both their chemical and physical properties.
+(b) The first ionisation energies of the elements across the third period show a general increase.
+Aluminium and sulfur do not follow this general trend.
+
+[QP 9]
+(ii) Explain why sulfur has a lower first ionisation energy than phosphorus.
+… [2]
+
+[P2 评分标准 · MS 7]
+3(b)(ii) (outer) electron for S is paired in a p orbital/S has a full p orbital 〔1〕
+causing (spin/electron) pair repulsion (which reduces attraction) 〔1〕
+
+页图  pages/s18_21/qp08.png  pages/s18_21/qp09.png  pages/s18_21/ms07.png
+
+────────────────────────────────────────────────────────────────────
+s18_21/Q3(c)(i)  |  9701/21 M/J 2018 Q3(c)(i)  |  3 分
+考纲  9.2
+考法  氯化物中元素氧化数随价电子数增加
+
+[共用条件 · QP 8, 9]
+3 The elements in the third period exhibit periodicity in both their chemical and physical properties.
+(c) The elements in the third period, from sodium to silicon, can react with chlorine to form chlorides.
+
+[QP 9]
+(i) State and explain the pattern of change of oxidation number which occurs to both chlorine
+and the different Period 3 elements when they react together.
+… [3]
+
+[P2 评分标准 · MS 7]
+3(c)(i) oxidation numbers/states of elements (Na-Si) increase from +1 to +4/by 1 every time 〔1〕
+increasing number of valence electrons/NaCl, MgCl2, AlCl3,SiCl4 /number of chlorines matches group number 〔1〕
+chlorine oxidation number/state –1 in all/stays the same 〔1〕
+
+页图  pages/s18_21/qp08.png  pages/s18_21/qp09.png  pages/s18_21/ms07.png
+
+────────────────────────────────────────────────────────────────────
+s18_21/Q3(c)(ii)  |  9701/21 M/J 2018 Q3(c)(ii)  |  2 分
+考纲  9.2
+考法  氯化钠只解离而四氯化硅水解生成盐酸
+
+[共用条件 · QP 8, 9]
+3 The elements in the third period exhibit periodicity in both their chemical and physical properties.
+(c) The elements in the third period, from sodium to silicon, can react with chlorine to form chlorides.
+
+[QP 9]
+(ii) Give the equations to show the reactions of sodium chloride and silicon(IV) chloride when
+separately added to water.
+sodium chloride …
+silicon(IV) chloride …
+[2]
+
+[P2 评分标准 · MS 7]
+3(c)(ii) NaCl → Na⁺ + Cl ⁻ 〔1〕
+SiCl4 + 2H2O → SiO2 + 4HCl 〔1〕
+
+页图  pages/s18_21/qp08.png  pages/s18_21/qp09.png  pages/s18_21/ms07.png
+
+────────────────────────────────────────────────────────────────────
+s18_21/Q3(c)(iii)  |  9701/21 M/J 2018 Q3(c)(iii)  |  2 分
+考纲  4.2
+考法  分别填写氯化钠离子晶格与分子共价结构
+
+[共用条件 · QP 8, 9]
+3 The elements in the third period exhibit periodicity in both their chemical and physical properties.
+(c) The elements in the third period, from sodium to silicon, can react with chlorine to form chlorides.
+
+[QP 9]
+(iii) Complete the table to describe the structure and bonding in sodium chloride and
+silicon(IV) chloride.
+structure bonding
+sodium chloride
+silicon(IV) chloride
+[2]
+
+[P2 评分标准 · MS 7]
+3(c)(iii) structure bonding 〔2〕
+sodium chloride giant/ionic ionic
+silicon(IV) chloride simple/molecular covalent
+
+页图  pages/s18_21/qp08.png  pages/s18_21/qp09.png  pages/s18_21/ms07.png
+
+────────────────────────────────────────────────────────────────────
+s18_21/Q4(a)(i)  |  9701/21 M/J 2018 Q4(a)(i)  |  1 分
+考纲  16.1
+考法  碘与碱反应黄色沉淀命名碘仿
+
+[共用条件 · QP 10]
+4 X is CH₃CH(OH)CH₂CH₃.
+(a) The reaction between X and alkaline aqueous iodine produces a yellow precipitate.
+
+[QP 10]
+(i) Give the name of the compound formed as a yellow precipitate in this reaction.
+… [1]
+
+[P2 评分标准 · MS 8]
+4(a)(i) Iodoform/triiodomethane 〔1〕
+
+页图  pages/s18_21/qp10.png  pages/s18_21/ms08.png
+
+────────────────────────────────────────────────────────────────────
+s18_21/Q4(a)(ii)  |  9701/21 M/J 2018 Q4(a)(ii)  |  1 分
+考纲  16.1
+考法  四碳醇中含甲基连羟基碳者为仲丁醇
+
+[共用条件 · QP 10]
+4 X is CH₃CH(OH)CH₂CH₃.
+(a) The reaction between X and alkaline aqueous iodine produces a yellow precipitate.
+
+[QP 10]
+(ii) Give the name of X.
+… [1]
+
+[P2 评分标准 · MS 8]
+4(a)(ii) butan-2-ol 〔1〕
+
+页图  pages/s18_21/qp10.png  pages/s18_21/ms08.png
+
+────────────────────────────────────────────────────────────────────
+s18_21/Q4(b)  |  9701/21 M/J 2018 Q4(b)  |  2 分
+考纲  13.4
+考法  排除仲丁醇后枚举三种丁醇
+
+[共用条件 · QP 10]
+4 X is CH₃CH(OH)CH₂CH₃.
+
+[QP 10]
+(b) There are three structural isomers of X that are alcohols.
+Draw the structures of these three isomers of X.
+[2]
+
+[P2 评分标准 · MS 8]
+4(b) CH3CH2CH2CH2OH 〔2〕
+(CH3)3COH
+(CH3)2CHCH2OH
+
+页图  pages/s18_21/qp10.png  pages/s18_21/ms08.png
+
+────────────────────────────────────────────────────────────────────
+s18_21/Q4(c)(i)  |  9701/21 M/J 2018 Q4(c)(i)  |  1 分
+考纲  16.1
+考法  仲丁醇失氢成酮判氧化反应
+
+[共用条件 · QP 10]
+4 X is CH₃CH(OH)CH₂CH₃.
+(c) Two reactions of X are shown.
+reaction 1
+CH₃CH(OH)CH₂CH₃ CH₃COCH₂CH₃
+X
+reaction 2
+C₄H₈
+
+[QP 10]
+(i) Identify the type of reaction involved in reaction 1.
+… [1]
+
+[P2 评分标准 · MS 8]
+4(c)(i) oxidation/redox 〔1〕
+
+页图  pages/s18_21/qp10.png  pages/s18_21/ms08.png
+
+────────────────────────────────────────────────────────────────────
+s18_21/Q4(c)(ii)  |  9701/21 M/J 2018 Q4(c)(ii)  |  1 分
+考纲  16.1
+考法  选酸化重铬酸钾氧化仲丁醇
+
+[共用条件 · QP 10]
+4 X is CH₃CH(OH)CH₂CH₃.
+(c) Two reactions of X are shown.
+reaction 1
+CH₃CH(OH)CH₂CH₃ CH₃COCH₂CH₃
+X
+reaction 2
+C₄H₈
+
+[QP 10]
+(ii) Identify the reagents for reaction 1.
+… [1]
+
+[P2 评分标准 · MS 8]
+4(c)(ii) acidified/H⁺ 〔1〕
+AND
+potassium/sodium dichromate((VI)) or formulae
+
+页图  pages/s18_21/qp10.png  pages/s18_21/ms08.png
+
+────────────────────────────────────────────────────────────────────
+s18_21/Q4(c)(iii)  |  9701/21 M/J 2018 Q4(c)(iii)  |  3 分
+考纲  16.1
+考法  脱水生成一丁烯及顺反两种二丁烯
+
+[共用条件 · QP 10]
+4 X is CH₃CH(OH)CH₂CH₃.
+(c) Two reactions of X are shown.
+reaction 1
+CH₃CH(OH)CH₂CH₃ CH₃COCH₂CH₃
+X
+reaction 2
+C₄H₈
+
+[QP 11]
+(iii) Reaction 2 can be carried out by passing the vapour of X over hot aluminium oxide.
+The product of reaction 2, C₄H₈, is actually a mixture of three isomers.
+Give the full names of the three isomers formed by reaction 2.
+1 …
+2 …
+3 …
+[3]
+
+[P2 评分标准 · MS 8]
+4(c)(iii) In any order:
+but-1-ene 〔1〕
+but-2-ene 〔1〕
+cis/Z- AND trans/E- 〔1〕
+
+页图  pages/s18_21/qp10.png  pages/s18_21/qp11.png  pages/s18_21/ms08.png
+
+────────────────────────────────────────────────────────────────────
+s18_21/Q4(d)(i)  |  9701/21 M/J 2018 Q4(d)(i)  |  4 分
+考纲  14.2
+考法  双键向氢画箭再由溴离子进攻三级正碳
+
+[共用条件 · QP 10, 11]
+4 X is CH₃CH(OH)CH₂CH₃.
+(d) The reaction of methylpropene, (CH₃)₂CCH₂, with hydrogen bromide, HBr, produces a mixture
+of two halogenoalkanes.
+One of the halogenoalkanes, 2‑bromo‑2‑methylpropane, is formed as the major product while
+1‑bromo‑2‑methylpropane is formed in small quantities.
+
+[QP 11]
+(i) Complete the mechanism to show the reaction of methylpropene with HBr to form the
+major product.
+Include the structure of the intermediate and all necessary charges, dipoles, lone pairs
+and curly arrows. The structure of 2‑bromo‑2‑methylpropane is not required.
+CH₃ H
+H₃C C C H 2-bromo-2-methylpropane
+H
+Br
+[4]
+
+[P2 评分标准 · MS 9]
+4(d)(i) CH₃ H CH CH H
+₃ H 3
+H₃C C C H ⁺ 2-bromomethyl
+H₃C C C H Hpropene ₃C C C H
++
+H Br H
+Hδ+ -
+Br
+Brδ−
+〔1〕
+curly arrow from C=C to H
+correct dipole on HBr and curly arrow from bond of HBr to Br 〔1〕
+tertiary intermediate cation 〔1〕
+Br⁻ with curly arrow from lone pair 〔1〕
+
+页图  pages/s18_21/qp10.png  pages/s18_21/qp11.png  pages/s18_21/ms09.png
+
+────────────────────────────────────────────────────────────────────
+s18_21/Q4(d)(ii)  |  9701/21 M/J 2018 Q4(d)(ii)  |  2 分
+考纲  14.2
+考法  三级碳正离子受烷基供电子更稳定
+
+[共用条件 · QP 10, 11]
+4 X is CH₃CH(OH)CH₂CH₃.
+(d) The reaction of methylpropene, (CH₃)₂CCH₂, with hydrogen bromide, HBr, produces a mixture
+of two halogenoalkanes.
+One of the halogenoalkanes, 2‑bromo‑2‑methylpropane, is formed as the major product while
+1‑bromo‑2‑methylpropane is formed in small quantities.
+
+[QP 11]
+(ii) Explain why 2‑bromo‑2‑methylpropane is the major product of this reaction.
+… [2]
+
+[P2 评分标准 · MS 9]
+4(d)(ii) (carbo)cation/tertiary ion/tertiary intermediate (more) stable (than primary) 〔1〕
+due to electron-releasing/(positive) inductive effect of more alkyl/methyl groups 〔1〕
+
+页图  pages/s18_21/qp10.png  pages/s18_21/qp11.png  pages/s18_21/ms09.png

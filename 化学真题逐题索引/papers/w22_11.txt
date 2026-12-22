@@ -1,0 +1,783 @@
+9701/11 O/N 2022  |  P1  |  40 marks on QP
+QP  pdf/9701_w22_qp_11.pdf
+MS  pdf/9701_w22_ms_11.pdf
+题卷与 MS 由 PDF 文本层转写。结构式、弯箭头、上下标、分式、图谱及表格位置请核对页图。
+页码从 1 开始。页图路径相对索引根目录。〔数字〕为 MS 分值栏，题面分数保留原印刷值。
+
+────────────────────────────────────────────────────────────────────
+w22_11/Q1  |  9701/11 O/N 2022 Q1  |  1 分
+考纲  2.2
+考法  指定微粒数按物质的量比较
+
+[QP 2]
+1 Which sample contains the same number of the named species as the number of molecules in
+35.5g of chlorine?
+A atoms in 16g of sulfur
+B atoms in 23g of sodium
+C ions in 74.5g of potassium chloride
+D molecules in 88g of carbon dioxide
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/w22_11/qp02.png  pages/w22_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w22_11/Q2  |  9701/11 O/N 2022 Q2  |  1 分
+考纲  2.4
+考法  丙烯与四碳烃混燃分别求耗氧
+
+[QP 2]
+2 Mixture R consists of one mole of C3H6 and one mole of C4H6.
+What is the minimum number of moles of oxygen molecules needed for complete combustion of
+mixture R?
+A 6.5 B 7 C 10 D 20
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/w22_11/qp02.png  pages/w22_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w22_11/Q3  |  9701/11 O/N 2022 Q3  |  1 分
+考纲  1.3
+考法  碳基态最低能轨道为球形
+
+[QP 2]
+3 Which statement about the electrons in a ground state carbon atom is correct?
+A Electrons are present in four different energy levels.
+B There are more electrons in p orbitals than there are in s orbitals.
+C The occupied orbital of highest energy is spherical.
+D The occupied orbital of lowest energy is spherical.
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/w22_11/qp02.png  pages/w22_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w22_11/Q4  |  9701/11 O/N 2022 Q4  |  1 分
+考纲  1.4
+考法  硫第六至第七电离进入内层
+
+[QP 2]
+4 For the element sulfur, which pair of ionisation energies has the largest difference between them?
+A third and fourth ionisation energies
+B fourth and fifth ionisation energies
+C fifth and sixth ionisation energies
+D sixth and seventh ionisation energies
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/w22_11/qp02.png  pages/w22_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w22_11/Q5  |  9701/11 O/N 2022 Q5  |  1 分
+考纲  13.3
+考法  多重键各计一根西格玛键别漏碳氢
+
+[QP 2]
+5 How many σ bonds are present in one H–C≡C–C(CH3)=CH(CH3) molecule?
+A 5 B 11 C 13 D 16
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/w22_11/qp02.png  pages/w22_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w22_11/Q6  |  9701/11 O/N 2022 Q6  |  1 分
+考纲  3.7
+考法  二氧化碳成键电子等于孤对电子
+
+[QP 2]
+6 Which molecule has an equal number of bonding electrons and lone-pair electrons?
+A BH3 B CO2 C F2O D SO2
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/w22_11/qp02.png  pages/w22_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w22_11/Q7  |  9701/11 O/N 2022 Q7  |  1 分
+考纲  4.2
+考法  固体熔点溶解性反推晶体类型
+
+[QP 3]
+7 The table shows properties of four solids held together by different types of bonding.
+Which row correctly describes the properties of a solid with a giant covalent structure?
+melting point solubility in
+polar solvents
+A high insoluble
+B high soluble
+C low insoluble
+D low soluble
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/w22_11/qp03.png  pages/w22_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w22_11/Q8  |  9701/11 O/N 2022 Q8  |  1 分
+考纲  2.4
+考法  碳酸盐加过量酸由气体量推钙盐
+
+[QP 3]
+8 The carbonate of an s-block element is reacted with an excess of hydrochloric acid.
+0.833g of the carbonate releases 200cm³ of gas, measured under room conditions.
+What is the identity of the metal carbonate?
+A Na2CO3 B K2CO3 C MgCO3 D CaCO3
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/w22_11/qp03.png  pages/w22_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w22_11/Q9  |  9701/11 O/N 2022 Q9  |  1 分
+考纲  5.2
+考法  三氯化磷再氯化用生成焓差
+
+[QP 3]
+9 The enthalpy changes of formation, , of both PCl3 and PCl5 are exothermic.
+PCl3 reacts with chlorine.
+PCl3(l) + Cl2(g) → PCl5(s) = –124kJmol⁻¹
+Which pair of statements is correct?
+statement 1 statement 2
+A is less negative than The Cl₂ bond energy is needed in calculating
+(PCl₅). from enthalpies of formation.
+B is more negative than The Cl₂ bond energy is needed in calculating
+(PCl₅). from enthalpies of formation.
+C is less negative than The Cl₂ bond energy is not needed in calculating
+(PCl₅). from enthalpies of formation.
+D is more negative than The Cl₂ bond energy is not needed in calculating
+(PCl₅). from enthalpies of formation.
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/w22_11/qp03.png  pages/w22_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w22_11/Q10  |  9701/11 O/N 2022 Q10  |  1 分
+考纲  5.1
+考法  混合量热按中和水物质的量换算
+
+[QP 4]
+10 A student mixes 25.0cm³ of 0.350moldm⁻³ sodium hydroxide solution with 25.0cm³ of
+0.350moldm⁻³ hydrochloric acid. The temperature increases by 2.5°C. No heat is lost to the
+surroundings.
+The final mixture has a specific heat capacity of 4.2Jcm⁻³K⁻¹.
+What is the molar enthalpy change for the reaction?
+A –150kJmol⁻¹
+B –60kJmol⁻¹
+C –30kJmol⁻¹
+D –0.15kJmol⁻¹
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/w22_11/qp04.png  pages/w22_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w22_11/Q11  |  9701/11 O/N 2022 Q11  |  1 分
+考纲  6.1
+考法  铵根转硝酸根氮氧化数升八
+
+[QP 4]
+11 Ammonium ions are converted into nitrate ions by bacteria.
+What is the change in the oxidation number of nitrogen?
+A –6 B +6 C +8 D +9
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/w22_11/qp04.png  pages/w22_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w22_11/Q12  |  9701/11 O/N 2022 Q12  |  1 分
+考纲  6.1
+考法  重铬酸根氧化过氧化氢核对电荷
+
+[QP 4]
+12 Sodium dichromate(VI), Na2Cr2O7, reacts with hydrogen peroxide, H2O2, producing Cr³⁺ ions,
+water and oxygen.
+What is the correctly balanced ionic equation for this reaction?
+A Cr2O7²⁻ + 2H⁺ + H2O2 → 2Cr³⁺ + 2H2O + 4O2
+B Cr2O7²⁻ + 8H⁺ + 3H2O2 → 2Cr³⁺ + 7H2O + 3O2
+C Cr2O7²⁻ + 8H⁺ + 6H2O2 → 2Cr³⁺ + 10H2O + 6O2
+D Cr2O7²⁻ + 14H⁺ + 3H2O2 → 2Cr³⁺ + 7H2O + 3O2
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/w22_11/qp04.png  pages/w22_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w22_11/Q13  |  9701/11 O/N 2022 Q13  |  1 分
+考纲  7.1
+考法  由温压改变后移动方向反选方程
+
+[QP 4]
+13 In which equilibrium reaction is the position of equilibrium moved to the right-hand side by
+increasing the temperature and also by decreasing the pressure?
+A H2(g) + CO2(g) H2O(g) + CO(g) ∆H = 40kJmol⁻¹
+B N2O4(g) 2NO2(g) ∆H = 58kJmol⁻¹
+C 2SO2(g) + O2(g) 2SO3(g) ∆H = –197kJmol⁻¹
+D 2HI(g) H2(g) + I2(g) ∆H = –10kJmol⁻¹
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/w22_11/qp04.png  pages/w22_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w22_11/Q14  |  9701/11 O/N 2022 Q14  |  1 分
+考纲  7.1
+考法  乙烯水合平衡分压代入核对单位
+
+[QP 5]
+14 Ethanol is produced industrially by reacting ethene and steam.
+C2H4(g) + H2O(g) C2H5OH(g)
+Kp has a value of 1.8 × 10⁻⁵ and the partial pressures of the reactants at equilibrium are shown.
+reactant partial pressure
+/kPa
+ethene 4.8 × 10³
+steam 2.8 × 10³
+Which row is correct?
+partial pressure
+of ethanol at units of Kp
+equilibrium/kPa
+A 2.42 × 10² kPa⁻¹
+B 2.42 × 10² kPa
+C 7.47 × 10¹¹ kPa⁻¹
+D 7.47 × 10¹¹ kPa
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/w22_11/qp05.png  pages/w22_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w22_11/Q15  |  9701/11 O/N 2022 Q15  |  1 分
+考纲  8.1
+考法  过量镁与酸速率下降因酸耗尽
+
+[QP 5]
+15 A large excess of magnesium ribbon is added to dilute hydrochloric acid and the volume of
+hydrogen gas produced is measured as the reaction proceeds. The reaction is exothermic.
+The results are shown.
+R
+total
+volume Q
+/cm³
+P
+time/s
+Which row explains the changes in the rate of reaction between points P and Q and between
+points Q and R?
+between points P and Q between points Q and R
+A the reaction temperature is increasing the acid concentration is falling
+B the reaction temperature is increasing the magnesium has been used up
+C magnesium’s surface area is decreasing the acid concentration is falling
+D magnesium’s surface area is decreasing the magnesium has been used up
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/w22_11/qp05.png  pages/w22_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w22_11/Q16  |  9701/11 O/N 2022 Q16  |  1 分
+考纲  8.2
+考法  能量分布图从横轴读活化能
+
+[QP 6]
+16 Measurements are made to determine the activation energy, Ea, of a reaction.
+The diagram shows Ea on the Boltzmann distribution at temperature T1.
+number of
+molecules
+0
+0 Ea
+energy
+Measurements are then made at a higher temperature, T2.
+Which diagram correctly shows the Boltzmann distribution and Ea at T2?
+A B
+number of number of
+molecules molecules
+0 0
+0 Ea 0 Ea
+energy energy
+C D
+number of number of
+molecules molecules
+0 0
+0 Ea 0 Ea
+energy energy
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/w22_11/qp06.png  pages/w22_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w22_11/Q17  |  9701/11 O/N 2022 Q17  |  1 分
+考纲  9.2
+考法  熔融导电区分氯化钠和四氯化硅
+
+[QP 7]
+17 The electrical conductivities of two compounds, Y and Z, are shown.
+for Y for Z
+conductivity of the compound good does not
+in the liquid state conduct
+conductivity of the mixture obtained good good
+by adding the compound to water
+What are compounds Y and Z?
+Y Z
+A Al2O3 SiCl4
+B NaCl Al2O3
+C NaCl SiCl4
+D SiCl4 Al2O3
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/w22_11/qp07.png  pages/w22_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w22_11/Q18  |  9701/11 O/N 2022 Q18  |  1 分
+考纲  1.1
+考法  硫离子多一层钠离子大于镁离子
+
+[QP 7]
+18 Which row describes the relative sizes of the ionic radii of Na⁺, Mg²⁺ and S²⁻?
+smallest largest
+A Na⁺ Mg²⁺ S²⁻
+B Mg²⁺ Na⁺ S²⁻
+C S²⁻ Na⁺ Mg²⁺
+D S²⁻ Mg²⁺ Na⁺
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/w22_11/qp07.png  pages/w22_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w22_11/Q19  |  9701/11 O/N 2022 Q19  |  1 分
+考纲  10.1
+考法  氧化钡入水所得溶液碱性最强
+
+[QP 7]
+19 The oxides BaO, CaO, MgO and SrO all produce alkaline solutions when added to water.
+Which oxide produces the saturated solution with the highest pH?
+A BaO B CaO C MgO D SrO
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/w22_11/qp07.png  pages/w22_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w22_11/Q20  |  9701/11 O/N 2022 Q20  |  1 分
+考纲  10.1
+考法  热分解温度与溶解度沿族分别比较
+
+[QP 7]
+20 Which row is correct?
+the temperature needed to the solubility of
+decompose Group 2 metal nitrates Group 2 sulfates
+A decreases down the group decreases down the group
+B decreases down the group increases down the group
+C increases down the group increases down the group
+D increases down the group decreases down the group
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/w22_11/qp07.png  pages/w22_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w22_11/Q21  |  9701/11 O/N 2022 Q21  |  1 分
+考纲  11.2
+考法  卤素与碘化钾反应识别置换
+
+[QP 8]
+21 Which statement about Group 17 elements and compounds is correct?
+A Sodium chloride produces chlorine when reacted with concentrated sulfuric acid.
+B Sodium chloride produces chlorine when reacted with bromine.
+C Sodium bromide produces bromine when reacted with concentrated sulfuric acid.
+D Sodium bromide produces bromine when reacted with iodine in aqueous potassium iodide.
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/w22_11/qp08.png  pages/w22_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w22_11/Q22  |  9701/11 O/N 2022 Q22  |  1 分
+考纲  11.4
+考法  氯气通热碱按计量求产物浓度
+
+[QP 8]
+22 Chlorine is bubbled through 100cm³ of hot 4.0moldm⁻³ sodium hydroxide until the reaction is
+complete.
+6NaOH(aq) + xCl2(aq) → yNaCl(aq) + zNaClO3(aq) + 3H2O(l)
+Which row is correct?
+[Na⁺](aq) after
+x reaction/moldm⁻³
+A 3 4.0
+B 3 less than 4.0
+C 6 4.0
+D 6 less than 4.0
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/w22_11/qp08.png  pages/w22_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w22_11/Q23  |  9701/11 O/N 2022 Q23  |  1 分
+考纲  12.1
+考法  区分氨孤对和铵离子形成后的键
+
+[QP 8]
+23 Which statement about ammonia or the ammonium ion is correct?
+A Ammonia gas is produced when an aqueous solution containing the ammonium ion is
+reacted with a strong acid.
+B Silver iodide is soluble in a concentrated aqueous solution of ammonia.
+C The ammonium ion has the same number of electrons as a methane molecule.
+D The square planar ammonium ion contains a dative covalent bond.
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/w22_11/qp08.png  pages/w22_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w22_11/Q24  |  9701/11 O/N 2022 Q24  |  1 分
+考纲  12.1
+考法  一氧化氮再氧化完成催化循环
+
+[QP 8]
+24 Sulfur dioxide can be catalytically oxidised by an oxide of nitrogen in the atmosphere.
+Which reaction shows how the catalyst is reformed?
+A N2 + 2O2 2NO2
+B 4NH3 + 5O2 → 4NO + 6H2O
+C N2 + O2 → 2NO
+D NO + ½O₂ → NO2
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/w22_11/qp08.png  pages/w22_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w22_11/Q25  |  9701/11 O/N 2022 Q25  |  1 分
+考纲  9.2
+考法  周期氧化物与试剂反应逐个计数
+
+[QP 9]
+25 Separate 1.0g samples of Na2O, MgO, Al2O3, SiO2, NaCl, MgCl2, Al2Cl6 and SiCl4 are added to
+separate beakers containing water and stirred.
+The number of beakers containing a white solid is Q.
+An excess of NaOH(aq) is then added to each beaker and stirred.
+The number of beakers now containing a white solid is R.
+Which row is correct?
+Q R
+A 3 2
+B 3 3
+C 4 3
+D 4 4
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/w22_11/qp09.png  pages/w22_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w22_11/Q26  |  9701/11 O/N 2022 Q26  |  1 分
+考纲  13.4
+考法  醇同分异构须同分子式不同连接
+
+[QP 9]
+26 Which pair of alcohols are isomers of each other?
+A butan-1-ol and 2,2-dimethylpropan-1-ol
+B butan-2-ol and 2-methylpropan-2-ol
+C pentan-1-ol and 2-methylpropan-2-ol
+D propan-2-ol and 2-methylpropan-2-ol
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/w22_11/qp09.png  pages/w22_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w22_11/Q27  |  9701/11 O/N 2022 Q27  |  1 分
+考纲  13.4
+考法  支链己醇逐碳排除相同甲基得两手性点
+
+[QP 9]
+27 How many chiral carbon atoms are there in one molecule of 2,2,4,5-tetramethylhexan-3-ol?
+A 1 B 2 C 3 D 4
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/w22_11/qp09.png  pages/w22_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w22_11/Q28  |  9701/11 O/N 2022 Q28  |  1 分
+考纲  13.2 · 6.1 · 14.2
+考法  丙烯加溴时碳升价溴降价属氧化还原
+
+[QP 9]
+28 Which pair of reagents react together in a redox reaction?
+A CH3CHCH2 + Br2
+B CH3CH2CH2OH + concentrated H3PO4
+C CH3COCH3 + HCN
+D HCO2C2H5 + dilute H2SO4
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/w22_11/qp09.png  pages/w22_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w22_11/Q29  |  9701/11 O/N 2022 Q29  |  1 分
+考纲  21.1 · 18.2 · 14.2 · 16.1
+考法  内酯水解双键成二醇共六活泼氢
+
+[QP 10]
+29 The structure of santonin is shown.
+santonin
+CH₃
+O CH3
+CH₃ O
+O
+Santonin is first treated with warm dilute H2SO4. The product of this reaction is treated with cold
+dilute acidified KMnO4. A final product, Q, is obtained.
+How many atoms of hydrogen in each molecule of product Q will react with sodium metal?
+A 2 B 4 C 5 D 6
+
+[P1 官方答案 · MS 3]
+D
+
+页图  pages/w22_11/qp10.png  pages/w22_11/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w22_11/Q30  |  9701/11 O/N 2022 Q30  |  1 分
+考纲  21.1 · 15.1 · 16.1
+考法  由溴丙烷按限定步骤选择目标物
+
+[QP 10]
+30 Compound R can be formed from 1-bromopropane using a nucleophilic substitution reaction
+followed by an oxidation reaction.
+What is the identity of R?
+A propanoic acid
+B propanone
+C propylamine
+D propyl ethanoate
+
+[P1 官方答案 · MS 3]
+A
+
+页图  pages/w22_11/qp10.png  pages/w22_11/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w22_11/Q31  |  9701/11 O/N 2022 Q31  |  1 分
+考纲  17.1 · 16.1
+考法  乳酸使重铬酸盐变绿丙酮酸与羰基试剂沉淀
+
+[QP 10]
+31 Three colourless liquids with the following formulae are contained in separate unlabelled bottles.
+CH3CH2CO2H CH3CH(OH)CO2H CH3COCO2H
+Which two tests, carried out on separate samples of each liquid, will successfully identify each
+liquid?
+test 1 test 2
+A NaHCO3 2,4-DNPH reagent
+B NaHCO3 Tollens’ reagent
+C warm acidified dichromate 2,4-DNPH reagent
+D warm acidified dichromate Tollens’ reagent
+
+[P1 官方答案 · MS 3]
+C
+
+页图  pages/w22_11/qp10.png  pages/w22_11/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w22_11/Q32  |  9701/11 O/N 2022 Q32  |  1 分
+考纲  18.2
+考法  二酯反推仲醇与非平面六元环
+
+[QP 11]
+32 An alcohol, X, reacts with a dicarboxylic acid, Y, to form a double ester, Z.
+The diagram shows the structure of the ester.
+Z
+O O
+O O
+Which row about the reactants forming ester Z is correct?
+the class of the shape of
+alcohol X the ring in Y
+A secondary non-planar
+B secondary planar
+C tertiary non-planar
+D tertiary planar
+
+[P1 官方答案 · MS 3]
+A
+
+页图  pages/w22_11/qp11.png  pages/w22_11/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w22_11/Q33  |  9701/11 O/N 2022 Q33  |  1 分
+考纲  17.1
+考法  碘仿黄沉淀为三碘甲烷
+
+[QP 11]
+33 W reacts with alkaline I2(aq) to form a yellow precipitate and CH3CH2CO2⁻ ions.
+Which row identifies W and the yellow precipitate?
+identity of W identity of
+yellow precipitate
+A butanone CHI3
+B butanone CH3I
+C propanone CHI3
+D propanone CH3I
+
+[P1 官方答案 · MS 3]
+A
+
+页图  pages/w22_11/qp11.png  pages/w22_11/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w22_11/Q34  |  9701/11 O/N 2022 Q34  |  1 分
+考纲  17.1 · 19.2
+考法  氰根碳攻乙醛羰基电子移向氧
+
+[QP 11]
+34 Ethanal reacts with hydrogen cyanide in the presence of KCN to produce a hydroxynitrile.
+What is the first step in the mechanism of this reaction?
+A B C D
+δ– δ– δ– δ– +
+O O O O H
+δ⁺C CN⁻ δ⁺C δ⁺C δ⁺C
+H₃C H H₃C H H₃C H H₃C H
+CN⁻ –
+CN
+
+[P1 官方答案 · MS 3]
+B
+
+页图  pages/w22_11/qp11.png  pages/w22_11/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w22_11/Q35  |  9701/11 O/N 2022 Q35  |  1 分
+考纲  13.4
+考法  含羟基烯烃位置顺反手性合并计数
+
+[QP 12]
+35 Structural isomerism and stereoisomerism should be considered when answering this question.
+How many isomeric compounds with molecular formula C5H6O4 contain two –CO2H groups and
+one C=C double bond?
+A 5 B 6 C 7 D 8
+
+[P1 官方答案 · MS 3]
+C
+
+页图  pages/w22_11/qp12.png  pages/w22_11/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w22_11/Q36  |  9701/11 O/N 2022 Q36  |  1 分
+考纲  18.2
+考法  由乙酸酯化前后分子式扣除净增量
+
+[QP 12]
+36 Compound X reacts with ethanoic acid in the presence of an H⁺ catalyst to produce the
+compound shown.
+O H H O
+H₃C C C C O C CH₃
+H H
+What is the molecular formula of compound X?
+A C2H4O B C2H6O2 C C4H8O D C4H8O2
+
+[P1 官方答案 · MS 3]
+D
+
+页图  pages/w22_11/qp12.png  pages/w22_11/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w22_11/Q37  |  9701/11 O/N 2022 Q37  |  1 分
+考纲  15.1
+考法  溴丙烷热乙醇碱消去生成丙烯
+
+[QP 12]
+37 2-bromopropane reacts with hot ethanolic sodium hydroxide.
+Which substance is the major product of this reaction?
+A propan-1-ol
+B propan-2-ol
+C 2-hydroxypropene
+D propene
+
+[P1 官方答案 · MS 3]
+D
+
+页图  pages/w22_11/qp12.png  pages/w22_11/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w22_11/Q38  |  9701/11 O/N 2022 Q38  |  1 分
+考纲  21.1 · 19.2 · 18.2
+考法  丙腈和丙酸乙酯一步水解得丙酸
+
+[QP 12]
+38 Which compounds can be used to make Y in a single-step reaction?
+Y
+O
+OH
+1 propanenitrile
+2 ethanenitrile
+3 propyl ethanoate
+4 ethyl propanoate
+A 1 and 3 B 1 and 4 C 2 and 3 D 2 and 4
+
+[P1 官方答案 · MS 3]
+B
+
+页图  pages/w22_11/qp12.png  pages/w22_11/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w22_11/Q39  |  9701/11 O/N 2022 Q39  |  1 分
+考纲  20.1
+考法  顺式聚丁二烯双键两侧主链同向
+
+[QP 13]
+39 The monomer buta-1,3-diene can undergo addition polymerisation in various ways. Two of the
+polymers that can be made are called cis-poly(buta-1,3-diene) and trans-poly(buta-1,3-diene). In
+these names cis and trans have their usual meanings.
+What is the structure of the repeat unit of cis-poly(buta-1,3-diene)?
+A B C D
+n n n n
+
+[P1 官方答案 · MS 3]
+C
+
+页图  pages/w22_11/qp13.png  pages/w22_11/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w22_11/Q40  |  9701/11 O/N 2022 Q40  |  1 分
+考纲  22.2
+考法  质谱同位素峰相对丰度推组成
+
+[QP 13]
+40 In the mass spectrum of a compound, Z, the relative abundances of the M and M+1 peaks are in
+the ratio 13:1.
+What is compound Z?
+A butyl butanoate
+B hexan-3-one
+C 2,2,3-trimethylhexane
+D 3,3-dimethylpentan-1-ol
+
+[P1 官方答案 · MS 3]
+D
+
+页图  pages/w22_11/qp13.png  pages/w22_11/ms03.png

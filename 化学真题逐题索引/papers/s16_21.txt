@@ -1,0 +1,926 @@
+9701/21 M/J 2016  |  P2  |  60 marks on QP
+QP  pdf/9701_s16_qp_21.pdf
+MS  pdf/9701_s16_ms_21.pdf
+题卷与 MS 由 PDF 文本层转写。结构式、弯箭头、上下标、分式、图谱及表格位置请核对页图。
+页码从 1 开始。页图路径相对索引根目录。〔数字〕为 MS 分值栏，题面分数保留原印刷值。
+
+────────────────────────────────────────────────────────────────────
+s16_21/Q1(a)  |  9701/21 M/J 2016 Q1(a)  |  4 分
+考纲  1.1
+考法  核子数等于质子和中子数之和
+
+[QP 2]
+1 (a) Complete the table to show the composition and identity of some atoms and ions.
+name of nucleon atomic number of number of number of overall
+element number number protons neutrons electrons charge
+lithium 6 3 … … … +1
+oxygen … … … 9 10 …
+… 54 26 26 … 24 …
+… … … 17 18 … 0
+[4]
+
+[P2 评分标准 · MS 2]
+1 (a) name of nucleon atomic no. of no. of no. of overall
+element no. no. protons neutrons electrons charge
+lithium 6 3 3 3 2 +1 [1]
+[1] [4]
+oxygen 17 8 8 9 10 –2
+iron 54 26 26 28 24 +2 [1]
+chlorine 35 17 17 18 17 0 [1]
+
+页图  pages/s16_21/qp02.png  pages/s16_21/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s16_21/Q1(b)  |  9701/21 M/J 2016 Q1(b)  |  3 分
+考纲  1.1
+考法  中子直行带电粒子反向偏转电子偏转大
+
+[QP 2]
+(b) Beams of protons, neutrons and electrons behave differently in an electric field due to their
+differing properties.
+The diagram shows the path of a beam of electrons in an electric field.
+Add and label lines to represent the paths of beams of protons and neutrons in the same field.
+electron beam
+[3]
+
+[P2 评分标准 · MS 2]
+(b) line straight on labelled ‘neutrons’ [1]
+line (curving) up labelled ‘protons’ [1] [3]
+proton line clearly shows less (overall) deflection than electron curve [1]
+
+页图  pages/s16_21/qp02.png  pages/s16_21/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s16_21/Q1(c)(i)  |  9701/21 M/J 2016 Q1(c)(i)  |  1 分
+考纲  1.4
+考法  第六到第七电离能突跃判第十六族
+
+[共用条件 · QP 3]
+(c) The fifth to eighth ionisation energies of three elements in the third period of the Periodic Table
+are given. The symbols used for reference are not the actual symbols of the elements.
+ionisation energies, kJ mol⁻¹
+fifth sixth seventh eighth
+X 6274 21 269 25 398 29 855
+Y 7012 8496 27 107 31 671
+Z 6542 9362 11 018 33 606
+
+[QP 3]
+(i) State and explain the group number of element Y.
+group number …
+explanation …
+[1]
+
+[P2 评分标准 · MS 2]
+(c) (i) Group 16/6/VI
+AND [1] [1]
+Big (owtte) increase/big difference/big gap/big jump/jump in increase/jump in difference after 6th IE
+
+页图  pages/s16_21/qp03.png  pages/s16_21/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s16_21/Q1(c)(ii)  |  9701/21 M/J 2016 Q1(c)(ii)  |  2 分
+考纲  1.4
+考法  同周期电子层不变核吸引增强
+
+[共用条件 · QP 3]
+(c) The fifth to eighth ionisation energies of three elements in the third period of the Periodic Table
+are given. The symbols used for reference are not the actual symbols of the elements.
+ionisation energies, kJ mol⁻¹
+fifth sixth seventh eighth
+X 6274 21 269 25 398 29 855
+Y 7012 8496 27 107 31 671
+Z 6542 9362 11 018 33 606
+
+[QP 3]
+(ii) State and explain the general trend in first ionisation energies across the third period.
+… [2]
+
+[P2 评分标准 · MS 2]
+(ii) increases (across period) due to increasing attraction (of nucleus for electrons) [1]
+due to increasing nuclear charge/atomic/proton number AND [1] [2]
+constant/similar shielding/same (outer/number of) shell/energy level
+
+页图  pages/s16_21/qp03.png  pages/s16_21/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s16_21/Q1(c)(iii)  |  9701/21 M/J 2016 Q1(c)(iii)  |  2 分
+考纲  1.4
+考法  成对电子相斥使首次电离能偏低
+
+[共用条件 · QP 3]
+(c) The fifth to eighth ionisation energies of three elements in the third period of the Periodic Table
+are given. The symbols used for reference are not the actual symbols of the elements.
+ionisation energies, kJ mol⁻¹
+fifth sixth seventh eighth
+X 6274 21 269 25 398 29 855
+Y 7012 8496 27 107 31 671
+Z 6542 9362 11 018 33 606
+
+[QP 3]
+(iii) Explain why the first ionisation energy of element Y is less than that of element X.
+… [2]
+
+[P2 评分标准 · MS 2]
+(iii) electron (pair) repulsion [1] [2]
+(Y has a) pair of electrons in a (3)p orbital/a (3)p orbital is full ORA [1]
+
+页图  pages/s16_21/qp03.png  pages/s16_21/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s16_21/Q1(c)(iv)  |  9701/21 M/J 2016 Q1(c)(iv)  |  1 分
+考纲  1.3
+考法  补全氯原子各亚层电子排布
+
+[共用条件 · QP 3]
+(c) The fifth to eighth ionisation energies of three elements in the third period of the Periodic Table
+are given. The symbols used for reference are not the actual symbols of the elements.
+ionisation energies, kJ mol⁻¹
+fifth sixth seventh eighth
+X 6274 21 269 25 398 29 855
+Y 7012 8496 27 107 31 671
+Z 6542 9362 11 018 33 606
+
+[QP 3]
+(iv) Complete the electronic configuration of element Z.
+1s² … [1]
+
+[P2 评分标准 · MS 2]
+(iv) (1s²)2s²2p⁶3s²3p⁵ [1] [1]
+
+页图  pages/s16_21/qp03.png  pages/s16_21/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s16_21/Q1(d)(i)  |  9701/21 M/J 2016 Q1(d)(i)  |  1 分
+考纲  1.2
+考法  总丰度减三种已知值得百分之零点五六
+
+[共用条件 · QP 4]
+(d) A sample of strontium exists as a mixture of four isotopes. Information about three of these
+isotopes is given in the table.
+mass number 86 87 88
+abundance 9.86% 7.00% 82.58%
+
+[QP 4]
+(i) Calculate the abundance of the fourth isotope.
+abundance = … % [1]
+
+[P2 评分标准 · MS 2]
+(d) (i) 0.56(%) [1] [1]
+
+页图  pages/s16_21/qp04.png  pages/s16_21/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s16_21/Q1(d)(ii)  |  9701/21 M/J 2016 Q1(d)(ii)  |  2 分
+考纲  1.2
+考法  加权平均等于87.71反求锶核子数
+
+[共用条件 · QP 4]
+(d) A sample of strontium exists as a mixture of four isotopes. Information about three of these
+isotopes is given in the table.
+mass number 86 87 88
+abundance 9.86% 7.00% 82.58%
+
+[QP 4]
+(ii) The relative atomic mass of this sample of strontium is 87.71.
+Calculate the mass number of the fourth isotope.
+mass number = … [2]
+
+[P2 评分标准 · MS 3]
+(ii)
+(A×0.56)+(86×9.86)+(87×7.00)+(88×82.58)
+=87.71 [1]
+100 [2]
+A = 84 [1]
+[16]
+
+页图  pages/s16_21/qp04.png  pages/s16_21/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s16_21/Q2(a)  |  9701/21 M/J 2016 Q2(a)  |  1 分
+考纲  9.3
+考法  从相邻周期化学性质定位镓与硒
+
+[共用条件 · QP 5]
+2 D, E, F, and G are four consecutive elements in the fourth period of the Periodic Table. (The letters
+are not the actual symbols of the elements.)
+D is a soft, silvery metal with a melting point just above room temperature. Its amphoteric oxide,
+D₂O₃, has a melting point of 1900 °C and can be formed by heating D in oxygen.
+G is a solid that can exist as several different allotropes, most of which contain G₈ molecules.
+G burns in air to form GO₂ which dissolves in water to form an acidic solution. This solution reacts
+with sodium hydroxide to form the salt Na₂GO₃.
+
+[QP 5]
+(a) Suggest the identities of D and G.
+D … G …
+[1]
+
+[P2 评分标准 · MS 3]
+2 (a) D = Ga G = Se [1] [1]
+
+页图  pages/s16_21/qp05.png  pages/s16_21/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s16_21/Q2(b)(i)  |  9701/21 M/J 2016 Q2(b)(i)  |  2 分
+考纲  9.3
+考法  一份氧化镓中和六份盐酸
+
+[共用条件 · QP 5]
+2 D, E, F, and G are four consecutive elements in the fourth period of the Periodic Table. (The letters
+are not the actual symbols of the elements.)
+D is a soft, silvery metal with a melting point just above room temperature. Its amphoteric oxide,
+D₂O₃, has a melting point of 1900 °C and can be formed by heating D in oxygen.
+G is a solid that can exist as several different allotropes, most of which contain G₈ molecules.
+G burns in air to form GO₂ which dissolves in water to form an acidic solution. This solution reacts
+with sodium hydroxide to form the salt Na₂GO₃.
+(b) Write equations for the reactions of D₂O₃ with
+
+[QP 5]
+(i) hydrochloric acid,
+… [2]
+
+[P2 评分标准 · MS 3]
+(b) (i) D2O3 + 6HCl → 2DCl3 + 3H2O
+M1 = species; [1] [2]
+M2 = balancing [1]
+
+页图  pages/s16_21/qp05.png  pages/s16_21/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s16_21/Q2(b)(ii)  |  9701/21 M/J 2016 Q2(b)(ii)  |  2 分
+考纲  9.3
+考法  氧化镓溶于碱生成四羟基镓酸盐
+
+[共用条件 · QP 5]
+2 D, E, F, and G are four consecutive elements in the fourth period of the Periodic Table. (The letters
+are not the actual symbols of the elements.)
+D is a soft, silvery metal with a melting point just above room temperature. Its amphoteric oxide,
+D₂O₃, has a melting point of 1900 °C and can be formed by heating D in oxygen.
+G is a solid that can exist as several different allotropes, most of which contain G₈ molecules.
+G burns in air to form GO₂ which dissolves in water to form an acidic solution. This solution reacts
+with sodium hydroxide to form the salt Na₂GO₃.
+(b) Write equations for the reactions of D₂O₃ with
+
+[QP 5]
+(ii) sodium hydroxide.
+… [2]
+
+[P2 评分标准 · MS 3]
+(ii) D2O3 + 2NaOH + 7H2O → 2NaD(OH)4(H2O)2 OR
+D2O3 + 2NaOH + 3H2O → 2NaD(OH)4 OR
+D2O3 + 2NaOH → 2NaDO2 + H2O OR
+D2O3 + 2OH⁻ + 7H2O → 2[D(OH)4(H2O)2]⁻ OR
+D2O3 + 2OH⁻ + 3H2O → 2[D(OH)4]⁻ OR
+D O + 2OH⁻ → 2DO ⁻ + H2O [2]
+2 3 2
+M1 = species; [1]
+M2 = balancing [1]
+
+页图  pages/s16_21/qp05.png  pages/s16_21/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s16_21/Q2(c)  |  9701/21 M/J 2016 Q2(c)  |  1 分
+考纲  4.2
+考法  类比氧化铝判断氧化镓为巨型离子晶格
+
+[共用条件 · QP 5]
+2 D, E, F, and G are four consecutive elements in the fourth period of the Periodic Table. (The letters
+are not the actual symbols of the elements.)
+D is a soft, silvery metal with a melting point just above room temperature. Its amphoteric oxide,
+D₂O₃, has a melting point of 1900 °C and can be formed by heating D in oxygen.
+G is a solid that can exist as several different allotropes, most of which contain G₈ molecules.
+G burns in air to form GO₂ which dissolves in water to form an acidic solution. This solution reacts
+with sodium hydroxide to form the salt Na₂GO₃.
+
+[QP 5]
+(c) Suggest the type of bonding and structure in D₂O₃.
+… [1]
+
+[P2 评分标准 · MS 3]
+(c) giant ionic/ionic lattice [1] [1]
+
+页图  pages/s16_21/qp05.png  pages/s16_21/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s16_21/Q2(d)  |  9701/21 M/J 2016 Q2(d)  |  1 分
+考纲  9.3
+考法  二氧化硒加水生成亚硒酸
+
+[共用条件 · QP 5]
+2 D, E, F, and G are four consecutive elements in the fourth period of the Periodic Table. (The letters
+are not the actual symbols of the elements.)
+D is a soft, silvery metal with a melting point just above room temperature. Its amphoteric oxide,
+D₂O₃, has a melting point of 1900 °C and can be formed by heating D in oxygen.
+G is a solid that can exist as several different allotropes, most of which contain G₈ molecules.
+G burns in air to form GO₂ which dissolves in water to form an acidic solution. This solution reacts
+with sodium hydroxide to form the salt Na₂GO₃.
+
+[QP 5]
+(d) Write an equation for the formation of an acidic solution when GO₂ dissolves in water.
+… [1]
+
+[P2 评分标准 · MS 3]
+(d) GO2 + H2O → H2GO3 [1] [1]
+[7]
+
+页图  pages/s16_21/qp05.png  pages/s16_21/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s16_21/Q3(a)(i)  |  9701/21 M/J 2016 Q3(a)(i)  |  3 分
+考纲  10.1
+考法  钙入冷水冒气泡且固体逐渐变小
+
+[共用条件 · QP 6]
+3 The elements in Group 2, and their compounds, show many similarities and trends in their properties.
+(a) Magnesium, calcium, strontium and barium all react with cold water.
+
+[QP 6]
+(i) Describe what you would see when some calcium is added to cold water.
+… [3]
+
+[P2 评分标准 · MS 4]
+3 (a) (i) bubbles/effervescence/fizzing [1]
+calcium gets smaller/disappears [1] max
+water turns cloudy/milky [1] [3]
+calcium sinks [1]
+
+页图  pages/s16_21/qp06.png  pages/s16_21/ms04.png
+
+────────────────────────────────────────────────────────────────────
+s16_21/Q3(a)(ii)  |  9701/21 M/J 2016 Q3(a)(ii)  |  1 分
+考纲  10.1
+考法  钙与两份水反应制氢氧化钙和氢
+
+[共用条件 · QP 6]
+3 The elements in Group 2, and their compounds, show many similarities and trends in their properties.
+(a) Magnesium, calcium, strontium and barium all react with cold water.
+
+[QP 6]
+(ii) Write an equation for the reaction taking place in (i).
+… [1]
+
+[P2 评分标准 · MS 4]
+(ii) Ca + 2H2O → Ca(OH)2 + H2 [1] [1]
+
+页图  pages/s16_21/qp06.png  pages/s16_21/ms04.png
+
+────────────────────────────────────────────────────────────────────
+s16_21/Q3(a)(iii)  |  9701/21 M/J 2016 Q3(a)(iii)  |  1 分
+考纲  10.1
+考法  钡冒泡更快且氢氧化物更易溶
+
+[共用条件 · QP 6]
+3 The elements in Group 2, and their compounds, show many similarities and trends in their properties.
+(a) Magnesium, calcium, strontium and barium all react with cold water.
+
+[QP 6]
+(iii) Describe how the reaction of barium with cold water would differ from the reaction of
+calcium in (i) in terms of what you would see.
+… [1]
+
+[P2 评分标准 · MS 4]
+(iii) faster bubbling/disappearance of Ba
+OR [1]
+no/less precipitate forms (owtte) [1]
+
+页图  pages/s16_21/qp06.png  pages/s16_21/ms04.png
+
+────────────────────────────────────────────────────────────────────
+s16_21/Q3(b)(i)  |  9701/21 M/J 2016 Q3(b)(i)  |  2 分
+考纲  5.1
+考法  燃烧路径图产物较低并从反应物标能垒
+
+[共用条件 · QP 6]
+3 The elements in Group 2, and their compounds, show many similarities and trends in their properties.
+(b) Magnesium oxide can be formed by the reaction of magnesium and oxygen in the air.
+
+[QP 6]
+(i) Draw a fully labelled reaction pathway diagram for the reaction between magnesium and
+oxygen.
+energy
+reaction pathway
+[2]
+
+[P2 评分标准 · MS 4]
+(b) (i)
+[2]
+M1 – general layout with products below reactants AND both labelled [1]
+M2 – Ea and ∆H/energy change/released labelled with vertical lines [1]
+
+页图  pages/s16_21/qp06.png  pages/s16_21/ms04.png
+
+────────────────────────────────────────────────────────────────────
+s16_21/Q3(b)(ii)  |  9701/21 M/J 2016 Q3(b)(ii)  |  2 分
+考纲  8.2
+考法  常温极少粒子能克服镁燃烧活化能
+
+[共用条件 · QP 6]
+3 The elements in Group 2, and their compounds, show many similarities and trends in their properties.
+(b) Magnesium oxide can be formed by the reaction of magnesium and oxygen in the air.
+
+[QP 6]
+(ii) Explain why there is no visible reaction when a piece of magnesium ribbon is exposed to
+the air.
+… [2]
+
+[P2 评分标准 · MS 4]
+(ii) activation energy is high [1]
+[2]
+so few/no particles with E ⩾ Ea [1]
+
+页图  pages/s16_21/qp06.png  pages/s16_21/ms04.png
+
+────────────────────────────────────────────────────────────────────
+s16_21/Q3(b)(iii)  |  9701/21 M/J 2016 Q3(b)(iii)  |  2 分
+考纲  4.2
+考法  氧化镁离子吸引强熔点高适用耐火砖
+
+[共用条件 · QP 6]
+3 The elements in Group 2, and their compounds, show many similarities and trends in their properties.
+(b) Magnesium oxide can be formed by the reaction of magnesium and oxygen in the air.
+
+[QP 7]
+(iii) Magnesium oxide is used to manufacture heat-resistant bricks for furnace linings in the
+steel-making industry.
+State and explain the property of magnesium oxide that makes it suitable for this use.
+… [2]
+
+[P2 评分标准 · MS 5]
+(iii) high melting/boiling point [1]
+[2]
+strong forces (of attraction/between oppositely charged ions)/ strong (ionic) bonding [1]
+
+页图  pages/s16_21/qp06.png  pages/s16_21/qp07.png  pages/s16_21/ms05.png
+
+────────────────────────────────────────────────────────────────────
+s16_21/Q3(b)(iv)  |  9701/21 M/J 2016 Q3(b)(iv)  |  1 分
+考纲  10.1
+考法  氧化镁显碱性遇酸会反应
+
+[共用条件 · QP 6]
+3 The elements in Group 2, and their compounds, show many similarities and trends in their properties.
+(b) Magnesium oxide can be formed by the reaction of magnesium and oxygen in the air.
+
+[QP 7]
+(iv) Suggest a reason why magnesium oxide cannot be used as a lining for any furnaces
+containing acidic materials.
+… [1]
+
+[P2 评分标准 · MS 5]
+(iv) MgO is basic / reacts with acid [1] [1]
+
+页图  pages/s16_21/qp06.png  pages/s16_21/qp07.png  pages/s16_21/ms05.png
+
+────────────────────────────────────────────────────────────────────
+s16_21/Q3(c)(i)  |  9701/21 M/J 2016 Q3(c)(i)  |  1 分
+考纲  10.1
+考法  第二族向下热分解所需温度升高
+
+[共用条件 · QP 6, 7]
+3 The elements in Group 2, and their compounds, show many similarities and trends in their properties.
+(c) The nitrates and carbonates of the Group 2 elements, from magnesium to barium, decompose
+when heated.
+
+[QP 7]
+(i) State the trend in the temperature of thermal decomposition of these Group 2 nitrates and
+carbonates.
+… [1]
+
+[P2 评分标准 · MS 5]
+(c) (i) increases (down the group) [1] [1]
+
+页图  pages/s16_21/qp06.png  pages/s16_21/qp07.png  pages/s16_21/ms05.png
+
+────────────────────────────────────────────────────────────────────
+s16_21/Q3(c)(ii)  |  9701/21 M/J 2016 Q3(c)(ii)  |  1 分
+考纲  10.1
+考法  碳酸镁受热生成氧化镁与二氧化碳
+
+[共用条件 · QP 6, 7]
+3 The elements in Group 2, and their compounds, show many similarities and trends in their properties.
+(c) The nitrates and carbonates of the Group 2 elements, from magnesium to barium, decompose
+when heated.
+
+[QP 7]
+(ii) Give the equation for the thermal decomposition of magnesium carbonate.
+… [1]
+
+[P2 评分标准 · MS 5]
+(ii) MgCO3 → MgO + CO2 [1] [1]
+
+页图  pages/s16_21/qp06.png  pages/s16_21/qp07.png  pages/s16_21/ms05.png
+
+────────────────────────────────────────────────────────────────────
+s16_21/Q3(c)(iii)  |  9701/21 M/J 2016 Q3(c)(iii)  |  1 分
+考纲  10.1
+考法  硝酸钙热解二氧化氮与氧气四比一
+
+[共用条件 · QP 6, 7]
+3 The elements in Group 2, and their compounds, show many similarities and trends in their properties.
+(c) The nitrates and carbonates of the Group 2 elements, from magnesium to barium, decompose
+when heated.
+
+[QP 7]
+(iii) Give the equation for the thermal decomposition of calcium nitrate.
+… [1]
+
+[P2 评分标准 · MS 5]
+(iii) 2Ca(NO3)2 → 2CaO + 4NO2 + O2 [1] [1]
+[15]
+
+页图  pages/s16_21/qp06.png  pages/s16_21/qp07.png  pages/s16_21/ms05.png
+
+────────────────────────────────────────────────────────────────────
+s16_21/Q4(a)  |  9701/21 M/J 2016 Q4(a)  |  1 分
+考纲  13.4
+考法  丁烯碳架不变移动双键位置
+
+[共用条件 · QP 8]
+4 This question is about molecules with molecular formula C₄H₈.
+
+[QP 8]
+(a) Give the structures of a pair of positional isomers with the formula C₄H₈.
+[1]
+
+[P2 评分标准 · MS 5]
+4 (a) CH2=CHCH2CH3/CH2CHCH2CH3
+AND [1]
+CH3CH=CHCH3/CH3CHCHCH3 [1]
+
+页图  pages/s16_21/qp08.png  pages/s16_21/ms05.png
+
+────────────────────────────────────────────────────────────────────
+s16_21/Q4(b)  |  9701/21 M/J 2016 Q4(b)  |  1 分
+考纲  13.4
+考法  直链丁烯与甲基丙烯构成链异构
+
+[共用条件 · QP 8]
+4 This question is about molecules with molecular formula C₄H₈.
+
+[QP 8]
+(b) Give the structures of a pair of chain isomers with the formula C₄H₈, that do not exhibit
+stereoisomerism.
+[1]
+
+[P2 评分标准 · MS 5]
+(b) CH2=CHCH2CH3/CH2CHCH2CH3
+AND [1]
+(CH3)2C=CH2/(CH3)2CCH2 [1]
+
+页图  pages/s16_21/qp08.png  pages/s16_21/ms05.png
+
+────────────────────────────────────────────────────────────────────
+s16_21/Q4(c)  |  9701/21 M/J 2016 Q4(c)  |  2 分
+考纲  13.4
+考法  内双键丁烯画并命名顺式与反式
+
+[共用条件 · QP 8]
+4 This question is about molecules with molecular formula C₄H₈.
+
+[QP 8]
+(c) Give the structures and full names of a pair of stereoisomers with the formula C₄H₈.
+… …
+[2]
+
+[P2 评分标准 · MS 5]
+(c)
+[2]
+[1]
+trans-but-2-ene (or E) cis-but-2-ene (or Z) [1]
+
+页图  pages/s16_21/qp08.png  pages/s16_21/ms05.png
+
+────────────────────────────────────────────────────────────────────
+s16_21/Q4(d)  |  9701/21 M/J 2016 Q4(d)  |  3 分
+考纲  13.4 · 14.2
+考法  溴水鉴别环丁烷与烯烃异构体
+
+[共用条件 · QP 8]
+4 This question is about molecules with molecular formula C₄H₈.
+
+[QP 8, 9]
+(d) The structure of a molecule, A, of formula C₄H₈ is shown.
+Draw a functional group isomer of molecule A in box B. Explain how molecules A and B could
+be distinguished by a chemical test.
+H₂C CH₂
+H₂C CH₂
+A B
+… [3]
+Question 5 starts on the next page.
+
+[P2 评分标准 · MS 6]
+(d) B is CH2=CHCH2CH3 OR CH3CH=CHCH3 OR (CH3)2C=CH2 [1]
+distinguished by addition of bromine [1] [3]
+brown/red/orange/yellow to colourless/decolourises with B (but not A) [1]
+[7]
+
+页图  pages/s16_21/qp08.png  pages/s16_21/qp09.png  pages/s16_21/ms06.png
+
+────────────────────────────────────────────────────────────────────
+s16_21/Q5(a)  |  9701/21 M/J 2016 Q5(a)  |  2 分
+考纲  17.1
+考法  羰基亲核加成箭头从氰根碳端起
+
+[共用条件 · QP 10]
+5 A reaction sequence is shown.
+O
+reaction 1 reaction 2
+H₃C CH₂ Br H₃C CH₂ CN H₃C CH₂ C
+bromoethane propanenitrile OH
+reaction reaction propanoic acid
+4 5
+H₃C CH₂ OH H₂C CH₂ LiAlH⁴ reaction 3
+ethanol ethene W
+
+[QP 10]
+(a) Complete the diagram to show the mechanism of reaction 1. Include all necessary charges,
+partial charges, lone pairs and curly arrows.
+H H
+H₃C C Br H₃C C CN +
+H H
+⁻CN
+[2]
+
+[P2 评分标准 · MS 6]
+5 (a)
+[2]
+M1 = lone pair on C of CN− AND curly arrow from lone pair to C of C—Br [1]
+M2 = correct dipole on C—Br, curly arrow from C—Br bond to Br AND Br⁻
+[1]
+
+页图  pages/s16_21/qp10.png  pages/s16_21/ms06.png
+
+────────────────────────────────────────────────────────────────────
+s16_21/Q5(b)(i)  |  9701/21 M/J 2016 Q5(b)(i)  |  1 分
+考纲  17.1
+考法  羰基加氢形成醇判断为还原
+
+[共用条件 · QP 10]
+5 A reaction sequence is shown.
+O
+reaction 1 reaction 2
+H₃C CH₂ Br H₃C CH₂ CN H₃C CH₂ C
+bromoethane propanenitrile OH
+reaction reaction propanoic acid
+4 5
+H₃C CH₂ OH H₂C CH₂ LiAlH⁴ reaction 3
+ethanol ethene W
+
+[QP 10]
+(b) (i) Give the name of the type of reaction involved in reaction 3.
+… [1]
+The infra-red spectrum of the propanoic acid produced by reaction 2 is shown.
+100
+transmittance
+50
+0
+4000 3000 2000 1500 1000 500
+wavenumber/cm⁻¹
+
+[P2 评分标准 · MS 6]
+(b) (i) reduction [1] [1]
+
+页图  pages/s16_21/qp10.png  pages/s16_21/ms06.png
+
+────────────────────────────────────────────────────────────────────
+s16_21/Q5(b)(ii)  |  9701/21 M/J 2016 Q5(b)(ii)  |  2 分
+考纲  22.1
+考法  羰基还原后羰基伸缩吸收消失
+
+[共用条件 · QP 10]
+5 A reaction sequence is shown.
+O
+reaction 1 reaction 2
+H₃C CH₂ Br H₃C CH₂ CN H₃C CH₂ C
+bromoethane propanenitrile OH
+reaction reaction propanoic acid
+4 5
+H₃C CH₂ OH H₂C CH₂ LiAlH⁴ reaction 3
+ethanol ethene W
+
+[QP 10]
+(ii) Describe and explain the main difference between the infra-red spectrum of W and that of
+propanoic acid.
+… [2]
+
+[P2 评分标准 · MS 6]
+(ii) disappearance of peak/dip/trough/absorption at 1680–1730 [1]
+due to (loss of) C=O [1]
+OR [2]
+peak at 3200–3650 [1]
+due to (alcohol) O—H (formation) [1]
+
+页图  pages/s16_21/qp10.png  pages/s16_21/ms06.png
+
+────────────────────────────────────────────────────────────────────
+s16_21/Q5(c)(i)  |  9701/21 M/J 2016 Q5(c)(i)  |  2 分
+考纲  15.1
+考法  选氢氧化钠水溶液使卤代烷取代
+
+[共用条件 · QP 10]
+5 A reaction sequence is shown.
+O
+reaction 1 reaction 2
+H₃C CH₂ Br H₃C CH₂ CN H₃C CH₂ C
+bromoethane propanenitrile OH
+reaction reaction propanoic acid
+4 5
+H₃C CH₂ OH H₂C CH₂ LiAlH⁴ reaction 3
+ethanol ethene W
+
+[QP 11]
+(c) (i) Reactions 4 and 5 use the same reagent.
+Give the reagent and conditions needed for reaction 4.
+reagent …
+conditions … [2]
+
+[P2 评分标准 · MS 6]
+(c) (i) sodium/potassium hydroxide [1] [2]
+aqueous [1]
+
+页图  pages/s16_21/qp10.png  pages/s16_21/qp11.png  pages/s16_21/ms06.png
+
+────────────────────────────────────────────────────────────────────
+s16_21/Q5(c)(ii)  |  9701/21 M/J 2016 Q5(c)(ii)  |  1 分
+考纲  15.1
+考法  同一强碱换乙醇溶剂促进消去
+
+[共用条件 · QP 10]
+5 A reaction sequence is shown.
+O
+reaction 1 reaction 2
+H₃C CH₂ Br H₃C CH₂ CN H₃C CH₂ C
+bromoethane propanenitrile OH
+reaction reaction propanoic acid
+4 5
+H₃C CH₂ OH H₂C CH₂ LiAlH⁴ reaction 3
+ethanol ethene W
+
+[QP 11]
+(ii) Give the conditions needed for reaction 5.
+… [1]
+
+[P2 评分标准 · MS 7]
+(ii) ethanol [1] [1]
+
+页图  pages/s16_21/qp10.png  pages/s16_21/qp11.png  pages/s16_21/ms07.png
+
+────────────────────────────────────────────────────────────────────
+s16_21/Q5(d)(i)  |  9701/21 M/J 2016 Q5(d)(i)  |  1 分
+考纲  18.2
+考法  酸醇酯化需浓硫酸或浓磷酸催化
+
+[共用条件 · QP 10, 11]
+5 A reaction sequence is shown.
+O
+reaction 1 reaction 2
+H₃C CH₂ Br H₃C CH₂ CN H₃C CH₂ C
+bromoethane propanenitrile OH
+reaction reaction propanoic acid
+4 5
+H₃C CH₂ OH H₂C CH₂ LiAlH⁴ reaction 3
+ethanol ethene W
+(d) Under appropriate conditions, ethanol and propanoic acid undergo a condensation reaction.
+
+[QP 11]
+(i) State the condition necessary for the reaction.
+… [1]
+
+[P2 评分标准 · MS 7]
+(d) (i) (conc) H⁺/(conc) acid/(conc)H2SO4/(conc)H3PO4 [1] [1]
+
+页图  pages/s16_21/qp10.png  pages/s16_21/qp11.png  pages/s16_21/ms07.png
+
+────────────────────────────────────────────────────────────────────
+s16_21/Q5(d)(ii)  |  9701/21 M/J 2016 Q5(d)(ii)  |  1 分
+考纲  18.2
+考法  画丙酸乙酯键线式保留酯键两氧
+
+[共用条件 · QP 10, 11]
+5 A reaction sequence is shown.
+O
+reaction 1 reaction 2
+H₃C CH₂ Br H₃C CH₂ CN H₃C CH₂ C
+bromoethane propanenitrile OH
+reaction reaction propanoic acid
+4 5
+H₃C CH₂ OH H₂C CH₂ LiAlH⁴ reaction 3
+ethanol ethene W
+(d) Under appropriate conditions, ethanol and propanoic acid undergo a condensation reaction.
+
+[QP 11]
+(ii) Draw the skeletal formula of the organic product of this reaction.
+[1]
+
+[P2 评分标准 · MS 7]
+(ii)
+[1] [1]
+
+页图  pages/s16_21/qp10.png  pages/s16_21/qp11.png  pages/s16_21/ms07.png
+
+────────────────────────────────────────────────────────────────────
+s16_21/Q5(d)(iii)  |  9701/21 M/J 2016 Q5(d)(iii)  |  1 分
+考纲  18.2
+考法  命名辨酸端三碳醇端两碳为丙酸乙酯
+
+[共用条件 · QP 10, 11]
+5 A reaction sequence is shown.
+O
+reaction 1 reaction 2
+H₃C CH₂ Br H₃C CH₂ CN H₃C CH₂ C
+bromoethane propanenitrile OH
+reaction reaction propanoic acid
+4 5
+H₃C CH₂ OH H₂C CH₂ LiAlH⁴ reaction 3
+ethanol ethene W
+(d) Under appropriate conditions, ethanol and propanoic acid undergo a condensation reaction.
+
+[QP 11]
+(iii) Name the organic product of this reaction.
+… [1]
+Question 5 continues over the page.
+
+[P2 评分标准 · MS 7]
+(iii) ethyl propanoate [1] [1]
+
+页图  pages/s16_21/qp10.png  pages/s16_21/qp11.png  pages/s16_21/ms07.png
+
+────────────────────────────────────────────────────────────────────
+s16_21/Q5(e)(i)  |  9701/21 M/J 2016 Q5(e)(i)  |  2 分
+考纲  14.2
+考法  氧化断裂产物相同反推三己烯
+
+[共用条件 · QP 10, 12]
+5 A reaction sequence is shown.
+O
+reaction 1 reaction 2
+H₃C CH₂ Br H₃C CH₂ CN H₃C CH₂ C
+bromoethane propanenitrile OH
+reaction reaction propanoic acid
+4 5
+H₃C CH₂ OH H₂C CH₂ LiAlH⁴ reaction 3
+ethanol ethene W
+(e) V reacts with acidified manganate(VII) ions in two different ways depending on the conditions,
+as shown in the reaction sequence below.
+O
+hot, concentrated cold, dilute
+H₃C CH₂ C – + V – + T
+MnO₄ /H MnO₄ /H
+OH
+propanoic acid
+V decolourises bromine water.
+When the acidified manganate(VII) is hot and concentrated, propanoic acid is the only organic
+product.
+When the acidified manganate(VII) is cold and dilute, the organic product is T which has two
+chiral centres.
+
+[QP 12]
+(i) Give the structural formulae of V and T.
+V … T …
+[2]
+
+[P2 评分标准 · MS 7]
+(e) (i) V = CH3CH2CHCHCH2CH3 / CH3CH2CH=CHCH2CH3 [1] [2]
+T = CH3CH2CH(OH)CH(OH)CH2CH3 [1]
+
+页图  pages/s16_21/qp10.png  pages/s16_21/qp12.png  pages/s16_21/ms07.png
+
+────────────────────────────────────────────────────────────────────
+s16_21/Q5(e)(ii)  |  9701/21 M/J 2016 Q5(e)(ii)  |  2 分
+考纲  13.4
+考法  三己烯有几何异构产物有光学异构
+
+[共用条件 · QP 10, 12]
+5 A reaction sequence is shown.
+O
+reaction 1 reaction 2
+H₃C CH₂ Br H₃C CH₂ CN H₃C CH₂ C
+bromoethane propanenitrile OH
+reaction reaction propanoic acid
+4 5
+H₃C CH₂ OH H₂C CH₂ LiAlH⁴ reaction 3
+ethanol ethene W
+(e) V reacts with acidified manganate(VII) ions in two different ways depending on the conditions,
+as shown in the reaction sequence below.
+O
+hot, concentrated cold, dilute
+H₃C CH₂ C – + V – + T
+MnO₄ /H MnO₄ /H
+OH
+propanoic acid
+V decolourises bromine water.
+When the acidified manganate(VII) is hot and concentrated, propanoic acid is the only organic
+product.
+When the acidified manganate(VII) is cold and dilute, the organic product is T which has two
+chiral centres.
+
+[QP 12]
+(ii) Identify the types of stereoisomerism shown by V and T.
+V … T …
+[2]
+
+[P2 评分标准 · MS 7]
+(ii) V = geometric(al)/cis-trans/E–Z [1] [2]
+T = optical [1]
+[15]
+
+页图  pages/s16_21/qp10.png  pages/s16_21/qp12.png  pages/s16_21/ms07.png

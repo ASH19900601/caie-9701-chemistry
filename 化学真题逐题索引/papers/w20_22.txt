@@ -1,0 +1,1071 @@
+9701/22 O/N 2020  |  P2  |  60 marks on QP
+QP  pdf/9701_w20_qp_22.pdf
+MS  pdf/9701_w20_ms_22.pdf
+题卷与 MS 由 PDF 文本层转写。结构式、弯箭头、上下标、分式、图谱及表格位置请核对页图。
+页码从 1 开始。页图路径相对索引根目录。〔数字〕为 MS 分值栏，题面分数保留原印刷值。
+
+────────────────────────────────────────────────────────────────────
+w20_22/Q1(a)(i)  |  9701/22 O/N 2020 Q1(a)(i)  |  1 分
+考纲  1.1
+考法  由带电束偏转方向确定左正右负
+
+[共用条件 · QP 2]
+1 Atoms contain the subatomic particles electrons, protons and neutrons. Protons and electrons
+were discovered by observations of their behaviours in electric fields.
+(a) The diagram shows the behaviour of separate beams of electrons and protons in an electric
+field.
+protons
+charge on plate electrons charge on plate
+… …
+source
+
+[QP 2]
+(i) Complete the diagram with the relative charge of each of the electrically charged plates.
+[1]
+
+[P2 评分标准 · MS 5]
+1(a)(i) positive / + on left AND negative / – on right 〔1〕
+
+页图  pages/w20_22/qp02.png  pages/w20_22/ms05.png
+
+────────────────────────────────────────────────────────────────────
+w20_22/Q1(a)(ii)  |  9701/22 O/N 2020 Q1(a)(ii)  |  1 分
+考纲  1.1
+考法  中性粒子不偏转从源头竖直向上画线
+
+[共用条件 · QP 2]
+1 Atoms contain the subatomic particles electrons, protons and neutrons. Protons and electrons
+were discovered by observations of their behaviours in electric fields.
+(a) The diagram shows the behaviour of separate beams of electrons and protons in an electric
+field.
+protons
+charge on plate electrons charge on plate
+… …
+source
+
+[QP 2]
+(ii) On the diagram, draw a line to show how a separate beam of neutrons from the same
+source behaves in the same electric field. [1]
+
+[P2 评分标准 · MS 5]
+1(a)(ii) straight line vertically upwards from the source 〔1〕
+
+页图  pages/w20_22/qp02.png  pages/w20_22/ms05.png
+
+────────────────────────────────────────────────────────────────────
+w20_22/Q1(b)(i)  |  9701/22 O/N 2020 Q1(b)(i)  |  3 分
+考纲  1.3
+考法  分亚层统计占据轨道数s四p九d五
+
+[共用条件 · QP 2]
+1 Atoms contain the subatomic particles electrons, protons and neutrons. Protons and electrons
+were discovered by observations of their behaviours in electric fields.
+(b) Electrons in atoms up to ₃₆Kr are distributed in s, p and d orbitals.
+
+[QP 2]
+(i) State the number of occupied orbitals in an isolated atom of ₃₆Kr.
+type of orbital s p d
+number of orbitals
+[3]
+
+[P2 评分标准 · MS 5]
+1(b)(i) type of orbital s p d 〔3〕
+number of orbitals 4 9 5
+
+页图  pages/w20_22/qp02.png  pages/w20_22/ms05.png
+
+────────────────────────────────────────────────────────────────────
+w20_22/Q1(b)(ii)  |  9701/22 O/N 2020 Q1(b)(ii)  |  2 分
+考纲  1.3
+考法  硅3s成对3p两电子平行单占，4s留空
+
+[共用条件 · QP 2]
+1 Atoms contain the subatomic particles electrons, protons and neutrons. Protons and electrons
+were discovered by observations of their behaviours in electric fields.
+(b) Electrons in atoms up to ₃₆Kr are distributed in s, p and d orbitals.
+
+[QP 3]
+(ii) Complete the diagram to show the number and relative energies of the electrons in an
+isolated atom of ₁₄Si.
+4s
+3p
+3s
+2p
+2s
+1s
+[2]
+
+[P2 评分标准 · MS 5]
+1(b)(ii) 〔2〕
+[答案为图示，见下方 MS 页图。]
+
+页图  pages/w20_22/qp02.png  pages/w20_22/qp03.png  pages/w20_22/ms05.png
+
+────────────────────────────────────────────────────────────────────
+w20_22/Q1(b)(iii)  |  9701/22 O/N 2020 Q1(b)(iii)  |  1 分
+考纲  1.3
+考法  氟的哑铃形p轨道共有五电子
+
+[共用条件 · QP 2]
+1 Atoms contain the subatomic particles electrons, protons and neutrons. Protons and electrons
+were discovered by observations of their behaviours in electric fields.
+(b) Electrons in atoms up to ₃₆Kr are distributed in s, p and d orbitals.
+
+[QP 3]
+(iii) The diagram shows a type of orbital.
+State the total number of electrons that exist in all orbitals of this type in an atom of ₉F.
+… [1]
+
+[P2 评分标准 · MS 6]
+1(b)(iii) 5 〔1〕
+
+页图  pages/w20_22/qp02.png  pages/w20_22/qp03.png  pages/w20_22/ms06.png
+
+────────────────────────────────────────────────────────────────────
+w20_22/Q1(b)(iv)  |  9701/22 O/N 2020 Q1(b)(iv)  |  3 分
+考纲  1.4
+考法  过渡元素核电荷与屏蔽效应抵消
+
+[共用条件 · QP 2]
+1 Atoms contain the subatomic particles electrons, protons and neutrons. Protons and electrons
+were discovered by observations of their behaviours in electric fields.
+(b) Electrons in atoms up to ₃₆Kr are distributed in s, p and d orbitals.
+
+[QP 3]
+(iv) The first ionisation energies of elements in the first row of the d block (₂₁Sc to ₂₉Cu) are
+very similar. For all these elements, it is a 4s electron that is lost during the first ionisation.
+Suggest why the first ionisation energies of these elements are very similar.
+… [3]
+
+[P2 评分标准 · MS 6]
+1(b)(iv) Award one mark for each correct bullet point – max 3 marks 〔3〕
+• nuclear charge increases
+• extra electron(s) in inner shell / n=3 /d-subshell / d- orbital
+• increased shielding (of 4s electrons by electrons in n=3 / 3rd shell / 3d)
+• (overall) similar nuclear attraction (for outer electron)
+
+页图  pages/w20_22/qp02.png  pages/w20_22/qp03.png  pages/w20_22/ms06.png
+
+────────────────────────────────────────────────────────────────────
+w20_22/Q1(c)  |  9701/22 O/N 2020 Q1(c)  |  1 分
+考纲  1.2
+考法  三种氢离子核内粒子异同
+
+[共用条件 · QP 2]
+1 Atoms contain the subatomic particles electrons, protons and neutrons. Protons and electrons
+were discovered by observations of their behaviours in electric fields.
+
+[QP 3]
+(c) Hydron is a general term used to represent the ions ₁¹H⁺, ₁²H⁺ and ₁³H⁺.
+State, in terms of subatomic particles in the nucleus, what is the same about each of these ions
+and what is different.
+same …
+different …
+[1]
+
+[P2 评分标准 · MS 6]
+1(c) answer in terms of subatomic particles in the nucleus 〔1〕
+same (number of) protons
+AND
+different (number of) neutrons
+
+页图  pages/w20_22/qp02.png  pages/w20_22/qp03.png  pages/w20_22/ms06.png
+
+────────────────────────────────────────────────────────────────────
+w20_22/Q2(a)  |  9701/22 O/N 2020 Q2(a)  |  1 分
+考纲  9.2
+考法  钠至硫氧化物碱性减弱酸性增强
+
+[共用条件 · QP 4]
+2 The Period 3 elements, Na to S, all react with oxygen to form oxides.
+
+[QP 4]
+(a) State the trend in acid/base behaviour of the oxides of the Period 3 elements, from Na to S.
+… [1]
+
+[P2 评分标准 · MS 6]
+2(a) more acidic / less basic (from Na to S across period) 〔1〕
+
+页图  pages/w20_22/qp04.png  pages/w20_22/ms06.png
+
+────────────────────────────────────────────────────────────────────
+w20_22/Q2(b)  |  9701/22 O/N 2020 Q2(b)  |  2 分
+考纲  9.2
+考法  价电子数增加解释最高氧化数递增
+
+[共用条件 · QP 4]
+2 The Period 3 elements, Na to S, all react with oxygen to form oxides.
+
+[QP 4]
+(b) State and explain the trend, from Na to S, in the maximum oxidation number of the Period 3
+elements in their oxides.
+… [2]
+
+[P2 评分标准 · MS 6]
+2(b) M1: increases (from Na to S / across period) 〔2〕
+M2: increasing (number of) valence electrons OR (number of) electrons in outer (electron) shell increases
+
+页图  pages/w20_22/qp04.png  pages/w20_22/ms06.png
+
+────────────────────────────────────────────────────────────────────
+w20_22/Q2(c)  |  9701/22 O/N 2020 Q2(c)  |  2 分
+考纲  9.2
+考法  氧化钠与磷氧化物水合分别得烧碱和磷酸
+
+[共用条件 · QP 4]
+2 The Period 3 elements, Na to S, all react with oxygen to form oxides.
+
+[QP 4]
+(c) Sodium oxide and phosphorus(V) oxide both react with water.
+Name the product of each reaction.
+reaction product
+sodium oxide with water
+phosphorus(V) oxide with water
+[2]
+
+[P2 评分标准 · MS 6]
+2(c) reaction name of product 〔2〕
+sodium oxide with water sodium hydroxide
+phosphorus(V) oxide with water phosphoric(V) acid
+
+页图  pages/w20_22/qp04.png  pages/w20_22/ms06.png
+
+────────────────────────────────────────────────────────────────────
+w20_22/Q2(d)  |  9701/22 O/N 2020 Q2(d)  |  3 分
+考纲  4.2
+考法  磷氧化物熔化克服分子间力弱于氧化镁离子键
+
+[共用条件 · QP 4]
+2 The Period 3 elements, Na to S, all react with oxygen to form oxides.
+
+[QP 4]
+(d) Explain why phosphorus(V) oxide has a low melting point of approximately 300 °C but
+magnesium oxide has a high melting point of approximately 2850 °C.
+… [3]
+
+[P2 评分标准 · MS 7]
+2(d) M1: identification of forces broken during melting of phosphorus(V) oxide 〔3〕
+intermolecular forces in phosphorus(V) oxide (are broken)
+M2: identification of force broken during melting of magnesium oxide
+electrostatic forces of attraction between (many oppositely charged) ions in magnesium oxide
+M3: statement linking difference in strength of appropriate forces described in M1& M2 to explain difference in melting point
+(only) intermolecular forces weaker than forces (of attraction) between ions / ionic bonds
+
+页图  pages/w20_22/qp04.png  pages/w20_22/ms07.png
+
+────────────────────────────────────────────────────────────────────
+w20_22/Q2(e)(i)  |  9701/22 O/N 2020 Q2(e)(i)  |  1 分
+考纲  9.2
+考法  氧化铝耗六份盐酸生成两氯化铝和三水
+
+[共用条件 · QP 4, 5]
+2 The Period 3 elements, Na to S, all react with oxygen to form oxides.
+(e) Aluminium oxide, Al₂O₃, reacts separately with both acids and alkalis.
+
+[QP 5]
+(i) Write an equation for the reaction of aluminium oxide with excess aqueous hydrochloric acid.
+… [1]
+
+[P2 评分标准 · MS 7]
+2(e)(i) Al2O3 + 6HCl → 2AlCl3 + 3H2O 〔1〕
+
+页图  pages/w20_22/qp04.png  pages/w20_22/qp05.png  pages/w20_22/ms07.png
+
+────────────────────────────────────────────────────────────────────
+w20_22/Q2(e)(ii)  |  9701/22 O/N 2020 Q2(e)(ii)  |  1 分
+考纲  9.2
+考法  氧化铝与两烧碱三水生成两份四羟基合铝酸钠
+
+[共用条件 · QP 4, 5]
+2 The Period 3 elements, Na to S, all react with oxygen to form oxides.
+(e) Aluminium oxide, Al₂O₃, reacts separately with both acids and alkalis.
+
+[QP 5]
+(ii) Write an equation for the reaction of aluminium oxide with excess aqueous sodium hydroxide.
+… [1]
+
+[P2 评分标准 · MS 7]
+2(e)(ii) Al2O3 + 2NaOH + 3H2O → 2NaAl(OH)4 〔1〕
+
+页图  pages/w20_22/qp04.png  pages/w20_22/qp05.png  pages/w20_22/ms07.png
+
+────────────────────────────────────────────────────────────────────
+w20_22/Q2(f)  |  9701/22 O/N 2020 Q2(f)  |  2 分
+考纲  4.2
+考法  石英为巨型共价晶格，每硅四键四面体
+
+[共用条件 · QP 4]
+2 The Period 3 elements, Na to S, all react with oxygen to form oxides.
+
+[QP 5]
+(f) Describe the lattice structure of silicon(IV) oxide.
+Your answer should include reference to the arrangement of the silicon and oxygen atoms and
+the bonds between them.
+… [2]
+
+[P2 评分标准 · MS 7]
+2(f) M1: giant 〔2〕
+M2: covalent AND tetrahedral / four Si—O bonds
+
+页图  pages/w20_22/qp04.png  pages/w20_22/qp05.png  pages/w20_22/ms07.png
+
+────────────────────────────────────────────────────────────────────
+w20_22/Q2(g)(i)  |  9701/22 O/N 2020 Q2(g)(i)  |  1 分
+考纲  9.2
+考法  氧化钠与二氧化硅生成Na₂SiO₃
+
+[共用条件 · QP 4, 5]
+2 The Period 3 elements, Na to S, all react with oxygen to form oxides.
+(g) Sodium oxide and silicon(IV) oxide react to form sodium silicate(IV), Na₂SiO₃.
+Sodium oxide is obtained from the thermal decomposition of sodium carbonate.
+Write equations for the following reactions:
+
+[QP 5]
+(i) sodium oxide with silicon(IV) oxide
+… [1]
+
+[P2 评分标准 · MS 7]
+2(g)(i) Na2O + SiO2 → Na2SiO3 〔1〕
+
+页图  pages/w20_22/qp04.png  pages/w20_22/qp05.png  pages/w20_22/ms07.png
+
+────────────────────────────────────────────────────────────────────
+w20_22/Q2(g)(ii)  |  9701/22 O/N 2020 Q2(g)(ii)  |  1 分
+考纲  2.3
+考法  按题设碳酸钠分解生成氧化钠和二氧化碳
+
+[共用条件 · QP 4, 5]
+2 The Period 3 elements, Na to S, all react with oxygen to form oxides.
+(g) Sodium oxide and silicon(IV) oxide react to form sodium silicate(IV), Na₂SiO₃.
+Sodium oxide is obtained from the thermal decomposition of sodium carbonate.
+Write equations for the following reactions:
+
+[QP 5]
+(ii) the thermal decomposition of sodium carbonate, forming sodium oxide and carbon dioxide.
+… [1]
+
+[P2 评分标准 · MS 7]
+2(g)(ii) Na2CO3 → Na2O + CO2 〔1〕
+
+页图  pages/w20_22/qp04.png  pages/w20_22/qp05.png  pages/w20_22/ms07.png
+
+────────────────────────────────────────────────────────────────────
+w20_22/Q3(a)(i)  |  9701/22 O/N 2020 Q3(a)(i)  |  1 分
+考纲  9.2
+考法  白磷P₄与十份氯气生成四份五氯化磷
+
+[共用条件 · QP 6]
+3 PCl₅, PCl₃ and NCl₃ are halides of Group 15 elements.
+(a) PCl₅ can be formed from the reaction of phosphorus with chlorine. PCl₅ has a melting point of
+161 °C.
+
+[QP 6]
+(i) Write an equation for the formation of PCl₅ from the reaction of phosphorus and chlorine.
+… [1]
+
+[P2 评分标准 · MS 8]
+3(a)(i) P4 + 10Cl2 → 4PCl5 〔1〕
+
+页图  pages/w20_22/qp06.png  pages/w20_22/ms08.png
+
+────────────────────────────────────────────────────────────────────
+w20_22/Q3(a)(ii)  |  9701/22 O/N 2020 Q3(a)(ii)  |  1 分
+考纲  9.2
+考法  五氯化磷按题示条件判断为共价分子
+
+[共用条件 · QP 6]
+3 PCl₅, PCl₃ and NCl₃ are halides of Group 15 elements.
+(a) PCl₅ can be formed from the reaction of phosphorus with chlorine. PCl₅ has a melting point of
+161 °C.
+
+[QP 6]
+(ii) State the type of structure and bonding shown by liquid PCl₅.
+… [1]
+
+[P2 评分标准 · MS 8]
+3(a)(ii) simple / molecular AND covalent 〔1〕
+
+页图  pages/w20_22/qp06.png  pages/w20_22/ms08.png
+
+────────────────────────────────────────────────────────────────────
+w20_22/Q3(b)(i)  |  9701/22 O/N 2020 Q3(b)(i)  |  1 分
+考纲  9.2
+考法  五氯化磷遇水出现白雾
+
+[共用条件 · QP 6]
+3 PCl₅, PCl₃ and NCl₃ are halides of Group 15 elements.
+(b) A small amount of PCl₅ is added to excess water. The PCl₅ reacts vigorously to form a
+colourless solution.
+
+[QP 6]
+(i) Give one other observation you would make when PCl₅ reacts with excess water.
+… [1]
+
+[P2 评分标准 · MS 8]
+3(b)(i) steamy / misty fumes 〔1〕
+
+页图  pages/w20_22/qp06.png  pages/w20_22/ms08.png
+
+────────────────────────────────────────────────────────────────────
+w20_22/Q3(b)(ii)  |  9701/22 O/N 2020 Q3(b)(ii)  |  1 分
+考纲  9.2
+考法  五氯化磷加四水生成磷酸及五份HCl
+
+[共用条件 · QP 6]
+3 PCl₅, PCl₃ and NCl₃ are halides of Group 15 elements.
+(b) A small amount of PCl₅ is added to excess water. The PCl₅ reacts vigorously to form a
+colourless solution.
+
+[QP 6]
+(ii) Write the equation for the reaction of PCl₅ with excess water.
+… [1]
+
+[P2 评分标准 · MS 8]
+3(b)(ii) PCl5 + 4H2O → H3PO4 + 5HCl 〔1〕
+
+页图  pages/w20_22/qp06.png  pages/w20_22/ms08.png
+
+────────────────────────────────────────────────────────────────────
+w20_22/Q3(b)(iii)  |  9701/22 O/N 2020 Q3(b)(iii)  |  1 分
+考纲  9.2
+考法  五氯化磷水解液pH落在0至4
+
+[共用条件 · QP 6]
+3 PCl₅, PCl₃ and NCl₃ are halides of Group 15 elements.
+(b) A small amount of PCl₅ is added to excess water. The PCl₅ reacts vigorously to form a
+colourless solution.
+
+[QP 6]
+(iii) Estimate the pH of the resulting solution.
+… [1]
+
+[P2 评分标准 · MS 8]
+3(b)(iii) 0 to 4 〔1〕
+
+页图  pages/w20_22/qp06.png  pages/w20_22/ms08.png
+
+────────────────────────────────────────────────────────────────────
+w20_22/Q3(c)(i)  |  9701/22 O/N 2020 Q3(c)(i)  |  1 分
+考纲  18.1
+考法  强还原剂制醇选择氢化铝锂
+
+[共用条件 · QP 6]
+3 PCl₅, PCl₃ and NCl₃ are halides of Group 15 elements.
+(c) PCl₃ is used to convert alcohols to chloroalkanes, such as compound T.
+T
+Cl
+Cl
+A possible synthesis of T is shown.
+reaction 1 using PCl₃
+O OH Cl
+HO HO Cl
+OH
+
+[QP 6]
+(i) Identify a reagent that could be used in reaction 1.
+… [1]
+
+[P2 评分标准 · MS 8]
+3(c)(i) LiAlH4 OR lithium tetrahydridoaluminate((III)) 〔1〕
+
+页图  pages/w20_22/qp06.png  pages/w20_22/ms08.png
+
+────────────────────────────────────────────────────────────────────
+w20_22/Q3(c)(ii)  |  9701/22 O/N 2020 Q3(c)(ii)  |  2 分
+考纲  13.4
+考法  二氯代物圈手性碳及镜像判据
+
+[共用条件 · QP 6]
+3 PCl₅, PCl₃ and NCl₃ are halides of Group 15 elements.
+(c) PCl₃ is used to convert alcohols to chloroalkanes, such as compound T.
+T
+Cl
+Cl
+A possible synthesis of T is shown.
+reaction 1 using PCl₃
+O OH Cl
+HO HO Cl
+OH
+
+[QP 7]
+(ii) T exhibits optical isomerism.
+Explain what is meant by the term optical isomer and circle any atom(s) in T that give rise
+to optical isomerism.
+T
+Cl
+Cl
+[2]
+
+[P2 评分标准 · MS 8]
+3(c)(ii) M1: molecule with a non super-(im)posable mirror image 〔2〕
+M2:
+
+页图  pages/w20_22/qp06.png  pages/w20_22/qp07.png  pages/w20_22/ms08.png
+
+────────────────────────────────────────────────────────────────────
+w20_22/Q3(c)(iii)  |  9701/22 O/N 2020 Q3(c)(iii)  |  1 分
+考纲  14.2
+考法  过量HCl与两处烯键加成，主产物(CH₃)₂CClCH₂CCl(CH₃)₂。
+
+[共用条件 · QP 6]
+3 PCl₅, PCl₃ and NCl₃ are halides of Group 15 elements.
+(c) PCl₃ is used to convert alcohols to chloroalkanes, such as compound T.
+T
+Cl
+Cl
+A possible synthesis of T is shown.
+reaction 1 using PCl₃
+O OH Cl
+HO HO Cl
+OH
+
+[QP 7]
+(iii) T is a minor product in the reaction of compound S with excess HCl.
+S
+Draw the structure of the major product of the reaction of S with excess HCl.
+[1]
+
+[P2 评分标准 · MS 8]
+3(c)(iii) 〔1〕
+[答案为图示，见下方 MS 页图。]
+
+页图  pages/w20_22/qp06.png  pages/w20_22/qp07.png  pages/w20_22/ms08.png
+
+────────────────────────────────────────────────────────────────────
+w20_22/Q3(d)(i)  |  9701/22 O/N 2020 Q3(d)(i)  |  2 分
+考纲  3.5
+考法  三氯化氮孤对压缩键角
+
+[共用条件 · QP 6, 8]
+3 PCl₅, PCl₃ and NCl₃ are halides of Group 15 elements.
+(d) NCl₃ is a yellow liquid that can be used to bleach flour.
+
+[QP 8]
+(i) Predict the shape of the NCl₃ molecule and the Cl –N–Cl bond angle.
+shape …
+bond angle …
+[2]
+
+[P2 评分标准 · MS 8]
+3(d)(i) M1: (trigonal) pyramidal 〔2〕
+M2: 107
+
+页图  pages/w20_22/qp06.png  pages/w20_22/qp08.png  pages/w20_22/ms08.png
+
+────────────────────────────────────────────────────────────────────
+w20_22/Q3(d)(ii)  |  9701/22 O/N 2020 Q3(d)(ii)  |  2 分
+考纲  7.2
+考法  次氯酸部分电离给质子
+
+[共用条件 · QP 6, 8]
+3 PCl₅, PCl₃ and NCl₃ are halides of Group 15 elements.
+(d) NCl₃ is a yellow liquid that can be used to bleach flour.
+
+[QP 8]
+(ii) NCl₃ reacts with water to form HOCl, a weak Brønsted-Lowry acid.
+Explain fully what is meant by the term weak Brønsted-Lowry acid.
+… [2]
+
+[P2 评分标准 · MS 8]
+3(d)(ii) M1: proton / H⁺ donor 〔2〕
+M2: partially dissociates (in solution)
+
+页图  pages/w20_22/qp06.png  pages/w20_22/qp08.png  pages/w20_22/ms08.png
+
+────────────────────────────────────────────────────────────────────
+w20_22/Q3(d)(iii)  |  9701/22 O/N 2020 Q3(d)(iii)  |  4 分
+考纲  4.1
+考法  三氯化氮分解扣除惰性气体压力
+
+[共用条件 · QP 6, 8]
+3 PCl₅, PCl₃ and NCl₃ are halides of Group 15 elements.
+(d) NCl₃ is a yellow liquid that can be used to bleach flour.
+
+[QP 8]
+(iii) NCl₃(l) decomposes according to the equation shown.
+2NCl₃(l) → N₂(g) + 3Cl₂(g)
+A sealed container of volume 250 cm³ contains an unreactive gas at a pressure of
+1.00 × 10⁵ Pa.
+0.241 g of NCl₃(l) was injected into the sealed container.
+The sealed container was heated to make the NCl₃(l) decompose fully and then cooled to
+20 °C.
+Calculate the final total pressure inside the sealed container at 20 °C after the NCl₃(l) has
+fully decomposed.
+final total pressure = … Pa
+[4]
+
+[P2 评分标准 · MS 9]
+3(d)(iii) method 1 〔4〕
+M1: show the number of mol gas produced from 0.241 g NCl3
+[Mr(NCl3) = 120.5 1 mol NCl3 produces 2 mol gas]
+n = 2 × 0.241 / 120.5 OR n = 0.0040 (mol gas produced.)
+M2: correct conversion of T to Kelvin, V to m³ and correct value of R
+M3: use of equation P = nRT / V with M2 values for n, R, T and V to find pressure of mol gas produced
+0.0040 8.31 293× ×
+increase in p = nRT / V = −₆
+250×10
+= 3.90 × 10⁴
+M4: = 1.00 × 10⁵ + M3 (Pa)
+total pressure = 1.00 × 10⁵ + 3.90 × 10⁴
+= 1.39 × 10⁵ (Pa)
+method 2
+M1: calculate the produced from 0.241 g NCl3
+0.003 (mol) Cl2 AND 0.001 (mol) N2
+M2: conversion of T to Kelvin, V to m³ and correct value of R in all PV/RT equations used
+M3: use of equation PV / RT= n for both calculations or a combined equation with M2 values for R,T and V to find partial
+pressure for each of the gases
+ppCl2 = 29217.96 AND ppN2 = 9739.32
+M4: Use Ptotal = pp unreacted gas+ ppCl2 + ppN2
+1 × 10⁵ + 2.92 × 10⁴ + 9.74 × 10³ = 138 940
+
+页图  pages/w20_22/qp06.png  pages/w20_22/qp08.png  pages/w20_22/ms09.png
+
+────────────────────────────────────────────────────────────────────
+w20_22/Q4(a)(i)  |  9701/22 O/N 2020 Q4(a)(i)  |  1 分
+考纲  16.1
+考法  羟基有机物转羧酸识别氧化
+
+[共用条件 · QP 9]
+4 Some reactions of compound G are shown.
+G
+O reaction 3 O
+OH Tollens’ reagent OH
+H HO
+reaction 1 H₂SO₄, heat
+reaction 2 Na reaction 4
+under reflux
+HOOC(CH₂)₂COOH
+H
+O O
+
+[QP 9]
+(a) (i) State the type of reaction that occurs in reaction 1.
+… [1]
+
+[P2 评分标准 · MS 10]
+4(a)(i) oxidation 〔1〕
+
+页图  pages/w20_22/qp09.png  pages/w20_22/ms10.png
+
+────────────────────────────────────────────────────────────────────
+w20_22/Q4(a)(ii)  |  9701/22 O/N 2020 Q4(a)(ii)  |  2 分
+考纲  16.1
+考法  酸性重铬酸钾加热回流完成氧化
+
+[共用条件 · QP 9]
+4 Some reactions of compound G are shown.
+G
+O reaction 3 O
+OH Tollens’ reagent OH
+H HO
+reaction 1 H₂SO₄, heat
+reaction 2 Na reaction 4
+under reflux
+HOOC(CH₂)₂COOH
+H
+O O
+
+[QP 9]
+(ii) Suggest the reagent(s) and conditions required for reaction 1.
+… [2]
+
+[P2 评分标准 · MS 10]
+4(a)(ii) M1: potassium dichromate[(VI)] 〔2〕
+M2: acid(ified) AND (heat under) reflux
+
+页图  pages/w20_22/qp09.png  pages/w20_22/ms10.png
+
+────────────────────────────────────────────────────────────────────
+w20_22/Q4(a)(iii)  |  9701/22 O/N 2020 Q4(a)(iii)  |  1 分
+考纲  16.1
+考法  钠取代醇羟基氢成醇钠保留另一端醛基
+
+[共用条件 · QP 9]
+4 Some reactions of compound G are shown.
+G
+O reaction 3 O
+OH Tollens’ reagent OH
+H HO
+reaction 1 H₂SO₄, heat
+reaction 2 Na reaction 4
+under reflux
+HOOC(CH₂)₂COOH
+H
+O O
+
+[QP 9]
+(iii) Draw the structure of the organic product, H, from reaction 2.
+[1]
+
+[P2 评分标准 · MS 10]
+4(a)(iii) structure of H 〔1〕
+OR CHO(CH2)2CH2O⁻ Na⁺
+
+页图  pages/w20_22/qp09.png  pages/w20_22/ms10.png
+
+────────────────────────────────────────────────────────────────────
+w20_22/Q4(a)(iv)  |  9701/22 O/N 2020 Q4(a)(iv)  |  1 分
+考纲  17.1
+考法  醛基还原银氨试剂析银镜
+
+[共用条件 · QP 9]
+4 Some reactions of compound G are shown.
+G
+O reaction 3 O
+OH Tollens’ reagent OH
+H HO
+reaction 1 H₂SO₄, heat
+reaction 2 Na reaction 4
+under reflux
+HOOC(CH₂)₂COOH
+H
+O O
+
+[QP 9]
+(iv) State what you would observe in reaction 3.
+… [1]
+
+[P2 评分标准 · MS 10]
+4(a)(iv) (formation of) silver mirror / ppt 〔1〕
+
+页图  pages/w20_22/qp09.png  pages/w20_22/ms10.png
+
+────────────────────────────────────────────────────────────────────
+w20_22/Q4(a)(v)  |  9701/22 O/N 2020 Q4(a)(v)  |  1 分
+考纲  18.2
+考法  羟基与羧基反应判酯化
+
+[共用条件 · QP 9]
+4 Some reactions of compound G are shown.
+G
+O reaction 3 O
+OH Tollens’ reagent OH
+H HO
+reaction 1 H₂SO₄, heat
+reaction 2 Na reaction 4
+under reflux
+HOOC(CH₂)₂COOH
+H
+O O
+
+[QP 9]
+(v) Give the type of reaction shown by reaction 4.
+… [1]
+
+[P2 评分标准 · MS 10]
+4(a)(v) esterification 〔1〕
+
+页图  pages/w20_22/qp09.png  pages/w20_22/ms10.png
+
+────────────────────────────────────────────────────────────────────
+w20_22/Q4(b)(i)  |  9701/22 O/N 2020 Q4(b)(i)  |  1 分
+考纲  13.4
+考法  羟基羰基物位置异构判断
+
+[共用条件 · QP 9, 10]
+4 Some reactions of compound G are shown.
+G
+O reaction 3 O
+OH Tollens’ reagent OH
+H HO
+reaction 1 H₂SO₄, heat
+reaction 2 Na reaction 4
+under reflux
+HOOC(CH₂)₂COOH
+H
+O O
+(b) G and J are structural isomers of each other.
+G J
+O O OH
+OH
+H H
+
+[QP 10]
+(i) Name the type of structural isomerism shown by G and J.
+… [1]
+
+[P2 评分标准 · MS 10]
+4(b)(i) positional (isomerism) / regioisomerism 〔1〕
+
+页图  pages/w20_22/qp09.png  pages/w20_22/qp10.png  pages/w20_22/ms10.png
+
+────────────────────────────────────────────────────────────────────
+w20_22/Q4(b)(ii)  |  9701/22 O/N 2020 Q4(b)(ii)  |  2 分
+考纲  17.1
+考法  加碱性碘鉴别G无变化而J析黄色沉淀
+
+[共用条件 · QP 9, 10]
+4 Some reactions of compound G are shown.
+G
+O reaction 3 O
+OH Tollens’ reagent OH
+H HO
+reaction 1 H₂SO₄, heat
+reaction 2 Na reaction 4
+under reflux
+HOOC(CH₂)₂COOH
+H
+O O
+(b) G and J are structural isomers of each other.
+G J
+O O OH
+OH
+H H
+
+[QP 10]
+(ii) Suggest one chemical test that can distinguish G from J. Give the result of the test with
+each compound.
+test …
+result with G …
+result with J …
+[2]
+In the reaction schemes below, G and J are converted into organic compound K.
+G J
+NaBH₄ NaBH₄
+Al₂O₃ Al₂O₃
+HO(CH₂)₃CH₂OH K HO(CH₂)₂CH(OH)CH₃
+heat heat
+
+[P2 评分标准 · MS 10]
+4(b)(ii) M1: add aqueous alkaline iodine 〔2〕
+M2: G no change AND J yellow ppt
+
+页图  pages/w20_22/qp09.png  pages/w20_22/qp10.png  pages/w20_22/ms10.png
+
+────────────────────────────────────────────────────────────────────
+w20_22/Q4(b)(iii)  |  9701/22 O/N 2020 Q4(b)(iii)  |  1 分
+考纲  17.1
+考法  硼氢化钠给氢还原羰基作还原剂
+
+[共用条件 · QP 9, 10]
+4 Some reactions of compound G are shown.
+G
+O reaction 3 O
+OH Tollens’ reagent OH
+H HO
+reaction 1 H₂SO₄, heat
+reaction 2 Na reaction 4
+under reflux
+HOOC(CH₂)₂COOH
+H
+O O
+(b) G and J are structural isomers of each other.
+G J
+O O OH
+OH
+H H
+
+[QP 10]
+(iii) State the role of NaBH₄ in the reactions with G and J.
+… [1]
+
+[P2 评分标准 · MS 10]
+4(b)(iii) reducing agent 〔1〕
+
+页图  pages/w20_22/qp09.png  pages/w20_22/qp10.png  pages/w20_22/ms10.png
+
+────────────────────────────────────────────────────────────────────
+w20_22/Q4(b)(iv)  |  9701/22 O/N 2020 Q4(b)(iv)  |  1 分
+考纲  16.1
+考法  二醇催化脱水成共轭二烯
+
+[共用条件 · QP 9, 10]
+4 Some reactions of compound G are shown.
+G
+O reaction 3 O
+OH Tollens’ reagent OH
+H HO
+reaction 1 H₂SO₄, heat
+reaction 2 Na reaction 4
+under reflux
+HOOC(CH₂)₂COOH
+H
+O O
+(b) G and J are structural isomers of each other.
+G J
+O O OH
+OH
+H H
+
+[QP 10]
+(iv) Identify the organic product K.
+… [1]
+
+[P2 评分标准 · MS 10]
+4(b)(iv) 〔1〕
+(1,3-)butadiene OR buta(-1,3-)diene OR
+
+页图  pages/w20_22/qp09.png  pages/w20_22/qp10.png  pages/w20_22/ms10.png
+
+────────────────────────────────────────────────────────────────────
+w20_22/Q4(c)  |  9701/22 O/N 2020 Q4(c)  |  3 分
+考纲  14.2 · 17.1 · 18.1
+考法  溴水羰基试剂碳酸盐鉴别异构体
+
+[共用条件 · QP 9]
+4 Some reactions of compound G are shown.
+G
+O reaction 3 O
+OH Tollens’ reagent OH
+H HO
+reaction 1 H₂SO₄, heat
+reaction 2 Na reaction 4
+under reflux
+HOOC(CH₂)₂COOH
+H
+O O
+
+[QP 11]
+(c) P and Q have the same molecular formula as G.
+P Q
+O O
+HO
+OH
+Complete the table with the expected observations for the reactions of P and Q with the named
+reagents.
+reagent result with P result with Q
+Br₂(aq)
+2,4-dinitrophenylhydrazine
+aqueous sodium carbonate
+[3]
+
+[P2 评分标准 · MS 11]
+4(c) 〔3〕
+reagent result with P result with Q
+Br2(aq) no change / no change /
+stays orange stays orange
+2,4-DNPH no change orange ppt
+Na2CO3 effervescence no change
+Award one mark for every two correct observations.
+
+页图  pages/w20_22/qp09.png  pages/w20_22/qp11.png  pages/w20_22/ms11.png
+
+────────────────────────────────────────────────────────────────────
+w20_22/Q4(d)(i)  |  9701/22 O/N 2020 Q4(d)(i)  |  1 分
+考纲  22.1
+考法  区分酯羰基与碳氧单键吸收峰
+
+[共用条件 · QP 9, 12]
+4 Some reactions of compound G are shown.
+G
+O reaction 3 O
+OH Tollens’ reagent OH
+H HO
+reaction 1 H₂SO₄, heat
+reaction 2 Na reaction 4
+under reflux
+HOOC(CH₂)₂COOH
+H
+O O
+(d) The structure of compound L is shown. R represents a hydrocarbon chain.
+L
+O O R
+A student was asked to deduce the full structure of L.
+The student analysed L using infrared spectroscopy. The following spectrum was obtained.
+100
+transmittance
+% 50
+X Y Z
+0
+4000 3000 2000 1500 1000 500
+wavenumber/cm⁻¹
+
+[QP 12, 13]
+(i) Identify the bonds responsible for the absorptions marked X and Z.
+X …
+Z …
+[1]
+Absorption Y shows that L has a C=C bond present in the R group.
+The student decided to treat L with hot concentrated acidified potassium manganate(VII). The
+products of the reaction are shown.
+O
+L
+hot concentrated O O OH
+acidified KMnO₄
++
+O O R
+M
+CH₃(CH₂)₄COOH
+
+[P2 评分标准 · MS 11]
+4(d)(i) X is C=O AND Z is C—O 〔1〕
+
+页图  pages/w20_22/qp09.png  pages/w20_22/qp12.png  pages/w20_22/qp13.png  pages/w20_22/ms11.png
+
+────────────────────────────────────────────────────────────────────
+w20_22/Q4(d)(ii)  |  9701/22 O/N 2020 Q4(d)(ii)  |  1 分
+考纲  18.2
+考法  酯水解酸侧数入羧基碳得己酸
+
+[共用条件 · QP 9, 12]
+4 Some reactions of compound G are shown.
+G
+O reaction 3 O
+OH Tollens’ reagent OH
+H HO
+reaction 1 H₂SO₄, heat
+reaction 2 Na reaction 4
+under reflux
+HOOC(CH₂)₂COOH
+H
+O O
+(d) The structure of compound L is shown. R represents a hydrocarbon chain.
+L
+O O R
+A student was asked to deduce the full structure of L.
+The student analysed L using infrared spectroscopy. The following spectrum was obtained.
+100
+transmittance
+% 50
+X Y Z
+0
+4000 3000 2000 1500 1000 500
+wavenumber/cm⁻¹
+
+[QP 13]
+(ii) Name M.
+… [1]
+
+[P2 评分标准 · MS 11]
+4(d)(ii) hexanoic acid 〔1〕
+
+页图  pages/w20_22/qp09.png  pages/w20_22/qp12.png  pages/w20_22/qp13.png  pages/w20_22/ms11.png
+
+────────────────────────────────────────────────────────────────────
+w20_22/Q4(d)(iii)  |  9701/22 O/N 2020 Q4(d)(iii)  |  1 分
+考纲  18.2
+考法  酸醇分子式相加扣水得C₁₂H₂₀O₂
+
+[共用条件 · QP 9, 12]
+4 Some reactions of compound G are shown.
+G
+O reaction 3 O
+OH Tollens’ reagent OH
+H HO
+reaction 1 H₂SO₄, heat
+reaction 2 Na reaction 4
+under reflux
+HOOC(CH₂)₂COOH
+H
+O O
+(d) The structure of compound L is shown. R represents a hydrocarbon chain.
+L
+O O R
+A student was asked to deduce the full structure of L.
+The student analysed L using infrared spectroscopy. The following spectrum was obtained.
+100
+transmittance
+% 50
+X Y Z
+0
+4000 3000 2000 1500 1000 500
+wavenumber/cm⁻¹
+
+[QP 13]
+(iii) Use the information in (d) to deduce the molecular formula of L.
+molecular formula of L = … [1]
+
+[P2 评分标准 · MS 11]
+4(d)(iii) C12H20O2 〔1〕
+
+页图  pages/w20_22/qp09.png  pages/w20_22/qp12.png  pages/w20_22/qp13.png  pages/w20_22/ms11.png

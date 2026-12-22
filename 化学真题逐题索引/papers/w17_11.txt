@@ -1,0 +1,811 @@
+9701/11 O/N 2017  |  P1  |  40 marks on QP
+QP  pdf/9701_w17_qp_11.pdf
+MS  pdf/9701_w17_ms_11.pdf
+题卷与 MS 由 PDF 文本层转写。结构式、弯箭头、上下标、分式、图谱及表格位置请核对页图。
+页码从 1 开始。页图路径相对索引根目录。〔数字〕为 MS 分值栏，题面分数保留原印刷值。
+
+────────────────────────────────────────────────────────────────────
+w17_11/Q1  |  9701/11 O/N 2017 Q1  |  1 分
+考纲  2.3
+考法  最简式要求各元素下标不可再约分
+
+[QP 2]
+1 Which formula represents the empirical formula of a compound?
+A C2H4O B C2H4O2 C C6H12 D H2O2
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/w17_11/qp02.png  pages/w17_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w17_11/Q2  |  9701/11 O/N 2017 Q2  |  1 分
+考纲  1.4
+考法  连续元素第一电离能按峰谷辨位置
+
+[QP 2]
+2 The relative first ionisation energies of four elements with consecutive atomic numbers below 20
+are shown on the graph.
+One of the elements reacts with hydrogen to form a covalent compound with formula HX.
+Which element could be X?
+B
+A
+first
+ionisation
+energy
+/kJmol⁻¹
+D
+C
+atomic number
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/w17_11/qp02.png  pages/w17_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w17_11/Q3  |  9701/11 O/N 2017 Q3  |  1 分
+考纲  3.5
+考法  六氟化硫对位氟和中心硫共线
+
+[QP 2]
+3 In which structure are three atoms bonded together in a straight line?
+A poly(ethene), ]( CH₂CH₂ )n
+B propane, C3H8
+C silicon tetrachloride, SiCl4
+D sulfur hexafluoride, SF6
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/w17_11/qp02.png  pages/w17_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w17_11/Q4  |  9701/11 O/N 2017 Q4  |  1 分
+考纲  4.2
+考法  氯化钠晶格正负离子配位数均六
+
+[QP 3]
+4 In the sodium chloride lattice the number of chloride ions that surround each sodium ion is called
+the co-ordination number of the sodium ions.
+What are the co-ordination numbers of the sodium ions and the chloride ions in the
+sodium chloride lattice?
+sodium ions chloride ions
+A 4 6
+B 6 4
+C 6 6
+D 8 6
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/w17_11/qp03.png  pages/w17_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w17_11/Q5  |  9701/11 O/N 2017 Q5  |  1 分
+考纲  4.1
+考法  灯管气体积换立方米求绝对温度
+
+[QP 3]
+5 A fluorescent light tube has an internal volume of 400cm³ and an internal pressure of 200kPa.
+It is filled with 0.03 moles of an ideal gas.
+What is the temperature of the gas inside the fluorescent light tube?
+A 3.21 × 10⁻¹K
+B 3.21 × 10²K
+C 3.21 × 10⁵K
+D 3.21 × 10⁸K
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/w17_11/qp03.png  pages/w17_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w17_11/Q6  |  9701/11 O/N 2017 Q6  |  1 分
+考纲  6.1
+考法  铅蓄电池中零价和四价铅归中
+
+[QP 3]
+6 One of the reactions in a lead/acid cell is shown.
+Pb(s) + PbO2(s) + 4H⁺(aq) + 2SO4²⁻(aq) → 2PbSO4(s) + 2H2O(l)
+Which statement about this reaction is correct?
+A Lead is both oxidised and reduced.
+B Lead is neither oxidised nor reduced.
+C Lead is oxidised only.
+D Lead is reduced only.
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/w17_11/qp03.png  pages/w17_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w17_11/Q7  |  9701/11 O/N 2017 Q7  |  1 分
+考纲  8.1
+考法  提高浓度增加丙酮和碘碰撞频率
+
+[QP 4]
+7 Iodine and propanone react according to the following equation.
+I2(aq) + CH3COCH3(aq) → CH3COCH2I(aq) + HI(aq)
+If the concentration of propanone is increased, keeping the total reaction volume constant, the
+rate of the reaction also increases.
+What could be the reason for this?
+A A greater proportion of collisions is successful at the higher concentration.
+B The particles are further apart at the higher concentration.
+C The particles have more energy at the higher concentration.
+D There are more collisions between reactant particles per second at the higher concentration.
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/w17_11/qp04.png  pages/w17_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w17_11/Q8  |  9701/11 O/N 2017 Q8  |  1 分
+考纲  5.2
+考法  两种硫氧化物焓差按两摩尔折算
+
+[QP 4]
+8 Sulfur can be oxidised in two ways.
+S(s) + O2(g) → SO2(g) ∆Ho = –296.5kJmol⁻¹
+2S(s) + 3O2(g) → 2SO3(g) ∆Ho = –791.4kJmol⁻¹
+Sulfur trioxide can be made from sulfur dioxide and oxygen.
+2SO2(g) + O2(g) → 2SO3(g)
+What is the standard enthalpy change for this reaction?
+A –1384.4kJmol⁻¹
+B –989.8kJmol⁻¹
+C –494.9kJmol⁻¹
+D –198.4kJmol⁻¹
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/w17_11/qp04.png  pages/w17_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w17_11/Q9  |  9701/11 O/N 2017 Q9  |  1 分
+考纲  7.1
+考法  碘化氢解离量对半分给氢气和碘
+
+[QP 4]
+9 Hydrogen iodide dissociates into hydrogen and iodine.
+2HI(g) H2(g) + I2(g)
+In an experiment, bmol of hydrogen iodide were put into a sealed vessel at pressure p. At
+equilibrium, xmol of the hydrogen iodide had dissociated.
+Which expression for Kp is correct?
+x² x²p² x²p² x²
+A ₂ B ₂ C D ₂
+(b − x) (b − x) 4b(b − x) 4(b− x)
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/w17_11/qp04.png  pages/w17_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w17_11/Q10  |  9701/11 O/N 2017 Q10  |  1 分
+考纲  8.2
+考法  升温移动分布峰催化降低活化能
+
+[QP 5]
+10 The diagram shows the distribution of molecular energies in a sample of gas at a temperature T1.
+The activation energy for an uncatalysed reaction of this gas, Ea(uncat), is shown.
+T₁
+proportion Ea(uncat)
+of molecules
+with a given
+energy
+0
+0 molecular energy E
+Which diagram correctly shows the new distribution and new activation energy, Ea(cat), when the
+temperature is increased to T2, and a catalyst is used that increases the rate of the reaction?
+A B
+T₁ T₁ Ea(cat)
+proportion T Ea(uncat) proportion T₂ Ea(uncat)
+of molecules ² of molecules
+Ea(cat)
+with a given with a given
+energy energy
+0 0
+0 molecular energy E 0 molecular energy E
+C D
+T₁ Ea(cat) T₁
+proportion Ea(uncat) proportion Ea(uncat)
+of molecules of molecules Ea(cat)
+with a given with a given
+energy T₂ energy T₂
+0 0
+0 molecular energy E 0 molecular energy E
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/w17_11/qp05.png  pages/w17_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w17_11/Q11  |  9701/11 O/N 2017 Q11  |  1 分
+考纲  5.1
+考法  水吸热用水质量乘比热和温差
+
+[QP 5]
+11 200g of water are at 25°C.
+The water is heated to 75°C by burning 2g of ethanol.
+What is the amount of energy transferred to the water?
+A 0.418kJ B 10.4kJ C 41.8kJ D 62.7kJ
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/w17_11/qp05.png  pages/w17_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w17_11/Q12  |  9701/11 O/N 2017 Q12  |  1 分
+考纲  9.1
+考法  氯硫镁硅按晶体结构排熔点
+
+[QP 6]
+12 The elements Cl, Mg, Si and S are all in Period 3.
+What is the correct sequence of the melting points of these elements, from lowest to highest?
+lowest highest
+melting point melting point
+A Cl S Mg Si
+B Cl S Si Mg
+C Mg Si S Cl
+D Si Mg S Cl
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/w17_11/qp06.png  pages/w17_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w17_11/Q13  |  9701/11 O/N 2017 Q13  |  1 分
+考纲  9.2
+考法  白沉淀溶于过量碱辨铝两性
+
+[QP 6]
+13 An element Y reacts according to the following sequence.
+burns an excess of
+in O₂ HCl(aq) NaOH(aq) NaOH(aq)
+Y white solid solution white precipitate solution
+What could be element Y?
+A Al B Ca C Mg D P
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/w17_11/qp06.png  pages/w17_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w17_11/Q14  |  9701/11 O/N 2017 Q14  |  1 分
+考纲  10.1
+考法  用氢氧化钙降低土壤酸度
+
+[QP 6]
+14 Which compound would most usually be added to soil to reduce its acidity?
+A aluminium hydroxide
+B calcium hydroxide
+C magnesium hydroxide
+D sodium hydroxide
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/w17_11/qp06.png  pages/w17_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w17_11/Q15  |  9701/11 O/N 2017 Q15  |  1 分
+考纲  10.1
+考法  白云石遇硫酸析硫酸钙镁盐可溶
+
+[QP 6]
+15 The mineral dolomite is a mixture of magnesium carbonate and calcium carbonate.
+An aqueous reagent, X, was added to a small sample of dolomite. Effervescence was seen and a
+white solid, Y, was formed.
+What could be the correct identity of reagent X and solid Y?
+reagent X solid Y
+A hydrochloric acid calcium chloride
+B hydrochloric acid magnesium chloride
+C sulfuric acid calcium sulfate
+D sulfuric acid magnesium sulfate
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/w17_11/qp06.png  pages/w17_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w17_11/Q16  |  9701/11 O/N 2017 Q16  |  1 分
+考纲  2.3
+考法  以氮质量占比比较尿素和其他肥料
+
+[QP 7]
+16 Which fertiliser contains the greatest percentage of nitrogen by mass?
+A ammonium nitrate, NH4NO3
+B ammonium sulfate, (NH4)2SO4
+C diammonium hydrogen phosphate, (NH4)2HPO4
+D urea, CO(NH2)2
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/w17_11/qp07.png  pages/w17_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w17_11/Q17  |  9701/11 O/N 2017 Q17  |  1 分
+考纲  11.4
+考法  氯与热碱按三比一生成氯酸钠
+
+[QP 7]
+17 71.0g of chlorine, Cl2, react with an excess of sodium hydroxide solution at a particular
+temperature. The reaction produces exactly 35.5g of product X.
+What is product X?
+A H2O B NaCl C NaClO D NaClO3
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/w17_11/qp07.png  pages/w17_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w17_11/Q18  |  9701/11 O/N 2017 Q18  |  1 分
+考纲  11.3
+考法  白色银盐溶于稀氨锁定氯化钠
+
+[QP 7]
+18 Compound Q is a white crystalline solid which dissolves easily in water. When concentrated
+sulfuric acid is added to a dry sample of Q steamy white fumes are formed which, when passed
+through aqueous silver nitrate solution, form a white precipitate. This precipitate is soluble in
+dilute ammonia solution.
+What could be the identity of compound Q?
+A AgCl B NaBr C NaCl D PbBr2
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/w17_11/qp07.png  pages/w17_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w17_11/Q19  |  9701/11 O/N 2017 Q19  |  1 分
+考纲  11.1
+考法  氯至碘共价键减弱分子间作用增强
+
+[QP 7]
+19 The strengths of the covalent bonds within halogen molecules, and the van der Waals’ forces
+between halogen molecules, vary going down Group 17 from chlorine to bromine to iodine.
+Which row shows these correctly?
+strength of strength of
+covalent bonds van der Waals’ forces
+A decreases decreases
+B decreases increases
+C increases decreases
+D increases increases
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/w17_11/qp07.png  pages/w17_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w17_11/Q20  |  9701/11 O/N 2017 Q20  |  1 分
+考纲  13.4
+考法  烯键顺反与手性组合共四种
+
+[QP 8]
+20 The structural formula of compound Q is shown.
+O
+Q
+How many stereoisomers exist with this structural formula?
+A 1 B 2 C 4 D 8
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/w17_11/qp08.png  pages/w17_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w17_11/Q21  |  9701/11 O/N 2017 Q21  |  1 分
+考纲  13.1
+考法  烯醇羟基端编号并标反式
+
+[QP 8]
+21 What is the name of compound X?
+OH
+compound X
+A trans-2-hydroxyhex-3-ene
+B trans-2-hydroxyhexene
+C trans-5-hydroxyhex-3-ene
+D trans-5-hydroxyhexene
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/w17_11/qp08.png  pages/w17_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w17_11/Q22  |  9701/11 O/N 2017 Q22  |  1 分
+考纲  14.2
+考法  乙烯室温快速加溴无需光照
+
+[QP 8]
+22 Many, but not all, organic reactions need to be heated before a reaction occurs.
+Which reaction occurs quickly at room temperature, 20°C?
+A C2H4 + Br2 → C2H4Br2
+B C2H4 + H2O → CH3CH2OH
+C CH3CH2OH → C2H4 + H2O
+D CH3CH2OH + HBr → CH3CH2Br + H2O
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/w17_11/qp08.png  pages/w17_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w17_11/Q23  |  9701/11 O/N 2017 Q23  |  1 分
+考纲  20.1
+考法  聚合链辨认氯乙烯单体连接方向
+
+[QP 9]
+23 A section of an addition polymer chain is shown.
+CH CH₂ CH₂ CH
+Cl Cl
+Which monomer could be used to make this polymer?
+A CH2CHCH2Cl
+B CH2CHCl
+C CH3CHCHCl
+D CHClCHCH2CH2Cl
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/w17_11/qp09.png  pages/w17_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w17_11/Q24  |  9701/11 O/N 2017 Q24  |  1 分
+考纲  15.1
+考法  溴乙烷水碱制乙醇属亲核取代
+
+[QP 9]
+24 Which organic reaction is an example of nucleophilic substitution?
+A CH3CH2Br + NaOH → CH2CH2 + H2O + NaBr
+B CH3CH2Br + NaOH → CH3CH2OH + NaBr
+C CH2CH2 + HCl → C2H5Cl
+D C2H6 + Cl2 → C2H5Cl + HCl
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/w17_11/qp09.png  pages/w17_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w17_11/Q25  |  9701/11 O/N 2017 Q25  |  1 分
+考纲  21.1 · 14.2 · 16.1
+考法  柠檬酸脱水再催化加氢保留羧基
+
+[QP 9]
+25 Citric acid can be converted into tricarballylic acid in two stages. An intermediate, Q, is formed.
+CH₂ CO₂H CH₂ CO₂H
+stage 1 stage 2
+HO C CO₂H Q CH CO₂H
+CH₂ CO₂H CH₂ CO₂H
+citric acid tricarballylic acid
+Which reagents are needed for each stage?
+stage 1 stage 2
+A concentrated H2SO4 H2(g) and Ni
+B concentrated H2SO4 LiAlH4
+C LiAlH4 H2SO4(aq)
+D NaOH(aq) H2(g) and Ni
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/w17_11/qp09.png  pages/w17_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w17_11/Q26  |  9701/11 O/N 2017 Q26  |  1 分
+考纲  17.1
+考法  葡萄糖醛基经硼氢化钠还原成山梨醇
+
+[QP 10]
+26 Glucose can be used to prepare sorbitol, a compound used as a sugar substitute.
+H OH OH OH OH
+OH OH
+O HO
+OH OH OH OH
+glucose sorbitol
+Which reagent may be used for this conversion?
+A acidified potassium dichromate(VI)
+B sodium borohydride
+C sodium hydroxide
+D Tollens’ reagent
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/w17_11/qp10.png  pages/w17_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w17_11/Q27  |  9701/11 O/N 2017 Q27  |  1 分
+考纲  17.1
+考法  支链甲基酮碘仿反应酸化得异丁酸
+
+[QP 10]
+27 3-methylbutanone is treated with alkaline aqueous iodine. The mixture of products is then
+acidified.
+Which compound is present in the final mixture of products?
+A 3-methylbutanoic acid
+B butanoic acid
+C methylpropanoic acid
+D propanoic acid
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/w17_11/qp10.png  pages/w17_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w17_11/Q28  |  9701/11 O/N 2017 Q28  |  1 分
+考纲  18.1
+考法  丙酸与烧碱室温成盐不放气
+
+[QP 10]
+28 At room temperature, propanoic acid was reacted to produce sodium propanoate. No gas was
+produced during the reaction.
+What could the propanoic acid have reacted with?
+A NaHCO3(aq) B NaOH(aq) C Na2CO3(aq) D Na2SO4(aq)
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/w17_11/qp10.png  pages/w17_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w17_11/Q29  |  9701/11 O/N 2017 Q29  |  1 分
+考纲  21.1 · 14.2 · 16.1
+考法  乙烯水合后氧化与丁烯断裂同得乙酸
+
+[QP 11]
+29 Ethene is reacted with steam in the presence of concentrated H3PO4. The product of this reaction
+is added to acidified potassium dichromate(VI) and heated under reflux for one hour. The final
+organic product is collected and labelled X.
+But-2-ene is treated with hot, concentrated, acidified potassium manganate(VII). The final
+organic product is collected and labelled Y.
+Which statement is correct?
+A One molecule of X has more carbon atoms than one molecule of Y.
+B One molecule of Y has more carbon atoms than one molecule of X.
+C X and Y have different functional groups.
+D X is the same compound as Y.
+
+[P1 官方答案 · MS 3]
+D
+
+页图  pages/w17_11/qp11.png  pages/w17_11/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w17_11/Q30  |  9701/11 O/N 2017 Q30  |  1 分
+考纲  21.1 · 18.2 · 16.1
+考法  丁酸乙酯水解再氧化得丁酸乙酸
+
+[QP 11]
+30 A sample of the ester CH3CH2CH2CO2CH2CH3 is hydrolysed. The product mixture is then treated
+with hot, acidified KMnO4.
+What are the final carbon-containing products?
+A CH3CH2CO2H only
+B CH3CO2H + CH3CH2CO2H
+C CH3CO2H + CH3CH2CH2CO2H
+D CH3CH2OH + CH3CH2CH2CO2H
+
+[P1 官方答案 · MS 3]
+C
+
+页图  pages/w17_11/qp11.png  pages/w17_11/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w17_11/Q31  |  9701/11 O/N 2017 Q31  |  1 分
+考纲  1.4
+考法  首次电离和异裂均能形成阳离子
+
+[共用条件 · QP 12]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 12]
+31 The definitions of many chemical terms can be illustrated by chemical equations.
+Which terms can be illustrated by an equation that includes the formation of a positive ion?
+1 first ionisation energy
+2 heterolytic fission of a covalent bond
+3 enthalpy change of atomisation
+
+[P1 官方答案 · MS 3]
+B
+
+页图  pages/w17_11/qp12.png  pages/w17_11/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w17_11/Q32  |  9701/11 O/N 2017 Q32  |  1 分
+考纲  2.4
+考法  碳酸钠中和耗酸与产气量比二比一
+
+[共用条件 · QP 12]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 12]
+32 A student makes sodium chloride by reacting together 0.025mol of sodium carbonate with an
+excess of 0.2moldm⁻³ hydrochloric acid.
+Na2CO3 + 2HCl → 2NaCl + H2O + CO2
+Which statements about the quantities of substance are correct?
+1 600cm³ of carbon dioxide are produced at room temperature and pressure.
+2 250cm³ of the hydrochloric acid are needed to exactly neutralise the sodium carbonate.
+3 1.46g of sodium chloride are produced.
+
+[P1 官方答案 · MS 3]
+B
+
+页图  pages/w17_11/qp12.png  pages/w17_11/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w17_11/Q33  |  9701/11 O/N 2017 Q33  |  1 分
+考纲  6.1
+考法  回收锡逐项核对锡升价及氯价不变
+
+[共用条件 · QP 12]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 13]
+33 One way of recovering tin from old printed circuit boards is to dissolve it in a mixture of
+concentrated hydrochloric acid and concentrated nitric acid. The tin dissolves because it reacts
+with the mixture of these concentrated acids.
+Sn + 4HCl + 2HNO3 → SnCl4 + NO2 + NO + 3H2O
+Which statements about this reaction are correct?
+1 Nitrogen is present in three different oxidation states in the reactants and products.
+2 The oxidation state of tin increases from 0 to +4.
+3 The oxidation state of chlorine remains the same.
+
+[P1 官方答案 · MS 3]
+A
+
+页图  pages/w17_11/qp12.png  pages/w17_11/qp13.png  pages/w17_11/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w17_11/Q34  |  9701/11 O/N 2017 Q34  |  1 分
+考纲  7.2
+考法  铵离子向氨基负离子提供质子
+
+[共用条件 · QP 12]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 13]
+34 The following reaction takes place in a suitable solvent.
+Na⁺NH2⁻ + NH4⁺Cl⁻ → Na⁺Cl⁻ + 2NH3
+Which statements explain why this reaction should be classified as a Brønsted-Lowry acid-base
+reaction?
+1 The ammonium ion acts as a proton donor.
+2 Na⁺Cl⁻ is a salt.
+3 Ammonia is a nucleophile.
+
+[P1 官方答案 · MS 3]
+D
+
+页图  pages/w17_11/qp12.png  pages/w17_11/qp13.png  pages/w17_11/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w17_11/Q35  |  9701/11 O/N 2017 Q35  |  1 分
+考纲  10.1
+考法  钡比钙活泼且氢氧化物更易溶
+
+[共用条件 · QP 12]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 13]
+35 Which statements about the elements barium and calcium and their compounds are correct?
+1 Barium nitrate decomposes at a higher temperature than calcium nitrate.
+2 Barium hydroxide is more soluble in water than is calcium hydroxide.
+3 Calcium is more reactive with water than is barium.
+
+[P1 官方答案 · MS 3]
+B
+
+页图  pages/w17_11/qp12.png  pages/w17_11/qp13.png  pages/w17_11/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w17_11/Q36  |  9701/11 O/N 2017 Q36  |  1 分
+考纲  12.1
+考法  氮气非极性且三键强所以不活泼
+
+[共用条件 · QP 12]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 13]
+36 Which statements explain why nitrogen gas is unreactive?
+1 Nitrogen atoms are highly electronegative.
+2 Nitrogen molecules are non-polar.
+3 The triple bond between nitrogen atoms is very strong.
+
+[P1 官方答案 · MS 3]
+C
+
+页图  pages/w17_11/qp12.png  pages/w17_11/qp13.png  pages/w17_11/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w17_11/Q37  |  9701/11 O/N 2017 Q37  |  1 分
+考纲  13.3
+考法  四甲基乙烯全碳共面环己烷不共面
+
+[共用条件 · QP 12]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 13]
+37 In which molecules do all the carbon atoms lie in the same plane?
+1 2,3-dimethylbut-2-ene
+2 propane
+3 cyclohexane
+
+[P1 官方答案 · MS 3]
+B
+
+页图  pages/w17_11/qp12.png  pages/w17_11/qp13.png  pages/w17_11/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w17_11/Q38  |  9701/11 O/N 2017 Q38  |  1 分
+考纲  15.1
+考法  叔溴代烷两步水解对应双峰路径
+
+[共用条件 · QP 14]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 14]
+38 A reaction pathway diagram is shown.
+energy
+progress of reaction
+Which reactions would have this reaction pathway diagram?
+1 (CH3)3CBr + NaOH → (CH3)3COH + NaBr
+2 CH3CH2CH2Br + NaOH → CH3CH2CH2OH + NaBr
+3 (CH3)3CCH2CH2Cl + 2NH3 → (CH3)3CCH2CH2NH2 + NH4Cl
+
+[P1 官方答案 · MS 3]
+D
+
+页图  pages/w17_11/qp14.png  pages/w17_11/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w17_11/Q39  |  9701/11 O/N 2017 Q39  |  1 分
+考纲  16.1
+考法  香料结构找甲基连接的仲醇
+
+[共用条件 · QP 14]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 14]
+39 The compounds below are used to make perfumes.
+Which compounds will produce a yellow precipitate with alkaline aqueous iodine?
+1 2 3
+OH
+HO OH
+O
+OH
+OH
+
+[P1 官方答案 · MS 3]
+C
+
+页图  pages/w17_11/qp14.png  pages/w17_11/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w17_11/Q40  |  9701/11 O/N 2017 Q40  |  1 分
+考纲  17.1 · 13.4 · 19.2
+考法  乙醛加氰所得负氧中间体手性且亲核
+
+[共用条件 · QP 14]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 15]
+40 The reaction of ethanal, CH3CHO, with HCN to form 2-hydroxypropanenitrile is catalysed by
+NaCN.
+What are features of the intermediate of this reaction?
+1 It is chiral.
+2 It has a single negative charge on one of its atoms.
+3 It is a nucleophile.
+
+[P1 官方答案 · MS 3]
+A
+
+页图  pages/w17_11/qp14.png  pages/w17_11/qp15.png  pages/w17_11/ms03.png

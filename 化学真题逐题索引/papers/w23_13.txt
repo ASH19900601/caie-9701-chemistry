@@ -1,0 +1,854 @@
+9701/13 O/N 2023  |  P1  |  40 marks on QP
+QP  pdf/9701_w23_qp_13.pdf
+MS  pdf/9701_w23_ms_13.pdf
+题卷与 MS 由 PDF 文本层转写。结构式、弯箭头、上下标、分式、图谱及表格位置请核对页图。
+页码从 1 开始。页图路径相对索引根目录。〔数字〕为 MS 分值栏，题面分数保留原印刷值。
+
+────────────────────────────────────────────────────────────────────
+w23_13/Q1  |  9701/13 O/N 2023 Q1  |  1 分
+考纲  1.1
+考法  叠氮根三氮加一电子合计二十二
+同题  w23_11/Q1
+
+[QP 2]
+1 Sodium azide, NaN₃ is an explosive used to inflate airbags in cars when they crash. It consists of
+positive sodium ions and negative azide ions.
+What are the numbers of electrons in the sodium ion and the azide ion?
+sodium ion azide ion
+A 10 20
+B 10 22
+C 12 20
+D 12 22
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/w23_13/qp02.png  pages/w23_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w23_13/Q2  |  9701/13 O/N 2023 Q2  |  1 分
+考纲  1.4
+考法  连续首电离能下降辨成对排斥
+同题  w23_11/Q2
+
+[QP 2]
+2 The graph shows the variation of the first ionisation energy with proton number for some elements.
+The letters used are not the actual symbols for the elements.
+P
+X
+first ionisation W
+energy/kJmol⁻¹
+U
+V
+R
+T
+S
+Q
+proton number
+Which statement about the elements is correct?
+A P and X are in the same period in the Periodic Table.
+B The general increase from Q to X is due to increasing atomic radius.
+C The small decrease from R to S is due to decreased shielding.
+D The small decrease from U to V is due to repulsion between paired electrons.
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/w23_13/qp02.png  pages/w23_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w23_13/Q3  |  9701/13 O/N 2023 Q3  |  1 分
+考纲  2.4
+考法  碳化铝水解按碳氢比推甲烷
+同题  w23_11/Q3
+
+[QP 3]
+3 Aluminium carbide, Al 4C₃, reacts readily with aqueous sodium hydroxide. The two products of the
+reaction are NaAlO₂ and a hydrocarbon. Water molecules are also involved as reactants.
+What is the formula of the hydrocarbon?
+A CH₄ B C₂H₆ C C₃H₈ D C₆H₁₂
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/w23_13/qp03.png  pages/w23_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w23_13/Q4  |  9701/13 O/N 2023 Q4  |  1 分
+考纲  2.4
+考法  水合碳酸钠据组成求失水质量
+同题  w23_11/Q4
+
+[QP 3]
+4 A sample of 35.6g of hydrated sodium carbonate contains 25.84% sodium ions by mass.
+When this sample is heated, anhydrous sodium carbonate and water are formed.
+Which mass of water is given off?
+A 7.2g B 10.6g C 14.4g D 21.2g
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/w23_13/qp03.png  pages/w23_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w23_13/Q5  |  9701/13 O/N 2023 Q5  |  1 分
+考纲  3.4
+考法  氯化铝升华成二聚体箭头氯指铝
+同题  w23_11/Q5
+
+[QP 3]
+5 Solid aluminium chloride sublimes at 178 °C.
+Which structure best represents the species in the vapour at this temperature?
+A B C D
+Cl Cl Cl Cl Cl Cl Cl Cl Al³⁺(Cl⁻)₃
+Al Al Al
+Al Al
+Cl Cl Cl Cl Cl Cl Cl
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/w23_13/qp03.png  pages/w23_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w23_13/Q6  |  9701/13 O/N 2023 Q6  |  1 分
+考纲  3.5
+考法  水合氢三角锥二氯化硫折线
+同题  w23_11/Q6
+
+[QP 3]
+6 Which row is correct?
+shape of H O⁺ shape of SCl 2
+3
+A pyramidal non-linear
+B pyramidal linear
+C trigonal planar non-linear
+D trigonal planar linear
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/w23_13/qp03.png  pages/w23_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w23_13/Q7  |  9701/13 O/N 2023 Q7  |  1 分
+考纲  4.1
+考法  等容气体质量与温压反推氩气
+同题  w23_11/Q7
+
+[QP 4]
+7 When an evacuated tube of volume 400cm³ is filled with gas at 300K and 101kPa, the mass of
+the tube increases by 0.65g.
+Assume the gas behaves as an ideal gas.
+What is the identity of the gas?
+A argon
+B helium
+C krypton
+D neon
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/w23_13/qp04.png  pages/w23_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w23_13/Q8  |  9701/13 O/N 2023 Q8  |  1 分
+考纲  3.6
+考法  氮气一氧化碳等电子比较永久偶极
+同题  w23_11/Q8
+
+[QP 4]
+8 Nitrogen, N₂, and carbon monoxide, CO, both have Mr = 28.
+The boiling point of N₂ is 77K.
+The boiling point of CO is 82K.
+What could be responsible for this difference in boiling points?
+A CO molecules have a permanent dipole; the N₂ molecules are not polar.
+B N₂ has σ and π bonding; CO has σ bonding only.
+C N₂ has a strong N≡N bond; CO has a C=O bond.
+D The CO molecule has more electrons than the N₂ molecule.
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/w23_13/qp04.png  pages/w23_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w23_13/Q9  |  9701/13 O/N 2023 Q9  |  1 分
+考纲  5.1
+考法  按过程判断各类焓变正负
+同题  w23_11/Q9
+
+[QP 4]
+9 Which statement about enthalpy changes is correct?
+A Enthalpy changes of reaction are always negative.
+B Enthalpy changes of combustion are always positive.
+C Enthalpy changes of formation are always positive.
+D Enthalpy changes of neutralisation are always negative.
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/w23_13/qp04.png  pages/w23_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w23_13/Q10  |  9701/13 O/N 2023 Q10  |  1 分
+考纲  5.1
+考法  标准中和焓以生成一摩尔水计
+同题  w23_11/Q10
+
+[QP 4]
+10 What is the definition of standard enthalpy change of neutralisation, ?
+A when one mole of an aqueous acid is neutralised by an aqueous alkali
+B when one mole of an aqueous alkali is neutralised by an aqueous acid
+C when one mole of an aqueous acid is neutralised by one mole of an aqueous alkali
+D when an aqueous acid and an aqueous alkali react together to produce one mole of
+water
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/w23_13/qp04.png  pages/w23_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w23_13/Q11  |  9701/13 O/N 2023 Q11  |  1 分
+考纲  6.1
+考法  次氯酸参与反应按氯价判断氧化
+同题  w23_11/Q11
+
+[QP 5]
+11 HOCl(aq) is the molecule that kills bacteria when chlorine is added to water.
+The following reaction produces this molecule.
+Cl 2(g) + H O(I) ⇋ HOCl(aq) + H⁺(aq) + Cl⁻(aq)
+2
+Which statement about this reaction is correct?
+A Chlorine is both oxidised and reduced.
+B Chlorine is oxidised but not reduced.
+C Hydrogen is both oxidised and reduced.
+D Hydrogen is oxidised but not reduced.
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/w23_13/qp05.png  pages/w23_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w23_13/Q12  |  9701/13 O/N 2023 Q12  |  1 分
+考纲  7.1
+考法  二氧化氮二聚高压低温利二聚体
+同题  w23_11/Q12
+
+[QP 5]
+12 Nitrogen dioxide, NO₂, exists in equilibrium with dinitrogen tetroxide, N₂O₄.
+2NO (g) ⇋ N O (g) H = –57kJmol⁻¹
+2 2 4
+Which conditions give the greatest percentage of N₂O₄(g) at equilibrium?
+pressure temperature
+A high high
+B high low
+C low high
+D low low
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/w23_13/qp05.png  pages/w23_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w23_13/Q13  |  9701/13 O/N 2023 Q13  |  1 分
+考纲  7.1
+考法  氢碘等量起始用摩尔分数求常数
+同题  w23_11/Q13
+
+[QP 5]
+13 When an equimolar mixture of H₂ and I₂ react, the mole fraction of HI in the final mixture is x.
+What is the equilibrium constant, Kp, for the reaction?
+A
+B
+C
+D
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/w23_13/qp05.png  pages/w23_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w23_13/Q14  |  9701/13 O/N 2023 Q14  |  1 分
+考纲  8.1
+考法  对照条件改变比较初速比值
+同题  w23_11/Q14
+
+[QP 6]
+14 In reaction 1, a student measures the initial rate of production of CO₂(g) when CuCO₃(s) is added
+to 50cm³ of 0.1moldm⁻³ HNO (aq).
+3
+In reaction 2, the student repeats the experiment using 50cm³ of 0.5moldm⁻³ HNO (aq) and the
+3
+same mass of CuCO₃(s).
+In reaction 1 and reaction 2, the acid is in excess and samples of the same CuCO₃ powder are
+used.
+Which row is correct?
+A greater than 1 greater than 1
+B greater than 1 less than 1
+C less than 1 greater than 1
+D less than 1 less than 1
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/w23_13/qp06.png  pages/w23_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w23_13/Q15  |  9701/13 O/N 2023 Q15  |  1 分
+考纲  5.1
+考法  正向放热逆向活化能较大
+同题  w23_11/Q15
+
+[QP 6]
+15 The forward reaction of a reversible reaction is exothermic and has an activation energy of
++30kJmol⁻¹.
+The reverse reaction proceeds by a mechanism that is the exact reverse of the mechanism of the
+forward reaction.
+Which statement about the activation energy of the reverse reaction is correct?
+A The activation energy for the reverse reaction is equal to –30kJmol⁻¹.
+B The activation energy for the reverse reaction is greater than 0kJmol⁻¹ but less than
++30kJmol⁻¹.
+C The activation energy for the reverse reaction is equal to +30kJmol⁻¹.
+D The activation energy for the reverse reaction is greater than +30kJmol⁻¹.
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/w23_13/qp06.png  pages/w23_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w23_13/Q16  |  9701/13 O/N 2023 Q16  |  1 分
+考纲  9.3
+考法  跨周期同族性质反推硼铝
+同题  w23_11/Q16
+
+[QP 7]
+16 X, Y and Z are elements all found within Groups 13, 14 and 15 of the Periodic Table.
+X is in the same group in the Periodic Table as Y.
+Y and Z are in Period 3.
+The first ionisation energy of X is greater than the first ionisation energy of Y.
+The melting point of Z is less than the melting point of Y.
+Y and Z both form chlorides which are white solids. These white solids react with water to produce
+solutions with a pH of less than 4.
+Which row of the table shows the possible identities of X and Y?
+X Y
+A B Al
+B Ge Si
+C As P
+D N P
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/w23_13/qp07.png  pages/w23_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w23_13/Q17  |  9701/13 O/N 2023 Q17  |  1 分
+考纲  9.1
+考法  硅镁半径比较考虑核电荷与电子层
+同题  w23_11/Q17
+
+[QP 7]
+17 Which row about silicon, Si, and magnesium, Mg, and their ions is correct?
+comparison of silicon explanation
+and magnesium
+A Si has a greater Si has electrons in 3p orbitals.
+atomic radius than Mg. Mg has electrons in the 3s orbital only.
+B Si has a lower electrical Si has 4 delocalised electrons per atom.
+conductivity than Mg. Mg only has 2 delocalised electrons per atom.
+C Si has a lower Si has covalent bonding.
+melting point than Mg. Mg has metallic bonding.
+D The radius of Si⁴⁺ is smaller Si has a greater
+than the radius of Mg²⁺. nuclear charge than Mg.
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/w23_13/qp07.png  pages/w23_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w23_13/Q18  |  9701/13 O/N 2023 Q18  |  1 分
+考纲  9.2
+考法  由指示剂颜色推周期氧化物酸碱性
+同题  w23_11/Q18
+
+[QP 8]
+18 Bromocresol green is an acid-base indicator. Below a pH of 3.8 it is yellow. Above a pH of 5.4 it is
+blue. Between these values it is green.
+Bromocresol green is added to the aqueous solution formed when the chloride of element T is
+added to water. The colour becomes yellow.
+When an excess of the solid oxide of element U is slowly added to this yellow solution, the indicator
+turns green then blue.
+Which row could identify element T and element U?
+element T element U
+A silicon sodium
+B silicon phosphorus
+C magnesium sodium
+D magnesium phosphorus
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/w23_13/qp08.png  pages/w23_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w23_13/Q19  |  9701/13 O/N 2023 Q19  |  1 分
+考纲  10.1
+考法  钙锶与水反应比较剧烈程度
+同题  w23_11/Q19
+
+[QP 8]
+19 Which row correctly describes the separate reactions of calcium and strontium with water?
+substance reduced substance oxidised more vigorous reaction
+A calcium or strontium water calcium + water
+B calcium or strontium water strontium + water
+C water calcium or strontium calcium + water
+D water calcium or strontium strontium + water
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/w23_13/qp08.png  pages/w23_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w23_13/Q20  |  9701/13 O/N 2023 Q20  |  1 分
+考纲  10.1
+考法  二族化合物由溶解与受热现象推断
+同题  w23_11/Q20
+
+[QP 8]
+20 L and M are both compounds of Group 2 elements.
+L and M are both soluble in water.
+When solutions of L and M are mixed, a white precipitate is formed.
+What could be L and M?
+A barium chloride and magnesium sulfate
+B barium sulfate and magnesium chloride
+C barium nitrate and magnesium chloride
+D barium carbonate and magnesium nitrate
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/w23_13/qp08.png  pages/w23_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w23_13/Q21  |  9701/13 O/N 2023 Q21  |  1 分
+考纲  10.1
+考法  硝酸盐受热定量由失重反推钙
+同题  w23_11/Q21
+
+[QP 9]
+21 A 5.00g sample of an anhydrous Group 2 metal nitrate loses 3.29g in mass when heated strongly.
+Which metal is present?
+A magnesium
+B calcium
+C strontium
+D barium
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/w23_13/qp09.png  pages/w23_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w23_13/Q22  |  9701/13 O/N 2023 Q22  |  1 分
+考纲  11.2
+考法  氯至碘原子首电离能逐渐降低
+同题  w23_11/Q22
+
+[QP 9]
+22 In this question, Q represents an atom of chlorine, bromine or iodine.
+Which explanation for the variation in volatility down Group 17 is correct?
+A Instantaneous dipole–induced dipole forces between molecules become stronger.
+B Permanent dipole–permanent dipole forces between molecules become stronger.
+C The bond energy of the Q₂ molecules decreases.
+D The first ionisation energy Q(g) → Q⁺(g) + e⁻ decreases.
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/w23_13/qp09.png  pages/w23_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w23_13/Q23  |  9701/13 O/N 2023 Q23  |  1 分
+考纲  11.2
+考法  卤离子还原性碘强于溴氯
+同题  w23_11/Q23
+
+[QP 9]
+23 Which statement about the halogens or halide ions is correct?
+A Bromide ions react to form a white precipitate when added to silver nitrate solution.
+B Bromine does not oxidise chloride ions when added to sodium chloride solution.
+C Fluorine atoms form cations by accepting electrons when they react.
+D Chloride ions are stronger reducing agents than iodide ions.
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/w23_13/qp09.png  pages/w23_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w23_13/Q24  |  9701/13 O/N 2023 Q24  |  1 分
+考纲  2.3
+考法  由铵盐受热生成物反推氰酸根式
+同题  w23_11/Q24
+
+[QP 9]
+24 If ammonium cyanate is heated in the absence of air, the only product of the reaction is urea,
+CO(NH₂)₂. No other products are formed in the reaction.
+What is the formula of the cyanate ion present in ammonium cyanate?
+A CON ⁻ B CON ²⁻ C OCN⁻ D OCN²⁻
+2 2
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/w23_13/qp09.png  pages/w23_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w23_13/Q25  |  9701/13 O/N 2023 Q25  |  1 分
+考纲  2.3
+考法  笼状六胺补氢后原子数约简
+同题  w23_11/Q25
+
+[QP 10]
+25 Hexamine is a crystalline solid used as a fuel in portable stoves.
+The diagram shows its skeletal structure.
+hexamine
+N
+N N
+N
+What is the empirical formula of hexamine?
+A CH₂N B C₃H₆N₂ C C₄H₈N₄ D C₆H₁₂N₄
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/w23_13/qp10.png  pages/w23_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w23_13/Q26  |  9701/13 O/N 2023 Q26  |  1 分
+考纲  13.4
+考法  阿斯巴甜两个氨基酸残基各一手性碳
+同题  w23_11/Q26
+
+[QP 10]
+26 The compound aspartame is widely used as a sweetener in ‘diet’ soft drinks.
+aspartame
+CH₃
+O O
+O
+HO C₆H₅
+NH
+O NH₂
+Aspartame is chiral. (There are no chiral carbon atoms in C₆H₅.)
+How many chiral carbon atoms are present in a molecule of aspartame?
+A 1 B 2 C 3 D 4
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/w23_13/qp10.png  pages/w23_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w23_13/Q27  |  9701/13 O/N 2023 Q27  |  1 分
+考纲  13.3
+考法  烯炔每重键一西格玛另计三派键
+同题  w23_11/Q27
+
+[QP 10]
+27 How many and bonds are in the molecule HCCCH₂CH₂CHC(CH₃)₂?
+A 17 3 B 17 5 C 18 4 D 19 3
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/w23_13/qp10.png  pages/w23_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w23_13/Q28  |  9701/13 O/N 2023 Q28  |  1 分
+考纲  14.1
+考法  长链裂化须留足碳形成烯烃
+同题  w23_11/Q28
+
+[QP 10]
+28 The hydrocarbon C₁₇H₃₆ can be cracked.
+Which compound is the least likely to be produced in this reaction?
+A C₃H₈ B C₄H₈ C C₈H₁₆ D C₁₆H₃₄
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/w23_13/qp10.png  pages/w23_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w23_13/Q29  |  9701/13 O/N 2023 Q29  |  1 分
+考纲  14.2
+考法  相对质量八十四且能加溴化氢选己烯
+同题  w23_11/Q29
+
+[QP 11]
+29 Which compound has an Mr of 84 and will react with HBr to give a product with an Mr of 164.9?
+A B C D
+O
+
+[P1 官方答案 · MS 3]
+D
+
+页图  pages/w23_13/qp11.png  pages/w23_13/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w23_13/Q30  |  9701/13 O/N 2023 Q30  |  1 分
+考纲  14.2
+考法  胡萝卜素逐双键断裂数含酮片段
+同题  w23_11/Q30
+
+[QP 11]
+30 β-carotene is responsible for the orange colour of carrots.
+β-carotene
+CH₃
+CH CH₃ CH₃
+3 CH₃
+CH₃ CH₃ CH³ CH³
+CH₃
+β-carotene is oxidised by hot, concentrated, acidified KMnO₄.
+When an individual molecule of β-carotene is oxidised in this way, many product molecules are
+formed.
+How many of these product molecules contain a ketone functional group?
+A 4 B 6 C 9 D 11
+
+[P1 官方答案 · MS 3]
+B
+
+页图  pages/w23_13/qp11.png  pages/w23_13/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w23_13/Q31  |  9701/13 O/N 2023 Q31  |  1 分
+考纲  15.1
+考法  同碳二氯烷遇水碱先亲核取代
+同题  w23_11/Q31
+
+[QP 11]
+31 1,1-dichloropropane reacts with aqueous sodium hydroxide in a series of steps to give propanal.
+NaOH(aq)
+CH₃CH₂CHCl₂ CH₃CH₂CHO
+Which term describes the first step of this reaction?
+A addition
+B elimination
+C oxidation
+D substitution
+
+[P1 官方答案 · MS 3]
+D
+
+页图  pages/w23_13/qp11.png  pages/w23_13/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w23_13/Q32  |  9701/13 O/N 2023 Q32  |  1 分
+考纲  21.1 · 15.1 · 19.2
+考法  溴乙烷氰根增碳再酸水解制丙酸
+同题  w23_11/Q32
+
+[QP 12]
+32 Propanoic acid can be made from bromoethane using a two-stage synthesis.
+Which pair of reagents is most suitable?
+reagent for stage 1 reagent for stage 2
+A hydrogen cyanide aqueous sodium hydroxide
+B aqueous sodium hydroxide excess acidified potassium dichromate(VI)
+C ethanolic sodium hydroxide acidified potassium manganate(VII)
+D potassium cyanide dilute hydrochloric acid
+
+[P1 官方答案 · MS 3]
+D
+
+页图  pages/w23_13/qp12.png  pages/w23_13/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w23_13/Q33  |  9701/13 O/N 2023 Q33  |  1 分
+考纲  16.1
+考法  环外甲基仲醇片段给碘仿黄沉淀
+同题  w23_11/Q33
+
+[QP 12]
+33 Alcohol X gives a yellow precipitate with alkaline I₂(aq).
+What is the structure of X?
+A B C D
+OH CH₂OH OH OH
+
+[P1 官方答案 · MS 3]
+D
+
+页图  pages/w23_13/qp12.png  pages/w23_13/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w23_13/Q34  |  9701/13 O/N 2023 Q34  |  1 分
+考纲  7.2
+考法  乙醇钠遇水比较共轭酸碱强弱
+同题  w23_11/Q34
+
+[QP 12]
+34 When ethanol reacts with sodium metal, ethoxide ions, CH CH O⁻, are produced.
+3 2
+When water reacts with sodium metal, OH⁻ ions are produced.
+Which statement about these reactions and the ethoxide ion is correct?
+A At the same temperature, the rate of reaction between sodium and ethanol is greater than
+that between sodium and water.
+B CH CH O⁻ is a stronger base than OH⁻ due to the electron-donating effect of the ethyl
+3 2
+group.
+C The negative charge on the oxygen in an ethoxide ion is delocalised.
+D It is easier to deprotonate ethanol as it is more acidic than water.
+
+[P1 官方答案 · MS 3]
+B
+
+页图  pages/w23_13/qp12.png  pages/w23_13/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w23_13/Q35  |  9701/13 O/N 2023 Q35  |  1 分
+考纲  16.1
+考法  薄荷醇脱水双键必须连原羟基碳
+同题  w23_11/Q35
+
+[QP 13]
+35 Menthol is a naturally occurring alcohol.
+menthol
+OH
+When menthol is heated with concentrated sulfuric acid it reacts. The products formed include
+compound T.
+What is the structure of compound T?
+A B C D
+O
+
+[P1 官方答案 · MS 3]
+D
+
+页图  pages/w23_13/qp13.png  pages/w23_13/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w23_13/Q36  |  9701/13 O/N 2023 Q36  |  1 分
+考纲  17.1
+考法  环己酮与二硝基苯肼得橙黄沉淀
+同题  w23_11/Q36
+
+[QP 13]
+36 Which compound will produce a yellow-orange precipitate when added to 2,4-dinitrophenylhydrazine?
+A B C D
+O O
+O OH
+O
+
+[P1 官方答案 · MS 3]
+D
+
+页图  pages/w23_13/qp13.png  pages/w23_13/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w23_13/Q37  |  9701/13 O/N 2023 Q37  |  1 分
+考纲  17.1 · 19.2
+考法  乙醛亲核加成得2-羟基丙腈
+同题  w23_11/Q37
+
+[QP 14]
+37 Ethanal, CH CHO, undergoes an addition reaction with HCN in the presence of CN⁻ ions.
+3
+Which row identifies the type of reaction and the name of the product formed?
+type of reaction name of product
+A electrophilic addition 2-hydroxypropanenitrile
+B electrophilic addition 2-hydroxyethanenitrile
+C nucleophilic addition 2-hydroxypropanenitrile
+D nucleophilic addition 2-hydroxyethanenitrile
+
+[P1 官方答案 · MS 3]
+C
+
+页图  pages/w23_13/qp14.png  pages/w23_13/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w23_13/Q38  |  9701/13 O/N 2023 Q38  |  1 分
+考纲  18.2
+考法  内酯碱解开环得羟基羧酸钠
+同题  w23_11/Q38
+
+[QP 14]
+38 The structure of compound X is shown.
+X
+O O
+What is produced when X is heated with NaOH(aq)?
+A B
+ONa OH
+HO HO
+O O
+C D
+O O
+HO HO
+ONa OH
+
+[P1 官方答案 · MS 3]
+C
+
+页图  pages/w23_13/qp14.png  pages/w23_13/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w23_13/Q39  |  9701/13 O/N 2023 Q39  |  1 分
+考纲  22.1
+考法  羟基宽峰无羰基选甘油
+同题  w23_11/Q39
+
+[QP 15]
+39 The infrared spectrum of compound L is shown.
+100
+transmittance
+%
+50
+0
+4000 3000 2000 1500 1000 500
+wavenumber/cm⁻¹
+bond functional groups containing the bond characteristic infrared absorption range
+(in wavenumbers)/cm⁻¹
+C–O hydroxy, ester 1040–1300
+C=C aromatic compound, alkene 1500–1680
+C=O amide 1640–1690
+carbonyl, carboxyl 1670–1740
+ester 1710–1750
+C≡N nitrile 2200–2250
+C–H alkane 2850–2950
+N–H amine, amide 3300–3500
+O–H carboxyl 2500–3000
+hydroxy 3200–3600
+What is the structure of L?
+A HOCH₂COCH₂OH
+B HOCH₂CH(OH)CHO
+C HOCH₂CH(OH)CH₂OH
+D HOCH₂CH₂COOH
+
+[P1 官方答案 · MS 3]
+C
+
+页图  pages/w23_13/qp15.png  pages/w23_13/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w23_13/Q40  |  9701/13 O/N 2023 Q40  |  1 分
+考纲  22.2 · 17.1
+考法  邻峰比推四碳再由重铬酸盐氧化成酸选丁醛
+同题  w23_11/Q40
+
+[QP 16]
+40 In the mass spectrum of compound J, the ratio of the height of the M +1 ion peak to the height of
+the M + ion peak is 4:91.
+Compound J forms a carboxylic acid when heated with acidified K₂Cr₂O₇.
+What is compound J?
+A butanal
+B butanone
+C propan-1-ol
+D propanenitrile
+
+[P1 官方答案 · MS 3]
+A
+
+页图  pages/w23_13/qp16.png  pages/w23_13/ms03.png

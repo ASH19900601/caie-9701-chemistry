@@ -1,0 +1,1078 @@
+9701/21 O/N 2021  |  P2  |  60 marks on QP
+QP  pdf/9701_w21_qp_21.pdf
+MS  pdf/9701_w21_ms_21.pdf
+题卷与 MS 由 PDF 文本层转写。结构式、弯箭头、上下标、分式、图谱及表格位置请核对页图。
+页码从 1 开始。页图路径相对索引根目录。〔数字〕为 MS 分值栏，题面分数保留原印刷值。
+
+────────────────────────────────────────────────────────────────────
+w21_21/Q1(a)(i)  |  9701/21 O/N 2021 Q1(a)(i)  |  1 分
+考纲  3.6
+考法  挥发性强指液体容易变成蒸气
+
+[共用条件 · QP 2]
+1 Sulfides are compounds that contain sulfur but not oxygen.
+(a) Carbon disulfide, CS₂, is a volatile liquid at room temperature and pressure.
+
+[QP 2]
+(i) State the meaning of volatile.
+… [1]
+
+[P2 评分标准 · MS 5]
+1(a)(i) easily vaporised / easily evaporates / turns to gas easily 〔1〕
+
+页图  pages/w21_21/qp02.png  pages/w21_21/ms05.png
+
+────────────────────────────────────────────────────────────────────
+w21_21/Q1(a)(ii)  |  9701/21 O/N 2021 Q1(a)(ii)  |  2 分
+考纲  3.7
+考法  二硫化碳两个双键，两端硫各两孤对
+
+[共用条件 · QP 2]
+1 Sulfides are compounds that contain sulfur but not oxygen.
+(a) Carbon disulfide, CS₂, is a volatile liquid at room temperature and pressure.
+
+[QP 2]
+(ii) Draw a ‘dot-and-cross’ diagram of the CS₂ molecule.
+[2]
+
+[P2 评分标准 · MS 5]
+1(a)(ii) 〔2〕
+M1 bonding pairs
+M2 Correct number of remaining outer electrons
+
+页图  pages/w21_21/qp02.png  pages/w21_21/ms05.png
+
+────────────────────────────────────────────────────────────────────
+w21_21/Q1(a)(iii)  |  9701/21 O/N 2021 Q1(a)(iii)  |  1 分
+考纲  3.5
+考法  中心碳两电子域直线形键角180°
+
+[共用条件 · QP 2]
+1 Sulfides are compounds that contain sulfur but not oxygen.
+(a) Carbon disulfide, CS₂, is a volatile liquid at room temperature and pressure.
+
+[QP 2]
+(iii) Suggest the bond angle in a molecule of CS₂.
+… [1]
+
+[P2 评分标准 · MS 5]
+1(a)(iii) 180° 〔1〕
+
+页图  pages/w21_21/qp02.png  pages/w21_21/ms05.png
+
+────────────────────────────────────────────────────────────────────
+w21_21/Q1(a)(iv)  |  9701/21 O/N 2021 Q1(a)(iv)  |  2 分
+考纲  3.6
+考法  二硫化碳电子更多色散力强故室温液态
+
+[共用条件 · QP 2]
+1 Sulfides are compounds that contain sulfur but not oxygen.
+(a) Carbon disulfide, CS₂, is a volatile liquid at room temperature and pressure.
+
+[QP 2]
+(iv) CS₂ is a liquid under room conditions, while CO₂ is a gas.
+Explain what causes the difference in the physical properties between CS₂ and CO₂.
+… [2]
+
+[P2 评分标准 · MS 5]
+1(a)(iv) M1 CS2 has more electrons 〔2〕
+M2 So stronger induced dipole (forces) (between molecules)
+
+页图  pages/w21_21/qp02.png  pages/w21_21/ms05.png
+
+────────────────────────────────────────────────────────────────────
+w21_21/Q1(b)(i)  |  9701/21 O/N 2021 Q1(b)(i)  |  2 分
+考纲  5.1
+考法  燃烧焓按一摩尔物质在过量氧中完全燃烧定义
+
+[共用条件 · QP 2, 3]
+1 Sulfides are compounds that contain sulfur but not oxygen.
+(b) The enthalpy change of combustion of CS₂(l) is represented by the following equation.
+∆Hc
+CS₂(l) + 3O₂(g) CO₂(g) + 2SO₂(g)
+
+[QP 3]
+(i) Define enthalpy change of combustion.
+… [2]
+
+[P2 评分标准 · MS 5]
+1(b)(i) M1 (enthalpy/energy change when) 1 mole of a compound 〔2〕
+M2 burns/combusts/reacts in excess oxygen/O2
+OR
+completely burns/ completely combusts/completely reacts in oxygen/O2
+
+页图  pages/w21_21/qp02.png  pages/w21_21/qp03.png  pages/w21_21/ms05.png
+
+────────────────────────────────────────────────────────────────────
+w21_21/Q1(b)(ii)  |  9701/21 O/N 2021 Q1(b)(ii)  |  2 分
+考纲  5.2
+考法  一CO₂和两SO₂生成焓减CS₂生成焓得约负1080
+
+[共用条件 · QP 2, 3]
+1 Sulfides are compounds that contain sulfur but not oxygen.
+(b) The enthalpy change of combustion of CS₂(l) is represented by the following equation.
+∆Hc
+CS₂(l) + 3O₂(g) CO₂(g) + 2SO₂(g)
+
+[QP 3]
+(ii) The table shows the enthalpy changes of formation of CS₂(l), CO₂(g) and SO₂(g).
+compound enthalpy change of
+formation, ∆Hf / kJ mol⁻¹
+CS₂(l) +89.7
+CO₂(g) –394
+SO₂(g) –297
+Use the data in the table to calculate the enthalpy change of combustion, ∆Hc, of CS₂(l), in
+kJ mol⁻¹.
+Show your working.
+∆Hc of CS₂(l) = … kJ mol⁻¹
+[2]
+
+[P2 评分标准 · MS 5]
+1(b)(ii) M1 (–394 +2 (–297) – (+89.7) 〔2〕
+M2 = –1080 (kJ mol⁻¹)
+
+页图  pages/w21_21/qp02.png  pages/w21_21/qp03.png  pages/w21_21/ms05.png
+
+────────────────────────────────────────────────────────────────────
+w21_21/Q1(c)(i)  |  9701/21 O/N 2021 Q1(c)(i)  |  1 分
+考纲  7.2
+考法  弱酸在水中仅部分电离
+
+[共用条件 · QP 2, 4]
+1 Sulfides are compounds that contain sulfur but not oxygen.
+(c) Hydrogen sulfide gas, H₂S(g), is slightly soluble in water. It acts as a weak acid in aqueous
+solution.
+
+[QP 4]
+(i) State the meaning of weak acid.
+… [1]
+
+[P2 评分标准 · MS 5]
+1(c)(i) weak [acid] 〔1〕
+partially dissociates/partially ionises (into H⁺ ions/protons)
+
+页图  pages/w21_21/qp02.png  pages/w21_21/qp04.png  pages/w21_21/ms05.png
+
+────────────────────────────────────────────────────────────────────
+w21_21/Q1(c)(ii)  |  9701/21 O/N 2021 Q1(c)(ii)  |  1 分
+考纲  7.2
+考法  硫化氢只失一个质子得共轭碱HS⁻
+
+[共用条件 · QP 2, 4]
+1 Sulfides are compounds that contain sulfur but not oxygen.
+(c) Hydrogen sulfide gas, H₂S(g), is slightly soluble in water. It acts as a weak acid in aqueous
+solution.
+
+[QP 4]
+(ii) Give the formula of the conjugate base of H₂S.
+… [1]
+
+[P2 评分标准 · MS 5]
+1(c)(ii) HS⁻ 〔1〕
+
+页图  pages/w21_21/qp02.png  pages/w21_21/qp04.png  pages/w21_21/ms05.png
+
+────────────────────────────────────────────────────────────────────
+w21_21/Q1(c)(iii)  |  9701/21 O/N 2021 Q1(c)(iii)  |  2 分
+考纲  6.1
+考法  追踪硫负二价升高判氧化
+
+[共用条件 · QP 2, 4]
+1 Sulfides are compounds that contain sulfur but not oxygen.
+(c) Hydrogen sulfide gas, H₂S(g), is slightly soluble in water. It acts as a weak acid in aqueous
+solution.
+
+[QP 4]
+(iii) H₂S(aq) reacts slowly with oxygen dissolved in water. The reaction is represented by the
+following equation.
+H₂S(aq) + ¹₂O₂(aq) → H₂O(l) + S(s)
+Explain, with reference to oxidation numbers, why this reaction is a redox reaction.
+… [2]
+
+[P2 评分标准 · MS 6]
+1(c)(iii) M1 S (increases) oxidation number –2 → 0 so oxidation / or is oxidised 〔2〕
+M2 O (decreases) O.N. 0 → –2 so reduction / is reduced
+
+页图  pages/w21_21/qp02.png  pages/w21_21/qp04.png  pages/w21_21/ms06.png
+
+────────────────────────────────────────────────────────────────────
+w21_21/Q1(d)(i)  |  9701/21 O/N 2021 Q1(d)(i)  |  4 分
+考纲  2.4
+考法  由硫化砷质量按硫原子数换算
+
+[共用条件 · QP 2, 5]
+1 Sulfides are compounds that contain sulfur but not oxygen.
+(d) The compound As₂S₃ is a common mineral.
+When As₂S₃ is heated strongly in air, it forms a mixture of products, as shown.
+2As₂S₃(s) + 9O₂(g) → As₄O₆(s) + 6SO₂(g)
+
+[QP 5]
+(i) A sample containing 0.198 g As₂S₃ is placed in 0.100 dm³ of pure oxygen, an excess, in a
+reaction chamber connected to a gas syringe at room temperature.
+The reactants are heated until no further change is observed. The products are then
+allowed to cool to room temperature.
+Calculate the volume, in dm³, of gas present at the end of the experiment.
+The molar volume of gas is 24.0 dm³ mol⁻¹ under these conditions. Assume that the
+pressure is constant throughout the experiment.
+Show your working.
+volume of gas remaining = … dm³
+[4]
+
+[P2 评分标准 · MS 6]
+1(d)(i) M1 moles of As2S3 = 0.198 / 246.1/8.05 × 10⁻⁴ 〔4〕
+M2 moles SO2 (using moles of As2S3 as limiting factor) = 2.41(36) × 10⁻³ moles (6 / 2 × 8.05 × 10⁻⁴)
+Volume SO2 = 2.41(36) × 10⁻³ × 24 = 0.0579 dm³
+M3 Moles O2used in reaction = 8.05 × 10⁻⁴ × 9 / 2 = 3.62 × 10⁻³
+Volume O2used in reaction = 3.62 × 10⁻³ × 24 = 0.0869 dm³
+M4 Final total volume gas = (0.1 – 0.0869) + 0.0579 =
+[0.0131 + 0.0579] = 0.071(0) dm³
+M4 ONLY award 4th mark if the final answer rounds to 0.071
+Answer to minimum of 2 sig figs
+MAX 3 for using ecf from M1 to M2 to M3 and M4
+Award all 4 marks if final answer rounds to 0.071
+
+页图  pages/w21_21/qp02.png  pages/w21_21/qp05.png  pages/w21_21/ms06.png
+
+────────────────────────────────────────────────────────────────────
+w21_21/Q1(d)(ii)  |  9701/21 O/N 2021 Q1(d)(ii)  |  1 分
+考纲  12.1
+考法  二氧化硫排入大气会引起酸雨
+
+[共用条件 · QP 2, 5]
+1 Sulfides are compounds that contain sulfur but not oxygen.
+(d) The compound As₂S₃ is a common mineral.
+When As₂S₃ is heated strongly in air, it forms a mixture of products, as shown.
+2As₂S₃(s) + 9O₂(g) → As₄O₆(s) + 6SO₂(g)
+
+[QP 5]
+(ii) State the environmental consequences of releasing SO₂(g) into the atmosphere.
+… [1]
+
+[P2 评分标准 · MS 6]
+1(d)(ii) acid rain
+
+页图  pages/w21_21/qp02.png  pages/w21_21/qp05.png  pages/w21_21/ms06.png
+
+────────────────────────────────────────────────────────────────────
+w21_21/Q1(d)(iii)  |  9701/21 O/N 2021 Q1(d)(iii)  |  2 分
+考纲  12.1
+考法  气态SO₂耗两份水溶烧碱得亚硫酸钠溶液与液态水
+
+[共用条件 · QP 2, 5]
+1 Sulfides are compounds that contain sulfur but not oxygen.
+(d) The compound As₂S₃ is a common mineral.
+When As₂S₃ is heated strongly in air, it forms a mixture of products, as shown.
+2As₂S₃(s) + 9O₂(g) → As₄O₆(s) + 6SO₂(g)
+
+[QP 5]
+(iii) SO₂(g) can be removed from the air by reacting it with NaOH(aq).
+Construct an equation for the reaction of SO₂(g) with NaOH(aq). Include state symbols.
+… [2]
+
+[P2 评分标准 · MS 6]
+1(d)(iii) M1 SO2(g) + 2NaOH(aq) → Na2SO3(aq) + H2O(l) AND correct species and balancing 〔2〕
+M2 State symbols
+
+页图  pages/w21_21/qp02.png  pages/w21_21/qp05.png  pages/w21_21/ms06.png
+
+────────────────────────────────────────────────────────────────────
+w21_21/Q2(a)(i)  |  9701/21 O/N 2021 Q2(a)(i)  |  1 分
+考纲  10.1
+考法  按题示反应制硝酸钙同时放氢
+
+[共用条件 · QP 6]
+2 The reaction scheme shows some reactions of calcium.
+reaction 1
+Ca(s) Ca(NO₃)₂(aq) Ca(OH)₂(aq)
+HNO₃ NaOH(aq)
+heat reaction 2 CO₂(g)
+CaO(s) CaCO₃(s) + H₂O(l)
+reaction 4 C(s) reaction 3 excess CO₂(g)
+CaC₂(s) Ca(HCO₃)₂(aq)
+
+[QP 6]
+(a) (i) Reaction 1 produces Ca(NO₃)₂ and one other product.
+Identify the other product.
+… [1]
+
+[P2 评分标准 · MS 7]
+2(a)(i) hydrogen / H2 〔1〕
+
+页图  pages/w21_21/qp06.png  pages/w21_21/ms07.png
+
+────────────────────────────────────────────────────────────────────
+w21_21/Q2(a)(ii)  |  9701/21 O/N 2021 Q2(a)(ii)  |  1 分
+考纲  10.1
+考法  一摩尔硝酸钙热解生成氧化钙两NO₂和半氧
+
+[共用条件 · QP 6]
+2 The reaction scheme shows some reactions of calcium.
+reaction 1
+Ca(s) Ca(NO₃)₂(aq) Ca(OH)₂(aq)
+HNO₃ NaOH(aq)
+heat reaction 2 CO₂(g)
+CaO(s) CaCO₃(s) + H₂O(l)
+reaction 4 C(s) reaction 3 excess CO₂(g)
+CaC₂(s) Ca(HCO₃)₂(aq)
+
+[QP 6]
+(ii) Construct an equation for the thermal decomposition of Ca(NO₃)₂(s).
+… [1]
+
+[P2 评分标准 · MS 7]
+2(a)(ii) Ca(NO3)2 → CaO + 2NO2 + ½O2 〔1〕
+
+页图  pages/w21_21/qp06.png  pages/w21_21/ms07.png
+
+────────────────────────────────────────────────────────────────────
+w21_21/Q2(a)(iii)  |  9701/21 O/N 2021 Q2(a)(iii)  |  1 分
+考纲  10.1
+考法  二族向下硝酸盐热稳定性增强
+
+[共用条件 · QP 6]
+2 The reaction scheme shows some reactions of calcium.
+reaction 1
+Ca(s) Ca(NO₃)₂(aq) Ca(OH)₂(aq)
+HNO₃ NaOH(aq)
+heat reaction 2 CO₂(g)
+CaO(s) CaCO₃(s) + H₂O(l)
+reaction 4 C(s) reaction 3 excess CO₂(g)
+CaC₂(s) Ca(HCO₃)₂(aq)
+
+[QP 6]
+(iii) State the trend in the thermal stability of the Group 2 nitrates down the group.
+… [1]
+
+[P2 评分标准 · MS 7]
+2(a)(iii) (thermal stability) increases 〔1〕
+
+页图  pages/w21_21/qp06.png  pages/w21_21/ms07.png
+
+────────────────────────────────────────────────────────────────────
+w21_21/Q2(a)(iv)  |  9701/21 O/N 2021 Q2(a)(iv)  |  1 分
+考纲  10.1
+考法  碳酸钙遇过量二氧化碳和水转可溶碳酸氢钙
+
+[共用条件 · QP 6]
+2 The reaction scheme shows some reactions of calcium.
+reaction 1
+Ca(s) Ca(NO₃)₂(aq) Ca(OH)₂(aq)
+HNO₃ NaOH(aq)
+heat reaction 2 CO₂(g)
+CaO(s) CaCO₃(s) + H₂O(l)
+reaction 4 C(s) reaction 3 excess CO₂(g)
+CaC₂(s) Ca(HCO₃)₂(aq)
+
+[QP 6]
+(iv) In reaction 3, excess CO₂ is bubbled through water containing CaCO₃. A solution of
+Ca(HCO₃)₂(aq) forms.
+Construct an equation for reaction 3.
+… [1]
+
+[P2 评分标准 · MS 7]
+2(a)(iv) CaCO3 + H2O + CO2 → Ca(HCO3)2 〔1〕
+
+页图  pages/w21_21/qp06.png  pages/w21_21/ms07.png
+
+────────────────────────────────────────────────────────────────────
+w21_21/Q2(b)  |  9701/21 O/N 2021 Q2(b)  |  1 分
+考纲  10.1
+考法  熟石灰中和农田土壤酸性
+
+[共用条件 · QP 6]
+2 The reaction scheme shows some reactions of calcium.
+reaction 1
+Ca(s) Ca(NO₃)₂(aq) Ca(OH)₂(aq)
+HNO₃ NaOH(aq)
+heat reaction 2 CO₂(g)
+CaO(s) CaCO₃(s) + H₂O(l)
+reaction 4 C(s) reaction 3 excess CO₂(g)
+CaC₂(s) Ca(HCO₃)₂(aq)
+
+[QP 6]
+(b) Describe how Ca(OH)₂ is used in agriculture.
+… [1]
+
+[P2 评分标准 · MS 7]
+2(b) reduces acidity of soil 〔1〕
+
+页图  pages/w21_21/qp06.png  pages/w21_21/ms07.png
+
+────────────────────────────────────────────────────────────────────
+w21_21/Q2(c)(i)  |  9701/21 O/N 2021 Q2(c)(i)  |  1 分
+考纲  13.3
+考法  一个s轨道和一个p轨道混合形成sp杂化轨道
+
+[共用条件 · QP 6, 7]
+2 The reaction scheme shows some reactions of calcium.
+reaction 1
+Ca(s) Ca(NO₃)₂(aq) Ca(OH)₂(aq)
+HNO₃ NaOH(aq)
+heat reaction 2 CO₂(g)
+CaO(s) CaCO₃(s) + H₂O(l)
+reaction 4 C(s) reaction 3 excess CO₂(g)
+CaC₂(s) Ca(HCO₃)₂(aq)
+(c) In reaction 4, calcium carbide, CaC₂, is formed from CaO.
+CaC₂ contains the C₂²⁻ anion. Each carbon in C₂²⁻ is sp hybridised.
+
+[QP 7]
+(i) Describe how sp hybridised orbitals are formed.
+… [1]
+
+[P2 评分标准 · MS 7]
+2(c)(i) Mixing / overlap / combination of one / an s and one / a p orbital 〔1〕
+
+页图  pages/w21_21/qp06.png  pages/w21_21/qp07.png  pages/w21_21/ms07.png
+
+────────────────────────────────────────────────────────────────────
+w21_21/Q2(c)(ii)  |  9701/21 O/N 2021 Q2(c)(ii)  |  2 分
+考纲  13.3
+考法  两个sp杂化轨道大瓣沿核间轴头碰头重叠
+
+[共用条件 · QP 6, 7]
+2 The reaction scheme shows some reactions of calcium.
+reaction 1
+Ca(s) Ca(NO₃)₂(aq) Ca(OH)₂(aq)
+HNO₃ NaOH(aq)
+heat reaction 2 CO₂(g)
+CaO(s) CaCO₃(s) + H₂O(l)
+reaction 4 C(s) reaction 3 excess CO₂(g)
+CaC₂(s) Ca(HCO₃)₂(aq)
+(c) In reaction 4, calcium carbide, CaC₂, is formed from CaO.
+CaC₂ contains the C₂²⁻ anion. Each carbon in C₂²⁻ is sp hybridised.
+
+[QP 7]
+(ii) Sketch a diagram to show how two sp hybrid orbitals can form a sigma (σ) bond.
+[2]
+
+[P2 评分标准 · MS 7]
+2(c)(ii) Sketch a diagram to show HOW two sp hybrid orbitals can form a SIGMA bond 〔2〕
+M1
+M2
+
+页图  pages/w21_21/qp06.png  pages/w21_21/qp07.png  pages/w21_21/ms07.png
+
+────────────────────────────────────────────────────────────────────
+w21_21/Q2(d)(i)  |  9701/21 O/N 2021 Q2(d)(i)  |  2 分
+考纲  2.4
+考法  从氨吨数反推氰氨化钙最小用量
+
+[共用条件 · QP 6, 8]
+2 The reaction scheme shows some reactions of calcium.
+reaction 1
+Ca(s) Ca(NO₃)₂(aq) Ca(OH)₂(aq)
+HNO₃ NaOH(aq)
+heat reaction 2 CO₂(g)
+CaO(s) CaCO₃(s) + H₂O(l)
+reaction 4 C(s) reaction 3 excess CO₂(g)
+CaC₂(s) Ca(HCO₃)₂(aq)
+(d) The flowchart shows some reactions of CaC₂.
+reaction 5
+CaC₂ CaCN₂ CaCO₃ + NH₃
+N₂ H₂O
+NaCl and C
+NaCN
+
+[QP 8]
+(i) Reaction 5 can be used to prepare NH₃.
+CaCN₂ + 3H₂O → CaCO₃ + 2NH₃
+Calculate the minimum mass, in tonnes, of calcium cyanamide, CaCN₂, that is required to
+produce 1.50 × 10⁶ tonnes of NH₃.
+Show your working.
+1 tonne = 1.00 × 10⁶ g
+minimum mass of CaCN₂ = … tonnes
+[2]
+
+[P2 评分标准 · MS 7]
+2(d)(i) M1 moles of NH3 = 1.50 × 10⁶ × 10⁶ ÷ 17 = 8.82 × 10¹⁰ 〔2〕
+¹²×M1×80.1 ₆
+M2 mass of CaCN2 = ₆ = 3.53 × 10
+10
+
+页图  pages/w21_21/qp06.png  pages/w21_21/qp08.png  pages/w21_21/ms07.png
+
+────────────────────────────────────────────────────────────────────
+w21_21/Q2(d)(ii)  |  9701/21 O/N 2021 Q2(d)(ii)  |  3 分
+考纲  15.1 · 19.2 · 17.1
+考法  溴乙烷成腈水解与丙酮加氰产物
+
+[共用条件 · QP 6, 8]
+2 The reaction scheme shows some reactions of calcium.
+reaction 1
+Ca(s) Ca(NO₃)₂(aq) Ca(OH)₂(aq)
+HNO₃ NaOH(aq)
+heat reaction 2 CO₂(g)
+CaO(s) CaCO₃(s) + H₂O(l)
+reaction 4 C(s) reaction 3 excess CO₂(g)
+CaC₂(s) Ca(HCO₃)₂(aq)
+(d) The flowchart shows some reactions of CaC₂.
+reaction 5
+CaC₂ CaCN₂ CaCO₃ + NH₃
+N₂ H₂O
+NaCl and C
+NaCN
+
+[QP 8]
+(ii) Draw the structure of the organic products formed in the following reactions.
+NaCN H₂SO₄(aq)
+CH₃CH₂Br
+dissolved heat under
+in ethanol reflux
+O NaCN
+and HCN
+[3]
+
+[P2 评分标准 · MS 7]
+2(d)(ii) CH CH CN CH CH CO H 〔3〕
+3 2 3 2 2
+CH3C(OH)(CN)CH3
+
+页图  pages/w21_21/qp06.png  pages/w21_21/qp08.png  pages/w21_21/ms07.png
+
+────────────────────────────────────────────────────────────────────
+w21_21/Q3(a)(i)  |  9701/21 O/N 2021 Q3(a)(i)  |  3 分
+考纲  4.2
+考法  红磷白磷晶格类型解释熔点
+
+[共用条件 · QP 9]
+3 Phosphorus is a reactive Period 3 element.
+(a) Phosphorus has several allotropes. Details of two allotropes are given.
+allotrope of phosphorus formula melting point / °C
+white P₄ 44
+red P 590
+
+[QP 9]
+(i) White phosphorus and red phosphorus both have covalent bonding.
+Suggest the types of structure shown by white phosphorus (P₄) and red phosphorus (P).
+Explain why red phosphorus (P) has a higher melting point than white phosphorus (P₄).
+structure of P₄ …
+structure of P …
+explanation …
+[3]
+
+[P2 评分标准 · MS 8]
+3(a)(i) M1 simple molecular 〔3〕
+M2 giant molecular
+M3 weak IMFs (overcome) in P4 AND strong (covalent) bonds (broken) in P
+
+页图  pages/w21_21/qp09.png  pages/w21_21/ms08.png
+
+────────────────────────────────────────────────────────────────────
+w21_21/Q3(a)(ii)  |  9701/21 O/N 2021 Q3(a)(ii)  |  1 分
+考纲  5.1
+考法  白磷变红磷放热反应路径图
+
+[共用条件 · QP 9]
+3 Phosphorus is a reactive Period 3 element.
+(a) Phosphorus has several allotropes. Details of two allotropes are given.
+allotrope of phosphorus formula melting point / °C
+white P₄ 44
+red P 590
+
+[QP 9]
+(ii) Red phosphorus (P) forms when white phosphorus (P₄) is exposed to sunlight.
+¹₄ P₄(s) → P(s) ∆H = –17.6 kJ mol⁻¹
+white red
+Use this information to draw a reaction pathway diagram to show the formation of red
+phosphorus (P) from white phosphorus (P₄).
+enthalpy P₄
+progress of reaction
+[1]
+
+[P2 评分标准 · MS 8]
+3(a)(ii) 〔1〕
+[答案为图示，见下方 MS 页图。]
+
+页图  pages/w21_21/qp09.png  pages/w21_21/ms08.png
+
+────────────────────────────────────────────────────────────────────
+w21_21/Q3(b)(i)  |  9701/21 O/N 2021 Q3(b)(i)  |  1 分
+考纲  6.1
+考法  十氧化四磷中磷氧化数
+
+[共用条件 · QP 9, 10]
+3 Phosphorus is a reactive Period 3 element.
+(b) Some reactions of P₄(s) are shown in the reaction scheme.
+excess Cl₂(g)
+P₄(s) PCl₅(s)
+excess O₂(g) H₂O(l) reaction 1
+reaction 2
+P₄O₁₀(s) Q
+H₂O(l)
+
+[QP 10]
+(i) State the oxidation number of phosphorus in P₄O₁₀.
+… [1]
+
+[P2 评分标准 · MS 8]
+3(b)(i) (+)5/V 〔1〕
+
+页图  pages/w21_21/qp09.png  pages/w21_21/qp10.png  pages/w21_21/ms08.png
+
+────────────────────────────────────────────────────────────────────
+w21_21/Q3(b)(ii)  |  9701/21 O/N 2021 Q3(b)(ii)  |  2 分
+考纲  9.2
+考法  五氯化磷与磷氧化物水解均得磷酸
+
+[共用条件 · QP 9, 10]
+3 Phosphorus is a reactive Period 3 element.
+(b) Some reactions of P₄(s) are shown in the reaction scheme.
+excess Cl₂(g)
+P₄(s) PCl₅(s)
+excess O₂(g) H₂O(l) reaction 1
+reaction 2
+P₄O₁₀(s) Q
+H₂O(l)
+
+[QP 10]
+(ii) Deduce the identity of Q and hence construct chemical equations for reactions 1 and 2.
+reaction 1 PCl₅ + … H₂O → …
+reaction 2 P₄O₁₀ + … H₂O → …
+[2]
+
+[P2 评分标准 · MS 8]
+3(b)(ii) PCl5 + 4H2O → H3PO4 + 5HCl 〔2〕
+P4O10 + 6H2O → 4H3PO4
+
+页图  pages/w21_21/qp09.png  pages/w21_21/qp10.png  pages/w21_21/ms08.png
+
+────────────────────────────────────────────────────────────────────
+w21_21/Q3(c)(i)  |  9701/21 O/N 2021 Q3(c)(i)  |  1 分
+考纲  2.3
+考法  三苯基膦计数求实验式
+
+[共用条件 · QP 9, 10]
+3 Phosphorus is a reactive Period 3 element.
+(c) Triphenylphosphine is used in a type of reaction known as a Wittig reaction.
+triphenylphosphine
+where = –C₆H₅
+P
+
+[QP 10, 11]
+(i) Give the empirical formula of triphenylphosphine.
+… [1]
+In a Wittig reaction, an aldehyde reacts with a halogenoalkane to form an alkene. The conversion
+is shown in the following unbalanced equation.
+O R²
+triphenylphosphine
++ R² I
+R¹ H strong base ₁
+R H
+Compound H can be made from propanal, C₂H₅CHO. Stage 3 in the reaction scheme is a
+Wittig reaction.
+NaBH₄
+stage 1 C₂H₅CHO G
+red phosphorus and I₂
+stage 2 G C₂H₅CH₂I
+triphenylphosphine
+stage 3 C₂H₅CH₂I + C₂H₅CHO H
+(Wittig reaction) strong base
+
+[P2 评分标准 · MS 8]
+3(c)(i) C18H15P 〔1〕
+
+页图  pages/w21_21/qp09.png  pages/w21_21/qp10.png  pages/w21_21/qp11.png  pages/w21_21/ms08.png
+
+────────────────────────────────────────────────────────────────────
+w21_21/Q3(c)(ii)  |  9701/21 O/N 2021 Q3(c)(ii)  |  2 分
+考纲  21.1
+考法  丙醛先还原生成醇再取代羟基
+
+[共用条件 · QP 9, 10]
+3 Phosphorus is a reactive Period 3 element.
+(c) Triphenylphosphine is used in a type of reaction known as a Wittig reaction.
+triphenylphosphine
+where = –C₆H₅
+P
+
+[QP 11]
+(ii) State the types of reaction that occur in stages 1 and 2.
+stage 1 …
+stage 2 …
+[2]
+
+[P2 评分标准 · MS 8]
+3(c)(ii) stage 1 = reduction 〔2〕
+stage 2 = substitution
+
+页图  pages/w21_21/qp09.png  pages/w21_21/qp10.png  pages/w21_21/qp11.png  pages/w21_21/ms08.png
+
+────────────────────────────────────────────────────────────────────
+w21_21/Q3(c)(iii)  |  9701/21 O/N 2021 Q3(c)(iii)  |  2 分
+考纲  21.1
+考法  G画正丙醇，H画双键两侧均为乙基的己-3-烯
+
+[共用条件 · QP 9, 10]
+3 Phosphorus is a reactive Period 3 element.
+(c) Triphenylphosphine is used in a type of reaction known as a Wittig reaction.
+triphenylphosphine
+where = –C₆H₅
+P
+
+[QP 11]
+(iii) Draw the structures of G and H in the boxes provided.
+G H
+[2]
+
+[P2 评分标准 · MS 9]
+3(c)(iii) G = C H CH OH H = C H CH=CHC H 〔2〕
+2 5 2 2 5 2 5
+
+页图  pages/w21_21/qp09.png  pages/w21_21/qp10.png  pages/w21_21/qp11.png  pages/w21_21/ms09.png
+
+────────────────────────────────────────────────────────────────────
+w21_21/Q3(d)  |  9701/21 O/N 2021 Q3(d)  |  2 分
+考纲  14.2
+考法  热浓高锰酸盐断烯得丙酸丙酮
+
+[共用条件 · QP 9]
+3 Phosphorus is a reactive Period 3 element.
+
+[QP 11]
+(d) Identify the organic products formed when compound J, shown below, is heated with hot
+concentrated acidified manganate(VII) ions.
+J
+hot concentrated MnO₄⁻
+H₂SO₄
+[2]
+
+[P2 评分标准 · MS 9]
+3(d) CH CH CO H CH COCH 〔2〕
+3 2 2 3 3
+
+页图  pages/w21_21/qp09.png  pages/w21_21/qp11.png  pages/w21_21/ms09.png
+
+────────────────────────────────────────────────────────────────────
+w21_21/Q4(a)(i)  |  9701/21 O/N 2021 Q4(a)(i)  |  2 分
+考纲  16.1
+考法  乙醇制乙酸需酸化重铬酸盐加热回流
+
+[共用条件 · QP 12]
+4 Compound B is a liquid with a fruity smell.
+B
+O
+Br
+O
+The reaction scheme shows how B can be made from ethanol, C₂H₅OH.
+O O
+reaction 1 reaction 2
+C₂H₅OH Br
+[O] HO HO
+C₂H₅OH reaction 3
+and H₂SO₄
+B
+O
+Br
+O
+
+[QP 12]
+(a) (i) Reaction 1 is an oxidation reaction.
+Give the reagent(s) and conditions required for reaction 1.
+reagent(s) …
+conditions …
+[2]
+
+[P2 评分标准 · MS 9]
+4(a)(i) potassium/sodium dichromate [(VI)] / K2Cr2O7 / Na2Cr2O7 〔2〕
+acidified AND (heat) under reflux
+
+页图  pages/w21_21/qp12.png  pages/w21_21/ms09.png
+
+────────────────────────────────────────────────────────────────────
+w21_21/Q4(a)(ii)  |  9701/21 O/N 2021 Q4(a)(ii)  |  1 分
+考纲  16.1
+考法  乙醇彻底氧化用两份[O]并配一水
+
+[共用条件 · QP 12]
+4 Compound B is a liquid with a fruity smell.
+B
+O
+Br
+O
+The reaction scheme shows how B can be made from ethanol, C₂H₅OH.
+O O
+reaction 1 reaction 2
+C₂H₅OH Br
+[O] HO HO
+C₂H₅OH reaction 3
+and H₂SO₄
+B
+O
+Br
+O
+
+[QP 12]
+(ii) Construct an equation to represent reaction 1.
+Use [O] to represent an oxygen atom from the oxidising agent in this reaction.
+… [1]
+
+[P2 评分标准 · MS 9]
+4(a)(ii) C2H5OH + 2[O] → CH3CO2H + H2O 〔1〕
+
+页图  pages/w21_21/qp12.png  pages/w21_21/ms09.png
+
+────────────────────────────────────────────────────────────────────
+w21_21/Q4(a)(iii)  |  9701/21 O/N 2021 Q4(a)(iii)  |  1 分
+考纲  13.2
+考法  溴取代乙酸氢原子判断反应
+
+[共用条件 · QP 12]
+4 Compound B is a liquid with a fruity smell.
+B
+O
+Br
+O
+The reaction scheme shows how B can be made from ethanol, C₂H₅OH.
+O O
+reaction 1 reaction 2
+C₂H₅OH Br
+[O] HO HO
+C₂H₅OH reaction 3
+and H₂SO₄
+B
+O
+Br
+O
+
+[QP 12]
+(iii) Suggest the type of reaction that occurs in reaction 2.
+… [1]
+
+[P2 评分标准 · MS 9]
+4(a)(iii) substitution 〔1〕
+
+页图  pages/w21_21/qp12.png  pages/w21_21/ms09.png
+
+────────────────────────────────────────────────────────────────────
+w21_21/Q4(a)(iv)  |  9701/21 O/N 2021 Q4(a)(iv)  |  1 分
+考纲  8.3
+考法  硫酸与反应物同相催化
+
+[共用条件 · QP 12]
+4 Compound B is a liquid with a fruity smell.
+B
+O
+Br
+O
+The reaction scheme shows how B can be made from ethanol, C₂H₅OH.
+O O
+reaction 1 reaction 2
+C₂H₅OH Br
+[O] HO HO
+C₂H₅OH reaction 3
+and H₂SO₄
+B
+O
+Br
+O
+
+[QP 12]
+(iv) H₂SO₄ acts as a homogeneous catalyst in reaction 3.
+Explain why H₂SO₄ is described as homogeneous.
+… [1]
+
+[P2 评分标准 · MS 9]
+4(a)(iv) in the same phase / in same state 〔1〕
+
+页图  pages/w21_21/qp12.png  pages/w21_21/ms09.png
+
+────────────────────────────────────────────────────────────────────
+w21_21/Q4(b)  |  9701/21 O/N 2021 Q4(b)  |  3 分
+考纲  22.1
+考法  羰基碳氧峰齐全无羟基推酯
+
+[共用条件 · QP 12]
+4 Compound B is a liquid with a fruity smell.
+B
+O
+Br
+O
+The reaction scheme shows how B can be made from ethanol, C₂H₅OH.
+O O
+reaction 1 reaction 2
+C₂H₅OH Br
+[O] HO HO
+C₂H₅OH reaction 3
+and H₂SO₄
+B
+O
+Br
+O
+
+[QP 13]
+(b) Reaction 2 needs to take place in the absence of water to prevent formation of compound C.
+C
+O
+OH
+HO
+If C is present in the reaction mixture of reaction 3, a different compound, compound D, will
+also form. Compound D has two identical functional groups.
+The infrared spectrum of D shows strong absorptions at 1100 cm⁻¹ and 1720 cm⁻¹, but no
+absorption due to O–H bonds.
+Use the Data Booklet to identify the functional group present in D.
+Explain your answer as fully as you can.
+… [3]
+
+[P2 评分标准 · MS 9]
+4(b) M1 ester 〔3〕
+M2 1100 cm⁻¹ linked to C—O AND 1720 cm⁻¹ linked to C=O
+M3 No COOH / carboxylic acid and No OH / alcohol in D (but present in C)
+OR
+COOH / carboxylic acid and OH / alcohol reacted /lost (in C to form D)
+
+页图  pages/w21_21/qp12.png  pages/w21_21/qp13.png  pages/w21_21/ms09.png
+
+────────────────────────────────────────────────────────────────────
+w21_21/Q4(c)(i)  |  9701/21 O/N 2021 Q4(c)(i)  |  1 分
+考纲  18.1
+考法  羟基乙酸与碳酸钠生成羧酸钠保留醇羟基
+
+[共用条件 · QP 12, 14]
+4 Compound B is a liquid with a fruity smell.
+B
+O
+Br
+O
+The reaction scheme shows how B can be made from ethanol, C₂H₅OH.
+O O
+reaction 1 reaction 2
+C₂H₅OH Br
+[O] HO HO
+C₂H₅OH reaction 3
+and H₂SO₄
+B
+O
+Br
+O
+(c) Some other reactions of C are shown.
+C
+O
+OH
+HO
+Na₂CO₃
+E F SOCl₂ G
+(CH₂OH)₂ (CH₂Cl)₂
+
+[QP 14]
+(i) Draw the structure of E.
+[1]
+
+[P2 评分标准 · MS 9]
+4(c)(i) 〔1〕
+OR Na+
+
+页图  pages/w21_21/qp12.png  pages/w21_21/qp14.png  pages/w21_21/ms09.png
+
+────────────────────────────────────────────────────────────────────
+w21_21/Q4(c)(ii)  |  9701/21 O/N 2021 Q4(c)(ii)  |  1 分
+考纲  18.1
+考法  硼氢化钠还原性不足无法将羧酸还原成醇
+
+[共用条件 · QP 12, 14]
+4 Compound B is a liquid with a fruity smell.
+B
+O
+Br
+O
+The reaction scheme shows how B can be made from ethanol, C₂H₅OH.
+O O
+reaction 1 reaction 2
+C₂H₅OH Br
+[O] HO HO
+C₂H₅OH reaction 3
+and H₂SO₄
+B
+O
+Br
+O
+(c) Some other reactions of C are shown.
+C
+O
+OH
+HO
+Na₂CO₃
+E F SOCl₂ G
+(CH₂OH)₂ (CH₂Cl)₂
+
+[QP 14]
+(ii) Suggest why NaBH₄ is not a suitable reagent to make F, (CH₂OH)₂, from C.
+Explain your answer.
+… [1]
+
+[P2 评分标准 · MS 9]
+4(c)(ii) Not a strong (enough) reducing agent 〔1〕
+
+页图  pages/w21_21/qp12.png  pages/w21_21/qp14.png  pages/w21_21/ms09.png
+
+────────────────────────────────────────────────────────────────────
+w21_21/Q4(c)(iii)  |  9701/21 O/N 2021 Q4(c)(iii)  |  1 分
+考纲  16.1
+考法  乙二醇两羟基换氯配平副产物
+
+[共用条件 · QP 12, 14]
+4 Compound B is a liquid with a fruity smell.
+B
+O
+Br
+O
+The reaction scheme shows how B can be made from ethanol, C₂H₅OH.
+O O
+reaction 1 reaction 2
+C₂H₅OH Br
+[O] HO HO
+C₂H₅OH reaction 3
+and H₂SO₄
+B
+O
+Br
+O
+(c) Some other reactions of C are shown.
+C
+O
+OH
+HO
+Na₂CO₃
+E F SOCl₂ G
+(CH₂OH)₂ (CH₂Cl)₂
+
+[QP 14]
+(iii) Construct an equation for the reaction of (CH₂OH)₂ with SOCl₂ to form G, (CH₂Cl )₂.
+… [1]
+
+[P2 评分标准 · MS 10]
+4(c)(iii) Construct an equation 〔1〕
+(CH2OH)2 + SOCl2 → (CH2Cl)2 + SO2 + H2O
+
+页图  pages/w21_21/qp12.png  pages/w21_21/qp14.png  pages/w21_21/ms10.png
+
+────────────────────────────────────────────────────────────────────
+w21_21/Q4(d)  |  9701/21 O/N 2021 Q4(d)  |  1 分
+考纲  3.6
+考法  羟基酸与水形成氢键易溶
+
+[共用条件 · QP 12]
+4 Compound B is a liquid with a fruity smell.
+B
+O
+Br
+O
+The reaction scheme shows how B can be made from ethanol, C₂H₅OH.
+O O
+reaction 1 reaction 2
+C₂H₅OH Br
+[O] HO HO
+C₂H₅OH reaction 3
+and H₂SO₄
+B
+O
+Br
+O
+
+[QP 14]
+(d) Explain why C is very soluble in water.
+… [1]
+
+[P2 评分标准 · MS 10]
+4(d) Forms hydrogen bonds with water 〔1〕
+
+页图  pages/w21_21/qp12.png  pages/w21_21/qp14.png  pages/w21_21/ms10.png

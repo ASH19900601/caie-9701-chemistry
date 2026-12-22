@@ -1,0 +1,1068 @@
+9701/23 M/J 2025  |  P2  |  60 marks on QP
+QP  pdf/9701_s25_qp_23.pdf
+MS  pdf/9701_s25_ms_23.pdf
+题卷与 MS 由 PDF 文本层转写。结构式、弯箭头、上下标、分式、图谱及表格位置请核对页图。
+页码从 1 开始。页图路径相对索引根目录。〔数字〕为 MS 分值栏，题面分数保留原印刷值。
+
+────────────────────────────────────────────────────────────────────
+s25_23/Q1(a)(i)  |  9701/23 M/J 2025 Q1(a)(i)  |  1 分
+考纲  1.3
+考法  中性氟九电子完整排布1s²2s²2p⁵
+
+[共用条件 · QP 2]
+1 The chemical properties of an element are related to the electronic configuration of its atoms.
+
+[QP 2]
+(a) (i) Give the full electronic configuration of a fluorine atom.
+… [1]
+
+[P2 评分标准 · MS 7]
+1(a)(i) 1s² 2s² 2p⁵ 〔1〕
+
+页图  pages/s25_23/qp02.png  pages/s25_23/ms07.png
+
+────────────────────────────────────────────────────────────────────
+s25_23/Q1(a)(ii)  |  9701/23 M/J 2025 Q1(a)(ii)  |  1 分
+考纲  1.3
+考法  氧第二层2s一对，2p⁴一对两单，总计两对
+
+[共用条件 · QP 2]
+1 The chemical properties of an element are related to the electronic configuration of its atoms.
+
+[QP 2]
+(ii) Deduce the number of pairs of electrons in the second energy shell, n = 2, of an oxygen
+atom.
+… [1]
+
+[P2 评分标准 · MS 7]
+1(a)(ii) 2 (pairs) 〔1〕
+
+页图  pages/s25_23/qp02.png  pages/s25_23/ms07.png
+
+────────────────────────────────────────────────────────────────────
+s25_23/Q1(a)(iii)  |  9701/23 M/J 2025 Q1(a)(iii)  |  1 分
+考纲  1.3
+考法  钙最高已占轨道为4s，画球形
+
+[共用条件 · QP 2]
+1 The chemical properties of an element are related to the electronic configuration of its atoms.
+
+[QP 2]
+(iii) Draw the shape of the highest energy orbital that contains electrons in an atom of
+calcium.
+[1]
+
+[P2 评分标准 · MS 7]
+1(a)(iii) 〔1〕
+[答案为图示，见下方 MS 页图。]
+
+页图  pages/s25_23/qp02.png  pages/s25_23/ms07.png
+
+────────────────────────────────────────────────────────────────────
+s25_23/Q1(b)(i)  |  9701/23 M/J 2025 Q1(b)(i)  |  1 分
+考纲  1.4
+考法  硫第一电离方程S(g)→S⁺(g)+e⁻
+
+[共用条件 · QP 2]
+1 The chemical properties of an element are related to the electronic configuration of its atoms.
+
+[QP 2]
+(b) (i) Write an equation to represent the first ionisation energy of sulfur.
+… [1]
+
+[P2 评分标准 · MS 7]
+1(b)(i) S(g) → S⁺(g) + e⁽⁻⁾ OR S(g) – e⁽⁻⁾ → S⁺(g) 〔1〕
+
+页图  pages/s25_23/qp02.png  pages/s25_23/ms07.png
+
+────────────────────────────────────────────────────────────────────
+s25_23/Q1(b)(ii)  |  9701/23 M/J 2025 Q1(b)(ii)  |  2 分
+考纲  1.4
+考法  硫3p成对电子排斥抵消核电荷增加的影响，电离能低于磷
+
+[共用条件 · QP 2]
+1 The chemical properties of an element are related to the electronic configuration of its atoms.
+
+[QP 2]
+(ii) Explain why the first ionisation energy of sulfur is less than the first ionisation energy of
+phosphorus.
+… [2]
+
+[P2 评分标准 · MS 7]
+1(b)(ii) M1 pair of electrons in a 3p orbital (in S) repel each other 〔2〕
+M2 outweighs the effect of increase in nuclear charge
+
+页图  pages/s25_23/qp02.png  pages/s25_23/ms07.png
+
+────────────────────────────────────────────────────────────────────
+s25_23/Q1(b)(iii)  |  9701/23 M/J 2025 Q1(b)(iii)  |  4 分
+考纲  1.1
+考法  等电子钠离子氖氟离子按核电荷排半径
+
+[共用条件 · QP 2]
+1 The chemical properties of an element are related to the electronic configuration of its atoms.
+
+[QP 2]
+(iii) Arrange the three species F⁻, Ne and Na⁺ in order of increasing radius.
+Explain your answer.
+… < … < …
+smallest radius largest radius
+[4]
+
+[P2 评分标准 · MS 7]
+1(b)(iii) M1 Na⁺ < Ne < F⁻ 〔4〕
+M2 (all have) same number of electrons / isoelectronic
+M3 larger species has smaller nuclear charge / fewer protons
+M4 (so) smaller nuclear attraction (to outer electrons)
+
+页图  pages/s25_23/qp02.png  pages/s25_23/ms07.png
+
+────────────────────────────────────────────────────────────────────
+s25_23/Q2(a)  |  9701/23 M/J 2025 Q2(a)  |  1 分
+考纲  9.2
+考法  氧化钠与水生成强碱，锁定Na₂O
+
+[共用条件 · QP 3]
+2 The chemical properties of oxides are related to the chemical bonding present in these compounds.
+
+[QP 3]
+(a) A Period 3 oxide produces a solution with a pH greater than 10 when it is added to water.
+State the formula of the oxide.
+… [1]
+
+[P2 评分标准 · MS 7]
+2(a) Na2O 〔1〕
+
+页图  pages/s25_23/qp03.png  pages/s25_23/ms07.png
+
+────────────────────────────────────────────────────────────────────
+s25_23/Q2(b)  |  9701/23 M/J 2025 Q2(b)  |  1 分
+考纲  9.2
+考法  P₄O₁₀与过量碱耗12NaOH生成4Na₃PO₄和6H₂O
+
+[共用条件 · QP 3]
+2 The chemical properties of oxides are related to the chemical bonding present in these compounds.
+
+[QP 3]
+(b) P₄O₁₀ is added to an excess of aqueous NaOH.
+Write an equation to describe the reaction.
+… [1]
+
+[P2 评分标准 · MS 7]
+2(b) P4O10 + 12NaOH → 4Na3PO4 + 6H2O 〔1〕
+
+页图  pages/s25_23/qp03.png  pages/s25_23/ms07.png
+
+────────────────────────────────────────────────────────────────────
+s25_23/Q2(c)(i)  |  9701/23 M/J 2025 Q2(c)(i)  |  1 分
+考纲  6.1
+考法  SO₃中硫正六价，为表中最高氧化数
+
+[共用条件 · QP 3]
+2 The chemical properties of oxides are related to the chemical bonding present in these compounds.
+(c) Table 2.1 shows the melting points of some oxides.
+Table 2.1
+oxide melting point / °C
+SO₂ –73
+H₂O 0
+SO₃ 17
+SiO₂ 1610
+Na₂O 1132
+MgO 2852
+Al ₂O₃ 2072
+
+[QP 3]
+(i) Identify the oxide from Table 2.1 that contains the element with the highest oxidation
+number.
+… [1]
+
+[P2 评分标准 · MS 7]
+2(c)(i) SO3 〔1〕
+
+页图  pages/s25_23/qp03.png  pages/s25_23/ms07.png
+
+────────────────────────────────────────────────────────────────────
+s25_23/Q2(c)(ii)  |  9701/23 M/J 2025 Q2(c)(ii)  |  2 分
+考纲  9.2
+考法  铝离子电荷高于镁而氧化铝熔点较低，反驳仅看电荷
+
+[共用条件 · QP 3]
+2 The chemical properties of oxides are related to the chemical bonding present in these compounds.
+(c) Table 2.1 shows the melting points of some oxides.
+Table 2.1
+oxide melting point / °C
+SO₂ –73
+H₂O 0
+SO₃ 17
+SiO₂ 1610
+Na₂O 1132
+MgO 2852
+Al ₂O₃ 2072
+
+[QP 3]
+(ii) A student suggests the following hypothesis.
+The melting point of an ionically bonded oxide is only determined by
+the charge on the cation.
+Use Table 2.1 to deduce if this hypothesis is true or false or if there is not enough
+information to make a conclusion. Explain your answer.
+… [2]
+
+[P2 评分标准 · MS 7]
+2(c)(ii) • false 〔2〕
+• Al2O3 melting point is lower than MgO
+• (but) charge on Al ion is greater than that on Mg
+Any 2 points = 1 mark , all 3 points = 2 marks
+
+页图  pages/s25_23/qp03.png  pages/s25_23/ms07.png
+
+────────────────────────────────────────────────────────────────────
+s25_23/Q2(d)  |  9701/23 M/J 2025 Q2(d)  |  1 分
+考纲  7.2
+考法  氧化锌接受质子表现碱性
+
+[共用条件 · QP 3]
+2 The chemical properties of oxides are related to the chemical bonding present in these compounds.
+
+[QP 4]
+(d) State why ZnO is described as a Brønsted–Lowry base when it is added to H₂SO₄(aq).
+… [1]
+
+[P2 评分标准 · MS 7]
+2(d) it / ZnO accepts protons 〔1〕
+
+页图  pages/s25_23/qp03.png  pages/s25_23/qp04.png  pages/s25_23/ms07.png
+
+────────────────────────────────────────────────────────────────────
+s25_23/Q2(e)(i)  |  9701/23 M/J 2025 Q2(e)(i)  |  1 分
+考纲  9.2
+考法  氧化铝与碱液生成NaAl(OH)₄
+
+[共用条件 · QP 3, 4]
+2 The chemical properties of oxides are related to the chemical bonding present in these compounds.
+(e) Al ₂O₃ is a white amphoteric compound.
+
+[QP 4]
+(i) State the formula of the aluminium‑containing species produced when Al ₂O₃ reacts with
+NaOH(aq).
+… [1]
+
+[P2 评分标准 · MS 7]
+2(e)(i) NaAl (OH)4 〔1〕
+
+页图  pages/s25_23/qp03.png  pages/s25_23/qp04.png  pages/s25_23/ms07.png
+
+────────────────────────────────────────────────────────────────────
+s25_23/Q2(e)(ii)  |  9701/23 M/J 2025 Q2(e)(ii)  |  1 分
+考纲  9.2
+考法  氧化铝与硫酸成盐，按电荷配为Al₂(SO₄)₃
+
+[共用条件 · QP 3, 4]
+2 The chemical properties of oxides are related to the chemical bonding present in these compounds.
+(e) Al ₂O₃ is a white amphoteric compound.
+
+[QP 4]
+(ii) State the formula of the aluminium‑containing salt produced when Al ₂O₃ reacts with
+H₂SO₄(aq).
+… [1]
+
+[P2 评分标准 · MS 8]
+2(e)(ii) Al2(SO4)3 〔1〕
+
+页图  pages/s25_23/qp03.png  pages/s25_23/qp04.png  pages/s25_23/ms08.png
+
+────────────────────────────────────────────────────────────────────
+s25_23/Q3(a)(i)  |  9701/23 M/J 2025 Q3(a)(i)  |  1 分
+考纲  14.1
+考法  裂化催化剂识别氧化铝
+
+[共用条件 · QP 5]
+3 (a) Different hydrocarbon mixtures produced from fractional distillation of crude oil have different
+uses.
+
+[QP 5]
+(i) State the compound that is heated with long‑chain hydrocarbons to produce more useful
+smaller alkanes and alkenes.
+… [1]
+
+[P2 评分标准 · MS 8]
+3(a)(i) Al2O3 / aluminium oxide 〔1〕
+
+页图  pages/s25_23/qp05.png  pages/s25_23/ms08.png
+
+────────────────────────────────────────────────────────────────────
+s25_23/Q3(a)(ii)  |  9701/23 M/J 2025 Q3(a)(ii)  |  2 分
+考纲  12.1
+考法  未燃烃与氮氧化物形成光化学烟雾
+
+[共用条件 · QP 5]
+3 (a) Different hydrocarbon mixtures produced from fractional distillation of crude oil have different
+uses.
+
+[QP 5]
+(ii) Describe how photochemical smog is produced during the combustion of petrol in an
+internal combustion engine.
+… [2]
+
+[P2 评分标准 · MS 8]
+3(a)(ii) • unburned hydrocarbons 〔2〕
+• react with NO / NO2
+• (to) produce PAN (– a component of photochemical smog)
+Any 2 points = 1 mark, all 3 points = 2 marks
+
+页图  pages/s25_23/qp05.png  pages/s25_23/ms08.png
+
+────────────────────────────────────────────────────────────────────
+s25_23/Q3(b)(i)  |  9701/23 M/J 2025 Q3(b)(i)  |  1 分
+考纲  8.3
+考法  烯烃与氢加成可选镍或铂作催化剂
+
+[共用条件 · QP 5]
+(b) C₄H₈ reacts with an excess of H₂ to produce C₄H₁₀.
+reaction 1 C₄H₈ + H₂ → C₄H₁₀
+
+[QP 5]
+(i) Name a catalyst for reaction 1.
+… [1]
+
+[P2 评分标准 · MS 8]
+3(b)(i) nickel / platinum 〔1〕
+
+页图  pages/s25_23/qp05.png  pages/s25_23/ms08.png
+
+────────────────────────────────────────────────────────────────────
+s25_23/Q3(b)(ii)  |  9701/23 M/J 2025 Q3(b)(ii)  |  1 分
+考纲  8.2
+考法  活化能为碰撞能发生反应所需的最低能量
+
+[共用条件 · QP 5]
+(b) C₄H₈ reacts with an excess of H₂ to produce C₄H₁₀.
+reaction 1 C₄H₈ + H₂ → C₄H₁₀
+
+[QP 5]
+(ii) Define activation energy, EA.
+… [1]
+
+[P2 评分标准 · MS 8]
+3(b)(ii) minimum energy required for a collision to be effective 〔1〕
+
+页图  pages/s25_23/qp05.png  pages/s25_23/ms08.png
+
+────────────────────────────────────────────────────────────────────
+s25_23/Q3(b)(iii)  |  9701/23 M/J 2025 Q3(b)(iii)  |  2 分
+考纲  8.2
+考法  催化降低活化能，曲线下阈值右侧面积及有效碰撞比例增加
+
+[共用条件 · QP 5]
+(b) C₄H₈ reacts with an excess of H₂ to produce C₄H₁₀.
+reaction 1 C₄H₈ + H₂ → C₄H₁₀
+
+[QP 5]
+(iii) The Boltzmann distribution for the reaction mixture in reaction 1 is shown in Fig. 3.1.
+Use the Boltzmann distribution to explain the effect of adding a catalyst on the rate of
+reaction.
+number of
+molecules
+energy
+Fig. 3.1
+… [2]
+
+[P2 评分标准 · MS 8]
+3(b)(iii) M1 ● area under the curve with energy ⩾ EA using a catalyst is larger 〔2〕
+so ● greater proportion of particles with sufficient energy to react
+M2 rate faster because higher frequency of successful collisions
+
+页图  pages/s25_23/qp05.png  pages/s25_23/ms08.png
+
+────────────────────────────────────────────────────────────────────
+s25_23/Q4(a)(i)  |  9701/23 M/J 2025 Q4(a)(i)  |  2 分
+考纲  8.1
+考法  分段平均速率取浓度差除时间差，首段0.005平台段零
+
+[共用条件 · QP 6]
+4 The reaction between Na₂S₂O₃(aq) and HCl (aq) is monitored at constant temperature.
+Na₂S₂O₃ + 2HCl → 2NaCl + SO₂ + S + H₂O
+Fig. 4.1 shows how the concentration of HCl (aq) varies with time.
+1.0
+0.9
+0.8
+0.7
+0.6
+concentration
+of HCl(aq) 0.5
+/moldm⁻³
+0.4
+0.3
+0.2
+0.1
+0.0
+0 100 200 300 400 500 600
+time/s
+Fig. 4.1
+
+[QP 6]
+(a) (i) Use Fig. 4.1 to find the average rate of change of concentration of HCl (aq) in this reaction
+between 0–100 seconds and between 400–500 seconds. Include units in your answers.
+0–100 seconds … units …
+400–500 seconds … units …
+[2]
+
+[P2 评分标准 · MS 8]
+4(a)(i) Check final graph for range of acceptable answers 〔2〕
+● ±(1–0.5) / 100 = ±0.005
+● 0
+● mol dm⁻³ s⁻¹ for both
+Any 2 points = 1 mark, all 3 points = 2 marks
+
+页图  pages/s25_23/qp06.png  pages/s25_23/ms08.png
+
+────────────────────────────────────────────────────────────────────
+s25_23/Q4(a)(ii)  |  9701/23 M/J 2025 Q4(a)(ii)  |  1 分
+考纲  2.4
+考法  平台时盐酸仍有剩余，故硫代硫酸钠为限量物
+
+[共用条件 · QP 6]
+4 The reaction between Na₂S₂O₃(aq) and HCl (aq) is monitored at constant temperature.
+Na₂S₂O₃ + 2HCl → 2NaCl + SO₂ + S + H₂O
+Fig. 4.1 shows how the concentration of HCl (aq) varies with time.
+1.0
+0.9
+0.8
+0.7
+0.6
+concentration
+of HCl(aq) 0.5
+/moldm⁻³
+0.4
+0.3
+0.2
+0.1
+0.0
+0 100 200 300 400 500 600
+time/s
+Fig. 4.1
+
+[QP 6]
+(ii) Use Fig. 4.1 to identify the limiting reagent. Explain your answer.
+… [1]
+
+[P2 评分标准 · MS 8]
+4(a)(ii) Na2S2O3 because reaction stops before all the HCl is used up. 〔1〕
+OR Na2S2O3 because there is still HCl remaining
+(when the reaction has stopped)
+
+页图  pages/s25_23/qp06.png  pages/s25_23/ms08.png
+
+────────────────────────────────────────────────────────────────────
+s25_23/Q4(a)(iii)  |  9701/23 M/J 2025 Q4(a)(iii)  |  1 分
+考纲  8.1
+考法  反应物浓度下降使单位时间有效碰撞减少
+
+[共用条件 · QP 6]
+4 The reaction between Na₂S₂O₃(aq) and HCl (aq) is monitored at constant temperature.
+Na₂S₂O₃ + 2HCl → 2NaCl + SO₂ + S + H₂O
+Fig. 4.1 shows how the concentration of HCl (aq) varies with time.
+1.0
+0.9
+0.8
+0.7
+0.6
+concentration
+of HCl(aq) 0.5
+/moldm⁻³
+0.4
+0.3
+0.2
+0.1
+0.0
+0 100 200 300 400 500 600
+time/s
+Fig. 4.1
+
+[QP 6]
+(iii) Explain why the rate of reaction changes with time.
+… [1]
+
+[P2 评分标准 · MS 8]
+4(a)(iii) the frequency of effective collisions decreases as concentration of HCl(aq) and / or Na2S2O3 decreases 〔1〕
+
+页图  pages/s25_23/qp06.png  pages/s25_23/ms08.png
+
+────────────────────────────────────────────────────────────────────
+s25_23/Q4(a)(iv)  |  9701/23 M/J 2025 Q4(a)(iv)  |  2 分
+考纲  2.4
+考法  硫代硫酸盐反应由酸耗量求硫
+
+[共用条件 · QP 6]
+4 The reaction between Na₂S₂O₃(aq) and HCl (aq) is monitored at constant temperature.
+Na₂S₂O₃ + 2HCl → 2NaCl + SO₂ + S + H₂O
+Fig. 4.1 shows how the concentration of HCl (aq) varies with time.
+1.0
+0.9
+0.8
+0.7
+0.6
+concentration
+of HCl(aq) 0.5
+/moldm⁻³
+0.4
+0.3
+0.2
+0.1
+0.0
+0 100 200 300 400 500 600
+time/s
+Fig. 4.1
+
+[QP 7]
+(iv) The reaction between Na₂S₂O₃(aq) and HCl (aq) is repeated in a second experiment.
+In this second experiment, 25.0 cm³ of 0.050 mol dm⁻³ Na₂S₂O₃(aq) reacts with 0.0020 mol
+of HCl (aq). Calculate the number of sulfur atoms produced.
+number of sulfur atoms produced = … [2]
+
+[P2 评分标准 · MS 9]
+4(a)(iv) M1 0.001(00) mol sulfur produced 〔2〕
+M2 M1 × 6.02 × 10²³
+= 6.02 × 10²⁰
+
+页图  pages/s25_23/qp06.png  pages/s25_23/qp07.png  pages/s25_23/ms09.png
+
+────────────────────────────────────────────────────────────────────
+s25_23/Q4(a)(v)  |  9701/23 M/J 2025 Q4(a)(v)  |  1 分
+考纲  12.1
+考法  二氧化硫溶于水影响产气测速
+
+[共用条件 · QP 6]
+4 The reaction between Na₂S₂O₃(aq) and HCl (aq) is monitored at constant temperature.
+Na₂S₂O₃ + 2HCl → 2NaCl + SO₂ + S + H₂O
+Fig. 4.1 shows how the concentration of HCl (aq) varies with time.
+1.0
+0.9
+0.8
+0.7
+0.6
+concentration
+of HCl(aq) 0.5
+/moldm⁻³
+0.4
+0.3
+0.2
+0.1
+0.0
+0 100 200 300 400 500 600
+time/s
+Fig. 4.1
+
+[QP 7]
+(v) Explain why the rate of reaction cannot be monitored accurately by measuring the
+volume of SO₂(g) produced in this reaction.
+… [1]
+
+[P2 评分标准 · MS 9]
+4(a)(v) It reacts with water (to produce H2SO3) 〔1〕
+
+页图  pages/s25_23/qp06.png  pages/s25_23/qp07.png  pages/s25_23/ms09.png
+
+────────────────────────────────────────────────────────────────────
+s25_23/Q4(b)(i)  |  9701/23 M/J 2025 Q4(b)(i)  |  2 分
+考纲  3.5
+考法  二氧化硫孤对使键角小于一百二十度
+
+[共用条件 · QP 6, 7]
+4 The reaction between Na₂S₂O₃(aq) and HCl (aq) is monitored at constant temperature.
+Na₂S₂O₃ + 2HCl → 2NaCl + SO₂ + S + H₂O
+Fig. 4.1 shows how the concentration of HCl (aq) varies with time.
+1.0
+0.9
+0.8
+0.7
+0.6
+concentration
+of HCl(aq) 0.5
+/moldm⁻³
+0.4
+0.3
+0.2
+0.1
+0.0
+0 100 200 300 400 500 600
+time/s
+Fig. 4.1
+(b) Fig. 4.2 shows a possible arrangement of outer‑shell electrons in one SO₂ molecule.
+O S O
+Fig. 4.2
+
+[QP 7]
+(i) Use Fig. 4.2 to predict the shape and bond angle of a molecule of SO₂.
+shape …
+bond angle … °
+[2]
+
+[P2 评分标准 · MS 9]
+4(b)(i) M1 non-linear 〔2〕
+M2 bond angle – 120 > × ⩾ 116°
+
+页图  pages/s25_23/qp06.png  pages/s25_23/qp07.png  pages/s25_23/ms09.png
+
+────────────────────────────────────────────────────────────────────
+s25_23/Q4(b)(ii)  |  9701/23 M/J 2025 Q4(b)(ii)  |  2 分
+考纲  3.6
+考法  比较偶极矩与分子间引力
+
+[共用条件 · QP 6, 7]
+4 The reaction between Na₂S₂O₃(aq) and HCl (aq) is monitored at constant temperature.
+Na₂S₂O₃ + 2HCl → 2NaCl + SO₂ + S + H₂O
+Fig. 4.1 shows how the concentration of HCl (aq) varies with time.
+1.0
+0.9
+0.8
+0.7
+0.6
+concentration
+of HCl(aq) 0.5
+/moldm⁻³
+0.4
+0.3
+0.2
+0.1
+0.0
+0 100 200 300 400 500 600
+time/s
+Fig. 4.1
+(b) Fig. 4.2 shows a possible arrangement of outer‑shell electrons in one SO₂ molecule.
+O S O
+Fig. 4.2
+
+[QP 7]
+(ii) Use Table 4.1 to predict the strength of the dipole moment of SO₂, if any, compared to
+that of H₂O. Explain your answer.
+Table 4.1
+H O S
+electronegativity 2.1 3.5 2.6
+… [2]
+
+[P2 评分标准 · MS 9]
+4(b)(ii) M1 weaker dipole moment (in SO2) 〔2〕
+M2 electronegativity (difference) is larger( / 1.4) for H and O than for S and O ( / 0.9)
+OR S=O bond is less polar than H—O
+OR stronger dipoles in S=O / SO2
+
+页图  pages/s25_23/qp06.png  pages/s25_23/qp07.png  pages/s25_23/ms09.png
+
+────────────────────────────────────────────────────────────────────
+s25_23/Q5(a)(i)  |  9701/23 M/J 2025 Q5(a)(i)  |  1 分
+考纲  2.3
+考法  由不饱和酸键线式求实验式
+
+[共用条件 · QP 8]
+5 (a) W is a colourless liquid.
+W
+OH
+O
+Fig. 5.1
+
+[QP 8]
+(i) Deduce the empirical formula of W.
+… [1]
+
+[P2 评分标准 · MS 9]
+5(a)(i) C2H3O 〔1〕
+
+页图  pages/s25_23/qp08.png  pages/s25_23/ms09.png
+
+────────────────────────────────────────────────────────────────────
+s25_23/Q5(a)(ii)  |  9701/23 M/J 2025 Q5(a)(ii)  |  4 分
+考纲  14.2 · 18.1
+考法  烯酸与钠放气及暗处加溴褪色
+
+[共用条件 · QP 8]
+5 (a) W is a colourless liquid.
+W
+OH
+O
+Fig. 5.1
+
+[QP 8]
+(ii) Two different reagents are each added to separate samples of W as shown in Table 5.1.
+Complete Table 5.1.
+Table 5.1
+reagent and observation when reagent is structural formula of organic
+conditions added to W product when reagent is
+added to W
+solid Na
+Br₂ in absence of
+ultraviolet light
+[4]
+
+[P2 评分标准 · MS 9]
+5(a)(ii) 〔4〕
+reagent observation when reagent structural formula of organic product
+is added to W when reagent is added to W
+Na fizz / bubbles etc / OR CH2C(CH3)CO2Na OR
+solid / Na CH2C(CH3)CO2⁻Na⁺
+disappears / dissolves
+Br2 in the brown to colourless / CH2BrCBr(CH3)CO2H
+dark decolourise
+
+页图  pages/s25_23/qp08.png  pages/s25_23/ms09.png
+
+────────────────────────────────────────────────────────────────────
+s25_23/Q5(b)(i)  |  9701/23 M/J 2025 Q5(b)(i)  |  2 分
+考纲  13.3
+考法  酯中羰基和烯键均含π键
+
+[共用条件 · QP 9]
+(b) Fig. 5.2 shows two reactions of W to produce organic compounds Y and Z.
+W
+OH
+O
+LiAlH₄
+Y Z
+O
+O
+Fig. 5.2
+
+[QP 9]
+(i) Deduce the number of sigma (σ) bonds and pi (π) bonds present in Z.
+number of σ bonds …
+number of π bonds …
+[2]
+
+[P2 评分标准 · MS 9]
+5(b)(i) number of σ bonds = 14 〔2〕
+number of πbonds = 2
+
+页图  pages/s25_23/qp09.png  pages/s25_23/ms09.png
+
+────────────────────────────────────────────────────────────────────
+s25_23/Q5(b)(ii)  |  9701/23 M/J 2025 Q5(b)(ii)  |  1 分
+考纲  18.1
+考法  羧基还原为羟甲基，保留碳碳双键画CH₂=C(CH₃)CH₂OH
+
+[共用条件 · QP 9]
+(b) Fig. 5.2 shows two reactions of W to produce organic compounds Y and Z.
+W
+OH
+O
+LiAlH₄
+Y Z
+O
+O
+Fig. 5.2
+
+[QP 9]
+(ii) W reacts with LiAl H₄ to produce Y.
+Draw the structure of Y.
+[1]
+
+[P2 评分标准 · MS 10]
+5(b)(ii) OH 〔1〕
+
+页图  pages/s25_23/qp09.png  pages/s25_23/ms10.png
+
+────────────────────────────────────────────────────────────────────
+s25_23/Q5(b)(iii)  |  9701/23 M/J 2025 Q5(b)(iii)  |  1 分
+考纲  18.1
+考法  氢化铝锂提供还原所需氢，充当还原剂
+
+[共用条件 · QP 9]
+(b) Fig. 5.2 shows two reactions of W to produce organic compounds Y and Z.
+W
+OH
+O
+LiAlH₄
+Y Z
+O
+O
+Fig. 5.2
+
+[QP 9]
+(iii) Identify the role of LiAl H₄ when it reacts with W.
+… [1]
+
+[P2 评分标准 · MS 10]
+5(b)(iii) reducing agent 〔1〕
+
+页图  pages/s25_23/qp09.png  pages/s25_23/ms10.png
+
+────────────────────────────────────────────────────────────────────
+s25_23/Q5(b)(iv)  |  9701/23 M/J 2025 Q5(b)(iv)  |  1 分
+考纲  18.2
+考法  甲醇浓酸催化酯化制甲酯
+
+[共用条件 · QP 9]
+(b) Fig. 5.2 shows two reactions of W to produce organic compounds Y and Z.
+W
+OH
+O
+LiAlH₄
+Y Z
+O
+O
+Fig. 5.2
+
+[QP 9, 10]
+(iv) Suggest the reagent and conditions required when W is converted into Z.
+… [1]
+Z
+O
+O
+Fig. 5.3
+
+[P2 评分标准 · MS 10]
+5(b)(iv) methanol / CH3OH AND conc(entrated) (sulfuric) acid (catalyst) 〔1〕
+
+页图  pages/s25_23/qp09.png  pages/s25_23/qp10.png  pages/s25_23/ms10.png
+
+────────────────────────────────────────────────────────────────────
+s25_23/Q5(b)(v)  |  9701/23 M/J 2025 Q5(b)(v)  |  2 分
+考纲  22.1
+考法  识别酯羰基烯键和烷基吸收
+
+[共用条件 · QP 9]
+(b) Fig. 5.2 shows two reactions of W to produce organic compounds Y and Z.
+W
+OH
+O
+LiAlH₄
+Y Z
+O
+O
+Fig. 5.2
+
+[QP 10, 11]
+(v) Fig. 5.3 shows the structure of Z.
+Fig. 5.4 is the infrared spectrum of Z.
+100
+80
+C
+60
+/%
+40 A
+20
+D
+B
+0
+3500 3000 2500 2000 1500 1000 500
+wavenumber/cm⁻¹
+Fig. 5.4
+Identify the bond and functional group responsible for each of the absorptions labelled A,
+B, C and D in Fig. 5.4.
+A …
+B …
+C …
+D …
+[2]
+Table 5.2
+bond functional groups containing the bond characteristic infrared absorption range
+(in wavenumbers)/cm⁻¹
+C–O hydroxy, ester 1040–1300
+C=C aromatic compound, alkene 1500–1680
+C=O amide 1640–1690
+carbonyl, carboxyl 1670–1740
+ester 1710–1750
+C≡N nitrile 2200–2250
+C–H alkane 2850–2950
+N–H amine, amide 3300–3500
+O–H carboxyl 2500–3000
+hydroxy 3200–3650
+
+[P2 评分标准 · MS 10]
+5(b)(v) • A C–H alkane 〔2〕
+• B C=O ester
+• C C=C alkene
+• D C–O ester
+2 points = 1 mark, all 4 points = 2 marks
+
+页图  pages/s25_23/qp09.png  pages/s25_23/qp10.png  pages/s25_23/qp11.png  pages/s25_23/ms10.png
+
+────────────────────────────────────────────────────────────────────
+s25_23/Q5(b)(vi)  |  9701/23 M/J 2025 Q5(b)(vi)  |  1 分
+考纲  20.1 · 18.2
+考法  重复单元–CH₂–C(CH₃)(COOCH₃)–，酯基和甲基在同一主链碳上。
+
+[共用条件 · QP 9]
+(b) Fig. 5.2 shows two reactions of W to produce organic compounds Y and Z.
+W
+OH
+O
+LiAlH₄
+Y Z
+O
+O
+Fig. 5.2
+
+[QP 11]
+(vi) Z is used to produce addition polymer Q.
+Draw the repeat unit of polymer Q.
+[1]
+
+[P2 评分标准 · MS 10]
+5(b)(vi) 〔1〕
+[答案为图示，见下方 MS 页图。]
+
+页图  pages/s25_23/qp09.png  pages/s25_23/qp11.png  pages/s25_23/ms10.png
+
+────────────────────────────────────────────────────────────────────
+s25_23/Q5(c)  |  9701/23 M/J 2025 Q5(c)  |  1 分
+考纲  14.2
+考法  乙烯π键电子密度高易受亲电进攻
+
+[QP 11]
+(c) Poly(ethene) is an addition polymer made from ethene.
+Explain why ethene reacts with electrophiles but poly(ethene) does not.
+… [1]
+
+[P2 评分标准 · MS 10]
+5(c) ethene pi bond is a region of (high) electron density (above and below the C-C (sigma) bond) 〔1〕
+
+页图  pages/s25_23/qp11.png  pages/s25_23/ms10.png
+
+────────────────────────────────────────────────────────────────────
+s25_23/Q6(a)(i)  |  9701/23 M/J 2025 Q6(a)(i)  |  1 分
+考纲  13.2
+考法  加成定义须指明只形成一种产物
+
+[共用条件 · QP 12]
+6 (a) HOCl reacts with CH₂=CH₂ to produce HOCH₂CH₂Cl in an electrophilic addition reaction.
+
+[QP 12]
+(i) Define addition reaction.
+… [1]
+
+[P2 评分标准 · MS 10]
+6(a)(i) two or more reactants / molecules react to make (only) one product 〔1〕
+
+页图  pages/s25_23/qp12.png  pages/s25_23/ms10.png
+
+────────────────────────────────────────────────────────────────────
+s25_23/Q6(a)(ii)  |  9701/23 M/J 2025 Q6(a)(ii)  |  1 分
+考纲  11.4
+考法  将氯气通入水中生成次氯酸
+
+[共用条件 · QP 12]
+6 (a) HOCl reacts with CH₂=CH₂ to produce HOCH₂CH₂Cl in an electrophilic addition reaction.
+
+[QP 12]
+(ii) Describe how Cl₂ is used to produce HOCl.
+… [1]
+
+[P2 评分标准 · MS 10]
+6(a)(ii) mix / add Cl2 into water 〔1〕
+
+页图  pages/s25_23/qp12.png  pages/s25_23/ms10.png
+
+────────────────────────────────────────────────────────────────────
+s25_23/Q6(a)(iii)  |  9701/23 M/J 2025 Q6(a)(iii)  |  1 分
+考纲  11.4
+考法  次氯酸杀灭水中细菌，用于饮水消毒
+
+[共用条件 · QP 12]
+6 (a) HOCl reacts with CH₂=CH₂ to produce HOCH₂CH₂Cl in an electrophilic addition reaction.
+
+[QP 12]
+(iii) State one use for HOCl.
+… [1]
+
+[P2 评分标准 · MS 11]
+6(a)(iii) water purification / killing bacteria or microbes 〔1〕
+
+页图  pages/s25_23/qp12.png  pages/s25_23/ms11.png
+
+────────────────────────────────────────────────────────────────────
+s25_23/Q6(b)  |  9701/23 M/J 2025 Q6(b)  |  4 分
+考纲  14.2
+考法  次氯酸亲电加成画极化及中间体
+
+[QP 12]
+(b) Complete Fig. 6.1 to show the mechanism for the reaction between HOCl and CH₂=CH₂ to
+produce HOCH₂CH₂Cl .
+Include charges, dipoles, lone pairs of electrons and curly arrows, as appropriate.
+H H H H
+C C HO C C Cl
+H H H H
+δ– δ+
+HO Cl
+Fig. 6.1
+[4]
+
+[P2 评分标准 · MS 11]
+6(b) H H H H H H 〔4〕
+C C ⁺
+C C H HO C C Cl
+H H H Cl
+H H
+-
+d- d+ OH
+HO Cl
+M1 correct arrow for HO-Cl
+M2 arrow from double bond of C=C to Cl
+M3 correct intermediate
+M4 arrow from lone pair on O of :OH- to the appropriate C
+
+页图  pages/s25_23/qp12.png  pages/s25_23/ms11.png
+
+────────────────────────────────────────────────────────────────────
+s25_23/Q6(c)(i)  |  9701/23 M/J 2025 Q6(c)(i)  |  1 分
+考纲  15.1
+考法  氯乙醇用氰化钾醇溶液加热
+
+[共用条件 · QP 13]
+(c) HOCH₂CH₂Cl reacts in a two‑step synthesis to produce HOCH₂CH₂COOH, as shown in
+Fig. 6.2.
+step 2
+step 1 HCl (aq)
+HOCH₂CH₂Cl HOCH₂CH₂CN HOCH₂CH₂COOH
+Fig. 6.2
+
+[QP 13]
+(i) State the reagent and conditions for step 1.
+… [1]
+
+[P2 评分标准 · MS 11]
+6(c)(i) KCN/potassium cyanide in ethanol AND heat 〔1〕
+
+页图  pages/s25_23/qp13.png  pages/s25_23/ms11.png
+
+────────────────────────────────────────────────────────────────────
+s25_23/Q6(c)(ii)  |  9701/23 M/J 2025 Q6(c)(ii)  |  1 分
+考纲  19.2
+考法  羟基腈用盐酸转羟基酸，类型为酸性水解
+
+[共用条件 · QP 13]
+(c) HOCH₂CH₂Cl reacts in a two‑step synthesis to produce HOCH₂CH₂COOH, as shown in
+Fig. 6.2.
+step 2
+step 1 HCl (aq)
+HOCH₂CH₂Cl HOCH₂CH₂CN HOCH₂CH₂COOH
+Fig. 6.2
+
+[QP 13]
+(ii) Identify the type of reaction that occurs in step 2.
+… [1]
+
+[P2 评分标准 · MS 11]
+6(c)(ii) (acid) hydrolysis 〔1〕
+
+页图  pages/s25_23/qp13.png  pages/s25_23/ms11.png
+
+────────────────────────────────────────────────────────────────────
+s25_23/Q6(c)(iii)  |  9701/23 M/J 2025 Q6(c)(iii)  |  1 分
+考纲  19.2
+考法  羟基丙腈加两水一盐酸，生成羟基丙酸和氯化铵
+
+[共用条件 · QP 13]
+(c) HOCH₂CH₂Cl reacts in a two‑step synthesis to produce HOCH₂CH₂COOH, as shown in
+Fig. 6.2.
+step 2
+step 1 HCl (aq)
+HOCH₂CH₂Cl HOCH₂CH₂CN HOCH₂CH₂COOH
+Fig. 6.2
+
+[QP 13]
+(iii) Complete the equation to show the reaction in step 2.
+HOCH₂CH₂CN + … [1]
+
+[P2 评分标准 · MS 11]
+6(c)(iii) HOCH2CH2CN + 2H2O + HCl → HOCH2CH2COOH + NH4Cl 〔1〕
+
+页图  pages/s25_23/qp13.png  pages/s25_23/ms11.png

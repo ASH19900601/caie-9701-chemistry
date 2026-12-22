@@ -1,0 +1,990 @@
+9701/22 O/N 2021  |  P2  |  60 marks on QP
+QP  pdf/9701_w21_qp_22.pdf
+MS  pdf/9701_w21_ms_22.pdf
+题卷与 MS 由 PDF 文本层转写。结构式、弯箭头、上下标、分式、图谱及表格位置请核对页图。
+页码从 1 开始。页图路径相对索引根目录。〔数字〕为 MS 分值栏，题面分数保留原印刷值。
+
+────────────────────────────────────────────────────────────────────
+w21_22/Q1(a)(i)  |  9701/22 O/N 2021 Q1(a)(i)  |  2 分
+考纲  3.6
+考法  HI电子多色散力更强故比HCl和HBr沸点高
+
+[共用条件 · QP 2]
+1 Hydrogen iodide, HI, is a colourless gas at room temperature.
+
+[QP 2]
+(a) (i) Explain why HI has a higher boiling point than HCl and HBr.
+… [2]
+
+[P2 评分标准 · MS 5]
+1(a)(i) M1 (HI / I / iodine / hydrogen iodide has a) greater number of electrons 〔2〕
+M2 greater induced dipoles (between molecules)
+
+页图  pages/w21_22/qp02.png  pages/w21_22/ms05.png
+
+────────────────────────────────────────────────────────────────────
+w21_22/Q1(a)(ii)  |  9701/22 O/N 2021 Q1(a)(ii)  |  2 分
+考纲  3.6
+考法  HF分子间形成氢键，柱高应超过HI
+
+[共用条件 · QP 2]
+1 Hydrogen iodide, HI, is a colourless gas at room temperature.
+
+[QP 2]
+(ii) The bar chart shows the boiling points of HCl, HBr and HI. The boiling point of HF is not
+shown.
+300
+280
+260
+boiling 240
+point/K 220
+200
+180
+160
+HF HCl HBr HI
+Hydrogen bonds form between HF molecules.
+Draw a bar on the bar chart to predict the boiling point of HF.
+Explain your answer.
+… [2]
+
+[P2 评分标准 · MS 5]
+1(a)(ii) M1 bar at HF shows any boiling point above HI on graph 〔2〕
+M2 explanation of difference in boiling point of a sample of HF in terms of strength
+(sum of) hydrogen bonds (and induced dipoles in HF) are stronger than (sum of) induced dipoles (and permanent dipoles in
+HCl / HBr / HI)
+
+页图  pages/w21_22/qp02.png  pages/w21_22/ms05.png
+
+────────────────────────────────────────────────────────────────────
+w21_22/Q1(b)  |  9701/22 O/N 2021 Q1(b)  |  2 分
+考纲  5.1
+考法  标准生成焓按一摩尔产物定义
+
+[共用条件 · QP 2]
+1 Hydrogen iodide, HI, is a colourless gas at room temperature.
+
+[QP 2]
+(b) The standard enthalpy change of formation, , of HI(g) is +26.5 kJ mol⁻¹.
+Define the term standard enthalpy change of formation.
+… [2]
+
+[P2 评分标准 · MS 5]
+1(b) (enthalpy / energy change) when one mole of a compound is formed 〔2〕
+from its elements in their standard states
+
+页图  pages/w21_22/qp02.png  pages/w21_22/ms05.png
+
+────────────────────────────────────────────────────────────────────
+w21_22/Q1(c)(i)  |  9701/22 O/N 2021 Q1(c)(i)  |  1 分
+考纲  7.1
+考法  Kp分子为HI分压平方分母为氢碘分压积
+
+[共用条件 · QP 2, 3]
+1 Hydrogen iodide, HI, is a colourless gas at room temperature.
+(c) HI(g) can be formed by reacting H₂(g) with I₂(g). The reaction is reversible, and an equilibrium
+forms quickly at high temperatures.
+H₂(g) + I₂(g) 2HI(g)
+
+[QP 3]
+(i) Construct an expression for the equilibrium constant, Kp, for the reaction of H₂(g) and I₂(g)
+to form HI(g).
+Kp =
+[1]
+
+[P2 评分标准 · MS 5]
+1(c)(i) 𝑝HI₂ 〔1〕
+𝐾p =
+𝑝H₂ 𝑝 I₂
+
+页图  pages/w21_22/qp02.png  pages/w21_22/qp03.png  pages/w21_22/ms05.png
+
+────────────────────────────────────────────────────────────────────
+w21_22/Q1(c)(ii)  |  9701/22 O/N 2021 Q1(c)(ii)  |  1 分
+考纲  7.1
+考法  将200度三种平衡分压代入得Kp约28.8
+
+[共用条件 · QP 2, 3]
+1 Hydrogen iodide, HI, is a colourless gas at room temperature.
+(c) HI(g) can be formed by reacting H₂(g) with I₂(g). The reaction is reversible, and an equilibrium
+forms quickly at high temperatures.
+H₂(g) + I₂(g) 2HI(g)
+
+[QP 3]
+(ii) The equilibrium partial pressures of the gases at 200 °C are as follows.
+pH (g) = 895 Pa
+pI (g) = 895 Pa
+pHI(g) = 4800 Pa
+Calculate Kp for this reaction.
+Kp = … [1]
+
+[P2 评分标准 · MS 5]
+1(c)(ii) 28.76 OR 28.8 OR 29 〔1〕
+
+页图  pages/w21_22/qp02.png  pages/w21_22/qp03.png  pages/w21_22/ms05.png
+
+────────────────────────────────────────────────────────────────────
+w21_22/Q1(c)(iii)  |  9701/22 O/N 2021 Q1(c)(iii)  |  2 分
+考纲  7.1
+考法  评分接受两路线，按题示吸热降温Kp减，按键能放热则增
+
+[共用条件 · QP 2, 3]
+1 Hydrogen iodide, HI, is a colourless gas at room temperature.
+(c) HI(g) can be formed by reacting H₂(g) with I₂(g). The reaction is reversible, and an equilibrium
+forms quickly at high temperatures.
+H₂(g) + I₂(g) 2HI(g)
+
+[QP 3]
+(iii) State how the value of Kp would change, if at all, if the reaction were carried out at 100 °C
+rather than 200 °C.
+Explain your answer.
+… [2]
+
+[P2 评分标准 · MS 5]
+1(c)(iii) EITHER 〔2〕
+option 1 which assumes ∆Hreaction is (still) endothermic (using the value shown in (b)).
+M1 (Kp) decreases AND endothermic / ∆H(f) = + / positive
+M2 reaction favours formation of reactants / hydrogen and iodine OR (product) yield / partial pressure of HI
+decreases / equilibrium shifts to the left
+OR
+option 2 which realises that ∆Hreaction is in fact exothermic (using bond energy data in Data Booklet)
+M1 (Kp) increases AND exothermic / ∆H(f) = + / negative
+M2 reaction favours formation of products / hydrogen iodide yield increases / partial pressure of HI increases / equilibrium
+shifts to the right
+
+页图  pages/w21_22/qp02.png  pages/w21_22/qp03.png  pages/w21_22/ms05.png
+
+────────────────────────────────────────────────────────────────────
+w21_22/Q1(d)(i)  |  9701/22 O/N 2021 Q1(d)(i)  |  1 分
+考纲  6.1
+考法  四HI加一氧生成两碘两水
+
+[共用条件 · QP 2, 4]
+1 Hydrogen iodide, HI, is a colourless gas at room temperature.
+(d) HI reacts with oxygen to form iodine and water.
+
+[QP 4]
+(i) Construct an equation for the reaction of HI with oxygen.
+… [1]
+
+[P2 评分标准 · MS 5]
+1(d)(i) 4HI + O2 → 2I2 + 2H2O 〔1〕
+
+页图  pages/w21_22/qp02.png  pages/w21_22/qp04.png  pages/w21_22/ms05.png
+
+────────────────────────────────────────────────────────────────────
+w21_22/Q1(d)(ii)  |  9701/22 O/N 2021 Q1(d)(ii)  |  2 分
+考纲  6.1
+考法  碘负一升零被氧化，氧零降负二被还原
+
+[共用条件 · QP 2, 4]
+1 Hydrogen iodide, HI, is a colourless gas at room temperature.
+(d) HI reacts with oxygen to form iodine and water.
+
+[QP 4]
+(ii) Explain, with reference to oxidation numbers, why this reaction is a redox reaction.
+… [2]
+
+[P2 评分标准 · MS 6]
+1(d)(ii) M1 I / iodine (increases) oxidation number –1 → 0 so oxidation / is oxidised 〔2〕
+OR
+HI / is oxidised as I (increases) oxidation number –1 → 0
+M2 O (decreases) oxidation number 0 → –2 so reduction / is reduced
+
+页图  pages/w21_22/qp02.png  pages/w21_22/qp04.png  pages/w21_22/ms06.png
+
+────────────────────────────────────────────────────────────────────
+w21_22/Q1(e)  |  9701/22 O/N 2021 Q1(e)  |  2 分
+考纲  4.1
+考法  恒温密闭体系气体摩尔数增加升压
+
+[共用条件 · QP 2]
+1 Hydrogen iodide, HI, is a colourless gas at room temperature.
+
+[QP 4]
+(e) HI(g) can also be formed by the reaction of I₂(g) with hydrazine, N₂H₄(g).
+2I₂(g) + N₂H₄(g) → 4HI(g) + N₂(g)
+State the change in pressure that would occur when 2 mol I₂(g) fully reacts with 1 mol N₂H₄(g)
+in a sealed container at constant temperature. Explain your answer.
+… [2]
+
+[P2 评分标准 · MS 6]
+1(e) M1 pressure increases 〔2〕
+M2 (pressure goes up as) number of moles/molecules increases in ratio 3 (gas) reactants to 5 (gas) products
+OR
+pressure is (directly) proportional to number of moles/molecules
+
+页图  pages/w21_22/qp02.png  pages/w21_22/qp04.png  pages/w21_22/ms06.png
+
+────────────────────────────────────────────────────────────────────
+w21_22/Q1(f)(i)  |  9701/22 O/N 2021 Q1(f)(i)  |  2 分
+考纲  3.7
+考法  三碘化磷点叉保留磷孤对
+
+[共用条件 · QP 2, 5]
+1 Hydrogen iodide, HI, is a colourless gas at room temperature.
+(f) In the laboratory, HI(aq) can be formed in a two-step process.
+step 1 3I₂(s) + 2P(s) → 2PI₃(s)
+step 2 PI₃(s) + 3H₂O(l) → H₃PO₃(aq) + 3HI(aq)
+
+[QP 5]
+(i) Draw a ‘dot-and-cross’ diagram of a PI₃ molecule.
+[2]
+
+[P2 评分标准 · MS 6]
+1(f)(i) 〔2〕
+M1 correct bonding pairs
+M2 correct number of remaining outer electrons on each atom
+
+页图  pages/w21_22/qp02.png  pages/w21_22/qp05.png  pages/w21_22/ms06.png
+
+────────────────────────────────────────────────────────────────────
+w21_22/Q1(f)(ii)  |  9701/22 O/N 2021 Q1(f)(ii)  |  1 分
+考纲  9.3
+考法  三碘化磷遇水生成氢碘酸
+
+[共用条件 · QP 2, 5]
+1 Hydrogen iodide, HI, is a colourless gas at room temperature.
+(f) In the laboratory, HI(aq) can be formed in a two-step process.
+step 1 3I₂(s) + 2P(s) → 2PI₃(s)
+step 2 PI₃(s) + 3H₂O(l) → H₃PO₃(aq) + 3HI(aq)
+
+[QP 5]
+(ii) Name the type of reaction in step 2.
+… [1]
+
+[P2 评分标准 · MS 6]
+1(f)(ii) hydrolysis 〔1〕
+
+页图  pages/w21_22/qp02.png  pages/w21_22/qp05.png  pages/w21_22/ms06.png
+
+────────────────────────────────────────────────────────────────────
+w21_22/Q1(f)(iii)  |  9701/22 O/N 2021 Q1(f)(iii)  |  2 分
+考纲  7.2
+考法  强酸为水中完全电离的质子供体
+
+[共用条件 · QP 2, 5]
+1 Hydrogen iodide, HI, is a colourless gas at room temperature.
+(f) In the laboratory, HI(aq) can be formed in a two-step process.
+step 1 3I₂(s) + 2P(s) → 2PI₃(s)
+step 2 PI₃(s) + 3H₂O(l) → H₃PO₃(aq) + 3HI(aq)
+
+[QP 5]
+(iii) H₃PO₃(aq) and HI(aq) are both strong Brønsted–Lowry acids.
+Give the meaning of the term strong Brønsted–Lowry acid.
+… [2]
+
+[P2 评分标准 · MS 6]
+1(f)(iii) proton donor / H⁺ donor 〔2〕
+fully dissociates / fully ionises
+
+页图  pages/w21_22/qp02.png  pages/w21_22/qp05.png  pages/w21_22/ms06.png
+
+────────────────────────────────────────────────────────────────────
+w21_22/Q1(f)(iv)  |  9701/22 O/N 2021 Q1(f)(iv)  |  1 分
+考纲  7.2
+考法  亚磷酸失一个质子的共轭碱为H₂PO₃⁻
+
+[共用条件 · QP 2, 5]
+1 Hydrogen iodide, HI, is a colourless gas at room temperature.
+(f) In the laboratory, HI(aq) can be formed in a two-step process.
+step 1 3I₂(s) + 2P(s) → 2PI₃(s)
+step 2 PI₃(s) + 3H₂O(l) → H₃PO₃(aq) + 3HI(aq)
+
+[QP 5]
+(iv) Give the formula of the conjugate base of H₃PO₃.
+… [1]
+
+[P2 评分标准 · MS 6]
+1(f)(iv) H2PO3– 〔1〕
+
+页图  pages/w21_22/qp02.png  pages/w21_22/qp05.png  pages/w21_22/ms06.png
+
+────────────────────────────────────────────────────────────────────
+w21_22/Q1(g)(i)  |  9701/22 O/N 2021 Q1(g)(i)  |  2 分
+考纲  14.2
+考法  仲碳正离子更稳定主产物为2-碘丙烷
+
+[共用条件 · QP 2, 6]
+1 Hydrogen iodide, HI, is a colourless gas at room temperature.
+(g) HI(g) reacts with propene, CH₃CH=CH₂(g) to form a mixture of 1-iodopropane and
+2-iodopropane.
+
+[QP 6]
+(i) Identify which of 1-iodopropane and 2-iodopropane is the major product of this reaction.
+Explain your answer.
+… [2]
+
+[P2 评分标准 · MS 6]
+1(g)(i) M1 2-iodopropane – formed from a (more) stable (secondary) (carbo)cation/intermediate 〔2〕
+M2 (because of) greater (positive) inductive effect / (+)I of two alkyl groups
+OR
+(because of positive) inductive effect / (+)I of more R / more methyl / more alkyl groups
+
+页图  pages/w21_22/qp02.png  pages/w21_22/qp06.png  pages/w21_22/ms06.png
+
+────────────────────────────────────────────────────────────────────
+w21_22/Q1(g)(ii)  |  9701/22 O/N 2021 Q1(g)(ii)  |  3 分
+考纲  14.2
+考法  烯键弯箭指氢，氢碘键移向碘，再由碘离子进攻正碳
+
+[共用条件 · QP 2, 6]
+1 Hydrogen iodide, HI, is a colourless gas at room temperature.
+(g) HI(g) reacts with propene, CH₃CH=CH₂(g) to form a mixture of 1-iodopropane and
+2-iodopropane.
+
+[QP 6]
+(ii) Complete the diagram to show the mechanism of the reaction between HI and CH₃CH=CH₂
+that forms the major product identified in (g)(i).
+Include curly arrows, lone pairs of electrons and charges as necessary.
+H₃C H
+C C
+H H
+H I
++ –
+[3]
+
+[P2 评分标准 · MS 7]
+1(g)(ii) 〔3〕
+M1 curly arrow from = of C=C to H AND curly arrow from bond of H—I to I
+M2 curly arrow from lone pair of I⁻ to C⁽⁺⁾ of their intermediate
+M3 correct carbocation AND product for 2-iodopropane
+
+页图  pages/w21_22/qp02.png  pages/w21_22/qp06.png  pages/w21_22/ms07.png
+
+────────────────────────────────────────────────────────────────────
+w21_22/Q2(a)(i)  |  9701/22 O/N 2021 Q2(a)(i)  |  1 分
+考纲  9.1
+考法  钠镁铝金属键，硅至氯原子间共价键
+
+[共用条件 · QP 7]
+2 (a) Table 1 gives physical data for some of the Period 3 elements.
+Table 1
+atomic number, Z 11 12 13 14 15 16 17
+bonding present in element M C
+first ionisation energy / kJ mol⁻¹ 494 736 577 786 1060 1000 1260
+maximum oxidation number +7
+anionic radius / nm – – – 0.271 0.212 0.184 0.181
+
+[QP 7]
+(i) Complete the row in the table labelled ‘bonding present in element’.
+Use C = covalent, I = ionic, M = metallic, as appropriate. [1]
+
+[P2 评分标准 · MS 8]
+2(a)(i) M M M C C C C 〔1〕
+
+页图  pages/w21_22/qp07.png  pages/w21_22/ms08.png
+
+────────────────────────────────────────────────────────────────────
+w21_22/Q2(a)(ii)  |  9701/22 O/N 2021 Q2(a)(ii)  |  2 分
+考纲  1.4
+考法  钠至氯屏蔽相似核电荷增大故第一电离能升高
+
+[共用条件 · QP 7]
+2 (a) Table 1 gives physical data for some of the Period 3 elements.
+Table 1
+atomic number, Z 11 12 13 14 15 16 17
+bonding present in element M C
+first ionisation energy / kJ mol⁻¹ 494 736 577 786 1060 1000 1260
+maximum oxidation number +7
+anionic radius / nm – – – 0.271 0.212 0.184 0.181
+
+[QP 7]
+(ii) Explain the difference between the first ionisation energies of the elements with atomic
+numbers 11 and 17.
+… [2]
+
+[P2 评分标准 · MS 8]
+2(a)(ii) All 3 points correct scores two marks 〔2〕
+Any 2 points scores one mark
+• nuclear charge increases OR increasing proton number
+e.g. 17 / Cl has a greater nuclear charge
+• describe the similarity in shielding between the two elements
+e.g. they have almost the same shielding
+• describe the overall effect in terms of greater nuclear attraction for (outer) electrons
+e.g. (outer) electrons are attracted more (strongly) to the nucleus
+
+页图  pages/w21_22/qp07.png  pages/w21_22/ms08.png
+
+────────────────────────────────────────────────────────────────────
+w21_22/Q2(a)(iii)  |  9701/22 O/N 2021 Q2(a)(iii)  |  2 分
+考纲  1.4
+考法  硫3p成对排斥使第一电离能低于半满磷
+
+[共用条件 · QP 7]
+2 (a) Table 1 gives physical data for some of the Period 3 elements.
+Table 1
+atomic number, Z 11 12 13 14 15 16 17
+bonding present in element M C
+first ionisation energy / kJ mol⁻¹ 494 736 577 786 1060 1000 1260
+maximum oxidation number +7
+anionic radius / nm – – – 0.271 0.212 0.184 0.181
+
+[QP 7]
+(iii) Explain the difference between the first ionisation energies of the elements with atomic
+numbers 15 and 16.
+… [2]
+
+[P2 评分标准 · MS 8]
+2(a)(iii) M1 describes the difference between 1st IE of elements 15 and 16 (P and S) in terms of either: 〔2〕
+spin-pair repulsion (in element 16 / S) OR electron pair repulsion (in element 16 / S)
+M2 describes the location of the electron pair in the (3)p orbital which repel each other
+
+页图  pages/w21_22/qp07.png  pages/w21_22/ms08.png
+
+────────────────────────────────────────────────────────────────────
+w21_22/Q2(a)(iv)  |  9701/22 O/N 2021 Q2(a)(iv)  |  1 分
+考纲  9.2
+考法  按价电子数补最高氧化数
+
+[共用条件 · QP 7]
+2 (a) Table 1 gives physical data for some of the Period 3 elements.
+Table 1
+atomic number, Z 11 12 13 14 15 16 17
+bonding present in element M C
+first ionisation energy / kJ mol⁻¹ 494 736 577 786 1060 1000 1260
+maximum oxidation number +7
+anionic radius / nm – – – 0.271 0.212 0.184 0.181
+
+[QP 7]
+(iv) Complete the row in the table labelled ‘maximum oxidation number’. [1]
+
+[P2 评分标准 · MS 8]
+2(a)(iv) (+)1 (+)2 (+)3 (+)4 (+)5 (+)6 〔1〕
+
+页图  pages/w21_22/qp07.png  pages/w21_22/ms08.png
+
+────────────────────────────────────────────────────────────────────
+w21_22/Q2(a)(v)  |  9701/22 O/N 2021 Q2(a)(v)  |  2 分
+考纲  9.1
+考法  等电子阴离子从磷到氯核电荷增大半径减小
+
+[共用条件 · QP 7]
+2 (a) Table 1 gives physical data for some of the Period 3 elements.
+Table 1
+atomic number, Z 11 12 13 14 15 16 17
+bonding present in element M C
+first ionisation energy / kJ mol⁻¹ 494 736 577 786 1060 1000 1260
+maximum oxidation number +7
+anionic radius / nm – – – 0.271 0.212 0.184 0.181
+
+[QP 7]
+(v) Explain the variation in anionic radius for the elements with atomic numbers 14 to 17.
+… [2]
+
+[P2 评分标准 · MS 8]
+2(a)(v) M1 (anions have) same number of electrons (but increasing proton number) 〔2〕
+M2 increasing proton number / nuclear charge AND increasing attraction of nucleus for (outer) electrons
+OR
+(outer) electrons attracted more (strongly) to the nucleus AND because of increasing proton number / nuclear charge
+
+页图  pages/w21_22/qp07.png  pages/w21_22/ms08.png
+
+────────────────────────────────────────────────────────────────────
+w21_22/Q2(b)  |  9701/22 O/N 2021 Q2(b)  |  2 分
+考纲  9.1
+考法  熔点图硅最高磷骤降硫回升氯最低
+
+[QP 8]
+(b) Use the axes to sketch a graph that shows the trend in melting points of the elements with
+atomic numbers 11 to 17.
+melting point
+of element
+11 12 13 14 15 16 17
+atomic number, Z
+[2]
+
+[P2 评分标准 · MS 8]
+2(b) 〔2〕
+[答案为图示，见下方 MS 页图。]
+
+页图  pages/w21_22/qp08.png  pages/w21_22/ms08.png
+
+────────────────────────────────────────────────────────────────────
+w21_22/Q2(c)  |  9701/22 O/N 2021 Q2(c)  |  3 分
+考纲  9.3
+考法  从周期表邻近数据估计密度
+
+[QP 8]
+(c) Dmitri Mendeleev published the first Periodic Table in 1869.
+Mendeleev used his knowledge of chemical periodicity to propose the properties of gallium,
+₃₁Ga, a Group 13 element.
+Table 2 gives some chemical and physical data of elements in Group 13.
+Table 2
+element density boiling point cationic radius
+/ g cm⁻³ / K / nm
+₅B 2.34 3930 0.020
+₁₃Al 2470 0.050
+₃₁Ga 5.91 2400
+₄₉In 7.30 0.081
+₈₁Tl 11.8 1460 0.095
+Complete the table by predicting values for the missing data. [3]
+
+[P2 评分标准 · MS 9]
+2(c) M1 density of 13Al: value within range 2.5–5.0 (g cm⁻³) 〔3〕
+M2 cationic radius of 31Ga: value within range 0.055–0.075 (nm)
+M3 boiling point of 49In: value within range 1500–2300 (K)
+
+页图  pages/w21_22/qp08.png  pages/w21_22/ms09.png
+
+────────────────────────────────────────────────────────────────────
+w21_22/Q2(d)(i)  |  9701/22 O/N 2021 Q2(d)(i)  |  1 分
+考纲  9.3
+考法  类比铝推三价铟氯化物InCl₃
+
+[共用条件 · QP 9]
+(d) Indium and aluminium are elements in Group 13 of the Periodic Table.
+Indium has very similar chemical properties to aluminium.
+● Indium reacts vigorously with hydrochloric acid to form a colourless gas and a salt in
+solution.
+● Indium oxide, In₂O₃, is amphoteric.
+● Gaseous indium bromide has the formula In₂Br₆. This molecule contains coordinate bonds.
+
+[QP 9]
+(i) Identify the formula of the salt formed when indium reacts with hydrochloric acid.
+… [1]
+
+[P2 评分标准 · MS 9]
+2(d)(i) InCl3 〔1〕
+
+页图  pages/w21_22/qp09.png  pages/w21_22/ms09.png
+
+────────────────────────────────────────────────────────────────────
+w21_22/Q2(d)(ii)  |  9701/22 O/N 2021 Q2(d)(ii)  |  1 分
+考纲  9.3
+考法  氧化铟与两烧碱三水生成两份NaIn(OH)₄
+
+[共用条件 · QP 9]
+(d) Indium and aluminium are elements in Group 13 of the Periodic Table.
+Indium has very similar chemical properties to aluminium.
+● Indium reacts vigorously with hydrochloric acid to form a colourless gas and a salt in
+solution.
+● Indium oxide, In₂O₃, is amphoteric.
+● Gaseous indium bromide has the formula In₂Br₆. This molecule contains coordinate bonds.
+
+[QP 9]
+(ii) Construct an equation for the reaction of In₂O₃ with excess aqueous NaOH.
+… [1]
+
+[P2 评分标准 · MS 9]
+2(d)(ii) In2O3 + 2NaOH + 3H2O → 2NaIn(OH)4 〔1〕
+
+页图  pages/w21_22/qp09.png  pages/w21_22/ms09.png
+
+────────────────────────────────────────────────────────────────────
+w21_22/Q2(d)(iii)  |  9701/22 O/N 2021 Q2(d)(iii)  |  2 分
+考纲  3.4
+考法  二聚溴化铟桥溴供电子成配位键
+
+[共用条件 · QP 9]
+(d) Indium and aluminium are elements in Group 13 of the Periodic Table.
+Indium has very similar chemical properties to aluminium.
+● Indium reacts vigorously with hydrochloric acid to form a colourless gas and a salt in
+solution.
+● Indium oxide, In₂O₃, is amphoteric.
+● Gaseous indium bromide has the formula In₂Br₆. This molecule contains coordinate bonds.
+
+[QP 9]
+(iii) Draw a diagram that clearly shows the types of bond present in In₂Br₆(g).
+[2]
+
+[P2 评分标准 · MS 9]
+2(d)(iii) 〔2〕
+M1 correct connectivity of In2Br6
+M2 showing the two correct dative covalent bonds
+
+页图  pages/w21_22/qp09.png  pages/w21_22/ms09.png
+
+────────────────────────────────────────────────────────────────────
+w21_22/Q3(a)  |  9701/22 O/N 2021 Q3(a)  |  1 分
+考纲  13.1
+考法  双键选入主链命名2,3-二甲基丁-2-烯
+
+[共用条件 · QP 10]
+3 Compound T is an isomer of C₆H₁₂.
+T
+
+[QP 10]
+(a) Name T.
+… [1]
+
+[P2 评分标准 · MS 10]
+3(a) (2,3-)dimethylbut-2-ene 〔1〕
+
+页图  pages/w21_22/qp10.png  pages/w21_22/ms10.png
+
+────────────────────────────────────────────────────────────────────
+w21_22/Q3(b)  |  9701/22 O/N 2021 Q3(b)  |  1 分
+考纲  13.4
+考法  改画己-2-烯，双键两端各连两种不同基团
+
+[共用条件 · QP 10]
+3 Compound T is an isomer of C₆H₁₂.
+T
+
+[QP 10]
+(b) Draw the skeletal formula of a structural isomer of T that shows cis-trans (geometrical)
+isomerism.
+[1]
+
+[P2 评分标准 · MS 10]
+3(b) 〔1〕
+OR
+OR OR
+
+页图  pages/w21_22/qp10.png  pages/w21_22/ms10.png
+
+────────────────────────────────────────────────────────────────────
+w21_22/Q3(c)(i)  |  9701/22 O/N 2021 Q3(c)(i)  |  1 分
+考纲  13.3
+考法  两未杂化p轨道侧向重叠画出上下π电子云
+
+[共用条件 · QP 10]
+3 Compound T is an isomer of C₆H₁₂.
+T
+(c) Each carbon atom in T forms a sigma (σ) bond to at least one other carbon atom, as shown.
+H₃C CH₃
+C C
+H₃C CH₃
+
+[QP 10]
+(i) On the diagram, draw the orbitals that represent the pi (π) bond that is also present in T.
+[1]
+
+[P2 评分标准 · MS 10]
+3(c)(i) 〔1〕
+[答案为图示，见下方 MS 页图。]
+
+页图  pages/w21_22/qp10.png  pages/w21_22/ms10.png
+
+────────────────────────────────────────────────────────────────────
+w21_22/Q3(c)(ii)  |  9701/22 O/N 2021 Q3(c)(ii)  |  1 分
+考纲  13.3
+考法  碳碳双键两端碳均为sp²杂化
+
+[共用条件 · QP 10]
+3 Compound T is an isomer of C₆H₁₂.
+T
+(c) Each carbon atom in T forms a sigma (σ) bond to at least one other carbon atom, as shown.
+H₃C CH₃
+C C
+H₃C CH₃
+
+[QP 10]
+(ii) State the hybridisation of the two carbon atoms between which the pi (π) bond forms.
+… [1]
+
+[P2 评分标准 · MS 10]
+3(c)(ii) sp² 〔1〕
+
+页图  pages/w21_22/qp10.png  pages/w21_22/ms10.png
+
+────────────────────────────────────────────────────────────────────
+w21_22/Q3(d)(i)  |  9701/22 O/N 2021 Q3(d)(i)  |  1 分
+考纲  14.2
+考法  冷稀酸性高锰酸盐制邻二醇
+
+[共用条件 · QP 10]
+3 Compound T is an isomer of C₆H₁₂.
+T
+(d) A reaction scheme starting with T is shown. Reaction 2 occurs in the presence of a catalyst;
+knowledge of the mechanism for this reaction is not required.
+T U V
+reaction 1 HO OH reaction 2
+O
+catalyst
+
+[QP 10]
+(i) Give the reagent(s) and conditions for reaction 1.
+… [1]
+
+[P2 评分标准 · MS 10]
+3(d)(i) cold dilute acidified potassium manganate(VII) 〔1〕
+
+页图  pages/w21_22/qp10.png  pages/w21_22/ms10.png
+
+────────────────────────────────────────────────────────────────────
+w21_22/Q3(d)(ii)  |  9701/22 O/N 2021 Q3(d)(ii)  |  2 分
+考纲  17.1
+考法  羰基试剂沉淀辨酮和二醇
+
+[共用条件 · QP 10]
+3 Compound T is an isomer of C₆H₁₂.
+T
+(d) A reaction scheme starting with T is shown. Reaction 2 occurs in the presence of a catalyst;
+knowledge of the mechanism for this reaction is not required.
+T U V
+reaction 1 HO OH reaction 2
+O
+catalyst
+
+[QP 11]
+(ii) State and explain how 2,4-dinitrophenylhydrazine (2,4-DNPH) can be used to detect the
+presence of V as a product of reaction 2.
+… [2]
+
+[P2 评分标准 · MS 10]
+3(d)(ii) M1 (2,4-DNPH will produce a) red / orange / yellow precipitate 〔2〕
+M2 V has a carbonyl group
+
+页图  pages/w21_22/qp10.png  pages/w21_22/qp11.png  pages/w21_22/ms10.png
+
+────────────────────────────────────────────────────────────────────
+w21_22/Q3(d)(iii)  |  9701/22 O/N 2021 Q3(d)(iii)  |  2 分
+考纲  22.1
+考法  碳氧单键等红外峰监测转化
+
+[共用条件 · QP 10]
+3 Compound T is an isomer of C₆H₁₂.
+T
+(d) A reaction scheme starting with T is shown. Reaction 2 occurs in the presence of a catalyst;
+knowledge of the mechanism for this reaction is not required.
+T U V
+reaction 1 HO OH reaction 2
+O
+catalyst
+
+[QP 11]
+(iii) The progress of reaction 2 can be monitored by infrared spectroscopy.
+The absorption caused by O–H bonds is always present because water is used as a
+solvent.
+Identify two absorptions, and the bonds responsible for these absorptions, whose
+appearance will change significantly during the reaction.
+1 …
+2 …
+[2]
+
+[P2 评分标准 · MS 10]
+3(d)(iii) M1 C—O in range 1040–1300 (cm⁻¹) 〔2〕
+M2 C=O in range 1670–1740 (cm⁻¹)
+
+页图  pages/w21_22/qp10.png  pages/w21_22/qp11.png  pages/w21_22/ms10.png
+
+────────────────────────────────────────────────────────────────────
+w21_22/Q3(e)(i)  |  9701/22 O/N 2021 Q3(e)(i)  |  1 分
+考纲  17.1
+考法  碘仿阳性观察黄色沉淀
+
+[共用条件 · QP 10, 11]
+3 Compound T is an isomer of C₆H₁₂.
+T
+(e) V is used in a wide range of organic reactions.
+Some reactions of V are shown.
+V W
+reaction 3
+O O
+alkaline
+aqueous I₂ O–
+reaction 4 NaBH₄
+X Y
+reaction 5 reaction 6
+OH Z
+dehydration addition
+polymerisation
+
+[QP 11]
+(i) V and W are colourless and soluble in water.
+State what you would observe in reaction 3.
+… [1]
+
+[P2 评分标准 · MS 10]
+3(e)(i) yellow precipitate 〔1〕
+
+页图  pages/w21_22/qp10.png  pages/w21_22/qp11.png  pages/w21_22/ms10.png
+
+────────────────────────────────────────────────────────────────────
+w21_22/Q3(e)(ii)  |  9701/22 O/N 2021 Q3(e)(ii)  |  1 分
+考纲  6.1
+考法  碘仿反应中碘单质得电子被还原
+
+[共用条件 · QP 10, 11]
+3 Compound T is an isomer of C₆H₁₂.
+T
+(e) V is used in a wide range of organic reactions.
+Some reactions of V are shown.
+V W
+reaction 3
+O O
+alkaline
+aqueous I₂ O–
+reaction 4 NaBH₄
+X Y
+reaction 5 reaction 6
+OH Z
+dehydration addition
+polymerisation
+
+[QP 12]
+(ii) Reaction 3 is a redox reaction.
+Identify which of the reactants is reduced in this reaction.
+… [1]
+
+[P2 评分标准 · MS 10]
+3(e)(ii) Iodine / I₂ 〔1〕
+
+页图  pages/w21_22/qp10.png  pages/w21_22/qp11.png  pages/w21_22/qp12.png  pages/w21_22/ms10.png
+
+────────────────────────────────────────────────────────────────────
+w21_22/Q3(e)(iii)  |  9701/22 O/N 2021 Q3(e)(iii)  |  1 分
+考纲  17.1
+考法  六碳羰基物加两份[H]得C₆H₁₄O
+
+[共用条件 · QP 10, 11]
+3 Compound T is an isomer of C₆H₁₂.
+T
+(e) V is used in a wide range of organic reactions.
+Some reactions of V are shown.
+V W
+reaction 3
+O O
+alkaline
+aqueous I₂ O–
+reaction 4 NaBH₄
+X Y
+reaction 5 reaction 6
+OH Z
+dehydration addition
+polymerisation
+
+[QP 12]
+(iii) Construct an equation for reaction 4.
+Use [H] in the equation to represent an atom of hydrogen from NaBH₄.
+C₆H₁₂O + … [1]
+
+[P2 评分标准 · MS 10]
+3(e)(iii) C6H12O + 2[H] → C6H14O 〔1〕
+
+页图  pages/w21_22/qp10.png  pages/w21_22/qp11.png  pages/w21_22/qp12.png  pages/w21_22/ms10.png
+
+────────────────────────────────────────────────────────────────────
+w21_22/Q3(e)(iv)  |  9701/22 O/N 2021 Q3(e)(iv)  |  2 分
+考纲  13.4
+考法  手性醇两种对映体楔线式
+
+[共用条件 · QP 10, 11]
+3 Compound T is an isomer of C₆H₁₂.
+T
+(e) V is used in a wide range of organic reactions.
+Some reactions of V are shown.
+V W
+reaction 3
+O O
+alkaline
+aqueous I₂ O–
+reaction 4 NaBH₄
+X Y
+reaction 5 reaction 6
+OH Z
+dehydration addition
+polymerisation
+
+[QP 12]
+(iv) X is a mixture of two optical isomers.
+Draw the two optical isomers in the boxes provided.
+[2]
+
+[P2 评分标准 · MS 11]
+3(e)(iv) Draw two optical isomers of X. 〔1〕
+eg
+〔1〕
+OR
+M1 One correct 3-dimensional representation of X
+M2 3-d structure which represents the enantiomer of their X
+
+页图  pages/w21_22/qp10.png  pages/w21_22/qp11.png  pages/w21_22/qp12.png  pages/w21_22/ms11.png
+
+────────────────────────────────────────────────────────────────────
+w21_22/Q3(e)(v)  |  9701/22 O/N 2021 Q3(e)(v)  |  1 分
+考纲  16.1
+考法  浓酸加热使醇脱水制烯烃
+
+[共用条件 · QP 10, 11]
+3 Compound T is an isomer of C₆H₁₂.
+T
+(e) V is used in a wide range of organic reactions.
+Some reactions of V are shown.
+V W
+reaction 3
+O O
+alkaline
+aqueous I₂ O–
+reaction 4 NaBH₄
+X Y
+reaction 5 reaction 6
+OH Z
+dehydration addition
+polymerisation
+
+[QP 12]
+(v) Both optical isomers of X can be dehydrated to form a single product, Y.
+Give the reagent(s) and conditions required for reaction 5.
+… [1]
+
+[P2 评分标准 · MS 11]
+3(e)(v) heat AND concentrated H2SO4 / concentrated H3PO4 / concentrated sulfuric [(VI)] acid / concentrated phosphoric[(V)] acid 〔1〕
+
+页图  pages/w21_22/qp10.png  pages/w21_22/qp11.png  pages/w21_22/qp12.png  pages/w21_22/ms11.png
+
+────────────────────────────────────────────────────────────────────
+w21_22/Q3(e)(vi)  |  9701/22 O/N 2021 Q3(e)(vi)  |  1 分
+考纲  20.1
+考法  支链烯开双键画聚合重复单元
+
+[共用条件 · QP 10, 11]
+3 Compound T is an isomer of C₆H₁₂.
+T
+(e) V is used in a wide range of organic reactions.
+Some reactions of V are shown.
+V W
+reaction 3
+O O
+alkaline
+aqueous I₂ O–
+reaction 4 NaBH₄
+X Y
+reaction 5 reaction 6
+OH Z
+dehydration addition
+polymerisation
+
+[QP 12]
+(vi) Y can form an addition polymer Z.
+Draw one repeat unit of Z.
+[1]
+
+[P2 评分标准 · MS 11]
+3(e)(vi) 〔1〕
+OR
+
+页图  pages/w21_22/qp10.png  pages/w21_22/qp11.png  pages/w21_22/qp12.png  pages/w21_22/ms11.png
+
+────────────────────────────────────────────────────────────────────
+w21_22/Q3(e)(vii)  |  9701/22 O/N 2021 Q3(e)(vii)  |  1 分
+考纲  8.2
+考法  活化能高解释反应未进行
+
+[共用条件 · QP 10, 11]
+3 Compound T is an isomer of C₆H₁₂.
+T
+(e) V is used in a wide range of organic reactions.
+Some reactions of V are shown.
+V W
+reaction 3
+O O
+alkaline
+aqueous I₂ O–
+reaction 4 NaBH₄
+X Y
+reaction 5 reaction 6
+OH Z
+dehydration addition
+polymerisation
+
+[QP 12]
+(vii) Reaction 6 does not proceed quickly at room temperature.
+Suggest why this is the case.
+… [1]
+
+[P2 评分标准 · MS 11]
+3(e)(vii) high activation energy 〔1〕
+
+页图  pages/w21_22/qp10.png  pages/w21_22/qp11.png  pages/w21_22/qp12.png  pages/w21_22/ms11.png

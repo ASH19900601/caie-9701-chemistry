@@ -1,0 +1,1055 @@
+9701/21 M/J 2025  |  P2  |  60 marks on QP
+QP  pdf/9701_s25_qp_21.pdf
+MS  pdf/9701_s25_ms_21.pdf
+题卷与 MS 由 PDF 文本层转写。结构式、弯箭头、上下标、分式、图谱及表格位置请核对页图。
+页码从 1 开始。页图路径相对索引根目录。〔数字〕为 MS 分值栏，题面分数保留原印刷值。
+
+────────────────────────────────────────────────────────────────────
+s25_21/Q1(a)(i)  |  9701/21 M/J 2025 Q1(a)(i)  |  1 分
+考纲  4.2
+考法  钠单质为金属键，氧化钠为离子键
+
+[共用条件 · QP 2]
+1 (a) Solid sodium conducts electricity. Sodium oxide conducts electricity when molten but not
+when solid.
+
+[QP 2]
+(i) Name the type of bonding present in sodium and in sodium oxide.
+bonding in sodium …
+bonding in sodium oxide …
+[1]
+
+[P2 评分标准 · MS 7]
+1(a)(i) sodium – metallic 〔1〕
+AND sodium oxide – ionic
+
+页图  pages/s25_21/qp02.png  pages/s25_21/ms07.png
+
+────────────────────────────────────────────────────────────────────
+s25_21/Q1(a)(ii)  |  9701/21 M/J 2025 Q1(a)(ii)  |  1 分
+考纲  3.3
+考法  固态钠靠能在晶格中移动的离域电子导电
+
+[共用条件 · QP 2]
+1 (a) Solid sodium conducts electricity. Sodium oxide conducts electricity when molten but not
+when solid.
+
+[QP 2]
+(ii) Explain how solid sodium conducts electricity.
+… [1]
+
+[P2 评分标准 · MS 7]
+1(a)(ii) delocalised electrons move (through the structure) 〔1〕
+
+页图  pages/s25_21/qp02.png  pages/s25_21/ms07.png
+
+────────────────────────────────────────────────────────────────────
+s25_21/Q1(a)(iii)  |  9701/21 M/J 2025 Q1(a)(iii)  |  1 分
+考纲  3.2
+考法  氧化钠熔化后钠离子和氧离子可自由移动导电
+
+[共用条件 · QP 2]
+1 (a) Solid sodium conducts electricity. Sodium oxide conducts electricity when molten but not
+when solid.
+
+[QP 2]
+(iii) Explain why sodium oxide conducts electricity when molten.
+… [1]
+
+[P2 评分标准 · MS 7]
+1(a)(iii) (sodium and oxide) ions move (through the liquid) 〔1〕
+
+页图  pages/s25_21/qp02.png  pages/s25_21/ms07.png
+
+────────────────────────────────────────────────────────────────────
+s25_21/Q1(b)(i)  |  9701/21 M/J 2025 Q1(b)(i)  |  1 分
+考纲  9.2
+考法  冷水与钠反应配平2Na+2H₂O→2NaOH+H₂
+
+[共用条件 · QP 2]
+(b) Separate samples of sodium and sodium oxide are each added to an excess of cold water.
+
+[QP 2]
+(i) Write an equation for the reaction of sodium with cold water.
+… [1]
+
+[P2 评分标准 · MS 7]
+1(b)(i) 2Na + 2H2O → 2NaOH + H2 〔1〕
+
+页图  pages/s25_21/qp02.png  pages/s25_21/ms07.png
+
+────────────────────────────────────────────────────────────────────
+s25_21/Q1(b)(ii)  |  9701/21 M/J 2025 Q1(b)(ii)  |  1 分
+考纲  9.2
+考法  氧化钠与一份水反应生成两份NaOH
+
+[共用条件 · QP 2]
+(b) Separate samples of sodium and sodium oxide are each added to an excess of cold water.
+
+[QP 2]
+(ii) Write an equation for the reaction of sodium oxide with cold water.
+… [1]
+
+[P2 评分标准 · MS 7]
+1(b)(ii) Na2O + H2O → 2NaOH 〔1〕
+
+页图  pages/s25_21/qp02.png  pages/s25_21/ms07.png
+
+────────────────────────────────────────────────────────────────────
+s25_21/Q1(b)(iii)  |  9701/21 M/J 2025 Q1(b)(iii)  |  2 分
+考纲  9.2
+考法  两种固体都消失得无色液，仅金属钠放气泡
+
+[共用条件 · QP 2]
+(b) Separate samples of sodium and sodium oxide are each added to an excess of cold water.
+
+[QP 2]
+(iii) Complete Table 1.1.
+Do not refer to temperature changes when considering observations for these reactions.
+Table 1.1
+sodium sodium oxide
+one similarity in
+observation on addition
+to cold water
+one difference in
+observation on addition
+to cold water
+[2]
+
+[P2 评分标准 · MS 7]
+1(b)(iii) 〔2〕
+sodium sodium oxide
+one similarity (both) solids disappear
+OR (both produce) colourless solutions
+one difference effervescence no effervescence
+
+页图  pages/s25_21/qp02.png  pages/s25_21/ms07.png
+
+────────────────────────────────────────────────────────────────────
+s25_21/Q1(c)  |  9701/21 M/J 2025 Q1(c)  |  2 分
+考纲  9.2
+考法  钠磷价电子数不同导致氯化物价态差
+
+[QP 3]
+(c) State the oxidation number of the Period 3 elements bonded to Cl in NaCl and PCl₅.
+Explain the difference in the oxidation number.
+… [2]
+
+[P2 评分标准 · MS 7]
+1(c) M1 NaCl +1 AND PCl5 + 5 〔2〕
+M2 Na has only 1 valence (shell) electrons AND P has 5
+
+页图  pages/s25_21/qp03.png  pages/s25_21/ms07.png
+
+────────────────────────────────────────────────────────────────────
+s25_21/Q1(d)  |  9701/21 M/J 2025 Q1(d)  |  2 分
+考纲  9.2 · 4.2
+考法  用氧化物熔点反例否定价态假说
+
+[QP 3]
+(d) Table 1.2 shows melting points of some oxides.
+Table 1.2
+oxide melting point / °C
+SO₂ –73
+H₂O 0
+SO₃ 17
+SiO₂ 1610
+MgO 2852
+Al ₂O₃ 2072
+A student suggests the following hypothesis.
+The higher the oxidation number of the element combined with oxygen,
+the higher the melting point of the oxide.
+Use Table 1.2 to deduce if this hypothesis is true or false or if there is not enough information
+to make a conclusion. Explain your answer.
+… [2]
+
+[P2 评分标准 · MS 7]
+1(d) All three for two marks: 〔2〕
+• false
+• comparison or statement of oxidation number
+• correct link to melting point from their comparison or statement
+
+页图  pages/s25_21/qp03.png  pages/s25_21/ms07.png
+
+────────────────────────────────────────────────────────────────────
+s25_21/Q2(a)  |  9701/21 M/J 2025 Q2(a)  |  1 分
+考纲  1.2
+考法  同位素为质子数相同而中子数不同的原子
+
+[共用条件 · QP 4]
+2 A sample of iron is analysed using a mass spectrometer. The mass spectrum shows three isotopes
+of iron are present in the sample.
+
+[QP 4]
+(a) Define isotopes.
+… [1]
+
+[P2 评分标准 · MS 7]
+2(a) atoms (of an element) with same number of protons and different number of neutrons 〔1〕
+
+页图  pages/s25_21/qp04.png  pages/s25_21/ms07.png
+
+────────────────────────────────────────────────────────────────────
+s25_21/Q2(b)(i)  |  9701/21 M/J 2025 Q2(b)(i)  |  2 分
+考纲  22.2
+考法  质量54、56、57分别乘丰度5.9、91.9、2.2后求和除百
+
+[共用条件 · QP 4]
+2 A sample of iron is analysed using a mass spectrometer. The mass spectrum shows three isotopes
+of iron are present in the sample.
+(b) Fig. 2.1 shows the mass spectrum of the sample of iron.
+100 91.9
+80
+60
+abundance
+/%
+40
+20
+5.9 2.2
+0
+54.0 55.0 56.0 57.0
+m/e
+Fig. 2.1
+
+[QP 4]
+(i) Use Fig. 2.1 to calculate the relative atomic mass, Ar, of iron to one decimal place.
+Show your working.
+Ar of iron = … [2]
+
+[P2 评分标准 · MS 8]
+2(b)(i) M1 method showing each abundance multiplied by m/e value 〔2〕
+• (5.9 × 54) and (91.9 × 56) and (2.2 × 57)
+OR
+• (0.59 × 54) and (9.19 × 56) and (0.22 × 57)
+M2 the three values from M1 expressed as a percentage and added together correctly with final answer to 1 d.p
+5.9 91.9 2.2
+×54+ ×56+ ×57 =55.9
+100 100 100
+
+页图  pages/s25_21/qp04.png  pages/s25_21/ms08.png
+
+────────────────────────────────────────────────────────────────────
+s25_21/Q2(b)(ii)  |  9701/21 M/J 2025 Q2(b)(ii)  |  2 分
+考纲  1.1
+考法  铁原子质子数与核子数区分
+
+[共用条件 · QP 4]
+2 A sample of iron is analysed using a mass spectrometer. The mass spectrum shows three isotopes
+of iron are present in the sample.
+(b) Fig. 2.1 shows the mass spectrum of the sample of iron.
+100 91.9
+80
+60
+abundance
+/%
+40
+20
+5.9 2.2
+0
+54.0 55.0 56.0 57.0
+m/e
+Fig. 2.1
+
+[QP 5]
+(ii) Complete Table 2.1 to show the number of protons and nucleons in one atom of ⁵⁶Fe.
+Table 2.1
+particle number of particles in one atom of ⁵⁶Fe
+protons
+nucleons
+[2]
+
+[P2 评分标准 · MS 8]
+2(b)(ii) 〔2〕
+particle number of particles in one atom of ⁵⁶Fe
+protons 26
+nucleons 56
+
+页图  pages/s25_21/qp04.png  pages/s25_21/qp05.png  pages/s25_21/ms08.png
+
+────────────────────────────────────────────────────────────────────
+s25_21/Q2(c)  |  9701/21 M/J 2025 Q2(c)  |  1 分
+考纲  1.3
+考法  铁第三层成对电子要计三个亚层
+
+[共用条件 · QP 4]
+2 A sample of iron is analysed using a mass spectrometer. The mass spectrum shows three isotopes
+of iron are present in the sample.
+
+[QP 5]
+(c) Deduce the number of pairs of electrons in the shell with principal quantum number n = 3 in
+an Fe atom.
+number of pairs of electrons … [1]
+
+[P2 评分标准 · MS 8]
+2(c) 5 〔1〕
+
+页图  pages/s25_21/qp04.png  pages/s25_21/qp05.png  pages/s25_21/ms08.png
+
+────────────────────────────────────────────────────────────────────
+s25_21/Q2(d)  |  9701/21 M/J 2025 Q2(d)  |  1 分
+考纲  1.4
+考法  铁首电离式Fe(g)→Fe⁺(g)+e⁻
+
+[共用条件 · QP 4]
+2 A sample of iron is analysed using a mass spectrometer. The mass spectrum shows three isotopes
+of iron are present in the sample.
+
+[QP 5]
+(d) Write an equation to represent the first ionisation energy of iron.
+… [1]
+
+[P2 评分标准 · MS 8]
+2(d) Fe(g) → Fe⁺(g) + e⁽⁻⁾ 〔1〕
+
+页图  pages/s25_21/qp04.png  pages/s25_21/qp05.png  pages/s25_21/ms08.png
+
+────────────────────────────────────────────────────────────────────
+s25_21/Q2(e)  |  9701/21 M/J 2025 Q2(e)  |  4 分
+考纲  1.4
+考法  铁同位素核电荷及排布屏蔽相同，外层受力与电离能相同
+
+[共用条件 · QP 4]
+2 A sample of iron is analysed using a mass spectrometer. The mass spectrum shows three isotopes
+of iron are present in the sample.
+
+[QP 5]
+(e) Suggest how the value for the first ionisation energy of ⁵⁴Fe compares to the first ionisation
+energy of ⁵⁶Fe. Explain your answer in terms of the factors that affect ionisation energy.
+… [4]
+
+[P2 评分标准 · MS 8]
+2(e) M1 same electronic configuration OR same shielding 〔4〕
+M2 same number of protons OR same nuclear charge
+M3 so same nuclear attraction to outer shell electron
+M4 no change / will not be affected
+
+页图  pages/s25_21/qp04.png  pages/s25_21/qp05.png  pages/s25_21/ms08.png
+
+────────────────────────────────────────────────────────────────────
+s25_21/Q3(a)(i)  |  9701/21 M/J 2025 Q3(a)(i)  |  2 分
+考纲  8.2
+考法  高温曲线从原点出发，峰低且右移，面积不变
+
+[共用条件 · QP 6]
+3 (a) Hexene reacts with hydrogen gas to produce hexane.
+reaction 1 C₆H₁₂(l) + H₂(g) → C₆H₁₄(l)
+Fig. 3.1 shows the distribution of energies of H₂(g) molecules at temperature T.
+number of
+molecules
+EA
+energy
+Fig. 3.1
+
+[QP 6]
+(i) Sketch on Fig. 3.1 the shape of the curve for the same sample of H₂(g) molecules when
+the temperature is increased. [2]
+
+[P2 评分标准 · MS 9]
+3(a)(i) 〔2〕
+Two correct for one mark, all four for two marks:
+• start at origin
+• peak sits below the original
+• peak sits to the right-hand side of the original
+• new line crosses the original once only AND to the right of the original peak
+
+页图  pages/s25_21/qp06.png  pages/s25_21/ms09.png
+
+────────────────────────────────────────────────────────────────────
+s25_21/Q3(a)(ii)  |  9701/21 M/J 2025 Q3(a)(ii)  |  2 分
+考纲  8.2
+考法  升温使能量达到活化能的分子占比提高，有效碰撞增多
+
+[共用条件 · QP 6]
+3 (a) Hexene reacts with hydrogen gas to produce hexane.
+reaction 1 C₆H₁₂(l) + H₂(g) → C₆H₁₄(l)
+Fig. 3.1 shows the distribution of energies of H₂(g) molecules at temperature T.
+number of
+molecules
+EA
+energy
+Fig. 3.1
+
+[QP 6]
+(ii) Explain why increasing the temperature increases the rate of reaction 1.
+… [2]
+
+[P2 评分标准 · MS 9]
+3(a)(ii) M1 greater proportion of (H2) molecules have energy greater than or equal to the activation energy / ≥ EA 〔2〕
+M2 increase in frequency of successful collisions (between H2 and C6H12)
+
+页图  pages/s25_21/qp06.png  pages/s25_21/ms09.png
+
+────────────────────────────────────────────────────────────────────
+s25_21/Q3(a)(iii)  |  9701/21 M/J 2025 Q3(a)(iii)  |  1 分
+考纲  8.3
+考法  镍在加氢中作催化剂
+
+[共用条件 · QP 6]
+3 (a) Hexene reacts with hydrogen gas to produce hexane.
+reaction 1 C₆H₁₂(l) + H₂(g) → C₆H₁₄(l)
+Fig. 3.1 shows the distribution of energies of H₂(g) molecules at temperature T.
+number of
+molecules
+EA
+energy
+Fig. 3.1
+
+[QP 6]
+(iii) State the role of nickel when it is added to reaction 1.
+… [1]
+
+[P2 评分标准 · MS 9]
+3(a)(iii) catalyst 〔1〕
+
+页图  pages/s25_21/qp06.png  pages/s25_21/ms09.png
+
+────────────────────────────────────────────────────────────────────
+s25_21/Q3(a)(iv)  |  9701/21 M/J 2025 Q3(a)(iv)  |  1 分
+考纲  8.3
+考法  能量分布图在原活化能左侧标镍催化后的新阈值
+
+[共用条件 · QP 6]
+3 (a) Hexene reacts with hydrogen gas to produce hexane.
+reaction 1 C₆H₁₂(l) + H₂(g) → C₆H₁₄(l)
+Fig. 3.1 shows the distribution of energies of H₂(g) molecules at temperature T.
+number of
+molecules
+EA
+energy
+Fig. 3.1
+
+[QP 6]
+(iv) Annotate Fig. 3.2 to show the effect of adding nickel to reaction 1 at temperature T.
+number of
+molecules
+EA
+energy
+Fig. 3.2
+[1]
+
+[P2 评分标准 · MS 9]
+3(a)(iv) annotation to show new EA (nickel / catalyst) further to the left than original EA 〔1〕
+
+页图  pages/s25_21/qp06.png  pages/s25_21/ms09.png
+
+────────────────────────────────────────────────────────────────────
+s25_21/Q3(b)  |  9701/21 M/J 2025 Q3(b)  |  2 分
+考纲  7.1
+考法  平衡受外界条件改变时向减弱该改变的方向移动
+
+[QP 7]
+(b) Define Le Chatelier’s principle.
+… [2]
+
+[P2 评分标准 · MS 9]
+3(b) M1 (if a change is made at a system is dynamic equilibrium) the equilibrium moves 〔2〕
+M2 to minimise the change in conditions
+
+页图  pages/s25_21/qp07.png  pages/s25_21/ms09.png
+
+────────────────────────────────────────────────────────────────────
+s25_21/Q3(c)  |  9701/21 M/J 2025 Q3(c)  |  2 分
+考纲  7.1
+考法  温度升高产率降推正向放热，加压增产推a+b大于c
+
+[QP 7]
+(c) Reaction 2 shows the equilibrium reaction between X(g) and Y(g) to produce Z(g) in a sealed
+container.
+reaction 2 aX(g) + bY(g) ⇌ cZ(g)
+Fig. 3.3 shows the effect of changing pressure on the percentage yield of Z(g) at two different
+temperatures, 300 K and 350 K.
+60 300K
+50
+40
+yield/% 30 350K
+20
+10
+0 100 200 300
+pressure/atm
+Fig. 3.3
+Deduce two conclusions about reaction 2 using Fig 3.3.
+… [2]
+
+[P2 评分标准 · MS 9]
+3(c) (forward) reaction is exothermic 〔2〕
+(a + b) > c
+
+页图  pages/s25_21/qp07.png  pages/s25_21/ms09.png
+
+────────────────────────────────────────────────────────────────────
+s25_21/Q4(a)  |  9701/21 M/J 2025 Q4(a)  |  1 分
+考纲  2.3
+考法  维生素C分子式约简最简比
+
+[共用条件 · QP 8]
+4 The structure of vitamin C is shown in Fig. 4.1.
+vitamin C
+OH
+HO O O
+HO OH
+Fig. 4.1
+
+[QP 8]
+(a) Deduce the empirical formula of vitamin C.
+… [1]
+
+[P2 评分标准 · MS 9]
+4(a) C3H4O3 〔1〕
+
+页图  pages/s25_21/qp08.png  pages/s25_21/ms09.png
+
+────────────────────────────────────────────────────────────────────
+s25_21/Q4(b)(i)  |  9701/21 M/J 2025 Q4(b)(i)  |  1 分
+考纲  2.4
+考法  碘体积28.40毫升除千乘0.0005得1.42×10⁻⁵摩尔
+
+[共用条件 · QP 8]
+4 The structure of vitamin C is shown in Fig. 4.1.
+vitamin C
+OH
+HO O O
+HO OH
+Fig. 4.1
+(b) The concentration of vitamin C is found by titration with I₂(aq).
+vitamin C Q
+OH OH
+I₂ + HO O O HO O O + 2I⁻ + 2H⁺
+HO OH O O
+Fig. 4.2
+A vitamin C tablet is dissolved in water to produce 200.0 cm³ of vitamin C solution.
+5.00 cm³ of this vitamin C solution is added to a flask with approximately 150 cm³ of water
+and an indicator.
+Exactly 28.40 cm³ of 5.00 × 10⁻⁴ mol dm⁻³ I₂(aq) reacts with the sample of vitamin C solution
+in the flask.
+[Mr: vitamin C, 176]
+
+[QP 8]
+(i) Calculate the amount, in mol, of I₂(aq) added to the flask in this titration.
+amount of I₂(aq) = … mol [1]
+
+[P2 评分标准 · MS 9]
+4(b)(i) (28.40 / 1000 × 0.0005) = 1.42 × 10⁻⁵ mol 〔1〕
+
+页图  pages/s25_21/qp08.png  pages/s25_21/ms09.png
+
+────────────────────────────────────────────────────────────────────
+s25_21/Q4(b)(ii)  |  9701/21 M/J 2025 Q4(b)(ii)  |  2 分
+考纲  2.4
+考法  碘和维生素C等量，乘176再乘200/5得约0.100克
+
+[共用条件 · QP 8]
+4 The structure of vitamin C is shown in Fig. 4.1.
+vitamin C
+OH
+HO O O
+HO OH
+Fig. 4.1
+(b) The concentration of vitamin C is found by titration with I₂(aq).
+vitamin C Q
+OH OH
+I₂ + HO O O HO O O + 2I⁻ + 2H⁺
+HO OH O O
+Fig. 4.2
+A vitamin C tablet is dissolved in water to produce 200.0 cm³ of vitamin C solution.
+5.00 cm³ of this vitamin C solution is added to a flask with approximately 150 cm³ of water
+and an indicator.
+Exactly 28.40 cm³ of 5.00 × 10⁻⁴ mol dm⁻³ I₂(aq) reacts with the sample of vitamin C solution
+in the flask.
+[Mr: vitamin C, 176]
+
+[QP 9]
+(ii) Use your answer to (b)(i) to calculate the mass, in g, of vitamin C in the tablet. Show
+your working.
+(If you were unable to calculate a value for the amount of I₂(aq) in (b)(i), use the value
+2.64 × 10– 4 mol. This is not the correct value.)
+mass of vitamin C in tablet = … g [2]
+
+[P2 评分标准 · MS 10]
+4(b)(ii) (1.42 × 10 ⁻⁵ × 176 × 200 / 5) = 0.099968 〔2〕
+M1 correct method to deduce mass of vit C in 5 cm³ sample
+(1.42 × 10⁻⁵ × 176) = 2.49 × 10⁻³
+M2 correct calculation for mass of vit C in original solution
+(2.49 × 10⁻³ × 200 / 5) = 0.099968
+OR
+M1 correct method to deduce amount, mol, vit C in 5 cm³ sample
+(1.42 × 10⁻⁵ × 200 / 5) = 5.68 × 10⁻⁴
+M2 correct calculation for mass of vit C in original solution = M1 × 176
+(5.68 10⁻⁴) × 176 = 0.099968
+
+页图  pages/s25_21/qp08.png  pages/s25_21/qp09.png  pages/s25_21/ms10.png
+
+────────────────────────────────────────────────────────────────────
+s25_21/Q4(b)(iii)  |  9701/21 M/J 2025 Q4(b)(iii)  |  1 分
+考纲  6.1
+考法  碘在滴定反应中作氧化剂
+
+[共用条件 · QP 8]
+4 The structure of vitamin C is shown in Fig. 4.1.
+vitamin C
+OH
+HO O O
+HO OH
+Fig. 4.1
+(b) The concentration of vitamin C is found by titration with I₂(aq).
+vitamin C Q
+OH OH
+I₂ + HO O O HO O O + 2I⁻ + 2H⁺
+HO OH O O
+Fig. 4.2
+A vitamin C tablet is dissolved in water to produce 200.0 cm³ of vitamin C solution.
+5.00 cm³ of this vitamin C solution is added to a flask with approximately 150 cm³ of water
+and an indicator.
+Exactly 28.40 cm³ of 5.00 × 10⁻⁴ mol dm⁻³ I₂(aq) reacts with the sample of vitamin C solution
+in the flask.
+[Mr: vitamin C, 176]
+
+[QP 9]
+(iii) Deduce the role of I₂(aq) in the reaction in Fig. 4.2.
+… [1]
+
+[P2 评分标准 · MS 10]
+4(b)(iii) oxidising agent 〔1〕
+
+页图  pages/s25_21/qp08.png  pages/s25_21/qp09.png  pages/s25_21/ms10.png
+
+────────────────────────────────────────────────────────────────────
+s25_21/Q4(b)(iv)  |  9701/21 M/J 2025 Q4(b)(iv)  |  2 分
+考纲  14.2 · 16.1
+考法  热浓氧化剂同时断双键氧化醇基
+
+[共用条件 · QP 8]
+4 The structure of vitamin C is shown in Fig. 4.1.
+vitamin C
+OH
+HO O O
+HO OH
+Fig. 4.1
+(b) The concentration of vitamin C is found by titration with I₂(aq).
+vitamin C Q
+OH OH
+I₂ + HO O O HO O O + 2I⁻ + 2H⁺
+HO OH O O
+Fig. 4.2
+A vitamin C tablet is dissolved in water to produce 200.0 cm³ of vitamin C solution.
+5.00 cm³ of this vitamin C solution is added to a flask with approximately 150 cm³ of water
+and an indicator.
+Exactly 28.40 cm³ of 5.00 × 10⁻⁴ mol dm⁻³ I₂(aq) reacts with the sample of vitamin C solution
+in the flask.
+[Mr: vitamin C, 176]
+
+[QP 9]
+(iv) Suggest two reasons why hot concentrated acidified potassium manganate(VII) is not a
+suitable reagent for producing Q from vitamin C.
+1 …
+2 …
+[2]
+
+[P2 评分标准 · MS 10]
+4(b)(iv) M1 (also) oxidises / reacts with (primary and / or secondary) alcohol groups 〔2〕
+M2 (also) breaks the sigma and pi bond in C=C
+
+页图  pages/s25_21/qp08.png  pages/s25_21/qp09.png  pages/s25_21/ms10.png
+
+────────────────────────────────────────────────────────────────────
+s25_21/Q4(c)  |  9701/21 M/J 2025 Q4(c)  |  2 分
+考纲  22.1
+考法  维生素C红外波数键与官能团对应
+
+[共用条件 · QP 8]
+4 The structure of vitamin C is shown in Fig. 4.1.
+vitamin C
+OH
+HO O O
+HO OH
+Fig. 4.1
+
+[QP 10]
+(c) Predict two absorptions that will be seen in the infrared spectra of both vitamin C and Q.
+Describe the relevant bond and the specific functional group that is responsible for each
+absorption identified.
+vitamin C Q
+OH OH
+HO O O HO O O
+HO OH O O
+Fig. 4.3
+… [2]
+Table 4.1
+bond functional groups containing characteristic infrared absorption range
+the bond (in wavenumbers) / cm⁻¹
+C−O hydroxy, ester 1040–1300
+C=C aromatic compound, alkene 1500–1680
+C=O amide 1640–1690
+carbonyl, carboxyl 1670–1740
+ester 1710–1750
+C≡N nitrile 2200–2250
+C−H alkane 2850–2950
+N−H amine, amide 3300–3500
+O−H carboxyl 2500–3000
+hydroxy 3200–3650
+
+[P2 评分标准 · MS 10]
+4(c) Any two complete rows from: 〔2〕
+wavenumber bond functional group
+1040 – 1300 C–O ester / hydroxy
+3200 – 3650 O–H hydroxy / alcohols
+2850 – 2950 C–H alkane
+1710 – 1750 C=O ester
+
+页图  pages/s25_21/qp08.png  pages/s25_21/qp10.png  pages/s25_21/ms10.png
+
+────────────────────────────────────────────────────────────────────
+s25_21/Q5(a)  |  9701/21 M/J 2025 Q5(a)  |  2 分
+考纲  18.2
+考法  两端各接乙氧基，二酯写EtOOCCH₂COOEt
+
+[共用条件 · QP 12]
+5 Compound A contains the elements carbon, hydrogen and oxygen only.
+When A is heated with H₂SO₄(aq), compounds B and C are produced, as shown in Fig. 5.1.
+H₂SO₄(aq) B C
+A + 2H₂O HOOCCH₂COOH + 2CH₃CH₂OH
+heat
+Fig. 5.1
+
+[QP 12]
+(a) Draw the structure of A.
+[2]
+
+[P2 评分标准 · MS 11]
+5(a) M1 two ester links 〔2〕
+M2 rest of structure correct
+
+页图  pages/s25_21/qp12.png  pages/s25_21/ms11.png
+
+────────────────────────────────────────────────────────────────────
+s25_21/Q5(b)  |  9701/21 M/J 2025 Q5(b)  |  1 分
+考纲  18.2
+考法  酸催化水使两个酯键断裂，反应为酸性水解
+
+[共用条件 · QP 12]
+5 Compound A contains the elements carbon, hydrogen and oxygen only.
+When A is heated with H₂SO₄(aq), compounds B and C are produced, as shown in Fig. 5.1.
+H₂SO₄(aq) B C
+A + 2H₂O HOOCCH₂COOH + 2CH₃CH₂OH
+heat
+Fig. 5.1
+
+[QP 12]
+(b) Name the type of reaction that occurs when A is heated with H₂SO₄(aq).
+… [1]
+
+[P2 评分标准 · MS 11]
+5(b) (acid) hydrolysis 〔1〕
+
+页图  pages/s25_21/qp12.png  pages/s25_21/ms11.png
+
+────────────────────────────────────────────────────────────────────
+s25_21/Q5(c)(i)  |  9701/21 M/J 2025 Q5(c)(i)  |  1 分
+考纲  18.1
+考法  丙二酸与碳酸钠等量，产物丙二酸二钠、二氧化碳和水
+
+[共用条件 · QP 12]
+5 Compound A contains the elements carbon, hydrogen and oxygen only.
+When A is heated with H₂SO₄(aq), compounds B and C are produced, as shown in Fig. 5.1.
+H₂SO₄(aq) B C
+A + 2H₂O HOOCCH₂COOH + 2CH₃CH₂OH
+heat
+Fig. 5.1
+(c) When aqueous Na₂CO₃ is added to separate samples of B and C, effervescence is observed
+with B only.
+
+[QP 12]
+(i) Complete the equation to describe the reaction between B and an excess of aqueous
+Na₂CO₃.
+… HOOCCH₂COOH + … Na₂CO₃ → …
+[1]
+
+[P2 评分标准 · MS 11]
+5(c)(i) HOOCCH2COOH + Na2CO3 → NaOOCCH2COONa +CO2 + H2O 〔1〕
+
+页图  pages/s25_21/qp12.png  pages/s25_21/ms11.png
+
+────────────────────────────────────────────────────────────────────
+s25_21/Q5(c)(ii)  |  9701/21 M/J 2025 Q5(c)(ii)  |  1 分
+考纲  18.1
+考法  C酸性弱于B，不能使碳酸钠放出二氧化碳
+
+[共用条件 · QP 12]
+5 Compound A contains the elements carbon, hydrogen and oxygen only.
+When A is heated with H₂SO₄(aq), compounds B and C are produced, as shown in Fig. 5.1.
+H₂SO₄(aq) B C
+A + 2H₂O HOOCCH₂COOH + 2CH₃CH₂OH
+heat
+Fig. 5.1
+(c) When aqueous Na₂CO₃ is added to separate samples of B and C, effervescence is observed
+with B only.
+
+[QP 12]
+(ii) Suggest why C does not react with aqueous Na₂CO₃ in a similar type of reaction to B.
+… [1]
+
+[P2 评分标准 · MS 11]
+5(c)(ii) C is not as strong an acid as B 〔1〕
+
+页图  pages/s25_21/qp12.png  pages/s25_21/ms11.png
+
+────────────────────────────────────────────────────────────────────
+s25_21/Q5(d)(i)  |  9701/21 M/J 2025 Q5(d)(i)  |  2 分
+考纲  21.1
+考法  先用氢氧化钠水溶液加热，再以酸性重铬酸钾回流
+
+[共用条件 · QP 12]
+5 Compound A contains the elements carbon, hydrogen and oxygen only.
+When A is heated with H₂SO₄(aq), compounds B and C are produced, as shown in Fig. 5.1.
+H₂SO₄(aq) B C
+A + 2H₂O HOOCCH₂COOH + 2CH₃CH₂OH
+heat
+Fig. 5.1
+(d) A student suggests a two-step synthesis to produce B, as shown in Fig. 5.2.
+step 1 step 2 B
+Cl CH₂CH₂CH₂Cl HOCH₂CH₂CH₂OH HOOCCH₂COOH
+Fig. 5.2
+
+[QP 12]
+(i) Identify the reagents and conditions required in steps 1 and 2.
+step 1 …
+step 2 …
+[2]
+
+[P2 评分标准 · MS 11]
+5(d)(i) M1 NaOH(aq) AND heat 〔2〕
+M2 acidified AND potassium dichromate(VI) AND heat under reflux
+
+页图  pages/s25_21/qp12.png  pages/s25_21/ms11.png
+
+────────────────────────────────────────────────────────────────────
+s25_21/Q5(d)(ii)  |  9701/21 M/J 2025 Q5(d)(ii)  |  1 分
+考纲  16.1
+考法  丙二醇两端伯醇转羧基，反应类型为氧化
+
+[共用条件 · QP 12]
+5 Compound A contains the elements carbon, hydrogen and oxygen only.
+When A is heated with H₂SO₄(aq), compounds B and C are produced, as shown in Fig. 5.1.
+H₂SO₄(aq) B C
+A + 2H₂O HOOCCH₂COOH + 2CH₃CH₂OH
+heat
+Fig. 5.1
+(d) A student suggests a two-step synthesis to produce B, as shown in Fig. 5.2.
+step 1 step 2 B
+Cl CH₂CH₂CH₂Cl HOCH₂CH₂CH₂OH HOOCCH₂COOH
+Fig. 5.2
+
+[QP 12]
+(ii) Identify the type of reaction that HOCH₂CH₂CH₂OH undergoes in step 2.
+… [1]
+
+[P2 评分标准 · MS 11]
+5(d)(ii) oxidation 〔1〕
+
+页图  pages/s25_21/qp12.png  pages/s25_21/ms11.png
+
+────────────────────────────────────────────────────────────────────
+s25_21/Q5(e)(i)  |  9701/21 M/J 2025 Q5(e)(i)  |  1 分
+考纲  18.1
+考法  氢化铝锂还原二酸为二醇
+
+[共用条件 · QP 12, 13]
+5 Compound A contains the elements carbon, hydrogen and oxygen only.
+When A is heated with H₂SO₄(aq), compounds B and C are produced, as shown in Fig. 5.1.
+H₂SO₄(aq) B C
+A + 2H₂O HOOCCH₂COOH + 2CH₃CH₂OH
+heat
+Fig. 5.1
+(e) B reacts with an excess of reducing agent R to produce D.
+An excess of PCl₅ is added to D.
+• A vigorous reaction occurs.
+• Misty fumes are seen.
+• Organic compound E is produced.
+
+[QP 13]
+(i) Identify the formula of the reducing agent R.
+… [1]
+
+[P2 评分标准 · MS 11]
+5(e)(i) LiAlH4 〔1〕
+
+页图  pages/s25_21/qp12.png  pages/s25_21/qp13.png  pages/s25_21/ms11.png
+
+────────────────────────────────────────────────────────────────────
+s25_21/Q5(e)(ii)  |  9701/21 M/J 2025 Q5(e)(ii)  |  2 分
+考纲  18.1
+考法  丙二酸两个羧基共耗8[H]生成丙二醇和两水
+
+[共用条件 · QP 12, 13]
+5 Compound A contains the elements carbon, hydrogen and oxygen only.
+When A is heated with H₂SO₄(aq), compounds B and C are produced, as shown in Fig. 5.1.
+H₂SO₄(aq) B C
+A + 2H₂O HOOCCH₂COOH + 2CH₃CH₂OH
+heat
+Fig. 5.1
+(e) B reacts with an excess of reducing agent R to produce D.
+An excess of PCl₅ is added to D.
+• A vigorous reaction occurs.
+• Misty fumes are seen.
+• Organic compound E is produced.
+
+[QP 13]
+(ii) Complete the equation to describe the reaction of B with an excess of R.
+Use [H] to represent one atom of hydrogen from R.
+… HOOCCH₂COOH + … [H] → … [2]
+
+[P2 评分标准 · MS 11]
+5(e)(ii) M1 correct unambiguous organic product 〔2〕
+M2 correct balanced equation
+HOOCCH2COOH + 8[H] → HOCH2CH2CH2OH + 2H2O
+
+页图  pages/s25_21/qp12.png  pages/s25_21/qp13.png  pages/s25_21/ms11.png
+
+────────────────────────────────────────────────────────────────────
+s25_21/Q5(e)(iii)  |  9701/21 M/J 2025 Q5(e)(iii)  |  1 分
+考纲  13.1
+考法  丙烷两端各接氯，名称1,3-二氯丙烷
+
+[共用条件 · QP 12, 13]
+5 Compound A contains the elements carbon, hydrogen and oxygen only.
+When A is heated with H₂SO₄(aq), compounds B and C are produced, as shown in Fig. 5.1.
+H₂SO₄(aq) B C
+A + 2H₂O HOOCCH₂COOH + 2CH₃CH₂OH
+heat
+Fig. 5.1
+(e) B reacts with an excess of reducing agent R to produce D.
+An excess of PCl₅ is added to D.
+• A vigorous reaction occurs.
+• Misty fumes are seen.
+• Organic compound E is produced.
+
+[QP 13]
+(iii) Name organic compound E.
+… [1]
+
+[P2 评分标准 · MS 11]
+5(e)(iii) 1,3-dichloropropane 〔1〕
+
+页图  pages/s25_21/qp12.png  pages/s25_21/qp13.png  pages/s25_21/ms11.png
+
+────────────────────────────────────────────────────────────────────
+s25_21/Q6(a)  |  9701/21 M/J 2025 Q6(a)  |  1 分
+考纲  17.1
+考法  乙醛与酮共有官能团为羰基
+
+[共用条件 · QP 14]
+6 Three bottles of colourless liquids labelled F, G and H contain separate pure samples of the
+compounds ethanal, propanal or propanone but not necessarily in that order.
+
+[QP 14]
+(a) State the functional group in ethanal, propanal and propanone.
+… [1]
+
+[P2 评分标准 · MS 11]
+6(a) carbonyl 〔1〕
+
+页图  pages/s25_21/qp14.png  pages/s25_21/ms11.png
+
+────────────────────────────────────────────────────────────────────
+s25_21/Q6(b)  |  9701/21 M/J 2025 Q6(b)  |  2 分
+考纲  17.1
+考法  加入2,4-DNPH生成黄色或橙红色沉淀
+
+[共用条件 · QP 14]
+6 Three bottles of colourless liquids labelled F, G and H contain separate pure samples of the
+compounds ethanal, propanal or propanone but not necessarily in that order.
+
+[QP 14]
+(b) State a reagent and the relevant observation that confirm that F, G and H have the same
+functional group.
+reagent …
+observation …
+[2]
+
+[P2 评分标准 · MS 11]
+6(b) M1 (2,4)-dinitrophenylhydrazine / (2,4)-DNPH 〔2〕
+M2 orange / red / yellow precipitate
+
+页图  pages/s25_21/qp14.png  pages/s25_21/ms11.png
+
+────────────────────────────────────────────────────────────────────
+s25_21/Q6(c)(i)  |  9701/21 M/J 2025 Q6(c)(i)  |  2 分
+考纲  17.1
+考法  结合醛基和碘仿检验，F丙酮、G乙醛、H丙醛
+
+[共用条件 · QP 14]
+6 Three bottles of colourless liquids labelled F, G and H contain separate pure samples of the
+compounds ethanal, propanal or propanone but not necessarily in that order.
+(c) Separate samples of F, G and H are each tested with Tollens’ reagent and with alkaline I₂(aq).
+The observations are shown in Table 6.1.
+Table 6.1
+Tollens’ reagent alkaline I₂(aq)
+F no observable change pale yellow precipitate
+G silver mirror pale yellow precipitate
+H silver mirror no precipitate
+
+[QP 14]
+(i) Use Table 6.1 to name the organic compounds in bottles F, G and H.
+F = …
+G = …
+H = …
+[2]
+
+[P2 评分标准 · MS 12]
+6(c)(i) F = propanone 〔2〕
+G = ethanal
+H = propanal
+
+页图  pages/s25_21/qp14.png  pages/s25_21/ms12.png
+
+────────────────────────────────────────────────────────────────────
+s25_21/Q6(c)(ii)  |  9701/21 M/J 2025 Q6(c)(ii)  |  1 分
+考纲  17.1
+考法  碱性碘液产生黄色沉淀为三碘甲烷CHI₃
+
+[共用条件 · QP 14]
+6 Three bottles of colourless liquids labelled F, G and H contain separate pure samples of the
+compounds ethanal, propanal or propanone but not necessarily in that order.
+(c) Separate samples of F, G and H are each tested with Tollens’ reagent and with alkaline I₂(aq).
+The observations are shown in Table 6.1.
+Table 6.1
+Tollens’ reagent alkaline I₂(aq)
+F no observable change pale yellow precipitate
+G silver mirror pale yellow precipitate
+H silver mirror no precipitate
+
+[QP 14]
+(ii) Identify the yellow precipitate produced when alkaline I₂(aq) is added to separate
+samples of F and G.
+… [1]
+
+[P2 评分标准 · MS 12]
+6(c)(ii) tri-iodomethane OR CHI3 〔1〕
+
+页图  pages/s25_21/qp14.png  pages/s25_21/ms12.png
+
+────────────────────────────────────────────────────────────────────
+s25_21/Q6(c)(iii)  |  9701/21 M/J 2025 Q6(c)(iii)  |  1 分
+考纲  16.1
+考法  非羰基的碘仿阳性物含CH₃CH(OH)R，R也可为氢
+
+[共用条件 · QP 14]
+6 Three bottles of colourless liquids labelled F, G and H contain separate pure samples of the
+compounds ethanal, propanal or propanone but not necessarily in that order.
+(c) Separate samples of F, G and H are each tested with Tollens’ reagent and with alkaline I₂(aq).
+The observations are shown in Table 6.1.
+Table 6.1
+Tollens’ reagent alkaline I₂(aq)
+F no observable change pale yellow precipitate
+G silver mirror pale yellow precipitate
+H silver mirror no precipitate
+
+[QP 14]
+(iii) Compound J does not contain the same functional group as F, G and H. Compound J
+also reacts with alkaline I₂(aq) to produce a pale yellow precipitate.
+Suggest the structure of compound J.
+[1]
+
+[P2 评分标准 · MS 12]
+6(c)(iii) CH3CH(OH)-R where R is represented as H or any alkyl group 〔1〕
+
+页图  pages/s25_21/qp14.png  pages/s25_21/ms12.png

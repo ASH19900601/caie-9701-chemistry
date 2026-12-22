@@ -1,0 +1,830 @@
+9701/11 M/J 2018  |  P1  |  40 marks on QP
+QP  pdf/9701_s18_qp_11.pdf
+MS  pdf/9701_s18_ms_11.pdf
+题卷与 MS 由 PDF 文本层转写。结构式、弯箭头、上下标、分式、图谱及表格位置请核对页图。
+页码从 1 开始。页图路径相对索引根目录。〔数字〕为 MS 分值栏，题面分数保留原印刷值。
+
+────────────────────────────────────────────────────────────────────
+s18_11/Q1  |  9701/11 M/J 2018 Q1  |  1 分
+考纲  1.3
+考法  钡原子基态最外层电子成对
+
+[QP 2]
+1 This question refers to isolated gaseous atoms.
+In which atom are all electrons paired?
+A Ba B Br C S D Si
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s18_11/qp02.png  pages/s18_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s18_11/Q2  |  9701/11 M/J 2018 Q2  |  1 分
+考纲  3.6
+考法  甲酸分子间形成氢键影响沸点
+
+[QP 2]
+2 Which compound has a boiling point that is influenced by hydrogen bonding?
+A CH3CHO B CH3OCH3 C HCO2CH3 D HCO2H
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s18_11/qp02.png  pages/s18_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s18_11/Q3  |  9701/11 M/J 2018 Q3  |  1 分
+考纲  2.4
+考法  等质量燃料按碳占比比较二氧化碳排放
+
+[QP 2]
+3 Which fuel would produce the largest mass of CO2 when 10kg of the fuel undergo complete
+combustion?
+A biodiesel, C17H34O2
+B ethanol, C2H6O
+C octane, C8H18
+D propane, C3H8
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s18_11/qp02.png  pages/s18_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s18_11/Q4  |  9701/11 M/J 2018 Q4  |  1 分
+考纲  8.3
+考法  加催化剂峰位不变活化能左移
+
+[QP 2]
+4 The diagram shows the Boltzmann distribution of energies in a gas. The gas can take part in a
+reaction with an activation energy, Ea. The gas is maintained at a constant temperature.
+P
+proportion of
+molecules with
+a given energy
+0
+0 Ea
+molecular energy
+Which statement is correct?
+A If a catalyst is added, peak P will be lower and Ea will move to the left.
+B If a catalyst is added, peak P will be lower and Ea will move to the right.
+C If a catalyst is added, peak P will be the same and Ea will move to the left.
+D If a catalyst is added, peak P will be the same and Ea will move to the right.
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s18_11/qp02.png  pages/s18_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s18_11/Q5  |  9701/11 M/J 2018 Q5  |  1 分
+考纲  3.6
+考法  四氯化碳对称四面体键偶极抵消
+
+[QP 3]
+5 Which molecule has no overall dipole?
+A CH3Cl B CH2Cl2 C CHCl3 D CCl4
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s18_11/qp03.png  pages/s18_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s18_11/Q6  |  9701/11 M/J 2018 Q6  |  1 分
+考纲  4.2
+考法  固体碘含分子内共价键及分子间作用
+
+[QP 3]
+6 Which solid contains more than one type of bonding?
+A iodine
+B silicon dioxide
+C sodium chloride
+D zinc
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s18_11/qp03.png  pages/s18_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s18_11/Q7  |  9701/11 M/J 2018 Q7  |  1 分
+考纲  5.2
+考法  丁烷生成焓用四碳五氢气燃烧焓求差
+
+[QP 3]
+7 Enthalpy changes of combustion can be used to determine enthalpy changes of formation. The
+following equation represents the enthalpy change of formation of butane.
+4C(s) + 5H2(g) → C4H10(g)
+By using the following standard enthalpy of combustion data, what is the value of the standard
+enthalpy change of formation, , of butane?
+substance
+C(s) –394
+H2(g) –286
+C4H10(g) –2877
+A –5883kJmol⁻¹
+B –129kJmol⁻¹
+C +129kJmol⁻¹
+D +2197kJmol⁻¹
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s18_11/qp03.png  pages/s18_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s18_11/Q8  |  9701/11 M/J 2018 Q8  |  1 分
+考纲  6.1
+考法  乙二酸根碳正三价氧化至正四价
+
+[QP 3]
+8 Ethanedioate ions, C2O4²⁻, react with a suitable reagent to form CO2. A half-equation for this
+reaction is shown.
+C2O4²⁻ → 2CO2 + 2e⁻
+Which row is correct?
+oxidation state of type of reaction
+carbon in C2O4²⁻
+A +3 oxidation
+B +3 reduction
+C +5 oxidation
+D +5 reduction
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s18_11/qp03.png  pages/s18_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s18_11/Q9  |  9701/11 M/J 2018 Q9  |  1 分
+考纲  6.1
+考法  羟铵离子每氮失两电子反推氧化亚氮
+
+[QP 4]
+9 Oxidation numbers should be used to answer this question.
+A redox reaction takes place between hydroxylammonium ions, [NH3OH]⁺, and acidified iron(III)
+ions, Fe³⁺. The products are iron(II) ions, Fe²⁺, H⁺ ions, water and a compound of nitrogen.
+The mole ratio of reacting hydroxylammonium ions to reacting iron(III) ions is 1:2.
+Which nitrogen-containing compound could be formed in the reaction?
+A NH3 B N2O C NO D NO2
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s18_11/qp04.png  pages/s18_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s18_11/Q10  |  9701/11 M/J 2018 Q10  |  1 分
+考纲  1.4
+考法  氧比硫半径小且第一电离能高
+
+[QP 4]
+10 Element X has a higher first ionisation energy than element Y.
+Two students state what they believe is one factor that helps to explain this.
+student 1 “X has a higher first ionisation energy than Y because an atom of X has more
+protons in its nucleus than an atom of Y.”
+student 2 “X has a higher first ionisation energy than Y because X has a smaller atomic
+radius than Y.”
+Only one of the two students is correct.
+What could X and Y be?
+X Y
+A carbon boron
+B magnesium aluminium
+C oxygen nitrogen
+D oxygen sulfur
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s18_11/qp04.png  pages/s18_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s18_11/Q11  |  9701/11 M/J 2018 Q11  |  1 分
+考纲  8.3
+考法  氢离子与酯水解反应物同相催化
+
+[QP 4]
+11 Hydrogen ions catalyse the hydrolysis of esters.
+Which statement is correct?
+A The hydrogen ions act as a heterogeneous catalyst.
+B The hydrogen ions are in the same phase as the reactants.
+C The hydrogen ions are used up in the reaction.
+D The hydrogen ions have no effect on the activation energy of the reaction.
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s18_11/qp04.png  pages/s18_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s18_11/Q12  |  9701/11 M/J 2018 Q12  |  1 分
+考纲  9.2
+考法  硅氯化成分子型氯化物遇水放氯化氢
+
+[QP 5]
+12 Silicon is heated in an excess of chlorine, producing compound J.
+Excess water is added to the sample of J produced.
+Which row is correct?
+Is HCl produced
+structure of J when water is
+added to J?
+A giant molecular no
+B giant molecular yes
+C simple molecular no
+D simple molecular yes
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s18_11/qp05.png  pages/s18_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s18_11/Q13  |  9701/11 M/J 2018 Q13  |  1 分
+考纲  9.1
+考法  同族半径和周期电离能交叉辨镁
+
+[QP 5]
+13 Which element has the second smallest atomic radius in its group and the third lowest first
+ionisation energy in its period?
+A boron
+B calcium
+C magnesium
+D sodium
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s18_11/qp05.png  pages/s18_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s18_11/Q14  |  9701/11 M/J 2018 Q14  |  1 分
+考纲  11.4
+考法  冷热碱分别生成正一及正五价氯
+
+[QP 5]
+14 Chlorine reacts with cold aqueous sodium hydroxide to produce sodium chloride, water and
+compound X.
+Chlorine reacts with hot aqueous sodium hydroxide to produce sodium chloride, water and
+compound Y.
+What are the oxidation states of chlorine in compound X and compound Y?
+X Y
+A –1 –5
+B –1 +5
+C +1 –5
+D +1 +5
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s18_11/qp05.png  pages/s18_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s18_11/Q15  |  9701/11 M/J 2018 Q15  |  1 分
+考纲  7.2
+考法  氨接受质子变为碳酸氢铵
+
+[QP 5]
+15 In which reaction does ammonia behave as a Brønsted-Lowry base?
+A NH3 + CH3CH2Br → CH3CH2NH2 + HBr
+B NH3 + H2O + CO2 → (NH4)HCO3
+C 2NH3 + 2Na → 2NaNH2 + H2
+D 4NH3 + 3O2 → 2N2 + 6H2O
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s18_11/qp05.png  pages/s18_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s18_11/Q16  |  9701/11 M/J 2018 Q16  |  1 分
+考纲  11.3
+考法  黄色碘化银沉淀不溶于氨水
+
+[QP 6]
+16 Aqueous silver nitrate is added to a solution of potassium iodide.
+Aqueous ammonia is then added.
+What would be observed?
+A a cream precipitate that dissolves on addition of aqueous ammonia
+B a cream precipitate that does not dissolve on addition of aqueous ammonia
+C a yellow precipitate that dissolves on addition of aqueous ammonia
+D a yellow precipitate that does not dissolve on addition of aqueous ammonia
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s18_11/qp06.png  pages/s18_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s18_11/Q17  |  9701/11 M/J 2018 Q17  |  1 分
+考纲  12.1
+考法  闪电与发动机高温均产生氮氧化物
+
+[QP 6]
+17 Oxides of nitrogen are present in the environment due to natural and man-made sources.
+Which row is correct?
+natural source of nitrogen oxides man-made source of nitrogen oxides
+A electrical discharges in the atmosphere internal combustion engines
+B electrical discharges in the atmosphere as a by-product of the Haber process
+C decomposition of dead plants in rivers internal combustion engines
+D decomposition of dead plants in rivers as a by-product of the Haber process
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s18_11/qp06.png  pages/s18_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s18_11/Q18  |  9701/11 M/J 2018 Q18  |  1 分
+考纲  10.1
+考法  硝酸盐热解由失重推金属为锶
+
+[QP 6]
+18 When 3.00g of an anhydrous nitrate of a Group 2 metal is decomposed, 1.53g of gas is
+produced.
+What is the nitrate compound?
+A beryllium nitrate
+B calcium nitrate
+C magnesium nitrate
+D strontium nitrate
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s18_11/qp06.png  pages/s18_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s18_11/Q19  |  9701/11 M/J 2018 Q19  |  1 分
+考纲  10.1
+考法  钡遇水迅速放气氧化钡入水强碱性
+
+[QP 6]
+19 Which row correctly describes one property of barium and one property of barium oxide?
+observation when pH of solution obtained when
+barium metal is a spatula measure of BaO is
+added to water added to 100cm³ of water
+A a few gas bubbles 8
+form on the metal surface
+B a few gas bubbles 13
+form on the metal surface
+C rapid effervescence is seen 8
+D rapid effervescence is seen 13
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s18_11/qp06.png  pages/s18_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s18_11/Q20  |  9701/11 M/J 2018 Q20  |  1 分
+考纲  13.4
+考法  果糖排除端基碳检查四个不同基团
+
+[QP 7]
+20 Fructose is a sugar with more than one chiral centre. The fructose molecule is shown with X, Y
+and Z indicating three carbon atoms.
+OH
+H C H
+X C O
+HO C H
+H C OH
+Y H C OH
+H C H
+Z OH
+fructose
+Which carbon atoms are chiral centres?
+A X, Y and Z B X and Y only C X only D Y only
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s18_11/qp07.png  pages/s18_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s18_11/Q21  |  9701/11 M/J 2018 Q21  |  1 分
+考纲  13.4
+考法  仲丁醇与叔丁醇分子式相同骨架不同
+
+[QP 7]
+21 Which pair of alcohols are isomers of each other?
+A butan-1-ol and 2,2-dimethylpropan-1-ol
+B butan-2-ol and 2-methylpropan-2-ol
+C pentan-1-ol and 2-methylpropan-2-ol
+D propan-2-ol and 2-methylpropan-2-ol
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s18_11/qp07.png  pages/s18_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s18_11/Q22  |  9701/11 M/J 2018 Q22  |  1 分
+考纲  15.1
+考法  甲氧根与叔氯代烷经碳正离子成醚
+
+[QP 7]
+22 Sodium methoxide, Na⁺CH3O⁻, reacts with 2-chloro-2-methylpropane in a nucleophilic
+substitution reaction. The nucleophile is the CH3O⁻ ion.
+Which row is correct?
+intermediate or product
+transition state
+A (CH3)3C⁺ (CH3)3COCH3
+B (CH3)3C⁺ (CH3)3CCH2OH
+C [HOCH2- - -C(CH3)3- - -Cl]⁻ HOCH2C(CH3)3
+D [H3CO- - -C(CH3)3- - -Cl]⁻ H3COC(CH3)3
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s18_11/qp07.png  pages/s18_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s18_11/Q23  |  9701/11 M/J 2018 Q23  |  1 分
+考纲  16.1 · 13.4
+考法  仲丁醇两侧脱水得两种位置异构体
+
+[QP 8]
+23 Which alcohol can be dehydrated to give two products which are structural isomers of each
+other?
+A B C D
+H H H H H H CH₃ H H H H CH₃
+H C C C C OH H C C C OH H C C C OH H C C OH
+H H H H H H H H CH₃ H H CH₃
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s18_11/qp08.png  pages/s18_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s18_11/Q24  |  9701/11 M/J 2018 Q24  |  1 分
+考纲  16.1
+考法  烃类混合物中用钠放氢检醇
+
+[QP 8]
+24 Which reagent could detect the presence of alcohol in a mixture consisting mainly of alkanes and
+alkenes?
+A Na
+B Br2 (in CCl4)
+C KMnO4(aq)
+D 2,4-dinitrophenylhydrazine
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s18_11/qp08.png  pages/s18_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s18_11/Q25  |  9701/11 M/J 2018 Q25  |  1 分
+考纲  17.1 · 16.1 · 13.4
+考法  羟基丁醛兼具手性与碘仿反应
+
+[QP 8]
+25 Compound Q
+● contains a chiral centre,
+● gives a positive result with Fehling’s reagent,
+● gives a positive result with alkaline aqueous iodine.
+What could compound Q be?
+A 1-hydroxybutanone
+B 2-hydroxybutanal
+C 3-hydroxybutanal
+D 3-hydroxybutanone
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s18_11/qp08.png  pages/s18_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s18_11/Q26  |  9701/11 M/J 2018 Q26  |  1 分
+考纲  17.1 · 19.2
+考法  乙醛加氰弯箭从氰根碳端出发
+
+[QP 9]
+26 What is the mechanism for the reaction of ethanal, CH3CHO, with hydrogen cyanide, HCN, in the
+presence of NaCN?
+O O⁻ O
+A CH₃ C H CH₃ C H CH₃ C + H⁻
+CN⁻ CN CN
+O ⁻O H C N OH
+B CH₃ C H CH₃ C H CH₃ C H + CN⁻
+CN⁻ CN CN
+O H C N OH OH
++
+C CH₃ C H CH₃ C H CH₃ C H
+CN⁻ CN
+D initiation HCN H• + •CN
+O O•
+propagation CH₃ C + •CN CH₃ C H
+H CN
+O• OH
+CH₃ C H + H CN CH₃ C H + •CN
+CN CN
+O• OH
+termination CH₃ C H + H• CH₃ C H
+CN CN
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s18_11/qp09.png  pages/s18_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s18_11/Q27  |  9701/11 M/J 2018 Q27  |  1 分
+考纲  18.2 · 21.1
+考法  丙酸乙酯碱解取乙醇与异丁酸成酯
+
+[QP 10]
+27 Ethyl propanoate is refluxed with aqueous sodium hydroxide. The alcohol produced is then
+reacted with methyl propanoic acid to make a second ester.
+What is the structural formula of this second ester?
+A B
+O O
+CH₃ CH₂ O C CH CH₃ CH₃ CH₂ CH₂ O C CH CH₃
+CH₃ CH₃
+C D
+O O
+CH₃ C O CH₂ CH CH₃ CH₃ CH₂ C O CH₂ CH CH₃
+CH₃ CH₃
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s18_11/qp10.png  pages/s18_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s18_11/Q28  |  9701/11 M/J 2018 Q28  |  1 分
+考纲  17.1
+考法  重铬酸盐氧化不饱和醛保留烯键
+
+[QP 10]
+28 Which reagent could be used to carry out the following reaction?
+O
+O
+OH
+A a solution containing acidified dichromate(VI) ions
+B a solution containing dilute, acidified manganate(VII) ions
+C a solution containing hot, concentrated, acidified manganate(VII) ions
+D concentrated sulfuric acid
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s18_11/qp10.png  pages/s18_11/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s18_11/Q29  |  9701/11 M/J 2018 Q29  |  1 分
+考纲  18.1
+考法  丙酸和碳酸钠除盐与气体还生成水
+
+[QP 10]
+29 Four reactions of propanoic acid to form salts and other products are shown.
+Which reaction does not show the formulae of all the correct products?
+A B
+CH₃CH₂CO₂⁻K⁺(aq) + H₂O(l) (CH₃CH₂CO₂⁻)₂Mg²⁺(aq) + H₂(g)
+KOH Mg(s)
+CH₃CH₂CO₂H(aq)
+propanoic
+Na₂CO₃ acid Ca(OH)₂
+C D
+CH₃CH₂CO₂⁻Na⁺(aq) + CO₂(g) (CH₃CH₂CO₂⁻)₂Ca²⁺(aq) + H₂O(l)
+
+[P1 官方答案 · MS 3]
+C
+
+页图  pages/s18_11/qp10.png  pages/s18_11/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s18_11/Q30  |  9701/11 M/J 2018 Q30  |  1 分
+考纲  22.1 · 16.1
+考法  三碳物羟基宽峰且无羰基峰锁定正丙醇
+
+[QP 11]
+30 Compound X contains three carbon atoms. Part of a simplified infra-red spectrum of compound X
+is shown.
+100
+transmittance
+50
+0
+4000 3000 2000 1500 1000 500
+wavenumber/cm⁻¹
+Which compound could be X?
+A CH3CH2CHO
+B CH3CH2CO2H
+C CH3CH2CH2OH
+D CH3CO2CH3
+
+[P1 官方答案 · MS 3]
+C
+
+页图  pages/s18_11/qp11.png  pages/s18_11/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s18_11/Q31  |  9701/11 M/J 2018 Q31  |  1 分
+考纲  2.2
+考法  硫酸分步电离硫原子总数守恒
+
+[共用条件 · QP 12]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 12]
+31 One mole of sulfuric acid is used to make an aqueous solution. The solution contains H2SO4
+molecules, H⁺ ions, SO4²⁻ ions and HSO4⁻ ions.
+Which statements are correct?
+1 The solution contains 6.02 × 10²³ sulfur atoms.
+2 The solution contains an exactly equal number of H⁺ ions and HSO4⁻ ions.
+3 One mole of SO4²⁻ ions contains two moles of electrons.
+
+[P1 官方答案 · MS 3]
+D
+
+页图  pages/s18_11/qp12.png  pages/s18_11/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s18_11/Q32  |  9701/11 M/J 2018 Q32  |  1 分
+考纲  3.6
+考法  结冰放热且氢键排列更规则
+
+[共用条件 · QP 12]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 12]
+32 Which statements are correct?
+1 The hydrogen bonds in ice are more regularly arranged than in water.
+2 The solidification of water to form ice is exothermic.
+3 Pure water is less dense than ice.
+
+[P1 官方答案 · MS 3]
+B
+
+页图  pages/s18_11/qp12.png  pages/s18_11/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s18_11/Q33  |  9701/11 M/J 2018 Q33  |  1 分
+考纲  5.2
+考法  从钙与水反应焓求碱生成焓只需水数据
+
+[共用条件 · QP 12]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 12]
+33 Calcium reacts with water to form calcium hydroxide and hydrogen.
+Ca(s) + 2H2O(l) → Ca(OH)2(s) + H2(g)
+The standard enthalpy change for this reaction is –414kJmol⁻¹.
+What further information is needed in order to calculate the standard enthalpy change of
+formation of calcium hydroxide, Ca(OH)2(s)?
+1 for H2O(l)
+2 for H2(g)
+3 first and second ionisation energies of Ca
+
+[P1 官方答案 · MS 3]
+D
+
+页图  pages/s18_11/qp12.png  pages/s18_11/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s18_11/Q34  |  9701/11 M/J 2018 Q34  |  1 分
+考纲  7.1
+考法  动态平衡浓度恒定正逆速率相等
+
+[共用条件 · QP 12]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 13]
+34 Which statements are correct when a reversible reaction is at equilibrium?
+1 All species are at equal concentration.
+2 The concentrations of all species remain constant.
+3 The rate of the forward reaction equals the rate of the reverse reaction.
+
+[P1 官方答案 · MS 3]
+C
+
+页图  pages/s18_11/qp12.png  pages/s18_11/qp13.png  pages/s18_11/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s18_11/Q35  |  9701/11 M/J 2018 Q35  |  1 分
+考纲  6.1
+考法  溴氢化合变价排除复分解沉淀
+
+[共用条件 · QP 12]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 13]
+35 Each of the three mixtures shown can result in a chemical reaction.
+Which mixtures result in a redox reaction?
+1 bromine + hydrogen
+2 sodium chloride + concentrated sulfuric acid
+3 potassium iodide + silver nitrate
+
+[P1 官方答案 · MS 3]
+D
+
+页图  pages/s18_11/qp12.png  pages/s18_11/qp13.png  pages/s18_11/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s18_11/Q36  |  9701/11 M/J 2018 Q36  |  1 分
+考纲  12.1
+考法  氮氧化物与烃光照形成二次污染物
+
+[共用条件 · QP 12]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 13]
+36 Which statements correctly describe an oxide of nitrogen acting as an atmospheric pollutant?
+1 Nitrogen monoxide, NO, reacts with oxygen to form nitrogen dioxide which contributes to
+acid rain.
+2 Nitrogen dioxide reacts with sulfur dioxide to form sulfur trioxide which reacts with water to
+form sulfuric acid.
+3 Nitrogen oxides react with unburnt hydrocarbons in sunlight to form other pollutants.
+
+[P1 官方答案 · MS 3]
+A
+
+页图  pages/s18_11/qp12.png  pages/s18_11/qp13.png  pages/s18_11/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s18_11/Q37  |  9701/11 M/J 2018 Q37  |  1 分
+考纲  20.1
+考法  聚合片段隔碳连氯反推聚氯乙烯
+
+[共用条件 · QP 12]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 13]
+37 Polymer Z contains the length of polymer chain shown below.
+This short length of chain is found many times within the chains of polymer Z, although it is not
+the repeat unit.
+–CH2–CHCl–CH2–
+What could be the name of polymer Z?
+1 poly(2-chloropropene)
+2 poly(chloroethene)
+3 PVC
+
+[P1 官方答案 · MS 3]
+C
+
+页图  pages/s18_11/qp12.png  pages/s18_11/qp13.png  pages/s18_11/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s18_11/Q38  |  9701/11 M/J 2018 Q38  |  1 分
+考纲  14.2
+考法  柠檬烯强氧化放二氧化碳并生成二酮酸
+
+[共用条件 · QP 14]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 14]
+38 Limonene is found in lemons.
+limonene
+Limonene is heated with concentrated acidified potassium manganate(VII).
+Which compounds are produced?
+1 CH3COCH2CH2CH(CH2CO2H)2
+2 CO2
+3 CH3COCH2CH2CH(COCH3)CH2CO2H
+
+[P1 官方答案 · MS 3]
+C
+
+页图  pages/s18_11/qp14.png  pages/s18_11/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s18_11/Q39  |  9701/11 M/J 2018 Q39  |  1 分
+考纲  15.1
+考法  制冷剂氟氯烃光解导致臭氧消耗
+
+[共用条件 · QP 14]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 14]
+39 Chlorofluoroalkanes have been used as the refrigerant in refrigerators but care has to be taken in
+disposing of old refrigerators.
+Which statements about chlorofluoroalkanes are correct?
+1 C–Cl bonds more readily undergo homolytic fission than C–F bonds.
+2 Care is taken in the disposal of old refrigerators because of possible ozone depletion.
+3 C2H4ClF is more volatile than C2H6.
+
+[P1 官方答案 · MS 3]
+B
+
+页图  pages/s18_11/qp14.png  pages/s18_11/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s18_11/Q40  |  9701/11 M/J 2018 Q40  |  1 分
+考纲  17.1 · 2.3
+考法  元素组成结合羰基阳性斐林阴性推丁酮
+
+[共用条件 · QP 14]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 14]
+40 The Mr of compound X is 72. The composition by mass of X is 66.7% carbon, 11.1% hydrogen
+and 22.2% oxygen. X gives an orange precipitate with 2,4-dinitrophenylhydrazine reagent.
+X does not react with Fehling’s reagent.
+What can be deduced from this information?
+1 X is a carbonyl compound.
+2 X is a ketone.
+3 X is butanone.
+
+[P1 官方答案 · MS 3]
+A
+
+页图  pages/s18_11/qp14.png  pages/s18_11/ms03.png

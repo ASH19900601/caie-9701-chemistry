@@ -1,0 +1,839 @@
+9701/13 M/J 2021  |  P1  |  40 marks on QP
+QP  pdf/9701_s21_qp_13.pdf
+MS  pdf/9701_s21_ms_13.pdf
+题卷与 MS 由 PDF 文本层转写。结构式、弯箭头、上下标、分式、图谱及表格位置请核对页图。
+页码从 1 开始。页图路径相对索引根目录。〔数字〕为 MS 分值栏，题面分数保留原印刷值。
+
+────────────────────────────────────────────────────────────────────
+s21_13/Q1  |  9701/13 M/J 2021 Q1  |  1 分
+考纲  2.3
+考法  质量百分数转最简比辨含氯有机物
+
+[QP 2]
+1 Compound X is an organic compound that contains 30.6% carbon, 3.8% hydrogen, 20.4%
+oxygen and 45.2% chlorine by mass.
+What is the empirical formula of X?
+A C2H3OCl B C2H4OCl C C3H4OCl D C4H3O2Cl2
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s21_13/qp02.png  pages/s21_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s21_13/Q2  |  9701/13 M/J 2021 Q2  |  1 分
+考纲  2.4
+考法  丙烷燃烧按三倍关系求气体体积
+
+[QP 2]
+2 A sample of propane, C3H8, with a mass of 9.61g is completely combusted in an excess of
+oxygen under room conditions.
+Which volume of carbon dioxide gas is produced?
+A 4.89dm³ B 5.24dm³ C 14.7dm³ D 15.7dm³
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s21_13/qp02.png  pages/s21_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s21_13/Q3  |  9701/13 M/J 2021 Q3  |  1 分
+考纲  1.1
+考法  铵离子总十电子与氖相同
+
+[QP 2]
+3 Which atom has the same number of electrons as an ammonium ion?
+A Mg B Na C Ne D O
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s21_13/qp02.png  pages/s21_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s21_13/Q4  |  9701/13 M/J 2021 Q4  |  1 分
+考纲  3.5
+考法  肟中氧孤对压角双键碳角最大
+
+[QP 2]
+4 Ethanal reacts with hydroxylamine, NH2OH, to form the molecule shown.
+H H
+y z
+H C C N O H
+x
+H
+What is the order of increasing bond angle in this structure from smallest to largest?
+A z, x, y B y, z, x C x, z, y D z, y, x
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s21_13/qp02.png  pages/s21_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s21_13/Q5  |  9701/13 M/J 2021 Q5  |  1 分
+考纲  3.6
+考法  甲烷二氯甲烷甲醇分子间力辨析
+
+[QP 3]
+5 Descriptions of the bonding in three substances are given.
+substance 1 strong covalent bonds between atoms, permanent dipole-dipole
+attractions between molecules
+substance 2 strong covalent bonds between atoms, weak forces between molecules
+substance 3 strong covalent bonds between atoms, hydrogen bonding between
+molecules
+Which compounds could be substances 1, 2 and 3?
+substance 1 substance 2 substance 3
+A CH3OH Al2Cl6 CH2Cl2
+B Al2Cl6 CH2Cl2 CH4
+C CH2Cl2 CH4 CH3OH
+D CH4 CH3OH H2O
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s21_13/qp03.png  pages/s21_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s21_13/Q6  |  9701/13 M/J 2021 Q6  |  1 分
+考纲  3.2
+考法  单质中不出现正负离子间离子键
+
+[QP 3]
+6 Which type of bonding is never found in elements?
+A covalent
+B ionic
+C metallic
+D van der Waals’ forces
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s21_13/qp03.png  pages/s21_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s21_13/Q7  |  9701/13 M/J 2021 Q7  |  1 分
+考纲  5.2
+考法  沿焓循环换向注意正负号
+
+[QP 3]
+7 Using the information in the table, what is the enthalpy change, q, for the reaction described?
+Cs⁺(g) + Br⁻(g) → CsBr(s) ∆H = qkJmol⁻¹
+standard value
+enthalpy change /kJmol⁻¹
+ΔHsolo CsBr(s) +25.9
+ΔHhydo Cs⁺(g) –276
+ΔHhydo Br⁻(g) –335
+A –636.9 B –585.1 C +585.1 D +636.9
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s21_13/qp03.png  pages/s21_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s21_13/Q8  |  9701/13 M/J 2021 Q8  |  1 分
+考纲  5.2
+考法  两摩尔水生成焓按箭头定正负
+
+[QP 4]
+8 Which enthalpy change is indicated by X in the enthalpy cycle shown?
+C(s) + 2H₂(g) + 2O₂(g)
+CH₄(g) CO₂(g) + X
+CH₄(g)
+CH₄(g) + 2O₂(g) CO₂(g) + 2H₂O(l)
+A –4 × the enthalpy of combustion of hydrogen
+B +4 × the enthalpy of combustion of hydrogen
+C –2 × the enthalpy of formation of water
+D +2 × the enthalpy of formation of water
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s21_13/qp04.png  pages/s21_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s21_13/Q9  |  9701/13 M/J 2021 Q9  |  1 分
+考纲  6.1
+考法  铜与稀硝酸配平计入硝酸根成盐
+
+[QP 4]
+9 Copper dissolves in dilute nitric acid producing a blue solution of Cu(NO3)2, water and
+nitrogen(II) oxide as the only products.
+How many moles of acid react with three moles of copper in the balanced equation?
+A 2 B 4 C 6 D 8
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s21_13/qp04.png  pages/s21_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s21_13/Q10  |  9701/13 M/J 2021 Q10  |  1 分
+考纲  7.1
+考法  合成氨平衡式分压按系数乘方
+
+[QP 4]
+10 Nitrogen reacts with hydrogen to produce ammonia.
+N2(g) + 3H2(g) 2NH3(g)
+A mixture of 2.00mol of nitrogen, 6.00mol of hydrogen and 2.40mol of ammonia is allowed to
+reach equilibrium in a sealed vessel of volume 1 dm³. It is found that 2.32mol of nitrogen were
+present in the equilibrium mixture.
+Which expression will give the value of Kc?
+(1.76)²
+A ₃
+(2.32)(6.96)
+(1.76)²
+B ₃
+(2.32)(6.32)
+(2.08)²
+C ₃
+(2.32)(6.32)
+(2.40)²
+D ₃
+(2.32)(6.00)
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s21_13/qp04.png  pages/s21_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s21_13/Q11  |  9701/13 M/J 2021 Q11  |  1 分
+考纲  7.1
+考法  氨催化氧化按放热增摩尔选低温低压
+
+[QP 5]
+11 Nitric acid is produced by oxidising ammonia. The first step is to react ammonia with oxygen in
+the presence of a catalyst to form nitrogen monoxide.
+4NH3(g) + 5O2(g) 4NO(g) + 6H2O(g) ΔH = –1636kJmol⁻¹
+Which set of conditions will produce the greatest yield of nitrogen monoxide at equilibrium?
+temperature pressure
+A high high
+B high low
+C low high
+D low low
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s21_13/qp05.png  pages/s21_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s21_13/Q12  |  9701/13 M/J 2021 Q12  |  1 分
+考纲  8.2
+考法  升温分布峰降低高能尾部变长
+
+[QP 5]
+12 The height of the peak of the curve in a Boltzmann distribution represents the number of
+molecules that have the most probable energy.
+A sample of gas has its temperature decreased without changing the number of molecules
+present.
+Which statement correctly describes a feature of the Boltzmann distribution for the gas when the
+temperature decreases?
+A The value of the most probable energy would stay the same.
+B The number of molecules with the most probable energy would increase.
+C The area under the molecular energy distribution curve would decrease.
+D The number of molecules at the very high energy end of the distribution would stay the
+same.
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s21_13/qp05.png  pages/s21_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s21_13/Q13  |  9701/13 M/J 2021 Q13  |  1 分
+考纲  12.1
+考法  氨入水弱碱电离辨溶液微粒
+
+[QP 5]
+13 Ammonia exists as simple covalent molecules, NH3. Ammonia can react with suitable reagents to
+form products containing ammonium ions, NH4⁺. Ammonia can also react with suitable reagents
+to form products containing amide ions, NH2⁻.
+Which of these nitrogen-containing species are present in an aqueous solution of ammonia?
+A ammonia molecules and amide ions
+B ammonia molecules and ammonium ions
+C ammonia molecules only
+D ammonium ions only
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s21_13/qp05.png  pages/s21_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s21_13/Q14  |  9701/13 M/J 2021 Q14  |  1 分
+考纲  12.1
+考法  过量硝酸铵淋失污染饮用水
+
+[QP 6]
+14 Which problem can result if too much NH4NO3 is applied to crops by farmers?
+A Not all the NH4NO3 is used by plants and the excess makes the soil alkaline.
+B Rain washes some of the NH4NO3 into rivers where it forms a precipitate.
+C Some of the NH4NO3 dissolves in groundwater which may eventually be used for drinking.
+D Ammonia is produced; this lowers the pH of the soil.
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s21_13/qp06.png  pages/s21_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s21_13/Q15  |  9701/13 M/J 2021 Q15  |  1 分
+考纲  11.1
+考法  卤素向下分子增大熔点升高
+
+[QP 6]
+15 When descending Group 17 from chlorine to iodine, which statement is correct?
+A The hydrides become less thermally stable as they become weaker reducing agents.
+B The hydrides become more thermally stable as the reactivity of the elements decreases.
+C The volatility of the elements decreases as the van der Waals’ forces increase.
+D The volatility of the elements increases as the size of the molecules increases.
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s21_13/qp06.png  pages/s21_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s21_13/Q16  |  9701/13 M/J 2021 Q16  |  1 分
+考纲  11.3
+考法  混合钠盐分步识别氯和碘离子
+
+[QP 6]
+16 A powder is known to be either a single sodium halide or a mixture of two sodium halides.
+A sample of the powder was dissolved in water.
+Aqueous silver nitrate was added, and a pale yellow precipitate was formed. When concentrated
+aqueous ammonia was then added, this precipitate partly dissolved leaving a darker yellow
+precipitate.
+What could the powder be?
+A sodium bromide only
+B sodium iodide only
+C a mixture of sodium chloride and sodium bromide
+D a mixture of sodium chloride and sodium iodide
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s21_13/qp06.png  pages/s21_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s21_13/Q17  |  9701/13 M/J 2021 Q17  |  1 分
+考纲  10.1
+考法  镁钡化合物溶解性与用途配对
+
+[QP 6]
+17 Which statement is correct?
+A Doctors can use the very insoluble MgSO4 to investigate the digestive system.
+B Farmers can lower the pH of soil by spreading CaCO3 on it.
+C Students can test a solution for SO4²⁻ ions by using Ba(NO3)2(aq) followed by HNO3(aq).
+D The insoluble hydroxide, Ba(OH)2, can be safely used to lower the acidity of the stomach.
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s21_13/qp06.png  pages/s21_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s21_13/Q18  |  9701/13 M/J 2021 Q18  |  1 分
+考纲  10.1
+考法  金属或碳酸盐遇酸由现象辨固体
+
+[QP 7]
+18 A solid, X, was placed in an excess of the liquid Y.
+A colourless gas was given off and a white precipitate was seen. The precipitate was not X.
+What could be the identities of X and Y?
+X Y
+A BaCO3 H2O
+B Ca dilute H2SO4
+C Mg dilute H2SO4
+D SrCO3 dilute HCl
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s21_13/qp07.png  pages/s21_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s21_13/Q19  |  9701/13 M/J 2021 Q19  |  1 分
+考纲  9.2
+考法  钠磷氧化物入水分别强碱强酸
+
+[QP 7]
+19 Two oxides of Period 3 elements are added separately to water. Both react to form colourless
+solutions. One solution is alkaline, the other is acidic.
+What could be the two oxides?
+A Al2O3 and SiO2
+B Al2O3 and P4O10
+C Na2O and P4O10
+D Na2O and SiO2
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s21_13/qp07.png  pages/s21_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s21_13/Q20  |  9701/13 M/J 2021 Q20  |  1 分
+考纲  13.4
+考法  排除端烯及相同取代基找立体异构
+
+[QP 7]
+20 Which compound shows stereoisomerism?
+A 2-methylbut-2-ene
+B 2-chloropropan-1-ol
+C difluorochlorobromomethane
+D pent-1-ene
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s21_13/qp07.png  pages/s21_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s21_13/Q21  |  9701/13 M/J 2021 Q21  |  1 分
+考纲  14.2
+考法  氧化断键由两种含碳产物推甲基丙烯
+
+[QP 7]
+21 Two carbon-containing products result from the reaction of alkene Z with a hot, concentrated,
+acidified solution of potassium manganate(VII).
+One product forms an orange precipitate with 2,4-dinitrophenylhydrazine reagent. The other
+product is a gas which gives a white precipitate with aqueous calcium hydroxide.
+Which alkene could be alkene Z?
+A but-2-ene
+B 2-methylpropene
+C 2-methylbut-2-ene
+D propene
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s21_13/qp07.png  pages/s21_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s21_13/Q22  |  9701/13 M/J 2021 Q22  |  1 分
+考纲  14.2
+考法  乙烯加溴化氢弯箭从双键指氢
+
+[QP 8]
+22 What is the correct mechanism for the addition of hydrogen bromide to ethene?
+H H H H H H
+A C C H C C⁺ H C C Br
+H⁻
+H + H Br H H H
+Brδ
+δ⁻
+H
+H H H H H H
+B C C H C C⁺ H C C Br
+Br⁻
+H + H H H H H
+Hδ
+δ⁻
+Br
+H H H H H H
+C C C H C C⁺ H C C Br
+H⁻
+H +H Br H H H
+Brδ
+δ⁻
+H
+H H H H H H
+D C C H C C⁺ H C C Br
+Br⁻
+H + H H H H H
+Hδ
+δ⁻
+Br
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s21_13/qp08.png  pages/s21_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s21_13/Q23  |  9701/13 M/J 2021 Q23  |  1 分
+考纲  15.1
+考法  两种叔卤代烷均可单分子取代
+
+[QP 8]
+23 Halogenoalkanes react with nucleophiles such as OH⁻.
+Which pair of halogenoalkanes both react via an SN1 mechanism?
+A B
+Br Cl
+and and Cl
+Br
+C D
+Br
+Br and Cl and Br
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s21_13/qp08.png  pages/s21_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s21_13/Q24  |  9701/13 M/J 2021 Q24  |  1 分
+考纲  2.4
+考法  甲醇乙醇混燃由产物比反求组成
+
+[QP 9]
+24 A mixture of ethanol and methanol is burned in oxygen to produce 35cm³ of CO2 and 55cm³ of
+H2O.
+Complete combustion occurs and the volumes of both products are measured at 101kPa and
+120°C.
+What is the molar ratio, ethanol:methanol, in the mixture?
+A 1:3 B 2:3 C 3:2 D 3:1
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s21_13/qp09.png  pages/s21_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s21_13/Q25  |  9701/13 M/J 2021 Q25  |  1 分
+考纲  16.1
+考法  乙醇与钠生成醇盐辨反应类别
+
+[QP 9]
+25 Two reactions are shown. Only one product is identified in each reaction.
+ethanol + acidified Cr2O7²⁻ → ethanal
+ethanol + sodium → sodium ethoxide
+Which statement about these reactions is correct?
+A The formations of both ethanal and sodium ethoxide are redox reactions.
+B The formations of both ethanal and sodium ethoxide result in colour changes.
+C The formation of ethanal is catalysed by potassium dichromate.
+D The formation of sodium ethoxide is a dehydration reaction.
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s21_13/qp09.png  pages/s21_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s21_13/Q26  |  9701/13 M/J 2021 Q26  |  1 分
+考纲  17.1
+考法  乙醛与二硝基苯肼反应酸酯不反应
+
+[QP 9]
+26 The skeletal formulae of three compounds are shown.
+R S T
+OH O
+O O O
+Which compounds will give a positive test with 2,4-dinitrophenylhydrazine reagent?
+A R only B R and S only C S and T only D R, S and T
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s21_13/qp09.png  pages/s21_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s21_13/Q27  |  9701/13 M/J 2021 Q27  |  1 分
+考纲  17.1 · 19.2
+考法  氰醇中心无氢反推酮亲核加成
+
+[QP 10]
+27 The diagram shows the structure of a compound formed by the reaction of HCN with a carbonyl
+compound, X.
+C₄H₉
+H₃C C CN
+OH
+What is the mechanism of this reaction and what is the functional group in X?
+mechanism of reaction functional group in X
+A electrophilic addition aldehyde
+B electrophilic addition ketone
+C nucleophilic addition aldehyde
+D nucleophilic addition ketone
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s21_13/qp10.png  pages/s21_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s21_13/Q28  |  9701/13 M/J 2021 Q28  |  1 分
+考纲  19.2
+考法  腈碳计入主链由产物反推支链位置
+
+[QP 10]
+28 Compound Y is treated with a single reagent under suitable conditions. 2-methylbutanoic acid is
+produced.
+What could compound Y be?
+A pentan-2-one
+B 2-methylbutan-2-ol
+C 2-methylbutanenitrile
+D methylpropanenitrile
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s21_13/qp10.png  pages/s21_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s21_13/Q29  |  9701/13 M/J 2021 Q29  |  1 分
+考纲  18.1
+考法  支链羧酸还原产伯醇辨羟基位置
+
+[QP 10]
+29 Two reactions are shown.
+LiAlH₄
+(CH₃)₂CHCO₂H alcohol P
+hydrolysis
+CH₃CO₂CH(CH₃)₂ alcohol Q + acid R
+To which classes of alcohol do P and Q belong?
+P Q
+A primary primary
+B primary secondary
+C secondary primary
+D secondary secondary
+
+[P1 官方答案 · MS 3]
+B
+
+页图  pages/s21_13/qp10.png  pages/s21_13/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s21_13/Q30  |  9701/13 M/J 2021 Q30  |  1 分
+考纲  22.1
+考法  缺羟基羰基吸收锁定醚侧链
+
+[QP 11]
+30 The infra-red spectrum of molecule Z is shown.
+100
+transmittance/%
+50
+0
+4000 3000 2000 1500 1000 500
+wavenumber/cm⁻¹
+What could be the identity of Z?
+A B
+HO OH
+O O
+HO O O O
+C D
+O O
+O O O O
+
+[P1 官方答案 · MS 3]
+D
+
+页图  pages/s21_13/qp11.png  pages/s21_13/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s21_13/Q31  |  9701/13 M/J 2021 Q31  |  1 分
+考纲  1.4
+考法  首电离能族内下降跨周期有例外
+
+[共用条件 · QP 12]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 12]
+31 Which statements about first ionisation energies are correct?
+1 They are always endothermic.
+2 They decrease down Group 2.
+3 They decrease across Period 3.
+
+[P1 官方答案 · MS 3]
+B
+
+页图  pages/s21_13/qp12.png  pages/s21_13/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s21_13/Q32  |  9701/13 M/J 2021 Q32  |  1 分
+考纲  6.1
+考法  离子分解按价态与系数求电子数
+
+[共用条件 · QP 12]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 12]
+32 The equation shows the decomposition of three moles of an ion containing chromium in an acid
+solution.
+3CrO4³⁻(aq) + 8H⁺(aq) → 2CrO4²⁻(aq) + Cr³⁺(aq) + 4H2O(l)
+Which statements are correct?
+1 One mole of CrO4³⁻ is reduced.
+2 Two moles of CrO4³⁻ are oxidised.
+3 Three moles of electrons are transferred.
+
+[P1 官方答案 · MS 3]
+B
+
+页图  pages/s21_13/qp12.png  pages/s21_13/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s21_13/Q33  |  9701/13 M/J 2021 Q33  |  1 分
+考纲  8.3
+考法  酸催化双糖水解改变反应路径
+
+[共用条件 · QP 12]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 12]
+33 Disaccharides are hydrolysed in slightly acidic solutions. This reaction is very slow.
+A biological catalyst is added to a slightly acidic mixture of three disaccharides, sucrose, maltose
+and lactose. The hydrolysis reaction remains slow for sucrose and maltose but is now much
+faster for lactose.
+Which statements about the catalyst are correct?
+1 The catalyst increases the activation energy of all three hydrolysis reactions.
+2 The catalyst shows specificity.
+3 The hydrolysis of lactose using a catalyst has a different mechanism to the hydrolysis of
+lactose without a catalyst.
+
+[P1 官方答案 · MS 3]
+C
+
+页图  pages/s21_13/qp12.png  pages/s21_13/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s21_13/Q34  |  9701/13 M/J 2021 Q34  |  1 分
+考纲  12.1
+考法  固体硫经催化氧化再水合成强酸
+
+[共用条件 · QP 12]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 13]
+34 Element X is a solid under room conditions. It occurs as a contaminant of fossil fuels.
+Its oxide, Y, is formed when fossil fuels are burned.
+In the atmosphere, Y can be further oxidised to Z.
+Which statements about X, Y and Z are correct?
+1 Atoms of X have paired p electrons.
+2 The atmospheric oxidation of Y to Z is a catalysed reaction.
+3 With water, Z forms a strong acid.
+
+[P1 官方答案 · MS 3]
+A
+
+页图  pages/s21_13/qp12.png  pages/s21_13/qp13.png  pages/s21_13/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s21_13/Q35  |  9701/13 M/J 2021 Q35  |  1 分
+考纲  11.4
+考法  氯气热浓碱歧化生成氯酸钠
+
+[共用条件 · QP 12]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 13]
+35 Which reagents produce a solution of sodium chlorate(V)?
+1 chlorine and hot concentrated sodium hydroxide solution
+2 chlorine and cold dilute sodium hydroxide solution
+3 chlorine dissolved in water at room temperature
+
+[P1 官方答案 · MS 3]
+D
+
+页图  pages/s21_13/qp12.png  pages/s21_13/qp13.png  pages/s21_13/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s21_13/Q36  |  9701/13 M/J 2021 Q36  |  1 分
+考纲  3.3
+考法  周期内金属离子半径缩小金属键增强
+
+[共用条件 · QP 12]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 13]
+36 Which statements help to explain the increase in melting point from sodium to aluminium?
+1 The charge on the metal ion increases.
+2 There are more delocalised electrons per metal ion.
+3 The radius of the metal ion decreases.
+
+[P1 官方答案 · MS 3]
+A
+
+页图  pages/s21_13/qp12.png  pages/s21_13/qp13.png  pages/s21_13/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s21_13/Q37  |  9701/13 M/J 2021 Q37  |  1 分
+考纲  13.4
+考法  溴代环碳两侧路径不同辨手性
+
+[共用条件 · QP 12]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 13]
+37 The diagram shows a molecule of a compound used as a flame retardant.
+Br
+Br
+Br
+Br Br
+Br
+Which statements about this structure are correct?
+1 Each brominated C atom is chiral.
+2 The molecular formula is C12H20Br6.
+3 The C–C–C bond angles are all 120°.
+
+[P1 官方答案 · MS 3]
+D
+
+页图  pages/s21_13/qp12.png  pages/s21_13/qp13.png  pages/s21_13/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s21_13/Q38  |  9701/13 M/J 2021 Q38  |  1 分
+考纲  15.1
+考法  溴乙烷水溶碱取代醇溶碱消去
+
+[共用条件 · QP 14]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 14]
+38 Bromoethane reacts with NaOH in different ways depending on the solvent used.
+Which rows about these reactions are correct?
+solvent used organic product
+1 water ethan-1,2-diol
+2 ethanol ethene
+3 water ethanol
+
+[P1 官方答案 · MS 3]
+C
+
+页图  pages/s21_13/qp14.png  pages/s21_13/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s21_13/Q39  |  9701/13 M/J 2021 Q39  |  1 分
+考纲  17.1
+考法  比较三种羰基物的碘仿反应
+
+[共用条件 · QP 14]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 14]
+39 Three compounds, X, Y and Z, are shown.
+X Y Z
+C2H5COCH3 C2H5CHO CH3CO2H
+Which statements about X, Y and Z are correct?
+1 X reacts with alkaline aqueous iodine.
+2 Y reacts with Tollens’ reagent.
+3 Z does not react with alkaline aqueous iodine.
+
+[P1 官方答案 · MS 3]
+A
+
+页图  pages/s21_13/qp14.png  pages/s21_13/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s21_13/Q40  |  9701/13 M/J 2021 Q40  |  1 分
+考纲  18.2
+考法  羟基戊酸分子内酯化计环大小
+
+[共用条件 · QP 14]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 14]
+40 5-hydroxypentanoic acid is readily converted into the cyclic compound L.
+L
+O
+O
+Which statements about this reaction are correct?
+1 Acidified sodium dichromate(VI) is used as a reagent.
+2 A water molecule is produced in the reaction.
+3 The reaction can be catalysed by concentrated H2SO4.
+
+[P1 官方答案 · MS 3]
+C
+
+页图  pages/s21_13/qp14.png  pages/s21_13/ms03.png

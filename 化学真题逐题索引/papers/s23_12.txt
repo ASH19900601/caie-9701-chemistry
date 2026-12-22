@@ -1,0 +1,797 @@
+9701/12 M/J 2023  |  P1  |  40 marks on QP
+QP  pdf/9701_s23_qp_12.pdf
+MS  pdf/9701_s23_ms_12.pdf
+题卷与 MS 由 PDF 文本层转写。结构式、弯箭头、上下标、分式、图谱及表格位置请核对页图。
+页码从 1 开始。页图路径相对索引根目录。〔数字〕为 MS 分值栏，题面分数保留原印刷值。
+
+────────────────────────────────────────────────────────────────────
+s23_12/Q1  |  9701/12 M/J 2023 Q1  |  1 分
+考纲  1.3
+考法  氯原子质谱失一电子再写电子排布
+
+[QP 2]
+1 When chlorine gas is analysed in a mass spectrometer ³⁵Cl⁺ ions are detected.
+Which row is correct?
+number of electronic
+neutrons in ³⁵Cl⁺ configuration of ³⁵Cl⁺
+A 17 1s²2s²2p⁶3s²3p⁴
+B 17 1s²2s²2p⁶3s²3p⁶
+C 18 1s²2s²2p⁶3s²3p⁴
+D 18 1s²2s²2p⁶3s²3p⁶
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s23_12/qp02.png  pages/s23_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s23_12/Q2  |  9701/12 M/J 2023 Q2  |  1 分
+考纲  1.3
+考法  铍负离子有单电子可作自由基
+
+[QP 2]
+2 Which species is a free radical?
+A He B Be⁻ C O²⁻ D Zn
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s23_12/qp02.png  pages/s23_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s23_12/Q3  |  9701/12 M/J 2023 Q3  |  1 分
+考纲  1.4
+考法  比较首电离能注意稀有气体高值
+
+[QP 2]
+3 Which statement is correct?
+A The first ionisation energy of chlorine is more than the first ionisation energy of argon.
+B The second ionisation energy of calcium is more than the second ionisation energy of
+magnesium.
+C The second ionisation energy of sulfur is equal to the first ionisation energy of phosphorus.
+D The eighth ionisation energy of chlorine is more than the first ionisation energy of neon.
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s23_12/qp02.png  pages/s23_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s23_12/Q4  |  9701/12 M/J 2023 Q4  |  1 分
+考纲  2.4
+考法  己烷完全燃烧合计十三摩尔产物
+
+[QP 2]
+4 If 1 mole of hexane combusts in an excess of oxygen, how many moles of products are formed?
+A 11 B 12 C 13 D 14
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s23_12/qp02.png  pages/s23_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s23_12/Q5  |  9701/12 M/J 2023 Q5  |  1 分
+考纲  2.4
+考法  等质量碳酸盐按摩尔质量比较耗酸
+
+[QP 2]
+5 Separate samples, each of mass 1.0g, of the compounds listed are treated with an excess of dilute
+acid.
+Which compound releases the largest amount of CO₂?
+A 1.0g CaCO₃ B 1.0g Li₂CO₃ C 1.0g MgCO₃ D 1.0g Na₂CO₃
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s23_12/qp02.png  pages/s23_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s23_12/Q6  |  9701/12 M/J 2023 Q6  |  1 分
+考纲  3.5
+考法  亚硝酰氯中心氮三电子域平面杂化
+
+[QP 2]
+6 Which statement about the Cl–N=O molecule is correct?
+A Each molecule contains one σ and two π bonds.
+B It is a non-polar molecule.
+C It is a linear molecule.
+D The nitrogen atom is sp² hybridised .
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s23_12/qp02.png  pages/s23_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s23_12/Q7  |  9701/12 M/J 2023 Q7  |  1 分
+考纲  3.5
+考法  分子形状结合孤对与成键对总数
+
+[QP 3]
+7 Which row is correct?
+molecule shape total number of pairs of electrons in
+the valence shell of the central atom
+A CO₂ linear two
+B BF₃ trigonal planar three
+C NH₃ regular tetrahedral four
+D PF₅ octahedral six
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s23_12/qp03.png  pages/s23_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s23_12/Q8  |  9701/12 M/J 2023 Q8  |  1 分
+考纲  4.1
+考法  容器体积换立方米求气体质量
+
+[QP 3]
+8 The volume of a vessel is 1.20 × 10⁻³ m³. It contains pure argon at a pressure of 1.00 × 10⁵ Pa,
+and at a temperature of 25.0 °C. Under these conditions it can be assumed that argon behaves as
+an ideal gas.
+Which mass of argon does it contain?
+A 0.0485g B 1.93g C 10.4g D 23.0g
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s23_12/qp03.png  pages/s23_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s23_12/Q9  |  9701/12 M/J 2023 Q9  |  1 分
+考纲  5.1
+考法  强酸碱混合按限量物求中和焓
+
+[QP 3]
+9 A student mixed 25.0cm³ of 4.00moldm⁻³ hydrochloric acid with an equal volume of 4.00moldm⁻³
+sodium hydroxide. The initial temperature of both solutions was 15.0°C. The maximum temperature
+recorded was 30.0°C. The heat capacity of the final solution can be assumed to be 4.18JK⁻¹g⁻¹
+and the density of this solution can be assumed to be 1.00gcm⁻³.
+Using these results, what is the enthalpy change of neutralisation of hydrochloric acid?
+A –62.7kJmol⁻¹
+B –31.4kJmol⁻¹
+C –15.7kJmol⁻¹
+D –3.14kJmol⁻¹
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s23_12/qp03.png  pages/s23_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s23_12/Q10  |  9701/12 M/J 2023 Q10  |  1 分
+考纲  5.2
+考法  一氧化氮氧化用生成焓差计放热
+
+[QP 4]
+10 Nitrogen monoxide is rapidly oxidised to nitrogen dioxide.
+2NO(g) + O₂(g) → 2NO₂(g)
+Nitrogen dioxide can then dimerise to form dinitrogen tetroxide.
+2NO₂(g) → N₂O₄(g) ΔHo = –58kJmol⁻¹
+ΔHofNO = +91kJmol⁻¹ and ΔHofNO₂ = +34kJmol⁻¹
+What is the value of the standard enthalpy change for the reaction shown?
+2NO(g) + O₂(g) → N₂O₄(g)
+A +56kJmol⁻¹ B –1kJmol⁻¹ C –115kJmol⁻¹ D –172kJmol⁻¹
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s23_12/qp04.png  pages/s23_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s23_12/Q11  |  9701/12 M/J 2023 Q11  |  1 分
+考纲  6.1
+考法  氢化铝锂中氢负一追踪价变
+
+[QP 4]
+11 LiAlH lH ⁻ ions in which aluminium has an oxidation state of +3.
+4 contains A 4
+LiAlH₄ reacts with water, as shown.
+LiAlH₄ + 4H₂O → 4H₂ + LiOH + Al(OH)₃
+In this reaction, each of the four water molecules produces one hydroxide ion. It does this by losing
+one H⁺ ion, which reacts with the LiAlH .
+4
+Which changes in oxidation number occur in this reaction?
+A Al increases by 1 and H decreases by 1.
+B H decreases by 2 and also increases by 1.
+C H increases by 1 and also decreases by 1.
+D O decreases by 1 and H increases by 1.
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s23_12/qp04.png  pages/s23_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s23_12/Q12  |  9701/12 M/J 2023 Q12  |  1 分
+考纲  6.1
+考法  硫酸氧钒先求钒正四再追踪
+
+[QP 4]
+12 The vanadium salt, VOSO₄, is soluble in water and reacts readily with powdered manganese in
+dilute sulfuric acid.
+The equation for the reaction is shown.
+Mn(s) + 2VOSO₄(aq) + 2H₂SO₄(aq) → V₂(SO₄)₃(aq) + MnSO₄(aq) + 2H₂O(l)
+Which statement about this reaction is correct?
+A Hydrogen is oxidised in the reaction.
+B Manganese is the reducing agent in this reaction.
+C Sulfuric acid is the oxidising agent in this reaction.
+D The oxidation state of the vanadium changes from +5 to +3.
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s23_12/qp04.png  pages/s23_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s23_12/Q13  |  9701/12 M/J 2023 Q13  |  1 分
+考纲  7.1
+考法  加压移动仅比较平衡气体系数
+
+[QP 5]
+13 In which equilibrium will an increase in pressure at constant temperature increase the yield of the
+products on the right-hand side of the equation?
+A CaCO₃(s) ⇋ CaO(s) + CO₂(g)
+B 4HCl(g) + O₂(g) ⇋ 2H₂O(g) + 2Cl 2(g)
+C 2HI(g) ⇋ H₂(g) + I₂(g)
+D 3Fe(s) + 4H₂O(g) ⇋ Fe₃O₄(s) + 4H₂(g)
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s23_12/qp05.png  pages/s23_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s23_12/Q14  |  9701/12 M/J 2023 Q14  |  1 分
+考纲  7.1
+考法  碘化氢解离生成氢碘等量代入
+
+[QP 5]
+14 Hydrogen iodide is added to an evacuated reaction vessel. The vessel is sealed and warmed. A
+decomposition reaction occurs. Hydrogen and iodine are formed. Some hydrogen iodide remains.
+When equilibrium is established, the total pressure is 1.20 × 10⁵ Pa. The partial pressure of hydrogen
+is 4.00 × 10³ Pa.
+Hydrogen iodide, hydrogen and iodine are all gaseous under the conditions used.
+What is the value of Kp for the equilibrium at this temperature, assuming the decomposition is the
+forward reaction?
+A 1.19 × 10⁻³ B 1.28 × 10⁻³ C 1.38 × 10⁻³ D 1.43 × 10⁻³
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s23_12/qp05.png  pages/s23_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s23_12/Q15  |  9701/12 M/J 2023 Q15  |  1 分
+考纲  8.1
+考法  亚硝酰卤分解比较碰撞和断键
+
+[QP 5]
+15 The equations for two reactions are shown.
+reaction X 2NOBr → 2NO + Br₂
+reaction Y 2NOCl → 2NO + Cl 2
+The two reactions have similar reaction mechanisms.
+The initial rate of reaction X is greater than that of reaction Y when measured under identical
+conditions of temperature, pressure and reactant concentration.
+Which statements explain this difference?
+1 The activation energy for reaction X is less than that of reaction Y.
+2 The Br−Br bond is weaker than the Cl−Cl bond.
+3 A higher frequency of collisions between molecules of NOBr occur than between
+molecules of NOCl.
+A 1 and 2 B 2 and 3 C 1 only D 3 only
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s23_12/qp05.png  pages/s23_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s23_12/Q16  |  9701/12 M/J 2023 Q16  |  1 分
+考纲  8.2
+考法  催化时能量分布峰不变阈值左移
+
+[QP 6]
+16 The diagram shows the Boltzmann distribution of energies in a gas. The gas can take part in a
+reaction with an activation energy, Ea. The gas is maintained at a constant temperature.
+P
+proportion of
+molecules with
+a given energy
+0
+0 Ea
+molecular energy
+Which statement is correct?
+A If a catalyst is added, peak P will be lower and Ea will move to the left.
+B If a catalyst is added, peak P will be lower and Ea will move to the right.
+C If a catalyst is added, peak P will be the same and Ea will move to the left.
+D If a catalyst is added, peak P will be the same and Ea will move to the right.
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s23_12/qp06.png  pages/s23_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s23_12/Q17  |  9701/12 M/J 2023 Q17  |  1 分
+考纲  9.1
+考法  由周期性质反推原子序数大小
+
+[QP 6]
+17 L, M and N are three different elements from Period 3 of the Periodic Table.
+L is the element whose atoms have three unpaired electrons in its 3p sub-shell.
+M is the element with the highest electrical conductivity in the period.
+N is the element with the highest melting point in the period.
+Which statement about element L is correct?
+A L has a higher atomic number than M and a lower atomic number than N.
+B L has a lower atomic number than M and a higher atomic number than N.
+C L has a lower atomic number than both M and N.
+D L has a higher atomic number than both M and N.
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s23_12/qp06.png  pages/s23_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s23_12/Q18  |  9701/12 M/J 2023 Q18  |  1 分
+考纲  9.2
+考法  第三周期元素反应按价态配系数比
+
+[QP 7]
+18 In reactions 1 and 2, X represents an element in Period 3.
+In each reaction, X is forming a product where X is in its highest oxidation state.
+reaction 1 chlorine + element X → XyCl z
+reaction 2 oxygen + element X → XpOq
+Which ratios show a steady increase from sodium to phosphorus?
+A neither z:y nor q:p
+B z:y only
+C q:p only
+D both z:y and q:p
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s23_12/qp07.png  pages/s23_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s23_12/Q19  |  9701/12 M/J 2023 Q19  |  1 分
+考纲  9.2
+考法  钠至磷与试剂反应逐项比较
+
+[QP 7]
+19 Sodium, magnesium, aluminium, silicon and phosphorus are all elements in Period 3 of the Periodic
+Table.
+Three statements about the oxides and chlorides of these elements are given.
+1 The ionically bonded oxides all react with dilute hydrochloric acid.
+2 All metal chlorides produce neutral solutions when added to water.
+3 The two most electronegative elements both form covalently bonded chlorides.
+Which statements are correct?
+A 1, 2 and 3 B 1 and 2 only C 1 and 3 only D 2 and 3 only
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s23_12/qp07.png  pages/s23_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s23_12/Q20  |  9701/12 M/J 2023 Q20  |  1 分
+考纲  10.1
+考法  钡较活泼且碳酸钡较稳定
+
+[QP 7]
+20 The table compares calcium with barium and calcium carbonate with barium carbonate.
+Which row is correct?
+reactivity of the thermal stability of
+element with water the metal carbonate
+A barium is more reactive barium carbonate is more stable
+B barium is more reactive calcium carbonate is more stable
+C calcium is more reactive barium carbonate is more stable
+D calcium is more reactive calcium carbonate is more stable
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s23_12/qp07.png  pages/s23_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s23_12/Q21  |  9701/12 M/J 2023 Q21  |  1 分
+考纲  10.1
+考法  二族离子由相对沉淀量反推溶解性
+
+[QP 8]
+21 Solutions P and Q each contain a different Group 2 ion at the same concentration. One contains
+Mg²⁺ and the other contains Ba²⁺. Tests are carried out on separate 5 cm³ samples of P and Q.
+test 1: add 1 cm³ of 0.1 mol dm⁻³ Na SO (aq)
+2 4
+test 2: add 1 cm³ of 0.1 mol dm⁻³ NaOH(aq)
+What are the results of these tests?
+results in test 1 results in test 2
+A more precipitate with Ba²⁺ more precipitate with Ba²⁺
+B more precipitate with Ba²⁺ more precipitate with Mg²⁺
+C more precipitate with Mg²⁺ more precipitate with Ba²⁺
+D more precipitate with Mg²⁺ more precipitate with Mg²⁺
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s23_12/qp08.png  pages/s23_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s23_12/Q22  |  9701/12 M/J 2023 Q22  |  1 分
+考纲  11.3
+考法  由盐溶液检验结果逆推溶质
+
+[QP 8]
+22 J dissolves in water to give an aqueous solution K.
+K gives a dense white precipitate when aqueous silver nitrate is added.
+When heated with aqueous potassium hydroxide, K gives off a gas that turns moist universal
+indicator paper blue.
+What is J?
+A ammonium chloride
+B ammonium sulfate
+C sodium chloride
+D sodium hydroxide
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s23_12/qp08.png  pages/s23_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s23_12/Q23  |  9701/12 M/J 2023 Q23  |  1 分
+考纲  12.1
+考法  两种铵肥比较含氮率及土壤酸度
+
+[QP 8]
+23 Ammonium sulfate, (NH₄)₂SO₄, and ammonium nitrate, NH₄NO₃, are used as fertilisers.
+These salts have different percentages by mass of nitrogen. They have the same effect as each
+other on the pH of wet neutral soil.
+Which row is correct?
+higher percentage effect on pH of soil
+of nitrogen by mass
+A ammonium nitrate decrease
+B ammonium nitrate increase
+C ammonium sulfate decrease
+D ammonium sulfate increase
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s23_12/qp08.png  pages/s23_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s23_12/Q24  |  9701/12 M/J 2023 Q24  |  1 分
+考纲  14.1
+考法  催化转化一氧化碳还原氮氧化物
+
+[QP 9]
+24 The equation shows a reaction that occurs between carbon monoxide and nitrogen monoxide in a
+catalytic converter.
+2CO(g) + 2NO(g) → 2CO₂(g) + N₂(g)
+Which statement is correct?
+A The catalyst used is finely divided iron.
+B The reaction prevents greenhouse gas emissions into the atmosphere.
+C The reaction reduces the possibility of the formation of photochemical smog.
+D The reaction results in increased ozone depletion.
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s23_12/qp09.png  pages/s23_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s23_12/Q25  |  9701/12 M/J 2023 Q25  |  1 分
+考纲  13.1
+考法  六碳一环一羰基对应十个氢
+
+[QP 9]
+25 Which compound has the molecular formula C₆H₁₀O?
+A B C D
+O
+O O
+OH
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s23_12/qp09.png  pages/s23_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s23_12/Q26  |  9701/12 M/J 2023 Q26  |  1 分
+考纲  13.4
+考法  三碳醇两种四碳醇四种结构
+
+[QP 9]
+26 The general formula for a non-cyclic alcohol is CnH₂n+1OH.
+How many different structural isomers are there for n = 3 and n = 4?
+n = 3 n = 4
+A 2 2
+B 2 4
+C 3 4
+D 3 8
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s23_12/qp09.png  pages/s23_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s23_12/Q27  |  9701/12 M/J 2023 Q27  |  1 分
+考纲  13.4
+考法  羟基酸限定仅一个手性中心
+
+[QP 9]
+27 Compound X, C₅H₁₀O₃, has one chiral carbon atom per molecule. Compound X produces bubbles
+with Na but not with Na₂CO₃.
+Which formula could represent compound X?
+A (CH₃)₂C(OH)CO₂CH₃
+B HOCH₂CH(CH₃)CO₂CH₃
+C CH₃CH₂C(CH₃)(OH)CO₂H
+D CH₃CH(OH)CH(CH₃)CO₂H
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s23_12/qp09.png  pages/s23_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s23_12/Q28  |  9701/12 M/J 2023 Q28  |  1 分
+考纲  14.1
+考法  乙烷逐级氯代两端分配得九种
+
+[QP 10]
+28 Ethane reacts with an excess of chlorine in the presence of ultraviolet light to form a mixture of
+products.
+How many of these products contain two carbon atoms and one or more chlorine atoms?
+A 6 B 7 C 8 D 9
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s23_12/qp10.png  pages/s23_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s23_12/Q29  |  9701/12 M/J 2023 Q29  |  1 分
+考纲  15.1
+考法  溴乙烷热醇碱消去得乙烯
+
+[QP 10]
+29 When bromoethane reacts with hot ethanolic sodium hydroxide a colourless gas is formed. This
+gas decolourises aqueous bromine.
+What is the colourless gas?
+A 1,2-dibromoethane
+B ethanol
+C ethene
+D hydrogen bromide
+
+[P1 官方答案 · MS 3]
+C
+
+页图  pages/s23_12/qp10.png  pages/s23_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s23_12/Q30  |  9701/12 M/J 2023 Q30  |  1 分
+考纲  14.2
+考法  类推炔烃连续加成得同碳二溴物
+
+[QP 10]
+30 Alkynes are hydrocarbons that contain one triple C≡C bond.
+Like alkenes, alkynes take part in addition reactions. A saturated compound can be formed.
+For example, ethyne, H–C≡C–H, reacts with an excess of hydrogen to form ethane.
+Propyne, C₃H₄, undergoes an addition reaction with an excess of hydrogen bromide in two stages.
+Markovnikov’s rule applies to the addition of HBr at each stage.
+What is the main product obtained when propyne reacts with an excess of hydrogen bromide?
+A CH₂BrCH₂CH₂Br
+B CH₃CH₂CHBr₂
+C CH₃CHBrCH₂Br
+D CH₃CBr₂CH₃
+
+[P1 官方答案 · MS 3]
+D
+
+页图  pages/s23_12/qp10.png  pages/s23_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s23_12/Q31  |  9701/12 M/J 2023 Q31  |  1 分
+考纲  14.2
+考法  烷基供电子促进烯与溴亲电加成
+
+[QP 10]
+31 Bromine reacts with alkenes by an electrophilic addition mechanism in which a cation is formed as
+an intermediate.
+Which mixture will produce the most stable intermediate cation?
+A 3,3-dimethylpent-1-ene + bromine
+B ethene + bromine
+C methylpropene + bromine
+D propene + bromine
+
+[P1 官方答案 · MS 3]
+C
+
+页图  pages/s23_12/qp10.png  pages/s23_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s23_12/Q32  |  9701/12 M/J 2023 Q32  |  1 分
+考纲  15.1 · 19.2
+考法  氰根取代过渡态带负电
+
+[QP 11]
+32 Halogenoalkanes react with hot ethanolic potassium cyanide.
+The reaction mechanism is either SN1 or SN2.
+Which statement is correct?
+A All secondary halogenoalkanes react by the SN2 mechanism only.
+B Both the halogenoalkane and the cyanide ion are involved in the initial step of the SN1
+mechanism.
+C Chloroethane reacts with cyanide ions by the SN1 mechanism only.
+D The SN2 mechanism involves a short-lived negatively charged transition state.
+
+[P1 官方答案 · MS 3]
+D
+
+页图  pages/s23_12/qp11.png  pages/s23_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s23_12/Q33  |  9701/12 M/J 2023 Q33  |  1 分
+考纲  16.1
+考法  异构醇分开检验氧化性和碘仿
+
+[QP 11]
+33 X, Y and Z are three isomeric alcohols.
+X CH₃CH₂CH₂CH₂CH₂OH
+Y CH₃CH₂CH(OH)CH₂CH₃
+Z (CH₃)₂C(OH)CH₂CH₃
+Separate samples of each alcohol are warmed with a mild oxidising agent and the results noted.
+One of these alcohols, when dehydrated, will give a pair of cis-trans isomers with molecular formula
+C₅H₁₀.
+Which row is correct?
+reacts with mild gives cis/trans
+oxidising reagents isomers
+A X, Y and Z Y only
+B X, Y and Z Z only
+C X and Y only Y only
+D X and Y only Z only
+
+[P1 官方答案 · MS 3]
+C
+
+页图  pages/s23_12/qp11.png  pages/s23_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s23_12/Q34  |  9701/12 M/J 2023 Q34  |  1 分
+考纲  16.1
+考法  碘仿阳性须有甲基相邻羟碳
+
+[QP 11]
+34 Compound G gives a pale yellow precipitate with alkaline I₂(aq).
+What could be compound G?
+A pentan-1-ol
+B pentan-2-ol
+C pentan-3-ol
+D 2-methylpentan-2-ol
+
+[P1 官方答案 · MS 3]
+B
+
+页图  pages/s23_12/qp11.png  pages/s23_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s23_12/Q35  |  9701/12 M/J 2023 Q35  |  1 分
+考纲  17.1 · 19.2
+考法  氰醇氧负离子夺氢再生氰根
+
+[QP 12]
+35 The mechanism for the reaction between ethanal and hydrogen cyanide starts with the step shown.
+H O
+H C C
+H H
+CN⁻
+What is the correct structure of the intermediate ion formed, and what is the next step in this
+mechanism?
+A B C D
+H ⁺O H CN H ⁻O H CN H ⁺O H CN H ⁻O H CN
+H C C H H C C H H C C H H C C H
+H C H C H C H C
+N N N N
+
+[P1 官方答案 · MS 3]
+D
+
+页图  pages/s23_12/qp12.png  pages/s23_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s23_12/Q36  |  9701/12 M/J 2023 Q36  |  1 分
+考纲  17.1 · 13.1
+考法  丙酮酸有酮羰基给橙色沉淀无醛基不出银镜
+
+[QP 12]
+36 Which compound reacts with 2,4-dinitrophenylhydrazine reagent but does not react with Tollens’
+reagent?
+A CH₃COCO₂H
+B CH₃CH(OH)CHO
+C CH₃COCHO
+D CH₃CH(OH)CH₃
+
+[P1 官方答案 · MS 3]
+A
+
+页图  pages/s23_12/qp12.png  pages/s23_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s23_12/Q37  |  9701/12 M/J 2023 Q37  |  1 分
+考纲  13.4 · 17.1
+考法  斐林阳性兼有手性碳选支链醛
+
+[QP 12]
+37 Compound X has stereoisomers and forms a precipitate when warmed with Fehling’s reagent.
+What could be the structure of compound X?
+A B C D
+O
+O O O
+
+[P1 官方答案 · MS 3]
+D
+
+页图  pages/s23_12/qp12.png  pages/s23_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s23_12/Q38  |  9701/12 M/J 2023 Q38  |  1 分
+考纲  19.2 · 18.2
+考法  丙腈酸水解保留三碳成丙酸
+
+[QP 13]
+38 Which reaction will form propanoic acid?
+A acidic hydrolysis of propyl ethanoate
+B alkaline hydrolysis of ethyl propanoate
+C acidic hydrolysis of propanenitrile
+D acidic hydrolysis of ethanenitrile
+
+[P1 官方答案 · MS 3]
+C
+
+页图  pages/s23_12/qp13.png  pages/s23_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s23_12/Q39  |  9701/12 M/J 2023 Q39  |  1 分
+考纲  18.2
+考法  环状二酯拆成两个乳酸分子
+
+[QP 13]
+39 Lactide is an intermediate in the manufacture of a synthetic fibre.
+lactide
+O O
+O O
+Which compound, on heating with an acid catalyst, can produce lactide?
+A hydroxyethanoic acid
+B 2-hydroxybutanoic acid
+C 2-hydroxypropanoic acid
+D 3-hydroxypropanoic acid
+
+[P1 官方答案 · MS 3]
+C
+
+页图  pages/s23_12/qp13.png  pages/s23_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s23_12/Q40  |  9701/12 M/J 2023 Q40  |  1 分
+考纲  22.2 · 2.1
+考法  铅同位素峰丰度加权求原子量
+
+[QP 13]
+40 The diagram shows the relative abundance of different isotopes of lead in a sample of lead ore.
+The abundance of 208 is half that of 206. The abundances of 208 and 209 are equal.
+100
+75
+% abundance
+50
+25
+0
+206 207 208 209 Ar
+What is the relative atomic mass of the lead in the sample?
+A 207.00 B 207.25 C 207.50 D 207.67
+
+[P1 官方答案 · MS 3]
+B
+
+页图  pages/s23_12/qp13.png  pages/s23_12/ms03.png

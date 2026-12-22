@@ -1,0 +1,1165 @@
+9701/22 F/M 2023  |  P2  |  60 marks on QP
+QP  pdf/9701_m23_qp_22.pdf
+MS  pdf/9701_m23_ms_22.pdf
+题卷与 MS 由 PDF 文本层转写。结构式、弯箭头、上下标、分式、图谱及表格位置请核对页图。
+页码从 1 开始。页图路径相对索引根目录。〔数字〕为 MS 分值栏，题面分数保留原印刷值。
+
+────────────────────────────────────────────────────────────────────
+m23_22/Q1(a)(i)  |  9701/22 F/M 2023 Q1(a)(i)  |  1 分
+考纲  3.1
+考法  电负性指原子吸引成键电子到自身的能力
+
+[共用条件 · QP 2]
+1 The Pauling electronegativity values of elements can be used to predict the chemical properties of
+compounds.
+Use the information in Table 1.1 to answer the following questions.
+Table 1.1
+element H Li C O S
+Pauling electronegativity value 2.1 1.0 2.5 3.5 2.6
+first ionisation energy / kJ mol⁻¹ 1310 519 1090 1310 1000
+second ionisation energy / kJ mol⁻¹ — 7300 2350 3390 2260
+
+[QP 2]
+(a) (i) Define electronegativity.
+… [1]
+
+[P2 评分标准 · MS 5]
+1(a)(i) power of an atom to attract electrons to itself 〔1〕
+
+页图  pages/m23_22/qp02.png  pages/m23_22/ms05.png
+
+────────────────────────────────────────────────────────────────────
+m23_22/Q1(a)(ii)  |  9701/22 F/M 2023 Q1(a)(ii)  |  2 分
+考纲  3.1
+考法  氧核电荷虽较小但比硫少一层屏蔽，对键电子吸引更强
+
+[共用条件 · QP 2]
+1 The Pauling electronegativity values of elements can be used to predict the chemical properties of
+compounds.
+Use the information in Table 1.1 to answer the following questions.
+Table 1.1
+element H Li C O S
+Pauling electronegativity value 2.1 1.0 2.5 3.5 2.6
+first ionisation energy / kJ mol⁻¹ 1310 519 1090 1310 1000
+second ionisation energy / kJ mol⁻¹ — 7300 2350 3390 2260
+
+[QP 2]
+(ii) O and S are in Group 16.
+Explain the difference in the Pauling electronegativity values of O and S.
+… [2]
+
+[P2 评分标准 · MS 5]
+1(a)(ii) • O lower nuclear charge / lower proton number 〔2〕
+• O has (one) fewer shell than S / less shielding
+• greater attraction (for nucleus) in O
+
+页图  pages/m23_22/qp02.png  pages/m23_22/ms05.png
+
+────────────────────────────────────────────────────────────────────
+m23_22/Q1(b)(i)  |  9701/22 F/M 2023 Q1(b)(i)  |  2 分
+考纲  3.7
+考法  氢化锂点叉图两离子各有两电子
+
+[共用条件 · QP 2]
+1 The Pauling electronegativity values of elements can be used to predict the chemical properties of
+compounds.
+Use the information in Table 1.1 to answer the following questions.
+Table 1.1
+element H Li C O S
+Pauling electronegativity value 2.1 1.0 2.5 3.5 2.6
+first ionisation energy / kJ mol⁻¹ 1310 519 1090 1310 1000
+second ionisation energy / kJ mol⁻¹ — 7300 2350 3390 2260
+
+[QP 2]
+(b) (i) LiH is an ionic compound.
+Draw a dot‑and‑cross diagram of LiH.
+Include all electrons.
+[2]
+
+[P2 评分标准 · MS 5]
+1(b)(i) + – 〔2〕
+
+页图  pages/m23_22/qp02.png  pages/m23_22/ms05.png
+
+────────────────────────────────────────────────────────────────────
+m23_22/Q1(b)(ii)  |  9701/22 F/M 2023 Q1(b)(ii)  |  1 分
+考纲  3.5
+考法  硫化氢两孤对使分子弯曲
+
+[共用条件 · QP 2]
+1 The Pauling electronegativity values of elements can be used to predict the chemical properties of
+compounds.
+Use the information in Table 1.1 to answer the following questions.
+Table 1.1
+element H Li C O S
+Pauling electronegativity value 2.1 1.0 2.5 3.5 2.6
+first ionisation energy / kJ mol⁻¹ 1310 519 1090 1310 1000
+second ionisation energy / kJ mol⁻¹ — 7300 2350 3390 2260
+
+[QP 2]
+(ii) Suggest the shape of a molecule of H₂S.
+… [1]
+
+[P2 评分标准 · MS 5]
+1(b)(ii) non-linear 〔1〕
+
+页图  pages/m23_22/qp02.png  pages/m23_22/ms05.png
+
+────────────────────────────────────────────────────────────────────
+m23_22/Q1(c)(i)  |  9701/22 F/M 2023 Q1(c)(i)  |  1 分
+考纲  1.4
+考法  氢第一电离写H(g)→H⁺(g)+e⁻
+
+[共用条件 · QP 2]
+1 The Pauling electronegativity values of elements can be used to predict the chemical properties of
+compounds.
+Use the information in Table 1.1 to answer the following questions.
+Table 1.1
+element H Li C O S
+Pauling electronegativity value 2.1 1.0 2.5 3.5 2.6
+first ionisation energy / kJ mol⁻¹ 1310 519 1090 1310 1000
+second ionisation energy / kJ mol⁻¹ — 7300 2350 3390 2260
+
+[QP 3]
+(c) (i) Write an equation that represents the first ionisation energy of H.
+… [1]
+
+[P2 评分标准 · MS 5]
+1(c)(i) H(g) → H⁺(g) + e⁻ 〔1〕
+
+页图  pages/m23_22/qp02.png  pages/m23_22/qp03.png  pages/m23_22/ms05.png
+
+────────────────────────────────────────────────────────────────────
+m23_22/Q1(c)(ii)  |  9701/22 F/M 2023 Q1(c)(ii)  |  1 分
+考纲  1.4
+考法  氢原子仅有一个电子，氢离子无法再电离
+
+[共用条件 · QP 2]
+1 The Pauling electronegativity values of elements can be used to predict the chemical properties of
+compounds.
+Use the information in Table 1.1 to answer the following questions.
+Table 1.1
+element H Li C O S
+Pauling electronegativity value 2.1 1.0 2.5 3.5 2.6
+first ionisation energy / kJ mol⁻¹ 1310 519 1090 1310 1000
+second ionisation energy / kJ mol⁻¹ — 7300 2350 3390 2260
+
+[QP 3]
+(ii) Explain why there is no information given in Table 1.1 for the second ionisation energy
+of H.
+… [1]
+
+[P2 评分标准 · MS 5]
+1(c)(ii) H (cannot undergo second ionisation because it only) has one electron / H⁺ has no electron 〔1〕
+
+页图  pages/m23_22/qp02.png  pages/m23_22/qp03.png  pages/m23_22/ms05.png
+
+────────────────────────────────────────────────────────────────────
+m23_22/Q1(c)(iii)  |  9701/22 F/M 2023 Q1(c)(iii)  |  1 分
+考纲  1.3
+考法  硫二价阳离子排布先移走最外电子
+
+[共用条件 · QP 2]
+1 The Pauling electronegativity values of elements can be used to predict the chemical properties of
+compounds.
+Use the information in Table 1.1 to answer the following questions.
+Table 1.1
+element H Li C O S
+Pauling electronegativity value 2.1 1.0 2.5 3.5 2.6
+first ionisation energy / kJ mol⁻¹ 1310 519 1090 1310 1000
+second ionisation energy / kJ mol⁻¹ — 7300 2350 3390 2260
+
+[QP 3]
+(iii) Give the full electronic configuration of S²⁺(g).
+… [1]
+
+[P2 评分标准 · MS 5]
+1(c)(iii) 1s² 2s² 2p⁶ 3s² 3p² 〔1〕
+
+页图  pages/m23_22/qp02.png  pages/m23_22/qp03.png  pages/m23_22/ms05.png
+
+────────────────────────────────────────────────────────────────────
+m23_22/Q1(d)(i)  |  9701/22 F/M 2023 Q1(d)(i)  |  1 分
+考纲  9.2
+考法  二氧化硫加水生成亚硫酸，式为H₂SO₃
+
+[共用条件 · QP 2, 3]
+1 The Pauling electronegativity values of elements can be used to predict the chemical properties of
+compounds.
+Use the information in Table 1.1 to answer the following questions.
+Table 1.1
+element H Li C O S
+Pauling electronegativity value 2.1 1.0 2.5 3.5 2.6
+first ionisation energy / kJ mol⁻¹ 1310 519 1090 1310 1000
+second ionisation energy / kJ mol⁻¹ — 7300 2350 3390 2260
+(d) CO₂ and SO₂ are acidic gases.
+
+[QP 3]
+(i) Write an equation for the reaction of SO₂ with H₂O.
+… [1]
+
+[P2 评分标准 · MS 5]
+1(d)(i) SO2 + H2O → H2SO3 〔1〕
+
+页图  pages/m23_22/qp02.png  pages/m23_22/qp03.png  pages/m23_22/ms05.png
+
+────────────────────────────────────────────────────────────────────
+m23_22/Q1(d)(ii)  |  9701/22 F/M 2023 Q1(d)(ii)  |  1 分
+考纲  9.2
+考法  二氧化硫与两份氢氧化钠反应成亚硫酸钠和水
+
+[共用条件 · QP 2, 3]
+1 The Pauling electronegativity values of elements can be used to predict the chemical properties of
+compounds.
+Use the information in Table 1.1 to answer the following questions.
+Table 1.1
+element H Li C O S
+Pauling electronegativity value 2.1 1.0 2.5 3.5 2.6
+first ionisation energy / kJ mol⁻¹ 1310 519 1090 1310 1000
+second ionisation energy / kJ mol⁻¹ — 7300 2350 3390 2260
+(d) CO₂ and SO₂ are acidic gases.
+
+[QP 3]
+(ii) Write an equation for the reaction of SO₂ with NaOH.
+… [1]
+
+[P2 评分标准 · MS 5]
+1(d)(ii) SO2 + 2NaOH → Na2SO3 + H2O 〔1〕
+
+页图  pages/m23_22/qp02.png  pages/m23_22/qp03.png  pages/m23_22/ms05.png
+
+────────────────────────────────────────────────────────────────────
+m23_22/Q1(d)(iii)  |  9701/22 F/M 2023 Q1(d)(iii)  |  1 分
+考纲  10.1
+考法  二氧化碳与氢氧化镁等量反应得碳酸镁和水
+
+[共用条件 · QP 2, 3]
+1 The Pauling electronegativity values of elements can be used to predict the chemical properties of
+compounds.
+Use the information in Table 1.1 to answer the following questions.
+Table 1.1
+element H Li C O S
+Pauling electronegativity value 2.1 1.0 2.5 3.5 2.6
+first ionisation energy / kJ mol⁻¹ 1310 519 1090 1310 1000
+second ionisation energy / kJ mol⁻¹ — 7300 2350 3390 2260
+(d) CO₂ and SO₂ are acidic gases.
+
+[QP 3]
+(iii) Construct an equation for the reaction of CO₂ with Mg(OH)₂.
+… [1]
+
+[P2 评分标准 · MS 5]
+1(d)(iii) CO2 + Mg(OH)2 → MgCO3 + H2O 〔1〕
+
+页图  pages/m23_22/qp02.png  pages/m23_22/qp03.png  pages/m23_22/ms05.png
+
+────────────────────────────────────────────────────────────────────
+m23_22/Q1(e)(i)  |  9701/22 F/M 2023 Q1(e)(i)  |  2 分
+考纲  3.6
+考法  键偶极与构型共同决定总偶极
+
+[共用条件 · QP 2]
+1 The Pauling electronegativity values of elements can be used to predict the chemical properties of
+compounds.
+Use the information in Table 1.1 to answer the following questions.
+Table 1.1
+element H Li C O S
+Pauling electronegativity value 2.1 1.0 2.5 3.5 2.6
+first ionisation energy / kJ mol⁻¹ 1310 519 1090 1310 1000
+second ionisation energy / kJ mol⁻¹ — 7300 2350 3390 2260
+
+[QP 4]
+(e) (i) Complete Table 1.2 by placing a tick (✓) to show which of the compounds have molecules
+with an overall dipole moment.
+Table 1.2
+compound O=C=O O=S=O S=C=S S=C=O
+overall dipole
+moment
+[2]
+
+[P2 评分标准 · MS 5]
+1(e)(i) 〔2〕
+compound O=C=O O=S=O S=C=S S=C=O
+overall dipole ✓ ✓
+moment
+
+页图  pages/m23_22/qp02.png  pages/m23_22/qp04.png  pages/m23_22/ms05.png
+
+────────────────────────────────────────────────────────────────────
+m23_22/Q1(e)(ii)  |  9701/22 F/M 2023 Q1(e)(ii)  |  3 分
+考纲  4.1
+考法  气体计算摄氏度千帕换国际单位
+
+[共用条件 · QP 2]
+1 The Pauling electronegativity values of elements can be used to predict the chemical properties of
+compounds.
+Use the information in Table 1.1 to answer the following questions.
+Table 1.1
+element H Li C O S
+Pauling electronegativity value 2.1 1.0 2.5 3.5 2.6
+first ionisation energy / kJ mol⁻¹ 1310 519 1090 1310 1000
+second ionisation energy / kJ mol⁻¹ — 7300 2350 3390 2260
+
+[QP 4]
+(ii) At 150 °C and 103 kPa, all of the compounds listed in Table 1.2 are gases.
+Under these conditions, 0.284 g of one of the compounds occupies a volume of 127 cm³.
+Use this information to calculate the Mr of the compound. Hence, identify the compound
+from those given in Table 1.2.
+Show your working.
+Mr = … identity of compound = …
+[3]
+
+[P2 评分标准 · MS 6]
+1(e)(ii) conversion of units 103000 Pa 127 × 10⁻⁶ m³ 423 K 〔1〕
+0.284 8.31 423× × 〔1〕
+Use of pV = (m / Mr)RT Mr = –6
+103000 127× ×10
+Mr = 76.3 AND compound = CS2 〔1〕
+
+页图  pages/m23_22/qp02.png  pages/m23_22/qp04.png  pages/m23_22/ms06.png
+
+────────────────────────────────────────────────────────────────────
+m23_22/Q2(a)(i)  |  9701/22 F/M 2023 Q2(a)(i)  |  2 分
+考纲  3.3
+考法  至少画两排四个金属正离子，在间隙标离域电子
+
+[共用条件 · QP 6]
+2 The Group 2 elements Mg to Ba are all silvery‑white reactive metals.
+
+[QP 6]
+(a) (i) Draw a labelled diagram to show the bonding and structure of the Group 2 metals at
+room temperature.
+[2]
+
+[P2 评分标准 · MS 6]
+2(a)(i) ion 〔1〕
+delocalised electrons
+M1 diagram showing minimum of 4 particles (in total in 2 rows)
+• circles containing Xn+ do not have to be labelled
+• must be labelled as ‘ion’ OR empty circles / circles with X must be labelled + ion / positive ion / cation / Xn+
+AND
+with the circles surrounded by electrons shown as e⁻ / – OR little circles labelled electrons
+M2 label / legend showing delocalised electrons 〔1〕
+
+页图  pages/m23_22/qp06.png  pages/m23_22/ms06.png
+
+────────────────────────────────────────────────────────────────────
+m23_22/Q2(a)(ii)  |  9701/22 F/M 2023 Q2(a)(ii)  |  1 分
+考纲  3.3
+考法  镁每原子贡献两个离域电子，比钠多故导电性高
+
+[共用条件 · QP 6]
+2 The Group 2 elements Mg to Ba are all silvery‑white reactive metals.
+
+[QP 6]
+(ii) Explain why Mg has a higher electrical conductivity than Na.
+… [1]
+
+[P2 评分标准 · MS 6]
+2(a)(ii) Mg has more delocalised e⁻ (than Na) 〔1〕
+
+页图  pages/m23_22/qp06.png  pages/m23_22/ms06.png
+
+────────────────────────────────────────────────────────────────────
+m23_22/Q2(b)  |  9701/22 F/M 2023 Q2(b)  |  1 分
+考纲  10.1
+考法  镁加两份冷水生成氢氧化镁和氢气
+
+[共用条件 · QP 6]
+2 The Group 2 elements Mg to Ba are all silvery‑white reactive metals.
+
+[QP 6]
+(b) Write an equation for the reaction of magnesium with cold water.
+… [1]
+
+[P2 评分标准 · MS 6]
+2(b) Mg + 2H2O → Mg(OH)2 + H2 〔1〕
+
+页图  pages/m23_22/qp06.png  pages/m23_22/ms06.png
+
+────────────────────────────────────────────────────────────────────
+m23_22/Q2(c)  |  9701/22 F/M 2023 Q2(c)  |  2 分
+考纲  10.1
+考法  加硫酸钠只使钡盐沉淀，镁盐仍可溶
+
+[共用条件 · QP 6]
+2 The Group 2 elements Mg to Ba are all silvery‑white reactive metals.
+
+[QP 6]
+(c) Identify a single reagent that can be used to distinguish separate samples of dilute
+Mg(NO₃)₂(aq) and dilute Ba(NO₃)₂(aq).
+Explain your answer.
+reagent …
+explanation …
+[2]
+
+[P2 评分标准 · MS 6]
+2(c) reagent = any named/formula of soluble sulfate OR H2SO4 〔1〕
+OR any named/formula of soluble hydroxide
+BaSO4 insoluble (& MgSO4 soluble) 〔1〕
+OR (Ba(OH)2 soluble &) Mg(OH)2 insoluble
+
+页图  pages/m23_22/qp06.png  pages/m23_22/ms06.png
+
+────────────────────────────────────────────────────────────────────
+m23_22/Q2(d)(i)  |  9701/22 F/M 2023 Q2(d)(i)  |  2 分
+考纲  11.3 · 10.1
+考法  碘化锶遇浓硫酸沉淀及氧化还原现象
+
+[共用条件 · QP 6]
+2 The Group 2 elements Mg to Ba are all silvery‑white reactive metals.
+
+[QP 7]
+(d) (i) Describe what is observed when SrI₂(aq) reacts with concentrated sulfuric acid.
+… [2]
+
+[P2 评分标准 · MS 7]
+2(d)(i) white precipitate 〔2〕
+yellow solid effervescence / misty fumes
+(dark) grey solid / purple gas rotten egg smell
+
+页图  pages/m23_22/qp06.png  pages/m23_22/qp07.png  pages/m23_22/ms07.png
+
+────────────────────────────────────────────────────────────────────
+m23_22/Q2(d)(ii)  |  9701/22 F/M 2023 Q2(d)(ii)  |  3 分
+考纲  2.4
+考法  按银盐二比一反推溴化钡
+
+[共用条件 · QP 6]
+2 The Group 2 elements Mg to Ba are all silvery‑white reactive metals.
+
+[QP 7]
+(ii) Compound X, an anhydrous Group 2 bromide, is dissolved in water and titrated against
+aqueous silver nitrate.
+A solution containing 0.250 g of X requires 33.65 cm³ of 0.0500 mol dm⁻³ AgNO₃(aq) for
+complete reaction.
+Identify X.
+Show your working.
+X = … [3]
+
+[P2 评分标准 · MS 7]
+2(d)(ii) 33.65 –3 〔1〕
+moles of AgNO3 = × 0.0500 (= 1.68(25) × 10 )
+1000
+moles of X = ½ × moles of AgNO3 = 0.250 ÷ Mr(X) ∴ Mr(X) = 297.2 〔1〕
+Ar of Group 2 element is 297.2 – 2(79.9) = 137.4 AND X is BaBr2 〔1〕
+
+页图  pages/m23_22/qp06.png  pages/m23_22/qp07.png  pages/m23_22/ms07.png
+
+────────────────────────────────────────────────────────────────────
+m23_22/Q3(a)(i)  |  9701/22 F/M 2023 Q3(a)(i)  |  1 分
+考纲  13.2
+考法  加成反应定义强调产物只有一种
+
+[共用条件 · QP 8]
+3 Alkenes undergo an addition reaction with a 1:1 mixture of CO and H₂ to form aldehydes.
+Fig. 3.1 shows the reaction of propene with a 1:1 mixture of CO and H₂.
+CO CHO
+CHO and
+H2
+propene A B
+Fig. 3.1
+
+[QP 8]
+(a) (i) Define addition reaction.
+… [1]
+
+[P2 评分标准 · MS 7]
+3(a)(i) (a reaction where) two (or more) compounds / reagents / molecules form (only) one product 〔1〕
+
+页图  pages/m23_22/qp08.png  pages/m23_22/ms07.png
+
+────────────────────────────────────────────────────────────────────
+m23_22/Q3(a)(ii)  |  9701/22 F/M 2023 Q3(a)(ii)  |  1 分
+考纲  13.4
+考法  按本卷评分方案两种醛的异构类别填位置异构
+
+[共用条件 · QP 8]
+3 Alkenes undergo an addition reaction with a 1:1 mixture of CO and H₂ to form aldehydes.
+Fig. 3.1 shows the reaction of propene with a 1:1 mixture of CO and H₂.
+CO CHO
+CHO and
+H2
+propene A B
+Fig. 3.1
+
+[QP 8]
+(ii) Aldehydes A and B are structural isomers.
+State the type of structural isomerism shown by A and B.
+… [1]
+
+[P2 评分标准 · MS 7]
+3(a)(ii) position(al isomerism) 〔1〕
+
+页图  pages/m23_22/qp08.png  pages/m23_22/ms07.png
+
+────────────────────────────────────────────────────────────────────
+m23_22/Q3(a)(iii)  |  9701/22 F/M 2023 Q3(a)(iii)  |  1 分
+考纲  13.1
+考法  A为直链四碳末端醛，命名butanal
+
+[共用条件 · QP 8]
+3 Alkenes undergo an addition reaction with a 1:1 mixture of CO and H₂ to form aldehydes.
+Fig. 3.1 shows the reaction of propene with a 1:1 mixture of CO and H₂.
+CO CHO
+CHO and
+H2
+propene A B
+Fig. 3.1
+
+[QP 8]
+(iii) Name A.
+… [1]
+
+[P2 评分标准 · MS 7]
+3(a)(iii) butanal 〔1〕
+
+页图  pages/m23_22/qp08.png  pages/m23_22/ms07.png
+
+────────────────────────────────────────────────────────────────────
+m23_22/Q3(a)(iv)  |  9701/22 F/M 2023 Q3(a)(iv)  |  1 分
+考纲  2.4
+考法  按丙烯摩尔数和百分产率求醛质量
+
+[共用条件 · QP 8]
+3 Alkenes undergo an addition reaction with a 1:1 mixture of CO and H₂ to form aldehydes.
+Fig. 3.1 shows the reaction of propene with a 1:1 mixture of CO and H₂.
+CO CHO
+CHO and
+H2
+propene A B
+Fig. 3.1
+
+[QP 8]
+(iv) The complete reaction of propene with a 1:1 mixture of CO and H₂ produces A and B
+only. The product mixture contains 96% A and 4% B.
+Calculate the mass of A produced in this reaction when 5.00 × 10³ kg of propene is used.
+mass of A = … kg [1]
+
+[P2 评分标准 · MS 7]
+3(a)(iv) 96% × (5000 / 42.0) × 72.0 = 8230 or 8229 (kg) 〔1〕
+
+页图  pages/m23_22/qp08.png  pages/m23_22/ms07.png
+
+────────────────────────────────────────────────────────────────────
+m23_22/Q3(b)(i)  |  9701/22 F/M 2023 Q3(b)(i)  |  4 分
+考纲  17.1
+考法  标羰基偶极，氰根碳孤对指羰基碳，双键电子归氧
+
+[共用条件 · QP 8, 9]
+3 Alkenes undergo an addition reaction with a 1:1 mixture of CO and H₂ to form aldehydes.
+Fig. 3.1 shows the reaction of propene with a 1:1 mixture of CO and H₂.
+CO CHO
+CHO and
+H2
+propene A B
+Fig. 3.1
+(b) A and B show reactions typical of aliphatic aldehydes.
+
+[QP 9]
+(i) A undergoes a nucleophilic addition reaction with a mixture of HCN and KCN, forming
+compound C.
+Complete the diagram to show the mechanism for this reaction.
+Include charges, dipoles, lone pairs of electrons and curly arrows, as appropriate.
+Draw the structure of the organic intermediate.
+A C
+O OH
+C H C C₃H₇
+H C₃H₇
+CN
+[4]
+
+[P2 评分标准 · MS 8]
+3(b)(i) 〔1〕
+curly arrow from lone pair on C of CN⁻ to C(δ+)
+correct dipole on C=O AND curly arrow from C=O bond to Oδ– 〔1〕
+correct organic intermediate 〔1〕
+curly arrow from lone pair on alkoxide O⁽⁻⁾ to H⁺ / H of HCN / H of H2O (to reform the alcohol) 〔1〕
+
+页图  pages/m23_22/qp08.png  pages/m23_22/qp09.png  pages/m23_22/ms08.png
+
+────────────────────────────────────────────────────────────────────
+m23_22/Q3(b)(ii)  |  9701/22 F/M 2023 Q3(b)(ii)  |  3 分
+考纲  17.1
+考法  据颜色反推酸性重铬酸钾与银氨溶液并辨无反应项
+
+[共用条件 · QP 8, 9]
+3 Alkenes undergo an addition reaction with a 1:1 mixture of CO and H₂ to form aldehydes.
+Fig. 3.1 shows the reaction of propene with a 1:1 mixture of CO and H₂.
+CO CHO
+CHO and
+H2
+propene A B
+Fig. 3.1
+(b) A and B show reactions typical of aliphatic aldehydes.
+
+[QP 9]
+(ii) Table 3.1 shows information about three experiments involving B.
+Complete Table 3.1.
+Table 3.1
+experiment reagents observation with B
+1 solution turns from orange to green
+2 a silver mirror forms on the sides of
+the reaction vessel
+3 Br₂(aq)
+[3]
+
+[P2 评分标准 · MS 8]
+3(b)(ii) acidified K2Cr2O7 〔1〕
+Tollens’ reagent 〔1〕
+no reaction 〔1〕
+
+页图  pages/m23_22/qp08.png  pages/m23_22/qp09.png  pages/m23_22/ms08.png
+
+────────────────────────────────────────────────────────────────────
+m23_22/Q3(b)(iii)  |  9701/22 F/M 2023 Q3(b)(iii)  |  1 分
+考纲  17.1
+考法  醛氧化只加一份[O]，C₄H₈O变C₄H₈O₂
+
+[共用条件 · QP 8, 9]
+3 Alkenes undergo an addition reaction with a 1:1 mixture of CO and H₂ to form aldehydes.
+Fig. 3.1 shows the reaction of propene with a 1:1 mixture of CO and H₂.
+CO CHO
+CHO and
+H2
+propene A B
+Fig. 3.1
+(b) A and B show reactions typical of aliphatic aldehydes.
+
+[QP 9]
+(iii) B, C₄H₈O, is oxidised by acidified potassium manganate(VII).
+Complete the equation for this reaction. Use [O] to represent one atom of oxygen from
+the oxidising agent.
+C₄H₈O + … [1]
+
+[P2 评分标准 · MS 8]
+3(b)(iii) C4H8O + [O] → C4H8O2 〔1〕
+
+页图  pages/m23_22/qp08.png  pages/m23_22/qp09.png  pages/m23_22/ms08.png
+
+────────────────────────────────────────────────────────────────────
+m23_22/Q3(b)(iv)  |  9701/22 F/M 2023 Q3(b)(iv)  |  1 分
+考纲  13.4
+考法  羟基腈圈出连四种基团的手性碳
+
+[共用条件 · QP 8, 9]
+3 Alkenes undergo an addition reaction with a 1:1 mixture of CO and H₂ to form aldehydes.
+Fig. 3.1 shows the reaction of propene with a 1:1 mixture of CO and H₂.
+CO CHO
+CHO and
+H2
+propene A B
+Fig. 3.1
+(b) A and B show reactions typical of aliphatic aldehydes.
+
+[QP 10]
+(iv) C is a chiral molecule.
+Circle any chiral centres in the structure of C shown in Fig. 3.2.
+C
+OH H H H
+H C C C C H
+C H H H
+III
+N
+Fig. 3.2
+[1]
+
+[P2 评分标准 · MS 8]
+3(b)(iv) 〔1〕
+[答案为图示，见下方 MS 页图。]
+
+页图  pages/m23_22/qp08.png  pages/m23_22/qp09.png  pages/m23_22/qp10.png  pages/m23_22/ms08.png
+
+────────────────────────────────────────────────────────────────────
+m23_22/Q3(c)  |  9701/22 F/M 2023 Q3(c)  |  2 分
+考纲  14.2 · 17.1
+考法  过量氢使烯烃与醛还原推分子式
+
+[共用条件 · QP 8]
+3 Alkenes undergo an addition reaction with a 1:1 mixture of CO and H₂ to form aldehydes.
+Fig. 3.1 shows the reaction of propene with a 1:1 mixture of CO and H₂.
+CO CHO
+CHO and
+H2
+propene A B
+Fig. 3.1
+
+[QP 10]
+(c) When propene reacts with CO and an excess of H₂, an alkane and a mixture of alcohols are
+formed instead. The alcohols are isomers of each other.
+Suggest the molecular formulae of the alkane and the alcohols that are formed under these
+conditions.
+molecular formula of alkane …
+molecular formula of alcohols …
+[2]
+
+[P2 评分标准 · MS 8]
+3(c) alkane C3H8 〔1〕
+alcohols C4H10O 〔1〕
+
+页图  pages/m23_22/qp08.png  pages/m23_22/qp10.png  pages/m23_22/ms08.png
+
+────────────────────────────────────────────────────────────────────
+m23_22/Q3(d)(i)  |  9701/22 F/M 2023 Q3(d)(i)  |  2 分
+考纲  8.3
+考法  钴催化提供低活化能路径
+
+[共用条件 · QP 8, 10]
+3 Alkenes undergo an addition reaction with a 1:1 mixture of CO and H₂ to form aldehydes.
+Fig. 3.1 shows the reaction of propene with a 1:1 mixture of CO and H₂.
+CO CHO
+CHO and
+H2
+propene A B
+Fig. 3.1
+(d) The reaction of ethene, C₂H₄, with a 1:1 mixture of CO and H₂ is shown in equation 1.
+equation 1 C₂H₄(g) + CO(g) + H₂(g) ⇌ CH₃CH₂CHO(g)
+At atmospheric pressure a cobalt‑based catalyst is used in this reaction.
+
+[QP 10]
+(i) State and explain the effect of using a catalyst on this reaction.
+… [2]
+
+[P2 评分标准 · MS 9]
+3(d)(i) increases the rate of reaction 〔1〕
+by providing an alternative reaction pathway of lower Ea 〔1〕
+
+页图  pages/m23_22/qp08.png  pages/m23_22/qp10.png  pages/m23_22/ms09.png
+
+────────────────────────────────────────────────────────────────────
+m23_22/Q3(d)(ii)  |  9701/22 F/M 2023 Q3(d)(ii)  |  1 分
+考纲  7.1
+考法  增压使制丙醛平衡右移
+
+[共用条件 · QP 8, 10]
+3 Alkenes undergo an addition reaction with a 1:1 mixture of CO and H₂ to form aldehydes.
+Fig. 3.1 shows the reaction of propene with a 1:1 mixture of CO and H₂.
+CO CHO
+CHO and
+H2
+propene A B
+Fig. 3.1
+(d) The reaction of ethene, C₂H₄, with a 1:1 mixture of CO and H₂ is shown in equation 1.
+equation 1 C₂H₄(g) + CO(g) + H₂(g) ⇌ CH₃CH₂CHO(g)
+At atmospheric pressure a cobalt‑based catalyst is used in this reaction.
+
+[QP 11]
+(ii) Explain why the yield of CH₃CH₂CHO(g) increases when the overall pressure of the
+reaction mixture is increased.
+… [1]
+
+[P2 评分标准 · MS 9]
+3(d)(ii) equilibrium moves to right/products where fewer moles / smaller amount of gas 〔1〕
+
+页图  pages/m23_22/qp08.png  pages/m23_22/qp10.png  pages/m23_22/qp11.png  pages/m23_22/ms09.png
+
+────────────────────────────────────────────────────────────────────
+m23_22/Q3(d)(iii)  |  9701/22 F/M 2023 Q3(d)(iii)  |  2 分
+考纲  5.2
+考法  生成焓计算乙烯制丙醛反应焓
+
+[共用条件 · QP 8, 10]
+3 Alkenes undergo an addition reaction with a 1:1 mixture of CO and H₂ to form aldehydes.
+Fig. 3.1 shows the reaction of propene with a 1:1 mixture of CO and H₂.
+CO CHO
+CHO and
+H2
+propene A B
+Fig. 3.1
+(d) The reaction of ethene, C₂H₄, with a 1:1 mixture of CO and H₂ is shown in equation 1.
+equation 1 C₂H₄(g) + CO(g) + H₂(g) ⇌ CH₃CH₂CHO(g)
+At atmospheric pressure a cobalt‑based catalyst is used in this reaction.
+
+[QP 11]
+(iii) Use the information in Table 3.2 to calculate the enthalpy change, ΔHr, of the reaction in
+equation 1.
+equation 1 C₂H₄(g) + CO(g) + H₂(g) ⇌ CH₃CH₂CHO(g)
+Table 3.2
+compound enthalpy change of
+formation, ΔHf / kJ mol⁻¹
+C₂H₄(g) +52
+CO(g) –111
+CH₃CH₂CHO(g) –187
+ΔHr = … kJ mol⁻¹ [2]
+
+[P2 评分标准 · MS 9]
+3(d)(iii) –187 –(–111) –(+52) 〔1〕
+= –128 (kJ mol⁻¹) 〔1〕
+
+页图  pages/m23_22/qp08.png  pages/m23_22/qp10.png  pages/m23_22/qp11.png  pages/m23_22/ms09.png
+
+────────────────────────────────────────────────────────────────────
+m23_22/Q3(d)(iv)  |  9701/22 F/M 2023 Q3(d)(iv)  |  1 分
+考纲  3.6
+考法  比较冷凝所需克服分子间力
+
+[共用条件 · QP 8, 10]
+3 Alkenes undergo an addition reaction with a 1:1 mixture of CO and H₂ to form aldehydes.
+Fig. 3.1 shows the reaction of propene with a 1:1 mixture of CO and H₂.
+CO CHO
+CHO and
+H2
+propene A B
+Fig. 3.1
+(d) The reaction of ethene, C₂H₄, with a 1:1 mixture of CO and H₂ is shown in equation 1.
+equation 1 C₂H₄(g) + CO(g) + H₂(g) ⇌ CH₃CH₂CHO(g)
+At atmospheric pressure a cobalt‑based catalyst is used in this reaction.
+
+[QP 11]
+(iv) The reaction mixture is cooled to collect CH₃CH₂CHO as a liquid.
+Identify all types of van der Waals’ forces that are present between molecules of
+CH₃CH₂CHO.
+… [1]
+
+[P2 评分标准 · MS 9]
+3(d)(iv) instantaneous dipole—induced dipole / id—id 〔1〕
+AND permanent dipole—permanent dipole / pd—pd
+
+页图  pages/m23_22/qp08.png  pages/m23_22/qp10.png  pages/m23_22/qp11.png  pages/m23_22/ms09.png
+
+────────────────────────────────────────────────────────────────────
+m23_22/Q4(a)(i)  |  9701/22 F/M 2023 Q4(a)(i)  |  1 分
+考纲  15.1
+考法  醇碱加热使溴代烷消去
+
+[共用条件 · QP 12]
+4 Fig. 4.1 shows some reactions of compound D, 2‑bromobutane.
+D E
+Br reaction 1 addition
+polymer
+reaction 4
+reaction 2 KCN dissolved
+AgNO₃(aq) in in ethanol
+ethanol
+F G H
+reaction 5
+OH CN CH₂NH₂
+LiAlH₄
+reaction 3
+alkaline I₂(aq)
+yellow
+precipitate
++
+an organic ion
+Fig. 4.1
+
+[QP 12]
+(a) (i) State the reagent and conditions used to form E in reaction 1.
+… [1]
+
+[P2 评分标准 · MS 9]
+4(a)(i) NaOH in alcohol / ethanol AND heat (under reflux) 〔1〕
+
+页图  pages/m23_22/qp12.png  pages/m23_22/ms09.png
+
+────────────────────────────────────────────────────────────────────
+m23_22/Q4(a)(ii)  |  9701/22 F/M 2023 Q4(a)(ii)  |  1 分
+考纲  20.1
+考法  丁-2-烯加聚后重复单元为–CH(CH₃)–CH(CH₃)–，两主链碳各带一个甲基。
+
+[共用条件 · QP 12]
+4 Fig. 4.1 shows some reactions of compound D, 2‑bromobutane.
+D E
+Br reaction 1 addition
+polymer
+reaction 4
+reaction 2 KCN dissolved
+AgNO₃(aq) in in ethanol
+ethanol
+F G H
+reaction 5
+OH CN CH₂NH₂
+LiAlH₄
+reaction 3
+alkaline I₂(aq)
+yellow
+precipitate
++
+an organic ion
+Fig. 4.1
+
+[QP 12]
+(ii) Draw the structure of one repeat unit of the addition polymer that forms from E.
+[1]
+
+[P2 评分标准 · MS 9]
+4(a)(ii) 〔1〕
+[答案为图示，见下方 MS 页图。]
+
+页图  pages/m23_22/qp12.png  pages/m23_22/ms09.png
+
+────────────────────────────────────────────────────────────────────
+m23_22/Q4(a)(iii)  |  9701/22 F/M 2023 Q4(a)(iii)  |  1 分
+考纲  16.1
+考法  氧化铝催化仲丁醇脱水方程
+
+[共用条件 · QP 12]
+4 Fig. 4.1 shows some reactions of compound D, 2‑bromobutane.
+D E
+Br reaction 1 addition
+polymer
+reaction 4
+reaction 2 KCN dissolved
+AgNO₃(aq) in in ethanol
+ethanol
+F G H
+reaction 5
+OH CN CH₂NH₂
+LiAlH₄
+reaction 3
+alkaline I₂(aq)
+yellow
+precipitate
++
+an organic ion
+Fig. 4.1
+
+[QP 12]
+(iii) E also forms when F is heated strongly in the presence of an Al₂O₃ catalyst.
+Write an equation for this reaction.
+… [1]
+
+[P2 评分标准 · MS 9]
+4(a)(iii) C4H10O / CH3CH(OH)C2H5 → C4H8 / CH3CHCHCH3 + H2O 〔1〕
+
+页图  pages/m23_22/qp12.png  pages/m23_22/ms09.png
+
+────────────────────────────────────────────────────────────────────
+m23_22/Q4(b)(i)  |  9701/22 F/M 2023 Q4(b)(i)  |  1 分
+考纲  11.3
+考法  溴离子与银离子形成乳色沉淀
+
+[共用条件 · QP 12]
+4 Fig. 4.1 shows some reactions of compound D, 2‑bromobutane.
+D E
+Br reaction 1 addition
+polymer
+reaction 4
+reaction 2 KCN dissolved
+AgNO₃(aq) in in ethanol
+ethanol
+F G H
+reaction 5
+OH CN CH₂NH₂
+LiAlH₄
+reaction 3
+alkaline I₂(aq)
+yellow
+precipitate
++
+an organic ion
+Fig. 4.1
+
+[QP 13]
+(b) (i) Predict what is observed in reaction 2.
+… [1]
+
+[P2 评分标准 · MS 9]
+4(b)(i) cream(-coloured) / off-white precipitate (forms) 〔1〕
+
+页图  pages/m23_22/qp12.png  pages/m23_22/qp13.png  pages/m23_22/ms09.png
+
+────────────────────────────────────────────────────────────────────
+m23_22/Q4(b)(ii)  |  9701/22 F/M 2023 Q4(b)(ii)  |  2 分
+考纲  16.1
+考法  仲丁醇碘仿生成黄沉淀与丙酸根
+
+[共用条件 · QP 12]
+4 Fig. 4.1 shows some reactions of compound D, 2‑bromobutane.
+D E
+Br reaction 1 addition
+polymer
+reaction 4
+reaction 2 KCN dissolved
+AgNO₃(aq) in in ethanol
+ethanol
+F G H
+reaction 5
+OH CN CH₂NH₂
+LiAlH₄
+reaction 3
+alkaline I₂(aq)
+yellow
+precipitate
++
+an organic ion
+Fig. 4.1
+
+[QP 13]
+(ii) Identify the yellow precipitate and the organic ion formed in reaction 3.
+yellow precipitate …
+organic ion …
+[2]
+
+[P2 评分标准 · MS 9]
+4(b)(ii) CHI3 / iodoform / tr(i)iodomethane 〔1〕
+CH3CH2CO2⁻ / propanoate 〔1〕
+
+页图  pages/m23_22/qp12.png  pages/m23_22/qp13.png  pages/m23_22/ms09.png
+
+────────────────────────────────────────────────────────────────────
+m23_22/Q4(c)(i)  |  9701/22 F/M 2023 Q4(c)(i)  |  1 分
+考纲  13.2
+考法  反应四一个基团被另一基团替换，类型为取代
+
+[共用条件 · QP 12]
+4 Fig. 4.1 shows some reactions of compound D, 2‑bromobutane.
+D E
+Br reaction 1 addition
+polymer
+reaction 4
+reaction 2 KCN dissolved
+AgNO₃(aq) in in ethanol
+ethanol
+F G H
+reaction 5
+OH CN CH₂NH₂
+LiAlH₄
+reaction 3
+alkaline I₂(aq)
+yellow
+precipitate
++
+an organic ion
+Fig. 4.1
+
+[QP 13]
+(c) (i) State the type of reaction that occurs in reaction 4.
+… [1]
+
+[P2 评分标准 · MS 9]
+4(c)(i) substitution 〔1〕
+
+页图  pages/m23_22/qp12.png  pages/m23_22/qp13.png  pages/m23_22/ms09.png
+
+────────────────────────────────────────────────────────────────────
+m23_22/Q4(c)(ii)  |  9701/22 F/M 2023 Q4(c)(ii)  |  1 分
+考纲  13.2
+考法  按氢化铝锂反应类推，试剂在第五步作还原剂
+
+[共用条件 · QP 12]
+4 Fig. 4.1 shows some reactions of compound D, 2‑bromobutane.
+D E
+Br reaction 1 addition
+polymer
+reaction 4
+reaction 2 KCN dissolved
+AgNO₃(aq) in in ethanol
+ethanol
+F G H
+reaction 5
+OH CN CH₂NH₂
+LiAlH₄
+reaction 3
+alkaline I₂(aq)
+yellow
+precipitate
++
+an organic ion
+Fig. 4.1
+
+[QP 13]
+(ii) Reaction 5 is similar to the reaction of LiAl H₄ with carboxylic acids to form alcohols.
+Suggest the role of LiAl H₄ in reaction 5.
+… [1]
+
+[P2 评分标准 · MS 9]
+4(c)(ii) reducing agent 〔1〕
+
+页图  pages/m23_22/qp12.png  pages/m23_22/qp13.png  pages/m23_22/ms09.png
+
+────────────────────────────────────────────────────────────────────
+m23_22/Q4(d)(i)  |  9701/22 F/M 2023 Q4(d)(i)  |  2 分
+考纲  22.1
+考法  腈基三键峰定位未知物
+
+[共用条件 · QP 12]
+4 Fig. 4.1 shows some reactions of compound D, 2‑bromobutane.
+D E
+Br reaction 1 addition
+polymer
+reaction 4
+reaction 2 KCN dissolved
+AgNO₃(aq) in in ethanol
+ethanol
+F G H
+reaction 5
+OH CN CH₂NH₂
+LiAlH₄
+reaction 3
+alkaline I₂(aq)
+yellow
+precipitate
++
+an organic ion
+Fig. 4.1
+
+[QP 13, 14]
+(d) (i) Fig. 4.2 shows the infrared spectrum of one of the compounds D, E, F, G or H.
+100
+transmittance
+/% 50
+0
+4000 3000 2000 1500 1000 500
+wavenumber/cm⁻¹
+Fig. 4.2
+Use information from Table 4.1 (on page 14) to identify which of the compounds D, E, F,
+G or H produces the infrared spectrum in Fig. 4.2.
+Explain your answer.
+… [2]
+Table 4.1
+bond functional groups containing the bond characteristic infrared absorption range
+(in wavenumbers)/cm⁻¹
+C–O hydroxy, ester 1040–1300
+C=C aromatic compound, alkene 1500–1680
+C=O amide 1640–1690
+carbonyl, carboxyl 1670–1740
+ester 1710–1750
+C≡N nitrile 2200–2250
+C–H alkane 2850–2950
+N–H amine, amide 3300–3500
+O–H carboxyl 2500–3000
+hydroxy 3200–3600
+
+[P2 评分标准 · MS 10]
+4(d)(i) G 〔1〕
+(absorption at) 2200–2250 (cm⁻¹) AND C≡N 〔1〕
+
+页图  pages/m23_22/qp12.png  pages/m23_22/qp13.png  pages/m23_22/qp14.png  pages/m23_22/ms10.png
+
+────────────────────────────────────────────────────────────────────
+m23_22/Q4(d)(ii)  |  9701/22 F/M 2023 Q4(d)(ii)  |  1 分
+考纲  22.2
+考法  溴同位素等丰度推隔峰强度
+
+[共用条件 · QP 12]
+4 Fig. 4.1 shows some reactions of compound D, 2‑bromobutane.
+D E
+Br reaction 1 addition
+polymer
+reaction 4
+reaction 2 KCN dissolved
+AgNO₃(aq) in in ethanol
+ethanol
+F G H
+reaction 5
+OH CN CH₂NH₂
+LiAlH₄
+reaction 3
+alkaline I₂(aq)
+yellow
+precipitate
++
+an organic ion
+Fig. 4.1
+
+[QP 14]
+(ii) In the mass spectrum of D, the relative abundance of the molecular ion peak is 3.4.
+Predict the relative abundance of the M+2 peak for D.
+Explain your answer.
+… [1]
+
+[P2 评分标准 · MS 10]
+4(d)(ii) 3.4 AND relative abundance of ⁷⁹Br:⁸¹Br ≅ 50:50 OR 1:1 〔1〕
+
+页图  pages/m23_22/qp12.png  pages/m23_22/qp14.png  pages/m23_22/ms10.png

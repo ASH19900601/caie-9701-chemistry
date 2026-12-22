@@ -1,0 +1,1040 @@
+9701/22 F/M 2024  |  P2  |  60 marks on QP
+QP  pdf/9701_m24_qp_22.pdf
+MS  pdf/9701_m24_ms_22.pdf
+题卷与 MS 由 PDF 文本层转写。结构式、弯箭头、上下标、分式、图谱及表格位置请核对页图。
+页码从 1 开始。页图路径相对索引根目录。〔数字〕为 MS 分值栏，题面分数保留原印刷值。
+
+────────────────────────────────────────────────────────────────────
+m24_22/Q1(a)  |  9701/22 F/M 2024 Q1(a)  |  1 分
+考纲  3.3
+考法  规则排列的正离子与其间离域电子都要标明，别把粒子标成原子。
+
+[共用条件 · QP 2]
+1 Bismuth is an element in Group 15 of the Periodic Table.
+
+[QP 2]
+(a) Bismuth has metallic bonding.
+Draw a labelled diagram to show the metallic bonding in bismuth.
+[1]
+
+[P2 评分标准 · MS 5]
+1(a) 〔1〕
+labelled diagram shows:
+• regular arrangement of positive ions
+• AND surrounded by / (sea of) delocalised electrons
+
+页图  pages/m24_22/qp02.png  pages/m24_22/ms05.png
+
+────────────────────────────────────────────────────────────────────
+m24_22/Q1(b)(i)  |  9701/22 F/M 2024 Q1(b)(i)  |  1 分
+考纲  6.1 · 2.3
+考法  尖锐爆鸣指向H₂，2Bi与3H₂O生成Bi₂O₃和3H₂。
+
+[共用条件 · QP 2]
+1 Bismuth is an element in Group 15 of the Periodic Table.
+(b) Bismuth reduces water to form bismuth oxide, Bi₂O₃. A colourless gas that ignites with a
+squeaky pop also forms.
+
+[QP 2]
+(i) Construct an equation for the reduction of water by bismuth.
+… [1]
+
+[P2 评分标准 · MS 5]
+1(b)(i) 2Bi + 3H2O → Bi2O3 + 3H2 〔1〕
+
+页图  pages/m24_22/qp02.png  pages/m24_22/ms05.png
+
+────────────────────────────────────────────────────────────────────
+m24_22/Q1(b)(ii)  |  9701/22 F/M 2024 Q1(b)(ii)  |  2 分
+考纲  4.2 · 3.2
+考法  高熔点支持巨型晶格，熔融导电支持可移动离子，证据要逐项配对。
+
+[共用条件 · QP 2]
+1 Bismuth is an element in Group 15 of the Periodic Table.
+(b) Bismuth reduces water to form bismuth oxide, Bi₂O₃. A colourless gas that ignites with a
+squeaky pop also forms.
+
+[QP 2]
+(ii) Bi₂O₃ is a yellow insoluble solid that melts at 1090 K. The molten compound conducts
+electricity.
+Deduce the structure and bonding of Bi₂O₃. Explain your answer.
+… [2]
+
+[P2 评分标准 · MS 5]
+1(b)(ii) giant AND has a high melting point 〔1〕
+ionic AND conducts electricity (only) when molten 〔1〕
+
+页图  pages/m24_22/qp02.png  pages/m24_22/ms05.png
+
+────────────────────────────────────────────────────────────────────
+m24_22/Q1(c)(i)  |  9701/22 F/M 2024 Q1(c)(i)  |  1 分
+考纲  6.1
+考法  Bi₂O₃中Bi为+3，NaBiO₃中先计Na的+1，得Bi为+5。
+
+[共用条件 · QP 2]
+1 Bismuth is an element in Group 15 of the Periodic Table.
+(c) Bi₂O₃ can be used to form NaBiO₃, as shown in equation 1.
+equation 1 Na₂O + Bi₂O₃ + O₂ → 2NaBiO₃
+
+[QP 2]
+(i) Deduce the oxidation number of Bi in Bi₂O₃ and in NaBiO₃.
+oxidation number of Bi:
+in Bi₂O₃ … in NaBiO₃ …
+[1]
+
+[P2 评分标准 · MS 5]
+1(c)(i) Bi2O3 (+)3 / III AND NaBiO3 (+)5 / V 〔1〕
+
+页图  pages/m24_22/qp02.png  pages/m24_22/ms05.png
+
+────────────────────────────────────────────────────────────────────
+m24_22/Q1(c)(ii)  |  9701/22 F/M 2024 Q1(c)(ii)  |  1 分
+考纲  6.1
+考法  Bi从+3升到+5，写反应物Bi₂O₃作还原剂，不能只填Bi。
+
+[共用条件 · QP 2]
+1 Bismuth is an element in Group 15 of the Periodic Table.
+(c) Bi₂O₃ can be used to form NaBiO₃, as shown in equation 1.
+equation 1 Na₂O + Bi₂O₃ + O₂ → 2NaBiO₃
+
+[QP 2]
+(ii) Identify the reducing agent in equation 1.
+… [1]
+
+[P2 评分标准 · MS 5]
+1(c)(ii) Bi2O3 〔1〕
+
+页图  pages/m24_22/qp02.png  pages/m24_22/ms05.png
+
+────────────────────────────────────────────────────────────────────
+m24_22/Q1(d)(i)  |  9701/22 F/M 2024 Q1(d)(i)  |  1 分
+考纲  6.1
+考法  氧化剂夺走其他粒子的电子，自身得电子。
+
+[共用条件 · QP 2, 3]
+1 Bismuth is an element in Group 15 of the Periodic Table.
+(d) NaBiO₃ is an oxidising agent with similar properties to KMnO₄.
+Fig. 1.1 shows an example of the use of NaBiO₃ as an oxidising agent.
+X Y Z
+OH
+O
+NaBiO₃ +
+O H
+OH
+Fig. 1.1
+
+[QP 3]
+(i) Explain the term oxidising agent.
+… [1]
+
+[P2 评分标准 · MS 5]
+1(d)(i) a substance that removes electrons from another / causes electron loss / gains electrons 〔1〕
+
+页图  pages/m24_22/qp02.png  pages/m24_22/qp03.png  pages/m24_22/ms05.png
+
+────────────────────────────────────────────────────────────────────
+m24_22/Q1(d)(ii)  |  9701/22 F/M 2024 Q1(d)(ii)  |  1 分
+考纲  14.2
+考法  生成邻二醇须冷、稀KMnO₄，热浓条件会断双键。
+
+[共用条件 · QP 2, 3]
+1 Bismuth is an element in Group 15 of the Periodic Table.
+(d) NaBiO₃ is an oxidising agent with similar properties to KMnO₄.
+Fig. 1.1 shows an example of the use of NaBiO₃ as an oxidising agent.
+X Y Z
+OH
+O
+NaBiO₃ +
+O H
+OH
+Fig. 1.1
+
+[QP 3]
+(ii) Compound X forms when methylbut-2-ene reacts with KMnO₄.
+State the essential conditions for this reaction.
+… [1]
+
+[P2 评分标准 · MS 5]
+1(d)(ii) (KMnO4 is) cold and dilute 〔1〕
+
+页图  pages/m24_22/qp02.png  pages/m24_22/qp03.png  pages/m24_22/ms05.png
+
+────────────────────────────────────────────────────────────────────
+m24_22/Q1(d)(iii)  |  9701/22 F/M 2024 Q1(d)(iii)  |  4 分
+考纲  17.1
+考法  丙酮和乙醛均有碘仿及DNPH沉淀，银镜只见于乙醛，两者遇碳酸盐都不放气。
+
+[共用条件 · QP 2, 3]
+1 Bismuth is an element in Group 15 of the Periodic Table.
+(d) NaBiO₃ is an oxidising agent with similar properties to KMnO₄.
+Fig. 1.1 shows an example of the use of NaBiO₃ as an oxidising agent.
+X Y Z
+OH
+O
+NaBiO₃ +
+O H
+OH
+Fig. 1.1
+
+[QP 3]
+(iii) Complete Table 1.1 to show what is observed when compounds Y and Z react separately
+with the named reagents.
+Table 1.1
+reagent observation with Y observation with Z
+Na₂CO₃(aq) no reaction
+alkaline I₂(aq)
+2,4-dinitrophenylhydrazine
+(2,4-DNPH)
+Tollens’ reagent
+[4]
+
+[P2 评分标准 · MS 5]
+1(d)(iii) reagent observation with Y observation with Z 〔4〕
+Na2CO3(aq) no reaction ● no reaction
+alkaline I2(aq) ● yellow precipitate (ppt) ● yellow ppt
+2,4-DNPH ● red / orange / yellow ppt ● red / orange / yellow ppt
+Tollens’ reagent ● no reaction ● silver mirror
+
+页图  pages/m24_22/qp02.png  pages/m24_22/qp03.png  pages/m24_22/ms05.png
+
+────────────────────────────────────────────────────────────────────
+m24_22/Q1(d)(iv)  |  9701/22 F/M 2024 Q1(d)(iv)  |  1 分
+考纲  17.1 · 16.1
+考法  乙醛还原为乙醇要消耗2[H]，碳链不变。
+
+[共用条件 · QP 2, 3]
+1 Bismuth is an element in Group 15 of the Periodic Table.
+(d) NaBiO₃ is an oxidising agent with similar properties to KMnO₄.
+Fig. 1.1 shows an example of the use of NaBiO₃ as an oxidising agent.
+X Y Z
+OH
+O
+NaBiO₃ +
+O H
+OH
+Fig. 1.1
+
+[QP 3]
+(iv) Construct an equation for the reaction of Z with NaBH₄.
+Use [H] to represent an atom of hydrogen from the reducing agent.
+… [1]
+
+[P2 评分标准 · MS 5]
+1(d)(iv) CH3CHO + 2[H] → CH3CH2OH 〔1〕
+
+页图  pages/m24_22/qp02.png  pages/m24_22/qp03.png  pages/m24_22/ms05.png
+
+────────────────────────────────────────────────────────────────────
+m24_22/Q1(e)  |  9701/22 F/M 2024 Q1(e)  |  3 分
+考纲  2.4 · 6.1
+考法  滴定量乘2/5得25 cm³中Mn²⁺，还原十倍稀释得原液0.344 mol dm⁻³。
+
+[共用条件 · QP 2]
+1 Bismuth is an element in Group 15 of the Periodic Table.
+
+[QP 4]
+(e) NaBiO₃ can be used to determine the concentration of Mn²⁺(aq). The ionic equation for the
+reaction is shown in equation 2.
+equation 2 2Mn²⁺ + 5BiO₃⁻ + 14H⁺ → 2MnO₄⁻ + 5Bi³⁺ + 7H₂O
+A student uses the following procedure in an experiment.
+• Add 100.0 cm³ of a saturated solution of Mn²⁺(aq) to a volumetric flask.
+• Add distilled water to the flask to make a 1.00 dm³ diluted solution.
+• Titrate a 25.00 cm³ sample of the diluted solution with 0.100 mol dm⁻³ NaBiO₃(aq).
+The 25.00 cm³ sample of the diluted solution of Mn²⁺(aq) reacts completely with exactly
+21.50 cm³ of 0.100 mol dm⁻³ NaBiO₃(aq).
+Calculate the concentration, in mol dm⁻³, of Mn²⁺(aq) in the saturated solution.
+Show your working.
+concentration of Mn²⁺(aq) in the saturated solution = … mol dm⁻³ [3]
+
+[P2 评分标准 · MS 6]
+1(e) moles of NaBiO3 = 21.50 / 1000 × 0.100 (= 2.15 × 10⁻³ mol) 〔1〕
+moles of Mn²⁺ in dil. = 2.15 × 10⁻³ × 2 / 5 × 40 (= 0.0344 mol) 〔1〕
+conc. saturated Mn²⁺ = 0.0344 × 1000 / 100 = 0.344 mol dm⁻³ 〔1〕
+
+页图  pages/m24_22/qp02.png  pages/m24_22/qp04.png  pages/m24_22/ms06.png
+
+────────────────────────────────────────────────────────────────────
+m24_22/Q2(a)  |  9701/22 F/M 2024 Q2(a)  |  3 分
+考纲  9.2 · 4.2
+考法  对照NaCl、MgCl₂晶格与分子型SiCl₄，水解酸度有别，勿把三种氯化物都判中性。
+
+[共用条件 · QP 5]
+2 Chlorine, Cl₂, reacts with many elements and compounds to form chlorides.
+Table 2.1 shows information about some chlorides of Period 3 elements.
+Table 2.1
+Na Mg Si
+formula of chloride
+structure of chloride giant
+bonding of chloride covalent
+pH of solution formed
+on addition of 6.2
+chloride to water
+
+[QP 5]
+(a) Complete Table 2.1. [3]
+
+[P2 评分标准 · MS 6]
+2(a) 〔3〕
+formula of chloride ● NaCl ● MgCl2 ● SiCl4
+structure giant ● giant ● simple
+bonding of chloride ● ionic ● ionic covalent
+pH of solution formed ● 7 6.2 ● 1–4
+
+页图  pages/m24_22/qp05.png  pages/m24_22/ms06.png
+
+────────────────────────────────────────────────────────────────────
+m24_22/Q2(b)(i)  |  9701/22 F/M 2024 Q2(b)(i)  |  1 分
+考纲  11.4 · 6.1
+考法  同一Cl₂既氧化又还原，名称为disproportionation。
+
+[共用条件 · QP 5]
+2 Chlorine, Cl₂, reacts with many elements and compounds to form chlorides.
+Table 2.1 shows information about some chlorides of Period 3 elements.
+Table 2.1
+Na Mg Si
+formula of chloride
+structure of chloride giant
+bonding of chloride covalent
+pH of solution formed
+on addition of 6.2
+chloride to water
+(b) When Cl₂ reacts with cold NaOH(aq), Cl₂ is both oxidised and reduced. The products are
+NaCl, water and G.
+
+[QP 5]
+(i) State the type of redox reaction in which the same species is both oxidised and reduced.
+… [1]
+
+[P2 评分标准 · MS 6]
+2(b)(i) disproportionation 〔1〕
+
+页图  pages/m24_22/qp05.png  pages/m24_22/ms06.png
+
+────────────────────────────────────────────────────────────────────
+m24_22/Q2(b)(ii)  |  9701/22 F/M 2024 Q2(b)(ii)  |  1 分
+考纲  11.4
+考法  冷碱歧化，氯从0价到−1和+1，G为NaClO。
+
+[共用条件 · QP 5]
+2 Chlorine, Cl₂, reacts with many elements and compounds to form chlorides.
+Table 2.1 shows information about some chlorides of Period 3 elements.
+Table 2.1
+Na Mg Si
+formula of chloride
+structure of chloride giant
+bonding of chloride covalent
+pH of solution formed
+on addition of 6.2
+chloride to water
+(b) When Cl₂ reacts with cold NaOH(aq), Cl₂ is both oxidised and reduced. The products are
+NaCl, water and G.
+
+[QP 5]
+(ii) Identify G.
+… [1]
+
+[P2 评分标准 · MS 6]
+2(b)(ii) NaClO / sodium chlorate(I) 〔1〕
+
+页图  pages/m24_22/qp05.png  pages/m24_22/ms06.png
+
+────────────────────────────────────────────────────────────────────
+m24_22/Q2(b)(iii)  |  9701/22 F/M 2024 Q2(b)(iii)  |  1 分
+考纲  11.4 · 6.1
+考法  热碱产NaClO₃，按电子得失与NaCl为1∶5，反应物3Cl₂、6NaOH。
+
+[共用条件 · QP 5]
+2 Chlorine, Cl₂, reacts with many elements and compounds to form chlorides.
+Table 2.1 shows information about some chlorides of Period 3 elements.
+Table 2.1
+Na Mg Si
+formula of chloride
+structure of chloride giant
+bonding of chloride covalent
+pH of solution formed
+on addition of 6.2
+chloride to water
+(b) When Cl₂ reacts with cold NaOH(aq), Cl₂ is both oxidised and reduced. The products are
+NaCl, water and G.
+
+[QP 5]
+(iii) Write an equation for the reaction between Cl₂ and hot NaOH(aq).
+… [1]
+
+[P2 评分标准 · MS 6]
+2(b)(iii) 3Cl2 + 6NaOH → NaClO3 + 5NaCl + 3H2O 〔1〕
+
+页图  pages/m24_22/qp05.png  pages/m24_22/ms06.png
+
+────────────────────────────────────────────────────────────────────
+m24_22/Q2(b)(iv)  |  9701/22 F/M 2024 Q2(b)(iv)  |  2 分
+考纲  11.3
+考法  先写AgCl白色沉淀，再写其在稀氨水中溶解。
+
+[共用条件 · QP 5]
+2 Chlorine, Cl₂, reacts with many elements and compounds to form chlorides.
+Table 2.1 shows information about some chlorides of Period 3 elements.
+Table 2.1
+Na Mg Si
+formula of chloride
+structure of chloride giant
+bonding of chloride covalent
+pH of solution formed
+on addition of 6.2
+chloride to water
+(b) When Cl₂ reacts with cold NaOH(aq), Cl₂ is both oxidised and reduced. The products are
+NaCl, water and G.
+
+[QP 5]
+(iv) Describe fully what is observed when AgNO₃(aq) is added to the aqueous solution of the
+chloride of sodium, followed by dilute NH₃(aq).
+… [2]
+
+[P2 评分标准 · MS 6]
+2(b)(iv) white ppt / solid 〔1〕
+dissolves (in NH3(aq)) 〔1〕
+
+页图  pages/m24_22/qp05.png  pages/m24_22/ms06.png
+
+────────────────────────────────────────────────────────────────────
+m24_22/Q2(c)(i)  |  9701/22 F/M 2024 Q2(c)(i)  |  2 分
+考纲  3.5
+考法  气态PCl₅三角双锥，固态PCl₄⁺与PCl₆⁻分别正四面体、正八面体。
+
+[共用条件 · QP 5, 6]
+2 Chlorine, Cl₂, reacts with many elements and compounds to form chlorides.
+Table 2.1 shows information about some chlorides of Period 3 elements.
+Table 2.1
+Na Mg Si
+formula of chloride
+structure of chloride giant
+bonding of chloride covalent
+pH of solution formed
+on addition of 6.2
+chloride to water
+(c) An excess of Cl₂ reacts with phosphorus to form PCl₅.
+
+[QP 6]
+(i) PCl₅ is a simple molecule in the gas phase.
+It also exists in a solid form as two ions, PCl₄⁺ and PCl₆⁻.
+Complete Table 2.2 to identify the shapes of each of these species.
+Table 2.2
+species PCl₅ PCl₄⁺ PCl₆⁻
+shape tetrahedral
+[2]
+
+[P2 评分标准 · MS 6]
+2(c)(i) ● trigonal bipyramidal ● octahedral 〔2〕
+
+页图  pages/m24_22/qp05.png  pages/m24_22/qp06.png  pages/m24_22/ms06.png
+
+────────────────────────────────────────────────────────────────────
+m24_22/Q2(c)(ii)  |  9701/22 F/M 2024 Q2(c)(ii)  |  2 分
+考纲  9.2
+考法  PCl₅和水发生水解，完全水解才得到H₃PO₄。
+
+[共用条件 · QP 5, 6]
+2 Chlorine, Cl₂, reacts with many elements and compounds to form chlorides.
+Table 2.1 shows information about some chlorides of Period 3 elements.
+Table 2.1
+Na Mg Si
+formula of chloride
+structure of chloride giant
+bonding of chloride covalent
+pH of solution formed
+on addition of 6.2
+chloride to water
+(c) An excess of Cl₂ reacts with phosphorus to form PCl₅.
+
+[QP 6]
+(ii) PCl₅ reacts with J to form H₃PO₄.
+Identify J and state the type of reaction.
+J … type of reaction …
+[2]
+
+[P2 评分标准 · MS 6]
+2(c)(ii) H2O / water 〔1〕
+hydrolysis 〔1〕
+
+页图  pages/m24_22/qp05.png  pages/m24_22/qp06.png  pages/m24_22/ms06.png
+
+────────────────────────────────────────────────────────────────────
+m24_22/Q2(d)(i)  |  9701/22 F/M 2024 Q2(d)(i)  |  4 分
+考纲  14.2 · 13.2
+考法  丙烯π键指向Clδ+，Cl–Cl断键电子归Clδ−，Cl⁻用孤对进攻碳正离子。
+
+[共用条件 · QP 5, 7]
+2 Chlorine, Cl₂, reacts with many elements and compounds to form chlorides.
+Table 2.1 shows information about some chlorides of Period 3 elements.
+Table 2.1
+Na Mg Si
+formula of chloride
+structure of chloride giant
+bonding of chloride covalent
+pH of solution formed
+on addition of 6.2
+chloride to water
+(d) Cl₂ reacts readily with propene to form K, 1,2-dichloropropane.
+K can be used to form L.
+propene K L
+Cl Cl
+Cl₂
+reaction 1 reaction 2
+Cl
+Fig. 2.1
+
+[QP 7]
+(i) Complete Fig. 2.2 to show the mechanism for the reaction of Cl₂ with propene in
+reaction 1.
+Include charges, dipoles, lone pairs of electrons and curly arrows, as appropriate.
+H H H H
+C C H C C CH₃
+H CH³ Cl Cl
+Cl
+Cl
+Fig. 2.2 [4]
+
+[P2 评分标准 · MS 7]
+2(d)(i) 〔1〕
+● curly arrow from C=C bond to Cl(δ+)
+● correct dipole on Cl2 AND curly arrow from Cl–Cl bond to Clδ– 〔1〕
+● correct carbocation intermediate 〔1〕
+● curly arrow from lone pair on Cl⁻ to C⁺ 〔1〕
+
+页图  pages/m24_22/qp05.png  pages/m24_22/qp07.png  pages/m24_22/ms07.png
+
+────────────────────────────────────────────────────────────────────
+m24_22/Q2(d)(ii)  |  9701/22 F/M 2024 Q2(d)(ii)  |  1 分
+考纲  15.1
+考法  醇溶NaOH加热消去一分子HCl得到2-氯丙烯。
+
+[共用条件 · QP 5, 7]
+2 Chlorine, Cl₂, reacts with many elements and compounds to form chlorides.
+Table 2.1 shows information about some chlorides of Period 3 elements.
+Table 2.1
+Na Mg Si
+formula of chloride
+structure of chloride giant
+bonding of chloride covalent
+pH of solution formed
+on addition of 6.2
+chloride to water
+(d) Cl₂ reacts readily with propene to form K, 1,2-dichloropropane.
+K can be used to form L.
+propene K L
+Cl Cl
+Cl₂
+reaction 1 reaction 2
+Cl
+Fig. 2.1
+
+[QP 7]
+(ii) Identify the reagent and conditions for reaction 2.
+… [1]
+
+[P2 评分标准 · MS 7]
+2(d)(ii) NaOH in ethanol AND heat 〔1〕
+
+页图  pages/m24_22/qp05.png  pages/m24_22/qp07.png  pages/m24_22/ms07.png
+
+────────────────────────────────────────────────────────────────────
+m24_22/Q2(d)(iii)  |  9701/22 F/M 2024 Q2(d)(iii)  |  1 分
+考纲  20.1
+考法  重复单元–CH₂–C(Cl)(CH₃)–，Cl和甲基在同一主链碳上。
+
+[共用条件 · QP 5, 7]
+2 Chlorine, Cl₂, reacts with many elements and compounds to form chlorides.
+Table 2.1 shows information about some chlorides of Period 3 elements.
+Table 2.1
+Na Mg Si
+formula of chloride
+structure of chloride giant
+bonding of chloride covalent
+pH of solution formed
+on addition of 6.2
+chloride to water
+(d) Cl₂ reacts readily with propene to form K, 1,2-dichloropropane.
+K can be used to form L.
+propene K L
+Cl Cl
+Cl₂
+reaction 1 reaction 2
+Cl
+Fig. 2.1
+
+[QP 7]
+(iii) Draw one repeat unit of the addition polymer that forms from L.
+[1]
+
+[P2 评分标准 · MS 7]
+2(d)(iii) 〔1〕
+[答案为图示，见下方 MS 页图。]
+
+页图  pages/m24_22/qp05.png  pages/m24_22/qp07.png  pages/m24_22/ms07.png
+
+────────────────────────────────────────────────────────────────────
+m24_22/Q3(a)  |  9701/22 F/M 2024 Q3(a)  |  2 分
+考纲  12.1 · 3.4
+考法  N₂反应性低的两个独立理由为三键强、分子非极性。
+
+[共用条件 · QP 8]
+3 Nitrogen, N₂, is generally an unreactive molecule but it does react under certain conditions.
+
+[QP 8]
+(a) Give two reasons to explain the lack of reactivity of nitrogen.
+1 …
+2 …
+[2]
+
+[P2 评分标准 · MS 8]
+3(a) strong triple bond / high triple bond enthalpy 〔1〕
+non-polar (molecule) 〔1〕
+
+页图  pages/m24_22/qp08.png  pages/m24_22/ms08.png
+
+────────────────────────────────────────────────────────────────────
+m24_22/Q3(b)(i)  |  9701/22 F/M 2024 Q3(b)(i)  |  1 分
+考纲  12.1 · 2.3
+考法  要在同一方程式生成两种气体，例如N₂+1½O₂→NO+NO₂。
+
+[共用条件 · QP 8]
+3 Nitrogen, N₂, is generally an unreactive molecule but it does react under certain conditions.
+(b) N₂ can react with oxygen in an internal combustion engine to form a mixture of NO and NO₂.
+Fig. 3.1 shows a reaction scheme involving N₂.
+O₂
+reaction 1 N₂ NO and NO₂
+H₂O
+reaction 2 NO₂ products
+unburned hydrocarbons
+reaction 3 NO₂ peroxyacetyl nitrate (PAN)
+Fig. 3.1
+
+[QP 8]
+(i) Write an equation to show the formation of a mixture of NO and NO₂ in reaction 1.
+… [1]
+
+[P2 评分标准 · MS 8]
+3(b)(i) e.g. N2 + 1½O2 → NO + NO2 〔1〕
+
+页图  pages/m24_22/qp08.png  pages/m24_22/ms08.png
+
+────────────────────────────────────────────────────────────────────
+m24_22/Q3(b)(ii)  |  9701/22 F/M 2024 Q3(b)(ii)  |  1 分
+考纲  12.1
+考法  NO₂只与水作用，产HNO₂和HNO₃，两种酸均需写出。
+
+[共用条件 · QP 8]
+3 Nitrogen, N₂, is generally an unreactive molecule but it does react under certain conditions.
+(b) N₂ can react with oxygen in an internal combustion engine to form a mixture of NO and NO₂.
+Fig. 3.1 shows a reaction scheme involving N₂.
+O₂
+reaction 1 N₂ NO and NO₂
+H₂O
+reaction 2 NO₂ products
+unburned hydrocarbons
+reaction 3 NO₂ peroxyacetyl nitrate (PAN)
+Fig. 3.1
+
+[QP 8]
+(ii) Give the formulae of the products of reaction 2.
+… [1]
+
+[P2 评分标准 · MS 8]
+3(b)(ii) HNO2 and HNO3 〔1〕
+
+页图  pages/m24_22/qp08.png  pages/m24_22/ms08.png
+
+────────────────────────────────────────────────────────────────────
+m24_22/Q3(b)(iii)  |  9701/22 F/M 2024 Q3(b)(iii)  |  1 分
+考纲  12.1
+考法  要答PAN造成的后果，写光化学烟雾。
+
+[共用条件 · QP 8]
+3 Nitrogen, N₂, is generally an unreactive molecule but it does react under certain conditions.
+(b) N₂ can react with oxygen in an internal combustion engine to form a mixture of NO and NO₂.
+Fig. 3.1 shows a reaction scheme involving N₂.
+O₂
+reaction 1 N₂ NO and NO₂
+H₂O
+reaction 2 NO₂ products
+unburned hydrocarbons
+reaction 3 NO₂ peroxyacetyl nitrate (PAN)
+Fig. 3.1
+
+[QP 8]
+(iii) State one environmental consequence of reaction 3.
+… [1]
+
+[P2 评分标准 · MS 8]
+3(b)(iii) photochemical smog 〔1〕
+
+页图  pages/m24_22/qp08.png  pages/m24_22/ms08.png
+
+────────────────────────────────────────────────────────────────────
+m24_22/Q3(c)(i)  |  9701/22 F/M 2024 Q3(c)(i)  |  2 分
+考纲  5.1 · 12.1
+考法  标准态单质生成焓为0，生成2 mol氨的−92要除2。
+
+[共用条件 · QP 8, 9]
+3 Nitrogen, N₂, is generally an unreactive molecule but it does react under certain conditions.
+(c) The Haber process involves the reaction of N₂ and H₂ to form ammonia, NH₃.
+A catalyst is used, which allows the process to be carried out at a lower temperature and
+pressure.
+N₂(g) + 3H₂(g) ⇌ 2NH₃(g) ΔH = –92 kJ mol⁻¹
+
+[QP 9]
+(i) Use the information in (c) to complete Table 3.1.
+Table 3.1
+compound enthalpy change of
+formation, ΔHf / kJ mol⁻¹
+N₂
+H₂
+NH₃
+[2]
+
+[P2 评分标准 · MS 8]
+3(c)(i) 0 for both ΔHf of N2 and H2 〔1〕
+–46 for ΔHf of NH3 〔1〕
+
+页图  pages/m24_22/qp08.png  pages/m24_22/qp09.png  pages/m24_22/ms08.png
+
+────────────────────────────────────────────────────────────────────
+m24_22/Q3(c)(ii)  |  9701/22 F/M 2024 Q3(c)(ii)  |  1 分
+考纲  8.3 · 8.2
+考法  新反应途径降低活化能，写出因果链。
+
+[共用条件 · QP 8, 9]
+3 Nitrogen, N₂, is generally an unreactive molecule but it does react under certain conditions.
+(c) The Haber process involves the reaction of N₂ and H₂ to form ammonia, NH₃.
+A catalyst is used, which allows the process to be carried out at a lower temperature and
+pressure.
+N₂(g) + 3H₂(g) ⇌ 2NH₃(g) ΔH = –92 kJ mol⁻¹
+
+[QP 9]
+(ii) Explain how the presence of a catalyst affects the reaction.
+… [1]
+
+[P2 评分标准 · MS 8]
+3(c)(ii) increases rate by providing a different mechanism with a lower activation energy 〔1〕
+
+页图  pages/m24_22/qp08.png  pages/m24_22/qp09.png  pages/m24_22/ms08.png
+
+────────────────────────────────────────────────────────────────────
+m24_22/Q3(c)(iii)  |  9701/22 F/M 2024 Q3(c)(iii)  |  2 分
+考纲  8.1
+考法  降压使单位时间有效碰撞减少，此问只问速率。
+
+[共用条件 · QP 8, 9]
+3 Nitrogen, N₂, is generally an unreactive molecule but it does react under certain conditions.
+(c) The Haber process involves the reaction of N₂ and H₂ to form ammonia, NH₃.
+A catalyst is used, which allows the process to be carried out at a lower temperature and
+pressure.
+N₂(g) + 3H₂(g) ⇌ 2NH₃(g) ΔH = –92 kJ mol⁻¹
+
+[QP 9]
+(iii) State and explain the effect, if any, on the rate of the Haber process as the pressure is
+lowered.
+… [2]
+
+[P2 评分标准 · MS 8]
+3(c)(iii) rate is lowered 〔1〕
+lower frequency of successful collisions / number of successful collisions per unit time 〔1〕
+
+页图  pages/m24_22/qp08.png  pages/m24_22/qp09.png  pages/m24_22/ms08.png
+
+────────────────────────────────────────────────────────────────────
+m24_22/Q3(d)(i)  |  9701/22 F/M 2024 Q3(d)(i)  |  2 分
+考纲  3.7
+考法  N=N用两对共用电子，每个N还余一孤对，每个F有三孤对。
+
+[共用条件 · QP 8, 10]
+3 Nitrogen, N₂, is generally an unreactive molecule but it does react under certain conditions.
+(d) The N₂F₂ molecule has a double covalent bond between its nitrogen atoms. This consists of
+a σ and a π bond.
+
+[QP 10]
+(i) Complete Fig. 3.2 to show the dot-and-cross diagram for N₂F₂.
+Show outer electrons only.
+F N N F
+Fig. 3.2
+[2]
+
+[P2 评分标准 · MS 8]
+3(d)(i) 〔1〕
+correct bonding pairs
+lone pairs 〔1〕
+
+页图  pages/m24_22/qp08.png  pages/m24_22/qp10.png  pages/m24_22/ms08.png
+
+────────────────────────────────────────────────────────────────────
+m24_22/Q3(d)(ii)  |  9701/22 F/M 2024 Q3(d)(ii)  |  1 分
+考纲  3.4
+考法  N₂F₂中每个N为两个成键方向和一孤对，故sp²。
+
+[共用条件 · QP 8, 10]
+3 Nitrogen, N₂, is generally an unreactive molecule but it does react under certain conditions.
+(d) The N₂F₂ molecule has a double covalent bond between its nitrogen atoms. This consists of
+a σ and a π bond.
+
+[QP 10]
+(ii) Deduce the hybridisation of the N atoms in N₂F₂.
+… [1]
+
+[P2 评分标准 · MS 8]
+3(d)(ii) sp² 〔1〕
+
+页图  pages/m24_22/qp08.png  pages/m24_22/qp10.png  pages/m24_22/ms08.png
+
+────────────────────────────────────────────────────────────────────
+m24_22/Q3(d)(iii)  |  9701/22 F/M 2024 Q3(d)(iii)  |  2 分
+考纲  3.4
+考法  两个N未杂化的2p轨道侧向重叠，图示π电子云在平面上下。
+
+[共用条件 · QP 8, 10]
+3 Nitrogen, N₂, is generally an unreactive molecule but it does react under certain conditions.
+(d) The N₂F₂ molecule has a double covalent bond between its nitrogen atoms. This consists of
+a σ and a π bond.
+
+[QP 10]
+(iii) Draw a diagram of the π bond between the N atoms in N₂F₂ and describe how it
+forms.
+[2]
+
+[P2 评分标准 · MS 8]
+3(d)(iii) 〔1〕
+M1 shows the pi (π) orbital
+M2 refers to overlap of (two) (2)p orbitals side-on / above and below the plane 〔1〕
+
+页图  pages/m24_22/qp08.png  pages/m24_22/qp10.png  pages/m24_22/ms08.png
+
+────────────────────────────────────────────────────────────────────
+m24_22/Q4(a)  |  9701/22 F/M 2024 Q4(a)  |  2 分
+考纲  13.4
+考法  P是丁-2-烯，具几何异构，Q、R、S则各有一个手性碳。
+
+[共用条件 · QP 11]
+4 Compound S is used in food flavourings. A possible synthesis of S is shown in Fig. 4.1.
+P R S
+HBr KCN in ethanol H⁺(aq)
+Q
+reaction 1 reaction 2 CN reaction 3 COOH
+Fig. 4.1
+
+[QP 11]
+(a) P, Q, R and S show stereoisomerism.
+Complete Table 4.1 by identifying with a tick (3) the type of stereoisomerism that each
+molecule shows.
+The type of stereoisomerism shown by Q is given.
+Table 4.1
+P Q R S
+geometrical
+isomerism
+optical 3
+isomerism
+[2]
+
+[P2 评分标准 · MS 9]
+4(a) 〔1〕
+molecule P Q R S
+geometrical ✓ (✗) (✗) (✗)
+optical (✗) ✓ ✓ ✓
+
+页图  pages/m24_22/qp11.png  pages/m24_22/ms09.png
+
+────────────────────────────────────────────────────────────────────
+m24_22/Q4(b)(i)  |  9701/22 F/M 2024 Q4(b)(i)  |  1 分
+考纲  14.2 · 21.1
+考法  HBr加成得到CH₃CHBrCH₂CH₃。MS本页重复上表，结构式在表下。
+
+[共用条件 · QP 11]
+4 Compound S is used in food flavourings. A possible synthesis of S is shown in Fig. 4.1.
+P R S
+HBr KCN in ethanol H⁺(aq)
+Q
+reaction 1 reaction 2 CN reaction 3 COOH
+Fig. 4.1
+
+[QP 11]
+(b) (i) Give the structural formula of Q.
+… [1]
+
+[P2 评分标准 · MS 9]
+4(b)(i) 〔1〕
+CH3CHBrCH2CH3
+
+页图  pages/m24_22/qp11.png  pages/m24_22/ms09.png
+
+────────────────────────────────────────────────────────────────────
+m24_22/Q4(b)(ii)  |  9701/22 F/M 2024 Q4(b)(ii)  |  1 分
+考纲  15.1 · 19.2
+考法  CN⁻亲核取代Br，产物多一碳。
+
+[共用条件 · QP 11]
+4 Compound S is used in food flavourings. A possible synthesis of S is shown in Fig. 4.1.
+P R S
+HBr KCN in ethanol H⁺(aq)
+Q
+reaction 1 reaction 2 CN reaction 3 COOH
+Fig. 4.1
+
+[QP 11]
+(ii) Name the mechanism in reaction 2.
+… [1]
+
+[P2 评分标准 · MS 9]
+4(b)(ii) 〔1〕
+nucleophilic substitution
+
+页图  pages/m24_22/qp11.png  pages/m24_22/ms09.png
+
+────────────────────────────────────────────────────────────────────
+m24_22/Q4(b)(iii)  |  9701/22 F/M 2024 Q4(b)(iii)  |  1 分
+考纲  19.2 · 18.1
+考法  腈酸水解用2H₂O和H⁺，含氮产物写NH₄⁺。
+
+[共用条件 · QP 11]
+4 Compound S is used in food flavourings. A possible synthesis of S is shown in Fig. 4.1.
+P R S
+HBr KCN in ethanol H⁺(aq)
+Q
+reaction 1 reaction 2 CN reaction 3 COOH
+Fig. 4.1
+
+[QP 11]
+(iii) Complete the equation for reaction 3. R is represented as C₄H₉CN.
+C₄H₉CN + … [1]
+
+[P2 评分标准 · MS 9]
+4(b)(iii) C4H9CN + 2H2O + H⁺ → C4H9COOH + NH4⁺ 〔1〕
+
+页图  pages/m24_22/qp11.png  pages/m24_22/ms09.png
+
+────────────────────────────────────────────────────────────────────
+m24_22/Q4(c)(i)  |  9701/22 F/M 2024 Q4(c)(i)  |  2 分
+考纲  22.2
+考法  0.55/7.2乘100再除1.1得6.94，取7个碳。
+
+[共用条件 · QP 11, 12]
+4 Compound S is used in food flavourings. A possible synthesis of S is shown in Fig. 4.1.
+P R S
+HBr KCN in ethanol H⁺(aq)
+Q
+reaction 1 reaction 2 CN reaction 3 COOH
+Fig. 4.1
+(c) Compounds S and T react to form organic compound U, which has a single functional group.
+S
++ T U + H₂O
+COOH
+Table 4.2 shows some data from the mass spectrum of U.
+Table 4.2
+peak relative abundance
+M⁺ 7.2
+[M+1]⁺ 0.55
+
+[QP 12]
+(i) Use the data from Table 4.2 to show that U contains 7 carbon atoms.
+Show your working.
+[2]
+
+[P2 评分标准 · MS 9]
+4(c)(i) n = 100 / 1.1 × 0.55 / 7.2 〔1〕
+= 6.94 (so 7 carbon atoms) 〔1〕
+
+页图  pages/m24_22/qp11.png  pages/m24_22/qp12.png  pages/m24_22/ms09.png
+
+────────────────────────────────────────────────────────────────────
+m24_22/Q4(c)(ii)  |  9701/22 F/M 2024 Q4(c)(ii)  |  2 分
+考纲  22.1 · 18.2
+考法  酯的证据要同时给C–O和C=O两个吸收范围，单独羰基不够。
+
+[共用条件 · QP 11, 12]
+4 Compound S is used in food flavourings. A possible synthesis of S is shown in Fig. 4.1.
+P R S
+HBr KCN in ethanol H⁺(aq)
+Q
+reaction 1 reaction 2 CN reaction 3 COOH
+Fig. 4.1
+(c) Compounds S and T react to form organic compound U, which has a single functional group.
+S
++ T U + H₂O
+COOH
+Table 4.2 shows some data from the mass spectrum of U.
+Table 4.2
+peak relative abundance
+M⁺ 7.2
+[M+1]⁺ 0.55
+
+[QP 12, 13]
+(ii) Fig. 4.2 shows the infrared spectrum of U.
+100
+80
+60
+transmittance/%
+40
+20
+0
+4000 3000 2000 1500 1000 500
+wavenumber /cm⁻¹
+Fig. 4.2
+Table 4.3
+bond functional groups containing the bond characteristic infrared absorption
+range (in wavenumbers) / cm⁻¹
+C–O hydroxy, ester 1040–1300
+C=C aromatic compound, alkene 1500–1680
+C=O amide 1640–1690
+carbonyl, carboxyl 1670–1740
+ester 1710–1750
+C≡N nitrile 2200–2250
+C–H alkane 2850–2950
+N–H amine, amide 3300–3500
+O–H carboxyl 2500–3000
+hydroxy 3200–3650
+Use Fig. 4.2 and Table 4.3 to identify the functional group present in U.
+Explain your answer fully.
+functional group …
+explanation …
+[2]
+
+[P2 评分标准 · MS 9]
+4(c)(ii) FG = ester / (R)COOR(') 〔1〕
+(absorption at) 1040–1300 cm⁻¹ indicates C—O (stretch) 〔1〕
+AND (absorption at) 1710–1750 cm⁻¹ indicates (C=O stretch)
+
+页图  pages/m24_22/qp11.png  pages/m24_22/qp12.png  pages/m24_22/qp13.png  pages/m24_22/ms09.png
+
+────────────────────────────────────────────────────────────────────
+m24_22/Q4(c)(iii)  |  9701/22 F/M 2024 Q4(c)(iii)  |  2 分
+考纲  18.2 · 21.1
+考法  酸S有5个碳，酯有7个，T是乙醇，U为2-甲基丁酸乙酯。
+
+[共用条件 · QP 11, 12]
+4 Compound S is used in food flavourings. A possible synthesis of S is shown in Fig. 4.1.
+P R S
+HBr KCN in ethanol H⁺(aq)
+Q
+reaction 1 reaction 2 CN reaction 3 COOH
+Fig. 4.1
+(c) Compounds S and T react to form organic compound U, which has a single functional group.
+S
++ T U + H₂O
+COOH
+Table 4.2 shows some data from the mass spectrum of U.
+Table 4.2
+peak relative abundance
+M⁺ 7.2
+[M+1]⁺ 0.55
+
+[QP 13]
+(iii) T also has a single functional group.
+Use the information in (c)(i) and your answer to (c)(ii) to identify T and U.
+Draw the structures of T and U in the boxes.
+T U
+[2]
+
+[P2 评分标准 · MS 10]
+4(c)(iv) 〔1〕
+T
+〔1〕
+U
+
+页图  pages/m24_22/qp11.png  pages/m24_22/qp12.png  pages/m24_22/qp13.png  pages/m24_22/ms10.png

@@ -1,0 +1,812 @@
+9701/12 M/J 2022  |  P1  |  40 marks on QP
+QP  pdf/9701_s22_qp_12.pdf
+MS  pdf/9701_s22_ms_12.pdf
+题卷与 MS 由 PDF 文本层转写。结构式、弯箭头、上下标、分式、图谱及表格位置请核对页图。
+页码从 1 开始。页图路径相对索引根目录。〔数字〕为 MS 分值栏，题面分数保留原印刷值。
+
+────────────────────────────────────────────────────────────────────
+s22_12/Q1  |  9701/12 M/J 2022 Q1  |  1 分
+考纲  1.4
+考法  钠气态原子电离用焓变相减
+
+[QP 2]
+1 Equations involving four enthalpy changes are shown.
+Na(g) → Na⁺(g) + e⁻ ΔH = W
+Na(g) → Na²⁺(g) + 2e⁻ ΔH = X
+Na(s) → Na(g) ΔH = Y
+Na(s) → Na²⁺(g) + 2e⁻ ΔH = Z
+Which equation represents the second ionisation energy of sodium?
+A X B X + Y – W C X – W D Z – W
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s22_12/qp02.png  pages/s22_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s22_12/Q2  |  9701/12 M/J 2022 Q2  |  1 分
+考纲  1.3
+考法  钡基态外层满占电子全配对
+
+[QP 2]
+2 This question refers to isolated gaseous atoms in the ground state.
+In which atom are all electrons paired?
+A Ba B Br C S D Si
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s22_12/qp02.png  pages/s22_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s22_12/Q3  |  9701/12 M/J 2022 Q3  |  1 分
+考纲  2.4
+考法  等质量碘化物比较碘质量分数
+
+[QP 2]
+3 Which sample contains the most iodine?
+A 1g of CaI2 B 1g of KI C 1g of NaI D 1g of NH4I
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s22_12/qp02.png  pages/s22_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s22_12/Q4  |  9701/12 M/J 2022 Q4  |  1 分
+考纲  2.3
+考法  燃烧得碳氢一比二选环辛烷
+
+[QP 2]
+4 When a small sample of hydrocarbon Q is completely combusted, it produces 3.52g of
+carbon dioxide and 1.44g of water.
+What could be the structure of hydrocarbon Q?
+A B C D
+H C C C C H
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s22_12/qp02.png  pages/s22_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s22_12/Q5  |  9701/12 M/J 2022 Q5  |  1 分
+考纲  13.3
+考法  乙烷和乙烯均有西格玛键
+
+[QP 2]
+5 Ethane and ethene are both hydrocarbon molecules.
+What is a feature of both molecules?
+A a planar structure
+B bond angles of 109°
+C σ covalent bonds
+D π covalent bonds
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s22_12/qp02.png  pages/s22_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s22_12/Q6  |  9701/12 M/J 2022 Q6  |  1 分
+考纲  1.3
+考法  氮族价层两电子加三个单占电子
+
+[QP 3]
+6 Elements J and L are both in Group 15.
+J and L each form a gaseous covalent hydride in which their oxidation number is –3.
+In the liquefied forms of these hydrides, significant hydrogen bonding occurs only in the hydride
+of L.
+Which row about J and L could be correct?
+identity identity outer shell electron
+of J of L configuration
+A As N p⁵
+B As N s²p³
+C N As p⁵
+D N As s²p³
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s22_12/qp03.png  pages/s22_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s22_12/Q7  |  9701/12 M/J 2022 Q7  |  1 分
+考纲  4.1
+考法  水蒸气氢键强偏离理想最大
+
+[QP 3]
+7 Which gas will behave least like an ideal gas at 150°C and 101kPa?
+A ammonia
+B fluorine
+C krypton
+D steam
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s22_12/qp03.png  pages/s22_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s22_12/Q8  |  9701/12 M/J 2022 Q8  |  1 分
+考纲  4.1
+考法  玻璃球充气前后质量差辨氪气
+
+[QP 3]
+8 When an evacuated glass bulb of volume 200cm³ is filled with a gas at 300K and 101kPa, the
+mass of the bulb increases by 0.68g. The gas obeys the ideal gas equation.
+What is the identity of the gas?
+A argon
+B krypton
+C neon
+D nitrogen
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s22_12/qp03.png  pages/s22_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s22_12/Q9  |  9701/12 M/J 2022 Q9  |  1 分
+考纲  5.2
+考法  二氧化氮生成焓反算反应热
+
+[QP 4]
+9 The standard enthalpy of formation of NO2(g) is +33.2kJmol⁻¹.
+The standard enthalpy of formation of N2O4(g) is +9.2kJmol⁻¹.
+What is the standard enthalpy change for the reaction 2NO2(g) → N2O4(g)?
+A –57.2kJmol⁻¹
+B –24.0kJmol⁻¹
+C +42.4kJmol⁻¹
+D +75.6kJmol⁻¹
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s22_12/qp04.png  pages/s22_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s22_12/Q10  |  9701/12 M/J 2022 Q10  |  1 分
+考纲  5.1
+考法  等体积酸碱混合比较限量及温升
+
+[QP 4]
+10 Separate samples of 25.0cm³ of 0.1moldm⁻³ NaOH(aq) are added to each of three different acid
+solutions, as described. The temperature of each of the solutions was 298K before mixing.
+sample acid type of acid concentration volume
+/moldm⁻³ /cm³
+1 H2SO4 strong 0.05 25.0
+2 HCl strong 0.05 25.0
+3 CH3CO2H weak 0.05 25.0
+Which statement describes the temperature rises that occur on mixing each of these three acids
+separately with NaOH?
+A The temperature rise in all three mixtures is the same.
+B The temperature rise using H2SO4 and HCl is the same.
+C The temperature rise using CH3CO2H is greater than using HCl.
+D The greatest temperature rise occurs using H2SO4.
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s22_12/qp04.png  pages/s22_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s22_12/Q11  |  9701/12 M/J 2022 Q11  |  1 分
+考纲  6.1
+考法  三氯化氮水解按给定价态判断价变
+
+[QP 4]
+11 NCl3 reacts with H2O.
+NCl3 + 3H2O → NH3 + 3HClO
+The oxidation state of nitrogen does not change in this reaction.
+Which statement is correct?
+A Chlorine is reduced.
+B Chlorine is oxidised.
+C Hydrogen is both oxidised and reduced.
+D This is not a redox reaction.
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s22_12/qp04.png  pages/s22_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s22_12/Q12  |  9701/12 M/J 2022 Q12  |  1 分
+考纲  6.1
+考法  区分含氧钒离子电荷与钒价
+
+[QP 5]
+12 In which row do the oxidation numbers of vanadium increase?
+smallest largest
+A VO4³⁻ VO3⁻ VO2⁺
+B VO²⁺ V2O3 VO4³⁻
+C V2O3 VO²⁺ VO3⁻
+D VO4³⁻ VO2⁺ VO²⁺
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s22_12/qp05.png  pages/s22_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s22_12/Q13  |  9701/12 M/J 2022 Q13  |  1 分
+考纲  7.1
+考法  二氧化碳制甲醇低温高压利平衡
+
+[QP 5]
+13 A synthesis for methanol is shown.
+CO2 + 3H2 CH3OH + H2O ΔH = –49kJmol⁻¹
+Which conditions would produce the greatest yield of methanol at equilibrium?
+pressure temperature/°C
+A high 80
+B high 20
+C low 80
+D low 20
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s22_12/qp05.png  pages/s22_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s22_12/Q14  |  9701/12 M/J 2022 Q14  |  1 分
+考纲  7.1
+考法  氢碘平衡按系数折算剩余量
+
+[QP 5]
+14 Hydrogen and iodine can react reversibly to produce hydrogen iodide. The equation is shown.
+H2(g) + I2(g) 2HI(g)
+4.00mol of hydrogen gas and Xmol of iodine vapour are mixed in a sealed container of volume
+1.00dm³ at a temperature of 460K. The system is allowed to reach equilibrium.
+The equilibrium mixture contains 2.00mol of hydrogen iodide. The equilibrium constant, Kc, for
+the reaction at 460K is 4.0.
+What is the value of X?
+A 0.50mol B 1.17mol C 1.33mol D 2.50mol
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s22_12/qp05.png  pages/s22_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s22_12/Q15  |  9701/12 M/J 2022 Q15  |  1 分
+考纲  8.1
+考法  一氧化二氮分解速率和产物量分别判断
+
+[QP 6]
+15 A large amount of N2O(g) decomposes into nitrogen gas and oxygen gas in the presence of a tiny
+amount of a gold foil catalyst.
+The gold foil provides a solid surface on which the catalysed reaction takes place.
+The graph shows the concentration of N2O(g) against time as it decomposes. The graph is a
+straight line.
+concentration
+of N₂O(g)
+0
+0 time/min 10
+Which row describes:
+● the change in rate of reaction as N2O(g) decomposes from 0 to 10 minutes
+● the effect of adding more gold foil catalyst on the rate of decomposition of the same
+amount and concentration of N2O(g)?
+change in effect of adding more
+rate of reaction as gold foil on the
+N2O(g) decomposes rate of decomposition
+A none increases
+B none none
+C decreases increases
+D decreases none
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s22_12/qp06.png  pages/s22_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s22_12/Q16  |  9701/12 M/J 2022 Q16  |  1 分
+考纲  8.3
+考法  合成氨催化剂同时加快正逆反应
+
+[QP 6]
+16 The Haber process for the manufacture of ammonia is represented by the equation shown.
+N2(g) + 3H2(g) 2NH3(g) ΔH = –92kJmol⁻¹
+Which statement is correct about this reaction when the temperature is increased?
+A Both forward and backward rates increase.
+B The backward rate only increases.
+C The forward rate only increases.
+D There is no effect on the backward or forward rates.
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s22_12/qp06.png  pages/s22_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s22_12/Q17  |  9701/12 M/J 2022 Q17  |  1 分
+考纲  9.2
+考法  氨水检验金属氯化物看氢氧化物沉淀
+
+[QP 7]
+17 NH3(aq) is added to separate samples of NaCl(aq), MgCl2(aq), BaCl2(aq) and SiCl4(l). Under
+the conditions of this experiment, only two samples will produce a white precipitate when NH3(aq)
+is added.
+What are these two samples?
+A MgCl2(aq) and BaCl2(aq)
+B MgCl2(aq) and SiCl4(l)
+C NaCl(aq) and BaCl2(aq)
+D NaCl(aq) and SiCl4(l)
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s22_12/qp07.png  pages/s22_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s22_12/Q18  |  9701/12 M/J 2022 Q18  |  1 分
+考纲  1.1
+考法  硫离子与钾离子等电子核电荷少半径大
+
+[QP 7]
+18 Why is the ionic radius of a sulfide ion larger than the ionic radius of a potassium ion?
+A Ionic radius always decreases with increasing atomic number.
+B Positive ions always have smaller radii than negative ions.
+C The potassium ion has more protons in its nucleus than the sulfide ion.
+D The sulfide ion is doubly charged; the potassium ion is singly charged.
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s22_12/qp07.png  pages/s22_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s22_12/Q19  |  9701/12 M/J 2022 Q19  |  1 分
+考纲  9.1
+考法  钠至硅半径下降电负性上升
+
+[QP 7]
+19 Which graph correctly shows relative electronegativity plotted against relative atomic radius for
+the elements Na, Mg, Al and Si?
+A B
+Si
+Al Al
+electronegativity Mg electronegativity Mg
+Na Si Na
+atomic radius atomic radius
+C D
+Na Si
+Mg Al
+electronegativity Al electronegativity Mg
+Si Na
+atomic radius atomic radius
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s22_12/qp07.png  pages/s22_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s22_12/Q20  |  9701/12 M/J 2022 Q20  |  1 分
+考纲  10.1
+考法  碳酸钙用途联系溶解性与反应
+
+[QP 8]
+20 The table gives information about calcium carbonate and calcium hydroxide.
+Which row is correct?
+calcium carbonate is calcium hydroxide
+more soluble in water can be manufactured
+than calcium hydroxide using calcium carbonate
+as a starting material
+A no no
+B no yes
+C yes no
+D yes yes
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s22_12/qp08.png  pages/s22_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s22_12/Q21  |  9701/12 M/J 2022 Q21  |  1 分
+考纲  10.1
+考法  碳酸盐加硫酸考虑难溶覆盖层
+
+[QP 8]
+21 Q is a Group 2 metal.
+An excess of QCO3(s) is added to H2SO4(aq) followed by filtration. A sample of QSO4 is then
+obtained by evaporation of the filtrate.
+What could be the identity of Q?
+A barium, calcium or magnesium
+B barium or calcium only
+C calcium only
+D calcium or magnesium only
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s22_12/qp08.png  pages/s22_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s22_12/Q22  |  9701/12 M/J 2022 Q22  |  1 分
+考纲  11.2
+考法  卤素按键强与氧化性分别辨认
+
+[QP 8]
+22 X, Y and Z are three elements in Group 17.
+X2 has weaker covalent bonds than Y2.
+X2 has stronger instantaneous dipole–induced dipole forces between its molecules than Z2.
+Y2 is a stronger oxidising agent than Z2.
+What could be X, Y and Z?
+X Y Z
+A Br Cl I
+B Cl Br I
+C I Br Cl
+D I Cl Br
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s22_12/qp08.png  pages/s22_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s22_12/Q23  |  9701/12 M/J 2022 Q23  |  1 分
+考纲  11.4
+考法  热碱歧化生成负一正五价氯
+
+[QP 9]
+23 Chlorine reacts with aqueous sodium hydroxide forming two chlorine-containing products.
+Which row shows the oxidation states of chlorine in the products under the conditions stated?
+conditions oxidation state
+of Cl in products
+A cold NaOH(aq) –1 and +3
+B cold NaOH(aq) –1 and +5
+C hot NaOH(aq) –1 and +3
+D hot NaOH(aq) –1 and +5
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s22_12/qp09.png  pages/s22_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s22_12/Q24  |  9701/12 M/J 2022 Q24  |  1 分
+考纲  14.1
+考法  催化转化器氧化烃还原氮氧化物
+
+[QP 9]
+24 A catalytic converter reduces the amount of pollutants in the fumes from a car exhaust.
+Which row identifies a pollutant and shows how it is removed by the action of the catalyst?
+pollutant chemical removal
+A carbon dioxide reduced to carbon
+B carbon monoxide oxidised to carbon dioxide
+C oxides of nitrogen oxidised to nitric acid
+D unburnt hydrocarbons oxidised to carbon dioxide and hydrogen
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s22_12/qp09.png  pages/s22_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s22_12/Q25  |  9701/12 M/J 2022 Q25  |  1 分
+考纲  12.1
+考法  氧化钠遇水生碱使铵盐放氨
+
+[QP 9]
+25 Solid R is added to a solution of ammonium nitrate and the mixture is heated. A gas is given off
+which turns red litmus to blue.
+What could be R?
+A aluminium chloride
+B magnesium chloride
+C sodium oxide
+D phosphorus oxide
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s22_12/qp09.png  pages/s22_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s22_12/Q26  |  9701/12 M/J 2022 Q26  |  1 分
+考纲  13.4
+考法  两顺反位点加一手性中心共八种
+
+[QP 9]
+26 A skeletal formula is shown.
+What is the total number of stereoisomers including the one shown?
+A 4 B 6 C 8 D 16
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s22_12/qp09.png  pages/s22_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s22_12/Q27  |  9701/12 M/J 2022 Q27  |  1 分
+考纲  13.2
+考法  甲基正离子自由基负离子电子递增
+
+[QP 10]
+27 The molecular formula CH3 can represent an anion, a cation or a free radical. Species with the
+molecular formula CH3 can act as an electrophile, a free radical or a nucleophile depending on
+the number of outer shell electrons on the central carbon atom.
+How many outer shell electrons on the central carbon atom must be present for CH3 to act in
+these different ways?
+CH3 as an CH3 as a CH3 as a
+electrophile free radical nucleophile
+A 6 7 8
+B 6 8 7
+C 7 6 8
+D 8 7 6
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s22_12/qp10.png  pages/s22_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s22_12/Q28  |  9701/12 M/J 2022 Q28  |  1 分
+考纲  15.1 · 13.4
+考法  环溴烷消去后保留手性的一组计两种
+
+[QP 10]
+28 Compound Z, C7H13Br, has two chiral centres. A sample of Z contains all four possible optical
+isomers.
+This sample of Z reacts with hot ethanolic NaOH to produce a mixture of only three isomers. Two
+of these isomers are optical isomers of each other.
+What could be the formula of Z?
+A B C D
+Br
+Br
+Br Br
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s22_12/qp10.png  pages/s22_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s22_12/Q29  |  9701/12 M/J 2022 Q29  |  1 分
+考纲  14.1
+考法  甲烷取代均裂生成甲基自由基
+
+[QP 10]
+29 The free-radical substitution reaction between methane and chlorine involves initiation,
+propagation and termination stages.
+Which row is correct?
+involved in radical produced in
+initiation stage a propagation stage
+A homolytic fission H•
+B homolytic fission CH3•
+C heterolytic fission H•
+D heterolytic fission CH3•
+
+[P1 官方答案 · MS 3]
+B
+
+页图  pages/s22_12/qp10.png  pages/s22_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s22_12/Q30  |  9701/12 M/J 2022 Q30  |  1 分
+考纲  14.2
+考法  过量溴化氢逐双键判断主产物
+
+[QP 11]
+30 The alkene shown reacts with an excess of HBr via an electrophilic addition reaction.
+What is the major product formed?
+A 3,5-dibromo-2-methylhexane
+B 2,5-dibromo-2-methylhexane
+C 2,6-dibromo-2-methylhexane
+D 3,6-dibromo-2-methylhexane
+
+[P1 官方答案 · MS 3]
+B
+
+页图  pages/s22_12/qp11.png  pages/s22_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s22_12/Q31  |  9701/12 M/J 2022 Q31  |  1 分
+考纲  15.1
+考法  叔溴烷比叔氟烷易单分子水解
+
+[QP 11]
+31 The diagram shows the structures of two halogenoalkanes, P and Q.
+P Q
+C₂H₅ C₂H₅
+CH₃ C C₃H₇ CH₃ C C₃H₇
+Br F
+Both compounds can be hydrolysed.
+Which row is correct?
+compound more reaction mechanism
+readily hydrolysed
+A P SN1
+B P SN2
+C Q SN1
+D Q SN2
+
+[P1 官方答案 · MS 3]
+A
+
+页图  pages/s22_12/qp11.png  pages/s22_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s22_12/Q32  |  9701/12 M/J 2022 Q32  |  1 分
+考纲  15.1 · 19.1
+考法  断开环胺两根碳氮键还原二溴物
+
+[QP 12]
+32 The structure of coniine is shown.
+coniine
+N CH₂CH₂CH₃
+H
+Coniine can be synthesised by reacting ammonia with a dibromo compound, X.
+X
+NH3 + C8H16Br2 → coniine + 2HBr
+What is compound X?
+A 1,1-dibromo-2-propylcyclopentane
+B 1,2-dibromo-2-propylcyclopentane
+C Br(CH2)3CHBr(CH2)3CH3
+D Br(CH2)4CHBr(CH2)2CH3
+
+[P1 官方答案 · MS 3]
+D
+
+页图  pages/s22_12/qp12.png  pages/s22_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s22_12/Q33  |  9701/12 M/J 2022 Q33  |  1 分
+考纲  16.1
+考法  伯醇氧化核对锰铬试剂颜色变化
+
+[QP 12]
+33 Primary alcohols can be oxidised to aldehydes using either acidified potassium dichromate(VI) or
+acidified potassium manganate(VII). The reaction mixtures change colour as the oxidising agent
+is reduced.
+What are the colour changes seen?
+acidified potassium dichromate(VI) acidified potassium manganate(VII)
+before after before after
+A green orange purple colourless
+B orange green colourless purple
+C orange green purple colourless
+D purple colourless orange green
+
+[P1 官方答案 · MS 3]
+C
+
+页图  pages/s22_12/qp12.png  pages/s22_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s22_12/Q34  |  9701/12 M/J 2022 Q34  |  1 分
+考纲  17.1
+考法  反应后寻找能生成碘仿的结构
+
+[QP 12]
+34 Which reaction has a product that gives a yellow precipitate when treated with alkaline I2(aq)?
+A 2-chloropropane is warmed with a dilute aqueous solution of sodium hydroxide.
+B Ethanal is heated under reflux with acidified potassium dichromate(VI).
+C Methyl ethanoate is heated under reflux with dilute sulfuric acid.
+D Propanal is reacted with NaBH4, followed by dilute sulfuric acid.
+
+[P1 官方答案 · MS 3]
+A
+
+页图  pages/s22_12/qp12.png  pages/s22_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s22_12/Q35  |  9701/12 M/J 2022 Q35  |  1 分
+考纲  18.1 · 17.1
+考法  醛羧基均还原为醇得到五碳三醇
+
+[QP 13]
+35 The skeletal formula of M is shown.
+M
+O OH
+HO O
+M is reacted with an excess of LiAlH4. Dilute acid is then added.
+What is the molecular formula of the final organic product?
+A C5H6O5 B C5H10O4 C C5H10O3 D C5H12O3
+
+[P1 官方答案 · MS 3]
+D
+
+页图  pages/s22_12/qp13.png  pages/s22_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s22_12/Q36  |  9701/12 M/J 2022 Q36  |  1 分
+考纲  17.1
+考法  斐林和羰基试剂均沉淀找醛基
+
+[QP 13]
+36 Which compound forms a precipitate when mixed with 2,4-DNPH reagent and also forms a
+precipitate when mixed with Fehling’s reagent?
+A B C D
+O
+O O
+O
+O
+O
+OH
+O
+
+[P1 官方答案 · MS 3]
+B
+
+页图  pages/s22_12/qp13.png  pages/s22_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s22_12/Q37  |  9701/12 M/J 2022 Q37  |  1 分
+考纲  6.1 · 18.1 · 19.2
+考法  乙酸与钠放氢有价变乙腈水解无价变
+
+[QP 13]
+37 Which reaction is a redox reaction?
+A ethanenitrile heated under reflux with dilute hydrochloric acid
+B ethanoic acid reacted with aqueous sodium hydroxide
+C ethanoic acid reacted with sodium
+D ethyl ethanoate heated under reflux with dilute hydrochloric acid
+
+[P1 官方答案 · MS 3]
+C
+
+页图  pages/s22_12/qp13.png  pages/s22_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s22_12/Q38  |  9701/12 M/J 2022 Q38  |  1 分
+考纲  18.2
+考法  丁酸乙酯由丁酸乙醇等摩尔脱水
+
+[QP 14]
+38 Ethyl butanoate is a flavouring, with a fruity flavour.
+Which row is correct?
+alcohol and acid that react the mass of water formed
+to form ethyl butanoate when 2.32g of ester is formed
+O
+A and OH 0.36g
+OH
+O
+B and OH 0.40g
+OH
+O
+C and OH 0.36g
+OH
+O
+D and OH 0.40g
+OH
+
+[P1 官方答案 · MS 3]
+A
+
+页图  pages/s22_12/qp14.png  pages/s22_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s22_12/Q39  |  9701/12 M/J 2022 Q39  |  1 分
+考纲  20.1
+考法  环己烯加聚保环相邻碳接主链
+
+[QP 14]
+39 Cyclohexene, as shown in the diagram, can form an addition polymer.
+cyclohexene
+Which structure represents a section of the polymer?
+A B
+C D
+
+[P1 官方答案 · MS 3]
+C
+
+页图  pages/s22_12/qp14.png  pages/s22_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s22_12/Q40  |  9701/12 M/J 2022 Q40  |  1 分
+考纲  22.1
+考法  对照三种有机物官能团判吸收峰
+
+[QP 15]
+40 Three organic compounds are listed.
+1 ethanal
+2 propan-1-ol
+3 propan-2-ol
+Which compounds will have a mass spectrum that contains a fragment peak at m/e = 43?
+A 1 only B 1 and 2 only C 2 and 3 only D 1, 2 and 3
+
+[P1 官方答案 · MS 3]
+D
+
+页图  pages/s22_12/qp15.png  pages/s22_12/ms03.png

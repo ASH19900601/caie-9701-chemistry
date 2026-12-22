@@ -1,0 +1,793 @@
+9701/12 M/J 2024  |  P1  |  40 marks on QP
+QP  pdf/9701_s24_qp_12.pdf
+MS  pdf/9701_s24_ms_12.pdf
+题卷与 MS 由 PDF 文本层转写。结构式、弯箭头、上下标、分式、图谱及表格位置请核对页图。
+页码从 1 开始。页图路径相对索引根目录。〔数字〕为 MS 分值栏，题面分数保留原印刷值。
+
+────────────────────────────────────────────────────────────────────
+s24_12/Q1  |  9701/12 M/J 2024 Q1  |  1 分
+考纲  2.3
+考法  银盐钾盐按阴阳离子电荷配化学式
+
+[QP 2]
+1 Which pair of formulae is correct?
+A Ag2CO3 and (NH4)3NO3
+B K2HCO3 and Zn3(PO4)2
+C AgHCO3 and K3PO4
+D ZnCO3 and (NH4)2PO4
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s24_12/qp02.png  pages/s24_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s24_12/Q2  |  9701/12 M/J 2024 Q2  |  1 分
+考纲  2.2
+考法  白磷按四原子分子求分子数
+
+[QP 2]
+2 How many molecules are present in 62g of solid white phosphorus, P4?
+A L B 2L C L D L
+2 4
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s24_12/qp02.png  pages/s24_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s24_12/Q3  |  9701/12 M/J 2024 Q3  |  1 分
+考纲  1.4
+考法  连续电离突跃推镁氯再配化学式
+
+[QP 2]
+3 The first eight successive ionisation energies for two elements of Period 3 of the Periodic Table
+are shown in the graphs.
+ionisation ionisation
+energy energy
+0 1 2 3 4 5 6 7 8 0 1 2 3 4 5 6 7 8
+electron removed electron removed
+What is the formula of the ionic compound formed from these elements?
+A MgCl2 B CaBr2 C Na2S D K2Se
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s24_12/qp02.png  pages/s24_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s24_12/Q4  |  9701/12 M/J 2024 Q4  |  1 分
+考纲  1.3
+考法  自由基查奇电子勿漏分子离子
+
+[QP 2]
+4 In which pairs are both species free radicals?
+1 Cl and O
+2 Cl⁻ and O²⁻
+3 Cl and O⁻
+4 Cl⁺ and O²⁺
+A 1, 3 and 4 B 1 and 3 only C 1 only D 2 only
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s24_12/qp02.png  pages/s24_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s24_12/Q5  |  9701/12 M/J 2024 Q5  |  1 分
+考纲  3.5
+考法  三键一孤对中心呈三角锥
+
+[QP 3]
+5 Which shape is correctly predicted by VSEPR theory?
+number of bonded number of shape
+electron pairs lone pairs
+A 2 2 linear
+B 2 2 tetrahedral
+C 3 1 pyramidal
+D 3 1 trigonal planar
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s24_12/qp03.png  pages/s24_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s24_12/Q6  |  9701/12 M/J 2024 Q6  |  1 分
+考纲  3.7
+考法  三氟化硼中心硼仅六电子
+
+[QP 3]
+6 In which species does the underlined atom have an incomplete outer shell?
+A BF3 B CH3⁻ C F2O D H3O⁺
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s24_12/qp03.png  pages/s24_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s24_12/Q7  |  9701/12 M/J 2024 Q7  |  1 分
+考纲  4.1
+考法  氮气按双原子摩尔质量代状态方程
+
+[QP 3]
+7 In this question it should be assumed that nitrogen behaves as an ideal gas under the conditions
+stated.
+Which volume is occupied by 1.00g of nitrogen at 50.0°C and at a pressure of 120kPa?
+A 0.124dm³ B 0.799dm³ C 1.60dm³ D 22.4dm³
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s24_12/qp03.png  pages/s24_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s24_12/Q8  |  9701/12 M/J 2024 Q8  |  1 分
+考纲  3.6
+考法  四化合物按氢键及支化程度排序
+
+[QP 3]
+8 Consider the following four compounds.
+1 (CH3)3CH
+2 CH3CH2CH2OH
+3 CH3CH2CH2SH
+4 CH3CH2CH2CH3
+What is the order of increasing boiling point of the compounds (lowest first)?
+A 1 → 4 → 2 → 3
+B 1 → 4 → 3 → 2
+C 4 → 1 → 2 → 3
+D 4 → 1 → 3 → 2
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s24_12/qp03.png  pages/s24_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s24_12/Q9  |  9701/12 M/J 2024 Q9  |  1 分
+考纲  5.1
+考法  乙烷氟代反推碳氟键能除成键数
+
+[QP 4]
+9 Ethane can react with fluorine to produce 1,2-difluoroethane, C2H4F2.
+C2H6 + 2F2 → C2H4F2 + 2HF ΔH = –960kJmol⁻¹
+bond energy
+/kJmol⁻¹
+C–H 410
+C–C 350
+F–F 158
+H–F 562
+What is the bond energy of the C–F bond in 1,2-difluoroethane?
+A 407kJmol⁻¹ B 474kJmol⁻¹ C 486kJmol⁻¹ D 972kJmol⁻¹
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s24_12/qp04.png  pages/s24_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s24_12/Q10  |  9701/12 M/J 2024 Q10  |  1 分
+考纲  5.1
+考法  氧化钠生成焓产物系数必须一
+
+[QP 4]
+10 Which equation has an enthalpy change equal to the standard enthalpy of formation of
+sodium oxide?
+A Na(s) + ¼ O2(g) → ½ Na2O(s)
+B Na(s) + O2(g) → Na2O(s)
+C 2Na(s) + ½ O2(g) → Na2O(s)
+D 4Na(s) + O2(g) → 2Na2O(s)
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s24_12/qp04.png  pages/s24_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s24_12/Q11  |  9701/12 M/J 2024 Q11  |  1 分
+考纲  6.1
+考法  二氧化氮遇水氮同时升降价
+
+[QP 4]
+11 Nitrogen dioxide reacts with water.
+2NO2 + H2O → HNO2 + HNO3
+Which statement about this reaction is correct?
+A Both products are formed because oxygen atoms gain electrons.
+B Nitrogen atoms undergo disproportionation.
+C The oxidation number of hydrogen is increased.
+D Water acts as an oxidising agent.
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s24_12/qp04.png  pages/s24_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s24_12/Q12  |  9701/12 M/J 2024 Q12  |  1 分
+考纲  6.1
+考法  磷与浓硫酸先配电子再求系数和
+
+[QP 5]
+12 Phosphorus reacts with concentrated sulfuric acid to produce phosphoric acid, sulfur dioxide
+and water.
+aH2SO4 + bP → cH3PO4 + dSO2 + eH2O
+a, b, c, d and e are all whole numbers.
+The equation can be balanced by using oxidation numbers.
+What is the value of the sum a + b + c + d + e?
+A 10 B 14 C 15 D 16
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s24_12/qp05.png  pages/s24_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s24_12/Q13  |  9701/12 M/J 2024 Q13  |  1 分
+考纲  7.1
+考法  升温合成氨初速增大平衡产量下降
+
+[QP 5]
+13 The volume of ammonia produced against time is measured in two experiments.
+N2(g) + 3H2(g) 2NH3(g) ∆H = –92kJmol⁻¹
+In experiment 1, 3mol of H2(g) and 1mol of N2(g) react together at 45°C and a pressure of
+200atm.
+A graph showing the volume of ammonia produced against time is plotted.
+Experiment 2 is then performed. Experiment 2 differs from experiment 1 in one condition only.
+experiment 1
+experiment 2
+volume
+of NH₃
+0
+0 time
+How does experiment 2 differ from experiment 1?
+A An iron catalyst is present in experiment 2.
+B 2mol of helium gas is present in the reaction mixture in experiment 2.
+C A pressure of 250atm is used in experiment 2.
+D A temperature of 600°C is used in experiment 2.
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s24_12/qp05.png  pages/s24_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s24_12/Q14  |  9701/12 M/J 2024 Q14  |  1 分
+考纲  7.1
+考法  分压常数无单位须两边气体系数相等
+
+[QP 5]
+14 Which reaction has an equilibrium constant, Kp, that has no units?
+A H2(g) + I2(g) 2HI(g)
+B 3H2(g) + N2(g) 2NH3(g)
+C 2NO2(g) N2O4(g)
+D 2SO2(g) + O2(g) 2SO3(g)
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s24_12/qp05.png  pages/s24_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s24_12/Q15  |  9701/12 M/J 2024 Q15  |  1 分
+考纲  8.2
+考法  气体分解能量分布区分峰和活化能
+
+[QP 6]
+15 Gas Q decomposes slowly at room temperature.
+Q(g) → X(g) + Z(g)
+The Boltzmann distribution curve for gas Q at room temperature is shown.
+number of
+particles
+0
+0 Ea
+energy
+Which change occurs when a catalyst is added to gas Q?
+A The peak of the curve moves to the right on the diagram.
+B The number of particles with enough energy to decompose increases.
+C The kinetic energy of the unreacted particles increases.
+D The value of Ea decreases, moving the vertical dotted line to the right on the diagram.
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s24_12/qp06.png  pages/s24_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s24_12/Q16  |  9701/12 M/J 2024 Q16  |  1 分
+考纲  9.2
+考法  氯化物入水后生成离子溶液导电
+
+[QP 6]
+16 Which statement is correct?
+A Aluminium chloride has a giant ionic lattice of Al³⁺ and Cl⁻ ions.
+B Sodium chloride dissolves in water, forming hydrogen chloride and sodium hydroxide.
+C The strong covalent bonds in silicon chloride prevent it from reacting with water.
+D When phosphorus(V) chloride is added to water, the resulting solution conducts electricity.
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s24_12/qp06.png  pages/s24_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s24_12/Q17  |  9701/12 M/J 2024 Q17  |  1 分
+考纲  10.1
+考法  钙盐混合物热解统计不同产物去重
+
+[QP 6]
+17 A mixture of calcium carbonate, calcium nitrate, strontium carbonate and strontium nitrate is
+thermally decomposed. The decomposition reaction of each substance goes to completion. Each
+substance is anhydrous.
+How many different products are formed?
+A 4 B 5 C 7 D 8
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s24_12/qp06.png  pages/s24_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s24_12/Q18  |  9701/12 M/J 2024 Q18  |  1 分
+考纲  10.1
+考法  氧化钡与水形成强碱溶液
+
+[QP 7]
+18 W is a solid that reacts with water to produce an alkaline solution.
+The addition of two drops of dilute H2SO4 to this alkaline solution produces a white precipitate.
+What could be the identity of solid W?
+A magnesium hydroxide
+B magnesium oxide
+C barium oxide
+D phosphorus oxide
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s24_12/qp07.png  pages/s24_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s24_12/Q19  |  9701/12 M/J 2024 Q19  |  1 分
+考纲  11.4
+考法  氯气冷碱歧化成氯盐和次氯酸盐
+
+[QP 7]
+19 Chlorine gas is reacted with cold aqueous sodium hydroxide.
+Which statement is correct for this reaction?
+A Chlorine is both oxidised and reduced.
+B Chlorine is neither oxidised nor reduced.
+C Chlorine is oxidised but not reduced.
+D Chlorine is reduced but not oxidised.
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s24_12/qp07.png  pages/s24_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s24_12/Q20  |  9701/12 M/J 2024 Q20  |  1 分
+考纲  9.2
+考法  钠入水所得碱沉镁溶氢氧化铝
+
+[QP 7]
+20 Sodium is added to water to form solution Y. The pH of solution Y is measured.
+When powdered substance X is added to solution Y, the pH falls.
+Which two compounds could each be substance X?
+A MgCl2 and Al(OH)3
+B MgCl2 and K2O
+C NaCl and Al(OH)3
+D NaCl and K2O
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s24_12/qp07.png  pages/s24_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s24_12/Q21  |  9701/12 M/J 2024 Q21  |  1 分
+考纲  11.3
+考法  浓硫酸将碘离子氧化成碘
+
+[QP 8]
+21 The table shows statements about some of the properties of halogens and their compounds and
+explanations for these properties.
+Which row shows a correct statement about the property and a correct explanation for the
+statement?
+statement explanation
+A iodine is a solid at room temperature the I–I bond strength is high
+B the decomposition of hydrogen iodide chlorine is more
+is more endothermic than the reactive than iodine
+decomposition of hydrogen chloride
+C when chlorine is bubbled into aqueous chlorine is a stronger
+potassium iodide, a purple solution is seen oxidising agent than iodine
+D when concentrated sulfuric acid is added to iodide ions are being oxidised
+solid potassium iodide, a purple vapour is seen to iodine by the sulfuric acid
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s24_12/qp08.png  pages/s24_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s24_12/Q22  |  9701/12 M/J 2024 Q22  |  1 分
+考纲  12.1
+考法  铵离子形成后四个氮氢键等同
+
+[QP 8]
+22 Which statement describes a property of an ammonium ion?
+A An aqueous ammonium ion is a weak Brønsted–Lowry base.
+B Aqueous ammonium sulfate reacts with dilute hydrochloric acid to make ammonia gas.
+C An ammonium ion has a pyramidal shape with an H–N–H bond angle of 107°.
+D The four N–H covalent bonds in an ammonium ion are identical to each other.
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s24_12/qp08.png  pages/s24_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s24_12/Q23  |  9701/12 M/J 2024 Q23  |  1 分
+考纲  14.1
+考法  尾气催化转化氮氧化物被还原
+
+[QP 8]
+23 Catalytic converters are fitted in the exhaust systems of many cars.
+Gas X:
+● causes acid rain if it is released into the air
+● is removed from car exhaust fumes by a catalytic converter.
+What is gas X?
+A carbon dioxide
+B carbon monoxide
+C hydrocarbon vapour
+D nitrogen dioxide
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s24_12/qp08.png  pages/s24_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s24_12/Q24  |  9701/12 M/J 2024 Q24  |  1 分
+考纲  13.1
+考法  由同系物通式判氢碳比
+
+[QP 9]
+24 In the general formula of which class of compound is the ratio of hydrogen atoms to carbon
+atoms the highest?
+A alcohols
+B aldehydes
+C carboxylic acids
+D halogenoalkanes
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s24_12/qp09.png  pages/s24_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s24_12/Q25  |  9701/12 M/J 2024 Q25  |  1 分
+考纲  9.2
+考法  第三周期氧化物与氯化物性质比较
+
+[QP 9]
+25 Which statement is correct?
+A Adding sodium oxide to water gives a lower pH solution than adding silicon oxide to water.
+B The oxidation state of sodium in its chloride is higher than the oxidation state of silicon in its
+chloride.
+C The atomic radius of sodium is larger than that of silicon.
+D The melting point of the chloride of sodium is lower than the melting point of the chloride of
+silicon.
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s24_12/qp09.png  pages/s24_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s24_12/Q26  |  9701/12 M/J 2024 Q26  |  1 分
+考纲  4.1 · 14.2
+考法  气体密度定碳数结合产物辨对称己烯
+
+[QP 9]
+26 Z is a gaseous hydrocarbon which has a density of 3.50 × 10⁻³gcm⁻³ under room conditions.
+Z reacts with an excess of hot concentrated acidified KMnO4. Only one type of carboxylic acid is
+formed in this reaction.
+What is Z?
+A but-2-ene
+B 2,3-dimethylbut-2-ene
+C hex-2-ene
+D hex-3-ene
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s24_12/qp09.png  pages/s24_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s24_12/Q27  |  9701/12 M/J 2024 Q27  |  1 分
+考纲  16.1
+考法  异构醇按氧化产物反推仲醇
+
+[QP 9]
+27 Compound X can be oxidised to compound Y.
+Compound Y gives a yellow precipitate with alkaline I2(aq).
+What is compound X?
+A butan-1-ol
+B butan-2-ol
+C methylpropan-1-ol
+D methylpropan-2-ol
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s24_12/qp09.png  pages/s24_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s24_12/Q28  |  9701/12 M/J 2024 Q28  |  1 分
+考纲  15.1
+考法  溴丙烷水解羟根背面攻击碳
+
+[QP 10]
+28 Aqueous NaOH reacts with 1-bromopropane to give propan-1-ol.
+What should be included in a diagram of the first step in the mechanism?
+A a curly arrow from a lone pair on the OH⁻ ion to the Cδ⁺ atom of 1-bromopropane
+B a curly arrow from the Cδ⁺ atom of 1-bromopropane to the OH⁻ ion
+C a curly arrow from the C–Br bond to the C atom
+D the homolytic fission of the C–Br bond
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s24_12/qp10.png  pages/s24_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s24_12/Q29  |  9701/12 M/J 2024 Q29  |  1 分
+考纲  13.2
+考法  识别有机物增氧去氢的氧化反应
+
+[QP 10]
+29 In which reaction is the organic compound oxidised?
+A CH3CH2CH2CHO + Tollens’ reagent
+B CH3CH2CH2CHO + LiAlH4
+C CH3CH2CH2OH + concentrated H3PO4
+D CH3CO2C2H5 + dilute H2SO4
+
+[P1 官方答案 · MS 3]
+A
+
+页图  pages/s24_12/qp10.png  pages/s24_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s24_12/Q30  |  9701/12 M/J 2024 Q30  |  1 分
+考纲  18.1
+考法  草酸遇钠及碳酸钠放气等量
+
+[QP 10]
+30 1 mole of each of the following four compounds is reacted separately with:
+● an excess of sodium
+● an excess of sodium carbonate.
+Which compound produces the same volume of gas with each of the two reagents?
+A B C D
+OH O O O
+OH
+OH H HO
+HO HO HO O
+
+[P1 官方答案 · MS 3]
+D
+
+页图  pages/s24_12/qp10.png  pages/s24_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s24_12/Q31  |  9701/12 M/J 2024 Q31  |  1 分
+考纲  16.1 · 17.1
+考法  两种丙醇先氧化再斐林辨醛
+
+[QP 10]
+31 Which reaction will distinguish between propan-1-ol and propan-2-ol?
+A warming with acidified KMnO4
+B warming with acidified K2Cr2O7
+C dehydration, followed by reaction with Br2(aq)
+D mild oxidation, followed by reaction with Fehling’s reagent
+
+[P1 官方答案 · MS 3]
+D
+
+页图  pages/s24_12/qp10.png  pages/s24_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s24_12/Q32  |  9701/12 M/J 2024 Q32  |  1 分
+考纲  13.4
+考法  支链烷先数总碳再排同物异写
+
+[QP 11]
+32 Compound T has the skeletal formula shown.
+compound T
+Which structure is a structural isomer of compound T?
+A B C D
+
+[P1 官方答案 · MS 3]
+D
+
+页图  pages/s24_12/qp11.png  pages/s24_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s24_12/Q33  |  9701/12 M/J 2024 Q33  |  1 分
+考纲  13.3
+考法  辅酶含酮环上四派键再加侧链
+
+[QP 11]
+33 The diagram shows a simplified structure of coenzyme Q10.
+coenzyme Q₁₀
+O
+CH₃O
+CH₃O H
+O n
+Which row describes the structure of coenzyme Q10 correctly?
+the coenzyme is number of π bonds
+in one molecule
+A an aldehyde n + 2
+B an aldehyde n + 4
+C a ketone n + 2
+D a ketone n + 4
+
+[P1 官方答案 · MS 3]
+D
+
+页图  pages/s24_12/qp11.png  pages/s24_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s24_12/Q34  |  9701/12 M/J 2024 Q34  |  1 分
+考纲  14.2
+考法  柠檬烯一环两双键耗两摩尔氢
+
+[QP 11]
+34 The molecule of limonene, C10H16, contains a 6-membered ring. This is the only cyclic component
+in its structure.
+Which volume of hydrogen, at room conditions, is required to react completely with the C=C
+double bonds in one mole of limonene?
+A 12dm³ B 24dm³ C 48dm³ D 72dm³
+
+[P1 官方答案 · MS 3]
+C
+
+页图  pages/s24_12/qp11.png  pages/s24_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s24_12/Q35  |  9701/12 M/J 2024 Q35  |  1 分
+考纲  15.1
+考法  溴丙烷热乙醇碱消去得丙烯
+
+[QP 12]
+35 1-bromopropane reacts with hot ethanolic NaOH.
+What is the molecular formula of the product in this reaction?
+A C3H6 B C3H8 C C3H7O D C3H8O
+
+[P1 官方答案 · MS 3]
+A
+
+页图  pages/s24_12/qp12.png  pages/s24_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s24_12/Q36  |  9701/12 M/J 2024 Q36  |  1 分
+考纲  13.4
+考法  烯醇一顺反一手性共四种
+
+[QP 12]
+36 A sample of pent-2-en-4-ol, C5H10O, contains all the possible stereoisomers of this compound.
+How many stereoisomers are there in the sample?
+A 2 B 3 C 4 D 5
+
+[P1 官方答案 · MS 3]
+C
+
+页图  pages/s24_12/qp12.png  pages/s24_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s24_12/Q37  |  9701/12 M/J 2024 Q37  |  1 分
+考纲  17.1 · 19.2 · 13.4
+考法  丙醛与氰化氢加成产生手性中心
+
+[QP 12]
+37 Which pair of reagents reacts to form a product with a chiral carbon atom?
+A CH3CH=CH2 + HBr
+B (CH3)2C=O + NaBH4
+C CH3CH2CHO + HCN
+D CH3COOH + CH3CH2OH
+
+[P1 官方答案 · MS 3]
+C
+
+页图  pages/s24_12/qp12.png  pages/s24_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s24_12/Q38  |  9701/12 M/J 2024 Q38  |  1 分
+考纲  18.2
+考法  酯羰基侧拆出乙酸与甲基丁酸
+
+[QP 12]
+38 The diagrams show the structures of two esters, X and Y, that are formed in ripening apples.
+ester X ester Y
+O
+O
+O
+O
+Which carboxylic acids are formed when these esters are hydrolysed by H2SO4(aq)?
+ester X ester Y
+A CH3COOH CH3CH2COOH
+B CH3COOH CH3CH2CH(CH3)COOH
+C CH3CH(CH3)CH2COOH CH3CH2COOH
+D CH3CH(CH3)CH2COOH CH3CH2CH(CH3)COOH
+
+[P1 官方答案 · MS 3]
+B
+
+页图  pages/s24_12/qp12.png  pages/s24_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s24_12/Q39  |  9701/12 M/J 2024 Q39  |  1 分
+考纲  20.1
+考法  丙烯酸乙酯加聚保留侧链酯基
+
+[QP 13]
+39 An addition polymer is made from monomer Z.
+monomer Z
+O
+CH₂ CH C OCH₂CH₃
+What is the structure of the polymer made from this monomer?
+O
+A CH CH C
+n
+O
+B CH CH C O
+n
+C CH₂ CH C O
+n
+OCH₂CH₃
+D CH₂ CH
+n
+C OCH₂CH₃
+O
+
+[P1 官方答案 · MS 3]
+D
+
+页图  pages/s24_12/qp13.png  pages/s24_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s24_12/Q40  |  9701/12 M/J 2024 Q40  |  1 分
+考纲  22.1 · 16.1
+考法  氧化后羧酸宽峰反推伯醇
+
+[QP 14]
+40 Compound X reacts with acidified K2Cr2O7 to form compound Y.
+The infrared spectrum of compound Y is shown.
+100
+transmittance
+50
+0
+4000 3000 2000 1500 1000 500
+wavenumber/cm⁻¹
+bond functional groups containing the bond characteristic infrared absorption range
+(in wavenumbers)/cm⁻¹
+C–O hydroxy, ester 1040–1300
+C=C aromatic compound, alkene 1500–1680
+C=O amide 1640–1690
+carbonyl, carboxyl 1670–1740
+ester 1710–1750
+C≡N nitrile 2200–2250
+C–H alkane 2850–2950
+N–H amine, amide 3300–3500
+O–H carboxyl 2500–3000
+hydroxy 3200–3600
+What is the identity of compound X?
+A propan-1-ol
+B propan-2-ol
+C propanone
+D propanoic acid
+
+[P1 官方答案 · MS 3]
+A
+
+页图  pages/s24_12/qp14.png  pages/s24_12/ms03.png

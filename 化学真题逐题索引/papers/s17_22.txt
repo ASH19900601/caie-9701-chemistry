@@ -1,0 +1,836 @@
+9701/22 M/J 2017  |  P2  |  60 marks on QP
+QP  pdf/9701_s17_qp_22.pdf
+MS  pdf/9701_s17_ms_22.pdf
+题卷与 MS 由 PDF 文本层转写。结构式、弯箭头、上下标、分式、图谱及表格位置请核对页图。
+页码从 1 开始。页图路径相对索引根目录。〔数字〕为 MS 分值栏，题面分数保留原印刷值。
+
+────────────────────────────────────────────────────────────────────
+s17_22/Q1(a)  |  9701/22 M/J 2017 Q1(a)  |  2 分
+考纲  1.1
+考法  原子序数核子数与粒子计数
+
+[共用条件 · QP 2]
+1 The composition of atoms and ions can be determined from knowledge of atomic number, nucleon
+number and charge.
+
+[QP 2]
+(a) Complete the table.
+atomic nucleon number of number of number of symbol
+number number electrons protons neutrons
+3 2 ⁶₃Li⁺
+23 26 32
+[2]
+
+[P2 评分标准 · MS 2]
+1(a) number of number of 〔2〕
+atomic number nucleon number electrons number of protons neutrons symbol
+6 3 3 〔1〕
+⁵⁸Fe³⁺
+²⁶ 〔1〕
+
+页图  pages/s17_22/qp02.png  pages/s17_22/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s17_22/Q1(b)(i)  |  9701/22 M/J 2017 Q1(b)(i)  |  2 分
+考纲  2.1
+考法  同位素质量与单个碳十二原子质量十二分之一比
+
+[共用条件 · QP 2]
+1 The composition of atoms and ions can be determined from knowledge of atomic number, nucleon
+number and charge.
+(b) Boron occurs naturally as a mixture of two stable isotopes, ¹⁰B and ¹¹B. The relative isotopic
+masses and percentage abundances are shown.
+isotope relative isotopic mass abundance / %
+¹⁰B 10.0129 19.78
+¹¹B to be calculated 80.22
+
+[QP 2]
+(i) Define the term relative isotopic mass.
+… [2]
+
+[P2 评分标准 · MS 2]
+1(b)(i) EITHER 〔2〕
+mass of an atom/isotope 〔1〕
+relative/compared to 1/12 (the mass) of (an atom of) C-12 OR
+on a scale in which a C-12 (atom/isotope) has (a mass of exactly) 12 (units) 〔1〕
+OR
+mass of one mol (of atoms) of an isotope
+relative/compared to 1/12 (the mass) of 1 mol of C-12 OR
+on a scale in which one mol C-12 (atom/isotope) has a mass of (exactly) 12g
+
+页图  pages/s17_22/qp02.png  pages/s17_22/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s17_22/Q1(b)(ii)  |  9701/22 M/J 2017 Q1(b)(ii)  |  2 分
+考纲  1.2
+考法  扣除已知硼同位素贡献再除未知丰度
+
+[共用条件 · QP 2]
+1 The composition of atoms and ions can be determined from knowledge of atomic number, nucleon
+number and charge.
+(b) Boron occurs naturally as a mixture of two stable isotopes, ¹⁰B and ¹¹B. The relative isotopic
+masses and percentage abundances are shown.
+isotope relative isotopic mass abundance / %
+¹⁰B 10.0129 19.78
+¹¹B to be calculated 80.22
+
+[QP 2]
+(ii) Calculate the relative isotopic mass of ¹¹B.
+Give your answer to six significant figures. Show your working.
+[2]
+
+[P2 评分标准 · MS 2]
+1(b)(ii) (10.0129×19.78)+(80.22x) 〔1〕
+=10.8
+100
+x = 10.9941 〔1〕
+
+页图  pages/s17_22/qp02.png  pages/s17_22/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s17_22/Q2(a)  |  9701/22 M/J 2017 Q2(a)  |  2 分
+考纲  12.1
+考法  氮气无永久偶极且氮氮三键难断
+
+[共用条件 · QP 3]
+2 Nitrogen gas, N₂, is very unreactive.
+
+[QP 3]
+(a) Explain why nitrogen gas is so unreactive.
+… [2]
+
+[P2 评分标准 · MS 3]
+2(a) strong triple bond 〔1〕
+non-polar/no dipole 〔1〕
+
+页图  pages/s17_22/qp03.png  pages/s17_22/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s17_22/Q2(b)(i)  |  9701/22 M/J 2017 Q2(b)(i)  |  2 分
+考纲  12.1
+考法  发动机高温使空气中氮与氧反应
+
+[共用条件 · QP 3]
+2 Nitrogen gas, N₂, is very unreactive.
+(b) Despite the low reactivity of N₂, oxides of nitrogen occur in the atmosphere through both natural
+and man-made processes.
+
+[QP 3]
+(i) Explain why oxides of nitrogen can be produced by internal combustion engines.
+… [2]
+
+[P2 评分标准 · MS 3]
+2(b)(i) Any 2 points covered correctly scores 2 marks Any 1 point covered correctly scores 1 mark 〔2〕
+• nitrogen (and oxygen) from the air/atmosphere (react):
+• high temperature (of internal combustion engine)/(engine) produces enough OR a lot of heat (energy) :
+• (so) breaks (strong) bond(s) in nitrogen (and oxygen) :
+
+页图  pages/s17_22/qp03.png  pages/s17_22/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s17_22/Q2(b)(ii)  |  9701/22 M/J 2017 Q2(b)(ii)  |  2 分
+考纲  12.1
+考法  催化转化器中一氧化碳还原氮氧化物
+
+[共用条件 · QP 3]
+2 Nitrogen gas, N₂, is very unreactive.
+(b) Despite the low reactivity of N₂, oxides of nitrogen occur in the atmosphere through both natural
+and man-made processes.
+
+[QP 3]
+(ii) State and explain, using a suitable equation, how oxides of nitrogen produced by internal
+combustion engines can be prevented from reaching the atmosphere.
+… [2]
+
+[P2 评分标准 · MS 3]
+2(b)(ii) reduction/decomposition of NOx using a catalyst/catalytic convertor 〔1〕
+2NO2 + 4CO → 4CO2 + N2 〔1〕
+OR
+2NO + 2CO → 2CO2 + N2
+
+页图  pages/s17_22/qp03.png  pages/s17_22/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s17_22/Q2(b)(iii)  |  9701/22 M/J 2017 Q2(b)(iii)  |  3 分
+考纲  12.1
+考法  二氧化氮催化大气二氧化硫氧化
+
+[共用条件 · QP 3]
+2 Nitrogen gas, N₂, is very unreactive.
+(b) Despite the low reactivity of N₂, oxides of nitrogen occur in the atmosphere through both natural
+and man-made processes.
+
+[QP 3]
+(iii) State the role of nitrogen dioxide, NO₂, in the formation of acid rain by oxides of sulfur.
+Write suitable equations to explain this role.
+role …
+equation 1 …
+equation 2 …
+[3]
+
+[P2 评分标准 · MS 3]
+2(b)(iii) (acts as a homogeneous) catalyst OR oxidising agent 〔1〕
+SO2 + NO2 → SO3 + NO 〔1〕
+NO + ½O2 → NO2 OR SO3 + H2O → H2SO4 〔1〕
+
+页图  pages/s17_22/qp03.png  pages/s17_22/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s17_22/Q2(b)(iv)  |  9701/22 M/J 2017 Q2(b)(iv)  |  1 分
+考纲  12.1
+考法  二氧化氮水氧共同作用生成硝酸
+
+[共用条件 · QP 3]
+2 Nitrogen gas, N₂, is very unreactive.
+(b) Despite the low reactivity of N₂, oxides of nitrogen occur in the atmosphere through both natural
+and man-made processes.
+
+[QP 3]
+(iv) Suggest an equation to show how NO₂ can contribute directly to acid rain.
+… [1]
+
+[P2 评分标准 · MS 3]
+2(b)(iv) 2NO2 + H2O → HNO2 + HNO3 〔1〕
+OR
+4NO2 + 2H2O + O2 → 4HNO3
+
+页图  pages/s17_22/qp03.png  pages/s17_22/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s17_22/Q2(c)  |  9701/22 M/J 2017 Q2(c)  |  3 分
+考纲  X
+考法  肥料流入水体导致缺氧过程
+
+[共用条件 · QP 3]
+2 Nitrogen gas, N₂, is very unreactive.
+
+[QP 3]
+(c) Explain how the uncontrolled use of nitrate fertilisers on land can lead to a severe reduction in
+water quality in rivers.
+… [3]
+
+[P2 评分标准 · MS 3, 4]
+2(c) fertiliser/nitrates dissolve in (river water) 〔1〕
+OR
+fertiliser/nitrates are washed/leached out/flows into (river water)
+algal bloom/promote algal growth/explosion of plant growth 〔1〕
+AND
+EITHER
+sunlight is blocked out (preventing photosynthesis)/plants can no longer carry out photosynthesis (and die)
+OR
+bacteria break down or decay dead organisms/plants/algae
+drop in oxygen (concentration) 〔1〕
+
+页图  pages/s17_22/qp03.png  pages/s17_22/ms03.png  pages/s17_22/ms04.png
+
+────────────────────────────────────────────────────────────────────
+s17_22/Q3(a)  |  9701/22 M/J 2017 Q3(a)  |  1 分
+考纲  5.1
+考法  断氢溴键与形成单质键计算焓变
+
+[共用条件 · QP 4]
+3 The hydrogen halides, HCl, HBr and HI, can undergo thermal decomposition.
+In a sealed container an equilibrium is established according to the equation shown.
+2HX(g) H₂(g) + X₂(g) (where X = Cl, Br or I)
+
+[QP 4]
+(a) Some bond energies are shown in the table.
+bond energy / kJ mol⁻¹
+H–Br 366
+H–H 436
+Br–Br 193
+Use these data to calculate a value for the enthalpy change, ΔH, for the thermal decomposition
+of hydrogen bromide, HBr, according to the equation shown.
+ΔH = … kJ mol⁻¹ [1]
+
+[P2 评分标准 · MS 5]
+3(a) (+) 103 〔1〕
+
+页图  pages/s17_22/qp04.png  pages/s17_22/ms05.png
+
+────────────────────────────────────────────────────────────────────
+s17_22/Q3(b)(i)  |  9701/22 M/J 2017 Q3(b)(i)  |  2 分
+考纲  8.2
+考法  升温分布曲线峰降低右移面积守恒
+
+[共用条件 · QP 4]
+3 The hydrogen halides, HCl, HBr and HI, can undergo thermal decomposition.
+In a sealed container an equilibrium is established according to the equation shown.
+2HX(g) H₂(g) + X₂(g) (where X = Cl, Br or I)
+(b) At a temperature of 700 K a sample of HBr is approximately 10% decomposed. Changing the
+temperature affects both the rate of decomposition of HBr and the percentage that decomposes.
+The Boltzmann distribution for a sample of HBr at 700 K is shown. Ea represents the activation
+energy for the reaction.
+proportion
+of molecules
+with a given
+energy
+Ea
+molecular energy
+
+[QP 4]
+(i) Using the same axes, sketch a second curve to indicate the Boltzmann distribution at a
+higher temperature. [2]
+
+[P2 评分标准 · MS 5]
+3(b)(i) general shape of the curve and peak are displaced to right of original and starts at origin 〔1〕
+the peak is lower and curve crosses once only finishing above original 〔1〕
+
+页图  pages/s17_22/qp04.png  pages/s17_22/ms05.png
+
+────────────────────────────────────────────────────────────────────
+s17_22/Q3(b)(ii)  |  9701/22 M/J 2017 Q3(b)(ii)  |  3 分
+考纲  8.2
+考法  阈值以上分子比例增加使分解更快
+
+[共用条件 · QP 4]
+3 The hydrogen halides, HCl, HBr and HI, can undergo thermal decomposition.
+In a sealed container an equilibrium is established according to the equation shown.
+2HX(g) H₂(g) + X₂(g) (where X = Cl, Br or I)
+(b) At a temperature of 700 K a sample of HBr is approximately 10% decomposed. Changing the
+temperature affects both the rate of decomposition of HBr and the percentage that decomposes.
+The Boltzmann distribution for a sample of HBr at 700 K is shown. Ea represents the activation
+energy for the reaction.
+proportion
+of molecules
+with a given
+energy
+Ea
+molecular energy
+
+[QP 5]
+(ii) With reference to the curves, state and explain the effect of increasing temperature on the
+rate of decomposition of HBr.
+… [3]
+
+[P2 评分标准 · MS 5]
+3(b)(ii) rate increases AND correct explanation in terms of ‘more collisions’ 〔1〕
+at higher T area above Ea is greater/more molecules with E ⩾ Ea 〔1〕
+higher frequency of successful collisions OR more successful collisions per unit time/higher chance of successful collisions 〔1〕
+per unit time/higher proportion of successful collisions per unit time
+
+页图  pages/s17_22/qp04.png  pages/s17_22/qp05.png  pages/s17_22/ms05.png
+
+────────────────────────────────────────────────────────────────────
+s17_22/Q3(b)(iii)  |  9701/22 M/J 2017 Q3(b)(iii)  |  3 分
+考纲  7.1
+考法  升温促进吸热分解平衡正移
+
+[共用条件 · QP 4]
+3 The hydrogen halides, HCl, HBr and HI, can undergo thermal decomposition.
+In a sealed container an equilibrium is established according to the equation shown.
+2HX(g) H₂(g) + X₂(g) (where X = Cl, Br or I)
+(b) At a temperature of 700 K a sample of HBr is approximately 10% decomposed. Changing the
+temperature affects both the rate of decomposition of HBr and the percentage that decomposes.
+The Boltzmann distribution for a sample of HBr at 700 K is shown. Ea represents the activation
+energy for the reaction.
+proportion
+of molecules
+with a given
+energy
+Ea
+molecular energy
+
+[QP 5]
+(iii) The decomposition of HBr is endothermic.
+State the effect of increasing temperature on the percentage of HBr that decomposes.
+Use Le Chatelier’s principle to explain your answer.
+… [3]
+
+[P2 评分标准 · MS 5]
+3(b)(iii) increases (%) decomposition (of HBr) 〔1〕
+(increasing T) shifts equilibrium to the right/in the forward direction/endothermic direction/towards H2 + Br2 〔1〕
+to oppose the change or oppose the increase in temperature OR to absorb (additional) energy/heat OR to decrease the 〔1〕
+temperature
+
+页图  pages/s17_22/qp04.png  pages/s17_22/qp05.png  pages/s17_22/ms05.png
+
+────────────────────────────────────────────────────────────────────
+s17_22/Q3(b)(iv)  |  9701/22 M/J 2017 Q3(b)(iv)  |  3 分
+考纲  11.2
+考法  氢碘键弱于氢溴键更易分解
+
+[共用条件 · QP 4]
+3 The hydrogen halides, HCl, HBr and HI, can undergo thermal decomposition.
+In a sealed container an equilibrium is established according to the equation shown.
+2HX(g) H₂(g) + X₂(g) (where X = Cl, Br or I)
+(b) At a temperature of 700 K a sample of HBr is approximately 10% decomposed. Changing the
+temperature affects both the rate of decomposition of HBr and the percentage that decomposes.
+The Boltzmann distribution for a sample of HBr at 700 K is shown. Ea represents the activation
+energy for the reaction.
+proportion
+of molecules
+with a given
+energy
+Ea
+molecular energy
+
+[QP 5]
+(iv) At 700 K HBr is approximately 10% decomposed but hydrogen iodide, HI, is approximately
+20% decomposed.
+Explain this difference with reference to bond strengths and the factors that affect them.
+… [3]
+
+[P2 评分标准 · MS 5]
+3(b)(iv) H-I bond strength less than H-Br OR 〔1〕
+less energy needed to break H-I ora
+I (atom) is big(ger) (than Br) OR 〔1〕
+I (atom) has more shielding (than Br) ora
+Br (atom) has greater (%) orbital/outer shell overlap 〔1〕
+OR
+attraction (of nucleus in iodine) for shared (pair of) electrons is weak(er)
+OR
+attraction (of nucleus in iodine) for bonding pair (or electrons) is weak(er) ora
+
+页图  pages/s17_22/qp04.png  pages/s17_22/qp05.png  pages/s17_22/ms05.png
+
+────────────────────────────────────────────────────────────────────
+s17_22/Q3(c)(i)  |  9701/22 M/J 2017 Q3(c)(i)  |  2 分
+考纲  7.1
+考法  按氯化氢耗量一半分别求氢气和氯气量
+
+[共用条件 · QP 4, 6]
+3 The hydrogen halides, HCl, HBr and HI, can undergo thermal decomposition.
+In a sealed container an equilibrium is established according to the equation shown.
+2HX(g) H₂(g) + X₂(g) (where X = Cl, Br or I)
+(c) At temperatures above 1500 K, HCl will decompose.
+A sample of 0.300 mol of HCl decomposed in a sealed container.
+The resulting equilibrium mixture was found to contain 1.50 × 10⁻² mol of Cl₂.
+
+[QP 6]
+(i) Calculate the amounts, in mol, of H₂ and HCl present in the equilibrium mixture.
+H₂ = … mol
+HCl = … mol
+[2]
+
+[P2 评分标准 · MS 6]
+3(c)(i) H2 = 0.015 (mol) 〔1〕
+HCl = 0.27 (mol) 〔1〕
+
+页图  pages/s17_22/qp04.png  pages/s17_22/qp06.png  pages/s17_22/ms06.png
+
+────────────────────────────────────────────────────────────────────
+s17_22/Q3(c)(ii)  |  9701/22 M/J 2017 Q3(c)(ii)  |  1 分
+考纲  7.1
+考法  各组分除总摩尔数氯化氢占九成
+
+[共用条件 · QP 4, 6]
+3 The hydrogen halides, HCl, HBr and HI, can undergo thermal decomposition.
+In a sealed container an equilibrium is established according to the equation shown.
+2HX(g) H₂(g) + X₂(g) (where X = Cl, Br or I)
+(c) At temperatures above 1500 K, HCl will decompose.
+A sample of 0.300 mol of HCl decomposed in a sealed container.
+The resulting equilibrium mixture was found to contain 1.50 × 10⁻² mol of Cl₂.
+
+[QP 6]
+(ii) Calculate the mole fraction of each gas in the equilibrium mixture.
+mole fraction of HCl = …
+mole fraction of H₂ = …
+mole fraction of Cl₂ = …
+[1]
+
+[P2 评分标准 · MS 6]
+3(c)(ii) HCl = 9/10 AND xH2 = 1/20 AND Cl2 = 1/20 OR 〔1〕
+HCl = 0.9(0) AND H2 = 0.05 AND Cl2 = 0.05
+
+页图  pages/s17_22/qp04.png  pages/s17_22/qp06.png  pages/s17_22/ms06.png
+
+────────────────────────────────────────────────────────────────────
+s17_22/Q3(d)(i)  |  9701/22 M/J 2017 Q3(d)(i)  |  1 分
+考纲  7.1
+考法  分子氢氯分压相乘分母氯化氢平方
+
+[共用条件 · QP 4, 6]
+3 The hydrogen halides, HCl, HBr and HI, can undergo thermal decomposition.
+In a sealed container an equilibrium is established according to the equation shown.
+2HX(g) H₂(g) + X₂(g) (where X = Cl, Br or I)
+(d) In another experiment under different conditions, an equilibrium mixture was produced with
+mole fractions for each species as shown.
+species mole fraction
+HCl 0.88
+H₂ 0.06
+Cl₂ 0.06
+
+[QP 6]
+(i) Write the expression for the equilibrium constant, Kp, for the decomposition of HCl.
+2HCl (g) H₂(g) + Cl₂(g)
+Kp =
+[1]
+
+[P2 评分标准 · MS 6]
+3(d)(i) pH₂ ×pCl₂ 〔1〕
+(Kp =) ₂
+pHCl
+
+页图  pages/s17_22/qp04.png  pages/s17_22/qp06.png  pages/s17_22/ms06.png
+
+────────────────────────────────────────────────────────────────────
+s17_22/Q3(d)(ii)  |  9701/22 M/J 2017 Q3(d)(ii)  |  1 分
+考纲  7.1
+考法  两侧气体系数和相同总压因子约去
+
+[共用条件 · QP 4, 6]
+3 The hydrogen halides, HCl, HBr and HI, can undergo thermal decomposition.
+In a sealed container an equilibrium is established according to the equation shown.
+2HX(g) H₂(g) + X₂(g) (where X = Cl, Br or I)
+(d) In another experiment under different conditions, an equilibrium mixture was produced with
+mole fractions for each species as shown.
+species mole fraction
+HCl 0.88
+H₂ 0.06
+Cl₂ 0.06
+
+[QP 7]
+(ii) Explain why the total pressure of the system does not need to be known for Kp to be
+calculated for this experiment.
+… [1]
+
+[P2 评分标准 · MS 6]
+3(d)(ii) equal number of moles (of gas) on either side (of equation)/(total) pressure cancels 〔1〕
+
+页图  pages/s17_22/qp04.png  pages/s17_22/qp06.png  pages/s17_22/qp07.png  pages/s17_22/ms06.png
+
+────────────────────────────────────────────────────────────────────
+s17_22/Q3(d)(iii)  |  9701/22 M/J 2017 Q3(d)(iii)  |  1 分
+考纲  7.1
+考法  代摩尔分数得无单位平衡常数
+
+[共用条件 · QP 4, 6]
+3 The hydrogen halides, HCl, HBr and HI, can undergo thermal decomposition.
+In a sealed container an equilibrium is established according to the equation shown.
+2HX(g) H₂(g) + X₂(g) (where X = Cl, Br or I)
+(d) In another experiment under different conditions, an equilibrium mixture was produced with
+mole fractions for each species as shown.
+species mole fraction
+HCl 0.88
+H₂ 0.06
+Cl₂ 0.06
+
+[QP 7]
+(iii) Calculate the value of Kp for this experiment.
+Kp = … [1]
+
+[P2 评分标准 · MS 6]
+3(d)(iii) 4.649 × 10⁻³ 〔1〕
+
+页图  pages/s17_22/qp04.png  pages/s17_22/qp06.png  pages/s17_22/qp07.png  pages/s17_22/ms06.png
+
+────────────────────────────────────────────────────────────────────
+s17_22/Q4(a)(i)  |  9701/22 M/J 2017 Q4(a)(i)  |  1 分
+考纲  13.4
+考法  四碳直链烷烃键线图画三段
+
+[共用条件 · QP 8]
+4 (a) The hydrocarbons A, C₄H₁₀, and B, C₄H₈, are both unbranched.
+A does not decolourise bromine.
+B decolourises bromine and shows geometrical isomerism.
+
+[QP 8]
+(i) Draw the skeletal formula of A.
+A
+[1]
+
+[P2 评分标准 · MS 7]
+4(a)(i) 〔1〕
+(A = )
+
+页图  pages/s17_22/qp08.png  pages/s17_22/ms07.png
+
+────────────────────────────────────────────────────────────────────
+s17_22/Q4(a)(ii)  |  9701/22 M/J 2017 Q4(a)(ii)  |  2 分
+考纲  3.6
+考法  直链接触面积大色散力强沸点高
+
+[共用条件 · QP 8]
+4 (a) The hydrocarbons A, C₄H₁₀, and B, C₄H₈, are both unbranched.
+A does not decolourise bromine.
+B decolourises bromine and shows geometrical isomerism.
+
+[QP 8]
+(ii) The hydrocarbon A, C₄H₁₀, has a branched isomer.
+Suggest why unbranched A has a higher boiling point than its branched isomer.
+… [2]
+
+[P2 评分标准 · MS 7]
+4(a)(ii) (A/straight chain) has strong(er) (temporary dipole-) induced dipole (attractions) ora 〔1〕
+(because A/straight chain has) bigger (surface) area/more (points of) contact (in unbranched isomer) ora 〔1〕
+OR
+(so) more energy required to break the intermolecular forces ora
+
+页图  pages/s17_22/qp08.png  pages/s17_22/ms07.png
+
+────────────────────────────────────────────────────────────────────
+s17_22/Q4(a)(iii)  |  9701/22 M/J 2017 Q4(a)(iii)  |  1 分
+考纲  13.4
+考法  四碳烯需有顺反故双键放在中间
+
+[共用条件 · QP 8]
+4 (a) The hydrocarbons A, C₄H₁₀, and B, C₄H₈, are both unbranched.
+A does not decolourise bromine.
+B decolourises bromine and shows geometrical isomerism.
+
+[QP 8]
+(iii) Give the structural formula of B.
+… [1]
+
+[P2 评分标准 · MS 7]
+4(a)(iii) CH3CHCHCH3 OR CH3CH=CHCH3 〔1〕
+
+页图  pages/s17_22/qp08.png  pages/s17_22/ms07.png
+
+────────────────────────────────────────────────────────────────────
+s17_22/Q4(a)(iv)  |  9701/22 M/J 2017 Q4(a)(iv)  |  2 分
+考纲  13.4
+考法  双键旋转受限且两端各接氢和甲基
+
+[共用条件 · QP 8]
+4 (a) The hydrocarbons A, C₄H₁₀, and B, C₄H₈, are both unbranched.
+A does not decolourise bromine.
+B decolourises bromine and shows geometrical isomerism.
+
+[QP 8]
+(iv) Explain why B shows geometrical isomerism.
+… [2]
+
+[P2 评分标准 · MS 7]
+4(a)(iv) No rotation/restricted/limited rotation of C=C/(carbon) double bond 〔1〕
+One (of the two) methyl groups/one (of the two) H (atoms) is on each C (of C=C) 〔1〕
+
+页图  pages/s17_22/qp08.png  pages/s17_22/ms07.png
+
+────────────────────────────────────────────────────────────────────
+s17_22/Q4(a)(v)  |  9701/22 M/J 2017 Q4(a)(v)  |  4 分
+考纲  14.2
+考法  从双键向正溴画箭并标溴离子孤对
+
+[共用条件 · QP 8]
+4 (a) The hydrocarbons A, C₄H₁₀, and B, C₄H₈, are both unbranched.
+A does not decolourise bromine.
+B decolourises bromine and shows geometrical isomerism.
+
+[QP 9]
+(v) Draw the mechanism of the reaction of B with bromine, Br₂.
+Include all necessary charges, dipoles, lone pairs and curly arrows.
+[4]
+
+[P2 评分标准 · MS 7]
+4(a)(v)
+arrow from the C=C double bond drawn to the bromine 〔1〕
+dipole on Br2 in correct orientation AND arrow from the Br-Br bond to the Brδ⁻ 〔1〕
+correct carbocation/bromonium ion from the structure with C=C drawn 〔1〕
+Br⁻ with lone pair, negative charge AND arrow from lone pair to the carbon atom of intermediate 〔1〕
+OR
+using both arrows shown (in alternative diagram)
+
+页图  pages/s17_22/qp08.png  pages/s17_22/qp09.png  pages/s17_22/ms07.png
+
+────────────────────────────────────────────────────────────────────
+s17_22/Q4(a)(vi)  |  9701/22 M/J 2017 Q4(a)(vi)  |  1 分
+考纲  14.2
+考法  π键高电子密度诱导溴分子极化
+
+[共用条件 · QP 8]
+4 (a) The hydrocarbons A, C₄H₁₀, and B, C₄H₈, are both unbranched.
+A does not decolourise bromine.
+B decolourises bromine and shows geometrical isomerism.
+
+[QP 9]
+(vi) Explain the origin of the dipole on Br₂ in this mechanism.
+… [1]
+
+[P2 评分标准 · MS 7]
+4(a)(vi) electrons in pi bond induce it (the dipole) OR 〔1〕
+(high) electron density in pi bond/double bond/C=C repels electrons (away from nearest Br)
+OR
+polarised by (high) electron density in pi bond/double bond / C=C
+
+页图  pages/s17_22/qp08.png  pages/s17_22/qp09.png  pages/s17_22/ms07.png
+
+────────────────────────────────────────────────────────────────────
+s17_22/Q4(b)(i)  |  9701/22 M/J 2017 Q4(b)(i)  |  3 分
+考纲  16.1
+考法  醇氧化与否区分支链伯醇和叔醇
+
+[共用条件 · QP 9]
+(b) The alcohols C and D are isomers of each other with molecular formula C₄H₁₀O. Both isomers
+are branched.
+When C is heated under reflux with acidified potassium dichromate(VI) no colour change is
+observed.
+When D is heated under reflux with acidified potassium dichromate(VI) the colour of the
+mixture changes from orange to green and E, C₄H₈O₂, is produced.
+E reacts with aqueous sodium carbonate to form carbon dioxide gas.
+
+[QP 9]
+(i) Identify C, D and E.
+C D E
+[3]
+
+[P2 评分标准 · MS 8]
+4(b)(i) C = (2-)methylpropan-2-ol/(CH3)3COH/any unambiguous structure 〔1〕
+D = (2-)methylpropan-1-ol/(CH3)2CHCH2OH/any unambiguous structure 〔1〕
+E = (2-)methylpropanoic acid /(CH3)2CHCO2H/any unambiguous structure 〔1〕
+
+页图  pages/s17_22/qp09.png  pages/s17_22/ms08.png
+
+────────────────────────────────────────────────────────────────────
+s17_22/Q4(b)(ii)  |  9701/22 M/J 2017 Q4(b)(ii)  |  1 分
+考纲  18.1
+考法  两份四碳酸和碳酸钠生成羧酸盐放气
+
+[共用条件 · QP 9]
+(b) The alcohols C and D are isomers of each other with molecular formula C₄H₁₀O. Both isomers
+are branched.
+When C is heated under reflux with acidified potassium dichromate(VI) no colour change is
+observed.
+When D is heated under reflux with acidified potassium dichromate(VI) the colour of the
+mixture changes from orange to green and E, C₄H₈O₂, is produced.
+E reacts with aqueous sodium carbonate to form carbon dioxide gas.
+
+[QP 9]
+(ii) Write the equation for the reaction between E and aqueous sodium carbonate.
+… [1]
+
+[P2 评分标准 · MS 8]
+4(b)(ii) 2C4H8O2 + Na2CO3 → 2C4H7O2Na + H2O + CO2 〔1〕
+
+页图  pages/s17_22/qp09.png  pages/s17_22/ms08.png
+
+────────────────────────────────────────────────────────────────────
+s17_22/Q4(c)(i)  |  9701/22 M/J 2017 Q4(c)(i)  |  1 分
+考纲  17.1
+考法  黄色沉淀为三碘甲烷即碘仿
+
+[共用条件 · QP 10]
+(c) The isomers F and G, C₅H₁₀O, both form an orange precipitate when reacted with 2,4-DNPH.
+F is unbranched and reacts with alkaline aqueous iodine to produce a yellow precipitate.
+G does not react with alkaline aqueous iodine. It contains a chiral centre and produces a silver
+mirror when warmed with Tollens’ reagent.
+
+[QP 10]
+(i) Name the yellow precipitate produced by the reaction between F and alkaline aqueous
+iodine.
+… [1]
+
+[P2 评分标准 · MS 8]
+4(c)(i) triiodomethane 〔1〕
+
+页图  pages/s17_22/qp10.png  pages/s17_22/ms08.png
+
+────────────────────────────────────────────────────────────────────
+s17_22/Q4(c)(ii)  |  9701/22 M/J 2017 Q4(c)(ii)  |  2 分
+考纲  13.4 · 17.1
+考法  甲基酮和手性醛条件分别筛五碳异构体
+
+[共用条件 · QP 10]
+(c) The isomers F and G, C₅H₁₀O, both form an orange precipitate when reacted with 2,4-DNPH.
+F is unbranched and reacts with alkaline aqueous iodine to produce a yellow precipitate.
+G does not react with alkaline aqueous iodine. It contains a chiral centre and produces a silver
+mirror when warmed with Tollens’ reagent.
+
+[QP 10]
+(ii) Give the structural formula of F and of G.
+F …
+G …
+[2]
+
+[P2 评分标准 · MS 8]
+4(c)(ii) F = CH3CH2CH2COCH3 〔1〕
+G = C2H5CH(CH3)CHO 〔1〕
+
+页图  pages/s17_22/qp10.png  pages/s17_22/ms08.png
+
+────────────────────────────────────────────────────────────────────
+s17_22/Q4(c)(iii)  |  9701/22 M/J 2017 Q4(c)(iii)  |  1 分
+考纲  13.4
+考法  手性碳需连接四种不同原子或基团
+
+[共用条件 · QP 10]
+(c) The isomers F and G, C₅H₁₀O, both form an orange precipitate when reacted with 2,4-DNPH.
+F is unbranched and reacts with alkaline aqueous iodine to produce a yellow precipitate.
+G does not react with alkaline aqueous iodine. It contains a chiral centre and produces a silver
+mirror when warmed with Tollens’ reagent.
+
+[QP 10]
+(iii) Explain the meaning of the term chiral centre.
+… [1]
+
+[P2 评分标准 · MS 8]
+4(c)(iii) a (tetrahedral) atom with four different groups/atoms/substituents attached 〔1〕
+OR
+a carbon (atom) with four different groups/atoms/substituents attached
+
+页图  pages/s17_22/qp10.png  pages/s17_22/ms08.png
+
+────────────────────────────────────────────────────────────────────
+s17_22/Q4(d)(i)  |  9701/22 M/J 2017 Q4(d)(i)  |  2 分
+考纲  22.1
+考法  酸羟基宽峰和羰基峰分别认键
+
+[共用条件 · QP 11]
+(d) H and I are isomers with molecular formula C₂H₄O₂. The infra-red spectra of isomers H and I
+are shown.
+H
+100
+percentage
+transmittance
+50
+0
+4000 3000 2000 1500 1000
+wavenumber/cm⁻¹
+I
+100
+percentage
+transmittance
+50
+0
+4000 3000 2000 1500 1000
+wavenumber/cm⁻¹
+
+[QP 11]
+(i) Identify the bonds responsible for the principal peaks above 1500 cm⁻¹ in each spectrum.
+spectrum of H …
+spectrum of I …
+[2]
+
+[P2 评分标准 · MS 8]
+4(d)(i) H C=O (group/bond) AND O–H (group/bond) 〔1〕
+I C=O (group/bond) AND C–H (group/bond) 〔1〕
+
+页图  pages/s17_22/qp11.png  pages/s17_22/ms08.png
+
+────────────────────────────────────────────────────────────────────
+s17_22/Q4(d)(ii)  |  9701/22 M/J 2017 Q4(d)(ii)  |  2 分
+考纲  22.1
+考法  由羟基有无区分乙酸与甲酸甲酯
+
+[共用条件 · QP 11]
+(d) H and I are isomers with molecular formula C₂H₄O₂. The infra-red spectra of isomers H and I
+are shown.
+H
+100
+percentage
+transmittance
+50
+0
+4000 3000 2000 1500 1000
+wavenumber/cm⁻¹
+I
+100
+percentage
+transmittance
+50
+0
+4000 3000 2000 1500 1000
+wavenumber/cm⁻¹
+
+[QP 11]
+(ii) Name H and I.
+H …
+I …
+[2]
+
+[P2 评分标准 · MS 9]
+4(d)(ii) H = ethanoic acid 〔1〕
+I = methyl methanoate 〔1〕
+
+页图  pages/s17_22/qp11.png  pages/s17_22/ms09.png

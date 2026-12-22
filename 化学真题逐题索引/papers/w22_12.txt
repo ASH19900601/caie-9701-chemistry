@@ -1,0 +1,850 @@
+9701/12 O/N 2022  |  P1  |  40 marks on QP
+QP  pdf/9701_w22_qp_12.pdf
+MS  pdf/9701_w22_ms_12.pdf
+题卷与 MS 由 PDF 文本层转写。结构式、弯箭头、上下标、分式、图谱及表格位置请核对页图。
+页码从 1 开始。页图路径相对索引根目录。〔数字〕为 MS 分值栏，题面分数保留原印刷值。
+
+────────────────────────────────────────────────────────────────────
+w22_12/Q1  |  9701/12 O/N 2022 Q1  |  1 分
+考纲  1.4
+考法  磷半满轨道无硫的成对排斥
+
+[QP 2]
+1 Why is the first ionisation energy of phosphorus greater than the first ionisation energy of silicon?
+A A phosphorus atom has one more proton in its nucleus.
+B The atomic radius of a phosphorus atom is greater.
+C The outer electron in a phosphorus atom is more shielded.
+D The outer electron in a phosphorus atom is paired.
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/w22_12/qp02.png  pages/w22_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w22_12/Q2  |  9701/12 O/N 2022 Q2  |  1 分
+考纲  2.4
+考法  过氧化钠吸收二氧化碳按气量求质量
+
+[QP 2]
+2 Sodium peroxide, Na2O2, is used to absorb carbon dioxide from the atmosphere and release
+oxygen in closed environments such as space capsules and submarines.
+2Na2O2 + 2CO2 → 2Na2CO3 + O2
+Which mass of sodium peroxide would be required to remove 2.4dm³ of carbon dioxide from the
+atmosphere at room temperature and pressure?
+A 2.4g B 3.9g C 7.8g D 15.6g
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/w22_12/qp02.png  pages/w22_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w22_12/Q3  |  9701/12 O/N 2022 Q3  |  1 分
+考纲  1.1
+考法  钾正离子质子中子电子逐项核算
+
+[QP 2]
+3 In which species are the numbers of protons, neutrons and electrons all different?
+A ²⁷₁₃Al B ³⁵₁₇Cl⁻ C ₁₆³²S²⁻ D ³⁹₁₉K+
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/w22_12/qp02.png  pages/w22_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w22_12/Q4  |  9701/12 O/N 2022 Q4  |  1 分
+考纲  2.4
+考法  氧化钙硫化镁混合按反应量求质量
+
+[QP 2]
+4 Calcium oxide and magnesium sulfide each react with acid.
+CaO(s) + 2H⁺(aq) → Ca²⁺(aq) + H2O(l)
+MgS(s) + 2H⁺(aq) → Mg²⁺(aq) + H2S(g)
+A mixture of these two compounds, X, reacts with exactly 0.125mol of dilute hydrochloric acid.
+The amount of hydrogen sulfide formed is 0.0250mol.
+What was the mass of calcium oxide in mixture X?
+A 1.4g B 2.1g C 2.8g D 4.2g
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/w22_12/qp02.png  pages/w22_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w22_12/Q5  |  9701/12 O/N 2022 Q5  |  1 分
+考纲  6.1
+考法  一锌还原两钒每个钒降一价
+
+[QP 2]
+5 Two moles of VO2⁺ ions react with one mole of zinc atoms in the presence of dilute acid. The
+products include Zn²⁺ ions and an ion, Y. Ion Y contains vanadium. Only zinc and vanadium
+change oxidation state in the reaction.
+What is ion Y?
+A VO3⁻ B VO⁺ C VO²⁺ D VO2²⁺
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/w22_12/qp02.png  pages/w22_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w22_12/Q6  |  9701/12 O/N 2022 Q6  |  1 分
+考纲  6.1
+考法  铋酸钾氧化数加和等于总电荷
+
+[QP 3]
+6 The compound potassium bismuthate(V), KBiO3, is a powerful oxidising agent.
+What is the significance of the (V) in potassium bismuthate(V)?
+A It is the oxidation number of the bismuth atom.
+B It is the charge of the bismuthate ion.
+C It is the oxidation number of the bismuthate ion.
+D It is the sum of the charges of the two ions present.
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/w22_12/qp03.png  pages/w22_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w22_12/Q7  |  9701/12 O/N 2022 Q7  |  1 分
+考纲  8.3
+考法  过氧化氢催化分解走较低能垒路径
+
+[QP 3]
+7 Hydrogen peroxide decomposes slowly at 20°C to form water and oxygen.
+2H2O2 2H2O + O2 equilibrium constant = Kc
+The reaction is faster when a catalyst is present.
+Which statement is correct?
+A The catalyst alters the Boltzmann distribution so that the reactant molecules have more
+energy.
+B The catalyst has no effect on the value of Kc.
+C The catalyst increases the value of Kc.
+D The catalyst provides a different reaction mechanism with a higher activation energy.
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/w22_12/qp03.png  pages/w22_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w22_12/Q8  |  9701/12 O/N 2022 Q8  |  1 分
+考纲  7.1
+考法  二聚体解离按一比二查平衡浓度图
+
+[QP 4]
+8 A dimer, Q, is stable when solid but a dynamic equilibrium is set up in solution.
+Q(aq) 2R(aq)
+A solution of Q has an initial concentration of 0.50moldm⁻³. When equilibrium has been reached,
+[Q(aq)] has fallen to 0.25moldm⁻³.
+The changes in [Q(aq)] and [R(aq)] are plotted against time until equilibrium is reached. The
+value of Kc is then calculated.
+Which graph and value for Kc are correct?
+graph Kc/moldm⁻³
+0.5
+Q
+0.4
+concentration 0.3
+A /moldm⁻³ 1
+0.2
+0.1 R
+0
+0 time
+0.5
+Q
+0.4
+concentration 0.3
+B /moldm⁻³ 0.25
+0.2
+0.1 R
+0
+0 time
+0.5
+Q
+0.4
+concentration 0.3
+C /moldm⁻³ 1
+0.2
+0.1 R
+0
+0 time
+0.5
+Q
+0.4
+concentration 0.3
+D /moldm⁻³ 2
+0.2
+0.1 R
+0
+0 time
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/w22_12/qp04.png  pages/w22_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w22_12/Q9  |  9701/12 O/N 2022 Q9  |  1 分
+考纲  5.1
+考法  逆反应能垒从生成物量到峰顶
+
+[QP 5]
+9 The reaction pathway for the forward reaction of a reversible reaction is shown.
+30
+energy
+/kJmol⁻¹
+50
+progress of reaction
+Which statement is correct?
+A The activation energy of the reverse reaction is +80kJmol⁻¹.
+B The enthalpy change for the forward reaction is +30kJmol⁻¹.
+C The enthalpy change for the forward reaction is +50kJmol⁻¹.
+D The enthalpy change for the reverse reaction is +30kJmol⁻¹.
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/w22_12/qp05.png  pages/w22_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w22_12/Q10  |  9701/12 O/N 2022 Q10  |  1 分
+考纲  5.2
+考法  焓循环同起终点比较各步大小
+
+[QP 5]
+10 The enthalpy changes for the possible reactions W, X, Y and Z are given.
+W NaOH(aq) + HCl(aq) → NaCl(aq) + H2O(l) ΔHo = –56kJmol⁻¹
+X NaCl(aq) + H2O(l) → NaOH(aq) + HCl(aq) ΔHo = +56kJmol⁻¹
+Y 2HI(g) → H2(g) + I2(g) ΔHo = +11kJmol⁻¹
+Z H2(g) + I2(g) → 2HI(g) ΔHo = –11kJmol⁻¹
+Which statement about the activation energies of these reactions is correct?
+A X is greater than W; Z is greater than Y.
+B X is greater than W; Y is greater than Z.
+C W is greater than X; Z is greater than Y.
+D W is greater than X; Y is greater than Z.
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/w22_12/qp05.png  pages/w22_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w22_12/Q11  |  9701/12 O/N 2022 Q11  |  1 分
+考纲  7.1
+考法  合成氨由分压和温度判断移动
+
+[QP 5]
+11 The Haber process is carried out with a nitrogen partial pressure of 50kPa, a hydrogen partial
+pressure of 150kPa, a temperature of 400°C and an iron catalyst.
+N2(g) + 3H2(g) 2NH3(g)
+If all other conditions are kept the same, which change will result in a raised activation energy?
+A Both the nitrogen and hydrogen partial pressures are changed to 100kPa.
+B The iron is removed.
+C The nitrogen partial pressure is increased to 150kPa.
+D The temperature is increased to 500°C.
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/w22_12/qp05.png  pages/w22_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w22_12/Q12  |  9701/12 O/N 2022 Q12  |  1 分
+考纲  3.4
+考法  三甲胺氮向缺电子铝给孤对
+
+[QP 6]
+12 The compound (CH3)3NAlCl3 has a simple molecular structure.
+Which statement about (CH3)3NAlCl3 is correct?
+A (CH3)3NAl Cl3 molecules attract each other by hydrogen bonds.
+B The Al atom in (CH3)3NAlCl3 has an incomplete valence shell of electrons.
+C The bonds around the Al atom are planar.
+D The molecules contain coordinate bonding.
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/w22_12/qp06.png  pages/w22_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w22_12/Q13  |  9701/12 O/N 2022 Q13  |  1 分
+考纲  3.5
+考法  臭氧中心氧有孤对键角略小于一百二十度
+
+[QP 6]
+13 VSEPR theory should be used in answering this question.
+The dot-and-cross diagram for an ozone, O3, molecule is shown.
+O
+O O
+What is the predicted bond angle in this molecule?
+A 107° B 109.5° C 117° D 120°
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/w22_12/qp06.png  pages/w22_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w22_12/Q14  |  9701/12 O/N 2022 Q14  |  1 分
+考纲  4.1
+考法  高温低压气体更接近理想
+
+[QP 6]
+14 Each of the substances shown is gaseous.
+Which substance is most likely to show ideal behaviour in the conditions shown?
+substance temperature pressure
+/K /Pa
+A carbon dioxide 250 1.00 × 10⁵
+B hydrogen chloride 1000 1.00 × 10⁶
+C nitrogen 1000 1.00 × 10⁵
+D oxygen 250 1.00 × 10⁶
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/w22_12/qp06.png  pages/w22_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w22_12/Q15  |  9701/12 O/N 2022 Q15  |  1 分
+考纲  4.1
+考法  恒温定量气体压强体积反比图
+
+[QP 7]
+15 Which graph represents the variation of pressure p and volume V of a sample of an ideal gas at
+constant temperature?
+A B
+p p
+0 0
+0 0
+V V
+C D
+p p
+0 0
+0 0
+V V
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/w22_12/qp07.png  pages/w22_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w22_12/Q16  |  9701/12 O/N 2022 Q16  |  1 分
+考纲  5.2
+考法  按焓表配系数求总反应热
+
+[QP 8]
+16 Use relevant enthalpy changes from the tables to answer this question.
+reaction ΔH/kJmol⁻¹
+C(s) + 2H2(g) → CH4(g) –76
+CH4(g) + 2O2(g) → CO2(g) + 2H2O(g) –890
+CH4(g) → C(g) + 4H(g) 1648
+3C(s) + 4H2(g) → C3H8(g) –105
+bond bond enthalpy
+/kJmol⁻¹
+H–H 436
+C–C 350
+C=C 610
+C=O 805
+Which value can be calculated for the enthalpy change for the following reaction?
+2C(g) + 6H(g) → C2H6(g)
+A –2822kJmol⁻¹
+B –2122kJmol⁻¹
+C –1998kJmol⁻¹
+D –1772kJmol⁻¹
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/w22_12/qp08.png  pages/w22_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w22_12/Q17  |  9701/12 O/N 2022 Q17  |  1 分
+考纲  9.2
+考法  强热才与氧反应结合产物辨硅
+
+[QP 8]
+17 Element X requires strong heating to react with oxygen.
+Element X reacts with chlorine to give a covalently-bonded chloride.
+What could be the identity of element X?
+A magnesium
+B phosphorus
+C sodium
+D silicon
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/w22_12/qp08.png  pages/w22_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w22_12/Q18  |  9701/12 O/N 2022 Q18  |  1 分
+考纲  9.1
+考法  钠至铝离域电子增加金属键增强
+
+[QP 9]
+18 The melting points of the Period 3 elements sodium to aluminium are shown in the table.
+element Na Mg Al
+melting point/K 371 923 932
+Which factor explains the increase in melting points from sodium to aluminium?
+A the change in first ionisation energy from sodium to aluminium
+B the increase in electronegativity from sodium to aluminium
+C the increase in the Ar of the elements from sodium to aluminium
+D the increase in the number of outer electrons in each atom from sodium to aluminium
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/w22_12/qp09.png  pages/w22_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w22_12/Q19  |  9701/12 O/N 2022 Q19  |  1 分
+考纲  10.1
+考法  比较二族硝酸盐热分解温度
+
+[QP 9]
+19 The nitrates of beryllium, calcium, magnesium and strontium all decompose in the same way
+when heated. When 2.00g of one of these anhydrous nitrates is decomposed, 1.32g of gas is
+produced.
+What is the nitrate?
+A beryllium nitrate
+B calcium nitrate
+C magnesium nitrate
+D strontium nitrate
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/w22_12/qp09.png  pages/w22_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w22_12/Q20  |  9701/12 O/N 2022 Q20  |  1 分
+考纲  10.1
+考法  四管沉淀量兼顾限量与摩尔质量
+
+[QP 10]
+20 In the diagram, each test-tube W, X, Y and Z contains 25cm³ of a 0.1moldm⁻³ solution of a salt.
+W X Y Z
+25cm³ 25cm³ 25cm³ 25cm³
+BaCl₂(aq) MgCl₂(aq) BaCl₂(aq) MgCl₂(aq)
+To test-tubes W and X, 25cm³ of 0.1moldm⁻³ NaOH(aq) is added.
+To test-tubes Y and Z, 25cm³ of 0.1moldm⁻³ H2SO4(aq) is added.
+In which of test-tubes W and X does the liquid have the higher pH and which of test-tubes Y and
+Z has the greater mass of precipitate?
+higher pH greater mass
+of precipitate
+A W Y
+B W Z
+C X Y
+D X Z
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/w22_12/qp10.png  pages/w22_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w22_12/Q21  |  9701/12 O/N 2022 Q21  |  1 分
+考纲  11.4
+考法  饮水消毒活性氯为正一价
+
+[QP 10]
+21 What is the oxidation state of the chlorine-containing species that kills bacteria in drinking water?
+A –1 B +1 C +3 D +5
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/w22_12/qp10.png  pages/w22_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w22_12/Q22  |  9701/12 O/N 2022 Q22  |  1 分
+考纲  11.3
+考法  白色可溶盐经银盐检验推氯化钠
+
+[QP 10]
+22 Compound Q is a white crystalline solid which dissolves easily in water.
+When concentrated sulfuric acid is added to a dry sample of Q, steamy white fumes are formed.
+When these white fumes are passed into aqueous silver nitrate solution, a white precipitate
+forms.
+This precipitate is soluble in dilute ammonia solution.
+What is compound Q?
+A AgCl B NaBr C NaCl D PbBr2
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/w22_12/qp10.png  pages/w22_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w22_12/Q23  |  9701/12 O/N 2022 Q23  |  1 分
+考纲  12.1
+考法  遇酸放气结合铵根检验定碳酸铵
+
+[QP 11]
+23 R is a solid. R fizzes when hydrochloric acid is added.
+R reacts with hot aqueous sodium hydroxide, giving off a gas which turns red litmus blue.
+What is the formula of R?
+A NH4CO3 B (NH4)2CO3 C (NH4)2HCO3 D (NH4)2SO4
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/w22_12/qp11.png  pages/w22_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w22_12/Q24  |  9701/12 O/N 2022 Q24  |  1 分
+考纲  14.1
+考法  光化学烟雾来自氮氧化物和烃
+
+[QP 11]
+24 Photochemical smog is a type of air pollution produced in urban areas by the effect of sunlight on
+substances released from vehicle exhausts.
+Which mixture of primary pollutants leads to the formation of photochemical smog?
+A carbon dioxide and water vapour
+B carbon monoxide and unburnt hydrocarbons
+C nitrogen oxide and unburnt hydrocarbons
+D sulfur dioxide and water vapour
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/w22_12/qp11.png  pages/w22_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w22_12/Q25  |  9701/12 O/N 2022 Q25  |  1 分
+考纲  9.1
+考法  第三周期首电离反常定位铝
+
+[QP 11]
+25 T is an element in Period 3.
+The first ionisation energy of T is lower than that of the element with one less proton.
+The oxide of T does not react with water.
+What is the identity of T?
+A aluminium
+B silicon
+C sodium
+D sulfur
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/w22_12/qp11.png  pages/w22_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w22_12/Q26  |  9701/12 O/N 2022 Q26  |  1 分
+考纲  13.4 · 18.1
+考法  酒石酸两手性碳仅羧基供酸性质子
+
+[QP 11]
+26 The structure of tartaric acid is shown.
+tartaric acid
+OH O
+HO
+OH
+O OH
+Which statements about tartaric acid are correct?
+1 A molecule of tartaric acid has more than one chiral centre.
+2 The molecular formula of tartaric acid is C4H4O6.
+3 One molecule of tartaric acid produces four hydrogen ions in aqueous solution.
+A 1, 2 and 3 B 1 and 2 only C 2 and 3 only D 1 only
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/w22_12/qp11.png  pages/w22_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w22_12/Q27  |  9701/12 O/N 2022 Q27  |  1 分
+考纲  18.2 · 13.4
+考法  由酸无链异构限制酯的酸端
+
+[QP 12]
+27 A carboxylic acid, P, has no chain isomers. It reacts with an alcohol, Q, that has only one
+positional isomer.
+What could be the ester formed from a reaction between P and Q?
+A butyl propanoate
+B ethyl butanoate
+C pentyl ethanoate
+D propyl pentanoate
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/w22_12/qp12.png  pages/w22_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w22_12/Q28  |  9701/12 O/N 2022 Q28  |  1 分
+考纲  13.4
+考法  查支链碳是否连两个等价烷基
+
+[QP 12]
+28 Which pair includes a hydrocarbon without a chiral centre?
+A CH3CH2CH2CH(CH3)CH2CH3 CH3CH(CH3)CH(CH3)CH2CH3
+B CH3CH2CH2CH(CH2CH3)CH3 CH3CH2CH2CH(CH3)CH2CH3
+C CH3CH2CH2CH(CH3)CH2CH3 CH3CH2CH(CH3)CH(CH3)2
+D CH3CH(CH2CH3)CH(CH3)CH3 CH3CH(CH3)CH2CH(CH3)2
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/w22_12/qp12.png  pages/w22_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w22_12/Q29  |  9701/12 O/N 2022 Q29  |  1 分
+考纲  14.2 · 16.1
+考法  过量溴化氢加双键并取代两个羟基
+
+[QP 12]
+29 What is the major product formed when compound R is warmed with an excess of HBr?
+R
+OH
+OH
+A B C D
+Br Br OH Br OH Br
+Br Br OH Br
+Br Br
+
+[P1 官方答案 · MS 3]
+A
+
+页图  pages/w22_12/qp12.png  pages/w22_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w22_12/Q30  |  9701/12 O/N 2022 Q30  |  1 分
+考纲  14.2
+考法  顺丁烯冷稀氧化成邻二醇再辨反应
+
+[QP 13]
+30 cis-but-2-ene reacts with cold dilute acidified potassium manganate(VII) solution to give
+product X.
+cis-but-2-ene reacts with hot concentrated acidified potassium manganate(VII) solution to give
+product Y.
+Which row describing the reactions of X and Y is correct?
+when sodium metal is added to when sodium hydroxide solution is
+separate samples of X and Y added to separate samples of X and Y
+A both X and Y will react neither X nor Y will react
+B both X and Y will react only one of X and Y will react
+C only one of X and Y will react neither X nor Y will react
+D only one of X and Y will react only one of X and Y will react
+
+[P1 官方答案 · MS 3]
+B
+
+页图  pages/w22_12/qp13.png  pages/w22_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w22_12/Q31  |  9701/12 O/N 2022 Q31  |  1 分
+考纲  15.1 · 19.2
+考法  热醇碱消去卤化氢使分子质量下降
+
+[QP 13]
+31 For which reaction will the major organic product have the lowest relative molecular mass?
+A Bromoethane is heated under reflux with an aqueous solution of sodium hydroxide.
+B Bromoethane is heated under reflux with a solution of sodium cyanide in ethanol.
+C 2-bromopropane is heated under reflux with an aqueous solution of sodium hydroxide.
+D 2-bromopropane is heated under reflux with concentrated ethanolic sodium hydroxide.
+
+[P1 官方答案 · MS 3]
+D
+
+页图  pages/w22_12/qp13.png  pages/w22_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w22_12/Q32  |  9701/12 O/N 2022 Q32  |  1 分
+考纲  15.1
+考法  叔氯丁烷水解经稳定碳正离子
+
+[QP 13]
+32 C4H9Cl reacts with warm dilute aqueous sodium hydroxide solution.
+Which isomer of C4H9Cl will form the most stable cation intermediate?
+A 1-chlorobutane
+B 2-chlorobutane
+C 1-chloro-2-methylpropane
+D 2-chloro-2-methylpropane
+
+[P1 官方答案 · MS 3]
+D
+
+页图  pages/w22_12/qp13.png  pages/w22_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w22_12/Q33  |  9701/12 O/N 2022 Q33  |  1 分
+考纲  2.4
+考法  完全燃烧耗氧六摩尔筛选四碳醇
+
+[QP 14]
+33 1.0mol of an organic compound, J, requires 6.0mol of oxygen for complete combustion.
+1.0mol of J reacts with sodium, producing 0.50mol of a gas that gives a ‘pop’ with a lighted splint.
+J reacts with an excess of hot acidified potassium manganate(VII) to produce an organic
+compound which gives an orange-red precipitate with 2,4-DNPH reagent.
+Which compound is J?
+A but-1-ene
+B butan-2-ol
+C propan-2-ol
+D 2-methylpropan-2-ol
+
+[P1 官方答案 · MS 3]
+B
+
+页图  pages/w22_12/qp14.png  pages/w22_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w22_12/Q34  |  9701/12 O/N 2022 Q34  |  1 分
+考纲  16.1 · 13.4
+考法  支链叔醇脱水三位置加顺反共五种
+
+[QP 14]
+34 Structural isomerism and stereoisomerism should be considered when answering this question.
+3-methylhexan-3-ol reacts with hot concentrated sulfuric acid to form several isomeric
+compounds with the molecular formula C7H14.
+3-methylhexan-3-ol
+HO
+How many isomeric compounds could be formed in this reaction?
+A 3 B 4 C 5 D 6
+
+[P1 官方答案 · MS 3]
+C
+
+页图  pages/w22_12/qp14.png  pages/w22_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w22_12/Q35  |  9701/12 O/N 2022 Q35  |  1 分
+考纲  17.1
+考法  乙醛丙酮戊三酮比较三种定性检验
+
+[QP 14]
+35 The table shows a student’s predictions for the reactions of three compounds.
+compound alkaline Fehling’s Tollens’
+I2(aq) reagent reagent
+key
+1 O ✓ ✓ ✓ ✓= reaction occurs
+✗ = no reaction
+O
+2 ✓ ✗ ✗
+O
+3 ✗ ✗ ✗
+Which rows show the correct predictions?
+A 1, 2 and 3 B 1 and 2 only C 1 and 3 only D 2 and 3 only
+
+[P1 官方答案 · MS 3]
+A
+
+页图  pages/w22_12/qp14.png  pages/w22_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w22_12/Q36  |  9701/12 O/N 2022 Q36  |  1 分
+考纲  17.1 · 19.2
+考法  醛酮羰基典型机理为亲核加成
+
+[QP 15]
+36 Which mechanism describes the reaction of aldehydes and ketones with HCN + NaCN?
+A electrophilic addition
+B electrophilic substitution
+C nucleophilic addition
+D nucleophilic substitution
+
+[P1 官方答案 · MS 3]
+C
+
+页图  pages/w22_12/qp15.png  pages/w22_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w22_12/Q37  |  9701/12 O/N 2022 Q37  |  1 分
+考纲  21.1 · 19.2 · 18.1 · 18.2
+考法  合成丙酸丙酯依次判断水解与还原
+
+[QP 15]
+37 Propyl propanoate can be synthesised in three steps using propanenitrile as the only organic
+starting material.
+In step 1, the nitrile is converted into compound X.
+In step 2, compound X is converted into compound Y.
+In step 3, compound Y is reacted with more of compound X to give propyl propanoate.
+step 1 step 2 step 3
+CH3CH2CN X Y CH3CH2CO2CH2CH2CH3
+Which reagents are suitable for carrying out step 1 and step 2?
+step 1 step 2
+A HCl(aq) conc. H2SO4
+B HCl(aq) LiAlH4
+C NaOH(aq) conc. H2SO4
+D NaOH(aq) NaBH4
+
+[P1 官方答案 · MS 3]
+B
+
+页图  pages/w22_12/qp15.png  pages/w22_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w22_12/Q38  |  9701/12 O/N 2022 Q38  |  1 分
+考纲  18.2
+考法  丙酸甲酯碱解得丙酸钠
+
+[QP 15]
+38 The ester CH3CH2CO2CH3 is hydrolysed by boiling with aqueous sodium hydroxide.
+Which compound is one of the products?
+A ethanol
+B propan-1-ol
+C sodium methanoate
+D sodium propanoate
+
+[P1 官方答案 · MS 3]
+D
+
+页图  pages/w22_12/qp15.png  pages/w22_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w22_12/Q39  |  9701/12 O/N 2022 Q39  |  1 分
+考纲  20.1
+考法  重复单元还原双键按丙烯主链命名
+
+[QP 16]
+39 Compound V polymerises to form polymer W. A section of polymer W is shown.
+polymer W
+polymerisation Cl Cl Cl Cl Cl Cl
+V
+Cl Cl Cl
+What is the correct name of compound V?
+A 1,1,2-trichlorobutene
+B 1,1,2-trichloroethene
+C 1,1,2-trichloropropene
+D 1,1,2-trichloro-2-methylethene
+
+[P1 官方答案 · MS 3]
+C
+
+页图  pages/w22_12/qp16.png  pages/w22_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w22_12/Q40  |  9701/12 O/N 2022 Q40  |  1 分
+考纲  22.1 · 17.1
+考法  氧化后出现羧酸宽峰反推原料丙醛
+
+[QP 16]
+40 A molecule of an organic compound, P, contains three carbon atoms and shows a strong
+absorption at 1720cm⁻¹ in its infrared spectrum.
+P is reacted with an excess of hot acidified potassium dichromate(VI) forming organic product Q.
+Q shows a strong absorption at 1700cm⁻¹ and a strong, broad absorption centred at 2800cm⁻¹ in
+its infrared spectrum.
+bond functional group containing the bond characteristic infrared absorption range
+(in wavenumbers)/cm⁻¹
+C–O hydroxy, ester 1040–1300
+C=C aromatic compound, alkene 1500–1680
+C=O amide 1640–1690
+carbonyl, carboxyl 1670–1740
+ester 1710–1750
+C≡N nitrile 2200–2250
+C–H alkane 2850–2950
+N–H amine, amide 3300–3500
+O–H carboxyl 2500–3000
+hydroxy 3200–3600
+What is P?
+A propanal
+B propanone
+C propan-1-ol
+D propan-2-ol
+
+[P1 官方答案 · MS 3]
+A
+
+页图  pages/w22_12/qp16.png  pages/w22_12/ms03.png

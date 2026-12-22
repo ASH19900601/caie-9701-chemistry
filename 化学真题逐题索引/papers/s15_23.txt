@@ -1,0 +1,778 @@
+9701/23 M/J 2015  |  P2  |  60 marks on QP
+QP  pdf/9701_s15_qp_23.pdf
+MS  pdf/9701_s15_ms_23.pdf
+题卷与 MS 由 PDF 文本层转写。结构式、弯箭头、上下标、分式、图谱及表格位置请核对页图。
+页码从 1 开始。页图路径相对索引根目录。〔数字〕为 MS 分值栏，题面分数保留原印刷值。
+
+────────────────────────────────────────────────────────────────────
+s15_23/Q1(a)  |  9701/23 M/J 2015 Q1(a)  |  1 分
+考纲  1.3
+考法  补全氖原子各亚层电子排布
+
+[共用条件 · QP 2]
+1 Neon is a noble gas.
+
+[QP 2]
+(a) Complete the full electronic configuration of neon.
+1s² … [1]
+
+[P2 评分标准 · MS 2]
+1 (a) (1s²)2s²2p⁶ [1] [1]
+
+页图  pages/s15_23/qp02.png  pages/s15_23/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s15_23/Q1(b)(i)  |  9701/23 M/J 2015 Q1(b)(i)  |  3 分
+考纲  1.4
+考法  一摩尔气态原子各失一个电子所需能量
+
+[共用条件 · QP 2]
+1 Neon is a noble gas.
+
+[QP 2]
+(b) (i) Explain what is meant by the term first ionisation energy.
+… [3]
+
+[P2 评分标准 · MS 2]
+(b) (i) The amount of energy required/energy change when one electron is
+removed [1]
+from each atom in one mol [1]
+of gaseous atoms [1] [3]
+
+页图  pages/s15_23/qp02.png  pages/s15_23/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s15_23/Q1(b)(ii)  |  9701/23 M/J 2015 Q1(b)(ii)  |  2 分
+考纲  1.4
+考法  同层屏蔽相近氖核电荷更大吸引更强
+
+[共用条件 · QP 2]
+1 Neon is a noble gas.
+
+[QP 2]
+(ii) Explain why the first ionisation energy of neon is greater than that of fl uorine.
+… [2]
+
+[P2 评分标准 · MS 2]
+(ii) Greater nuclear charge/number of protons [1]
+Same shielding/number of shells/energy level [1] [2]
+
+页图  pages/s15_23/qp02.png  pages/s15_23/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s15_23/Q1(c)(i)  |  9701/23 M/J 2015 Q1(c)(i)  |  2 分
+考纲  2.1
+考法  丰度加权平均以碳十二质量的十二分之一为基准
+
+[共用条件 · QP 2]
+1 Neon is a noble gas.
+(c) Neon has three stable isotopes.
+isotope mass number percentage abundance
+1 9.25
+2 20 90.48
+3 21 0.27
+
+[QP 2]
+(i) Define the term relative atomic mass.
+… [2]
+
+[P2 评分标准 · MS 2]
+(c) (i) mean/average mass of the isotopes/an atom(s) [1]
+relative to 1/12 of the mass of an atom of ¹²C/on a scale where an atom [1]
+of ¹²C is (exactly) 12 [2]
+
+页图  pages/s15_23/qp02.png  pages/s15_23/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s15_23/Q1(c)(ii)  |  9701/23 M/J 2015 Q1(c)(ii)  |  2 分
+考纲  1.2
+考法  用氖平均质量扣去已知贡献求未知质量数
+
+[共用条件 · QP 2]
+1 Neon is a noble gas.
+(c) Neon has three stable isotopes.
+isotope mass number percentage abundance
+1 9.25
+2 20 90.48
+3 21 0.27
+
+[QP 2]
+(ii) Use the relative atomic mass of neon, 20.2, to calculate the mass number of isotope 1.
+mass number = … [2]
+
+[P2 评分标准 · MS 2]
+(ii) (20×90.48)+(21×0.27)+(9.25y) [1]
+20.2=
+100
+2020−1815.27
+=22.133
+9.25
+y = 22 [1] [2]
+
+页图  pages/s15_23/qp02.png  pages/s15_23/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s15_23/Q1(d)(i)  |  9701/23 M/J 2015 Q1(d)(i)  |  2 分
+考纲  4.1
+考法  气体质量乘气体常数与绝对温度再除压容积
+
+[共用条件 · QP 2, 3]
+1 Neon is a noble gas.
+(d) A mixture of neon and argon has a mass of 0.275 g. The mixture was placed in a gas syringe
+at a temperature of 25 °C and a pressure of 100 kPa. Under these conditions the mixture was
+found to occupy a volume of 200 cm³.
+
+[QP 3]
+(i) Calculate the average Mr of the mixture.
+average Mr = … [2]
+
+[P2 评分标准 · MS 2]
+(d) (i) mRT
+pV =
+Mr
+M = mRT = 0.275 ×8.31×298 [1]
+r pV 100×10³ ×200×10⁻⁶
+Mr = 34.05/34.1 [1] [2]
+
+页图  pages/s15_23/qp02.png  pages/s15_23/qp03.png  pages/s15_23/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s15_23/Q1(d)(ii)  |  9701/23 M/J 2015 Q1(d)(ii)  |  1 分
+考纲  2.4
+考法  用氖氩互补百分比加权等于混合平均值
+
+[共用条件 · QP 2, 3]
+1 Neon is a noble gas.
+(d) A mixture of neon and argon has a mass of 0.275 g. The mixture was placed in a gas syringe
+at a temperature of 25 °C and a pressure of 100 kPa. Under these conditions the mixture was
+found to occupy a volume of 200 cm³.
+
+[QP 3]
+(ii) Use your answer to (i) to calculate the percentage of neon in the mixture.
+Give your answer to three signifi cant figures.
+percentage of neon = … % [1]
+
+[P2 评分标准 · MS 2]
+(ii) (Let % Ne = x so % Ar = 100-x)
+20.2x +39.9(100-x)
+=34.05
+100
+% Ne = 29.7 [1] [1]
+
+页图  pages/s15_23/qp02.png  pages/s15_23/qp03.png  pages/s15_23/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s15_23/Q1(e)(i)  |  9701/23 M/J 2015 Q1(e)(i)  |  3 分
+考纲  3.6
+考法  瞬时电子分布不均诱导邻原子偶极
+
+[共用条件 · QP 2, 3]
+1 Neon is a noble gas.
+(e) Neon and argon can both be obtained by fractional distillation of liquid air as they have different
+boiling points.
+Neon has a boiling point of 27.3 K. The boiling point of argon is 87.4 K.
+
+[QP 3]
+(i) Name the force that has to be overcome in order to boil neon or argon and explain what
+causes it.
+… [3]
+
+[P2 评分标准 · MS 2]
+1 (e) (i) Van der Waal’s/London/dispersion [1]
+Uneven electron distribution/temporary dipole [1]
+Induced dipole-dipole attraction [1] [3]
+
+页图  pages/s15_23/qp02.png  pages/s15_23/qp03.png  pages/s15_23/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s15_23/Q1(e)(ii)  |  9701/23 M/J 2015 Q1(e)(ii)  |  2 分
+考纲  3.6
+考法  氩电子更多易极化色散力强沸点高
+
+[共用条件 · QP 2, 3]
+1 Neon is a noble gas.
+(e) Neon and argon can both be obtained by fractional distillation of liquid air as they have different
+boiling points.
+Neon has a boiling point of 27.3 K. The boiling point of argon is 87.4 K.
+
+[QP 3]
+(ii) Explain why argon has a higher boiling point than neon.
+… [2]
+
+[P2 评分标准 · MS 2]
+(ii) more electrons [1]
+more polarisable/greater attraction/stronger IMFs [1] [2]
+[18]
+
+页图  pages/s15_23/qp02.png  pages/s15_23/qp03.png  pages/s15_23/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s15_23/Q2(a)(i)  |  9701/23 M/J 2015 Q2(a)(i)  |  3 分
+考纲  10.1
+考法  族内向下屏蔽增大更易失电子
+
+[共用条件 · QP 4]
+2 The elements in Group II, and their compounds, show a variety of trends in their properties.
+(a) Magnesium, calcium and barium all react with cold water to form hydroxides.
+
+[QP 4]
+(i) Describe and explain the trend in reactivity of these three elements with cold water.
+… [3]
+
+[P2 评分标准 · MS 3]
+2 (a) (i) Reactivity increases down the group [1]
+OR reference to observations that indicate trend
+Outer electrons lost more easily down group [1]
+Due to increased distance/shielding of outer electrons from nucleus [1] [3]
+
+页图  pages/s15_23/qp04.png  pages/s15_23/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s15_23/Q2(a)(ii)  |  9701/23 M/J 2015 Q2(a)(ii)  |  1 分
+考纲  10.1
+考法  镁遇冷水生成氢氧化镁和氢气
+
+[共用条件 · QP 4]
+2 The elements in Group II, and their compounds, show a variety of trends in their properties.
+(a) Magnesium, calcium and barium all react with cold water to form hydroxides.
+
+[QP 4]
+(ii) Give the equation for the reaction of magnesium with cold water.
+… [1]
+
+[P2 评分标准 · MS 3]
+(ii) Mg + 2H2O → Mg(OH)2 + H2 [1] [1]
+
+页图  pages/s15_23/qp04.png  pages/s15_23/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s15_23/Q2(a)(iii)  |  9701/23 M/J 2015 Q2(a)(iii)  |  1 分
+考纲  10.1
+考法  氢氧化镁微溶使水逐渐浑浊
+
+[共用条件 · QP 4]
+2 The elements in Group II, and their compounds, show a variety of trends in their properties.
+(a) Magnesium, calcium and barium all react with cold water to form hydroxides.
+
+[QP 4]
+(iii) Suggest why the water eventually turns cloudy during the reaction of magnesium with cold
+water.
+… [1]
+
+[P2 评分标准 · MS 3]
+(iii) Magnesium hydroxide sparingly soluble/insoluble [1] [1]
+
+页图  pages/s15_23/qp04.png  pages/s15_23/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s15_23/Q2(a)(iv)  |  9701/23 M/J 2015 Q2(a)(iv)  |  1 分
+考纲  10.1
+考法  热镁与水蒸气反应生成氧化镁与氢气
+
+[共用条件 · QP 4]
+2 The elements in Group II, and their compounds, show a variety of trends in their properties.
+(a) Magnesium, calcium and barium all react with cold water to form hydroxides.
+
+[QP 4]
+(iv) Suggest the equation for the reaction of hot magnesium with steam.
+… [1]
+
+[P2 评分标准 · MS 3]
+(iv) Mg + H2O → MgO + H2 [1] [1]
+
+页图  pages/s15_23/qp04.png  pages/s15_23/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s15_23/Q2(b)(i)  |  9701/23 M/J 2015 Q2(b)(i)  |  1 分
+考纲  10.1
+考法  一份氧化镁耗两份硝酸生成盐和水
+
+[共用条件 · QP 4]
+2 The elements in Group II, and their compounds, show a variety of trends in their properties.
+(b) The oxides of magnesium, calcium and barium all react with dilute nitric acid to form nitrates.
+
+[QP 4]
+(i) Give the equation for the reaction of magnesium oxide with nitric acid.
+… [1]
+
+[P2 评分标准 · MS 3]
+(b) (i) MgO + 2HNO3 → Mg(NO3)2 + H2O [1] [1]
+
+页图  pages/s15_23/qp04.png  pages/s15_23/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s15_23/Q2(b)(ii)  |  9701/23 M/J 2015 Q2(b)(ii)  |  1 分
+考纲  10.1
+考法  第二族硝酸盐热稳定性向下增加
+
+[共用条件 · QP 4]
+2 The elements in Group II, and their compounds, show a variety of trends in their properties.
+(b) The oxides of magnesium, calcium and barium all react with dilute nitric acid to form nitrates.
+
+[QP 4]
+(ii) State the trend in thermal stability of the nitrates of Group II.
+… [1]
+
+[P2 评分标准 · MS 3]
+(ii) (thermal stability) increases down the group [1] [1]
+
+页图  pages/s15_23/qp04.png  pages/s15_23/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s15_23/Q2(b)(iii)  |  9701/23 M/J 2015 Q2(b)(iii)  |  1 分
+考纲  10.1
+考法  两份硝酸镁热解放四份二氧化氮一份氧气
+
+[共用条件 · QP 4]
+2 The elements in Group II, and their compounds, show a variety of trends in their properties.
+(b) The oxides of magnesium, calcium and barium all react with dilute nitric acid to form nitrates.
+
+[QP 4]
+(iii) Give the equation for the thermal decomposition of magnesium nitrate.
+… [1]
+
+[P2 评分标准 · MS 3]
+(iii) 2Mg(NO3)2 → 2MgO + 4NO2 + O2 [1] [1]
+
+页图  pages/s15_23/qp04.png  pages/s15_23/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s15_23/Q2(b)(iv)  |  9701/23 M/J 2015 Q2(b)(iv)  |  3 分
+考纲  6.1
+考法  硝酸盐分解追踪氮氧氧化数
+
+[共用条件 · QP 4]
+2 The elements in Group II, and their compounds, show a variety of trends in their properties.
+(b) The oxides of magnesium, calcium and barium all react with dilute nitric acid to form nitrates.
+
+[QP 5]
+(iv) Apart from lithium nitrate, the nitrates of the Group I elements decompose in a different
+way to those of the Group II elements.
+The equation for the thermal decomposition of potassium nitrate is
+2KNO₃ → 2KNO₂ + O₂
+By identifying any changes in oxidation number, explain which element is reduced and
+which is oxidised in this decomposition.
+… [3]
+
+[P2 评分标准 · MS 3]
+(iv) N from (+)5 to (+)3 [1]
+O from –2 to 0 [1]
+N is reduced and O is oxidised [1] [3]
+
+页图  pages/s15_23/qp04.png  pages/s15_23/qp05.png  pages/s15_23/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s15_23/Q2(c)  |  9701/23 M/J 2015 Q2(c)  |  2 分
+考纲  4.2
+考法  离子电荷解释氧化镁耐火性
+
+[共用条件 · QP 4]
+2 The elements in Group II, and their compounds, show a variety of trends in their properties.
+
+[QP 5]
+(c) A refractory material is one that does not decompose or melt at very high temperatures. Over
+50% of magnesium oxide production is for use as a refractory material.
+Explain why magnesium oxide has a very high melting point.
+… [2]
+
+[P2 评分标准 · MS 3]
+(c) (Very) strong electrostatic attraction/ionic bond [1]
+High charge (density) of cation and anion/Mg²⁺ and O²⁻ [1] [2]
+
+页图  pages/s15_23/qp04.png  pages/s15_23/qp05.png  pages/s15_23/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s15_23/Q2(d)(i)  |  9701/23 M/J 2015 Q2(d)(i)  |  2 分
+考纲  10.1
+考法  石灰石煅烧再加水制熟石灰
+
+[共用条件 · QP 4, 5]
+2 The elements in Group II, and their compounds, show a variety of trends in their properties.
+(d) The word ‘lime’ is usually used to refer to a range of calcium-containing compounds that have
+a range of uses.
+
+[QP 5]
+(i) Write equations to show how calcium carbonate can be converted into calcium hydroxide
+by a two-step process.
+… [2]
+A garden pond, with a total volume of 8000 dm³, has been contaminated in such a way that
+its pH has fallen to 4. This means that the concentration of hydrogen ions, H⁺, in the water is
+1 × 10⁻⁴ mol dm⁻³.
+
+[P2 评分标准 · MS 3]
+(d) (i) CaCO3 → CaO + CO2 [1]
+CaO + H2O → Ca(OH)2 [1] [2]
+
+页图  pages/s15_23/qp04.png  pages/s15_23/qp05.png  pages/s15_23/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s15_23/Q2(d)(ii)  |  9701/23 M/J 2015 Q2(d)(ii)  |  1 分
+考纲  2.3
+考法  碳酸根与两个氢离子生成水和二氧化碳
+
+[共用条件 · QP 4, 5]
+2 The elements in Group II, and their compounds, show a variety of trends in their properties.
+(d) The word ‘lime’ is usually used to refer to a range of calcium-containing compounds that have
+a range of uses.
+
+[QP 5]
+(ii) Write an ionic equation for the neutralisation reaction that occurs between hydrogen ions
+and carbonate ions, CO₃²⁻.
+… [1]
+
+[P2 评分标准 · MS 3]
+(ii) 2H⁺ + CO3²⁻ → CO2 + H2O [1] [1]
+
+页图  pages/s15_23/qp04.png  pages/s15_23/qp05.png  pages/s15_23/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s15_23/Q2(d)(iii)  |  9701/23 M/J 2015 Q2(d)(iii)  |  2 分
+考纲  2.4
+考法  氢离子总量除二再乘碳酸钙摩尔质量
+
+[共用条件 · QP 4, 5]
+2 The elements in Group II, and their compounds, show a variety of trends in their properties.
+(d) The word ‘lime’ is usually used to refer to a range of calcium-containing compounds that have
+a range of uses.
+
+[QP 5]
+(iii) Use your equation to calculate the mass of powdered calcium carbonate that would need
+to be added to the pond to neutralise the acidity.
+mass = … g [2]
+
+[P2 评分标准 · MS 3]
+(iii) 1 × 10⁻⁴ × 8000 = 0.8mol H⁺ [1]
+0.8 [1] [2]
+× 100.1 = mass CaCO3 = 40g
+2
+[19]
+
+页图  pages/s15_23/qp04.png  pages/s15_23/qp05.png  pages/s15_23/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s15_23/Q3(a)(i)  |  9701/23 M/J 2015 Q3(a)(i)  |  3 分
+考纲  17.1
+考法  羰基阳性再用银镜筛两醛一酮画键线式
+
+[共用条件 · QP 6]
+3 A, B, C, D, E and F are all structural isomers with the molecular formula C₄H₈O.
+(a) A, B and C all give an orange precipitate when treated with 2,4-DNPH but only A and B give a
+brick-red precipitate when warmed with Fehling’s solution.
+
+[QP 6]
+(i) Draw the skeletal formulae of A, B and C.
+A B C
+[3]
+
+[P2 评分标准 · MS 3]
+3 (a) (i) A/B = [1]
+[1]
+O O
+O
+C =
+[1]
+[3]
+
+页图  pages/s15_23/qp06.png  pages/s15_23/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s15_23/Q3(a)(ii)  |  9701/23 M/J 2015 Q3(a)(ii)  |  1 分
+考纲  13.4
+考法  同为醛但碳架有无支链属链异构
+
+[共用条件 · QP 6]
+3 A, B, C, D, E and F are all structural isomers with the molecular formula C₄H₈O.
+(a) A, B and C all give an orange precipitate when treated with 2,4-DNPH but only A and B give a
+brick-red precipitate when warmed with Fehling’s solution.
+
+[QP 6]
+(ii) Name the type of structural isomerism shown by A and B.
+… [1]
+
+[P2 评分标准 · MS 3]
+(ii) Chain [1] [1]
+
+页图  pages/s15_23/qp06.png  pages/s15_23/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s15_23/Q3(a)(iii)  |  9701/23 M/J 2015 Q3(a)(iii)  |  1 分
+考纲  17.1
+考法  醛温热银氨试剂见银镜或灰黑固体
+
+[共用条件 · QP 6]
+3 A, B, C, D, E and F are all structural isomers with the molecular formula C₄H₈O.
+(a) A, B and C all give an orange precipitate when treated with 2,4-DNPH but only A and B give a
+brick-red precipitate when warmed with Fehling’s solution.
+
+[QP 6]
+(iii) State what you would see when a sample of A is warmed with Tollens’ reagent.
+… [1]
+
+[P2 评分标准 · MS 3]
+(iii) Silver mirror/ppt/solid (black/grey) [1] [1]
+
+页图  pages/s15_23/qp06.png  pages/s15_23/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s15_23/Q3(b)(i)  |  9701/23 M/J 2015 Q3(b)(i)  |  5 分
+考纲  13.4 · 14.2
+考法  枚举四碳烯醇并画内双键顺反两式
+
+[共用条件 · QP 6, 7]
+3 A, B, C, D, E and F are all structural isomers with the molecular formula C₄H₈O.
+(b) D, E and F all decolourise bromine and effervesce slowly with sodium metal.
+E shows geometrical isomerism. Only D has a branched chain.
+None of these isomers contains an oxygen atom bonded to a carbon atom involved in π bonding.
+None of these isomers contains a chiral centre.
+
+[QP 7]
+(i) Give the structures of D, E and F. Show the two stereoisomers of E and label the
+stereoisomerism shown.
+D
+E E
+… …
+F
+[5]
+
+[P2 评分标准 · MS 4]
+(b) (i)
+D [1]
+CH2=C(CH3)CH2OH
+E E
+H₃C H H₃C CH₂OH [1+1]
+C C C C
+H CH OH H H [1]
+2
+cis OR Z [1]
+trans OR E
+F
+H2C=CHCH2CH2OH
+[5]
+
+页图  pages/s15_23/qp06.png  pages/s15_23/qp07.png  pages/s15_23/ms04.png
+
+────────────────────────────────────────────────────────────────────
+s15_23/Q3(b)(ii)  |  9701/23 M/J 2015 Q3(b)(ii)  |  1 分
+考纲  16.1
+考法  醇羟基与金属钠反应放出氢气
+
+[共用条件 · QP 6, 7]
+3 A, B, C, D, E and F are all structural isomers with the molecular formula C₄H₈O.
+(b) D, E and F all decolourise bromine and effervesce slowly with sodium metal.
+E shows geometrical isomerism. Only D has a branched chain.
+None of these isomers contains an oxygen atom bonded to a carbon atom involved in π bonding.
+None of these isomers contains a chiral centre.
+
+[QP 7]
+(ii) Identify the gas produced during the reaction of each of these isomers with sodium metal.
+… [1]
+
+[P2 评分标准 · MS 4]
+(ii) Hydrogen [1] [1]
+
+页图  pages/s15_23/qp06.png  pages/s15_23/qp07.png  pages/s15_23/ms04.png
+
+────────────────────────────────────────────────────────────────────
+s15_23/Q3(c)(i)  |  9701/23 M/J 2015 Q3(c)(i)  |  1 分
+考纲  17.1
+考法  丙醛氧化成丙酸每分子加一个氧
+
+[共用条件 · QP 6, 7]
+3 A, B, C, D, E and F are all structural isomers with the molecular formula C₄H₈O.
+(c) Another compound, G, C₃H₆O, contains the same functional group as A.
+Give equations for the reactions of G with each of acidifi ed potassium dichromate(VI) and
+sodium tetrahydridoborate, NaBH₄, using [O] or [H] as appropriate.
+
+[QP 7]
+(i) reaction with acidifi ed potassium dichromate(VI)
+C₃H₆O + … → … [1]
+
+[P2 评分标准 · MS 4]
+(c) (i) C3H6O + [O] → C3H6O2 [1] [1]
+
+页图  pages/s15_23/qp06.png  pages/s15_23/qp07.png  pages/s15_23/ms04.png
+
+────────────────────────────────────────────────────────────────────
+s15_23/Q3(c)(ii)  |  9701/23 M/J 2015 Q3(c)(ii)  |  1 分
+考纲  17.1
+考法  丙醛用硼氢化钠还原需两个氢
+
+[共用条件 · QP 6, 7]
+3 A, B, C, D, E and F are all structural isomers with the molecular formula C₄H₈O.
+(c) Another compound, G, C₃H₆O, contains the same functional group as A.
+Give equations for the reactions of G with each of acidifi ed potassium dichromate(VI) and
+sodium tetrahydridoborate, NaBH₄, using [O] or [H] as appropriate.
+
+[QP 7]
+(ii) reaction with NaBH₄
+C₃H₆O + … → … [1]
+
+[P2 评分标准 · MS 4]
+(ii) C3H6O +2[H] → C3H8O [1] [1]
+[13]
+
+页图  pages/s15_23/qp06.png  pages/s15_23/qp07.png  pages/s15_23/ms04.png
+
+────────────────────────────────────────────────────────────────────
+s15_23/Q4(a)(i)  |  9701/23 M/J 2015 Q4(a)(i)  |  1 分
+考纲  14.2
+考法  冷稀氧化双键两碳各增一个羟基
+
+[共用条件 · QP 8]
+4 The structure of H is shown.
+CH₃ CH₂OH
+C C
+CH₃ CH₃
+H
+(a) H reacts with both cold, dilute, acidifi ed potassium manganate(VII) and with hot, concentrated,
+acidifi ed potassium manganate(VII).
+
+[QP 8]
+(i) Give the structure of the organic product of the reaction of H with cold, dilute, acidifi ed
+potassium manganate(VII).
+[1]
+
+[P2 评分标准 · MS 4]
+4 (a) (i) H C CH OH
+3 2
+H₃C C C CH₃ [1] [1]
+HO OH
+
+页图  pages/s15_23/qp08.png  pages/s15_23/ms04.png
+
+────────────────────────────────────────────────────────────────────
+s15_23/Q4(a)(ii)  |  9701/23 M/J 2015 Q4(a)(ii)  |  2 分
+考纲  14.2
+考法  热浓氧化断双键并将伯醇氧化成酸
+
+[共用条件 · QP 8]
+4 The structure of H is shown.
+CH₃ CH₂OH
+C C
+CH₃ CH₃
+H
+(a) H reacts with both cold, dilute, acidifi ed potassium manganate(VII) and with hot, concentrated,
+acidifi ed potassium manganate(VII).
+
+[QP 8]
+(ii) Give the structures of the organic products of the reaction of H with hot, concentrated,
+acidifi ed potassium manganate(VII).
+[2]
+
+[P2 评分标准 · MS 4]
+(ii) CH
+³ [1]
+H₃C C O
+COOH
+O C [1] [2]
+CH₃
+
+页图  pages/s15_23/qp08.png  pages/s15_23/ms04.png
+
+────────────────────────────────────────────────────────────────────
+s15_23/Q4(b)(i)  |  9701/23 M/J 2015 Q4(b)(i)  |  3 分
+考纲  14.2
+考法  双键进攻正溴再由溴离子进攻正碳
+
+[共用条件 · QP 8]
+4 The structure of H is shown.
+CH₃ CH₂OH
+C C
+CH₃ CH₃
+H
+
+[QP 8]
+(b) (i) Complete the reaction scheme to show the mechanism of the reaction of H with bromine
+to form J.
+Include all necessary curly arrows, lone pairs and charges.
+CH₃ CH₂OH CH₃ CH₂OH
+C C CH₃ C C CH₃
+CH₃ CH₃ Br Br
+Brδ⁺
+J
+Brδ⁻
+[3]
+
+[P2 评分标准 · MS 5]
+(b) (i) H₃C CH₂OH H₃C CH₂OH H CH₂OH
+C C H₃C C C+ CH₃ H₃C C C CH₃
+H₃C CH₃ Br Br Br
+Brδ+ -
+Br
+Brδ−
+M1 = 2 curly arrows [1]
+M2 = intermediate ion [1]
+M3 = Br with –ve charge, lone pair and curly arrow to C+ [1] [3]
+
+页图  pages/s15_23/qp08.png  pages/s15_23/ms05.png
+
+────────────────────────────────────────────────────────────────────
+s15_23/Q4(b)(ii)  |  9701/23 M/J 2015 Q4(b)(ii)  |  1 分
+考纲  14.2
+考法  双键高电子密度使溴分子发生诱导极化
+
+[共用条件 · QP 8]
+4 The structure of H is shown.
+CH₃ CH₂OH
+C C
+CH₃ CH₃
+H
+
+[QP 9]
+(ii) Explain the origin of the dipole on the bromine molecule.
+… [1]
+J is formed as an equimolar mixture of isomers.
+
+[P2 评分标准 · MS 5]
+(ii) dipole is induced by proximity to C=C [1] [1]
+
+页图  pages/s15_23/qp08.png  pages/s15_23/qp09.png  pages/s15_23/ms05.png
+
+────────────────────────────────────────────────────────────────────
+s15_23/Q4(b)(iii)  |  9701/23 M/J 2015 Q4(b)(iii)  |  1 分
+考纲  13.4
+考法  溴加成后出现手性中心判光学异构
+
+[共用条件 · QP 8]
+4 The structure of H is shown.
+CH₃ CH₂OH
+C C
+CH₃ CH₃
+H
+
+[QP 9]
+(iii) State the type of isomerism shown by J.
+… [1]
+
+[P2 评分标准 · MS 5]
+(iii) Optical [1] [1]
+
+页图  pages/s15_23/qp08.png  pages/s15_23/qp09.png  pages/s15_23/ms05.png
+
+────────────────────────────────────────────────────────────────────
+s15_23/Q4(b)(iv)  |  9701/23 M/J 2015 Q4(b)(iv)  |  2 分
+考纲  13.4
+考法  保持两个溴位置不变画手性碳镜像
+
+[共用条件 · QP 8]
+4 The structure of H is shown.
+CH₃ CH₂OH
+C C
+CH₃ CH₃
+H
+
+[QP 9]
+(iv) Draw the structures of the two isomers of J.
+[2]
+
+[P2 评分标准 · MS 5]
+(iv) H₂COH H₂COH
+[2]
+Br C C Br
+CH₃ H₃C CH [1+1]
+C Br Br C 3
+H₃C CH
+₃ H₃C
+[10]
+
+页图  pages/s15_23/qp08.png  pages/s15_23/qp09.png  pages/s15_23/ms05.png

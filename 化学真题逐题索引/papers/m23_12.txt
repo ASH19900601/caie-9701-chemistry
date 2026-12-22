@@ -1,0 +1,808 @@
+9701/12 F/M 2023  |  P1  |  40 marks on QP
+QP  pdf/9701_m23_qp_12.pdf
+MS  pdf/9701_m23_ms_12.pdf
+题卷与 MS 由 PDF 文本层转写。结构式、弯箭头、上下标、分式、图谱及表格位置请核对页图。
+页码从 1 开始。页图路径相对索引根目录。〔数字〕为 MS 分值栏，题面分数保留原印刷值。
+
+────────────────────────────────────────────────────────────────────
+m23_12/Q1  |  9701/12 F/M 2023 Q1  |  1 分
+考纲  6.1
+考法  二氧化氮与水歧化生成两种酸
+
+[QP 2]
+1 Four equations representing reactions of nitrogen or one of its compounds are given.
+Which equation represents a disproportionation reaction?
+A 2HNO₃ + CaCO₃ → Ca(NO₃)₂ + CO₂ + H₂O
+B N₂ + 3H₂ → 2NH₃
+C NH₄Cl + NaOH → NH₃ + NaCl + H₂O
+D 2NO₂ + H₂O → HNO₃ + HNO₂
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/m23_12/qp02.png  pages/m23_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+m23_12/Q2  |  9701/12 F/M 2023 Q2  |  1 分
+考纲  8.2
+考法  降活化能增加超过阈值的分子数
+
+[QP 2]
+2 The diagram shows the Boltzmann distribution for one mole of a gas. The gas takes part in a
+reaction with an activation energy, Ea.
+P
+number of particles
+with energy, E
+0
+0 Ea
+energy, E
+Which statement correctly describes the effect of an increase in temperature?
+A Peak P will be higher and fewer molecules will have energy > Ea.
+B Peak P will be higher and more molecules will have energy > Ea.
+C Peak P will be lower and fewer molecules will have energy > Ea.
+D Peak P will be lower and more molecules will have energy > Ea.
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/m23_12/qp02.png  pages/m23_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+m23_12/Q3  |  9701/12 F/M 2023 Q3  |  1 分
+考纲  8.1
+考法  碳酸钙粒径酸浓度温度配反应时间
+
+[QP 3]
+3 A student carries out four experiments to investigate the rate of reaction between 3.0g of
+calciumcarbonate and hydrochloric acid.
+CaCO₃(s) + 2HCl(aq) → CaCl 2(aq) + CO₂(g) + H₂O(l)
+experiment 1 CaCO + 2.0moldm⁻³ HCl at 35°C
+3 powder
+experiment 2 CaCO + 2.0moldm⁻³ HCl at 35°C
+3 powder
+experiment 3 large chips of CaCO + 1.0moldm⁻³ HCl at room temperature
+3
+experiment 4 large chips of CaCO + 1.0moldm⁻³ HCl at 35°C
+3
+The student collects the CO₂(g) and times how long it takes to produce the same volume of gas
+for each experiment.
+What could be the correct times for the four experiments?
+experiment 1 experiment 2 experiment 3 experiment 4
+/s /s /s /s
+A 5 10 30 95
+B 5 10 95 30
+C 5 30 95 10
+D 95 30 10 5
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/m23_12/qp03.png  pages/m23_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+m23_12/Q4  |  9701/12 F/M 2023 Q4  |  1 分
+考纲  7.1
+考法  合成氨分压按系数乘方求常数
+
+[QP 3]
+4 The table shows the partial pressures in an equilibrium mixture formed by the Haber process.
+3H₂(g) + N₂(g) ⇌ 2NH₃(g)
+substance partial pressure/kPa
+nitrogen 7000
+hydrogen 8000
+ammonia 4000
+What is the numerical value of the equilibrium constant, Kp, for this reaction?
+A 4.46 × 10⁻⁹ B 4.76 × 10⁻⁵ C 7.14 × 10⁻⁵ D 2.24 × 10⁸
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/m23_12/qp03.png  pages/m23_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+m23_12/Q5  |  9701/12 F/M 2023 Q5  |  1 分
+考纲  7.1
+考法  亚硝酰氯分解升温改常数降压右移
+
+[QP 4]
+5 A reversible reaction is shown.
+2NOCl(g) ⇌ 2NO(g) + Cl 2(g) ∆H = +77.0 kJ mol⁻¹
+Which change in conditions will move the position of equilibrium to the right and increase the value
+of the equilibrium constant?
+A a decrease in pressure
+B a decrease in temperature
+C an increase in pressure
+D an increase in temperature
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/m23_12/qp04.png  pages/m23_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+m23_12/Q6  |  9701/12 F/M 2023 Q6  |  1 分
+考纲  6.1
+考法  复合锰矿按总电中性算混合价
+
+[QP 4]
+6 The ore psilomelane may be considered to have the general formula Ba(Mnx+)(Mny+) O (OH) .
+8 16 4
+In this general formula, x+ and y+ are the two different oxidation states of manganese in psilomelane.
+What could be the values of x and y?
+x y
+A 2 4
+B 6 4
+C 6 3
+D 7 3
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/m23_12/qp04.png  pages/m23_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+m23_12/Q7  |  9701/12 F/M 2023 Q7  |  1 分
+考纲  6.1
+考法  硅与金属氧化物反应核对价变
+
+[QP 4]
+7 Silicon reacts with a mixture of calcium oxide and magnesium oxide at 1200 °C.
+2MgO + 2CaO + Si → 2Mg + Ca₂SiO₄
+Which statement about this reaction is correct?
+A Calcium is reduced and silicon is neither oxidised nor reduced.
+B Magnesium is reduced and calcium is neither oxidised nor reduced.
+C Magnesium is reduced and silicon is neither oxidised nor reduced.
+D Silicon is reduced and calcium is neither oxidised nor reduced.
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/m23_12/qp04.png  pages/m23_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+m23_12/Q8  |  9701/12 F/M 2023 Q8  |  1 分
+考纲  3.7
+考法  甲基负离子有一对孤电子
+
+[QP 4]
+8 In which species is there a lone pair of electrons?
+A CH B CH ⁺ C CH ⁻ D CH
+3 3 3 4
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/m23_12/qp04.png  pages/m23_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+m23_12/Q9  |  9701/12 F/M 2023 Q9  |  1 分
+考纲  4.1
+考法  氮气低压高温最接近理想
+
+[QP 5]
+9 Under which conditions will nitrogen behave most like an ideal gas?
+temperature pressure
+A low high
+B high low
+C low low
+D high high
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/m23_12/qp05.png  pages/m23_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+m23_12/Q10  |  9701/12 F/M 2023 Q10  |  1 分
+考纲  5.1
+考法  标准反应焓按方程规定摩尔数
+
+[QP 5]
+10 The equation for a chemical reaction is shown. All substances are in their standard states.
+XeF₆ + 3H₂O → XeO₃ + 6HF
+Which statement describes the standard enthalpy change of reaction for this reaction?
+A the enthalpy change when a total of one mole of products is produced
+B the enthalpy change when a total of one mole of reactants is reacted
+C the enthalpy change when one mole of water reacts
+D the enthalpy change when six moles of hydrogen fluoride are produced
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/m23_12/qp05.png  pages/m23_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+m23_12/Q11  |  9701/12 F/M 2023 Q11  |  1 分
+考纲  3.4
+考法  熔融氯化铝二聚体桥氯与端氯区别
+
+[QP 5]
+11 Molten aluminium chloride has a simple molecular structure. Each molecule consists of two aluminium
+atoms and six chlorine atoms.
+Which statement is correct?
+A All the chlorine atoms in 1g of molten aluminium chloride have the same mass.
+B One mole of molten aluminium chloride contains 6.02 × 10²³ aluminium atoms.
+C One mole of molten aluminium chloride contains 3.61 × 10²⁴ chlorine atoms.
+D The empirical formula of molten aluminium chloride is Al 2Cl 6.
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/m23_12/qp05.png  pages/m23_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+m23_12/Q12  |  9701/12 F/M 2023 Q12  |  1 分
+考纲  1.1
+考法  质量数减质子数比较中子倍数
+
+[QP 5]
+12 Which atom contains four times as many neutrons as the atom?
+A B C D
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/m23_12/qp05.png  pages/m23_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+m23_12/Q13  |  9701/12 F/M 2023 Q13  |  1 分
+考纲  1.4
+考法  氖比镁首电离能大且均吸热
+
+[QP 5]
+13 Which statement about the first ionisation energies of magnesium and neon is correct?
+A Magnesium has the greater numerical value and both are endothermic.
+B Magnesium has the greater numerical value and both are exothermic.
+C Neon has the greater numerical value and both are endothermic.
+D Neon has the greater numerical value and both are exothermic.
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/m23_12/qp05.png  pages/m23_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+m23_12/Q14  |  9701/12 F/M 2023 Q14  |  1 分
+考纲  3.6
+考法  单个水分子最多参与四个氢键
+
+[QP 6]
+14 In a sample of pure water, what is the maximum number of hydrogen bonds that one molecule of
+water can be involved in?
+A 1 B 2 C 3 D 4
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/m23_12/qp06.png  pages/m23_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+m23_12/Q15  |  9701/12 F/M 2023 Q15  |  1 分
+考纲  2.4
+考法  结晶水失重与无水硫酸钴摩尔比
+
+[QP 6]
+15 Hydrated cobalt(II) sulfate loses water when heated to give anhydrous cobalt(II) sulfate. All the
+water of crystallisation is lost to the atmosphere as steam.
+When 3.10g of hydrated cobalt(II) sulfate, CoSO₄•xH₂O, is heated to constant mass the loss in
+mass is 1.39g.
+What is the value of x, to the nearest whole number?
+A 4 B 6 C 7 D 11
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/m23_12/qp06.png  pages/m23_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+m23_12/Q16  |  9701/12 F/M 2023 Q16  |  1 分
+考纲  5.1
+考法  氘代分子由键能差判断焓变
+
+[QP 6]
+16 The table shows bond energies for some diatomic molecules. Deuterium, D, is an isotope of
+hydrogen.
+bond energy
+/kJmol⁻¹
+F–F 158
+Cl–Cl 242
+Br–Br 193
+I–I 151
+H–H 436
+D–D 442
+Which statements are correct?
+1 Diatomic molecules have exact values for their bond energies, which are always
+positive.
+2 The trend in Group 7 bond energies can be explained by the variation in instantaneous
+dipole–induced dipole (id–id) forces.
+3 A value for the enthalpy change for the reaction between deuterium and chlorine can
+be calculated using these data alone.
+A 1 only B 1 and 2 only C 1 and 3 only D 2 and 3 only
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/m23_12/qp06.png  pages/m23_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+m23_12/Q17  |  9701/12 F/M 2023 Q17  |  1 分
+考纲  12.1
+考法  燃硫再加氮氧化物分析催化氧化
+
+[QP 7]
+17 Two procedures are described.
+1 Sulfur is burned in an excess of oxygen and then NO is added to the product mixture.
+2 Sulfur is burned in an excess of oxygen and then NO₂ is added to the product mixture.
+Which procedures will produce some sulfur trioxide, SO₃?
+A both 1 and 2 B 1 only C 2 only D neither 1 nor 2
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/m23_12/qp07.png  pages/m23_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+m23_12/Q18  |  9701/12 F/M 2023 Q18  |  1 分
+考纲  11.3
+考法  卤盐混合物加浓硫酸观察蒸气颜色
+
+[QP 7]
+18 Powder P is a mixture containing two of AgCl, AgBr or AgI.
+P is shaken with dilute aqueous ammonia. A yellow solid, Q, remains.
+The mixture is filtered and Q is washed and dried. The filtrateis collected and treated with aqueous
+nitric acid to produce a white precipitate, R, which is filtered off, washed and dried.
+Q and R are warmed separately with concentrated sulfuric acid, H₂SO₄.
+Which observations are made?
+Q + concentrated H₂SO₄ R + concentrated H₂SO₄
+A violet fumes orange fumes
+B violet fumes steamy fumes
+C steamy fumes violet fumes
+D orange fumes steamy fumes
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/m23_12/qp07.png  pages/m23_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+m23_12/Q19  |  9701/12 F/M 2023 Q19  |  1 分
+考纲  9.2
+考法  钠铝氧化物一者入水所得碱溶另一者
+
+[QP 7]
+19 Two Period 3 elements, X and Y, burn separately in oxygen to form solid oxides.
+The oxide of X is insoluble in water.
+The oxide of Y dissolves in water to form a solution which dissolves the oxide of X.
+What could X and Y be?
+X Y
+A aluminium sodium
+B magnesium sodium
+C silicon phosphorus
+D silicon sulfur
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/m23_12/qp07.png  pages/m23_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+m23_12/Q20  |  9701/12 F/M 2023 Q20  |  1 分
+考纲  4.2
+考法  二氧化硅巨型四氯化硅简单分子
+
+[QP 8]
+20 Which row describes the structure and bonding of SiO₂ and SiCl 4?
+SiO₂ SiCl 4
+structure bonding structure bonding
+A giant covalent giant covalent
+B giant covalent simple covalent
+C giant ionic giant covalent
+D giant ionic simple covalent
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/m23_12/qp08.png  pages/m23_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+m23_12/Q21  |  9701/12 F/M 2023 Q21  |  1 分
+考纲  10.1
+考法  硝酸钙热分解合计氧和二氧化氮
+
+[QP 8]
+21 A sample containing 0.010mol of anhydrous calcium nitrate is heated strongly until it fully
+decomposes.
+All the gas produced is collected and its volume measured at room conditions.
+What is the volume of gas produced?
+A 120cm³ B 600cm³ C 720cm³ D 840cm³
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/m23_12/qp08.png  pages/m23_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+m23_12/Q22  |  9701/12 F/M 2023 Q22  |  1 分
+考纲  9.1
+考法  原子离子半径变化辨周期元素
+
+[QP 8]
+22 V and Z are both elements in Period 3 of the Periodic Table. Each element forms one stable ion
+that does not contain another element.
+The atomic radius of each element and the ionic radius of the ion described above is shown.
+element atomic radius ionic radius
+/nm /nm
+V 0.186 0.095
+Z 0.099 0.181
+Which statement is correct?
+A Ions of V and Z have the same number of full electron shells.
+B Ions of Z are positively charged.
+C Z has a greater electronegativity than V.
+D V has more outer electrons than Z.
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/m23_12/qp08.png  pages/m23_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+m23_12/Q23  |  9701/12 F/M 2023 Q23  |  1 分
+考纲  10.1
+考法  镁至钡硫酸盐溶解度逐渐降低
+
+[QP 9]
+23 In Group 2 of the Periodic Table, the properties of the elements and their compounds show regular
+change down the group.
+Which property shows a decrease from magnesium to barium?
+A the decomposition temperature of the carbonates
+B the decomposition temperature of the nitrates
+C the solubility of the hydroxides
+D the solubility of the sulfates
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/m23_12/qp09.png  pages/m23_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+m23_12/Q24  |  9701/12 F/M 2023 Q24  |  1 分
+考纲  9.3
+考法  由镁向上外推铍盐水解性质
+
+[QP 9]
+24 Four properties of beryllium, Be, or a beryllium compound are listed.
+Which property is different from the property of magnesium or the equivalent magnesium compound?
+A Be reacts with O₂ when heated in air; Mg does not.
+B Be reacts with aqueous H₂SO₄ to form a metal sulfate and H₂; Mg does not.
+C Be(NO₃)₂ decomposes on heating to form a metal oxide, NO₂ and O₂; Mg(NO₃)₂ does not.
+D BeCl 2 reacts with water to form fumes of HCl; MgCl 2 does not.
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/m23_12/qp09.png  pages/m23_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+m23_12/Q25  |  9701/12 F/M 2023 Q25  |  1 分
+考纲  13.4
+考法  丁酸异丁酸异构排除同式改写
+
+[QP 9]
+25 Which two formulae correctly represent a pair of structural isomers?
+A CH₃CH(CH₃)COOH and (CH₃)₂CHCOOH
+B CH₃CH(COOH)CH₃ and (CH₃)₂CHCOOH
+C CH₃CHCOOH and CH₃CH₂CH₂COOH
+D CH₃CH₂CH₂COOH and (CH₃)₂CHCOOH
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/m23_12/qp09.png  pages/m23_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+m23_12/Q26  |  9701/12 F/M 2023 Q26  |  1 分
+考纲  19.2 · 15.1
+考法  三碳卤代物与醇溶氰化钾制丁腈
+
+[QP 9]
+26 Which reagents and conditions would result in the formation of butanenitrile, CH₃CH₂CH₂CN?
+A 1-bromobutane heated under pressure with ammonia in ethanol
+B 1-bromopropane heated with potassium cyanide in ethanol
+C propanal heated with hydrogen cyanide in the presence of potassium cyanide
+D propanone heated with hydrogen cyanide in the presence of potassium cyanide
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/m23_12/qp09.png  pages/m23_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+m23_12/Q27  |  9701/12 F/M 2023 Q27  |  1 分
+考纲  15.1 · 14.2 · 13.4
+考法  环卤烷消去再溴化由手性倒推
+
+[QP 10]
+27 Compound X, C₇H₁₃Br, reacts with hot alcoholic NaOH to produce two compounds, Y and Z.
+On reaction with Br₂, Y gives a product, C₇H₁₂Br₂, which exists as a mixture of four optical isomers.
+On reaction with Br₂, Z gives a product, C₇H₁₂Br₂, which is non-chiral.
+What could X be?
+A B C D
+CH₃ Br CH₂Br CH₃ CH₃
+Br
+Br
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/m23_12/qp10.png  pages/m23_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+m23_12/Q28  |  9701/12 F/M 2023 Q28  |  1 分
+考纲  16.1
+考法  多羟基回流伯醇成酸仲醇成酮
+
+[QP 10]
+28 When illudin S is heated under reflux with an excess of acidified potassium dichromate(VI),
+compound M is formed.
+illudin S
+OH
+compound M
+OH
+HO
+O
+What is the molecular formula of compound M?
+A C₁₅H₁₆O₄ B C₁₅H₁₆O₅ C C₁₅H₁₈O₄ D C₁₅H₁₈O₅
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/m23_12/qp10.png  pages/m23_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+m23_12/Q29  |  9701/12 F/M 2023 Q29  |  1 分
+考纲  13.3
+考法  环己烯非平面并核算共面原子
+
+[QP 10]
+29 Cyclohexene, C₆H₁₀, is a hydrocarbon with a six-membered ring of carbon atoms.
+It has several structural isomers that are straight-chain alkenes. The number of double bonds in
+each of these molecules is P.
+What is the shape of the cyclohexene molecule and what is the value of P?
+shape P
+A planar 1
+B planar 2
+C non-planar 1
+D non-planar 2
+
+[P1 官方答案 · MS 3]
+D
+
+页图  pages/m23_12/qp10.png  pages/m23_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+m23_12/Q30  |  9701/12 F/M 2023 Q30  |  1 分
+考纲  14.1
+考法  催化转化器氧化烃还原氮氧化物
+
+[QP 11]
+30 Exhaust gases from an internal combustion engine are made less harmful by passing them through
+a catalytic converter. A number of reactions take place in the catalytic converter. Two such reactions
+are described in the table.
+Which row is correct?
+the type of reaction that the type of reaction that
+removes carbon monoxide removes unburned
+hydrocarbons
+A oxidation oxidation
+B oxidation reduction
+C reduction reduction
+D reduction oxidation
+
+[P1 官方答案 · MS 3]
+A
+
+页图  pages/m23_12/qp11.png  pages/m23_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+m23_12/Q31  |  9701/12 F/M 2023 Q31  |  1 分
+考纲  15.1
+考法  叔碘代烷单分子取代析银盐最快
+
+[QP 11]
+31 Which compound reacts most rapidly with aqueous silver nitrate by an SN1 mechanism?
+A 1-chloromethylpropane
+B 2-chloromethylpropane
+C 1-iodomethylpropane
+D 2-iodomethylpropane
+
+[P1 官方答案 · MS 3]
+D
+
+页图  pages/m23_12/qp11.png  pages/m23_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+m23_12/Q32  |  9701/12 F/M 2023 Q32  |  1 分
+考纲  18.1
+考法  酒石酸及其衍生物比较酸碱反应
+
+[QP 11]
+32 Tartaric acid, HOOCCH(OH)CH(OH)COOH, is found in many plants.
+A sample of tartaric acid reacts with an excess of LiAlH₄ to form the organic product J.
+What happens when NaOH(aq) is added to separate samples of tartaric acid and J?
+A Both tartaric acid and J react.
+B Only tartaric acid reacts.
+C Only J reacts.
+D Neither tartaric acid nor J react.
+
+[P1 官方答案 · MS 3]
+B
+
+页图  pages/m23_12/qp11.png  pages/m23_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+m23_12/Q33  |  9701/12 F/M 2023 Q33  |  1 分
+考纲  21.1 · 16.1 · 14.2
+考法  柠檬酸先脱水再加氢保留羧基
+
+[QP 12]
+33 Citric acid can be converted into tricarballylic acid in two stages. An intermediate, Q, is formed.
+CH₂ COOH CH₂ COOH
+stage 1 stage 2
+HO C COOH Q CH COOH
+CH₂ COOH CH₂ COOH
+citric acid tricarballylic acid
+Which reagents are needed for each stage?
+stage 1 stage 2
+A concentrated H₂SO₄ H₂(g) and Ni
+B concentrated H₂SO₄ LiAlH₄
+C LiAlH₄ H₂SO₄(aq)
+D NaOH(aq) H₂(g) and Ni
+
+[P1 官方答案 · MS 3]
+A
+
+页图  pages/m23_12/qp12.png  pages/m23_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+m23_12/Q34  |  9701/12 F/M 2023 Q34  |  1 分
+考纲  13.4
+考法  枚举构造异构再加对映顺反
+
+[QP 12]
+34 Structural and stereoisomerism should be considered when answering this question.
+P has molecular formula C₅H₁₀O.
+P produces an orange precipitate with 2,4-dinitrophenylhydrazine (2,4-DNPH reagent).
+How many isomeric structures does P have?
+A 5 B 6 C 7 D 8
+
+[P1 官方答案 · MS 3]
+D
+
+页图  pages/m23_12/qp12.png  pages/m23_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+m23_12/Q35  |  9701/12 F/M 2023 Q35  |  1 分
+考纲  16.1 · 17.1
+考法  斐林试验判断氧化得醛或酮再筛仲丁醇碘仿
+
+[QP 12]
+35 Two isomeric alcohols, W and X, have molecular formula C₄H₉OH.
+W is oxidised to carbonyl compound Y which gives a red precipitate with Fehling’s solution.
+X is oxidised to carbonyl compound Z which does not give a red precipitate with Fehling’s solution.
+Which of W and X gives a yellow precipitate with alkaline I₂(aq)?
+A insufficient data is given to answer this question
+B W only
+C X only
+D neither W nor X
+
+[P1 官方答案 · MS 3]
+C
+
+页图  pages/m23_12/qp12.png  pages/m23_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+m23_12/Q36  |  9701/12 F/M 2023 Q36  |  1 分
+考纲  18.2
+考法  丁酸乙酯碱水解生成丁酸钠
+
+[QP 13]
+36 The ester ethyl butanoate can be hydrolysed using an excess of dilute sodium hydroxide solution.
+Which substance is a product of this reaction?
+A CH₃CH₂CH₂CO₂Na
+B CH₃CO₂Na
+C CH₃CH₂ONa
+D H₂O
+
+[P1 官方答案 · MS 3]
+A
+
+页图  pages/m23_12/qp13.png  pages/m23_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+m23_12/Q37  |  9701/12 F/M 2023 Q37  |  1 分
+考纲  18.1 · 2.4
+考法  羧酸放气按标准状况计算相对质量
+
+[QP 13]
+37 An aqueous solution contains 4.00g of a carboxylic acid, Q. When this solution reacts with an
+excess of magnesium, 380cm³ of gas is produced, measured at s.t.p.
+What is the relative formula mass of Q?
+A 59 B 118 C 126 D 236
+
+[P1 官方答案 · MS 3]
+B
+
+页图  pages/m23_12/qp13.png  pages/m23_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+m23_12/Q38  |  9701/12 F/M 2023 Q38  |  1 分
+考纲  22.1
+考法  红外有羰基无羟基定位丙酮
+
+[QP 14]
+38 The infrared spectrum of an organic compound is shown.
+100
+transmittance
+/% 50
+0
+4000 3000 2000 1500 1000 500
+wavenumber/cm⁻¹
+bond functional groups containing the bond characteristic infrared absorption range
+(in wavenumbers)/cm⁻¹
+C–O hydroxy, ester 1040–1300
+C=C aromatic compound, alkene 1500–1680
+C=O amide 1640–1690
+carbonyl, carboxyl 1670–1740
+ester 1710–1750
+C≡N nitrile 2200–2250
+C–H alkane 2850–3100
+N–H amine, amide 3300–3500
+O–H carboxyl 2500–3000
+hydroxy 3200–3650
+Which compound could give this spectrum?
+A CH₃CH₂CO₂H
+B CH₃CH(OH)CH₃
+C CH₃COCH₃
+D CH₃COCH₂OH
+
+[P1 官方答案 · MS 3]
+C
+
+页图  pages/m23_12/qp14.png  pages/m23_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+m23_12/Q39  |  9701/12 F/M 2023 Q39  |  1 分
+考纲  14.2
+考法  环己二烯避光加溴生成邻位四溴物
+
+[QP 15]
+39 Cyclohexa-1,4-diene is treated with a solution of bromine in tetrachloromethane in the dark.
+cyclohexa-1,4-diene
+Which product is formed?
+A B C D
+Br Br Br Br
+Br Br Br
+Br Br Br
+Br Br Br Br
+
+[P1 官方答案 · MS 3]
+B
+
+页图  pages/m23_12/qp15.png  pages/m23_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+m23_12/Q40  |  9701/12 F/M 2023 Q40  |  1 分
+考纲  14.2
+考法  甲基丁烯强氧化断键成乙酸丙酮
+
+[QP 15]
+40 2-methylbut-2-ene is reacted with hot, concentrated, acidified potassium manganate(VII) solution.
+What are the products of this reaction?
+A ethanal and propanone
+B ethanoic acid and propanone
+C ethanoic acid and propan-2-ol
+D ethanol and propan-2-ol
+
+[P1 官方答案 · MS 3]
+B
+
+页图  pages/m23_12/qp15.png  pages/m23_12/ms03.png

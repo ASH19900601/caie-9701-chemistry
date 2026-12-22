@@ -1,0 +1,1025 @@
+9701/23 O/N 2020  |  P2  |  60 marks on QP
+QP  pdf/9701_w20_qp_23.pdf
+MS  pdf/9701_w20_ms_23.pdf
+题卷与 MS 由 PDF 文本层转写。结构式、弯箭头、上下标、分式、图谱及表格位置请核对页图。
+页码从 1 开始。页图路径相对索引根目录。〔数字〕为 MS 分值栏，题面分数保留原印刷值。
+
+────────────────────────────────────────────────────────────────────
+w20_23/Q1(a)  |  9701/23 O/N 2020 Q1(a)  |  1 分
+考纲  1.4
+考法  气态镁原子失电子生成气态一价镁离子
+同题  w20_21/Q1(a)
+
+[共用条件 · QP 2]
+1 The graph shows the first ionisation energies of some of the elements in Group 2.
+1000
+900
+800
+first ionisation
+energy/kJmol⁻¹ 700
+600
+500
+400
+Be Mg Ca Sr Ba
+Group 2 element
+
+[QP 2]
+(a) Write an equation for the first ionisation energy of Mg.
+Include state symbols.
+… [1]
+
+[P2 评分标准 · MS 5]
+1(a) Mg(g) → Mg⁺(g) + e⁽⁻⁾ 〔1〕
+
+页图  pages/w20_23/qp02.png  pages/w20_23/ms05.png
+
+────────────────────────────────────────────────────────────────────
+w20_23/Q1(b)  |  9701/23 O/N 2020 Q1(b)  |  3 分
+考纲  1.4
+考法  向下电子距核更远屏蔽增强第一电离能降低
+同题  w20_21/Q1(b)
+
+[共用条件 · QP 2]
+1 The graph shows the first ionisation energies of some of the elements in Group 2.
+1000
+900
+800
+first ionisation
+energy/kJmol⁻¹ 700
+600
+500
+400
+Be Mg Ca Sr Ba
+Group 2 element
+
+[QP 2]
+(b) Explain the observed trend in first ionisation energies down Group 2.
+… [3]
+
+[P2 评分标准 · MS 5]
+1(b) M1: distance between nucleus and outer e⁻ increases OR outer electron removed from higher energy shell 〔3〕
+M2: increased shielding
+M3: decreased nuclear attraction
+
+页图  pages/w20_23/qp02.png  pages/w20_23/ms05.png
+
+────────────────────────────────────────────────────────────────────
+w20_23/Q1(c)  |  9701/23 O/N 2020 Q1(c)  |  2 分
+考纲  1.4
+考法  铍正离子半径较小核吸引更强第二次更难电离
+同题  w20_21/Q1(c)
+
+[共用条件 · QP 2]
+1 The graph shows the first ionisation energies of some of the elements in Group 2.
+1000
+900
+800
+first ionisation
+energy/kJmol⁻¹ 700
+600
+500
+400
+Be Mg Ca Sr Ba
+Group 2 element
+
+[QP 2]
+(c) The second ionisation energy of Be is 1757 kJ mol⁻¹.
+Explain why the second ionisation energy of Be is higher than the first ionisation energy of Be.
+… [2]
+
+[P2 评分标准 · MS 5]
+1(c) M1: greater nuclear attraction 〔2〕
+M2: (2nd / 2s) electron being removed from smaller (ion)
+
+页图  pages/w20_23/qp02.png  pages/w20_23/ms05.png
+
+────────────────────────────────────────────────────────────────────
+w20_23/Q2(a)(i)  |  9701/23 O/N 2020 Q2(a)(i)  |  1 分
+考纲  9.2
+考法  P₄与五份氧气完全燃烧得P₄O₁₀
+同题  w20_21/Q2(a)(i)
+
+[共用条件 · QP 3]
+2 Phosphorus, sulfur and chlorine can all react with oxygen to form oxides.
+(a) Phosphorus reacts with an excess of oxygen to form phosphorus(V) oxide.
+
+[QP 3]
+(i) Write an equation to show the reaction of phosphorus with excess oxygen.
+… [1]
+
+[P2 评分标准 · MS 6]
+2(a)(i) P4 + 5O2 → P4O10 〔1〕
+
+页图  pages/w20_23/qp03.png  pages/w20_23/ms06.png
+
+────────────────────────────────────────────────────────────────────
+w20_23/Q2(a)(ii)  |  9701/23 O/N 2020 Q2(a)(ii)  |  2 分
+考纲  9.2
+考法  五氧化二磷遇水剧烈反应固体消失
+同题  w20_21/Q2(a)(ii)
+
+[共用条件 · QP 3]
+2 Phosphorus, sulfur and chlorine can all react with oxygen to form oxides.
+(a) Phosphorus reacts with an excess of oxygen to form phosphorus(V) oxide.
+
+[QP 3]
+(ii) Describe the reaction of phosphorus(V) oxide with water.
+… [2]
+
+[P2 评分标准 · MS 6]
+2(a)(ii) any two from: 〔2〕
+• reacts vigorously
+• solid disappears / colourless solution forms
+• hydrolysis
+• exothermic
+• acid(ic) (solution)
+• steamy / misty fumes
+
+页图  pages/w20_23/qp03.png  pages/w20_23/ms06.png
+
+────────────────────────────────────────────────────────────────────
+w20_23/Q2(a)(iii)  |  9701/23 O/N 2020 Q2(a)(iii)  |  1 分
+考纲  9.2
+考法  固态P₄O₁₀由共价分子构成
+同题  w20_21/Q2(a)(iii)
+
+[共用条件 · QP 3]
+2 Phosphorus, sulfur and chlorine can all react with oxygen to form oxides.
+(a) Phosphorus reacts with an excess of oxygen to form phosphorus(V) oxide.
+
+[QP 3]
+(iii) State the structure and bonding of solid phosphorus(V) oxide.
+… [1]
+
+[P2 评分标准 · MS 6]
+2(a)(iii) Simple and covalent OR molecular and covalent 〔1〕
+
+页图  pages/w20_23/qp03.png  pages/w20_23/ms06.png
+
+────────────────────────────────────────────────────────────────────
+w20_23/Q2(b)(i)  |  9701/23 O/N 2020 Q2(b)(i)  |  2 分
+考纲  7.2
+考法  弱酸部分电离给出质子
+同题  w20_21/Q2(b)(i)
+
+[共用条件 · QP 3]
+2 Phosphorus, sulfur and chlorine can all react with oxygen to form oxides.
+(b) The two most common oxides of sulfur are SO₂ and SO₃.
+When SO₂ dissolves in water, a small proportion of it reacts with water to form a weak
+Brønsted‑Lowry acid.
+
+[QP 3]
+(i) Explain the meaning of the term weak Brønsted-Lowry acid.
+… [2]
+
+[P2 评分标准 · MS 6]
+2(b)(i) M1: proton / H⁺ donor 〔2〕
+M2: partially dissociates (in solution)
+
+页图  pages/w20_23/qp03.png  pages/w20_23/ms06.png
+
+────────────────────────────────────────────────────────────────────
+w20_23/Q2(b)(ii)  |  9701/23 O/N 2020 Q2(b)(ii)  |  1 分
+考纲  12.1
+考法  二氧化硫与水结合生成亚硫酸
+同题  w20_21/Q2(b)(ii)
+
+[共用条件 · QP 3]
+2 Phosphorus, sulfur and chlorine can all react with oxygen to form oxides.
+(b) The two most common oxides of sulfur are SO₂ and SO₃.
+When SO₂ dissolves in water, a small proportion of it reacts with water to form a weak
+Brønsted‑Lowry acid.
+
+[QP 3]
+(ii) Write the equation for the reaction of SO₂ with water.
+… [1]
+
+[P2 评分标准 · MS 6]
+2(b)(ii) SO2 + H2O → H2SO3 〔1〕
+
+页图  pages/w20_23/qp03.png  pages/w20_23/ms06.png
+
+────────────────────────────────────────────────────────────────────
+w20_23/Q2(b)(iii)  |  9701/23 O/N 2020 Q2(b)(iii)  |  1 分
+考纲  12.1
+考法  二氧化氮在大气氧化循环中作均相催化剂
+同题  w20_21/Q2(b)(iii)
+
+[共用条件 · QP 3]
+2 Phosphorus, sulfur and chlorine can all react with oxygen to form oxides.
+(b) The two most common oxides of sulfur are SO₂ and SO₃.
+When SO₂ dissolves in water, a small proportion of it reacts with water to form a weak
+Brønsted‑Lowry acid.
+
+[QP 3]
+(iii) SO₂ reacts with NO₂ in the atmosphere to form SO₃ and NO.
+NO is then oxidised in air to form NO₂.
+SO₂ + NO₂ → SO₃ + NO
+2NO + O₂ → 2NO₂
+State the role of NO₂ in this two-stage process.
+… [1]
+
+[P2 评分标准 · MS 6]
+2(b)(iii) (homogeneous) catalyst 〔1〕
+
+页图  pages/w20_23/qp03.png  pages/w20_23/ms06.png
+
+────────────────────────────────────────────────────────────────────
+w20_23/Q2(c)(i)  |  9701/23 O/N 2020 Q2(c)(i)  |  1 分
+考纲  10.1
+考法  烟气脱硫所用碳酸盐热分解
+同题  w20_21/Q2(c)(i)
+
+[共用条件 · QP 3, 4]
+2 Phosphorus, sulfur and chlorine can all react with oxygen to form oxides.
+(c) Emissions of SO₂ from coal-fired power stations can be reduced by mixing the coal with
+powdered limestone.
+Limestone is heated to form CaO in reaction 1. This then reacts with SO₂ and O₂ to form CaSO₄
+in reaction 2.
+reaction 1: CaCO₃(s) → CaO(s) + CO₂(s)
+reaction 2: CaO(s) + SO₂(g) + ¹₂O₂(g) → CaSO₄(s)
+
+[QP 4]
+(i) State the type of reaction occurring in reaction 1.
+… [1]
+
+[P2 评分标准 · MS 6]
+2(c)(i) thermal decomposition 〔1〕
+
+页图  pages/w20_23/qp03.png  pages/w20_23/qp04.png  pages/w20_23/ms06.png
+
+────────────────────────────────────────────────────────────────────
+w20_23/Q2(c)(ii)  |  9701/23 O/N 2020 Q2(c)(ii)  |  2 分
+考纲  5.2
+考法  由生成焓算氧化钙吸硫反应焓
+同题  w20_21/Q2(c)(ii)
+
+[共用条件 · QP 3, 4]
+2 Phosphorus, sulfur and chlorine can all react with oxygen to form oxides.
+(c) Emissions of SO₂ from coal-fired power stations can be reduced by mixing the coal with
+powdered limestone.
+Limestone is heated to form CaO in reaction 1. This then reacts with SO₂ and O₂ to form CaSO₄
+in reaction 2.
+reaction 1: CaCO₃(s) → CaO(s) + CO₂(s)
+reaction 2: CaO(s) + SO₂(g) + ¹₂O₂(g) → CaSO₄(s)
+
+[QP 4]
+(ii) Use the data to calculate the enthalpy change of reaction 2.
+compound ∆Hf / kJ mol⁻¹
+CaO(s) –635
+SO₂(g) –297
+CaSO₄(s) –1434
+enthalpy change of reaction 2 = … kJ mol⁻¹ [2]
+
+[P2 评分标准 · MS 6]
+2(c)(ii) M1: ΔHr = –1434 – (–635 + –297) 〔2〕
+M2: = –502 (kJ mol⁻¹)
+
+页图  pages/w20_23/qp03.png  pages/w20_23/qp04.png  pages/w20_23/ms06.png
+
+────────────────────────────────────────────────────────────────────
+w20_23/Q2(d)(i)  |  9701/23 O/N 2020 Q2(d)(i)  |  1 分
+考纲  3.7
+考法  Cl–O–Cl中心氧留两孤对，两端Cl各留三孤对。
+同题  w20_21/Q2(d)(i)
+
+[共用条件 · QP 3, 5]
+2 Phosphorus, sulfur and chlorine can all react with oxygen to form oxides.
+(d) Chlorine forms several oxides, including Cl₂O, Cl O₂ and Cl₂O₆.
+
+[QP 5]
+(i) Draw a ‘dot-and-cross’ diagram of Cl₂O. Show outer-shell electrons only.
+[1]
+
+[P2 评分标准 · MS 6]
+2(d)(i) 〔1〕
+[答案为图示，见下方 MS 页图。]
+
+页图  pages/w20_23/qp03.png  pages/w20_23/qp05.png  pages/w20_23/ms06.png
+
+────────────────────────────────────────────────────────────────────
+w20_23/Q2(d)(ii)  |  9701/23 O/N 2020 Q2(d)(ii)  |  1 分
+考纲  6.1
+考法  制二氧化氯过程氯价态
+同题  w20_21/Q2(d)(ii)
+
+[共用条件 · QP 3, 5]
+2 Phosphorus, sulfur and chlorine can all react with oxygen to form oxides.
+(d) Chlorine forms several oxides, including Cl₂O, Cl O₂ and Cl₂O₆.
+
+[QP 5]
+(ii) Cl O₂ can be prepared by reacting NaCl O₂ with Cl₂.
+Write the oxidation state of chlorine in each species in the boxes provided.
+2NaCl O₂ + Cl₂ → 2Cl O₂ + 2NaCl
+oxidation state of chlorine: +3
+[1]
+
+[P2 评分标准 · MS 6]
+2(d)(ii) 0 (+)4 –1 〔1〕
+
+页图  pages/w20_23/qp03.png  pages/w20_23/qp05.png  pages/w20_23/ms06.png
+
+────────────────────────────────────────────────────────────────────
+w20_23/Q2(d)(iii)  |  9701/23 O/N 2020 Q2(d)(iii)  |  4 分
+考纲  7.1
+考法  温压改变对氯氧化物平衡收率影响
+同题  w20_21/Q2(d)(iii)
+
+[共用条件 · QP 3, 5]
+2 Phosphorus, sulfur and chlorine can all react with oxygen to form oxides.
+(d) Chlorine forms several oxides, including Cl₂O, Cl O₂ and Cl₂O₆.
+
+[QP 5]
+(iii) Cl₂O₆(g) is produced by the reaction of Cl O₂(g) with O₃(g).
+2Cl O₂(g) + 2O₃(g) Cl₂O₆(g) + 2O₂(g) ∆H = –216 kJ mol⁻¹
+The reaction takes place at 500 K and 100 kPa.
+State and explain the effect on the yield of Cl₂O₆(g) when the experiment is carried out:
+● at 1000 K and 100 kPa
+● at 500 K and 500 kPa.
+[4]
+
+[P2 评分标准 · MS 7]
+2(d)(iii) (at 1000 K and 100 kPa) 〔4〕
+M1: (yield) decreases
+M2: reaction is exothermic AND equilibrium moves left
+(at 500 K and 500 kPa)
+M3: (yield) increases
+M4: fewer moles (of gas) on right-hand side AND equilibrium moves right
+
+页图  pages/w20_23/qp03.png  pages/w20_23/qp05.png  pages/w20_23/ms07.png
+
+────────────────────────────────────────────────────────────────────
+w20_23/Q2(e)(i)  |  9701/23 O/N 2020 Q2(e)(i)  |  2 分
+考纲  4.2
+考法  仅熔融时可移动离子导电判氧化物离子型
+同题  w20_21/Q2(e)(i)
+
+[共用条件 · QP 3, 6]
+2 Phosphorus, sulfur and chlorine can all react with oxygen to form oxides.
+(e) Element E is a Period 5 element.
+E reacts with oxygen to form an insoluble white oxide that has a melting point of 1910 °C. The
+oxide of E conducts electricity only when liquid.
+E also reacts readily with Cl₂(g) to form a white solid that reacts exothermically with water. The
+resulting solution reacts with aqueous silver nitrate to form a white precipitate that dissolves in
+dilute ammonia.
+
+[QP 6]
+(i) Suggest the type of bonding shown by the oxide of E. Explain your answer.
+… [2]
+
+[P2 评分标准 · MS 7]
+2(e)(i) M1: ionic 〔2〕
+M2: ions only able / free to move / free to conduct (when liquid / molten)
+
+页图  pages/w20_23/qp03.png  pages/w20_23/qp06.png  pages/w20_23/ms07.png
+
+────────────────────────────────────────────────────────────────────
+w20_23/Q2(e)(ii)  |  9701/23 O/N 2020 Q2(e)(ii)  |  2 分
+考纲  9.3
+考法  氯化物遇水发生水解推共价成键
+同题  w20_21/Q2(e)(ii)
+
+[共用条件 · QP 3, 6]
+2 Phosphorus, sulfur and chlorine can all react with oxygen to form oxides.
+(e) Element E is a Period 5 element.
+E reacts with oxygen to form an insoluble white oxide that has a melting point of 1910 °C. The
+oxide of E conducts electricity only when liquid.
+E also reacts readily with Cl₂(g) to form a white solid that reacts exothermically with water. The
+resulting solution reacts with aqueous silver nitrate to form a white precipitate that dissolves in
+dilute ammonia.
+
+[QP 6, 7]
+(ii) Suggest the type of bonding shown by the chloride of E. Explain your answer.
+… [2]
+Question 3 starts on the next page.
+
+[P2 评分标准 · MS 7]
+2(e)(ii) M1: covalent 〔2〕
+M2: hydrolysed (by water)
+
+页图  pages/w20_23/qp03.png  pages/w20_23/qp06.png  pages/w20_23/qp07.png  pages/w20_23/ms07.png
+
+────────────────────────────────────────────────────────────────────
+w20_23/Q3(a)(i)  |  9701/23 O/N 2020 Q3(a)(i)  |  2 分
+考纲  3.4
+考法  二聚氯化铝两处氯桥分别标氯向铝配位
+同题  w20_21/Q3(a)(i)
+
+[共用条件 · QP 8]
+3 The reducing agent LiAl H₄ can be synthesised by reacting aluminium chloride with lithium hydride,
+LiH.
+
+[QP 8]
+(a) (i) At 200 °C, aluminium chloride exists as Al₂Cl₆(g).
+Draw the structure of Al₂Cl₆(g), showing fully any coordinate (dative covalent) bonds in
+the molecule.
+[2]
+
+[P2 评分标准 · MS 8]
+3(a)(i) M1: correct representation of Al2Cl6, dot and cross or line diagram 〔2〕
+M2: TWO correct co-ordinate bonds identified
+
+页图  pages/w20_23/qp08.png  pages/w20_23/ms08.png
+
+────────────────────────────────────────────────────────────────────
+w20_23/Q3(a)(ii)  |  9701/23 O/N 2020 Q3(a)(ii)  |  1 分
+考纲  3.5
+考法  高温单体氯化铝平面三角形键角120°
+同题  w20_21/Q3(a)(ii)
+
+[共用条件 · QP 8]
+3 The reducing agent LiAl H₄ can be synthesised by reacting aluminium chloride with lithium hydride,
+LiH.
+
+[QP 8]
+(ii) At 1000 °C, aluminium chloride exists as Al Cl₃(g).
+State the bond angle in Al Cl₃(g).
+… ° [1]
+
+[P2 评分标准 · MS 8]
+3(a)(ii) 120 〔1〕
+
+页图  pages/w20_23/qp08.png  pages/w20_23/ms08.png
+
+────────────────────────────────────────────────────────────────────
+w20_23/Q3(a)(iii)  |  9701/23 O/N 2020 Q3(a)(iii)  |  1 分
+考纲  1.3
+考法  锂正离子氢负离子等电子
+同题  w20_21/Q3(a)(iii)
+
+[共用条件 · QP 8]
+3 The reducing agent LiAl H₄ can be synthesised by reacting aluminium chloride with lithium hydride,
+LiH.
+
+[QP 8]
+(iii) Lithium hydride contains the ions Li⁺ and H⁻.
+State the electronic configuration of these two ions.
+Li⁺ … H⁻ …
+[1]
+
+[P2 评分标准 · MS 8]
+3(a)(iii) Li⁺ is 1s² H⁻ is 1s² 〔1〕
+
+页图  pages/w20_23/qp08.png  pages/w20_23/ms08.png
+
+────────────────────────────────────────────────────────────────────
+w20_23/Q3(a)(iv)  |  9701/23 O/N 2020 Q3(a)(iv)  |  1 分
+考纲  3.3
+考法  金属晶格正离子与离域电子
+同题  w20_21/Q3(a)(iv)
+
+[共用条件 · QP 8]
+3 The reducing agent LiAl H₄ can be synthesised by reacting aluminium chloride with lithium hydride,
+LiH.
+
+[QP 8]
+(iv) LiAl H₄ decomposes slowly to form LiAl (s) and H₂(g).
+LiAl H₄(s) → LiAl (s) + 2H₂(g)
+LiAl (s) shows metallic bonding.
+Describe metallic bonding.
+… [1]
+
+[P2 评分标准 · MS 8]
+3(a)(iv) (Lattice of) cations / positive ions surrounded by delocalised electrons’ 〔1〕
+
+页图  pages/w20_23/qp08.png  pages/w20_23/ms08.png
+
+────────────────────────────────────────────────────────────────────
+w20_23/Q3(b)  |  9701/23 O/N 2020 Q3(b)  |  1 分
+考纲  9.2
+考法  氢氧化铝白色沉淀溶于过量碱
+同题  w20_21/Q3(b)
+
+[共用条件 · QP 8]
+3 The reducing agent LiAl H₄ can be synthesised by reacting aluminium chloride with lithium hydride,
+LiH.
+
+[QP 9]
+(b) LiAl H₄ cannot be used in aqueous solution because it reacts with water to produce LiOH(aq),
+H₂(g) and a white precipitate which is soluble in excess sodium hydroxide.
+Identify the white precipitate.
+… [1]
+
+[P2 评分标准 · MS 8]
+3(b) Al(OH)3 / aluminium hydroxide 〔1〕
+
+页图  pages/w20_23/qp08.png  pages/w20_23/qp09.png  pages/w20_23/ms08.png
+
+────────────────────────────────────────────────────────────────────
+w20_23/Q3(c)(i)  |  9701/23 O/N 2020 Q3(c)(i)  |  2 分
+考纲  16.1
+考法  二醇酸性重铬酸盐回流氧化
+同题  w20_21/Q3(c)(i)
+
+[共用条件 · QP 8, 9]
+3 The reducing agent LiAl H₄ can be synthesised by reacting aluminium chloride with lithium hydride,
+LiH.
+(c) Two students try to prepare 2‑hydroxybutanoic acid in the laboratory.
+2-hydroxybutanoic acid
+O
+OH
+OH
+Both students oxidise butane‑1,2‑diol to form P in reaction 1.
+One student then reduces P using LiAl H₄. Q is formed.
+The other student reduces P using NaBH₄. R is formed.
+reaction 2
+butane-1,2-diol P LiAlH₄ Q
+O
+[O]
+OH
+reaction 1 OH
+OH
+O reaction 3
+R
+NaBH₄
+
+[QP 9]
+(i) State the reagents and conditions required for reaction 1.
+… [2]
+
+[P2 评分标准 · MS 8]
+3(c)(i) M1: potassium dichromate[(VI)] 〔2〕
+M2: acid(ified) AND (heat under) reflux
+
+页图  pages/w20_23/qp08.png  pages/w20_23/qp09.png  pages/w20_23/ms08.png
+
+────────────────────────────────────────────────────────────────────
+w20_23/Q3(c)(ii)  |  9701/23 O/N 2020 Q3(c)(ii)  |  2 分
+考纲  17.1 · 18.1
+考法  两种氢化物选择性还原酮酸
+同题  w20_21/Q3(c)(ii)
+
+[共用条件 · QP 8, 9]
+3 The reducing agent LiAl H₄ can be synthesised by reacting aluminium chloride with lithium hydride,
+LiH.
+(c) Two students try to prepare 2‑hydroxybutanoic acid in the laboratory.
+2-hydroxybutanoic acid
+O
+OH
+OH
+Both students oxidise butane‑1,2‑diol to form P in reaction 1.
+One student then reduces P using LiAl H₄. Q is formed.
+The other student reduces P using NaBH₄. R is formed.
+reaction 2
+butane-1,2-diol P LiAlH₄ Q
+O
+[O]
+OH
+reaction 1 OH
+OH
+O reaction 3
+R
+NaBH₄
+
+[QP 9, 10]
+(ii) Only one of the students successfully prepares 2‑hydroxybutanoic acid.
+Identify which of Q or R is 2‑hydroxybutanoic acid and explain the difference between
+reactions 2 and 3.
+… [2]
+A third student prepares 2‑hydroxybutanoic acid using propanal as the starting material. In
+step 1 the student reacts propanal with a mixture of NaCN and HCN.
+S
+OH OH
+O C₂H₅
+C step 1 step 2
+H C C₂H₅ H C C₂H₅
+NaCN/HCN HCl(aq)/reflux
+H CN COOH
+
+[P2 评分标准 · MS 8]
+3(c)(ii) (M1: correct identity of R and statement re: reaction 3 ONLY ketone reduced) 〔2〕
+R (is 2-hydroxybutanoic acid) AND as (only) C=O / ketone reduced
+(M2: correct explanation re: strength of reducing agents)
+NaBH4 cannot reduce the COOH / carboxylic acid
+OR
+LiAlH4 can reduce the COOH / carboxylic acid
+
+页图  pages/w20_23/qp08.png  pages/w20_23/qp09.png  pages/w20_23/qp10.png  pages/w20_23/ms08.png
+
+────────────────────────────────────────────────────────────────────
+w20_23/Q3(c)(iii)  |  9701/23 O/N 2020 Q3(c)(iii)  |  4 分
+考纲  17.1
+考法  丙醛加氰化氢机理标偶极孤对
+同题  w20_21/Q3(c)(iii)
+
+[共用条件 · QP 8, 9]
+3 The reducing agent LiAl H₄ can be synthesised by reacting aluminium chloride with lithium hydride,
+LiH.
+(c) Two students try to prepare 2‑hydroxybutanoic acid in the laboratory.
+2-hydroxybutanoic acid
+O
+OH
+OH
+Both students oxidise butane‑1,2‑diol to form P in reaction 1.
+One student then reduces P using LiAl H₄. Q is formed.
+The other student reduces P using NaBH₄. R is formed.
+reaction 2
+butane-1,2-diol P LiAlH₄ Q
+O
+[O]
+OH
+reaction 1 OH
+OH
+O reaction 3
+R
+NaBH₄
+
+[QP 10]
+(iii) Draw the mechanism for the reaction of propanal with the mixture of NaCN and HCN to
+form S.
+● Identify the ion that reacts with propanal.
+● Draw the structure of the intermediate of the reaction.
+● Include all charges, partial charges, lone pairs and curly arrows.
+S
+OH
+O C₂H₅
+C H C C₂H₅
+H CN
+[4]
+
+[P2 评分标准 · MS 9]
+3(c)(iii) 〔4〕
+M1: Presence of :CN (if bonding shown, must be unambiguous triple bond)
+M2: curly arrow from :CN lone pair to carbonyl carbon
+M3: correct dipole AND curly arrow from double bond to oxygen
+M4: correct intermediate drawn
+
+页图  pages/w20_23/qp08.png  pages/w20_23/qp09.png  pages/w20_23/qp10.png  pages/w20_23/ms09.png
+
+────────────────────────────────────────────────────────────────────
+w20_23/Q3(c)(iv)  |  9701/23 O/N 2020 Q3(c)(iv)  |  1 分
+考纲  19.2
+考法  腈盐酸水解同时生成氯化铵
+同题  w20_21/Q3(c)(iv)
+
+[共用条件 · QP 8, 9]
+3 The reducing agent LiAl H₄ can be synthesised by reacting aluminium chloride with lithium hydride,
+LiH.
+(c) Two students try to prepare 2‑hydroxybutanoic acid in the laboratory.
+2-hydroxybutanoic acid
+O
+OH
+OH
+Both students oxidise butane‑1,2‑diol to form P in reaction 1.
+One student then reduces P using LiAl H₄. Q is formed.
+The other student reduces P using NaBH₄. R is formed.
+reaction 2
+butane-1,2-diol P LiAlH₄ Q
+O
+[O]
+OH
+reaction 1 OH
+OH
+O reaction 3
+R
+NaBH₄
+
+[QP 10]
+(iv) Complete the equation for the reaction in step 2, when S is heated under reflux with
+HCl (aq).
+C₂H₅CH(OH)CN + … → C₂H₅CH(OH)COOH + …
+[1]
+
+[P2 评分标准 · MS 9]
+3(c)(iv) C2H5CH(OH)CN + HCl + 2H2O → C2H5CH(OH)COOH + NH4Cl 〔1〕
+
+页图  pages/w20_23/qp08.png  pages/w20_23/qp09.png  pages/w20_23/qp10.png  pages/w20_23/ms09.png
+
+────────────────────────────────────────────────────────────────────
+w20_23/Q3(c)(v)  |  9701/23 O/N 2020 Q3(c)(v)  |  2 分
+考纲  22.1
+考法  羟基酸红外峰匹配各键
+同题  w20_21/Q3(c)(v)
+
+[共用条件 · QP 8, 9]
+3 The reducing agent LiAl H₄ can be synthesised by reacting aluminium chloride with lithium hydride,
+LiH.
+(c) Two students try to prepare 2‑hydroxybutanoic acid in the laboratory.
+2-hydroxybutanoic acid
+O
+OH
+OH
+Both students oxidise butane‑1,2‑diol to form P in reaction 1.
+One student then reduces P using LiAl H₄. Q is formed.
+The other student reduces P using NaBH₄. R is formed.
+reaction 2
+butane-1,2-diol P LiAlH₄ Q
+O
+[O]
+OH
+reaction 1 OH
+OH
+O reaction 3
+R
+NaBH₄
+
+[QP 11]
+(v) The infrared spectrum of an organic compound is shown. The organic compound is either
+S or 2‑hydroxybutanoic acid.
+100
+transmittance
+% 50
+0
+4000 3000 2000 1500 1000 500
+wavenumber/cm⁻¹
+Deduce the identity of the compound. Give two reasons for your answer.
+In your answer, identify any relevant absorptions above 1500 cm⁻¹ in the spectrum and the
+bonds that correspond to these absorptions.
+… [2]
+
+[P2 评分标准 · MS 9]
+3(c)(v) Any two of three absorption references: 〔2〕
+• absorption 2200–2250 (cm⁻¹) shows presence of C≡N
+• lack of absorption at 1680–1730 (cm⁻¹) shows lack of C=O
+• lack of absorption at 2500–3000 (cm⁻¹) shows lack of RCO2–H / O–H in RCO2H
+
+页图  pages/w20_23/qp08.png  pages/w20_23/qp09.png  pages/w20_23/qp11.png  pages/w20_23/ms09.png
+
+────────────────────────────────────────────────────────────────────
+w20_23/Q4(a)(i)  |  9701/23 O/N 2020 Q4(a)(i)  |  2 分
+考纲  11.1
+考法  卤素挥发性与电子数关系
+同题  w20_21/Q4(a)(i)
+
+[共用条件 · QP 12]
+4 Iodine is used in many inorganic and organic reactions.
+
+[QP 12]
+(a) (i) State and explain the trend in volatility of the halogens, from chlorine to iodine.
+… [2]
+
+[P2 评分标准 · MS 10]
+4(a)(i) M1: (Volatility) decreases (down the group) 〔2〕
+M2: more electrons so greater intermolecular forces / intermolecular attractions
+OR
+more electrons so greater VdW between molecules
+
+页图  pages/w20_23/qp12.png  pages/w20_23/ms10.png
+
+────────────────────────────────────────────────────────────────────
+w20_23/Q4(a)(ii)  |  9701/23 O/N 2020 Q4(a)(ii)  |  1 分
+考纲  11.2
+考法  碘化氢键焓最低故最易热解
+同题  w20_21/Q4(a)(ii)
+
+[共用条件 · QP 12]
+4 Iodine is used in many inorganic and organic reactions.
+
+[QP 12]
+(ii) Explain why HI is the least thermally stable of HCl, HBr and HI.
+… [1]
+
+[P2 评分标准 · MS 10]
+4(a)(ii) (HI has the) lowest bond enthalpy 〔1〕
+
+页图  pages/w20_23/qp12.png  pages/w20_23/ms10.png
+
+────────────────────────────────────────────────────────────────────
+w20_23/Q4(a)(iii)  |  9701/23 O/N 2020 Q4(a)(iii)  |  2 分
+考纲  3.6
+考法  氟化氢分子间氢键强于碘化氢分子间作用
+同题  w20_21/Q4(a)(iii)
+
+[共用条件 · QP 12]
+4 Iodine is used in many inorganic and organic reactions.
+
+[QP 12]
+(iii) The table shows the electronegativity values for hydrogen, fluorine and iodine.
+element electronegativity value
+H 2.1
+F 4.0
+I 2.5
+Explain, in terms of intermolecular forces, why HI has a lower boiling point than HF.
+… [2]
+
+[P2 评分标准 · MS 10]
+4(a)(iii) M1: HF has permanent dipole(-dipole forces) AND HI has ((only)) instantaneous dipole / induced dipole 〔2〕
+(forces) / permanent dipole(-dipole forces)
+M2: IMF’s in HI are weaker (than IMF’s in HF)
+
+页图  pages/w20_23/qp12.png  pages/w20_23/ms10.png
+
+────────────────────────────────────────────────────────────────────
+w20_23/Q4(a)(iv)  |  9701/23 O/N 2020 Q4(a)(iv)  |  1 分
+考纲  11.4
+考法  类推碘与热浓碱歧化方程
+同题  w20_21/Q4(a)(iv)
+
+[共用条件 · QP 12]
+4 Iodine is used in many inorganic and organic reactions.
+
+[QP 12]
+(iv) Iodine reacts with hot concentrated aqueous sodium hydroxide in the same way as
+chlorine.
+Write an equation for the reaction of iodine and hot aqueous sodium hydroxide.
+… [1]
+
+[P2 评分标准 · MS 10]
+4(a)(iv) 3I2 + 6NaOH → 5NaI + NaIO3 + 3H2O 〔1〕
+
+页图  pages/w20_23/qp12.png  pages/w20_23/ms10.png
+
+────────────────────────────────────────────────────────────────────
+w20_23/Q4(b)(i)  |  9701/23 O/N 2020 Q4(b)(i)  |  1 分
+考纲  16.1
+考法  甲醇制碘甲烷的试剂选择
+同题  w20_21/Q4(b)(i)
+
+[共用条件 · QP 12, 13]
+4 Iodine is used in many inorganic and organic reactions.
+(b) Iodoalkanes contain carbon-iodine bonds.
+The simplest iodoalkane is CH₃I.
+
+[QP 13]
+(i) CH₃I can be made from methanol, CH₃OH.
+Identify a reagent that can convert CH₃OH to CH₃I.
+… [1]
+
+[P2 评分标准 · MS 11]
+4(b)(i) HI(g) / PI3 / P and I2 〔1〕
+
+页图  pages/w20_23/qp12.png  pages/w20_23/qp13.png  pages/w20_23/ms11.png
+
+────────────────────────────────────────────────────────────────────
+w20_23/Q4(b)(ii)  |  9701/23 O/N 2020 Q4(b)(ii)  |  1 分
+考纲  14.2
+考法  烯烃制碘代烷亲电加成
+同题  w20_21/Q4(b)(ii)
+
+[共用条件 · QP 12, 13]
+4 Iodine is used in many inorganic and organic reactions.
+(b) Iodoalkanes contain carbon-iodine bonds.
+The simplest iodoalkane is CH₃I.
+
+[QP 13]
+(ii) 1,2‑diiodoethane, CH₂ICH₂I, can be made by bubbling ethene into liquid iodine.
+Fully name the type of mechanism shown in this reaction.
+… [1]
+
+[P2 评分标准 · MS 11]
+4(b)(ii) Electrophilic addition 〔1〕
+
+页图  pages/w20_23/qp12.png  pages/w20_23/qp13.png  pages/w20_23/ms11.png
+
+────────────────────────────────────────────────────────────────────
+w20_23/Q4(c)(i)  |  9701/23 O/N 2020 Q4(c)(i)  |  1 分
+考纲  13.1
+考法  最长链四碳，命名2-碘-2-甲基丁烷
+同题  w20_21/Q4(c)(i)
+
+[共用条件 · QP 12, 13]
+4 Iodine is used in many inorganic and organic reactions.
+(c) J reacts with NaOH, forming different products dependent on the conditions used.
+J
+I
+
+[QP 13]
+(i) Name J.
+… [1]
+
+[P2 评分标准 · MS 11]
+4(c)(i) 2(-)iodo(-)2(-)methylbutane 〔1〕
+
+页图  pages/w20_23/qp12.png  pages/w20_23/qp13.png  pages/w20_23/ms11.png
+
+────────────────────────────────────────────────────────────────────
+w20_23/Q4(c)(ii)  |  9701/23 O/N 2020 Q4(c)(ii)  |  1 分
+考纲  15.1
+考法  水溶液氢氧根取代碘属亲核取代
+同题  w20_21/Q4(c)(ii)
+
+[共用条件 · QP 12, 13]
+4 Iodine is used in many inorganic and organic reactions.
+(c) J reacts with NaOH, forming different products dependent on the conditions used.
+J
+I
+
+[QP 13]
+(ii) J reacts with NaOH(aq) to form K.
+K
+OH
+Fully name the mechanism of the reaction of J with NaOH(aq) to form K.
+… [1]
+
+[P2 评分标准 · MS 11]
+4(c)(ii) Nucleophilic substitution / SN 〔1〕
+
+页图  pages/w20_23/qp12.png  pages/w20_23/qp13.png  pages/w20_23/ms11.png
+
+────────────────────────────────────────────────────────────────────
+w20_23/Q4(c)(iii)  |  9701/23 O/N 2020 Q4(c)(iii)  |  1 分
+考纲  15.1 · 13.4
+考法  另一类邻位氢消去形成端烯，结构为CH₂=C(CH₃)CH₂CH₃。
+同题  w20_21/Q4(c)(iii)
+
+[共用条件 · QP 12, 13]
+4 Iodine is used in many inorganic and organic reactions.
+(c) J reacts with NaOH, forming different products dependent on the conditions used.
+J
+I
+
+[QP 14]
+(iii) J reacts with NaOH dissolved in ethanol to form a mixture of two alkenes, L and M.
+Alkene L is shown.
+J M
+L
+I NaOH
+in ethanol
+and
+In the box provided, draw the structure of M. [1]
+
+[P2 评分标准 · MS 11]
+4(c)(iii) 〔1〕
+[答案为图示，见下方 MS 页图。]
+
+页图  pages/w20_23/qp12.png  pages/w20_23/qp13.png  pages/w20_23/qp14.png  pages/w20_23/ms11.png
+
+────────────────────────────────────────────────────────────────────
+w20_23/Q4(c)(iv)  |  9701/23 O/N 2020 Q4(c)(iv)  |  1 分
+考纲  13.4
+考法  双键同碳连两甲基无顺反
+同题  w20_21/Q4(c)(iv)
+
+[共用条件 · QP 12, 13]
+4 Iodine is used in many inorganic and organic reactions.
+(c) J reacts with NaOH, forming different products dependent on the conditions used.
+J
+I
+
+[QP 14]
+(iv) Explain why L does not show geometrical (cis-trans) isomerism.
+… [1]
+
+[P2 评分标准 · MS 11]
+4(c)(iv) (L has) two identical / two methyl groups attached to one end / one carbon of the C=C / double bond 〔1〕
+
+页图  pages/w20_23/qp12.png  pages/w20_23/qp13.png  pages/w20_23/qp14.png  pages/w20_23/ms11.png
+
+────────────────────────────────────────────────────────────────────
+w20_23/Q4(c)(v)  |  9701/23 O/N 2020 Q4(c)(v)  |  1 分
+考纲  14.2
+考法  烯烃强氧化断裂成乙酸
+同题  w20_21/Q4(c)(v)
+
+[共用条件 · QP 12, 13]
+4 Iodine is used in many inorganic and organic reactions.
+(c) J reacts with NaOH, forming different products dependent on the conditions used.
+J
+I
+
+[QP 14]
+(v) L reacts with hot concentrated acidified KMnO₄(aq) to form propanone and one other
+organic product.
+Identify the other organic product.
+… [1]
+
+[P2 评分标准 · MS 11]
+4(c)(v) ethanoic acid / CH3COOH 〔1〕
+
+页图  pages/w20_23/qp12.png  pages/w20_23/qp13.png  pages/w20_23/qp14.png  pages/w20_23/ms11.png
+
+────────────────────────────────────────────────────────────────────
+w20_23/Q4(c)(vi)  |  9701/23 O/N 2020 Q4(c)(vi)  |  2 分
+考纲  17.1
+考法  丙酮消耗三碘四氢氧根，生成碘仿乙酸根三碘离子三水
+同题  w20_21/Q4(c)(vi)
+
+[共用条件 · QP 12, 13]
+4 Iodine is used in many inorganic and organic reactions.
+(c) J reacts with NaOH, forming different products dependent on the conditions used.
+J
+I
+
+[QP 14]
+(vi) Propanone reacts with excess alkaline aqueous iodine.
+Complete and balance the equation for this reaction.
+CH₃COCH₃ + … I₂ + … OH⁻ … CH₃COO⁻ + … H₂O + … I⁻ + …
+[2]
+
+[P2 评分标准 · MS 11]
+4(c)(vi) CH3COCH3 + 3I2 + 4OH⁻ → (1)CH3COO⁻+ 3H2O + 3I⁻ + CHI3 〔2〕
+M1: correctly balanced
+M2: CHI3 product
+
+页图  pages/w20_23/qp12.png  pages/w20_23/qp13.png  pages/w20_23/qp14.png  pages/w20_23/ms11.png
+
+────────────────────────────────────────────────────────────────────
+w20_23/Q4(c)(vii)  |  9701/23 O/N 2020 Q4(c)(vii)  |  1 分
+考纲  17.1
+考法  碘仿试验记录黄色固体析出
+同题  w20_21/Q4(c)(vii)
+
+[共用条件 · QP 12, 13]
+4 Iodine is used in many inorganic and organic reactions.
+(c) J reacts with NaOH, forming different products dependent on the conditions used.
+J
+I
+
+[QP 14]
+(vii) State one observation that can be made in the reaction in (c)(vi).
+… [1]
+
+[P2 评分标准 · MS 11]
+4(c)(vii) yellow ppt / yellow solid 〔1〕
+
+页图  pages/w20_23/qp12.png  pages/w20_23/qp13.png  pages/w20_23/qp14.png  pages/w20_23/ms11.png

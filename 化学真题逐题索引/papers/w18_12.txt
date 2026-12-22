@@ -1,0 +1,808 @@
+9701/12 O/N 2018  |  P1  |  40 marks on QP
+QP  pdf/9701_w18_qp_12.pdf
+MS  pdf/9701_w18_ms_12.pdf
+题卷与 MS 由 PDF 文本层转写。结构式、弯箭头、上下标、分式、图谱及表格位置请核对页图。
+页码从 1 开始。页图路径相对索引根目录。〔数字〕为 MS 分值栏，题面分数保留原印刷值。
+
+────────────────────────────────────────────────────────────────────
+w18_12/Q1  |  9701/12 O/N 2018 Q1  |  1 分
+考纲  5.1
+考法  酸碱中和反应焓变为负值
+
+[QP 2]
+1 Which statement about enthalpy changes is correct?
+A Enthalpy changes of atomisation are always negative.
+B Enthalpy changes of combustion are always positive.
+C Enthalpy changes of formation are always positive.
+D Enthalpy changes of neutralisation are always negative.
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/w18_12/qp02.png  pages/w18_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w18_12/Q2  |  9701/12 O/N 2018 Q2  |  1 分
+考纲  1.1
+考法  氘负离子偏转与质子反向角度减半
+
+[QP 2]
+2 Beams of charged particles are deflected by an electrical field. The angle of deflection of a
+particle is proportional to its charge/mass ratio.
+In an experiment protons are deflected by an angle of +15°. In another experiment under identical
+conditions ²H⁻ ions are deflected by an angle of Y°.
+What is the value of Y?
+A –30.0 B –7.5 C +7.5 D +30.0
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/w18_12/qp02.png  pages/w18_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w18_12/Q3  |  9701/12 O/N 2018 Q3  |  1 分
+考纲  1.1
+考法  铷失电子缩小溴得电子增大
+
+[QP 2]
+3 Rubidium and bromine form ions that are isoelectronic. Each ion has 36 electrons.
+Which row is correct?
+rubidium radii bromine
+/bromide radii
+A atomic < ionic atomic < ionic
+B atomic < ionic atomic > ionic
+C atomic > ionic atomic < ionic
+D atomic > ionic atomic > ionic
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/w18_12/qp02.png  pages/w18_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w18_12/Q4  |  9701/12 O/N 2018 Q4  |  1 分
+考纲  3.5
+考法  乙烯二氧化碳水各自全部原子共面
+
+[QP 2]
+4 In which set do all the molecules have all their atoms arranged in one plane?
+A AlCl3, BF3, PH3
+B AlCl3, CO2, NH3
+C BF3, C2H4, C3H6
+D C2H4, CO2, H2O
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/w18_12/qp02.png  pages/w18_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w18_12/Q5  |  9701/12 O/N 2018 Q5  |  1 分
+考纲  4.1
+考法  两瓶气体连通后按总体积算压强
+
+[QP 3]
+5 Flask X contains 5dm³ of helium at 12kPa pressure and flask Y contains 10dm³ of neon at 6kPa
+pressure.
+If the flasks are connected at constant temperature, what is the final pressure?
+A 8kPa B 9kPa C 10kPa D 11kPa
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/w18_12/qp03.png  pages/w18_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w18_12/Q6  |  9701/12 O/N 2018 Q6  |  1 分
+考纲  2.4
+考法  金属氧化由耗氧量和质量辨钙
+
+[QP 3]
+6 Exactly 1.00g of a metallic element reacts completely with 300cm³ of oxygen at 298K and 1atm
+pressure to form an oxide which contains O²⁻ ions.
+The volume of one mole of gas at this temperature and pressure is 24.0dm³.
+What could be the identity of the metal?
+A calcium
+B magnesium
+C potassium
+D sodium
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/w18_12/qp03.png  pages/w18_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w18_12/Q7  |  9701/12 O/N 2018 Q7  |  1 分
+考纲  5.2
+考法  乙醇燃烧焓按二碳三水生成焓求差
+
+[QP 3]
+7 Ethanol is increasingly being used as a fuel for cars.
+The standard enthalpy change of formation of carbon dioxide is –393kJmol⁻¹.
+The standard enthalpy change of formation of water is –286kJmol⁻¹.
+The standard enthalpy change of formation of ethanol is –277kJmol⁻¹.
+What is the standard enthalpy change of combustion of ethanol?
+A –1921kJmol⁻¹
+B –1367kJmol⁻¹
+C –956kJmol⁻¹
+D –402kJmol⁻¹
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/w18_12/qp03.png  pages/w18_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w18_12/Q8  |  9701/12 O/N 2018 Q8  |  1 分
+考纲  6.1
+考法  偏钒酸铵转化过程中钒保持原价
+
+[QP 3]
+8 Ammonium metavanadate, NH4VO3, can be used to make a solution containing VO2Cl, which
+contains chloride ions.
+What is the change in the oxidation number of vanadium in this reaction?
+A –1 B 0 C +1 D +2
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/w18_12/qp03.png  pages/w18_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w18_12/Q9  |  9701/12 O/N 2018 Q9  |  1 分
+考纲  7.1
+考法  比较两温度分压常数推正反应放热
+
+[QP 4]
+9 In this question, all pressures are measured in atm.
+The equation represents the equilibrium between three gaseous substances X, Y and Z.
+X + 3Y 2Z
+At temperature T1, the numerical value of Kp, the equilibrium constant, is 2.
+At a higher temperature T2, the partial pressures at equilibrium are as shown.
+X Y Z
+2 3 5
+Which row is correct?
+the numerical the forward
+value of Kp at T2 reaction is
+A 54/25 endothermic
+B 54/25 exothermic
+C 25/54 endothermic
+D 25/54 exothermic
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/w18_12/qp04.png  pages/w18_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w18_12/Q10  |  9701/12 O/N 2018 Q10  |  1 分
+考纲  8.3
+考法  催化剂使较低能量碰撞也能有效
+
+[QP 4]
+10 In a chemical system the particles involved have a range of energies. This can be shown on a
+graph called the Boltzmann distribution.
+Which statement correctly explains the effect of a catalyst on the particles in a chemical system?
+A A catalyst enables particles with a lower energy to collide successfully.
+B A catalyst increases the number of particles with higher energies.
+C A catalyst increases the number of particles with the most probable energy value.
+D A catalyst increases the value of the most probable particle energy.
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/w18_12/qp04.png  pages/w18_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w18_12/Q11  |  9701/12 O/N 2018 Q11  |  1 分
+考纲  7.1
+考法  合成氨升温减产催化剂不影响平衡产率
+
+[QP 5]
+11 Nitrogen and hydrogen can react together to form ammonia.
+The formation of ammonia is exothermic.
+The rate and yield of the reaction can be altered by changing the conditions under which the
+reaction is carried out.
+Which row shows the effects of adding iron to the mixture and increasing the temperature?
+adding iron increasing the temperature
+A has no effect on the equilibrium yield reduces the equilibrium yield
+B increases the equilibrium yield increases the equilibrium yield
+C increases the equilibrium yield increases the rate
+D increases the rate has no effect on the equilibrium yield
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/w18_12/qp05.png  pages/w18_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w18_12/Q12  |  9701/12 O/N 2018 Q12  |  1 分
+考纲  9.1
+考法  磷至氩按粒子原子数解释熔点
+
+[QP 5]
+12 The melting points of the Period 3 elements phosphorus to argon are shown in the table.
+element P S Cl Ar
+mp/K 317 392 172 84
+Which factor explains the changes in melting points from phosphorus to argon?
+A the changes in electronegativity from phosphorus to argon
+B the changes in first ionisation energy from phosphorus to argon
+C the increase in the number of electrons in each atom from phosphorus to argon
+D the number of atoms in each molecule of the element from phosphorus to argon
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/w18_12/qp05.png  pages/w18_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w18_12/Q13  |  9701/12 O/N 2018 Q13  |  1 分
+考纲  9.2
+考法  四氯化硅水解同时有白雾和沉淀
+
+[QP 5]
+13 Which observations are made when a sample of silicon chloride, SiCl4, is added to a beaker of
+water?
+A No visible change is observed.
+B Steamy fumes and a precipitate are both observed.
+C The appearance of a precipitate is the only observation.
+D The appearance of steamy fumes is the only observation.
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/w18_12/qp05.png  pages/w18_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w18_12/Q14  |  9701/12 O/N 2018 Q14  |  1 分
+考纲  10.1
+考法  二族硝酸盐热解定量反推钙
+
+[QP 6]
+14 A 4.00g sample of an anhydrous Group 2 metal nitrate is heated strongly until there is no further
+change. A solid residue of mass 1.37g is formed.
+Which metal is present?
+A barium
+B calcium
+C magnesium
+D strontium
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/w18_12/qp06.png  pages/w18_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w18_12/Q15  |  9701/12 O/N 2018 Q15  |  1 分
+考纲  10.1
+考法  镁较钡电离能高与水反应慢
+
+[QP 6]
+15 In which row are all statements comparing magnesium and barium correct?
+fourth ionisation energy reaction with water
+magnesium barium magnesium barium
+A higher lower faster slower
+B higher lower slower faster
+C lower higher faster slower
+D lower higher slower faster
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/w18_12/qp06.png  pages/w18_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w18_12/Q16  |  9701/12 O/N 2018 Q16  |  1 分
+考纲  11.2
+考法  等量氯气氢气爆炸仅生成氯化氢
+
+[QP 6]
+16 Which statement about the halogens is correct?
+A Iodine cannot behave as an oxidising agent.
+B The volatility of the elements increases from chlorine to iodine because of the increase in
+molecular size down the group.
+C When an equimolar mixture of chlorine and hydrogen is exploded, only one product is
+formed.
+D When concentrated sulfuric acid is added to solid sodium bromide, hydrogen sulfide is one of
+the products.
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/w18_12/qp06.png  pages/w18_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w18_12/Q17  |  9701/12 O/N 2018 Q17  |  1 分
+考纲  11.4
+考法  冷热碱两种含氧氯盐价态差四
+
+[QP 6]
+17 Chlorine reacts with both hot and cold sodium hydroxide to form products containing chlorine.
+Cold sodium hydroxide forms sodium chlorate(X) and hot sodium hydroxide forms sodium
+chlorate(Y). X and Y are oxidation numbers.
+Which equation is correct?
+A Y = X – 6 B Y = X – 4 C Y = X + 4 D Y = X + 6
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/w18_12/qp06.png  pages/w18_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w18_12/Q18  |  9701/12 O/N 2018 Q18  |  1 分
+考纲  12.1
+考法  哈伯法氨气能中和接触法硫酸
+
+[QP 7]
+18 The product of the Contact process is Z.
+Which reaction or process leads to the formation of a gas that can neutralise an aqueous solution
+of Z?
+A atmospheric lightning
+B combustion of fuel in an internal combustion engine
+C the Haber process
+D thermal decomposition of Group 2 nitrates
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/w18_12/qp07.png  pages/w18_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w18_12/Q19  |  9701/12 O/N 2018 Q19  |  1 分
+考纲  2.3
+考法  氰酸铵变尿素由守恒反推氰酸根
+
+[QP 7]
+19 If ammonium cyanate is heated in the absence of air, the only product of the reaction is urea,
+CO(NH2)2. No other products are formed in the reaction.
+What is the formula of the cyanate ion present in ammonium cyanate?
+A CON2⁻ B CON2²⁻ C OCN⁻ D OCN²⁻
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/w18_12/qp07.png  pages/w18_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w18_12/Q20  |  9701/12 O/N 2018 Q20  |  1 分
+考纲  13.4
+考法  戊烷三种骨架排除反向书写重复
+
+[QP 7]
+20 There are three structural isomers with the formula C5H12.
+Which formulae correctly represent these three structural isomers?
+A CH3CH2CH2CH2CH3 CH3CH(CH3)CH2CH3 C(CH3)4
+B CH3CH2CH2CH2CH3 CH3CH(CH3)CH2CH3 CH3CH2CH(CH3)CH3
+C
+D
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/w18_12/qp07.png  pages/w18_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w18_12/Q21  |  9701/12 O/N 2018 Q21  |  1 分
+考纲  13.3
+考法  不饱和酯补齐氢后重键只计一根σ键
+
+[QP 7]
+21 The diagram shows a molecule that has σ bonds and π bonds.
+O
+CH₂ CH CH₂ C O CH₂ CH CH₂
+How many σ bonds are present in this molecule?
+A 15 B 17 C 18 D 21
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/w18_12/qp07.png  pages/w18_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w18_12/Q22  |  9701/12 O/N 2018 Q22  |  1 分
+考纲  20.1 · 14.2
+考法  乙烯易冷氧化聚乙烯失去双键
+
+[QP 8]
+22 Polyethene is made by the polymerisation of ethene.
+Which statement is correct?
+A The monomer and the polymer have different empirical formulae.
+B The monomer can be oxidised without heat whereas the polymer cannot.
+C The monomer can be used as a fuel whereas the polymer cannot.
+D The monomer has greater van der Waals’ forces than the polymer.
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/w18_12/qp08.png  pages/w18_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w18_12/Q23  |  9701/12 O/N 2018 Q23  |  1 分
+考纲  15.1 · 14.2
+考法  氯代烯烃水碱取代溴化氢亲电加成
+
+[QP 8]
+23 Compound P reacts separately with KOH(aq) and HBr.
+CH2CHCH2CH2Cl
+compound P
+What are the mechanisms of these two reactions?
+KOH (aq) HBr
+A nucleophilic addition electrophilic addition
+B nucleophilic addition free radical substitution
+C nucleophilic substitution electrophilic addition
+D nucleophilic substitution free radical substitution
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/w18_12/qp08.png  pages/w18_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w18_12/Q24  |  9701/12 O/N 2018 Q24  |  1 分
+考纲  14.2
+考法  不饱和酯冷稀氧化成邻二醇保留酯
+
+[QP 9]
+24 Which statement about compound Q is correct?
+CH₃C CHCH₂CH₃
+CO₂CH₃
+Q
+H CH₃
+A It could be polymerised to give a polymer with the repeat unit C C .
+CO₂CH₃ CH₂CH₃
+Cl Cl
+B It reacts with chlorine by a free radical mechanism to give CH₃CH C CH CH₃ .
+CO₂CH₃ H
+OH OH
+C It reacts with cold, dilute acidified manganate(VII) to give CH₃C C CH₂CH₃ .
+CO₂CH₃ H
+Br Br
+D It reacts with bromine via a free radical mechanism to give CH₃ C C CH₂CH₃ .
+CO₂CH₃ H
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/w18_12/qp09.png  pages/w18_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w18_12/Q25  |  9701/12 O/N 2018 Q25  |  1 分
+考纲  15.1
+考法  新戊基溴邻碳无氢不能消去
+
+[QP 9]
+25 A halogenoalkane has the molecular formula C5H11Br. The halogenoalkane does not form an
+alkene when treated with ethanolic sodium hydroxide.
+What could be the halogenoalkane?
+A 1-bromo-2-methylbutane
+B 2-bromo-2-methylbutane
+C 3-bromopentane
+D bromodimethylpropane
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/w18_12/qp09.png  pages/w18_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w18_12/Q26  |  9701/12 O/N 2018 Q26  |  1 分
+考纲  16.1 · 18.2 · 3.6
+考法  异丙醇氧化沸点下降且能与乙酸酯化
+
+[QP 10]
+26 The reactions of four organic compounds are given in the table.
+Which compound could be propan-2-ol?
+reagent/observations
+when oxidised with Cr2O7²⁻/H⁺, gives when added to ethanoic acid, and a
+an organic product with a boiling point few drops of conc. H2SO4, gives a
+greater than the original compound sweet-smelling compound
+A no no
+B no yes
+C yes no
+D yes yes
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/w18_12/qp10.png  pages/w18_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w18_12/Q27  |  9701/12 O/N 2018 Q27  |  1 分
+考纲  17.1 · 2.3
+考法  最简式与羰基氧化试验反推丁二醛
+
+[QP 10]
+27 Compound X has the empirical formula C2H3O.
+Compound X reacts with 2,4-dinitrophenylhydrazine reagent to give an orange precipitate and
+also decolourises warmed acidified potassium manganate(VII) solution.
+What could be the identity of X?
+A B
+O H H O H O H
+C C C C H C C C C H
+H H H H H O H
+C D
+HO O O H H H H O
+H C H
+C C C C C C
+H C C C
+HO H H H H H
+H H
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/w18_12/qp10.png  pages/w18_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w18_12/Q28  |  9701/12 O/N 2018 Q28  |  1 分
+考纲  18.2
+考法  碱解得甲醇乙酸钠反推乙酸甲酯
+
+[QP 10]
+28 Compound Y gives methanol and sodium ethanoate on treatment with aqueous sodium
+hydroxide.
+What is the structure of Y?
+A CH3CO2CH3
+B HCO2C2H5
+C HO2CCH2CHO
+D HOCH2CH2COOH
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/w18_12/qp10.png  pages/w18_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w18_12/Q29  |  9701/12 O/N 2018 Q29  |  1 分
+考纲  14.2
+考法  端丁烯强氧化断裂得丙酸
+
+[QP 11]
+29 Which compound can be used to make propanoic acid by treatment with a single reagent?
+A CH2=CHCH2CH3
+B CH3CH2CH2CN
+C CH3CH(OH)CN
+D CH3CH(OH)CH3
+
+[P1 官方答案 · MS 3]
+A
+
+页图  pages/w18_12/qp11.png  pages/w18_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w18_12/Q30  |  9701/12 O/N 2018 Q30  |  1 分
+考纲  22.1
+考法  强羟基宽峰无羰基峰辨认甘油
+
+[QP 11]
+30 The infra-red spectrum of compound L is shown.
+100
+transmittance
+%
+50
+0
+4000 3000 2000 1500 1000 500
+wavenumber/cm⁻¹
+What could be the structure of L?
+A HOCH2COCH2OH
+B HOCH2CH(OH)CHO
+C HOCH2CH(OH)CH2OH
+D HOCH2CH2COOH
+
+[P1 官方答案 · MS 3]
+C
+
+页图  pages/w18_12/qp11.png  pages/w18_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w18_12/Q31  |  9701/12 O/N 2018 Q31  |  1 分
+考纲  2.4
+考法  锌耗双倍盐酸生成等摩尔氢气
+
+[共用条件 · QP 12]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 12]
+31 Zinc reacts with hydrochloric acid according to the following equation.
+Zn + 2HCl → ZnCl2 + H2
+Which statements are correct?
+1 A 3.27g sample of zinc reacts with an excess of hydrochloric acid to give 0.0500mol of zinc
+chloride.
+2 A 6.54g sample of zinc reacts completely with exactly 100cm³ of 1.00moldm⁻³ hydrochloric
+acid.
+3 A 13.08g sample of zinc reacts with an excess of hydrochloric acid to give 9.60dm³ of
+hydrogen, measured at room conditions.
+
+[P1 官方答案 · MS 3]
+D
+
+页图  pages/w18_12/qp12.png  pages/w18_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w18_12/Q32  |  9701/12 O/N 2018 Q32  |  1 分
+考纲  11.1
+考法  碘熔点高源于分子间色散力更强
+
+[共用条件 · QP 12]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 12]
+32 The melting point of chlorine is lower than the melting point of iodine.
+Which statements help to explain this difference?
+1 Iodine has more electrons than chlorine and so has stronger van der Waals’ forces.
+2 An iodine molecule is more polar than a chlorine molecule.
+3 The covalent bonds between iodine atoms are stronger than the covalent bonds between
+chlorine atoms.
+
+[P1 官方答案 · MS 3]
+D
+
+页图  pages/w18_12/qp12.png  pages/w18_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w18_12/Q33  |  9701/12 O/N 2018 Q33  |  1 分
+考纲  6.1
+考法  亚铁升三价同时重铬酸根还原到三价
+
+[共用条件 · QP 12]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 13]
+33 Aqueous iron(II) sulfate can take part in redox reactions.
+6FeSO4 + 7H2SO4 + Na2Cr2O7 → 3Fe2(SO4)3 + Cr2(SO4)3 + Na2SO4 + 7H2O
+Which redox changes occur during this reaction?
+1 Fe(II) is oxidised to Fe(III).
+2 Cr(VI) is reduced to Cr(III).
+3 Oxygen is reduced to water.
+
+[P1 官方答案 · MS 3]
+B
+
+页图  pages/w18_12/qp12.png  pages/w18_12/qp13.png  pages/w18_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w18_12/Q34  |  9701/12 O/N 2018 Q34  |  1 分
+考纲  7.1
+考法  氨氧化放热降温利于一氧化氮生成
+
+[共用条件 · QP 12]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 13]
+34 The equation represents an equilibrium.
+4NH3(g) + 5O2(g) 4NO(g) + 6H2O(g) ∆H = –900kJmol⁻¹
+What would increase the concentration of NO at equilibrium?
+1 a reduction in the reaction temperature
+2 the use of a suitable catalyst
+3 an increase in the total pressure
+
+[P1 官方答案 · MS 3]
+D
+
+页图  pages/w18_12/qp12.png  pages/w18_12/qp13.png  pages/w18_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w18_12/Q35  |  9701/12 O/N 2018 Q35  |  1 分
+考纲  9.2
+考法  二聚氯化铝入水显酸每分子含两个铝
+
+[共用条件 · QP 12]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 13]
+35 A sample containing xmol of Al2Cl6 is dissolved in water to give solution W.
+In order to precipitate all of the aluminium as its hydroxide, ymol of sodium hydroxide are
+required.
+More of the alkali is added to re-dissolve the precipitate, giving solution Z.
+Which statements are correct?
+1 the initial pH of solution W is below 7
+2 y = 3x
+3 Z contains xmol of aluminium
+
+[P1 官方答案 · MS 3]
+D
+
+页图  pages/w18_12/qp12.png  pages/w18_12/qp13.png  pages/w18_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w18_12/Q36  |  9701/12 O/N 2018 Q36  |  1 分
+考纲  10.1
+考法  氢氧化钙溶液呈碱性能提高土壤酸碱值
+
+[共用条件 · QP 12]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 13]
+36 Which statements concerning calcium hydroxide are correct?
+1 It is less soluble in water than strontium hydroxide.
+2 When it is added to water an alkaline solution is formed.
+3 It is used in agriculture to lower soil pH.
+
+[P1 官方答案 · MS 3]
+B
+
+页图  pages/w18_12/qp12.png  pages/w18_12/qp13.png  pages/w18_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w18_12/Q37  |  9701/12 O/N 2018 Q37  |  1 分
+考纲  14.2
+考法  三种溴丙烯加溴检查产物两端是否相同
+
+[共用条件 · QP 12]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 13]
+37 Which bromopropenes would react with cold bromine in the dark to form a product containing a
+chiral carbon atom?
+1 CHBr=CHCH3
+2 CH2=CHCH2Br
+3 CH2=CBrCH3
+
+[P1 官方答案 · MS 3]
+D
+
+页图  pages/w18_12/qp12.png  pages/w18_12/qp13.png  pages/w18_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w18_12/Q38  |  9701/12 O/N 2018 Q38  |  1 分
+考纲  15.1
+考法  烷基诱导稳定碳正离子中间体
+
+[共用条件 · QP 14]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 14]
+38 Halogenoalkanes can undergo reaction with hydroxide ions.
+RBr + OH⁻ → ROH + Br⁻
+The reaction of some halogenoalkanes proceeds by the SN1 mechanism.
+Which statements about the SN1 mechanism are correct?
+1 A carbocation is formed which is stabilised by the inductive effect of the alkyl groups present.
+2 Only tertiary halogenoalkanes are hydrolysed in this way.
+3 The intermediate formed includes a carbon atom with five bonds attached to it.
+
+[P1 官方答案 · MS 3]
+D
+
+页图  pages/w18_12/qp14.png  pages/w18_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w18_12/Q39  |  9701/12 O/N 2018 Q39  |  1 分
+考纲  16.1 · 13.4
+考法  支链手性伯醇可氧化成醛和氯代
+
+[共用条件 · QP 14]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 14]
+39 Which statements about 2-methylbutan-1-ol are correct?
+1 It can give HCl(g) on reaction with PCl5.
+2 It can be oxidised to give an aldehyde.
+3 It displays optical isomerism.
+
+[P1 官方答案 · MS 3]
+A
+
+页图  pages/w18_12/qp14.png  pages/w18_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w18_12/Q40  |  9701/12 O/N 2018 Q40  |  1 分
+考纲  17.1
+考法  顺式己烯醛能被还原也给斐林阳性
+
+[共用条件 · QP 14]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 14]
+40 The compound cis-hex-3-enal is responsible for the characteristic smell of cut grass.
+O
+cis-hex-3-enal
+Which reagents will react with cis-hex-3-enal?
+1 sodium
+2 sodium borohydride
+3 Fehling’s reagent
+
+[P1 官方答案 · MS 3]
+C
+
+页图  pages/w18_12/qp14.png  pages/w18_12/ms03.png

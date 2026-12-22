@@ -1,0 +1,822 @@
+9701/12 M/J 2019  |  P1  |  40 marks on QP
+QP  pdf/9701_s19_qp_12.pdf
+MS  pdf/9701_s19_ms_12.pdf
+题卷与 MS 由 PDF 文本层转写。结构式、弯箭头、上下标、分式、图谱及表格位置请核对页图。
+页码从 1 开始。页图路径相对索引根目录。〔数字〕为 MS 分值栏，题面分数保留原印刷值。
+
+────────────────────────────────────────────────────────────────────
+s19_12/Q1  |  9701/12 M/J 2019 Q1  |  1 分
+考纲  8.2
+考法  活化能右侧面积代表能量足够的分子
+
+[QP 2]
+1 The Boltzmann distribution of molecular energies in a sample of aqueous hydrogen peroxide at
+room temperature is shown.
+molecules
+proportion of with sufficient
+molecules with energy to react
+energy, E
+0
+0 molecular energy, E
+Which diagram shows the Boltzmann distribution of molecular energies of aqueous hydrogen
+peroxide maintained at room temperature when a catalyst, manganese(IV) oxide, is added?
+A B
+molecules
+proportion of molecules proportion of with sufficient
+molecules with with sufficient molecules with energy to react
+energy, E energy to react energy, E
+0 0
+0 molecular energy, E 0 molecular energy, E
+C D
+molecules molecules
+with sufficient with sufficient
+proportion of energy to react proportion of energy to react
+molecules with molecules with
+energy, E energy, E
+0 0
+0 molecular energy, E 0 molecular energy, E
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s19_12/qp02.png  pages/s19_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s19_12/Q2  |  9701/12 M/J 2019 Q2  |  1 分
+考纲  22.2
+考法  氧三同位素组成双原子峰重合后五种
+
+[QP 2]
+2 Oxygen has three stable isotopes, ¹⁶O, ¹⁷O and ¹⁸O. All three isotopes are present in a sample of
+oxygen gas, O2, which was analysed using a mass spectrometer.
+How many peaks associated with the O2⁺ ion would be expected?
+A 3 B 5 C 6 D 9
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s19_12/qp02.png  pages/s19_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s19_12/Q3  |  9701/12 M/J 2019 Q3  |  1 分
+考纲  1.4
+考法  连续电离能突跃辨镁氯再配化学式
+
+[QP 3]
+3 The first eight successive ionisation energies for two elements of Period 3 of the Periodic Table
+are shown in the graphs.
+ionisation ionisation
+energy energy
+0 1 2 3 4 5 6 7 8 0 1 2 3 4 5 6 7 8
+electron removed electron removed
+What is the formula of the ionic compound formed from these elements?
+A MgCl2 B CaBr2 C Na2S D K2Se
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s19_12/qp03.png  pages/s19_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s19_12/Q4  |  9701/12 M/J 2019 Q4  |  1 分
+考纲  3.4
+考法  乙烯碳碳σ键由杂化轨道头碰头重叠
+
+[QP 3]
+4 A σ bond is made between two carbon atoms in a molecule of ethene.
+Which diagram shows the orbital overlap that occurs to form this bond?
+A B C D
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s19_12/qp03.png  pages/s19_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s19_12/Q5  |  9701/12 M/J 2019 Q5  |  1 分
+考纲  4.2
+考法  高熔点且熔融导电辨离子晶体
+
+[QP 3]
+5 The table shows some properties of four substances.
+Which substance could be potassium iodide?
+melting point electrical conductivity
+of solid/°C when molten
+A –66 poor
+B –39 good
+C 680 good
+D 1600 poor
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s19_12/qp03.png  pages/s19_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s19_12/Q6  |  9701/12 M/J 2019 Q6  |  1 分
+考纲  4.1
+考法  气相反应先扣限量物再求终压
+
+[QP 4]
+6 X, Y and Z are all gases that behave ideally and react according to the equation shown.
+X(g) + 2Y(g) → 2Z(g)
+When 3.0mol of X and 3.0mol of Y are placed inside a container with a volume of 1.0dm³, they
+react to form the maximum amount of Z.
+The final temperature of the reaction vessel is 120°C.
+What is the final pressure inside the reaction vessel?
+A 4.49 × 10⁶Pa
+B 9.80 × 10⁶Pa
+C 1.47 × 10⁷Pa
+D 1.96 × 10⁷Pa
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s19_12/qp04.png  pages/s19_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s19_12/Q7  |  9701/12 M/J 2019 Q7  |  1 分
+考纲  4.2
+考法  富勒烯与碘都是简单分子晶体
+
+[QP 4]
+7 Which pair of substances are both simple molecular?
+A C60 and graphene
+B C60 and iodine
+C graphene and graphite
+D graphite and iodine
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s19_12/qp04.png  pages/s19_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s19_12/Q8  |  9701/12 M/J 2019 Q8  |  1 分
+考纲  8.2
+考法  正向焓取终始差逆活化能从产物量
+
+[QP 4]
+8 A reaction pathway diagram is shown.
+M N
+reactants
+energy O P
+K L
+products
+progress of reaction
+Which row is correct?
+enthalpy change of activation energy of
+the forward reaction the reverse reaction
+A K M
+B K O
+C L O
+D P M
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s19_12/qp04.png  pages/s19_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s19_12/Q9  |  9701/12 M/J 2019 Q9  |  1 分
+考纲  6.1
+考法  两种氯酸产物一比五反推二氧化氯
+
+[QP 5]
+9 X is either chlorine or an oxide of chlorine.
+X reacts with water, under suitable conditions, to form the two acids HCl and HClO3 in the mole
+ratio of 1 (HCl):5 (HClO3).
+What could be X?
+A Cl2 B Cl2O C ClO2 D Cl2O7
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s19_12/qp05.png  pages/s19_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s19_12/Q10  |  9701/12 M/J 2019 Q10  |  1 分
+考纲  7.1
+考法  乙酸乙酯水解由平衡常数反推剩余酯
+
+[QP 5]
+10 Ethyl ethanoate undergoes the following reaction.
+CH3CO2C2H5 + H2O C2H5OH + CH3CO2H Kc = 0.27
+Equal amounts of ethanoic acid and ethanol were mixed together and allowed to reach
+equilibrium.
+At equilibrium, the concentrations of both ethanoic acid and ethanol were 0.42moldm⁻³.
+What is the concentration of ethyl ethanoate at equilibrium?
+A 0.22moldm⁻³
+B 0.65moldm⁻³
+C 0.81moldm⁻³
+D 1.54moldm⁻³
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s19_12/qp05.png  pages/s19_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s19_12/Q11  |  9701/12 M/J 2019 Q11  |  1 分
+考纲  8.3
+考法  接触法固态钒氧化物催化气相氧化
+
+[QP 5]
+11 Which row is an example of heterogeneous catalysis?
+reaction catalyst
+A esterification sulfuric acid
+B the Contact process divanadium pentoxide
+C destruction of the ozone layer chlorine radicals
+D atmospheric formation of sulfur trioxide nitrogen dioxide
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s19_12/qp05.png  pages/s19_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s19_12/Q12  |  9701/12 M/J 2019 Q12  |  1 分
+考纲  9.3
+考法  易氧化且氧化物遇水强酸定位磷
+
+[QP 5]
+12 Element Q readily oxidises in air. The oxide produced reacts with water to form a solution of very
+low pH.
+Where could element Q be found in the Periodic Table?
+period group
+A 2 1
+B 2 14
+C 3 14
+D 3 15
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s19_12/qp05.png  pages/s19_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s19_12/Q13  |  9701/12 M/J 2019 Q13  |  1 分
+考纲  1.3
+考法  镁硫氯氩首次电离均移去成对电子之一
+
+[QP 6]
+13 The eight elements sodium to argon are in the same period of the Periodic Table.
+The equation corresponding to the first ionisation energy is shown.
+X(g) → X⁺(g) + e⁻
+For which of these eight elements is the electron in this equation removed from a filled orbital?
+A Mg, Al, Si, P, S, Cl and Ar
+B Al, Si, P, S, Cl and Ar only
+C Mg, S, Cl and Ar only
+D S, Cl and Ar only
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s19_12/qp06.png  pages/s19_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s19_12/Q14  |  9701/12 M/J 2019 Q14  |  1 分
+考纲  9.1
+考法  周期半径和电离能识别三氯化磷
+
+[QP 6]
+14 Elements D and E are both in Period 3. Element D has the smallest atomic radius in Period 3.
+There are only two elements in Period 3 which have a lower melting point than element E.
+Elements D and E react together to form compound L.
+Which compound could be L?
+A MgCl2 B MgS C Na2S D PCl3
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s19_12/qp06.png  pages/s19_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s19_12/Q15  |  9701/12 M/J 2019 Q15  |  1 分
+考纲  10.1
+考法  镁盐加氨碳酸盐或钡盐判白沉淀
+
+[QP 6]
+15 How many of the solutions shown, when added to separate portions of magnesium sulfate
+solution, produce a white precipitate?
+HCl(aq) NH3(aq) (NH4)2CO3(aq) Ba(NO3)2(aq)
+A 0 B 1 C 2 D 3
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s19_12/qp06.png  pages/s19_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s19_12/Q16  |  9701/12 M/J 2019 Q16  |  1 分
+考纲  10.1
+考法  由白盐溶解性及受热行为辨硝酸钡
+
+[QP 6]
+16 A white solid, Z, is soluble in water. A sample of Z is heated with a Bunsen burner until there is no
+further change. When the residue is shaken with water a solution is formed with no solid
+remaining.
+What could Z be?
+A MgCO3 B Mg(NO3)2 C BaCO3 D Ba(NO3)2
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s19_12/qp06.png  pages/s19_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s19_12/Q17  |  9701/12 M/J 2019 Q17  |  1 分
+考纲  11.4
+考法  六摩尔热碱生成五摩尔氯化钠
+
+[QP 6]
+17 An excess of chlorine was bubbled into 100cm³ of hot 6.0moldm⁻³ sodium hydroxide.
+How many moles of sodium chloride would be produced in the reaction?
+A 0.3 B 0.5 C 0.6 D 1.2
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s19_12/qp06.png  pages/s19_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s19_12/Q18  |  9701/12 M/J 2019 Q18  |  1 分
+考纲  12.1
+考法  硝酸铵含氮较多使土壤酸化
+
+[QP 7]
+18 Ammonium sulfate, (NH4)2SO4, and ammonium nitrate, NH4NO3, are used as fertilisers.
+These salts have different percentages by mass of nitrogen. They have the same effect as each
+other on the pH of wet neutral soil.
+Which row is correct?
+higher percentage effect on pH of soil
+of nitrogen by mass
+A ammonium nitrate decrease
+B ammonium nitrate increase
+C ammonium sulfate decrease
+D ammonium sulfate increase
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s19_12/qp07.png  pages/s19_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s19_12/Q19  |  9701/12 M/J 2019 Q19  |  1 分
+考纲  12.1
+考法  硫酸亚铁热解放硫氧化物引发酸雨
+
+[QP 7]
+19 Which reaction gives a product that is an atmospheric pollutant causing acid rain?
+A 3Mg(s) + SO2(g) → MgS(s) + 2MgO(s)
+B (NH4)2SO4(s) + Ca(OH)2(s) → 2NH3(g) + CaSO4(s) + 2H2O(l)
+C 2MnO4⁻(aq) + 5SO2(g) + 2H2O(l) → 2Mn²⁺(aq) + 4H⁺(aq) + 5SO4²⁻(aq)
+D 2FeSO4(s) → Fe2O3(s) + SO2(g) + SO3(g)
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s19_12/qp07.png  pages/s19_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s19_12/Q20  |  9701/12 M/J 2019 Q20  |  1 分
+考纲  14.2
+考法  烯烃加氢为还原加氯为亲电加成
+
+[QP 7]
+20 3-methylbut-1-ene can undergo different types of reaction.
+Cl
+1 2
+Cl
+Which row correctly identifies the reaction types?
+reaction 1 reaction 2
+A oxidation electrophilic addition
+B oxidation nucleophilic addition
+C reduction electrophilic addition
+D reduction nucleophilic addition
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s19_12/qp07.png  pages/s19_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s19_12/Q21  |  9701/12 M/J 2019 Q21  |  1 分
+考纲  13.4
+考法  烯碳同端两氯排除顺反异构
+
+[QP 8]
+21 Compound X does not show cis-trans isomerism.
+What could be the identity of compound X?
+A 1,1,2-trichloropropene
+B 1,2,3-trichloropropene
+C 1-chlorobut-1-ene
+D 1-chlorobut-2-ene
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s19_12/qp08.png  pages/s19_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s19_12/Q22  |  9701/12 M/J 2019 Q22  |  1 分
+考纲  20.1
+考法  恢复单体双键再选含双键最长链
+
+[QP 8]
+22 The diagram shows the repeat unit of an addition polymer.
+C₂H₅ CH₃
+C C
+CH₃ C₂H₅ n
+What is the correct name for the monomer that would form this polymer?
+A cis-1,2-diethyl-1,2-dimethylethene
+B cis-2-ethyl-3-methylpent-2-ene
+C trans-2-ethyl-3-methylpent-2-ene
+D trans-3,4-dimethylhex-3-ene
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s19_12/qp08.png  pages/s19_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s19_12/Q23  |  9701/12 M/J 2019 Q23  |  1 分
+考纲  14.2
+考法  香叶醇两双键冷稀氧化引入四羟基
+
+[QP 9]
+23 A molecule of geraniol is shown.
+geraniol
+OH
+What is formed when geraniol is reacted with an excess of cold, dilute, acidified manganate(VII)
+ions?
+A B
+O
+OH OH
+HO HO HO HO
+OH OH O O
+C D
+O
++ O + O
+O O OH OH
+OH OH
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s19_12/qp09.png  pages/s19_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s19_12/Q24  |  9701/12 M/J 2019 Q24  |  1 分
+考纲  16.1 · 18.1
+考法  羧酸还原得不到且脱水唯一筛异丙醇
+
+[QP 9]
+24 Alcohol W cannot be made by reducing a carboxylic acid with LiAlH4. Alcohol W gives only one
+product when dehydrated with concentrated sulfuric acid.
+What could be the identity of W?
+A butan-1-ol
+B butan-2-ol
+C propan-1-ol
+D propan-2-ol
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s19_12/qp09.png  pages/s19_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s19_12/Q25  |  9701/12 M/J 2019 Q25  |  1 分
+考纲  15.1
+考法  溴乙烷消去溴化氢形成乙烯
+
+[QP 9]
+25 Which product can be made from bromoethane by an elimination reaction?
+A ethanol
+B ethene
+C ethylamine
+D propanenitrile
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s19_12/qp09.png  pages/s19_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s19_12/Q26  |  9701/12 M/J 2019 Q26  |  1 分
+考纲  14.2
+考法  丙烯暗处加溴不能得同碳二溴产物
+
+[QP 10]
+26 Propene, bromine and hydrogen bromide are mixed in the dark.
+A number of products are formed, some in very small quantities.
+Which substance will not be present in the mixture of products?
+A 1-bromopropane
+B 2-bromopropane
+C 1,1-dibromopropane
+D 1,2-dibromopropane
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s19_12/qp10.png  pages/s19_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s19_12/Q27  |  9701/12 M/J 2019 Q27  |  1 分
+考纲  17.1
+考法  碱性碘使乙醛析黄沉淀而丙醛不反应
+
+[QP 10]
+27 Which reagent could be used to distinguish between ethanal and propanal?
+A 2,4-dinitrophenylhydrazine
+B I2/NaOH(aq)
+C K2Cr2O7/H2SO4(aq)
+D Tollens’ reagent
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s19_12/qp10.png  pages/s19_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s19_12/Q28  |  9701/12 M/J 2019 Q28  |  1 分
+考纲  18.1 · 19.2 · 16.1 · 17.1
+考法  比较醇醛腈制酸分子量变化腈最大
+
+[QP 10]
+28 The diagram shows that a carboxylic acid P may be formed from X, Y or Z.
+alcohol aldehyde
+X Y
+carboxylic
+acid
+P
+nitrile
+Z
+Which row is correct?
+alcohol X is the change in Mr
+is greatest for
+A primary Y to P
+B primary Z to P
+C secondary Y to P
+D secondary Z to P
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s19_12/qp10.png  pages/s19_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s19_12/Q29  |  9701/12 M/J 2019 Q29  |  1 分
+考纲  18.2 · 3.6 · 18.1
+考法  甲酸丙酯无分子间氢键沸点低于丁酸
+
+[QP 11]
+29 One molecule of compound R is shown.
+compound R
+H H H O
+H C C C O C H
+H H H
+What is the name of compound R and how does its boiling point compare with that of butanoic
+acid?
+name of R boiling point of R
+A methyl propanoate higher than butanoic acid
+B methyl propanoate lower than butanoic acid
+C propyl methanoate higher than butanoic acid
+D propyl methanoate lower than butanoic acid
+
+[P1 官方答案 · MS 3]
+D
+
+页图  pages/s19_12/qp11.png  pages/s19_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s19_12/Q30  |  9701/12 M/J 2019 Q30  |  1 分
+考纲  22.1
+考法  红外有羰基强峰无羟基宽峰辨丁酮
+
+[QP 11]
+30 The diagram shows the infra-red spectrum of Q.
+100
+transmittance
+50
+0
+4000 3000 2000 1500 1000 500
+wavenumber/cm⁻¹
+What could be Q?
+A butan-1-ol
+B butanoic acid
+C butanone
+D 3-hydroxybutanal
+
+[P1 官方答案 · MS 3]
+C
+
+页图  pages/s19_12/qp11.png  pages/s19_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s19_12/Q31  |  9701/12 M/J 2019 Q31  |  1 分
+考纲  2.4
+考法  硫化氢燃烧按三比二耗氧判剩余
+
+[共用条件 · QP 12]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 12]
+31 When O2 reacts with H2S the products are SO2 and H2O.
+Mixture Y contains an equal number of the two molecules shown, and no other molecules.
+¹⁶₈O=¹⁸₈O ¹₁H–₁₆³²S–¹₁H
+Which statements about Y are correct?
+1 The average Mr in Y is 34.
+2 If some oxygen molecules are removed from Y, the average Mr of the mixture remains the
+same.
+3 When mixture Y is ignited, some H2S remains unreacted.
+
+[P1 官方答案 · MS 3]
+A
+
+页图  pages/s19_12/qp12.png  pages/s19_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s19_12/Q32  |  9701/12 M/J 2019 Q32  |  1 分
+考纲  1.2
+考法  锝九十九中子比质子多十三
+
+[共用条件 · QP 12]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 12]
+32 Which statements about an atom of ⁹⁹Tc are correct?
+1 It has 13 fewer protons than neutrons.
+2 It forms ⁹⁹Tc²⁺ which has 45 electrons.
+3 It has 56 nucleons.
+
+[P1 官方答案 · MS 3]
+D
+
+页图  pages/s19_12/qp12.png  pages/s19_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s19_12/Q33  |  9701/12 M/J 2019 Q33  |  1 分
+考纲  6.1
+考法  二氧化氮转氮气氧化亚氮和氨均降价
+
+[共用条件 · QP 12]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 12]
+33 In which reactions are nitrogen atoms reduced?
+1 2NO2 → N2 + 2O2
+2 4NO2 → 2N2O + 3O2
+3 4NO2 + 6H2O → 4NH3 + 7O2
+
+[P1 官方答案 · MS 3]
+A
+
+页图  pages/s19_12/qp12.png  pages/s19_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s19_12/Q34  |  9701/12 M/J 2019 Q34  |  1 分
+考纲  7.1
+考法  同温加铁加氨增压均不改分压常数
+
+[共用条件 · QP 12]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 13]
+34 The manufacture of ammonia from nitrogen and hydrogen is an important industrial process.
+Which of the following would leave the equilibrium constant, Kp, for the formation of ammonia
+unchanged?
+1 addition of an iron catalyst
+2 addition of ammonia
+3 an increase in pressure
+
+[P1 官方答案 · MS 3]
+A
+
+页图  pages/s19_12/qp12.png  pages/s19_12/qp13.png  pages/s19_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s19_12/Q35  |  9701/12 M/J 2019 Q35  |  1 分
+考纲  10.1
+考法  硝酸钙热解同时给两种气态产物
+
+[共用条件 · QP 12]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 13]
+35 Which reactions involving calcium and its compounds produce two gaseous products?
+1 heating solid anhydrous calcium nitrate
+2 heating solid anhydrous calcium carbonate
+3 adding calcium metal to water
+
+[P1 官方答案 · MS 3]
+D
+
+页图  pages/s19_12/qp12.png  pages/s19_12/qp13.png  pages/s19_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s19_12/Q36  |  9701/12 M/J 2019 Q36  |  1 分
+考纲  11.3
+考法  热浓硫酸能使溴盐碘盐释放单质
+
+[共用条件 · QP 12]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 13]
+36 A small quantity of hot, concentrated sulfuric acid is added separately to solid samples of
+potassium halides, KX.
+Which potassium halides react and produce a mixture of products that include a halogen, X2?
+1 potassium iodide
+2 potassium bromide
+3 potassium chloride
+
+[P1 官方答案 · MS 3]
+B
+
+页图  pages/s19_12/qp12.png  pages/s19_12/qp13.png  pages/s19_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s19_12/Q37  |  9701/12 M/J 2019 Q37  |  1 分
+考纲  13.4
+考法  六溴环烷最简式及六个手性碳
+
+[共用条件 · QP 12]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 13]
+37 The diagram shows a compound used as a flame retardant.
+Br
+Br
+Br
+Br Br
+Br
+Which statements about this structure are correct?
+1 The empirical formula is C2H3Br.
+2 The C12 ring is not planar.
+3 There are six chiral carbon atoms.
+
+[P1 官方答案 · MS 3]
+A
+
+页图  pages/s19_12/qp12.png  pages/s19_12/qp13.png  pages/s19_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s19_12/Q38  |  9701/12 M/J 2019 Q38  |  1 分
+考纲  15.1
+考法  相同支链叔氯叔溴均可单分子水解
+
+[共用条件 · QP 14]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 14]
+38 Halogenoalkanes can be hydrolysed using aqueous sodium hydroxide.
+Which compounds tend to be hydrolysed by an SN1 mechanism?
+1 CH3CH2CCl(CH3)CH2CH3
+2 CH3CH2CBr(CH3)CH2CH3
+3 CH3CH2CH(CH3)CH2CH2Br
+
+[P1 官方答案 · MS 3]
+B
+
+页图  pages/s19_12/qp14.png  pages/s19_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s19_12/Q39  |  9701/12 M/J 2019 Q39  |  1 分
+考纲  2.4
+考法  先换算理论摩尔数核验百分之六十二产率
+
+[共用条件 · QP 14]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 14]
+39 In an organic synthesis, a 62% yield of product is achieved.
+Which conversions are consistent with this information?
+1 74.00g of butan-2-ol → 44.64g of butanone
+2 74.00g of butan-1-ol → 54.56g of butanoic acid
+3 74.00g of 2-methylpropan-1-ol → 54.56g of 2-methylpropanoic acid
+
+[P1 官方答案 · MS 3]
+A
+
+页图  pages/s19_12/qp14.png  pages/s19_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s19_12/Q40  |  9701/12 M/J 2019 Q40  |  1 分
+考纲  17.1
+考法  斐林试剂与酸性高锰酸盐均能氧化乙醛
+
+[共用条件 · QP 14]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 14]
+40 An oxidising agent that can oxidise ethanal to ethanoic acid or ethanoate ions will also oxidise
+methanoic acid, HCO2H, to carbon dioxide and water.
+Which reagents, on heating, will react differently with HCO2H and CH3CO2H?
+1 Na2CO3(aq)
+2 Fehling’s reagent
+3 dilute acidified KMnO4
+
+[P1 官方答案 · MS 3]
+C
+
+页图  pages/s19_12/qp14.png  pages/s19_12/ms03.png

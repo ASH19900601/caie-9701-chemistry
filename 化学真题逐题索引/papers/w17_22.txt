@@ -1,0 +1,663 @@
+9701/22 O/N 2017  |  P2  |  60 marks on QP
+QP  pdf/9701_w17_qp_22.pdf
+MS  pdf/9701_w17_ms_22.pdf
+题卷与 MS 由 PDF 文本层转写。结构式、弯箭头、上下标、分式、图谱及表格位置请核对页图。
+页码从 1 开始。页图路径相对索引根目录。〔数字〕为 MS 分值栏，题面分数保留原印刷值。
+
+────────────────────────────────────────────────────────────────────
+w17_22/Q1(a)  |  9701/22 O/N 2017 Q1(a)  |  4 分
+考纲  3.5
+考法  由中心孤对数预测氯化物构型键角
+
+[共用条件 · QP 2]
+1 The elements sodium to sulfur react with chlorine. The melting points of some of the chlorides
+formed are shown.
+chloride NaCl MgCl₂ Al Cl₃ SiCl₄ PCl₃ SCl₂
+melting point / K 1074 987 463 203 161 195
+
+[QP 2]
+(a) Predict the shapes of Al Cl₃ and PCl₃.
+Draw diagrams to show the shapes, name the shapes and state the bond angles.
+Al Cl₃ PCl₃
+shape … shape …
+angle … angle …
+[4]
+
+[P2 评分标准 · MS 2]
+1(a) 〔4〕
+trigonal planar (trigonal) pyramid(al)
+120° 100–107°
+3 marking points for each box: diagram, name and shape.
+for each box:
+all three correct = 2 marks
+two correct = 1 mark
+
+页图  pages/w17_22/qp02.png  pages/w17_22/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w17_22/Q1(b)(i)  |  9701/22 O/N 2017 Q1(b)(i)  |  3 分
+考纲  4.2
+考法  四氯化硅为简单分子熔化克服分子间力
+
+[共用条件 · QP 2]
+1 The elements sodium to sulfur react with chlorine. The melting points of some of the chlorides
+formed are shown.
+chloride NaCl MgCl₂ Al Cl₃ SiCl₄ PCl₃ SCl₂
+melting point / K 1074 987 463 203 161 195
+
+[QP 2]
+(b) (i) Explain, in terms of structure and bonding, why the melting point of SiCl₄ is much lower
+than that of NaCl.
+… [3]
+
+[P2 评分标准 · MS 2]
+1(b)(i) SiCl4 simple/molecular AND Van der Waals’/id-id forces/London/dispersion forces/IMFs 〔1〕
+NaCl ionic OR giant 〔1〕
+bonding (in NaCl) stronger (than forces in SiCl4) owtte 〔1〕
+
+页图  pages/w17_22/qp02.png  pages/w17_22/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w17_22/Q1(b)(ii)  |  9701/22 O/N 2017 Q1(b)(ii)  |  2 分
+考纲  3.6
+考法  四氯化硅电子更多瞬时偶极作用较强
+
+[共用条件 · QP 2]
+1 The elements sodium to sulfur react with chlorine. The melting points of some of the chlorides
+formed are shown.
+chloride NaCl MgCl₂ Al Cl₃ SiCl₄ PCl₃ SCl₂
+melting point / K 1074 987 463 203 161 195
+
+[QP 2]
+(ii) Explain why the melting point of SiCl₄ is higher than that of PCl₃.
+… [2]
+
+[P2 评分标准 · MS 2]
+1(b)(ii) SiCl4 has more electrons ORA 〔1〕
+stronger Van der Waals’/id-id forces/London/dispersion forces/IMFs 〔1〕
+
+页图  pages/w17_22/qp02.png  pages/w17_22/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w17_22/Q1(b)(iii)  |  9701/22 O/N 2017 Q1(b)(iii)  |  1 分
+考纲  3.7
+考法  SiCl₄中四条单键各有一对共用电子，每个Cl另有三孤对。
+
+[共用条件 · QP 2]
+1 The elements sodium to sulfur react with chlorine. The melting points of some of the chlorides
+formed are shown.
+chloride NaCl MgCl₂ Al Cl₃ SiCl₄ PCl₃ SCl₂
+melting point / K 1074 987 463 203 161 195
+
+[QP 3]
+(iii) Draw the ‘dot-and-cross’ diagram of a molecule of SiCl₄.
+Show outer electrons only.
+[1]
+
+[P2 评分标准 · MS 2]
+1(b)(iii) 〔1〕
+[答案为图示，见下方 MS 页图。]
+
+页图  pages/w17_22/qp02.png  pages/w17_22/qp03.png  pages/w17_22/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w17_22/Q2(a)  |  9701/22 O/N 2017 Q2(a)  |  1 分
+考纲  5.2
+考法  用氯化磷分解焓反求生成焓
+
+[共用条件 · QP 4]
+2 At 450 K phosphorus(V) chloride, PCl₅(g), decomposes to form phosphorus(III) chloride, PCl₃(g),
+and chlorine, Cl₂(g). A dynamic equilibrium is established as shown.
+PCl₅(g) PCl₃(g) + Cl₂(g) ΔH = +124 kJ mol⁻¹
+
+[QP 4]
+(a) The enthalpy change of formation of PCl₃(g) under these conditions is given.
+ΔHf PCl₃(g) = –320 kJ mol⁻¹
+Calculate the enthalpy change of formation of PCl₅(g) under these conditions.
+Include a sign with your answer.
+enthalpy change = … kJ mol⁻¹ [1]
+
+[P2 评分标准 · MS 3]
+2(a) −444 〔1〕
+
+页图  pages/w17_22/qp04.png  pages/w17_22/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w17_22/Q2(b)(i)  |  9701/22 O/N 2017 Q2(b)(i)  |  2 分
+考纲  8.2
+考法  升温提高超过活化能的粒子比例
+
+[共用条件 · QP 4]
+2 At 450 K phosphorus(V) chloride, PCl₅(g), decomposes to form phosphorus(III) chloride, PCl₃(g),
+and chlorine, Cl₂(g). A dynamic equilibrium is established as shown.
+PCl₅(g) PCl₃(g) + Cl₂(g) ΔH = +124 kJ mol⁻¹
+
+[QP 4]
+(b) (i) State and explain the effect of increasing temperature on the rate of decomposition of
+PCl₅(g).
+… [2]
+
+[P2 评分标准 · MS 3]
+2(b)(i) (higher rate/rate increases) due to higher frequency of successful collisions 〔1〕
+more molecules/particles with E ⩾ Ea 〔1〕
+
+页图  pages/w17_22/qp04.png  pages/w17_22/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w17_22/Q2(b)(ii)  |  9701/22 O/N 2017 Q2(b)(ii)  |  2 分
+考纲  7.1
+考法  五氯化磷分解吸热升温提高分解比例
+
+[共用条件 · QP 4]
+2 At 450 K phosphorus(V) chloride, PCl₅(g), decomposes to form phosphorus(III) chloride, PCl₃(g),
+and chlorine, Cl₂(g). A dynamic equilibrium is established as shown.
+PCl₅(g) PCl₃(g) + Cl₂(g) ΔH = +124 kJ mol⁻¹
+
+[QP 4]
+(ii) State and explain the effect of increasing temperature on the percentage of PCl₅(g) that
+decomposes.
+… [2]
+
+[P2 评分标准 · MS 3]
+2(b)(ii) (percentage decomposition of PCl5) increases 〔1〕
+(forward) reaction is endothermic 〔1〕
+
+页图  pages/w17_22/qp04.png  pages/w17_22/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w17_22/Q2(c)  |  9701/22 O/N 2017 Q2(c)  |  2 分
+考纲  7.1
+考法  密闭系统正逆速率相等形成动态平衡
+
+[共用条件 · QP 4]
+2 At 450 K phosphorus(V) chloride, PCl₅(g), decomposes to form phosphorus(III) chloride, PCl₃(g),
+and chlorine, Cl₂(g). A dynamic equilibrium is established as shown.
+PCl₅(g) PCl₃(g) + Cl₂(g) ΔH = +124 kJ mol⁻¹
+
+[QP 4]
+(c) Explain the meaning of the term dynamic equilibrium and the conditions necessary for it to
+become established.
+… [2]
+
+[P2 评分标准 · MS 3]
+2(c) rates of forward and reverse/backward reactions are equal 〔1〕
+closed/sealed system/container 〔1〕
+
+页图  pages/w17_22/qp04.png  pages/w17_22/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w17_22/Q2(d)(i)  |  9701/22 O/N 2017 Q2(d)(i)  |  2 分
+考纲  7.1
+考法  五氯化磷剩一点二摩尔除总量再乘总压
+
+[共用条件 · QP 4, 5]
+2 At 450 K phosphorus(V) chloride, PCl₅(g), decomposes to form phosphorus(III) chloride, PCl₃(g),
+and chlorine, Cl₂(g). A dynamic equilibrium is established as shown.
+PCl₅(g) PCl₃(g) + Cl₂(g) ΔH = +124 kJ mol⁻¹
+(d) When 2.00 mol of PCl₅(g) are decomposed at 450 K and 1.00 × 10⁵ Pa the resulting equilibrium
+mixture contains 0.800 mol of Cl₂(g).
+
+[QP 5]
+(i) Calculate the partial pressure of phosphorus(V) chloride, pPCl₅, in this equilibrium mixture.
+pPCl₅ = … Pa [2]
+
+[P2 评分标准 · MS 3]
+2(d)(i) nTOTAL = 1.20 + 0.80 + 0.80 OR 2.80 (mol) 〔1〕
+OR mole fraction = 1.20/2.80 OR 0.429
+pPCl5 = 1 × 10⁵ × (1.20/2.80) = 4.29 × 10⁴ (Pa) 〔1〕
+
+页图  pages/w17_22/qp04.png  pages/w17_22/qp05.png  pages/w17_22/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w17_22/Q2(d)(ii)  |  9701/22 O/N 2017 Q2(d)(ii)  |  1 分
+考纲  7.1
+考法  两种产物分压之积除五氯化磷分压
+
+[共用条件 · QP 4, 5]
+2 At 450 K phosphorus(V) chloride, PCl₅(g), decomposes to form phosphorus(III) chloride, PCl₃(g),
+and chlorine, Cl₂(g). A dynamic equilibrium is established as shown.
+PCl₅(g) PCl₃(g) + Cl₂(g) ΔH = +124 kJ mol⁻¹
+(d) When 2.00 mol of PCl₅(g) are decomposed at 450 K and 1.00 × 10⁵ Pa the resulting equilibrium
+mixture contains 0.800 mol of Cl₂(g).
+
+[QP 5]
+(ii) Write the expression for the equilibrium constant, Kp, for the decomposition of PCl₅(g).
+Kp =
+[1]
+
+[P2 评分标准 · MS 3]
+2(d)(ii) pPCl₃ C× p l₂ 〔1〕
+Kp=
+pPCl₅
+
+页图  pages/w17_22/qp04.png  pages/w17_22/qp05.png  pages/w17_22/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w17_22/Q2(d)(iii)  |  9701/22 O/N 2017 Q2(d)(iii)  |  2 分
+考纲  7.1
+考法  代入各分压求常数并保留单位帕
+
+[共用条件 · QP 4, 5]
+2 At 450 K phosphorus(V) chloride, PCl₅(g), decomposes to form phosphorus(III) chloride, PCl₃(g),
+and chlorine, Cl₂(g). A dynamic equilibrium is established as shown.
+PCl₅(g) PCl₃(g) + Cl₂(g) ΔH = +124 kJ mol⁻¹
+(d) When 2.00 mol of PCl₅(g) are decomposed at 450 K and 1.00 × 10⁵ Pa the resulting equilibrium
+mixture contains 0.800 mol of Cl₂(g).
+
+[QP 5]
+(iii) The partial pressures of PCl₃(g) and of Cl₂(g) in this equilibrium mixture are both
+2.86 × 10⁴ Pa.
+Calculate the value of Kp and state its units.
+Kp = …
+units = …
+[2]
+
+[P2 评分标准 · MS 3]
+2(d)(iii) 1.91 × 10⁴ 〔1〕
+Pa 〔1〕
+
+页图  pages/w17_22/qp04.png  pages/w17_22/qp05.png  pages/w17_22/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w17_22/Q3(a)  |  9701/22 O/N 2017 Q3(a)  |  2 分
+考纲  1.4
+考法  同族屏蔽增强使电离能降低
+
+[共用条件 · QP 6]
+3 The elements in Group 2 show trends in their properties that are typical of metals.
+The elements in Group 17 show trends in their properties that are typical of non-metals.
+
+[QP 6]
+(a) State and explain the trend in ionisation energy down Group 2.
+… [2]
+
+[P2 评分标准 · MS 4]
+3(a) (IE) decreases/lower because increasing distance of outer electron(s) from nucleus 〔1〕
+OR increasing distance of outer/valence shell from nucleus
+OR increased shielding/screening (from inner shells)
+reduces nuclear attraction (for electrons) 〔1〕
+
+页图  pages/w17_22/qp06.png  pages/w17_22/ms04.png
+
+────────────────────────────────────────────────────────────────────
+w17_22/Q3(b)(i)  |  9701/22 O/N 2017 Q3(b)(i)  |  2 分
+考纲  11.1
+考法  卤素向下色散力增强熔点上升
+
+[共用条件 · QP 6]
+3 The elements in Group 2 show trends in their properties that are typical of metals.
+The elements in Group 17 show trends in their properties that are typical of non-metals.
+
+[QP 6]
+(b) (i) State and explain the trend in melting point down Group 17.
+… [2]
+
+[P2 评分标准 · MS 4]
+3(b)(i) (Melting point) increases/higher because (molecules have an) increasing (number of) electrons 〔1〕
+increasing strength/number/amount of IMFs/Van der Waals’/id–id/London/dispersion (forces) 〔1〕
+
+页图  pages/w17_22/qp06.png  pages/w17_22/ms04.png
+
+────────────────────────────────────────────────────────────────────
+w17_22/Q3(b)(ii)  |  9701/22 O/N 2017 Q3(b)(ii)  |  2 分
+考纲  3.3 · 10.1
+考法  第二族向下离子变大金属键减弱
+
+[共用条件 · QP 6]
+3 The elements in Group 2 show trends in their properties that are typical of metals.
+The elements in Group 17 show trends in their properties that are typical of non-metals.
+
+[QP 6]
+(ii) The melting point decreases down Group 2.
+Explain this trend.
+… [2]
+
+[P2 评分标准 · MS 4]
+3(b)(ii) increased metallic/(cat)ionic radius/size 〔1〕
+OR decreasing (cat)ion charge-density
+decreased attraction (of ions) for delocalised/outer electrons 〔1〕
+
+页图  pages/w17_22/qp06.png  pages/w17_22/ms04.png
+
+────────────────────────────────────────────────────────────────────
+w17_22/Q3(c)(i)  |  9701/22 O/N 2017 Q3(c)(i)  |  2 分
+考纲  10.1
+考法  钡分别与硝酸和水反应放氢
+
+[共用条件 · QP 6]
+3 The elements in Group 2 show trends in their properties that are typical of metals.
+The elements in Group 17 show trends in their properties that are typical of non-metals.
+(c) Some reactions based on the Group 2 metal barium, Ba, are shown.
+reaction 1 reaction 2
+Ba(NO₃)₂(aq) + H₂(g) Ba(s) Ba(OH)₂(aq) + H₂(g)
+heat in air
+X(s)
+
+[QP 6]
+(i) State the reagent needed for each of reactions 1 and 2.
+reaction 1 …
+reaction 2 …
+[2]
+
+[P2 评分标准 · MS 4]
+3(c)(i) reaction 1: HNO3 or nitric((V)) acid 〔1〕
+reaction 2: water/H2O 〔1〕
+
+页图  pages/w17_22/qp06.png  pages/w17_22/ms04.png
+
+────────────────────────────────────────────────────────────────────
+w17_22/Q3(c)(ii)  |  9701/22 O/N 2017 Q3(c)(ii)  |  2 分
+考纲  10.1
+考法  钡加热与氧气生成氧化钡配平
+
+[共用条件 · QP 6]
+3 The elements in Group 2 show trends in their properties that are typical of metals.
+The elements in Group 17 show trends in their properties that are typical of non-metals.
+(c) Some reactions based on the Group 2 metal barium, Ba, are shown.
+reaction 1 reaction 2
+Ba(NO₃)₂(aq) + H₂(g) Ba(s) Ba(OH)₂(aq) + H₂(g)
+heat in air
+X(s)
+
+[QP 6]
+(ii) Name X and write an equation for its formation.
+name …
+equation …
+[2]
+
+[P2 评分标准 · MS 4]
+3(c)(ii) barium oxide 〔1〕
+2Ba + O2 → 2BaO 〔1〕
+
+页图  pages/w17_22/qp06.png  pages/w17_22/ms04.png
+
+────────────────────────────────────────────────────────────────────
+w17_22/Q3(c)(iii)  |  9701/22 O/N 2017 Q3(c)(iii)  |  2 分
+考纲  10.1
+考法  硝酸钡热解另外生成二氧化氮和氧气
+
+[共用条件 · QP 6]
+3 The elements in Group 2 show trends in their properties that are typical of metals.
+The elements in Group 17 show trends in their properties that are typical of non-metals.
+(c) Some reactions based on the Group 2 metal barium, Ba, are shown.
+reaction 1 reaction 2
+Ba(NO₃)₂(aq) + H₂(g) Ba(s) Ba(OH)₂(aq) + H₂(g)
+heat in air
+X(s)
+
+[QP 7]
+(iii) The Ba(NO₃)₂(aq), produced by reaction 1, is heated to dryness. The anhydrous solid is
+then heated strongly and decomposes. Barium oxide is produced, together with two other
+products.
+Identify the two other products of this decomposition reaction and state what would be
+observed.
+… [2]
+
+[P2 评分标准 · MS 4]
+3(c)(iii) NO2/nitrogen dioxide/nitrogen(IV) oxide AND O2/oxygen 〔1〕
+(red/yellow-)brown gas OR gas given off that relights glowing splint 〔1〕
+
+页图  pages/w17_22/qp06.png  pages/w17_22/qp07.png  pages/w17_22/ms04.png
+
+────────────────────────────────────────────────────────────────────
+w17_22/Q3(c)(iv)  |  9701/22 O/N 2017 Q3(c)(iv)  |  3 分
+考纲  10.1
+考法  可溶钡盐遇硫酸根有白色硫酸钡沉淀
+
+[共用条件 · QP 6]
+3 The elements in Group 2 show trends in their properties that are typical of metals.
+The elements in Group 17 show trends in their properties that are typical of non-metals.
+(c) Some reactions based on the Group 2 metal barium, Ba, are shown.
+reaction 1 reaction 2
+Ba(NO₃)₂(aq) + H₂(g) Ba(s) Ba(OH)₂(aq) + H₂(g)
+heat in air
+X(s)
+
+[QP 7]
+(iv) State what would be observed when excess MgSO₄(aq) is added to the Ba(OH)₂(aq)
+produced in reaction 2. Explain your answer.
+… [3]
+
+[P2 评分标准 · MS 4]
+3(c)(iv) white ppt/solid/suspension 〔1〕
+of BaSO4/barium sulfate OR Mg(OH)2/magnesium hydroxide 〔1〕
+BaSO4 is insoluble OR Mg(OH)2 is insoluble/partially/slightly/sparingly soluble 〔1〕
+
+页图  pages/w17_22/qp06.png  pages/w17_22/qp07.png  pages/w17_22/ms04.png
+
+────────────────────────────────────────────────────────────────────
+w17_22/Q4(a)  |  9701/22 O/N 2017 Q4(a)  |  5 分
+考纲  16.1 · 15.1 · 14.2
+考法  叔醇溴代脱水及烯烃加成条件
+
+[共用条件 · QP 8]
+4 Some reactions are shown, based on methylpropan-2-ol, (CH₃)₃COH.
+reaction 1 reaction 3
+(CH₃)₃CBr (CH₃)₃COH (CH₃)₂C=CH₂
+reaction 2
+reaction 4
+(CH₃)₃CBr and (CH₃)₂CHCH₂Br
+
+[QP 8]
+(a) For each of the reactions state the reagent(s), the particular conditions required, if any, and the
+type of reaction.
+For the type of reaction choose from the list.
+Each type may be used once, more than once or not at all.
+Each reaction may be described by one or more than one type.
+hydrolysis dehydration substitution
+oxidation addition condensation
+reaction reagent(s) and conditions type(s) of reaction
+1
+2
+3
+4
+[5]
+
+[P2 评分标准 · MS 5]
+4(a) concentrated H2SO4/H3PO4 AND NaBr 〔5〕
+1 substitution
+OR (red) P/Br2
+OR HBr
+2 aqueous/dilute NaOH/KOH hydrolysis
+OR substitution
+concentrated H2SO4/H3PO4
+3 OR Al2O3/P4O10/pumice/porous pot/ dehydration
+SiO2
+4 (ethanolic) HBr addition
+4 marks for column 1 (one per row) 1 mark for col 2
+
+页图  pages/w17_22/qp08.png  pages/w17_22/ms05.png
+
+────────────────────────────────────────────────────────────────────
+w17_22/Q4(b)  |  9701/22 O/N 2017 Q4(b)  |  3 分
+考纲  15.1
+考法  叔溴代烷单分子取代先断碳溴键
+
+[共用条件 · QP 8]
+4 Some reactions are shown, based on methylpropan-2-ol, (CH₃)₃COH.
+reaction 1 reaction 3
+(CH₃)₃CBr (CH₃)₃COH (CH₃)₂C=CH₂
+reaction 2
+reaction 4
+(CH₃)₃CBr and (CH₃)₂CHCH₂Br
+
+[QP 8]
+(b) Draw a diagram to show the SN1 mechanism of reaction 2.
+Include all necessary charges, dipoles, lone pairs and curly arrows.
+[3]
+
+[P2 评分标准 · MS 5]
+4(b) 〔3〕
+M1
+correct dipole on δ⁺C—Brδ⁻ AND curly arrow from C—Br bond to Br
+M2 correct intermediate with + charge
+M3 curly arrow from lone pair on to C⁺ of carbocation
+
+页图  pages/w17_22/qp08.png  pages/w17_22/ms05.png
+
+────────────────────────────────────────────────────────────────────
+w17_22/Q4(c)(i)  |  9701/22 O/N 2017 Q4(c)(i)  |  4 分
+考纲  13.4
+考法  结构异构体同分子式不同连接
+
+[共用条件 · QP 8, 9]
+4 Some reactions are shown, based on methylpropan-2-ol, (CH₃)₃COH.
+reaction 1 reaction 3
+(CH₃)₃CBr (CH₃)₃COH (CH₃)₂C=CH₂
+reaction 2
+reaction 4
+(CH₃)₃CBr and (CH₃)₂CHCH₂Br
+(c) 1-bromobutane is a structural isomer of the product of reaction 1.
+
+[QP 9]
+(i) Define the term structural isomer and name the three different types of structural isomerism.
+definition …
+types of structural isomerism
+1 …
+2 …
+3 …
+[4]
+
+[P2 评分标准 · MS 6]
+4(c)(i) (different molecules) same molecular formula/same numbers of atoms of each (type of) element 〔1〕
+different structural formulae/displayed formulae 〔1〕
+chain/skeletal 〔2〕
+functional group
+position(al)/regioisomerism
+two types correct = 1 mark, all three correct = 2 marks
+
+页图  pages/w17_22/qp08.png  pages/w17_22/qp09.png  pages/w17_22/ms06.png
+
+────────────────────────────────────────────────────────────────────
+w17_22/Q4(c)(ii)  |  9701/22 O/N 2017 Q4(c)(ii)  |  3 分
+考纲  15.1
+考法  伯溴代烷取代不经碳正离子
+
+[共用条件 · QP 8, 9]
+4 Some reactions are shown, based on methylpropan-2-ol, (CH₃)₃COH.
+reaction 1 reaction 3
+(CH₃)₃CBr (CH₃)₃COH (CH₃)₂C=CH₂
+reaction 2
+reaction 4
+(CH₃)₃CBr and (CH₃)₂CHCH₂Br
+(c) 1-bromobutane is a structural isomer of the product of reaction 1.
+
+[QP 9]
+(ii) 1-bromobutane is treated with the same reagents as in reaction 2. Butan-1-ol is formed.
+Identify the mechanism of this reaction.
+Explain why this reaction proceeds via a different mechanism from that of reaction 2.
+mechanism …
+explanation …
+[3]
+
+[P2 评分标准 · MS 6]
+4(c)(ii) SN/nucleophilic substitution 〔1〕
+no (stable) (carbo)cation/intermediate is formed 〔1〕
+only one alkyl group/fewer alkyl/methyl groups (compared to reaction 2) AND limited (+)I/inductive effect/less electron 〔1〕
+donating (effect)
+
+页图  pages/w17_22/qp08.png  pages/w17_22/qp09.png  pages/w17_22/ms06.png
+
+────────────────────────────────────────────────────────────────────
+w17_22/Q4(d)(i)  |  9701/22 O/N 2017 Q4(d)(i)  |  2 分
+考纲  13.4
+考法  甲基丙烯无手性也无顺反的原因
+
+[共用条件 · QP 8, 9]
+4 Some reactions are shown, based on methylpropan-2-ol, (CH₃)₃COH.
+reaction 1 reaction 3
+(CH₃)₃CBr (CH₃)₃COH (CH₃)₂C=CH₂
+reaction 2
+reaction 4
+(CH₃)₃CBr and (CH₃)₂CHCH₂Br
+(d) The product of reaction 3, methylpropene, does not show stereoisomerism.
+
+[QP 9]
+(i) Give two reasons why methylpropene does not show stereoisomerism.
+… [2]
+
+[P2 评分标准 · MS 6]
+4(d)(i) mirror images are super(im)posable 〔1〕
+OR not chiral / no chirality / no chiral/asymmetric carbon/centre / achiral
+one or both C/end of double bond has identical groups / 2 methyl groups / 2 H (atoms) 〔1〕
+
+页图  pages/w17_22/qp08.png  pages/w17_22/qp09.png  pages/w17_22/ms06.png
+
+────────────────────────────────────────────────────────────────────
+w17_22/Q4(d)(ii)  |  9701/22 O/N 2017 Q4(d)(ii)  |  3 分
+考纲  20.1
+考法  甲基丙烯加聚同一主链碳留两个甲基
+
+[共用条件 · QP 8, 9]
+4 Some reactions are shown, based on methylpropan-2-ol, (CH₃)₃COH.
+reaction 1 reaction 3
+(CH₃)₃CBr (CH₃)₃COH (CH₃)₂C=CH₂
+reaction 2
+reaction 4
+(CH₃)₃CBr and (CH₃)₂CHCH₂Br
+(d) The product of reaction 3, methylpropene, does not show stereoisomerism.
+
+[QP 10]
+(ii) Methylpropene can be polymerised to form a poly(alkene).
+State the type of polymerisation and draw the repeat unit of the polymer formed from
+methylpropene.
+type of polymerisation …
+repeat unit
+[3]
+
+[P2 评分标准 · MS 6]
+4(d)(ii) addition 〔1〕
+〔2〕
+marking points:
+• correct number of tetravalent carbon atoms in backbone, with extension bonds
+• correct groups on backbone carbon atoms and only one repeat unit
+
+页图  pages/w17_22/qp08.png  pages/w17_22/qp09.png  pages/w17_22/qp10.png  pages/w17_22/ms06.png
+
+────────────────────────────────────────────────────────────────────
+w17_22/Q4(d)(iii)  |  9701/22 O/N 2017 Q4(d)(iii)  |  1 分
+考纲  20.1
+考法  聚合物难生物降解造成处置困难
+
+[共用条件 · QP 8, 9]
+4 Some reactions are shown, based on methylpropan-2-ol, (CH₃)₃COH.
+reaction 1 reaction 3
+(CH₃)₃CBr (CH₃)₃COH (CH₃)₂C=CH₂
+reaction 2
+reaction 4
+(CH₃)₃CBr and (CH₃)₂CHCH₂Br
+(d) The product of reaction 3, methylpropene, does not show stereoisomerism.
+
+[QP 10]
+(iii) State the difficulty associated with the disposal of poly(alkenes).
+… [1]
+
+[P2 评分标准 · MS 6]
+4(d)(iii) not/non- biodegradable / harmful combustion products 〔1〕
+
+页图  pages/w17_22/qp08.png  pages/w17_22/qp09.png  pages/w17_22/qp10.png  pages/w17_22/ms06.png
+
+────────────────────────────────────────────────────────────────────
+w17_22/Q4(e)  |  9701/22 O/N 2017 Q4(e)  |  2 分
+考纲  13.1
+考法  两种支链溴代烷位次命名
+
+[共用条件 · QP 8]
+4 Some reactions are shown, based on methylpropan-2-ol, (CH₃)₃COH.
+reaction 1 reaction 3
+(CH₃)₃CBr (CH₃)₃COH (CH₃)₂C=CH₂
+reaction 2
+reaction 4
+(CH₃)₃CBr and (CH₃)₂CHCH₂Br
+
+[QP 10]
+(e) Name the two products of reaction 4.
+name of (CH₃)₃CBr …
+name of (CH₃)₂CHCH₂Br …
+[2]
+
+[P2 评分标准 · MS 7]
+4(e) 2-bromo-2-methylpropane 〔1〕
+1-bromo-2-methylpropane 〔1〕
+
+页图  pages/w17_22/qp08.png  pages/w17_22/qp10.png  pages/w17_22/ms07.png

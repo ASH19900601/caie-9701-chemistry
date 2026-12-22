@@ -1,0 +1,921 @@
+9701/23 M/J 2022  |  P2  |  60 marks on QP
+QP  pdf/9701_s22_qp_23.pdf
+MS  pdf/9701_s22_ms_23.pdf
+题卷与 MS 由 PDF 文本层转写。结构式、弯箭头、上下标、分式、图谱及表格位置请核对页图。
+页码从 1 开始。页图路径相对索引根目录。〔数字〕为 MS 分值栏，题面分数保留原印刷值。
+
+────────────────────────────────────────────────────────────────────
+s22_23/Q1(a)  |  9701/23 M/J 2022 Q1(a)  |  2 分
+考纲  1.4
+考法  一摩尔气态原子各移走一个电子所需能量
+
+[QP 2]
+1 (a) Define first ionisation energy.
+… [2]
+
+[P2 评分标准 · MS 6]
+1(a) · energy required 〔2〕
+· when one electron is removed
+· from each atom in one mole of
+· gaseous atoms
+two or three points for one mark, four points for two marks
+
+页图  pages/s22_23/qp02.png  pages/s22_23/ms06.png
+
+────────────────────────────────────────────────────────────────────
+s22_23/Q1(b)  |  9701/23 M/J 2022 Q1(b)  |  1 分
+考纲  1.4
+考法  第六次电离后能量突升，最外层六电子属十六族
+
+[QP 2]
+(b) Successive ionisation energies for element A are shown in Table 1.1.
+Table 1.1
+ionisation 1st 2nd 3rd 4th 5th 6th 7th 8th
+ionisation 1310 3390 5320 7450 11 000 13 300 71 000 84 100
+energy / kJ mol⁻¹
+Use Table 1.1 to deduce the group of the Periodic Table that A belongs to. Explain your answer.
+Group …
+[1]
+
+[P2 评分标准 · MS 6]
+1(b) Group VI / 16 AND large increase (in IE) after 6th 〔1〕
+
+页图  pages/s22_23/qp02.png  pages/s22_23/ms06.png
+
+────────────────────────────────────────────────────────────────────
+s22_23/Q1(c)  |  9701/23 M/J 2022 Q1(c)  |  2 分
+考纲  1.4
+考法  硫3p轨道有一对电子互斥，比磷半满更易失电子
+
+[QP 2]
+(c) Across Period 3 there is a general trend for first ionisation energies to increase due to the
+increase in attraction between the nucleus and the outer electron.
+Explain why the first ionisation energy of sulfur is less than the first ionisation energy of
+phosphorus.
+… [2]
+
+[P2 评分标准 · MS 6]
+1(c) M1 reference to spin pair repulsion in (3)p orbital (in S) 〔2〕
+OR due to repulsion of two electrons in a (3)p orbital (in S)
+M2 outweighs increased nuclear charge (in S)
+
+页图  pages/s22_23/qp02.png  pages/s22_23/ms06.png
+
+────────────────────────────────────────────────────────────────────
+s22_23/Q1(d)  |  9701/23 M/J 2022 Q1(d)  |  2 分
+考纲  1.4
+考法  铝二价离子与钠同为3s¹，屏蔽相近而铝核电荷更大
+
+[QP 2]
+(d) In an Al²⁺ ion the nuclear attraction for the outer electron is stronger than in an atom of Na.
+Compare the electronic structures of Al²⁺ and an atom of Na and explain why the third ionisation
+energy of aluminium is greater than the first ionisation energy of sodium.
+… [2]
+
+[P2 评分标准 · MS 6]
+1(d) M1 similarity in electronic structure/shielding of Al²⁺ and Na 〔2〕
+both remove electron from (3)s¹ / single electron in (3)s (sub-level / orbital)
+OR Al²⁺ and Na have same electronic configuration
+OR shielding (of outer electron) is the same
+M2 greater nuclear charge/number of protons
+Al⁽²⁺⁾ has greater nuclear charge
+OR 13p compared to 11p
+
+页图  pages/s22_23/qp02.png  pages/s22_23/ms06.png
+
+────────────────────────────────────────────────────────────────────
+s22_23/Q1(e)  |  9701/23 M/J 2022 Q1(e)  |  3 分
+考纲  1.1
+考法  铜核素表核子数减原子序数
+
+[QP 3]
+(e) An isotope of copper has a relative isotopic mass of 65.
+Complete Table 1.2 for an atom of copper-65.
+Table 1.2
+atomic nucleon number electronic arrangement
+number number of neutrons
+copper-65
+[3]
+
+[P2 评分标准 · MS 6]
+1(e) atomic no. nucleon no. no.of neutrons electronic arrangement 〔3〕
+copper –65 29 65 65 – 29 = 36 1s² 2s² 2p⁶ 3s² 3p⁶ 3d¹⁰4s¹
+M1 29 AND 65
+M2 nucleon no – atomic no
+ALLOW ecf from M1
+M3 electronic arrangement
+
+页图  pages/s22_23/qp03.png  pages/s22_23/ms06.png
+
+────────────────────────────────────────────────────────────────────
+s22_23/Q1(f)(i)  |  9701/23 M/J 2022 Q1(f)(i)  |  1 分
+考纲  2.2
+考法  铜质量换算单个原子总数
+
+[QP 3]
+(f) (i) The element copper has a relative atomic mass of 63.5.
+Calculate how many atoms are present in 1.05 g of copper.
+atoms of copper present = … [1]
+
+[P2 评分标准 · MS 7]
+1(f)(i) Mr = 63.5 〔1〕
+(1.05 / 63.5) × 6.022 × 10²³ = 9.958 × 10²¹ OR 9.96 × 10²¹
+
+页图  pages/s22_23/qp03.png  pages/s22_23/ms07.png
+
+────────────────────────────────────────────────────────────────────
+s22_23/Q1(f)(ii)  |  9701/23 M/J 2022 Q1(f)(ii)  |  2 分
+考纲  3.3
+考法  金属键解释铜熔点及导电
+
+[QP 3]
+(ii) Copper has a melting point of 1085 °C and a high electrical conductivity.
+Explain these properties of copper by referring to its structure and bonding.
+… [2]
+
+[P2 评分标准 · MS 7]
+1(f)(ii) M1 comment explaining high melting point of Cu 〔2〕
+many strong metallic bonds
+OR many strong (electrostatic) attractions between cations and delocalised electrons
+OR strong bonds in giant metallic structure.
+M2 comment explaining electrical conductivity of Cu
+delocalised electrons are free are to move through the structure (owtte)
+
+页图  pages/s22_23/qp03.png  pages/s22_23/ms07.png
+
+────────────────────────────────────────────────────────────────────
+s22_23/Q2(a)(i)  |  9701/23 M/J 2022 Q2(a)(i)  |  3 分
+考纲  9.1
+考法  钠至磷熔点图最高点在硅
+
+[共用条件 · QP 4]
+2 (a) Period 3 elements and their compounds show trends in their physical properties.
+
+[QP 4]
+(i) On Fig. 2.1 sketch a graph to show the melting points of the first five elements in Period 3.
+melting point
+Na Mg Al Si P
+Fig. 2.1
+[3]
+
+[P2 评分标准 · MS 7]
+2(a)(i) 〔3〕
+[答案为图示，见下方 MS 页图。]
+
+页图  pages/s22_23/qp04.png  pages/s22_23/ms07.png
+
+────────────────────────────────────────────────────────────────────
+s22_23/Q2(a)(ii)  |  9701/23 M/J 2022 Q2(a)(ii)  |  3 分
+考纲  9.2
+考法  氯化钠溶解五氯化磷水解及酸度
+
+[共用条件 · QP 4]
+2 (a) Period 3 elements and their compounds show trends in their physical properties.
+
+[QP 4]
+(ii) Complete Table 2.1 with information for sodium chloride and phosphorus(V) chloride.
+Table 2.1
+sodium chloride phosphorus(V) chloride
+state at room temperature
+name of change which
+occurs on addition of water
+pH of final solution
+[3]
+
+[P2 评分标准 · MS 8]
+2(a)(ii) sodium chloride phosphorus (V) chloride 〔3〕
+state at room temperature solid solid
+name of change which occurs on dissolves hydrolysis
+addition of water
+pH of final solution 7 1–2
+
+页图  pages/s22_23/qp04.png  pages/s22_23/ms08.png
+
+────────────────────────────────────────────────────────────────────
+s22_23/Q2(b)(i)  |  9701/23 M/J 2022 Q2(b)(i)  |  2 分
+考纲  9.3
+考法  溴氧化两份Ts⁻生成Ts₂和两份Br⁻，Ts⁻作还原剂
+
+[共用条件 · QP 4]
+(b) Tennessine, Ts, is an unstable man-made element. It is found below astatine, At, in Group 17.
+The chemical properties of Ts and its compounds have only been predicted.
+
+[QP 4]
+(i) Suggest an equation for the reaction of NaTs and Br₂. Assume that Ts follows the same
+trends as the other elements in Group 17. Explain your answer.
+equation …
+explanation …
+[2]
+
+[P2 评分标准 · MS 8]
+2(b)(i) M1 〔2〕
+2NaTs + Br2 → 2NaBr + Ts2
+OR 2Ts⁻ + Br2 → 2Br⁻ + Ts2
+M2 Ts⁻ reduces Br / Br2
+OR reducing strength of halide (ion) increases down the group
+
+页图  pages/s22_23/qp04.png  pages/s22_23/ms08.png
+
+────────────────────────────────────────────────────────────────────
+s22_23/Q2(b)(ii)  |  9701/23 M/J 2022 Q2(b)(ii)  |  2 分
+考纲  9.3
+考法  按金属性假设Ts为巨型金属晶格，熔点高于250℃
+
+[共用条件 · QP 4]
+(b) Tennessine, Ts, is an unstable man-made element. It is found below astatine, At, in Group 17.
+The chemical properties of Ts and its compounds have only been predicted.
+
+[QP 5]
+(ii) Some scientists predict that Ts has properties typical of metals like copper.
+Complete Table 2.2 with:
+● the predicted melting point of tennessine
+● the lattice structure of solid chlorine, bromine and tennessine.
+Assume that Ts has properties typical of metals like copper.
+Table 2.2
+element chlorine bromine tennessine
+melting point / °C –101 –7.2
+lattice structure
+of crystalline solid
+[2]
+
+[P2 评分标准 · MS 8]
+2(b)(ii) element chlorine bromine tennessine 〔2〕
+melting point / °C –101 –7.2 > 250
+lattice structure of simple molecular simple molecular giant metallic
+crystalline solid
+
+页图  pages/s22_23/qp04.png  pages/s22_23/qp05.png  pages/s22_23/ms08.png
+
+────────────────────────────────────────────────────────────────────
+s22_23/Q3(a)(i)  |  9701/23 M/J 2022 Q3(a)(i)  |  1 分
+考纲  3.7
+考法  一氧化碳点叉含氧供配位键
+
+[共用条件 · QP 6]
+3 G belongs to a group of compounds called ethers.
+G
+H H H H
+H C C O C C H
+H H H H
+Fig. 3.1
+(a) When G, C₄H₁₀O, is heated, thermal decomposition occurs.
+C₄H₁₀O(g) → C₂H₆(g) + CO(g) + CH₄(g) ∆H = –7.00 kJ mol⁻¹
+
+[QP 6]
+(i) The atoms in a molecule of CO are held together by a triple covalent bond. One of these
+bonds is a coordinate (dative covalent) bond.
+Draw a dot-and-cross diagram to show the arrangement of outer electrons in a CO
+molecule.
+Use ● to represent electrons from an oxygen atom.
+Use × to represent electrons from a carbon atom.
+[1]
+
+[P2 评分标准 · MS 8]
+3(a)(i) 〔1〕
+[答案为图示，见下方 MS 页图。]
+
+页图  pages/s22_23/qp06.png  pages/s22_23/ms08.png
+
+────────────────────────────────────────────────────────────────────
+s22_23/Q3(a)(ii)  |  9701/23 M/J 2022 Q3(a)(ii)  |  2 分
+考纲  5.1
+考法  由醚分解反应焓反推碳氧三键能
+
+[共用条件 · QP 6]
+3 G belongs to a group of compounds called ethers.
+G
+H H H H
+H C C O C C H
+H H H H
+Fig. 3.1
+(a) When G, C₄H₁₀O, is heated, thermal decomposition occurs.
+C₄H₁₀O(g) → C₂H₆(g) + CO(g) + CH₄(g) ∆H = –7.00 kJ mol⁻¹
+
+[QP 6]
+(ii) Calculate the bond energy of C≡O using the bond energy values in Table 3.1 and the
+enthalpy change, ∆H, for the thermal decomposition of G. Show your working.
+Table 3.1
+bond bond energy / kJ mol⁻¹
+C–C 350
+C–O (in G) 360
+C–H 410
+bond energy (C≡O) = … kJ mol⁻¹
+[2]
+
+[P2 评分标准 · MS 9]
+3(a)(ii) M1 expression OR value derived from using all bond energy values and ΔH correctly, ignoring stoichiometry 〔2〕
+–7 = (n350 + m360 + p410) – (q410 + r350 + sC≡O).
+M2 correct calculation based on correct expression AND stoichiometry
+[–7 = 2(350) + 2(360) + 10(410) –10(410) –350 –×] = (+)1077 kJ mol⁻¹
+
+页图  pages/s22_23/qp06.png  pages/s22_23/ms09.png
+
+────────────────────────────────────────────────────────────────────
+s22_23/Q3(a)(iii)  |  9701/23 M/J 2022 Q3(a)(iii)  |  2 分
+考纲  7.1
+考法  三种产物浓度相乘除以醚浓度，单位mol²dm⁻⁶
+
+[共用条件 · QP 6]
+3 G belongs to a group of compounds called ethers.
+G
+H H H H
+H C C O C C H
+H H H H
+Fig. 3.1
+(a) When G, C₄H₁₀O, is heated, thermal decomposition occurs.
+C₄H₁₀O(g) → C₂H₆(g) + CO(g) + CH₄(g) ∆H = –7.00 kJ mol⁻¹
+
+[QP 7]
+(iii) When G, C₄H₁₀O, is heated in a sealed container, an equilibrium mixture is produced.
+C₄H₁₀O(g) C₂H₆(g) + CO(g) + CH₄(g)
+Complete the expression for the equilibrium constant, Kc, for this reaction.
+State the units of Kc.
+Kc =
+units = …
+[2]
+
+[P2 评分标准 · MS 9]
+3(a)(iii) [C2H6[CO][CH4] 〔2〕
+M1 Kc=
+[C4H10O]
+M2 mol² dm⁻⁶
+
+页图  pages/s22_23/qp06.png  pages/s22_23/qp07.png  pages/s22_23/ms09.png
+
+────────────────────────────────────────────────────────────────────
+s22_23/Q3(a)(iv)  |  9701/23 M/J 2022 Q3(a)(iv)  |  2 分
+考纲  7.1
+考法  碘催化加快正逆反应，同温平衡常数不变
+
+[共用条件 · QP 6]
+3 G belongs to a group of compounds called ethers.
+G
+H H H H
+H C C O C C H
+H H H H
+Fig. 3.1
+(a) When G, C₄H₁₀O, is heated, thermal decomposition occurs.
+C₄H₁₀O(g) → C₂H₆(g) + CO(g) + CH₄(g) ∆H = –7.00 kJ mol⁻¹
+
+[QP 7]
+(iv) Thermal decomposition of G in the presence of I₂ affects the activation energy, Ea, for the
+reaction. Table 3.2 shows Ea for the thermal decomposition of G with and without I₂.
+Table 3.2
+reaction Ea (with I₂) / kJ mol⁻¹ Ea / kJ mol⁻¹
+C₄H₁₀O(g) → C₂H₆(g) + CO(g) + CH₄(g) 143 224
+State what effect adding I₂ to the reaction mixture has on the value of Kc.
+Explain your answer.
+… [2]
+
+[P2 评分标准 · MS 9]
+3(a)(iv) M1 no change / none 〔2〕
+M2 I2 is a catalyst AND does not affect position of equilibrium
+OR I2 is a catalyst AND reduces time taken to reach (same) equilibrium
+
+页图  pages/s22_23/qp06.png  pages/s22_23/qp07.png  pages/s22_23/ms09.png
+
+────────────────────────────────────────────────────────────────────
+s22_23/Q3(a)(v)  |  9701/23 M/J 2022 Q3(a)(v)  |  2 分
+考纲  8.3
+考法  能量分布图标催化活化能
+
+[共用条件 · QP 6]
+3 G belongs to a group of compounds called ethers.
+G
+H H H H
+H C C O C C H
+H H H H
+Fig. 3.1
+(a) When G, C₄H₁₀O, is heated, thermal decomposition occurs.
+C₄H₁₀O(g) → C₂H₆(g) + CO(g) + CH₄(g) ∆H = –7.00 kJ mol⁻¹
+
+[QP 7]
+(v) Fig. 3.2 shows the Boltzmann distribution of energies for molecules of G at constant
+temperature, T°C.
+Sketch, on Fig. 3.2, the Boltzmann distribution of energies for molecules of G at a higher
+temperature, (T+100) °C.
+number of
+molecules
+Ea
+energy
+Fig. 3.2
+[2]
+
+[P2 评分标准 · MS 9]
+3(a)(v) · start at origin and not crossing original until beyond the peak 〔2〕
+· peak to the right-hand side of original peak AND lower than original
+· line does not cross the original after the peak reached
+
+页图  pages/s22_23/qp06.png  pages/s22_23/qp07.png  pages/s22_23/ms09.png
+
+────────────────────────────────────────────────────────────────────
+s22_23/Q3(b)(i)  |  9701/23 M/J 2022 Q3(b)(i)  |  1 分
+考纲  13.4
+考法  醚和醇分子式相同而官能团不同，属官能团异构
+
+[共用条件 · QP 6, 8]
+3 G belongs to a group of compounds called ethers.
+G
+H H H H
+H C C O C C H
+H H H H
+Fig. 3.1
+(b) The functional group in G is an oxygen atom bonded to two carbon atoms.
+G
+H H H H
+H C C O C C H
+H H H H
+Fig. 3.3
+G , H and J are structural isomers with molecular formula C₄H₁₀O.
+H and J are straight chain molecules.
+Table 3.3 shows the boiling points and reactions of G, H and J when heated under reflux with
+excess acidified K₂Cr₂O₇.
+Table 3.3
+G H J
+boiling point / °C 35 117 98
+heat under reflux with remains orange orange to green orange to green
+excess acidified K₂Cr₂O₇
+
+[QP 8]
+(i) Identify the type of structural isomerism shown between G and H using the information in
+Table 3.3.
+… [1]
+
+[P2 评分标准 · MS 9]
+3(b)(i) functional group 〔1〕
+
+页图  pages/s22_23/qp06.png  pages/s22_23/qp08.png  pages/s22_23/ms09.png
+
+────────────────────────────────────────────────────────────────────
+s22_23/Q3(b)(ii)  |  9701/23 M/J 2022 Q3(b)(ii)  |  1 分
+考纲  13.4
+考法  相同四碳骨架上羟基位置不同，属位置异构
+
+[共用条件 · QP 6, 8]
+3 G belongs to a group of compounds called ethers.
+G
+H H H H
+H C C O C C H
+H H H H
+Fig. 3.1
+(b) The functional group in G is an oxygen atom bonded to two carbon atoms.
+G
+H H H H
+H C C O C C H
+H H H H
+Fig. 3.3
+G , H and J are structural isomers with molecular formula C₄H₁₀O.
+H and J are straight chain molecules.
+Table 3.3 shows the boiling points and reactions of G, H and J when heated under reflux with
+excess acidified K₂Cr₂O₇.
+Table 3.3
+G H J
+boiling point / °C 35 117 98
+heat under reflux with remains orange orange to green orange to green
+excess acidified K₂Cr₂O₇
+
+[QP 8]
+(ii) Identify the type of structural isomerism shown between H and J using the information in
+Table 3.3.
+… [1]
+
+[P2 评分标准 · MS 9]
+3(b)(ii) positional 〔1〕
+
+页图  pages/s22_23/qp06.png  pages/s22_23/qp08.png  pages/s22_23/ms09.png
+
+────────────────────────────────────────────────────────────────────
+s22_23/Q3(b)(iii)  |  9701/23 M/J 2022 Q3(b)(iii)  |  3 分
+考纲  13.1
+考法  H画丁-1-醇，J画丁-2-醇，核对结构与名称位置
+
+[共用条件 · QP 6, 8]
+3 G belongs to a group of compounds called ethers.
+G
+H H H H
+H C C O C C H
+H H H H
+Fig. 3.1
+(b) The functional group in G is an oxygen atom bonded to two carbon atoms.
+G
+H H H H
+H C C O C C H
+H H H H
+Fig. 3.3
+G , H and J are structural isomers with molecular formula C₄H₁₀O.
+H and J are straight chain molecules.
+Table 3.3 shows the boiling points and reactions of G, H and J when heated under reflux with
+excess acidified K₂Cr₂O₇.
+Table 3.3
+G H J
+boiling point / °C 35 117 98
+heat under reflux with remains orange orange to green orange to green
+excess acidified K₂Cr₂O₇
+
+[QP 8]
+(iii) Draw a possible structure for H and for J. State the systematic name for each structure.
+H J
+name … name …
+[3]
+
+[P2 评分标准 · MS 10]
+3(b)(iii) J 〔3〕
+H
+name: butan-1-ol
+name: butan-2-ol
+M1 correct structures
+M2 correct structures in correct boxes H and J
+M3 correct corresponding name of both H and J
+
+页图  pages/s22_23/qp06.png  pages/s22_23/qp08.png  pages/s22_23/ms10.png
+
+────────────────────────────────────────────────────────────────────
+s22_23/Q3(c)  |  9701/23 M/J 2022 Q3(c)  |  2 分
+考纲  17.1
+考法  根据鉴别线索画丙醛展开式
+
+[共用条件 · QP 6]
+3 G belongs to a group of compounds called ethers.
+G
+H H H H
+H C C O C C H
+H H H H
+Fig. 3.1
+
+[QP 9]
+(c) K has molecular formula C₃H₆O.
+When K is added to 2,4-dinitrophenylhydrazine, an orange precipitate forms.
+When K is warmed with Tollens’ reagent, a silver mirror forms.
+Draw the displayed formula of K.
+K
+[2]
+
+[P2 评分标准 · MS 10]
+3(c) displayed formula of propanal 〔2〕
+M1 identification of propanal
+M2 correct use of displayed formula and correct formula used
+
+页图  pages/s22_23/qp06.png  pages/s22_23/qp09.png  pages/s22_23/ms10.png
+
+────────────────────────────────────────────────────────────────────
+s22_23/Q4(a)(i)  |  9701/23 M/J 2022 Q4(a)(i)  |  3 分
+考纲  14.2
+考法  双键攻Hδ⁺，氯氢键电子归氯，再由氯离子攻碳正离子
+
+[共用条件 · QP 10]
+4 (a) 2-methylpropene reacts with HCl (g) at room temperature. The major organic product is
+2-chloro-2-methylpropane.
+
+[QP 10]
+(i) Complete Fig. 4.1 to show the structure of the intermediate and mechanism for this
+reaction. Include charges, dipoles, lone pairs of electrons and curly arrows as appropriate.
+H₃C H CH₃
+Cl
+C C C
+CH₃
+H₃C H H₃C
+H Cl
+Fig. 4.1
+[3]
+
+[P2 评分标准 · MS 11]
+4(a)(i) 〔3〕
+M1 curly arrow from = to H AND correct dipole on H–Cl
+M2 correct intermediate
+M3 curly arrow from H–Cl bond to Cl AND curly arrow from lp on: Cl⁻ to C⁺
+
+页图  pages/s22_23/qp10.png  pages/s22_23/ms11.png
+
+────────────────────────────────────────────────────────────────────
+s22_23/Q4(a)(ii)  |  9701/23 M/J 2022 Q4(a)(ii)  |  2 分
+考纲  14.2
+考法  三个甲基供电子稳定叔碳正离子，主产2-氯-2-甲基丙烷
+
+[共用条件 · QP 10]
+4 (a) 2-methylpropene reacts with HCl (g) at room temperature. The major organic product is
+2-chloro-2-methylpropane.
+
+[QP 10]
+(ii) Explain why, in this reaction, 2-chloro-2-methylpropane is produced at a higher yield than
+1-chloro-2-methylpropane.
+… [2]
+
+[P2 评分标准 · MS 11]
+4(a)(ii) · intermediate OR C+ OR carbocation (formed) is more stable 〔2〕
+· due to greater (positive) inductive effect.
+· caused by 3 methyl groups / 3 alkyl groups / more alkyl groups attached to C⁺ / central C
+
+页图  pages/s22_23/qp10.png  pages/s22_23/ms11.png
+
+────────────────────────────────────────────────────────────────────
+s22_23/Q4(b)(i)  |  9701/23 M/J 2022 Q4(b)(i)  |  2 分
+考纲  15.1
+考法  卤素被羟基替换生成醇，反应属取代
+
+[共用条件 · QP 10]
+(b) Two bottles labelled Q and M each contain a straight-chain halogenoalkane with molecular
+formula C₄H₉X, where X represents Cl, Br or I.
+A sample from each bottle is added to separate samples of equal amounts of aqueous
+silver nitrate in ethanol. In each reaction, the same organic product, T, and a precipitate are
+made, as shown in Fig. 4.2.
+AgNO₃(aq) in ethanol AgNO₃(aq) in ethanol
+Q T M
+Fig. 4.2
+Table 4.1 describes the colour of each of the precipitates made.
+Table 4.1
+halogenoalkane added colour of precipitate
+to AgNO₃(aq) in ethanol
+Q white
+M yellow
+
+[QP 10]
+(i) Identify the functional group present in T and name the type of reaction that occurs using
+the information in Fig. 4.2 and Table 4.1.
+functional group in T …
+type of reaction …
+[2]
+
+[P2 评分标准 · MS 11]
+4(b)(i) M1 hydroxy(l) 〔2〕
+M2 substitution
+
+页图  pages/s22_23/qp10.png  pages/s22_23/ms11.png
+
+────────────────────────────────────────────────────────────────────
+s22_23/Q4(b)(ii)  |  9701/23 M/J 2022 Q4(b)(ii)  |  1 分
+考纲  11.3
+考法  沉淀离子式Ag⁺+I⁻→AgI，去掉旁观离子
+
+[共用条件 · QP 10]
+(b) Two bottles labelled Q and M each contain a straight-chain halogenoalkane with molecular
+formula C₄H₉X, where X represents Cl, Br or I.
+A sample from each bottle is added to separate samples of equal amounts of aqueous
+silver nitrate in ethanol. In each reaction, the same organic product, T, and a precipitate are
+made, as shown in Fig. 4.2.
+AgNO₃(aq) in ethanol AgNO₃(aq) in ethanol
+Q T M
+Fig. 4.2
+Table 4.1 describes the colour of each of the precipitates made.
+Table 4.1
+halogenoalkane added colour of precipitate
+to AgNO₃(aq) in ethanol
+Q white
+M yellow
+
+[QP 11]
+(ii) Construct an ionic equation to describe the formation of the yellow precipitate produced
+when M reacts with AgNO₃(aq) in ethanol.
+… [1]
+
+[P2 评分标准 · MS 11]
+4(b)(ii) I⁻ + Ag⁺ → AgI 〔1〕
+
+页图  pages/s22_23/qp10.png  pages/s22_23/qp11.png  pages/s22_23/ms11.png
+
+────────────────────────────────────────────────────────────────────
+s22_23/Q4(b)(iii)  |  9701/23 M/J 2022 Q4(b)(iii)  |  1 分
+考纲  15.1
+考法  M的碳碘键较弱，水解释出碘离子更快
+
+[共用条件 · QP 10]
+(b) Two bottles labelled Q and M each contain a straight-chain halogenoalkane with molecular
+formula C₄H₉X, where X represents Cl, Br or I.
+A sample from each bottle is added to separate samples of equal amounts of aqueous
+silver nitrate in ethanol. In each reaction, the same organic product, T, and a precipitate are
+made, as shown in Fig. 4.2.
+AgNO₃(aq) in ethanol AgNO₃(aq) in ethanol
+Q T M
+Fig. 4.2
+Table 4.1 describes the colour of each of the precipitates made.
+Table 4.1
+halogenoalkane added colour of precipitate
+to AgNO₃(aq) in ethanol
+Q white
+M yellow
+
+[QP 11]
+(iii) Describe which reagent, Q or M, will produce a precipitate more quickly when each is
+added to AgNO₃(aq) in ethanol. Explain your answer.
+reagent …
+[1]
+
+[P2 评分标准 · MS 11]
+4(b)(iii) M 〔1〕
+AND
+C–I (bond) is weak(er)
+
+页图  pages/s22_23/qp10.png  pages/s22_23/qp11.png  pages/s22_23/ms11.png
+
+────────────────────────────────────────────────────────────────────
+s22_23/Q4(b)(iv)  |  9701/23 M/J 2022 Q4(b)(iv)  |  1 分
+考纲  17.1
+考法  仲丁醇碘仿反应除黄色固体外生成丙酸根
+
+[共用条件 · QP 10]
+(b) Two bottles labelled Q and M each contain a straight-chain halogenoalkane with molecular
+formula C₄H₉X, where X represents Cl, Br or I.
+A sample from each bottle is added to separate samples of equal amounts of aqueous
+silver nitrate in ethanol. In each reaction, the same organic product, T, and a precipitate are
+made, as shown in Fig. 4.2.
+AgNO₃(aq) in ethanol AgNO₃(aq) in ethanol
+Q T M
+Fig. 4.2
+Table 4.1 describes the colour of each of the precipitates made.
+Table 4.1
+halogenoalkane added colour of precipitate
+to AgNO₃(aq) in ethanol
+Q white
+M yellow
+
+[QP 11]
+(iv) When pure T is added to alkaline I₂(aq), a yellow precipitate and an anion, L, are made.
+Identify the anion L.
+… [1]
+
+[P2 评分标准 · MS 11]
+4(b)(iv) C2H5COO⁻ OR CH3CH2CO2– or propanoate (an)ion 〔1〕
+
+页图  pages/s22_23/qp10.png  pages/s22_23/qp11.png  pages/s22_23/ms11.png
+
+────────────────────────────────────────────────────────────────────
+s22_23/Q4(b)(v)  |  9701/23 M/J 2022 Q4(b)(v)  |  2 分
+考纲  15.1
+考法  丙酸根补回碘仿的一碳，直链原料为2-碘丁烷
+
+[共用条件 · QP 10]
+(b) Two bottles labelled Q and M each contain a straight-chain halogenoalkane with molecular
+formula C₄H₉X, where X represents Cl, Br or I.
+A sample from each bottle is added to separate samples of equal amounts of aqueous
+silver nitrate in ethanol. In each reaction, the same organic product, T, and a precipitate are
+made, as shown in Fig. 4.2.
+AgNO₃(aq) in ethanol AgNO₃(aq) in ethanol
+Q T M
+Fig. 4.2
+Table 4.1 describes the colour of each of the precipitates made.
+Table 4.1
+halogenoalkane added colour of precipitate
+to AgNO₃(aq) in ethanol
+Q white
+M yellow
+
+[QP 11]
+(v) Deduce the structure of the straight-chain halogenoalkane M.
+[2]
+
+[P2 评分标准 · MS 11]
+4(b)(v) CH3CH2CHICH3 〔2〕
+M1 correct identification of I on 4C molecule
+M2 unambiguous structure of M – unbranched with 4C and I on 2C
+
+页图  pages/s22_23/qp10.png  pages/s22_23/qp11.png  pages/s22_23/ms11.png
+
+────────────────────────────────────────────────────────────────────
+s22_23/Q5(a)(i)  |  9701/23 M/J 2022 Q5(a)(i)  |  1 分
+考纲  14.2
+考法  高锰酸钾须冷且稀，使双键成邻二醇
+
+[共用条件 · QP 12]
+5 (a) But-2-ene reacts with KMnO₄ to form organic product, Y.
+Y does not react with Na₂CO₃.
+A gas is produced when an excess of Na is added to Y.
+
+[QP 12]
+(i) Describe the conditions for the KMnO₄ used in the reaction to form Y from but-2-ene.
+… [1]
+
+[P2 评分标准 · MS 12]
+5(a)(i) cold + dilute 〔1〕
+
+页图  pages/s22_23/qp12.png  pages/s22_23/ms12.png
+
+────────────────────────────────────────────────────────────────────
+s22_23/Q5(a)(ii)  |  9701/23 M/J 2022 Q5(a)(ii)  |  3 分
+考纲  16.1
+考法  每摩尔Y放一摩尔氢说明两个羟基，写丁烷-2,3-二醇
+
+[共用条件 · QP 12]
+5 (a) But-2-ene reacts with KMnO₄ to form organic product, Y.
+Y does not react with Na₂CO₃.
+A gas is produced when an excess of Na is added to Y.
+
+[QP 12]
+(ii) 24.0 cm³ of gas is produced when an excess of Na is added to 0.001 mol of Y, when
+measured under room conditions.
+Assume that 1 mol of gas occupies 24.0 dm³ under room conditions.
+Deduce a possible structure of Y. Explain your answer.
+[3]
+
+[P2 评分标准 · MS 12]
+5(a)(ii) M1 unbranched 4C structure AND any number of –OH in any position 〔3〕
+M2 0.001 mol H2 made from 0.001 mol Y
+AND
+R–OH + Na → RONa + ½H2 OR use of 1 OH (group) → ½H2
+M3 CH3CH(OH)CH(OH)CH3
+
+页图  pages/s22_23/qp12.png  pages/s22_23/ms12.png
+
+────────────────────────────────────────────────────────────────────
+s22_23/Q5(b)(i)  |  9701/23 M/J 2022 Q5(b)(i)  |  1 分
+考纲  22.2
+考法  分子离子相邻峰高比2.2%除以1.1%推两个碳
+
+[共用条件 · QP 12]
+(b) Z contains three types of atom: carbon, hydrogen and a halogen. The mass spectrum of Z is
+recorded. Fig. 5.1 shows a section of the mass spectrum at m/e greater than 63.
+The fragment at m/e = 64 is the molecular ion peak.
+100
+100
+80
+relative 60
+abundance 40
+33.3
+20
+2.2
+0
+63 64 65 66 67
+m/e
+Fig. 5.1
+
+[QP 12]
+(i) Deduce the number of carbon atoms present in a molecule of Z using Fig. 5.1.
+Show your working.
+… [1]
+
+[P2 评分标准 · MS 12]
+5(b)(i) 100 × 2.2 / 1.1 × 100 = 2 〔1〕
+
+页图  pages/s22_23/qp12.png  pages/s22_23/ms12.png
+
+────────────────────────────────────────────────────────────────────
+s22_23/Q5(b)(ii)  |  9701/23 M/J 2022 Q5(b)(ii)  |  1 分
+考纲  22.2
+考法  M+2峰来自氯37取代氯35，约三比一辨氯
+
+[共用条件 · QP 12]
+(b) Z contains three types of atom: carbon, hydrogen and a halogen. The mass spectrum of Z is
+recorded. Fig. 5.1 shows a section of the mass spectrum at m/e greater than 63.
+The fragment at m/e = 64 is the molecular ion peak.
+100
+100
+80
+relative 60
+abundance 40
+33.3
+20
+2.2
+0
+63 64 65 66 67
+m/e
+Fig. 5.1
+
+[QP 13]
+(ii) Deduce which halogen is present in Z using Fig. 5.1. Explain your answer.
+… [1]
+
+[P2 评分标准 · MS 12]
+5(b)(ii) chlorine / Cl 〔1〕
+AND
+peak at M+2 represents the molecular ion with 37–Cl
+(rather than 35–Cl as relative abundance of (peaks) M: M+2 is 100:33 / 3:1)
+OR
+relative abundance of (peaks) M: M+2 is 100:33.3 / 3:1 (so peak at M+2 contains 37–Cl)
+
+页图  pages/s22_23/qp12.png  pages/s22_23/qp13.png  pages/s22_23/ms12.png
+
+────────────────────────────────────────────────────────────────────
+s22_23/Q5(b)(iii)  |  9701/23 M/J 2022 Q5(b)(iii)  |  3 分
+考纲  22.2
+考法  质荷比29为C₂H₅⁺、49为CH₂Cl⁺，推氯乙烷
+
+[共用条件 · QP 12]
+(b) Z contains three types of atom: carbon, hydrogen and a halogen. The mass spectrum of Z is
+recorded. Fig. 5.1 shows a section of the mass spectrum at m/e greater than 63.
+The fragment at m/e = 64 is the molecular ion peak.
+100
+100
+80
+relative 60
+abundance 40
+33.3
+20
+2.2
+0
+63 64 65 66 67
+m/e
+Fig. 5.1
+
+[QP 13]
+(iii) There are also peaks at m/e = 29 and m/e = 49.
+Suggest the formulae of these fragments.
+Deduce the name of Z.
+m/e = 29 …
+m/e = 49 …
+name of Z …
+[3]
+
+[P2 评分标准 · MS 12]
+5(b)(iii) m / e = 29: C2H5+ 〔3〕
+m / e = 49: CH2Cl⁺
+name of Z: chloroethane
+
+页图  pages/s22_23/qp12.png  pages/s22_23/qp13.png  pages/s22_23/ms12.png

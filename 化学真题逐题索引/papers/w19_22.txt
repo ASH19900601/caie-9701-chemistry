@@ -1,0 +1,1108 @@
+9701/22 O/N 2019  |  P2  |  60 marks on QP
+QP  pdf/9701_w19_qp_22.pdf
+MS  pdf/9701_w19_ms_22.pdf
+题卷与 MS 由 PDF 文本层转写。结构式、弯箭头、上下标、分式、图谱及表格位置请核对页图。
+页码从 1 开始。页图路径相对索引根目录。〔数字〕为 MS 分值栏，题面分数保留原印刷值。
+
+────────────────────────────────────────────────────────────────────
+w19_22/Q1(a)(i)  |  9701/22 O/N 2019 Q1(a)(i)  |  1 分
+考纲  1.3
+考法  绘制双叶形的原子轨道
+
+[共用条件 · QP 2]
+1 In the Periodic Table, the p block contains elements whose outer electrons are found in the
+p subshell.
+(a) Elements in the p block show a general increase in first ionisation energy as the atomic number
+increases.
+
+[QP 2]
+(i) Draw the shape of a p orbital.
+[1]
+
+[P2 评分标准 · MS 4]
+1(a)(i) 〔1〕
+[答案为图示，见下方 MS 页图。]
+
+页图  pages/w19_22/qp02.png  pages/w19_22/ms04.png
+
+────────────────────────────────────────────────────────────────────
+w19_22/Q1(a)(ii)  |  9701/22 O/N 2019 Q1(a)(ii)  |  1 分
+考纲  1.4
+考法  气态硅原子失电子写气态一价硅离子
+
+[共用条件 · QP 2]
+1 In the Periodic Table, the p block contains elements whose outer electrons are found in the
+p subshell.
+(a) Elements in the p block show a general increase in first ionisation energy as the atomic number
+increases.
+
+[QP 2]
+(ii) Write an equation to show the first ionisation energy of silicon.
+… [1]
+
+[P2 评分标准 · MS 4]
+1(a)(ii) Si(g) → Si⁺(g) + e⁻ 〔1〕
+
+页图  pages/w19_22/qp02.png  pages/w19_22/ms04.png
+
+────────────────────────────────────────────────────────────────────
+w19_22/Q1(a)(iii)  |  9701/22 O/N 2019 Q1(a)(iii)  |  2 分
+考纲  1.4
+考法  同周期屏蔽近似核电荷增大使电子更难移去
+
+[共用条件 · QP 2]
+1 In the Periodic Table, the p block contains elements whose outer electrons are found in the
+p subshell.
+(a) Elements in the p block show a general increase in first ionisation energy as the atomic number
+increases.
+
+[QP 2]
+(iii) Explain why there is a general increase in first ionisation energies of the elements across
+Period 3.
+… [2]
+
+[P2 评分标准 · MS 4]
+1(a)(iii) M1: similar shielding AND increase in proton number / atomic number / nuclear charge 〔2〕
+M2: increased nuclear attraction
+
+页图  pages/w19_22/qp02.png  pages/w19_22/ms04.png
+
+────────────────────────────────────────────────────────────────────
+w19_22/Q1(a)(iv)  |  9701/22 O/N 2019 Q1(a)(iv)  |  2 分
+考纲  1.4
+考法  第三至第四电离能突跃定位第十三族
+
+[共用条件 · QP 2]
+1 In the Periodic Table, the p block contains elements whose outer electrons are found in the
+p subshell.
+(a) Elements in the p block show a general increase in first ionisation energy as the atomic number
+increases.
+
+[QP 3]
+(iv) Element A is in the p block.
+The graph shows the successive ionisation energies for the removal of the first ten
+electrons of A.
+ionisation
+energy
+1 2 3 4 5 6 7 8 9 10
+number of electrons removed
+State and explain the group of the Periodic Table that element A belongs to.
+group number …
+explanation …
+[2]
+
+[P2 评分标准 · MS 4]
+1(a)(iv) M1: 3 OR 13 〔2〕
+M2: large(r) increase between third and fourth ionisation energies OR large(r) increase after third electron removed
+
+页图  pages/w19_22/qp02.png  pages/w19_22/qp03.png  pages/w19_22/ms04.png
+
+────────────────────────────────────────────────────────────────────
+w19_22/Q1(b)(i)  |  9701/22 O/N 2019 Q1(b)(i)  |  3 分
+考纲  1.2 · 2.1
+考法  硅同位素丰度加权求原子量
+
+[共用条件 · QP 2, 4]
+1 In the Periodic Table, the p block contains elements whose outer electrons are found in the
+p subshell.
+(b) Silicon is found in many compounds in the Earth’s crust. Silicon has only three naturally
+occurring isotopes, ²⁸Si, ²⁹Si and ³⁰Si.
+
+[QP 4]
+(i) The table shows data for ²⁸Si, ²⁹Si and ³⁰Si.
+²⁸Si ²⁹Si ³⁰Si
+relative isotopic mass 28.0 29.0 30.0
+A sample of silicon contains 92.2% ²⁸Si. The total percentage abundance of ²⁹Si and ³⁰Si
+in the sample is 7.8%.
+The relative atomic mass, Ar, of silicon in the sample is 28.09.
+Calculate the percentage abundance of ³⁰Si.
+Give your answer to one decimal place.
+percentage abundance of ³⁰Si = … %
+[3]
+
+[P2 评分标准 · MS 4]
+1(b)(i) M1: 〔3〕
+(92.2×28)+ ²⁹Si×29 + ³⁰Si×30
+( ) ( )
+= 28.09
+100
+M2: (x =) 6.6 OR 28.09 = 28.078 + x (where x = abundance of Si-29)
+M3: 7.8 – M2 calculated correctly to one decimal place (or more)
+(=) 1.2%
+
+页图  pages/w19_22/qp02.png  pages/w19_22/qp04.png  pages/w19_22/ms04.png
+
+────────────────────────────────────────────────────────────────────
+w19_22/Q1(b)(ii)  |  9701/22 O/N 2019 Q1(b)(ii)  |  3 分
+考纲  4.2
+考法  氮化硅巨型共价结构与性质
+
+[共用条件 · QP 2, 4]
+1 In the Periodic Table, the p block contains elements whose outer electrons are found in the
+p subshell.
+(b) Silicon is found in many compounds in the Earth’s crust. Silicon has only three naturally
+occurring isotopes, ²⁸Si, ²⁹Si and ³⁰Si.
+
+[QP 4]
+(ii) Silicon reacts with nitrogen gas to form Si₃N₄.
+Si₃N₄ is a solid with a melting point of 1900 °C. It is insoluble in water and does not conduct
+electricity when molten.
+Suggest the type of bonding in and structure of Si₃N₄. Explain your answer.
+… [3]
+
+[P2 评分标准 · MS 4]
+1(b)(ii) M1 giant (molecule) 〔3〕
+M2 strong covalent bonds (between atoms / particles)
+M3 no mobile charged particles / carriers
+
+页图  pages/w19_22/qp02.png  pages/w19_22/qp04.png  pages/w19_22/ms04.png
+
+────────────────────────────────────────────────────────────────────
+w19_22/Q1(c)(i)  |  9701/22 O/N 2019 Q1(c)(i)  |  1 分
+考纲  2.3
+考法  乙硫醇耗4.5份氧生成两CO₂三水和SO₂
+
+[共用条件 · QP 2, 5]
+1 In the Periodic Table, the p block contains elements whose outer electrons are found in the
+p subshell.
+(c) Sulfur-containing compounds, such as C₂H₅SH, are found in fossil fuels, and produce SO₂
+when they are burned.
+
+[QP 5]
+(i) Write the equation to show the complete combustion of C₂H₅SH.
+… [1]
+
+[P2 评分标准 · MS 4]
+1(c)(i) 〔1〕
+C2H5SH + 4 1 2 → 2CO2 + 3H2O + SO2
+2 O
+
+页图  pages/w19_22/qp02.png  pages/w19_22/qp05.png  pages/w19_22/ms04.png
+
+────────────────────────────────────────────────────────────────────
+w19_22/Q1(c)(ii)  |  9701/22 O/N 2019 Q1(c)(ii)  |  2 分
+考纲  12.1
+考法  二氧化硫入雨水形成酸雨
+
+[共用条件 · QP 2, 5]
+1 In the Periodic Table, the p block contains elements whose outer electrons are found in the
+p subshell.
+(c) Sulfur-containing compounds, such as C₂H₅SH, are found in fossil fuels, and produce SO₂
+when they are burned.
+
+[QP 5]
+(ii) State why the presence of SO₂ in the atmosphere has environmental consequences.
+Describe one of the consequences on the environment.
+… [2]
+
+[P2 评分标准 · MS 5]
+1(c)(ii) M1: (causes) acid rain OR reacts/dissolves with (rain)water (vapour) to form (sulfuric / sulfurous) acid 〔2〕
+M2: one point from the following list.
+• lowers pH / increases acidity of rivers / lakes / oceans / water supplies / seas / soil / ground water
+• kills/harms / damages fish
+• kills / harms / damages plants / damages coral / aquatic life / plants / crops / trees or deforestation
+• leaches (toxic) aluminium (ions / salts) from soil (into rivers / lakes)
+• leaches away soil nutrients / soil unfit for agriculture
+• damages / weathers / erodes / destroys buildings / statues
+
+页图  pages/w19_22/qp02.png  pages/w19_22/qp05.png  pages/w19_22/ms05.png
+
+────────────────────────────────────────────────────────────────────
+w19_22/Q1(d)(i)  |  9701/22 O/N 2019 Q1(d)(i)  |  2 分
+考纲  7.1
+考法  二氧化硫与臭氧平衡两边气体系数相等增压无效
+
+[共用条件 · QP 2, 5]
+1 In the Periodic Table, the p block contains elements whose outer electrons are found in the
+p subshell.
+(d) SO₂ can react with ozone, O₃, to form SO₃ in two different reactions.
+
+[QP 5]
+(i) In one reaction, SO₂ reacts with O₃ until a dynamic equilibrium is established.
+SO₂(g) + O₃(g) SO₃(g) + O₂(g)
+State and explain the effect of an increase in pressure on the composition of the equilibrium
+mixture.
+… [2]
+
+[P2 评分标准 · MS 5]
+1(d)(i) M1: no effect / none 〔2〕
+M2: equal mol(es) (of gas) on both sides (of equilibrium / equation) owtte
+
+页图  pages/w19_22/qp02.png  pages/w19_22/qp05.png  pages/w19_22/ms05.png
+
+────────────────────────────────────────────────────────────────────
+w19_22/Q1(d)(ii)  |  9701/22 O/N 2019 Q1(d)(ii)  |  2 分
+考纲  7.1
+考法  升温增加正向产物判吸热，温度选高于300K
+
+[共用条件 · QP 2, 5]
+1 In the Periodic Table, the p block contains elements whose outer electrons are found in the
+p subshell.
+(d) SO₂ can react with ozone, O₃, to form SO₃ in two different reactions.
+
+[QP 5]
+(ii) In the other reaction, a different equilibrium is established at 300 K as shown.
+3SO₂(g) + O₃(g) 3SO₃(g) ΔH = +462.3 kJ mol⁻¹
+Suggest a temperature needed to increase the yield of SO₃ at equilibrium.
+Explain your answer.
+… [2]
+
+[P2 评分标准 · MS 5]
+1(d)(ii) M1: (forward reaction is) endothermic 〔2〕
+M2: Any temperature higher than 300 K
+
+页图  pages/w19_22/qp02.png  pages/w19_22/qp05.png  pages/w19_22/ms05.png
+
+────────────────────────────────────────────────────────────────────
+w19_22/Q2(a)  |  9701/22 O/N 2019 Q2(a)  |  2 分
+考纲  9.2
+考法  周期氧化物化学式和酸碱性
+
+[共用条件 · QP 6]
+2 Oxygen is the most abundant element in the Earth’s crust. It reacts with other elements to form
+stable compounds, ions and molecules.
+
+[QP 6]
+(a) Complete the table to give the formulae and acid/base behaviour of some of the oxides of the
+Period 3 elements.
+element sodium aluminium silicon phosphorus sulfur
+formula of oxide Na₂O SO₃
+acid/base behaviour amphoteric
+[2]
+
+[P2 评分标准 · MS 6]
+2(a) Na O Al O SiO P O P O /P O / P O SO 〔2〕
+2 2 3 2 4 10 / 4 6 2 3 2 5 3
+basic amphoteric acidic acidic acidic
+M1: all formulae correct
+M2: all acid / base behaviour correctly stated
+
+页图  pages/w19_22/qp06.png  pages/w19_22/ms06.png
+
+────────────────────────────────────────────────────────────────────
+w19_22/Q2(b)(i)  |  9701/22 O/N 2019 Q2(b)(i)  |  1 分
+考纲  10.1
+考法  两性氢氧化铍能分别与酸和碱反应
+
+[共用条件 · QP 6]
+2 Oxygen is the most abundant element in the Earth’s crust. It reacts with other elements to form
+stable compounds, ions and molecules.
+(b) Group 2 elements form stable hydroxides, with general formula M(OH)₂, where M is the Group 2
+element.
+
+[QP 6]
+(i) Beryllium hydroxide, Be(OH)₂, is an amphoteric compound that shows similar chemical
+reactions to aluminium oxide.
+State the meaning of the term amphoteric.
+… [1]
+
+[P2 评分标准 · MS 6]
+2(b)(i) reacts with both acid and base 〔1〕
+
+页图  pages/w19_22/qp06.png  pages/w19_22/ms06.png
+
+────────────────────────────────────────────────────────────────────
+w19_22/Q2(b)(ii)  |  9701/22 O/N 2019 Q2(b)(ii)  |  1 分
+考纲  7.2
+考法  中和净离子方程仅保留质子和氢氧根生成水
+
+[共用条件 · QP 6]
+2 Oxygen is the most abundant element in the Earth’s crust. It reacts with other elements to form
+stable compounds, ions and molecules.
+(b) Group 2 elements form stable hydroxides, with general formula M(OH)₂, where M is the Group 2
+element.
+
+[QP 6]
+(ii) Write an ionic equation for the reaction of magnesium hydroxide, Mg(OH)₂, with
+hydrochloric acid.
+… [1]
+
+[P2 评分标准 · MS 6]
+2(b)(ii) OH⁻ + H⁺ → H2O 〔1〕
+
+页图  pages/w19_22/qp06.png  pages/w19_22/ms06.png
+
+────────────────────────────────────────────────────────────────────
+w19_22/Q2(b)(iii)  |  9701/22 O/N 2019 Q2(b)(iii)  |  1 分
+考纲  10.1
+考法  金属锶制碱放氢冒泡，氧化锶水合不冒泡
+
+[共用条件 · QP 6]
+2 Oxygen is the most abundant element in the Earth’s crust. It reacts with other elements to form
+stable compounds, ions and molecules.
+(b) Group 2 elements form stable hydroxides, with general formula M(OH)₂, where M is the Group 2
+element.
+
+[QP 6]
+(iii) Two methods of preparing strontium hydroxide are shown.
+H₂O strontium H₂O strontium
+strontium hydroxide oxide
+reaction 1 reaction 2
+State one difference between the observations you would make for reaction 1 and
+reaction 2.
+… [1]
+
+[P2 评分标准 · MS 6]
+2(b)(iii) reaction with strontium / reaction 1 will effervesce / fizz / bubble 〔1〕
+OR
+no fizzes / bubbles / effervescence with SrO
+
+页图  pages/w19_22/qp06.png  pages/w19_22/ms06.png
+
+────────────────────────────────────────────────────────────────────
+w19_22/Q2(b)(iv)  |  9701/22 O/N 2019 Q2(b)(iv)  |  1 分
+考纲  10.1
+考法  第二族氢氧化物向下溶解度增大
+
+[共用条件 · QP 6]
+2 Oxygen is the most abundant element in the Earth’s crust. It reacts with other elements to form
+stable compounds, ions and molecules.
+(b) Group 2 elements form stable hydroxides, with general formula M(OH)₂, where M is the Group 2
+element.
+
+[QP 6]
+(iv) State how the solubility of the Group 2 hydroxides changes down the group.
+… [1]
+
+[P2 评分标准 · MS 6]
+2(b)(iv) increases 〔1〕
+
+页图  pages/w19_22/qp06.png  pages/w19_22/ms06.png
+
+────────────────────────────────────────────────────────────────────
+w19_22/Q2(c)(i)  |  9701/22 O/N 2019 Q2(c)(i)  |  2 分
+考纲  4.1
+考法  用二氧化碳分压5370帕和293开尔文算摩尔数
+
+[共用条件 · QP 6, 7]
+2 Oxygen is the most abundant element in the Earth’s crust. It reacts with other elements to form
+stable compounds, ions and molecules.
+(c) Sodium peroxide, Na₂O₂, reacts with CO₂.
+Na O (s) + CO (g) → Na CO (s) + ¹₂O (g)
+2 2 2 2 3 2
+The partial pressure of CO₂(g) in a 0.500 dm³ sample of air is 5.37 kPa at 20 °C.
+
+[QP 7]
+(i) Calculate the amount, in moles, of CO₂(g) present in the sample of air at 20 °C.
+amount of CO₂(g) = … mol [2]
+
+[P2 评分标准 · MS 6]
+2(c)(i) M1: correct conversion of quantities 〔2〕
+V = 5(.00) × 10⁻⁴ (m³)
+T = 293 (K)
+p = 5.37(0) × 10³ (Pa)
+M2: calculation to find n using n = PV / RT
+(n) = 1.1 × 10⁻³ (mol)
+
+页图  pages/w19_22/qp06.png  pages/w19_22/qp07.png  pages/w19_22/ms06.png
+
+────────────────────────────────────────────────────────────────────
+w19_22/Q2(c)(ii)  |  9701/22 O/N 2019 Q2(c)(ii)  |  1 分
+考纲  2.4
+考法  等摩尔过氧化钠乘78得0.0860克
+
+[共用条件 · QP 6, 7]
+2 Oxygen is the most abundant element in the Earth’s crust. It reacts with other elements to form
+stable compounds, ions and molecules.
+(c) Sodium peroxide, Na₂O₂, reacts with CO₂.
+Na O (s) + CO (g) → Na CO (s) + ¹₂O (g)
+2 2 2 2 3 2
+The partial pressure of CO₂(g) in a 0.500 dm³ sample of air is 5.37 kPa at 20 °C.
+
+[QP 7]
+(ii) Calculate the mass of Na₂O₂(s) that would react fully with the amount of CO₂(g) calculated
+in (i).
+mass of Na₂O₂(s) = … g [1]
+
+[P2 评分标准 · MS 6]
+2(c)(ii) (i)× 78 = 0.0860 g 〔1〕
+
+页图  pages/w19_22/qp06.png  pages/w19_22/qp07.png  pages/w19_22/ms06.png
+
+────────────────────────────────────────────────────────────────────
+w19_22/Q2(c)(iii)  |  9701/22 O/N 2019 Q2(c)(iii)  |  2 分
+考纲  3.7
+考法  过氧根氧氧单键及二负电荷
+
+[共用条件 · QP 6, 7]
+2 Oxygen is the most abundant element in the Earth’s crust. It reacts with other elements to form
+stable compounds, ions and molecules.
+(c) Sodium peroxide, Na₂O₂, reacts with CO₂.
+Na O (s) + CO (g) → Na CO (s) + ¹₂O (g)
+2 2 2 2 3 2
+The partial pressure of CO₂(g) in a 0.500 dm³ sample of air is 5.37 kPa at 20 °C.
+
+[QP 7]
+(iii) The peroxide ion, O₂²⁻, has a single covalent bond between the two oxygen atoms. Each
+oxygen atom carries a negative charge.
+Draw a ‘dot-and-cross’ diagram for the peroxide ion. Show outer electrons only.
+[2]
+
+[P2 评分标准 · MS 6]
+2(c)(iii) 〔2〕
+O O
+M1: bonding pair between the two O
+M2: total of 14 electrons distributed equally between the two O
+
+页图  pages/w19_22/qp06.png  pages/w19_22/qp07.png  pages/w19_22/ms06.png
+
+────────────────────────────────────────────────────────────────────
+w19_22/Q3(a)(i)  |  9701/22 O/N 2019 Q3(a)(i)  |  1 分
+考纲  9.2
+考法  磷与氯气反应绿色消退出现白烟
+
+[共用条件 · QP 8]
+3 A series of reactions for phosphorus and its compounds is shown.
+excess Cl₂ H₂O NH₃ + –
+P PCl₅ H₃PO₄ (NH₄ )(H₂PO₄ )
+reaction 1 reaction 2 reaction 3
+
+[QP 8]
+(a) (i) State what you would observe in reaction 1.
+… [1]
+
+[P2 评分标准 · MS 7]
+3(a)(i) green gas fades 〔1〕
+OR
+white solid / white powder / white smoke / white fumes
+
+页图  pages/w19_22/qp08.png  pages/w19_22/ms07.png
+
+────────────────────────────────────────────────────────────────────
+w19_22/Q3(a)(ii)  |  9701/22 O/N 2019 Q3(a)(ii)  |  1 分
+考纲  9.2
+考法  五氯化磷遇水制磷酸属于水解
+
+[共用条件 · QP 8]
+3 A series of reactions for phosphorus and its compounds is shown.
+excess Cl₂ H₂O NH₃ + –
+P PCl₅ H₃PO₄ (NH₄ )(H₂PO₄ )
+reaction 1 reaction 2 reaction 3
+
+[QP 8]
+(ii) State the type of reaction that occurs in reaction 2.
+… [1]
+
+[P2 评分标准 · MS 7]
+3(a)(ii) hydrolysis 〔1〕
+
+页图  pages/w19_22/qp08.png  pages/w19_22/ms07.png
+
+────────────────────────────────────────────────────────────────────
+w19_22/Q3(a)(iii)  |  9701/22 O/N 2019 Q3(a)(iii)  |  2 分
+考纲  6.1
+考法  磷零升正五被氧化，氮正五降正四被还原
+
+[共用条件 · QP 8]
+3 A series of reactions for phosphorus and its compounds is shown.
+excess Cl₂ H₂O NH₃ + –
+P PCl₅ H₃PO₄ (NH₄ )(H₂PO₄ )
+reaction 1 reaction 2 reaction 3
+
+[QP 8]
+(iii) H₃PO₄ can be produced by direct reaction of phosphorus with nitric acid.
+P + 5HNO₃ → H₂O + 5NO₂ + H₃PO₄
+Use oxidation numbers to show that this reaction is a redox reaction.
+… [2]
+
+[P2 评分标准 · MS 7]
+3(a)(iii) • P goes from 0 to (+)5 / (+)V 〔2〕
+• P is oxidised
+• N goes from (+)5 / (+)V to (+)4 / (+)IV
+• N is reduced
+Award one mark for two correct bullet points, award two marks for all four correct.
+
+页图  pages/w19_22/qp08.png  pages/w19_22/ms07.png
+
+────────────────────────────────────────────────────────────────────
+w19_22/Q3(b)(i)  |  9701/22 O/N 2019 Q3(b)(i)  |  1 分
+考纲  7.2
+考法  氨接受质子作碱形成铵离子
+
+[共用条件 · QP 8]
+3 A series of reactions for phosphorus and its compounds is shown.
+excess Cl₂ H₂O NH₃ + –
+P PCl₅ H₃PO₄ (NH₄ )(H₂PO₄ )
+reaction 1 reaction 2 reaction 3
+(b) Reaction 3 is a neutralisation reaction in which NH₃ acts as a base.
+
+[QP 8]
+(i) Explain how NH₃ acts as a base in reaction 3.
+… [1]
+
+[P2 评分标准 · MS 7]
+3(b)(i) accepts a proton / H⁺ 〔1〕
+OR
+donates a (lone) pair of e⁻
+
+页图  pages/w19_22/qp08.png  pages/w19_22/ms07.png
+
+────────────────────────────────────────────────────────────────────
+w19_22/Q3(b)(ii)  |  9701/22 O/N 2019 Q3(b)(ii)  |  1 分
+考纲  3.5
+考法  画铵离子正四面体标109.5°键角
+
+[共用条件 · QP 8]
+3 A series of reactions for phosphorus and its compounds is shown.
+excess Cl₂ H₂O NH₃ + –
+P PCl₅ H₃PO₄ (NH₄ )(H₂PO₄ )
+reaction 1 reaction 2 reaction 3
+(b) Reaction 3 is a neutralisation reaction in which NH₃ acts as a base.
+
+[QP 8]
+(ii) Draw the three-dimensional shape of the ammonium ion, NH₄⁺. Give the bond angle.
+bond angle = … ° [1]
+
+[P2 评分标准 · MS 7]
+3(b)(ii) 3-D shape AND bond angle 〔1〕
+AND 109 1(°)
+2
+
+页图  pages/w19_22/qp08.png  pages/w19_22/ms07.png
+
+────────────────────────────────────────────────────────────────────
+w19_22/Q3(b)(iii)  |  9701/22 O/N 2019 Q3(b)(iii)  |  1 分
+考纲  12.1
+考法  铵盐用作农业肥料
+
+[共用条件 · QP 8]
+3 A series of reactions for phosphorus and its compounds is shown.
+excess Cl₂ H₂O NH₃ + –
+P PCl₅ H₃PO₄ (NH₄ )(H₂PO₄ )
+reaction 1 reaction 2 reaction 3
+(b) Reaction 3 is a neutralisation reaction in which NH₃ acts as a base.
+
+[QP 8]
+(iii) State the industrial importance of compounds such as (NH₄⁺)(H₂PO₄⁻).
+… [1]
+
+[P2 评分标准 · MS 7]
+3(b)(iii) fertilisers 〔1〕
+
+页图  pages/w19_22/qp08.png  pages/w19_22/ms07.png
+
+────────────────────────────────────────────────────────────────────
+w19_22/Q3(c)(i)  |  9701/22 O/N 2019 Q3(c)(i)  |  1 分
+考纲  16.1
+考法  乙醇与五氯化磷除氯乙烷另得POCl₃和HCl
+
+[共用条件 · QP 8, 9]
+3 A series of reactions for phosphorus and its compounds is shown.
+excess Cl₂ H₂O NH₃ + –
+P PCl₅ H₃PO₄ (NH₄ )(H₂PO₄ )
+reaction 1 reaction 2 reaction 3
+(c) PCl₅ can be used to convert alcohols to halogenoalkanes.
+
+[QP 9]
+(i) Write an equation for the reaction of C₂H₅OH with PCl₅ to form C₂H₅Cl.
+… [1]
+
+[P2 评分标准 · MS 7]
+3(c)(i) C2H5OH + PCl5 → C2H5Cl+ POCl3+ HCl 〔1〕
+
+页图  pages/w19_22/qp08.png  pages/w19_22/qp09.png  pages/w19_22/ms07.png
+
+────────────────────────────────────────────────────────────────────
+w19_22/Q3(c)(ii)  |  9701/22 O/N 2019 Q3(c)(ii)  |  1 分
+考纲  16.1
+考法  氯替换乙醇羟基属取代
+
+[共用条件 · QP 8, 9]
+3 A series of reactions for phosphorus and its compounds is shown.
+excess Cl₂ H₂O NH₃ + –
+P PCl₅ H₃PO₄ (NH₄ )(H₂PO₄ )
+reaction 1 reaction 2 reaction 3
+(c) PCl₅ can be used to convert alcohols to halogenoalkanes.
+
+[QP 9]
+(ii) State the type of reaction in (i).
+… [1]
+
+[P2 评分标准 · MS 7]
+3(c)(ii) substitution 〔1〕
+
+页图  pages/w19_22/qp08.png  pages/w19_22/qp09.png  pages/w19_22/ms07.png
+
+────────────────────────────────────────────────────────────────────
+w19_22/Q3(c)(iii)  |  9701/22 O/N 2019 Q3(c)(iii)  |  2 分
+考纲  11.3
+考法  碘离子还原性强影响制碘代烷
+
+[共用条件 · QP 8, 9]
+3 A series of reactions for phosphorus and its compounds is shown.
+excess Cl₂ H₂O NH₃ + –
+P PCl₅ H₃PO₄ (NH₄ )(H₂PO₄ )
+reaction 1 reaction 2 reaction 3
+(c) PCl₅ can be used to convert alcohols to halogenoalkanes.
+
+[QP 9]
+(iii) Halogenoalkanes can also be prepared by reacting alcohols with hydrogen halides, such
+as HCl and HI.
+● HCl is prepared using NaCl and concentrated H₂SO₄.
+● HI is prepared by reacting NaI with concentrated H₃PO₄.
+Suggest why HI is not prepared by the reaction of NaI with concentrated H₂SO₄.
+… [2]
+
+[P2 评分标准 · MS 8]
+3(c)(iii) EITHER 〔2〕
+M1: HI / I⁻ is a strong(er) reducing agent (than HCl / Cl⁻)
+M2: HI / I⁻ is oxidised (to iodine but the chloride is not)
+OR
+M1: H2SO4 is a (strong enough) oxidising agent (to react with HI / I⁻ here)
+M2: HI / I⁻ forms iodine
+OR
+M1: phosphoric acid is a weak / not an oxidising agent
+M2: (so) does not react with iodide (where M2 is dependent on M1 here)
+
+页图  pages/w19_22/qp08.png  pages/w19_22/qp09.png  pages/w19_22/ms08.png
+
+────────────────────────────────────────────────────────────────────
+w19_22/Q3(c)(iv)  |  9701/22 O/N 2019 Q3(c)(iv)  |  2 分
+考纲  15.1
+考法  碳卤键强决定卤乙烷水解快慢
+
+[共用条件 · QP 8, 9]
+3 A series of reactions for phosphorus and its compounds is shown.
+excess Cl₂ H₂O NH₃ + –
+P PCl₅ H₃PO₄ (NH₄ )(H₂PO₄ )
+reaction 1 reaction 2 reaction 3
+(c) PCl₅ can be used to convert alcohols to halogenoalkanes.
+
+[QP 9]
+(iv) The rate of the hydrolysis reaction of halogenoalkanes with NaOH(aq) is dependent on the
+halogen that is bonded to carbon.
+State and explain the order of reactivity when NaOH(aq) reacts separately with C₂H₅Cl,
+C₂H₅Br and C₂H₅I.
+… [2]
+
+[P2 评分标准 · MS 8]
+3(c)(iv) M1: C2H5I reacts fastest AND C2H5Cl reacts slowest OR C2H5Cl < C2H5Br < C2H5I 〔2〕
+M2: C—Ibond is the weak(est) AND C—Cl bond strong(est)
+
+页图  pages/w19_22/qp08.png  pages/w19_22/qp09.png  pages/w19_22/ms08.png
+
+────────────────────────────────────────────────────────────────────
+w19_22/Q4(a)  |  9701/22 O/N 2019 Q4(a)  |  2 分
+考纲  15.1
+考法  氯代烯烃亲核取代制烯醇弯箭
+
+[共用条件 · QP 10]
+4 Prenol is a naturally occurring organic molecule found in many fruits. It contains both an alkene and
+an alcohol functional group.
+prenol
+H₃C H
+C C
+H₃C CH₂OH
+
+[QP 10]
+(a) Prenol can be formed by the reaction of G with NaOH(aq).
+Complete the diagram to show the mechanism of the reaction between G and NaOH(aq) to
+form prenol.
+Include all relevant charges, partial charges, lone pairs and curly arrows.
+G prenol
+H₃C H H₃C H
+C C C C
+H₃C C Cl H₃C CH₂OH
+H H
+[2]
+
+[P2 评分标准 · MS 9]
+4(a) 〔2〕
+M1: curly arrow from lone pair on O of OH⁻ to C of C—Cl
+M2: correct dipole on C—Cl AND curly arrow from C—Cl bond to Clδ–
+
+页图  pages/w19_22/qp10.png  pages/w19_22/ms09.png
+
+────────────────────────────────────────────────────────────────────
+w19_22/Q4(b)(i)  |  9701/22 O/N 2019 Q4(b)(i)  |  1 分
+考纲  16.1
+考法  氧化后无醛酮反推伯叔二醇HOCH₂CH₂C(OH)(CH₃)₂
+
+[共用条件 · QP 10]
+4 Prenol is a naturally occurring organic molecule found in many fruits. It contains both an alkene and
+an alcohol functional group.
+prenol
+H₃C H
+C C
+H₃C CH₂OH
+(b) Prenol reacts with steam to form a mixture of three isomers, J, K and L, of molecular formula
+C₅H₁₂O₂.
+
+[QP 10, 11]
+(i) When J is heated with excess acidified potassium dichromate(VI) it forms an organic
+product which shows no reaction with 2,4‑DNPH.
+Draw the structure of J.
+[1]
+K and L are stereoisomers with molecular formula C₅H₁₂O₂.
+K and L both react when heated with excess acidified potassium dichromate(VI) to form M,
+C₅H₈O₃.
+M forms an orange precipitate on reaction with 2,4‑DNPH.
+
+[P2 评分标准 · MS 9]
+4(b)(i) 〔1〕
+[答案为图示，见下方 MS 页图。]
+
+页图  pages/w19_22/qp10.png  pages/w19_22/qp11.png  pages/w19_22/ms09.png
+
+────────────────────────────────────────────────────────────────────
+w19_22/Q4(b)(ii)  |  9701/22 O/N 2019 Q4(b)(ii)  |  1 分
+考纲  16.1
+考法  K和L含伯仲羟基结构为(CH₃)₂CHCH(OH)CH₂OH
+
+[共用条件 · QP 10]
+4 Prenol is a naturally occurring organic molecule found in many fruits. It contains both an alkene and
+an alcohol functional group.
+prenol
+H₃C H
+C C
+H₃C CH₂OH
+(b) Prenol reacts with steam to form a mixture of three isomers, J, K and L, of molecular formula
+C₅H₁₂O₂.
+
+[QP 11]
+(ii) Give the structural formula of K and L.
+… [1]
+
+[P2 评分标准 · MS 9]
+4(b)(ii) (CH3)2CHCH(OH)CH2OH 〔1〕
+
+页图  pages/w19_22/qp10.png  pages/w19_22/qp11.png  pages/w19_22/ms09.png
+
+────────────────────────────────────────────────────────────────────
+w19_22/Q4(b)(iii)  |  9701/22 O/N 2019 Q4(b)(iii)  |  1 分
+考纲  13.4
+考法  仲醇碳连四种基团故K和L为光学异构
+
+[共用条件 · QP 10]
+4 Prenol is a naturally occurring organic molecule found in many fruits. It contains both an alkene and
+an alcohol functional group.
+prenol
+H₃C H
+C C
+H₃C CH₂OH
+(b) Prenol reacts with steam to form a mixture of three isomers, J, K and L, of molecular formula
+C₅H₁₂O₂.
+
+[QP 11]
+(iii) Name the type of stereoisomerism shown by K and L.
+… [1]
+
+[P2 评分标准 · MS 9]
+4(b)(iii) optical (isomerism) 〔1〕
+
+页图  pages/w19_22/qp10.png  pages/w19_22/qp11.png  pages/w19_22/ms09.png
+
+────────────────────────────────────────────────────────────────────
+w19_22/Q4(b)(iv)  |  9701/22 O/N 2019 Q4(b)(iv)  |  1 分
+考纲  16.1
+考法  伯仲二醇耗三[O]生成C₅H₈O₃及两水
+
+[共用条件 · QP 10]
+4 Prenol is a naturally occurring organic molecule found in many fruits. It contains both an alkene and
+an alcohol functional group.
+prenol
+H₃C H
+C C
+H₃C CH₂OH
+(b) Prenol reacts with steam to form a mixture of three isomers, J, K and L, of molecular formula
+C₅H₁₂O₂.
+
+[QP 11]
+(iv) Give the balanced equation to represent the reaction of K, C₅H₁₂O₂, with acidified potassium
+dichromate(VI) to form M, C₅H₈O₃.
+Use [O] to represent an atom of oxygen provided by the oxidising agent.
+… [1]
+
+[P2 评分标准 · MS 9]
+4(b)(iv) C5H12O2 + 3[O] → C5H8O3 + 2H2O 〔1〕
+
+页图  pages/w19_22/qp10.png  pages/w19_22/qp11.png  pages/w19_22/ms09.png
+
+────────────────────────────────────────────────────────────────────
+w19_22/Q4(c)(i)  |  9701/22 O/N 2019 Q4(c)(i)  |  1 分
+考纲  14.2
+考法  溴水褪色检验烯醇双键
+
+[共用条件 · QP 10]
+4 Prenol is a naturally occurring organic molecule found in many fruits. It contains both an alkene and
+an alcohol functional group.
+prenol
+H₃C H
+C C
+H₃C CH₂OH
+
+[QP 11]
+(c) (i) Prenol contains an alkene functional group.
+Describe a chemical test to confirm the presence of an alkene functional group. Give the
+result of the test.
+… [1]
+
+[P2 评分标准 · MS 9]
+4(c)(i) Add bromine water / Br2(aq) AND turns (from orange / brown to) colourless 〔1〕
+
+页图  pages/w19_22/qp10.png  pages/w19_22/qp11.png  pages/w19_22/ms09.png
+
+────────────────────────────────────────────────────────────────────
+w19_22/Q4(c)(ii)  |  9701/22 O/N 2019 Q4(c)(ii)  |  1 分
+考纲  20.1
+考法  烯醇加聚保留羟甲基，重复单元–C(CH₃)₂–CH(CH₂OH)–。
+
+[共用条件 · QP 10]
+4 Prenol is a naturally occurring organic molecule found in many fruits. It contains both an alkene and
+an alcohol functional group.
+prenol
+H₃C H
+C C
+H₃C CH₂OH
+
+[QP 11]
+(ii) Prenol can be polymerised to form poly(prenol).
+Draw one repeat unit of poly(prenol).
+[1]
+
+[P2 评分标准 · MS 9]
+4(c)(ii) 〔1〕
+[答案为图示，见下方 MS 页图。]
+
+页图  pages/w19_22/qp10.png  pages/w19_22/qp11.png  pages/w19_22/ms09.png
+
+────────────────────────────────────────────────────────────────────
+w19_22/Q4(d)(i)  |  9701/22 O/N 2019 Q4(d)(i)  |  1 分
+考纲  13.1
+考法  从羟基端编号命名3-甲基丁-1-醇
+
+[共用条件 · QP 10, 12]
+4 Prenol is a naturally occurring organic molecule found in many fruits. It contains both an alkene and
+an alcohol functional group.
+prenol
+H₃C H
+C C
+H₃C CH₂OH
+(d) Isoprenol is a structural isomer of prenol.
+isoprenol
+H CH₃
+C C
+H CH₂CH₂OH
+The series of reactions shows how isoprenol can be used to form Q, a sweet-smelling liquid.
+N acidified P
+potassium O
+H₂ and Ni dichromate(VI)
+isoprenol
+reaction 1 OH heat under OH
+reflux
+C₂H₅OH heat under
+and H₂SO₄ reflux
+Q
+
+[QP 12]
+(i) Give the name of N.
+… [1]
+
+[P2 评分标准 · MS 9]
+4(d)(i) 3-methylbutan-1-ol 〔1〕
+
+页图  pages/w19_22/qp10.png  pages/w19_22/qp12.png  pages/w19_22/ms09.png
+
+────────────────────────────────────────────────────────────────────
+w19_22/Q4(d)(ii)  |  9701/22 O/N 2019 Q4(d)(ii)  |  1 分
+考纲  8.3
+考法  液相反应固体镍属非均相催化
+
+[共用条件 · QP 10, 12]
+4 Prenol is a naturally occurring organic molecule found in many fruits. It contains both an alkene and
+an alcohol functional group.
+prenol
+H₃C H
+C C
+H₃C CH₂OH
+(d) Isoprenol is a structural isomer of prenol.
+isoprenol
+H CH₃
+C C
+H CH₂CH₂OH
+The series of reactions shows how isoprenol can be used to form Q, a sweet-smelling liquid.
+N acidified P
+potassium O
+H₂ and Ni dichromate(VI)
+isoprenol
+reaction 1 OH heat under OH
+reflux
+C₂H₅OH heat under
+and H₂SO₄ reflux
+Q
+
+[QP 12]
+(ii) Isoprenol is a liquid.
+Ni acts as a catalyst for reaction 1.
+Identify the type of catalysis shown by Ni in reaction 1.
+… [1]
+
+[P2 评分标准 · MS 9]
+4(d)(ii) heterogeneous 〔1〕
+
+页图  pages/w19_22/qp10.png  pages/w19_22/qp12.png  pages/w19_22/ms09.png
+
+────────────────────────────────────────────────────────────────────
+w19_22/Q4(d)(iii)  |  9701/22 O/N 2019 Q4(d)(iii)  |  2 分
+考纲  18.2
+考法  画3-甲基丁酸乙酯键线式并说明作香料
+
+[共用条件 · QP 10, 12]
+4 Prenol is a naturally occurring organic molecule found in many fruits. It contains both an alkene and
+an alcohol functional group.
+prenol
+H₃C H
+C C
+H₃C CH₂OH
+(d) Isoprenol is a structural isomer of prenol.
+isoprenol
+H CH₃
+C C
+H CH₂CH₂OH
+The series of reactions shows how isoprenol can be used to form Q, a sweet-smelling liquid.
+N acidified P
+potassium O
+H₂ and Ni dichromate(VI)
+isoprenol
+reaction 1 OH heat under OH
+reflux
+C₂H₅OH heat under
+and H₂SO₄ reflux
+Q
+
+[QP 12]
+(iii) Draw the skeletal formula of Q and suggest one commercial use of Q.
+Q
+commercial use …
+[2]
+
+[P2 评分标准 · MS 10]
+4(d)(iii) M1: skeletal formula of Q 〔2〕
+ONLY
+M2: one commercial use of Q (ethyl isovalerate / ethyl 3methylbutyrate)
+solvents / perfumes / flavourings
+
+页图  pages/w19_22/qp10.png  pages/w19_22/qp12.png  pages/w19_22/ms10.png
+
+────────────────────────────────────────────────────────────────────
+w19_22/Q4(e)(i)  |  9701/22 O/N 2019 Q4(e)(i)  |  1 分
+考纲  22.1
+考法  红外双键吸收变化监测进程
+
+[共用条件 · QP 10, 13]
+4 Prenol is a naturally occurring organic molecule found in many fruits. It contains both an alkene and
+an alcohol functional group.
+prenol
+H₃C H
+C C
+H₃C CH₂OH
+(e) P can be produced as shown.
+HCl H⁺/H O O
+N 2
+reaction I Cl reaction II C reaction III
+OH
+P
+
+[QP 13]
+(i) The progress of reaction I can be monitored using infra-red spectroscopy.
+One absorption that can be used to monitor the progress of this reaction is that of C–Cl at
+730 cm⁻¹.
+Identify another absorption that can be used to monitor the progress of this reaction. In
+your answer, you should refer to the specific bond and its corresponding absorption range
+in wavenumbers.
+… [1]
+
+[P2 评分标准 · MS 10]
+4(e)(i) 1500–1680 (cm⁻¹) AND C=C 〔1〕
+
+页图  pages/w19_22/qp10.png  pages/w19_22/qp13.png  pages/w19_22/ms10.png
+
+────────────────────────────────────────────────────────────────────
+w19_22/Q4(e)(ii)  |  9701/22 O/N 2019 Q4(e)(ii)  |  1 分
+考纲  19.2
+考法  氰化钾或氰化钠引入腈基增加一碳
+
+[共用条件 · QP 10, 13]
+4 Prenol is a naturally occurring organic molecule found in many fruits. It contains both an alkene and
+an alcohol functional group.
+prenol
+H₃C H
+C C
+H₃C CH₂OH
+(e) P can be produced as shown.
+HCl H⁺/H O O
+N 2
+reaction I Cl reaction II C reaction III
+OH
+P
+
+[QP 13]
+(ii) State the reagent(s) needed for reaction II.
+… [1]
+
+[P2 评分标准 · MS 10]
+4(e)(ii) potassium cyanide / KCN / sodium cyanide / NaCN 〔1〕
+
+页图  pages/w19_22/qp10.png  pages/w19_22/qp13.png  pages/w19_22/ms10.png
+
+────────────────────────────────────────────────────────────────────
+w19_22/Q4(e)(iii)  |  9701/22 O/N 2019 Q4(e)(iii)  |  1 分
+考纲  19.2
+考法  腈基转羧酸识别酸性水解
+
+[共用条件 · QP 10, 13]
+4 Prenol is a naturally occurring organic molecule found in many fruits. It contains both an alkene and
+an alcohol functional group.
+prenol
+H₃C H
+C C
+H₃C CH₂OH
+(e) P can be produced as shown.
+HCl H⁺/H O O
+N 2
+reaction I Cl reaction II C reaction III
+OH
+P
+
+[QP 13]
+(iii) Name the type of reaction that occurs in reaction III.
+… [1]
+
+[P2 评分标准 · MS 10]
+4(e)(iii) (acidic) hydrolysis 〔1〕
+
+页图  pages/w19_22/qp10.png  pages/w19_22/qp13.png  pages/w19_22/ms10.png
+
+────────────────────────────────────────────────────────────────────
+w19_22/Q4(e)(iv)  |  9701/22 O/N 2019 Q4(e)(iv)  |  2 分
+考纲  2.4
+考法  多步反应产率按各步比例相乘
+
+[共用条件 · QP 10, 13]
+4 Prenol is a naturally occurring organic molecule found in many fruits. It contains both an alkene and
+an alcohol functional group.
+prenol
+H₃C H
+C C
+H₃C CH₂OH
+(e) P can be produced as shown.
+HCl H⁺/H O O
+N 2
+reaction I Cl reaction II C reaction III
+OH
+P
+
+[QP 13]
+(iv) The yield of reaction I is very low.
+Explain why.
+… [2]
+
+[P2 评分标准 · MS 10]
+4(e)(iv) M1: recognise this reaction involves less stable intermediate 〔2〕
+1° (carbo)cation (intermediate) is less stable (than 3°)
+M2: explain difference in reactivity in terms of positive inductive effect – comparative answer
+lower (positive) inductive effect / lower (+)I
+OR
+inductive effect of less alkyl groups
+
+页图  pages/w19_22/qp10.png  pages/w19_22/qp13.png  pages/w19_22/ms10.png

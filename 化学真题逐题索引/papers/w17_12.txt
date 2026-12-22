@@ -1,0 +1,806 @@
+9701/12 O/N 2017  |  P1  |  40 marks on QP
+QP  pdf/9701_w17_qp_12.pdf
+MS  pdf/9701_w17_ms_12.pdf
+题卷与 MS 由 PDF 文本层转写。结构式、弯箭头、上下标、分式、图谱及表格位置请核对页图。
+页码从 1 开始。页图路径相对索引根目录。〔数字〕为 MS 分值栏，题面分数保留原印刷值。
+
+────────────────────────────────────────────────────────────────────
+w17_12/Q1  |  9701/12 O/N 2017 Q1  |  1 分
+考纲  1.2
+考法  硼十一和碳十二同含六个中子
+
+[QP 2]
+1 In which pair do the atoms contain the same number of neutrons?
+A ¹¹B and ¹²C
+B ⁷Li and ⁹Be
+C ²⁴Mg and ²⁸Si
+D ¹⁴N and ¹⁶O
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/w17_12/qp02.png  pages/w17_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w17_12/Q2  |  9701/12 O/N 2017 Q2  |  1 分
+考纲  2.3
+考法  烃最简式相同仍可有不同分子量
+
+[QP 2]
+2 Two hydrocarbons have the formulae CWHX and CYHZ. W, X, Y and Z represent different whole
+numbers.
+W = Y
+X Z
+Which row is correct when comparing the two hydrocarbons?
+empirical molecular relative
+formula formula molecular mass
+A different same different
+B different same same
+C same different different
+D same different same
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/w17_12/qp02.png  pages/w17_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w17_12/Q3  |  9701/12 O/N 2017 Q3  |  1 分
+考纲  2.4
+考法  安全气囊两步反应氮气量需相加
+
+[QP 2]
+3 The airbags in cars contain sodium azide, NaN3, and an excess of potassium nitrate, KNO3.
+In a car accident, the reactions shown occur, producing nitrogen. This causes the airbag to inflate
+rapidly.
+2NaN3 → 2Na + 3N2
+10Na + 2KNO3 → K2O + 5Na2O + N2
+How many moles of nitrogen gas are produced in total when 1mol of sodium azide, NaN3,
+decomposes in an airbag?
+A 1.5 B 1.6 C 3.2 D 4.0
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/w17_12/qp02.png  pages/w17_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w17_12/Q4  |  9701/12 O/N 2017 Q4  |  1 分
+考纲  3.5
+考法  乙烷水二氧化碳按电子域配键角
+
+[QP 3]
+4 Ethane burns in oxygen to produce carbon dioxide and water vapour.
+Which bond angles are present in the molecules of ethane and its combustion products?
+ethane combustion products
+A 90° 104.5° and 180°
+B 90° 109.5° and 120°
+C 109.5° 104.5° and 180°
+D 109.5° 109.5° and 180°
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/w17_12/qp03.png  pages/w17_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w17_12/Q5  |  9701/12 O/N 2017 Q5  |  1 分
+考纲  4.1
+考法  定量理想气体压强体积积除以RT恒定
+
+[QP 3]
+5 A sample of an ideal gas is contained at a constant temperature of 300K in a gas syringe.
+pV
+The pressure is increased and a graph of against pressure is plotted.
+RT
+Which graph correctly represents the results?
+A
+B
+pV
+RT C
+D
+p
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/w17_12/qp03.png  pages/w17_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w17_12/Q6  |  9701/12 O/N 2017 Q6  |  1 分
+考纲  5.1
+考法  反应焓取水溶液吸热的相反数
+
+[QP 3]
+6 In calculating the enthalpy change, ∆H, of an experiment involving solutions, the mass of the
+solution, m, specific heat capacity of the solution, c, and the temperature change, ∆T, are
+needed.
+∆T = Tfinal – Tinitial
+Which expression for ∆H is correct?
+A ∆H = mc B ∆H = −mc C ∆H = mc∆T D ∆H = –mc∆T
+∆T ∆T
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/w17_12/qp03.png  pages/w17_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w17_12/Q7  |  9701/12 O/N 2017 Q7  |  1 分
+考纲  5.2
+考法  磷氧化物水合按四摩尔磷酸生成焓折算
+
+[QP 4]
+7 The following data are needed for this question.
+(P4O10(s)) = –3012kJmol⁻¹
+(H2O(l)) = –286kJmol⁻¹
+(H3PO4(s)) = –1279kJmol⁻¹
+What is ∆Ho for the reaction shown?
+P4O10(s) + 6H2O(l) → 4H3PO4(s)
+A –9844kJmol⁻¹
+B –388kJmol⁻¹
+C –97kJmol⁻¹
+D +2019kJmol⁻¹
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/w17_12/qp04.png  pages/w17_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w17_12/Q8  |  9701/12 O/N 2017 Q8  |  1 分
+考纲  6.1
+考法  判断氧化以元素氧化数升高为准
+
+[QP 4]
+8 Which statement is always correct for an oxidation reaction?
+A It involves the gain of oxygen by an element.
+B For one reactant to be oxidised a different reactant must be reduced.
+C The element or ion being oxidised will gain electrons.
+D The oxidation number of the element being oxidised will increase.
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/w17_12/qp04.png  pages/w17_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w17_12/Q9  |  9701/12 O/N 2017 Q9  |  1 分
+考纲  7.1
+考法  二氧化氮二聚增压促无色物升温变深
+
+[QP 4]
+9 Nitrogen dioxide, NO2, is a brown gas.
+Dinitrogen tetroxide, N2O4, isa colourless gas.
+An equilibrium is established between NO2 and N2O4 in a closed vessel.
+2NO2(g) N2O4(g) ∆H = –57kJmol⁻¹
+brown colourless
+Which row describes the effects of changing conditions on the colour of an equilibrium mixture of
+NO2 and N2O4?
+increasing the pressure increasing the temperature
+A colour becomes darker colour becomes darker
+B colour becomes darker colour becomes lighter
+C colour becomes lighter colour becomes darker
+D colour becomes lighter colour becomes lighter
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/w17_12/qp04.png  pages/w17_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w17_12/Q10  |  9701/12 O/N 2017 Q10  |  1 分
+考纲  8.1
+考法  大理石过量时酸浓度影响速率总量决定产气
+
+[QP 5]
+10 A large excess of marble chips was reacted with 25cm³ of 1.0moldm⁻³ hydrochloric acid at 40°C.
+How will the result be different when the reaction is repeated with 60cm³ of 0.5moldm⁻³
+hydrochloric acid at 40°C?
+A The reaction is faster and less of the products are made.
+B The reaction is faster and more of the products are made.
+C The reaction is slower and less of the products are made.
+D The reaction is slower and more of the products are made.
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/w17_12/qp05.png  pages/w17_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w17_12/Q11  |  9701/12 O/N 2017 Q11  |  1 分
+考纲  8.3
+考法  催化剂通过改变路径降低活化能
+
+[QP 5]
+11 Which change alters the activation energy of a given reaction?
+A adding a suitable catalyst
+B changing the particle size of the reactants
+C changing the pressure at which the reaction is carried out
+D changing the temperature at which the reaction is carried out
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/w17_12/qp05.png  pages/w17_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w17_12/Q12  |  9701/12 O/N 2017 Q12  |  1 分
+考纲  9.1
+考法  第三周期导电性峰值识别铝
+
+[QP 5]
+12 The relative magnitude of the property X of five elements is shown. P, Q, R, S and T are all in
+Period 3 and have consecutive atomic numbers.
+R
+Q
+P
+X
+S T
+atomic number
+Which row shows a correct pairing of property X and element R?
+property X element R
+A electrical conductivity Al
+B electronegativity Si
+C melting point Al
+D second ionisation energy Si
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/w17_12/qp05.png  pages/w17_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w17_12/Q13  |  9701/12 O/N 2017 Q13  |  1 分
+考纲  9.2
+考法  铝硅单质为巨型结构氯化物水解显酸性
+
+[QP 6]
+13 Element Z has a giant structure.
+The chloride of Z reacts with water to give a solution with a pH less than 5.
+Which row shows two elements which could be Z?
+A aluminium, magnesium
+B aluminium, silicon
+C phosphorus, magnesium
+D phosphorus, silicon
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/w17_12/qp06.png  pages/w17_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w17_12/Q14  |  9701/12 O/N 2017 Q14  |  1 分
+考纲  10.1
+考法  类推硝酸镭分解成氧化物及两种气体
+
+[QP 6]
+14 Radium is an element below barium in Group 2 of the Periodic Table.
+Which equation shows what happens when solid radium nitrate, Ra(NO3)2, is heated strongly?
+A Ra(NO3)2(s) → RaO(s) + N2O(g) + 2O2(g)
+B 2Ra(NO3)2(s) → 2RaO(s) + 2N2(g) + 5O2(g)
+C 2Ra(NO3)2(s) → 2RaO(s) + 4NO2(g) + O2(g)
+D 4Ra(NO3)2(s) → 2Ra2O(s) + 8NO2(g) + 3O2(g)
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/w17_12/qp06.png  pages/w17_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w17_12/Q15  |  9701/12 O/N 2017 Q15  |  1 分
+考纲  2.4
+考法  由耗盐酸量和质量反推氢氧化钙
+
+[QP 6]
+15 Exactly 3.705kg of substance Y are needed to neutralise 100 moles of HCl(aq).
+What could be substance Y?
+A Ca B CaO C Ca(OH)2 D CaCO3
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/w17_12/qp06.png  pages/w17_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w17_12/Q16  |  9701/12 O/N 2017 Q16  |  1 分
+考纲  11.4
+考法  冷碱中等摩尔氯气生成次氯酸钠
+
+[QP 6]
+16 In an experiment, 0.125mol of chlorine gas, Cl2, is reacted with an excess of cold, aqueous
+sodium hydroxide. One of the products is a compound of sodium, oxygen and chlorine.
+Which mass of this product is formed?
+A 9.31g B 13.3g C 18.6g D 26.6g
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/w17_12/qp06.png  pages/w17_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w17_12/Q17  |  9701/12 O/N 2017 Q17  |  1 分
+考纲  11.3
+考法  溴化钠遇浓硫酸出现有色溴蒸气
+
+[QP 6]
+17 Sodium bromide reacts with concentrated sulfuric acid.
+Which observation will be made?
+A A coloured vapour is produced.
+B A purple solid is formed.
+C A strong smell of H2S is detected.
+D Yellow sulfur is formed.
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/w17_12/qp06.png  pages/w17_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w17_12/Q18  |  9701/12 O/N 2017 Q18  |  1 分
+考纲  12.1
+考法  强氮三键使氮氧反应需要高温
+
+[QP 7]
+18 The reaction of nitrogen and oxygen to produce oxides of nitrogen happens at high temperatures
+in car engines or lightning strikes during thunderstorms.
+What is the main reason for these reactions requiring such high temperatures?
+A the lack of reactivity of nitrogen, due to the half-filled 2p subshell in the nitrogen atom
+B the lack of reactivity of nitrogen, due to the strength of the bond in N2
+C the lack of reactivity of oxygen, due to electron-electron repulsion in one of its 2p orbitals
+D the lack of reactivity of oxygen, due to the strength of the bond in O2
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/w17_12/qp07.png  pages/w17_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w17_12/Q19  |  9701/12 O/N 2017 Q19  |  1 分
+考纲  10.1
+考法  镁钙硝酸盐热解放氧使木条复燃
+
+[QP 7]
+19 X is a mixture of two compounds of Group 2 elements.
+X undergoes thermal decomposition to produce a white solid and only two gaseous products.
+One of the gaseous products relights a glowing splint.
+What could be the components of mixture X?
+A MgCl2 and CaCO3
+B MgCO3 and Ca(NO3)2
+C Mg(NO3)2 and Ca(NO3)2
+D MgO and CaO
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/w17_12/qp07.png  pages/w17_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w17_12/Q20  |  9701/12 O/N 2017 Q20  |  1 分
+考纲  13.4
+考法  三氯丙烷末端相同氯取代排除手性
+
+[QP 7]
+20 Which compound does not exhibit stereoisomerism?
+A CH3CHClCH2CHO
+B CH3CHCHCH3
+C CH2ClCH2CCl2H
+D CHClCHCl
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/w17_12/qp07.png  pages/w17_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w17_12/Q21  |  9701/12 O/N 2017 Q21  |  1 分
+考纲  13.1
+考法  柠檬酸骨架补足羧基与羟基氢
+
+[QP 7]
+21 The diagram shows the skeletal formula of citric acid.
+O OH
+O O
+HO OH
+OH
+citric acid
+What is the molecular formula of citric acid?
+A C6H8O7 B C6H4O7 C C8H8O7 D C10H8O7
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/w17_12/qp07.png  pages/w17_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w17_12/Q22  |  9701/12 O/N 2017 Q22  |  1 分
+考纲  14.2
+考法  不对称烯键两端各带氢得不同单酸
+
+[QP 8]
+22 Which compound would produce two different carboxylic acids when treated with hot,
+concentrated, acidified manganate(VII) ions?
+A B C D
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/w17_12/qp08.png  pages/w17_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w17_12/Q23  |  9701/12 O/N 2017 Q23  |  1 分
+考纲  20.1 · 13.3
+考法  加聚断π键再形成碳碳σ键
+
+[QP 8]
+23 Which types of bond are broken and formed in the addition polymerisation of alkenes?
+type of type of
+bond broken bond formed
+A π only σ only
+B π only σ and π
+C σ and π σ only
+D σ and π σ and π
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/w17_12/qp08.png  pages/w17_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w17_12/Q24  |  9701/12 O/N 2017 Q24  |  1 分
+考纲  21.1 · 14.2 · 16.1
+考法  烯烃冷氧化再双脱水定位共轭二烯
+
+[QP 8]
+24 2,3-dimethylpent-2-ene, (CH3)2C=C(CH3)CH2CH3, is treated with cold, dilute KMnO4. The product
+of this reaction is treated with an excess of concentrated H2SO4 at 180°C, giving a mixture of
+isomeric hydrocarbons with molecular formula C7H12.
+What is the name of one of the isomeric hydrocarbons?
+A 2,3-dimethylpenta-1,2-diene
+B cis-2,3-dimethylpenta-1,3-diene
+C 2,3-dimethylpenta-1,4-diene
+D 3,4-dimethylpenta-1,3-diene
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/w17_12/qp08.png  pages/w17_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w17_12/Q25  |  9701/12 O/N 2017 Q25  |  1 分
+考纲  15.1 · 11.3
+考法  溴乙烷产乳白银盐比碘乙烷慢
+
+[QP 8]
+25 Equal volumes of aqueous silver nitrate were added to separate small volumes of bromoethane
+and iodoethane in two test-tubes. The test-tubes were shaken.
+Which row about the observations made for bromoethane is correct?
+colour of precipitate rate of reaction
+A cream faster than for iodoethane
+B cream slower than for iodoethane
+C yellow faster than for iodoethane
+D yellow slower than for iodoethane
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/w17_12/qp08.png  pages/w17_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w17_12/Q26  |  9701/12 O/N 2017 Q26  |  1 分
+考纲  16.1
+考法  甲醇与五氯化磷室温快速取代
+
+[QP 9]
+26 Many, but not all, organic reactions need to be heated before a reaction occurs.
+Which reaction occurs quickly at room temperature (20°C)?
+A CH3OH + PCl5 → CH3Cl + POCl3 + HCl
+B CH3CH2Br + KCN → CH3CH2CN + KBr
+C CH3CH2OH → C2H4 + H2O
+D CH3CH2CN + 2H2O → CH3CH2CO2H + NH3
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/w17_12/qp09.png  pages/w17_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w17_12/Q27  |  9701/12 O/N 2017 Q27  |  1 分
+考纲  16.1 · 17.1
+考法  叔丁醇难氧化且羰基检验阴性
+
+[QP 9]
+27 When compound X is warmed with dilute, acidified potassium dichromate(VI) there is no colour
+change. X does not give an orange precipitate with 2,4-dinitrophenylhydrazine reagent.
+What could X be?
+A butan-2-ol
+B ethanal
+C methylpropan-2-ol
+D propanone
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/w17_12/qp09.png  pages/w17_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w17_12/Q28  |  9701/12 O/N 2017 Q28  |  1 分
+考纲  16.1 · 13.4
+考法  仲丁醇脱水得端烯和顺反内烯
+
+[QP 9]
+28 What are the only structures formed when butan-2-ol is heated with concentrated H2SO4?
+CH₃CH₂ H CH₃ H
+A C C C C
+H H H CH₃
+CH₃ CH₃ CH₃ H H H
+B C C C C C C
+H H H CH₃ CH₃CH₂ H
+H H H H
+C C C C C
+CH₃CH₂ H CH₃ CH₃
+CH₃ H CH₃CH₂ H H H
+D C C C C C C
+CH₃ H H H CH₃ CH₃
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/w17_12/qp09.png  pages/w17_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w17_12/Q29  |  9701/12 O/N 2017 Q29  |  1 分
+考纲  17.1 · 13.4
+考法  手性羟基酮同时满足碘仿阳性银镜阴性
+
+[QP 10]
+29 Compound G
+● has a chiral centre,
+● gives a positive result with alkaline aqueous iodine,
+● does not give a silver mirror with Tollens’ reagent.
+What could compound G be?
+A 1-hydroxybutan-2-one
+B 2-hydroxybutanal
+C 3-hydroxybutanal
+D 3-hydroxybutan-2-one
+
+[P1 官方答案 · MS 3]
+D
+
+页图  pages/w17_12/qp10.png  pages/w17_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w17_12/Q30  |  9701/12 O/N 2017 Q30  |  1 分
+考纲  18.2
+考法  香蕉香酯拆为乙酸和支链戊醇
+
+[QP 10]
+30 An ester with an odour of banana has the following formula.
+CH₃CO₂CH₂CHCH₂CH₃
+CH₃
+Which pair of reactants, under suitable conditions, will produce this ester?
+A CH₃CH₂CHCH₂CO₂H + CH₃OH
+CH₃
+B CH₃CH₂CHCO₂H + CH₃CH₂OH
+CH₃
+C CH₃CO₂H + CH₃CH₂CHCH₂OH
+CH₃
+D CH₃CO₂H + CH₃CHCH₂CH₂OH
+CH₃
+
+[P1 官方答案 · MS 3]
+C
+
+页图  pages/w17_12/qp10.png  pages/w17_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w17_12/Q31  |  9701/12 O/N 2017 Q31  |  1 分
+考纲  1.1
+考法  超重元素据核子数和电荷比较粒子
+
+[共用条件 · QP 11]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 11]
+31 In 2011 an international group of scientists agreed to add two new elements to the Periodic
+Table. Both elements had been made artificially and are called flerovium, Fl, and livermorium, Lv.
+Fl Lv
+proton number 114 116
+nucleon number 289 292
+From the information about atoms in the table, which statements are correct?
+1 One atom of Lv has one more neutron than one atom of Fl.
+2 One Fl²⁻ ion has the same number of electrons as one atom of Lv.
+3 One Lv⁺ ion has the same number of electrons as one Fl⁻ ion.
+
+[P1 官方答案 · MS 3]
+A
+
+页图  pages/w17_12/qp11.png  pages/w17_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w17_12/Q32  |  9701/12 O/N 2017 Q32  |  1 分
+考纲  3.7
+考法  一氧化氯自由基奇数电子与单键
+
+[共用条件 · QP 11]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 11]
+32 The chlorine oxide free radical, ClO•, is produced by the reaction between chlorine atoms and
+ozone.
+Cl• + O3 → ClO• + O2
+Which features are present in the chlorine oxide free radical?
+1 an odd number of electrons
+2 a single covalent bond
+3 a dative covalent bond from oxygen to chlorine
+
+[P1 官方答案 · MS 3]
+B
+
+页图  pages/w17_12/qp11.png  pages/w17_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w17_12/Q33  |  9701/12 O/N 2017 Q33  |  1 分
+考纲  6.1
+考法  硫化氢氧化成二氧化硫时硫升六价
+
+[共用条件 · QP 12]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 12]
+33 Hydrogen sulfide can be oxidised to form sulfur dioxide.
+2H2S + 3O2 → 2SO2 + 2H2O
+Which statements are correct?
+1 The oxidation number of sulfur increases by 6.
+2 The oxidation number of oxygen increases by 2.
+3 The oxidation number of hydrogen decreases.
+
+[P1 官方答案 · MS 3]
+D
+
+页图  pages/w17_12/qp12.png  pages/w17_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w17_12/Q34  |  9701/12 O/N 2017 Q34  |  1 分
+考纲  7.2
+考法  等浓度甲酸酸性更强因电离更完全
+
+[共用条件 · QP 12]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 12]
+34 Methanoic acid, HCO2H, and hydrocyanic acid, HCN, can both behave as acids.
+A solution of methanoic acid has a lower pH than a solution of hydrocyanic acid of the same
+concentration.
+Which statements explain this?
+1 HCO2H molecules dissociate more fully than HCN molecules do.
+2 Each HCO2H molecule has two hydrogen atoms; each HCN molecule only has one.
+3 Methanoic acid is a weaker acid than hydrocyanic acid.
+
+[P1 官方答案 · MS 3]
+D
+
+页图  pages/w17_12/qp12.png  pages/w17_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w17_12/Q35  |  9701/12 O/N 2017 Q35  |  1 分
+考纲  10.1
+考法  二族向下电离能下降氢氧化物更易溶
+
+[共用条件 · QP 12]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 12]
+35 Which statements correctly describe a trend on going down Group 2?
+1 Reactivity of the elements increases.
+2 First ionisation energy of the elements decreases.
+3 The hydroxides become more soluble in water.
+
+[P1 官方答案 · MS 3]
+A
+
+页图  pages/w17_12/qp12.png  pages/w17_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w17_12/Q36  |  9701/12 O/N 2017 Q36  |  1 分
+考纲  12.1
+考法  催化转化器还原氮氧化物终产氮气
+
+[共用条件 · QP 12]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 12]
+36 Modern cars are fitted with catalytic converters to reduce atmospheric pollution caused by
+unwanted reactions during the combustion of the fuel.
+Which statements are correct?
+1 Carbon monoxide is oxidised to carbon dioxide in a catalytic converter.
+2 Catalytic converters have a very large surface area.
+3 Nitrogen dioxide is reduced to nitrogen monoxide in a catalytic converter.
+
+[P1 官方答案 · MS 3]
+B
+
+页图  pages/w17_12/qp12.png  pages/w17_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w17_12/Q37  |  9701/12 O/N 2017 Q37  |  1 分
+考纲  15.1
+考法  双分子取代过渡态成键断键同步
+
+[共用条件 · QP 12]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 13]
+37 Which statements are correct for an SN2 mechanism?
+1 One bond is being broken at the same time as another bond is being formed.
+2 The formation of the intermediate involves the collision of two molecules or ions.
+3 A carbon atom in the transition state is bonded, either fully or partially, to five atoms.
+
+[P1 官方答案 · MS 3]
+A
+
+页图  pages/w17_12/qp12.png  pages/w17_12/qp13.png  pages/w17_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w17_12/Q38  |  9701/12 O/N 2017 Q38  |  1 分
+考纲  15.1
+考法  溴乙烷水碱双分子取代醇碱促消去
+
+[共用条件 · QP 12]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 13]
+38 Bromoethane is heated under reflux with concentrated aqueous NaOH.
+Which statements are correct?
+1 The major product is a primary alcohol.
+2 The major reaction is hydrolysis by an SN2 mechanism.
+3 The major product would be the same if the NaOH is dissolved in ethanol.
+
+[P1 官方答案 · MS 3]
+B
+
+页图  pages/w17_12/qp12.png  pages/w17_12/qp13.png  pages/w17_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w17_12/Q39  |  9701/12 O/N 2017 Q39  |  1 分
+考纲  17.1 · 19.2
+考法  微量碱促进氰根加成只进攻酮羰基
+
+[共用条件 · QP 12]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 13]
+39 Compound M is an important ingredient in perfume.
+O
+O O
+compound M
+M reacts with HCN.
+Which statements about this reaction are correct?
+1 A small amount of NaOH will speed up the reaction.
+2 The reaction is initiated by the transfer of a proton to one of the C=O groups.
+3 Both of the C=O groups react with HCN.
+
+[P1 官方答案 · MS 3]
+D
+
+页图  pages/w17_12/qp12.png  pages/w17_12/qp13.png  pages/w17_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w17_12/Q40  |  9701/12 O/N 2017 Q40  |  1 分
+考纲  18.1
+考法  丁酸遇钠放氢遇碳酸钠放二氧化碳
+
+[共用条件 · QP 12]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 13]
+40 Carboxylic acids can be converted into their salts by a number of reactions at room temperature.
+Which reactions would produce sodium butanoate and a gas?
+1 sodium carbonate + butanoic acid
+2 sodium + butanoic acid
+3 sodium hydroxide + butanoic acid
+
+[P1 官方答案 · MS 3]
+B
+
+页图  pages/w17_12/qp12.png  pages/w17_12/qp13.png  pages/w17_12/ms03.png

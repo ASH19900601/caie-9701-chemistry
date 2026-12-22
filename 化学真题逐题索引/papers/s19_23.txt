@@ -1,0 +1,834 @@
+9701/23 M/J 2019  |  P2  |  60 marks on QP
+QP  pdf/9701_s19_qp_23.pdf
+MS  pdf/9701_s19_ms_23.pdf
+题卷与 MS 由 PDF 文本层转写。结构式、弯箭头、上下标、分式、图谱及表格位置请核对页图。
+页码从 1 开始。页图路径相对索引根目录。〔数字〕为 MS 分值栏，题面分数保留原印刷值。
+
+────────────────────────────────────────────────────────────────────
+s19_23/Q1(a)(i)  |  9701/23 M/J 2019 Q1(a)(i)  |  1 分
+考纲  1.1
+考法  相同质量数表示质子中子总数一致
+
+[共用条件 · QP 2]
+1 (a) A sample contains three different types of atom: ₁₈⁴⁰Ar, ₁₉⁴⁰K and ₂₀⁴⁰Ca.
+
+[QP 2]
+(i) State fully, in terms of the numbers of subatomic particles, what these three atoms have in
+common.
+… [1]
+
+[P2 评分标准 · MS 4]
+1(a)(i) All have the same nucleon number 〔1〕
+OR same sum / total number of protons + neutrons
+
+页图  pages/s19_23/qp02.png  pages/s19_23/ms04.png
+
+────────────────────────────────────────────────────────────────────
+s19_23/Q1(a)(ii)  |  9701/23 M/J 2019 Q1(a)(ii)  |  1 分
+考纲  1.1
+考法  分别比较质子中子和电子三者数目均不同
+
+[共用条件 · QP 2]
+1 (a) A sample contains three different types of atom: ₁₈⁴⁰Ar, ₁₉⁴⁰K and ₂₀⁴⁰Ca.
+
+[QP 2]
+(ii) State fully, in terms of the numbers of all subatomic particles, how these three atoms
+differ from each other.
+… [1]
+
+[P2 评分标准 · MS 4]
+1(a)(ii) (different) number of protons, neutrons and electrons 〔1〕
+
+页图  pages/s19_23/qp02.png  pages/s19_23/ms04.png
+
+────────────────────────────────────────────────────────────────────
+s19_23/Q1(b)  |  9701/23 M/J 2019 Q1(b)  |  3 分
+考纲  1.2 · 2.1
+考法  设硫同位素百分比列加权方程
+
+[QP 2]
+(b) A sample of sulfur contains only two isotopes, ³²S and ³⁴S. The relative atomic mass of this
+sample is 32.09.
+isotope isotopic mass
+³²S 32.0
+³⁴S 34.0
+Calculate the percentage abundance of the isotopes present in this sample.
+% abundance ³²S = …
+% abundance ³⁴S = …
+[3]
+
+[P2 评分标准 · MS 4]
+1(b) M1 x / 100 × 32 + (100–x / 100 × 34) = 32.09 〔3〕
+M2 (32x + 3400 – 34x) = 3209 so x = 95.5
+M3 S³² 95.5% AND S³⁴ 4.5%
+
+页图  pages/s19_23/qp02.png  pages/s19_23/ms04.png
+
+────────────────────────────────────────────────────────────────────
+s19_23/Q1(c)(i)  |  9701/23 M/J 2019 Q1(c)(i)  |  1 分
+考纲  1.3
+考法  硫原子最低能量轨道是1s
+
+[共用条件 · QP 3]
+(c) The electronic configuration of a sulfur atom is 1s²2s²2p⁶3s²3p⁴.
+
+[QP 3]
+(i) Identify which orbital in a sulfur atom has the lowest energy.
+… [1]
+
+[P2 评分标准 · MS 4]
+1(c)(i) 1s 〔1〕
+
+页图  pages/s19_23/qp03.png  pages/s19_23/ms04.png
+
+────────────────────────────────────────────────────────────────────
+s19_23/Q1(c)(ii)  |  9701/23 M/J 2019 Q1(c)(ii)  |  1 分
+考纲  1.3
+考法  p轨道画通过核的两个哑铃瓣
+
+[共用条件 · QP 3]
+(c) The electronic configuration of a sulfur atom is 1s²2s²2p⁶3s²3p⁴.
+
+[QP 3]
+(ii) Sketch the shape of a p orbital.
+[1]
+
+[P2 评分标准 · MS 4]
+1(c)(ii) 〔1〕
+OR
+
+页图  pages/s19_23/qp03.png  pages/s19_23/ms04.png
+
+────────────────────────────────────────────────────────────────────
+s19_23/Q1(c)(iii)  |  9701/23 M/J 2019 Q1(c)(iii)  |  2 分
+考纲  1.3
+考法  3p为最高占据亚层电子最易移去
+
+[共用条件 · QP 3]
+(c) The electronic configuration of a sulfur atom is 1s²2s²2p⁶3s²3p⁴.
+
+[QP 3]
+(iii) During the process of ionisation a sulfur atom loses an electron.
+S(g) → S⁺(g) + e⁻ ΔH = 1000 kJ mol⁻¹
+Identify the orbital from which this electron is removed. Explain your answer.
+orbital …
+explanation …
+[2]
+
+[P2 评分标准 · MS 4]
+1(c)(iii) M1 3p 〔2〕
+M2 It is less attracted to the nucleus (so takes less energy to lose)
+OR
+It is the highest energy orbital (which is occupied) / it is in the highest energy orbital
+
+页图  pages/s19_23/qp03.png  pages/s19_23/ms04.png
+
+────────────────────────────────────────────────────────────────────
+s19_23/Q1(d)(i)  |  9701/23 M/J 2019 Q1(d)(i)  |  1 分
+考纲  1.3
+考法  硫价层3s成对，3p一对两单占
+
+[QP 3]
+(d) (i) Complete the diagram to show the arrangement of electrons within the third shell of a
+phosphorus atom.
+3s 3p
+[1]
+
+[P2 评分标准 · MS 4]
+1(d)(i) 〔1〕
+3s 3p
+
+页图  pages/s19_23/qp03.png  pages/s19_23/ms04.png
+
+────────────────────────────────────────────────────────────────────
+s19_23/Q1(d)(ii)  |  9701/23 M/J 2019 Q1(d)(ii)  |  2 分
+考纲  1.4
+考法  成对电子排斥使硫电离能偏低
+
+[QP 3]
+(ii) Explain why the first ionisation energy of sulfur is less than that of phosphorus.
+… [2]
+
+[P2 评分标准 · MS 4]
+1(d)(ii) M1 (in S, the electron is removed from the) 2 electrons in (3)p orbital 〔2〕
+OR a pair of electrons in (3)p (orbital / sub-shell)
+M2 (paired electrons) repel
+
+页图  pages/s19_23/qp03.png  pages/s19_23/ms04.png
+
+────────────────────────────────────────────────────────────────────
+s19_23/Q2(a)(i)  |  9701/23 M/J 2019 Q2(a)(i)  |  1 分
+考纲  4.2
+考法  碘晶格中分子按规则排列
+
+[共用条件 · QP 4]
+2 Iodine is an element in Group 17 of the Periodic Table.
+
+[QP 4]
+(a) (i) At room temperature, iodine solid has a lattice structure.
+Describe the arrangement of the iodine molecules within the solid.
+… [1]
+
+[P2 评分标准 · MS 5]
+2(a)(i) held in regular / uniform arrangement 〔1〕
+
+页图  pages/s19_23/qp04.png  pages/s19_23/ms05.png
+
+────────────────────────────────────────────────────────────────────
+s19_23/Q2(a)(ii)  |  9701/23 M/J 2019 Q2(a)(ii)  |  2 分
+考纲  4.2
+考法  分子内碘碘共价键，分子间瞬时偶极作用
+
+[共用条件 · QP 4]
+2 Iodine is an element in Group 17 of the Periodic Table.
+
+[QP 4]
+(ii) List all of the forces of attraction present in solid iodine and identify which of these are
+overcome when solid iodine is heated to produce iodine vapour.
+force(s) of attraction present
+force(s) of attraction overcome
+[2]
+Iodine reacts with aluminium to form a white solid, Al₂I₆.
+
+[P2 评分标准 · MS 5]
+2(a)(ii) M1 covalent (bonds) AND (temporary) induced dipoles 〔2〕
+M2 (temporary) induced dipoles
+
+页图  pages/s19_23/qp04.png  pages/s19_23/ms05.png
+
+────────────────────────────────────────────────────────────────────
+s19_23/Q2(b)(i)  |  9701/23 M/J 2019 Q2(b)(i)  |  1 分
+考纲  3.4
+考法  碘化铝二聚体共形成两个配位键
+
+[共用条件 · QP 4]
+2 Iodine is an element in Group 17 of the Periodic Table.
+(b) The diagram shows the arrangement of the outer electrons within a molecule of Al₂I₆.
+I
+I
+Al I
+I Al
+I
+I
+
+[QP 4]
+(i) How many co-ordinate (dative covalent) bonds are made when a molecule of Al₂I₆ is
+formed from its atoms?
+… [1]
+
+[P2 评分标准 · MS 5]
+2(b)(i) 2 〔1〕
+
+页图  pages/s19_23/qp04.png  pages/s19_23/ms05.png
+
+────────────────────────────────────────────────────────────────────
+s19_23/Q2(b)(ii)  |  9701/23 M/J 2019 Q2(b)(ii)  |  1 分
+考纲  3.4
+考法  桥碘提供孤对电子给缺电子铝
+
+[共用条件 · QP 4]
+2 Iodine is an element in Group 17 of the Periodic Table.
+(b) The diagram shows the arrangement of the outer electrons within a molecule of Al₂I₆.
+I
+I
+Al I
+I Al
+I
+I
+
+[QP 4]
+(ii) Describe how co-ordinate (dative covalent) bonds form within this molecule.
+… [1]
+
+[P2 评分标准 · MS 5]
+2(b)(ii) iodine (atom / s) donates a pair of electrons (to the Al-I covalent bond / s). 〔1〕
+
+页图  pages/s19_23/qp04.png  pages/s19_23/ms05.png
+
+────────────────────────────────────────────────────────────────────
+s19_23/Q2(c)(i)  |  9701/23 M/J 2019 Q2(c)(i)  |  2 分
+考纲  11.3
+考法  两硫酸耗十四HI生成七碘八水一硫一硫化氢
+
+[共用条件 · QP 4, 5]
+2 Iodine is an element in Group 17 of the Periodic Table.
+(c) In a reaction between hydrogen iodide and concentrated sulfuric acid, the products are
+hydrogen sulfide, sulfur, iodine and water.
+
+[QP 5]
+(i) Write an equation for this reaction.
+You may wish to use oxidation numbers to help you.
+… [2]
+
+[P2 评分标准 · MS 5]
+2(c)(i) 2H2SO4 + 14HI → 7I2 + 8H2O + H2S + S 〔2〕
+M1 correct species
+M2 correctly balanced equation
+
+页图  pages/s19_23/qp04.png  pages/s19_23/qp05.png  pages/s19_23/ms05.png
+
+────────────────────────────────────────────────────────────────────
+s19_23/Q2(c)(ii)  |  9701/23 M/J 2019 Q2(c)(ii)  |  2 分
+考纲  6.1
+考法  碘负一升零，硫正六降至零与负二
+
+[共用条件 · QP 4, 5]
+2 Iodine is an element in Group 17 of the Periodic Table.
+(c) In a reaction between hydrogen iodide and concentrated sulfuric acid, the products are
+hydrogen sulfide, sulfur, iodine and water.
+
+[QP 5]
+(ii) Explain, with reference to oxidation numbers, why this reaction is a redox reaction.
+… [2]
+
+[P2 评分标准 · MS 5]
+2(c)(ii) explain with ref to ox no’s why the reaction in (c)(i) is a redox reaction 〔2〕
+M1 I (oxidation number increases) from –1 to 0 = oxidation / reducing agent
+M2 S (oxidation number decreases) from (+) 6 to 0 OR –2 = reduction / oxidising agent
+
+页图  pages/s19_23/qp04.png  pages/s19_23/qp05.png  pages/s19_23/ms05.png
+
+────────────────────────────────────────────────────────────────────
+s19_23/Q3(a)  |  9701/23 M/J 2019 Q3(a)  |  1 分
+考纲  10.1
+考法  镁燃烧发耀眼白光并留下白灰
+
+[QP 6]
+3 (a) Magnesium reacts with oxygen to form magnesium oxide.
+State two observations that would be made when magnesium is heated strongly and placed in
+a gas jar of pure oxygen.
+… [1]
+
+[P2 评分标准 · MS 6]
+3(a) white light / flame 〔1〕
+AND
+(produces a) white / grey solid / ash / powder / smoke
+
+页图  pages/s19_23/qp06.png  pages/s19_23/ms06.png
+
+────────────────────────────────────────────────────────────────────
+s19_23/Q3(b)(i)  |  9701/23 M/J 2019 Q3(b)(i)  |  1 分
+考纲  10.1
+考法  氧化镁与两份胃酸生成氯化镁和水
+
+[共用条件 · QP 6]
+(b) Acid indigestion is caused by an excess of hydrochloric acid in the stomach.
+Magnesium oxide is commonly found in indigestion tablets.
+
+[QP 6]
+(i) Give the equation to show how magnesium oxide relieves acid indigestion.
+… [1]
+
+[P2 评分标准 · MS 6]
+3(b)(i) MgO + 2HCl → MgCl2 + H2O 〔1〕
+
+页图  pages/s19_23/qp06.png  pages/s19_23/ms06.png
+
+────────────────────────────────────────────────────────────────────
+s19_23/Q3(b)(ii)  |  9701/23 M/J 2019 Q3(b)(ii)  |  1 分
+考纲  7.2
+考法  碱性氧化物消耗胃酸属于中和
+
+[共用条件 · QP 6]
+(b) Acid indigestion is caused by an excess of hydrochloric acid in the stomach.
+Magnesium oxide is commonly found in indigestion tablets.
+
+[QP 6]
+(ii) Name the type of reaction that occurs in (b)(i).
+… [1]
+
+[P2 评分标准 · MS 6]
+3(b)(ii) neutralisation 〔1〕
+
+页图  pages/s19_23/qp06.png  pages/s19_23/ms06.png
+
+────────────────────────────────────────────────────────────────────
+s19_23/Q3(c)  |  9701/23 M/J 2019 Q3(c)  |  2 分
+考纲  4.2
+考法  巨型离子晶格解释氧化镁耐火
+
+[QP 6]
+(c) Magnesium oxide is described as a ceramic material. It has a high melting point.
+State and explain why ceramic materials such as magnesium oxide have high melting points.
+… [2]
+
+[P2 评分标准 · MS 6]
+3(c) M1 giant (structure / lattice) 〔2〕
+M2 (so) lots of energy needed to break the bonds OR strong bonds
+
+页图  pages/s19_23/qp06.png  pages/s19_23/ms06.png
+
+────────────────────────────────────────────────────────────────────
+s19_23/Q3(d)(i)  |  9701/23 M/J 2019 Q3(d)(i)  |  1 分
+考纲  10.1
+考法  碳酸镁受热写固态氧化镁与气态二氧化碳
+
+[共用条件 · QP 6]
+(d) Magnesium oxide can be made from magnesium carbonate in a one-step reaction using heat.
+
+[QP 6]
+(i) Write an equation for this reaction. Include state symbols.
+… [1]
+
+[P2 评分标准 · MS 6]
+3(d)(i) MgCO3(s) → MgO(s) + CO2(g) 〔1〕
+
+页图  pages/s19_23/qp06.png  pages/s19_23/ms06.png
+
+────────────────────────────────────────────────────────────────────
+s19_23/Q3(d)(ii)  |  9701/23 M/J 2019 Q3(d)(ii)  |  1 分
+考纲  10.1
+考法  单一碳酸盐加热生成两物属热分解
+
+[共用条件 · QP 6]
+(d) Magnesium oxide can be made from magnesium carbonate in a one-step reaction using heat.
+
+[QP 6]
+(ii) Name the type of reaction occurring during this process.
+… [1]
+
+[P2 评分标准 · MS 6]
+3(d)(ii) (thermal) decomposition 〔1〕
+
+页图  pages/s19_23/qp06.png  pages/s19_23/ms06.png
+
+────────────────────────────────────────────────────────────────────
+s19_23/Q4(a)  |  9701/23 M/J 2019 Q4(a)  |  2 分
+考纲  12.1
+考法  发电燃料中硫杂质燃烧生成二氧化硫
+
+[共用条件 · QP 7]
+4 Release of sulfur dioxide, SO₂, into the atmosphere causes acid rain.
+
+[QP 7]
+(a) Explain why high levels of SO₂ may be found in the atmosphere near power stations that burn
+fossil fuels.
+… [2]
+
+[P2 评分标准 · MS 7]
+4(a) M1 sulfur impurities OR sulfur in fossil fuels 〔2〕
+M2 converted into SO2 by combustion / burning sulfur
+OR
+heat sulfur with oxygen (from the air)
+
+页图  pages/s19_23/qp07.png  pages/s19_23/ms07.png
+
+────────────────────────────────────────────────────────────────────
+s19_23/Q4(b)(i)  |  9701/23 M/J 2019 Q4(b)(i)  |  2 分
+考纲  2.4
+考法  等摩尔二氧化硫换算硫酸质量
+
+[共用条件 · QP 7]
+4 Release of sulfur dioxide, SO₂, into the atmosphere causes acid rain.
+(b) The SO₂ released can be converted in the atmosphere into sulfuric acid, H₂SO₄, by reaction
+with nitrogen dioxide gas, NO₂, and water, H₂O.
+SO₂ + NO₂ → NO + SO₃
+SO₃ + H₂O → H₂SO₄
+During one year, 1590 tonnes of SO₂ was released into the atmosphere by a fossil-fuel burning
+power station.
+
+[QP 7]
+(i) Use the equations to calculate how many tonnes of H₂SO₄ were formed in the atmosphere.
+Assume that all of the SO₂ released was converted into H₂SO₄.
+mass of H₂SO₄ = … tonnes [2]
+
+[P2 评分标准 · MS 7]
+4(b)(i) M1 1 mol SO2 → 1 mol H2SO4 〔2〕
+64.1 g / tonne → 98.1 g / tonne
+M2 SO2 → 98.1 / 64.1 × 1590 = 2433.369735 tonnes
+
+页图  pages/s19_23/qp07.png  pages/s19_23/ms07.png
+
+────────────────────────────────────────────────────────────────────
+s19_23/Q4(b)(ii)  |  9701/23 M/J 2019 Q4(b)(ii)  |  2 分
+考纲  12.1
+考法  炉内高温克服氮三键能垒使氮氧化合再氧化
+
+[共用条件 · QP 7]
+4 Release of sulfur dioxide, SO₂, into the atmosphere causes acid rain.
+(b) The SO₂ released can be converted in the atmosphere into sulfuric acid, H₂SO₄, by reaction
+with nitrogen dioxide gas, NO₂, and water, H₂O.
+SO₂ + NO₂ → NO + SO₃
+SO₃ + H₂O → H₂SO₄
+During one year, 1590 tonnes of SO₂ was released into the atmosphere by a fossil-fuel burning
+power station.
+
+[QP 7]
+(ii) Describe how NO₂ is also produced by these power stations.
+… [2]
+
+[P2 评分标准 · MS 7]
+4(b)(ii) high (enough) temperature / (a lot of) heat (energy) is produced 〔2〕
+AND
+to break (strong) triple bond in N2 / break N≡N
+AND
+nitrogen (and oxygen) from the air / atmosphere react
+Award two marks for three correct points
+Award one mark for two correct points
+
+页图  pages/s19_23/qp07.png  pages/s19_23/ms07.png
+
+────────────────────────────────────────────────────────────────────
+s19_23/Q4(b)(iii)  |  9701/23 M/J 2019 Q4(b)(iii)  |  1 分
+考纲  12.1
+考法  闪电提供高温促大气氮氧化合
+
+[共用条件 · QP 7]
+4 Release of sulfur dioxide, SO₂, into the atmosphere causes acid rain.
+(b) The SO₂ released can be converted in the atmosphere into sulfuric acid, H₂SO₄, by reaction
+with nitrogen dioxide gas, NO₂, and water, H₂O.
+SO₂ + NO₂ → NO + SO₃
+SO₃ + H₂O → H₂SO₄
+During one year, 1590 tonnes of SO₂ was released into the atmosphere by a fossil-fuel burning
+power station.
+
+[QP 7]
+(iii) State one natural cause of NO₂ being formed in the atmosphere.
+… [1]
+
+[P2 评分标准 · MS 7]
+4(b)(iii) lightning 〔1〕
+
+页图  pages/s19_23/qp07.png  pages/s19_23/ms07.png
+
+────────────────────────────────────────────────────────────────────
+s19_23/Q4(b)(iv)  |  9701/23 M/J 2019 Q4(b)(iv)  |  2 分
+考纲  12.1
+考法  二氧化氮加速氧化后由NO和氧气再生
+
+[共用条件 · QP 7]
+4 Release of sulfur dioxide, SO₂, into the atmosphere causes acid rain.
+(b) The SO₂ released can be converted in the atmosphere into sulfuric acid, H₂SO₄, by reaction
+with nitrogen dioxide gas, NO₂, and water, H₂O.
+SO₂ + NO₂ → NO + SO₃
+SO₃ + H₂O → H₂SO₄
+During one year, 1590 tonnes of SO₂ was released into the atmosphere by a fossil-fuel burning
+power station.
+
+[QP 7]
+(iv) Explain why NO₂ can be described as a catalyst in the oxidation of atmospheric SO₂.
+… [2]
+
+[P2 评分标准 · MS 7]
+4(b)(iv) M1 nitrogen dioxide increases the rate 〔2〕
+OR
+lowers the activation energy
+M2 (NO2) is regenerated by reaction of NO with O2 (in the air)
+OR
+NO (formed) reacts with O2 (in air) to (re)form NO2
+
+页图  pages/s19_23/qp07.png  pages/s19_23/ms07.png
+
+────────────────────────────────────────────────────────────────────
+s19_23/Q5(a)(i)  |  9701/23 M/J 2019 Q5(a)(i)  |  1 分
+考纲  19.2
+考法  腈基碳计入主链后命名戊腈
+
+[共用条件 · QP 8]
+5 Halogenoalkanes react with a number of different reagents in nucleophilic substitution reactions.
+(a) A sample of potassium cyanide dissolved in ethanol is added to a sample of 1-bromobutane,
+CH₃(CH₂)₃Br, and heated under reflux. A nucleophilic substitution reaction occurs and
+compound A is formed.
+
+[QP 8]
+(i) Name compound A.
+… [1]
+
+[P2 评分标准 · MS 8]
+5(a)(i) pentanenitrile 〔1〕
+
+页图  pages/s19_23/qp08.png  pages/s19_23/ms08.png
+
+────────────────────────────────────────────────────────────────────
+s19_23/Q5(a)(ii)  |  9701/23 M/J 2019 Q5(a)(ii)  |  1 分
+考纲  13.2
+考法  亲核体是电子对供体
+
+[共用条件 · QP 8]
+5 Halogenoalkanes react with a number of different reagents in nucleophilic substitution reactions.
+(a) A sample of potassium cyanide dissolved in ethanol is added to a sample of 1-bromobutane,
+CH₃(CH₂)₃Br, and heated under reflux. A nucleophilic substitution reaction occurs and
+compound A is formed.
+
+[QP 8]
+(ii) What is meant by the term nucleophile?
+… [1]
+
+[P2 评分标准 · MS 8]
+5(a)(ii) a lone pair / electron pair donor 〔1〕
+
+页图  pages/s19_23/qp08.png  pages/s19_23/ms08.png
+
+────────────────────────────────────────────────────────────────────
+s19_23/Q5(a)(iii)  |  9701/23 M/J 2019 Q5(a)(iii)  |  1 分
+考纲  15.1
+考法  氰离子是取代反应的亲核试剂
+
+[共用条件 · QP 8]
+5 Halogenoalkanes react with a number of different reagents in nucleophilic substitution reactions.
+(a) A sample of potassium cyanide dissolved in ethanol is added to a sample of 1-bromobutane,
+CH₃(CH₂)₃Br, and heated under reflux. A nucleophilic substitution reaction occurs and
+compound A is formed.
+
+[QP 8]
+(iii) Identify the nucleophile in this reaction.
+… [1]
+
+[P2 评分标准 · MS 8]
+5(a)(iii) (:)CN⁻ / ⁻(:)CN / cyanide ion 〔1〕
+
+页图  pages/s19_23/qp08.png  pages/s19_23/ms08.png
+
+────────────────────────────────────────────────────────────────────
+s19_23/Q5(a)(iv)  |  9701/23 M/J 2019 Q5(a)(iv)  |  1 分
+考纲  15.1
+考法  溴原子被腈基替换所以属于取代
+
+[共用条件 · QP 8]
+5 Halogenoalkanes react with a number of different reagents in nucleophilic substitution reactions.
+(a) A sample of potassium cyanide dissolved in ethanol is added to a sample of 1-bromobutane,
+CH₃(CH₂)₃Br, and heated under reflux. A nucleophilic substitution reaction occurs and
+compound A is formed.
+
+[QP 8]
+(iv) Explain why this reaction is described as a substitution reaction.
+… [1]
+
+[P2 评分标准 · MS 8]
+5(a)(iv) Br (atom) is replaced (with / by CN / nitrile) 〔1〕
+
+页图  pages/s19_23/qp08.png  pages/s19_23/ms08.png
+
+────────────────────────────────────────────────────────────────────
+s19_23/Q5(b)  |  9701/23 M/J 2019 Q5(b)  |  2 分
+考纲  15.1
+考法  卤代烷与氨加热制胺条件
+
+[共用条件 · QP 8]
+5 Halogenoalkanes react with a number of different reagents in nucleophilic substitution reactions.
+
+[QP 8]
+(b) State the reagent(s) and conditions needed for CH₃(CH₂)₃Br to react to form CH₃(CH₂)₃NH₂.
+reagent(s) …
+conditions …
+[2]
+
+[P2 评分标准 · MS 8]
+5(b) M1 reagent 〔2〕
+Ammonia
+M2 conditions
+heat with under pressure / heat in a sealed tube
+
+页图  pages/s19_23/qp08.png  pages/s19_23/ms08.png
+
+────────────────────────────────────────────────────────────────────
+s19_23/Q5(c)(i)  |  9701/23 M/J 2019 Q5(c)(i)  |  2 分
+考纲  15.1
+考法  从氯代到碘代碳卤键减弱水解加快
+
+[共用条件 · QP 8, 9]
+5 Halogenoalkanes react with a number of different reagents in nucleophilic substitution reactions.
+(c) Equal amounts of three different halogenoalkanes are added to three separate test‑tubes. An
+equal amount of aqueous silver nitrate and ethanol is added to each test‑tube. The time taken
+for a precipitate to form is recorded for each halogenoalkane.
+halogenoalkane time taken for
+precipitate to form / s
+(CH₃)₃CCl 460
+(CH₃)₃CBr 190
+(CH₃)₃CI 40
+
+[QP 9]
+(i) Describe and explain the trend in reactivity of the different halogenoalkanes shown in this
+experiment.
+… [2]
+
+[P2 评分标准 · MS 8]
+5(c)(i) M1 Increasing reactivity from Cl → Br → I 〔2〕
+M2 Due to decreasing strength of C-X bond (from C-Cl to C-Br to C-I)
+OR
+Less energy needed to break C-X (from C-Cl to C-Br to C-I)
+
+页图  pages/s19_23/qp08.png  pages/s19_23/qp09.png  pages/s19_23/ms08.png
+
+────────────────────────────────────────────────────────────────────
+s19_23/Q5(c)(ii)  |  9701/23 M/J 2019 Q5(c)(ii)  |  3 分
+考纲  15.1
+考法  叔卤代烷三个烷基稳定正离子故走SN1
+
+[共用条件 · QP 8, 9]
+5 Halogenoalkanes react with a number of different reagents in nucleophilic substitution reactions.
+(c) Equal amounts of three different halogenoalkanes are added to three separate test‑tubes. An
+equal amount of aqueous silver nitrate and ethanol is added to each test‑tube. The time taken
+for a precipitate to form is recorded for each halogenoalkane.
+halogenoalkane time taken for
+precipitate to form / s
+(CH₃)₃CCl 460
+(CH₃)₃CBr 190
+(CH₃)₃CI 40
+
+[QP 9]
+(ii) All three halogenoalkanes tend to react via the SN1 mechanism.
+Explain why the SN1 mechanism is favoured.
+… [3]
+
+[P2 评分标准 · MS 8]
+5(c)(ii) M1 tertiary / 3° halogenoalkane 〔3〕
+M2 (carbo)cation / intermediate is stable
+M3 due to (3) electron releasing/donating methyl groups / + I groups (attached to central C)
+OR
+(positive) inductive effect of the (three) methyl groups /
+
+页图  pages/s19_23/qp08.png  pages/s19_23/qp09.png  pages/s19_23/ms08.png
+
+────────────────────────────────────────────────────────────────────
+s19_23/Q5(c)(iii)  |  9701/23 M/J 2019 Q5(c)(iii)  |  1 分
+考纲  15.1
+考法  举伯卤代物如1-氯丁烷走SN2
+
+[共用条件 · QP 8, 9]
+5 Halogenoalkanes react with a number of different reagents in nucleophilic substitution reactions.
+(c) Equal amounts of three different halogenoalkanes are added to three separate test‑tubes. An
+equal amount of aqueous silver nitrate and ethanol is added to each test‑tube. The time taken
+for a precipitate to form is recorded for each halogenoalkane.
+halogenoalkane time taken for
+precipitate to form / s
+(CH₃)₃CCl 460
+(CH₃)₃CBr 190
+(CH₃)₃CI 40
+
+[QP 9]
+(iii) Identify a halogenoalkane which tends to react with an aqueous solution of silver nitrate
+and ethanol via the SN2 mechanism.
+… [1]
+
+[P2 评分标准 · MS 8]
+5(c)(iii) Any formula / name for any primary halogenoalkane i.e. 1-chlorobutane / 1-bromobutane / 1-iodobutane 〔1〕
+
+页图  pages/s19_23/qp08.png  pages/s19_23/qp09.png  pages/s19_23/ms08.png
+
+────────────────────────────────────────────────────────────────────
+s19_23/Q6(a)(i)  |  9701/23 M/J 2019 Q6(a)(i)  |  1 分
+考纲  14.2
+考法  溴水由橙棕色变无色
+
+[共用条件 · QP 10]
+6 (a) Three alkenes, X, Y and Z, have the same molecular formula.
+
+[QP 10]
+(i) Describe what is seen when aqueous bromine is added to X.
+… [1]
+X , Y and Z are reacted separately with hot, concentrated, acidified manganate(VII) ions until
+no further reaction occurs. The carbon-containing products are shown in the table.
+alkene carbon-containing products
+X CO₂ + (CH₃)₂CO
+Y CO₂ + CH₃CH₂CO₂H
+Z CH₃CO₂H
+
+[P2 评分标准 · MS 9]
+6(a)(i) Orange / brown to colourless / decolourises 〔1〕
+
+页图  pages/s19_23/qp10.png  pages/s19_23/ms09.png
+
+────────────────────────────────────────────────────────────────────
+s19_23/Q6(a)(ii)  |  9701/23 M/J 2019 Q6(a)(ii)  |  3 分
+考纲  13.4
+考法  X画异丁烯，Y端丁烯，Z内丁烯
+
+[共用条件 · QP 10]
+6 (a) Three alkenes, X, Y and Z, have the same molecular formula.
+
+[QP 10]
+(ii) Draw the structures of X, Y and Z.
+X Y Z
+[3]
+
+[P2 评分标准 · MS 9]
+6(a)(ii) any non-ambiguous structures of:
+X (CH3)2C = CH2 / (CH3)2CCH2 〔1〕
+Y CH3CH2CH = CH2 / C2H5CHCH2 〔1〕
+Z CH3CH = CHCH3 / CH3CHCHCH3 〔1〕
+
+页图  pages/s19_23/qp10.png  pages/s19_23/ms09.png
+
+────────────────────────────────────────────────────────────────────
+s19_23/Q6(a)(iii)  |  9701/23 M/J 2019 Q6(a)(iii)  |  1 分
+考纲  13.1
+考法  三种单烯烃均为C₄H₈
+
+[共用条件 · QP 10]
+6 (a) Three alkenes, X, Y and Z, have the same molecular formula.
+
+[QP 10]
+(iii) Deduce the molecular formula of X, Y and Z.
+… [1]
+
+[P2 评分标准 · MS 9]
+6(a)(iii) C4H8 〔1〕
+
+页图  pages/s19_23/qp10.png  pages/s19_23/ms09.png
+
+────────────────────────────────────────────────────────────────────
+s19_23/Q6(b)(i)  |  9701/23 M/J 2019 Q6(b)(i)  |  2 分
+考纲  16.1
+考法  按羟基所连碳的碳邻居判V伯醇W叔醇
+
+[共用条件 · QP 10]
+(b) The structures of V and W are shown.
+CH₃(CH₂)₂CH₂OH (CH₃)₃COH
+V W
+
+[QP 10]
+(i) Name the class of compound that V and W each belong to.
+V …
+W …
+[2]
+
+[P2 评分标准 · MS 9]
+6(b)(ii) V = primary / 1° alcohol 〔1〕
+W = tertiary / 3° alcohol 〔1〕
+
+页图  pages/s19_23/qp10.png  pages/s19_23/ms09.png
+
+────────────────────────────────────────────────────────────────────
+s19_23/Q6(b)(ii)  |  9701/23 M/J 2019 Q6(b)(ii)  |  1 分
+考纲  16.1
+考法  正丁醇加钠生成丁醇钠及半份氢
+
+[共用条件 · QP 10]
+(b) The structures of V and W are shown.
+CH₃(CH₂)₂CH₂OH (CH₃)₃COH
+V W
+
+[QP 10]
+(ii) V and W both react with sodium metal.
+Write an equation for the reaction of V with sodium metal.
+… [1]
+
+[P2 评分标准 · MS 9]
+6(b)(ii) CH3(CH2)2CH2OH + Na → CH3(CH2)2CH2ONa + ½ H2 〔1〕
+
+页图  pages/s19_23/qp10.png  pages/s19_23/ms09.png
+
+────────────────────────────────────────────────────────────────────
+s19_23/Q6(b)(iii)  |  9701/23 M/J 2019 Q6(b)(iii)  |  3 分
+考纲  16.1
+考法  酸化重铬酸盐遇V橙转绿，遇W不变
+
+[共用条件 · QP 10]
+(b) The structures of V and W are shown.
+CH₃(CH₂)₂CH₂OH (CH₃)₃COH
+V W
+
+[QP 11]
+(iii) Name a reagent used to distinguish V from W. Describe any observations.
+reagent …
+observations with V …
+observations with W …
+[3]
+
+[P2 评分标准 · MS 9]
+6(b)(iii) M1 Reagent H⁺ / Cr2O7 ²⁻ 〔3〕
+M2 Observations for V orange to green
+M3 Observations for W no change / remains orange
+
+页图  pages/s19_23/qp10.png  pages/s19_23/qp11.png  pages/s19_23/ms09.png

@@ -1,0 +1,1015 @@
+9701/22 M/J 2025  |  P2  |  60 marks on QP
+QP  pdf/9701_s25_qp_22.pdf
+MS  pdf/9701_s25_ms_22.pdf
+题卷与 MS 由 PDF 文本层转写。结构式、弯箭头、上下标、分式、图谱及表格位置请核对页图。
+页码从 1 开始。页图路径相对索引根目录。〔数字〕为 MS 分值栏，题面分数保留原印刷值。
+
+────────────────────────────────────────────────────────────────────
+s25_22/Q1(a)(i)  |  9701/22 M/J 2025 Q1(a)(i)  |  1 分
+考纲  4.2
+考法  石墨与金刚石同为巨型共价晶格
+
+[共用条件 · QP 2]
+1 (a) Diamond and graphite are both crystalline solids made from carbon atoms. Graphite conducts
+electricity. Diamond does not conduct electricity.
+
+[QP 2]
+(i) Name the type of lattice structure present in the crystalline solids diamond and graphite.
+… [1]
+
+[P2 评分标准 · MS 7]
+1(a)(i) (both) giant molecular 〔1〕
+
+页图  pages/s25_22/qp02.png  pages/s25_22/ms07.png
+
+────────────────────────────────────────────────────────────────────
+s25_22/Q1(a)(ii)  |  9701/22 M/J 2025 Q1(a)(ii)  |  1 分
+考纲  4.2
+考法  石墨中离域电子沿层移动传递电荷
+
+[共用条件 · QP 2]
+1 (a) Diamond and graphite are both crystalline solids made from carbon atoms. Graphite conducts
+electricity. Diamond does not conduct electricity.
+
+[QP 2]
+(ii) Explain how graphite conducts electricity.
+… [1]
+
+[P2 评分标准 · MS 7]
+1(a)(ii) delocalised electrons move through the structure 〔1〕
+OR delocalised electrons move through / between the layers
+
+页图  pages/s25_22/qp02.png  pages/s25_22/ms07.png
+
+────────────────────────────────────────────────────────────────────
+s25_22/Q1(a)(iii)  |  9701/22 M/J 2025 Q1(a)(iii)  |  1 分
+考纲  4.2
+考法  金刚石每个碳四个价电子均成键，无离域电子
+
+[共用条件 · QP 2]
+1 (a) Diamond and graphite are both crystalline solids made from carbon atoms. Graphite conducts
+electricity. Diamond does not conduct electricity.
+
+[QP 2]
+(iii) Explain why diamond does not conduct electricity.
+… [1]
+
+[P2 评分标准 · MS 7]
+1(a)(iii) no delocalised electrons (to carry charge through the structure) 〔1〕
+OR all (4) outer electrons are used in bonding
+
+页图  pages/s25_22/qp02.png  pages/s25_22/ms07.png
+
+────────────────────────────────────────────────────────────────────
+s25_22/Q1(b)(i)  |  9701/22 M/J 2025 Q1(b)(i)  |  2 分
+考纲  9.2
+考法  五氯化磷耗四水得磷酸，四氯化硅耗两水得二氧化硅，均放HCl
+
+[共用条件 · QP 2]
+(b) Separate samples of phosphorus(V) chloride and silicon(IV) chloride are each added to an
+excess of cold water.
+
+[QP 2]
+(i) Write an equation for each reaction.
+… [2]
+
+[P2 评分标准 · MS 7]
+1(b)(i) PCl5 +4H2O → H3PO4 + 5HCl 〔1〕
+SiCl4 + 2H2O → SiO2 + 4HCl 〔1〕
+
+页图  pages/s25_22/qp02.png  pages/s25_22/ms07.png
+
+────────────────────────────────────────────────────────────────────
+s25_22/Q1(b)(ii)  |  9701/22 M/J 2025 Q1(b)(ii)  |  2 分
+考纲  9.2
+考法  室温五氯化磷白或淡黄固体，四氯化硅无色液体
+
+[共用条件 · QP 2]
+(b) Separate samples of phosphorus(V) chloride and silicon(IV) chloride are each added to an
+excess of cold water.
+
+[QP 2]
+(ii) Describe the appearance of phosphorus(V) chloride and silicon(IV) chloride at room
+temperature.
+phosphorus(V) chloride …
+silicon(IV) chloride …
+[2]
+
+[P2 评分标准 · MS 7]
+1(b)(ii) M1 phosphorus(V) chloride white / yellow solid 〔2〕
+M2 silicon(IV) chloride colourless liquid
+
+页图  pages/s25_22/qp02.png  pages/s25_22/ms07.png
+
+────────────────────────────────────────────────────────────────────
+s25_22/Q1(b)(iii)  |  9701/22 M/J 2025 Q1(b)(iii)  |  2 分
+考纲  9.2
+考法  磷氯化物水解成无色液，硅氯化物另有白色悬浊物
+
+[共用条件 · QP 2]
+(b) Separate samples of phosphorus(V) chloride and silicon(IV) chloride are each added to an
+excess of cold water.
+
+[QP 2]
+(iii) Compare the appearance of the mixtures produced when each reaction is complete.
+… [2]
+
+[P2 评分标准 · MS 7]
+1(b)(iii) M1 (phosphorus(V) chloride) produces colourless solution 〔2〕
+M2 silicon(IV) chloride produces white suspension / white precipitate (in a colorless liquid / mixture / solution)
+
+页图  pages/s25_22/qp02.png  pages/s25_22/ms07.png
+
+────────────────────────────────────────────────────────────────────
+s25_22/Q1(c)(i)  |  9701/22 M/J 2025 Q1(c)(i)  |  1 分
+考纲  9.2
+考法  两性指既表现酸性也表现碱性，能与酸碱分别反应
+
+[共用条件 · QP 2]
+(c) Some oxides are amphoteric.
+
+[QP 2]
+(i) Describe what is meant by amphoteric.
+… [1]
+
+[P2 评分标准 · MS 7]
+1(c)(i) species behaves as acid and base 〔1〕
+OR species reacts with (both) acid and base
+
+页图  pages/s25_22/qp02.png  pages/s25_22/ms07.png
+
+────────────────────────────────────────────────────────────────────
+s25_22/Q1(c)(ii)  |  9701/22 M/J 2025 Q1(c)(ii)  |  1 分
+考纲  9.2
+考法  第三周期两性氧化物写Al₂O₃
+
+[共用条件 · QP 2]
+(c) Some oxides are amphoteric.
+
+[QP 2]
+(ii) Identify the formula of a Period 3 oxide that is amphoteric.
+… [1]
+
+[P2 评分标准 · MS 7]
+1(c)(ii) Al2O3 〔1〕
+
+页图  pages/s25_22/qp02.png  pages/s25_22/ms07.png
+
+────────────────────────────────────────────────────────────────────
+s25_22/Q1(d)(i)  |  9701/22 M/J 2025 Q1(d)(i)  |  3 分
+考纲  4.2
+考法  二氧化硫永久偶极，水氢键，二氧化硅共价，钠镁氧化物离子键
+
+[共用条件 · QP 3]
+(d) The melting points of different oxides are shown in Table 1.1.
+Table 1.1
+oxide melting point / °C force of attraction broken during melting
+SO₂ –73
+H₂O 0
+SiO₂ 1610
+Na₂O 1132
+MgO 2852
+
+[QP 3]
+(i) Complete Table 1.1 by identifying the strongest force of attraction in each oxide that is
+broken during melting. Use the abbreviations below.
+i.d. = instantaneous dipole–induced dipole
+p.d. = permanent dipole–permanent dipole
+H = hydrogen bond
+C = covalent bond
+I = ionic bond
+[3]
+
+[P2 评分标准 · MS 7]
+1(d)(i) 〔3〕
+SO2 –73 pd
+H2O 0 H
+SiO2 1600 C
+Na2O 1132 I
+MgO 2852 I
+
+页图  pages/s25_22/qp03.png  pages/s25_22/ms07.png
+
+────────────────────────────────────────────────────────────────────
+s25_22/Q1(d)(ii)  |  9701/22 M/J 2025 Q1(d)(ii)  |  2 分
+考纲  4.2
+考法  只有二氧化硅熔化断共价键，分子晶体熔点不足以检验假设
+
+[共用条件 · QP 3]
+(d) The melting points of different oxides are shown in Table 1.1.
+Table 1.1
+oxide melting point / °C force of attraction broken during melting
+SO₂ –73
+H₂O 0
+SiO₂ 1610
+Na₂O 1132
+MgO 2852
+
+[QP 3]
+(ii) A student suggests the following hypothesis.
+The stronger the covalent bond between atoms in non‑metal oxides,
+the higher the melting point.
+Use Table 1.1 to deduce if this hypothesis is true or false or if there is not enough
+information to make a conclusion. Explain your answer.
+… [2]
+
+[P2 评分标准 · MS 8]
+1(d)(ii) Evaluate hypotheses based on the information candidates have given in the table 〔2〕
+M1 not enough information
+M2 SO2 and / or H2O break intermolecular forces
+OR SO2 and / or H2O does not break covalent bonds
+OR only SiO2 breaks covalent bonds
+
+页图  pages/s25_22/qp03.png  pages/s25_22/ms08.png
+
+────────────────────────────────────────────────────────────────────
+s25_22/Q2(a)(i)  |  9701/22 M/J 2025 Q2(a)(i)  |  2 分
+考纲  2.1
+考法  相对原子质量等于加权平均原子质量除碳12原子质量十二分之一
+
+[共用条件 · QP 4]
+2 A sample of iron contains three different isotopes and has a relative atomic mass, Ar, of 55.8.
+
+[QP 4]
+(a) (i) Define relative atomic mass.
+… [2]
+
+[P2 评分标准 · MS 8]
+2(a)(i) route 1 〔2〕
+M1 average (weighted) mass of (an) atom(s) (of an element)
+OR average (weighted) mass of the isotope(s) (of an element)
+M2 compared to the mass of the unified atomic mass unit
+OR on a scale in which a carbon-12 atom / isotope has a mass of exactly 12 (units)
+OR on a scale in which the mass of a carbon-12 atom/isotope is exactly 12 (units)
+1
+OR compared to mass of one atom of C-12
+12
+route 2
+M1 average mass of one mol of isotopes / atoms (of an element)
+1
+M2 relative / compared to of the mass of one mol of C-12 atoms/isotopes
+12
+OR when the mass of one mol C-12 atoms / isotopes is exactly 12 (000) g
+
+页图  pages/s25_22/qp04.png  pages/s25_22/ms08.png
+
+────────────────────────────────────────────────────────────────────
+s25_22/Q2(a)(ii)  |  9701/22 M/J 2025 Q2(a)(ii)  |  2 分
+考纲  2.1
+考法  未知铁丰度为2.1%，用均值55.8反推同位素质量56.9
+
+[共用条件 · QP 4]
+2 A sample of iron contains three different isotopes and has a relative atomic mass, Ar, of 55.8.
+
+[QP 4]
+(ii) Table 2.1 shows the abundances of two of the isotopes present in the sample of iron.
+Table 2.1
+isotope relative isotopic mass abundance / %
+⁵⁴Fe 53.9 6.0
+⁵⁶Fe 55.9 91.9
+Use Table 2.1 to calculate the relative isotopic mass of the third isotope of iron in the
+sample. Show your working.
+relative isotopic mass = … [2]
+
+[P2 评分标准 · MS 8]
+2(a)(ii) M1 relative abundance of unknown isotope = (100 – 91.9 – 6.0) = 2.1% 〔2〕
+M2 55.8 = (53.9 × 6.0 + 55.9 × 91.9 + ? × M1) / 100 = 56.9
+
+页图  pages/s25_22/qp04.png  pages/s25_22/ms08.png
+
+────────────────────────────────────────────────────────────────────
+s25_22/Q2(b)  |  9701/22 M/J 2025 Q2(b)  |  1 分
+考纲  1.3
+考法  亚铁离子3d⁶按洪特规则仅有一对成对电子
+
+[共用条件 · QP 4]
+2 A sample of iron contains three different isotopes and has a relative atomic mass, Ar, of 55.8.
+
+[QP 4]
+(b) Deduce the number of pairs of electrons in the 3d sub‑shell in an iron(II) ion.
+… [1]
+
+[P2 评分标准 · MS 8]
+2(b) 1 (pair) 〔1〕
+
+页图  pages/s25_22/qp04.png  pages/s25_22/ms08.png
+
+────────────────────────────────────────────────────────────────────
+s25_22/Q2(c)  |  9701/22 M/J 2025 Q2(c)  |  1 分
+考纲  1.3
+考法  第二层最低能量为2s轨道，画球形
+
+[共用条件 · QP 4]
+2 A sample of iron contains three different isotopes and has a relative atomic mass, Ar, of 55.8.
+
+[QP 4]
+(c) Sketch the shape of the lowest energy orbital in the shell with principal quantum number
+n = 2.
+[1]
+
+[P2 评分标准 · MS 9]
+2(c) 〔1〕
+[答案为图示，见下方 MS 页图。]
+
+页图  pages/s25_22/qp04.png  pages/s25_22/ms09.png
+
+────────────────────────────────────────────────────────────────────
+s25_22/Q2(d)  |  9701/22 M/J 2025 Q2(d)  |  2 分
+考纲  1.1
+考法  铁56三价离子电子26减3得23，中子56减26得30
+
+[共用条件 · QP 4]
+2 A sample of iron contains three different isotopes and has a relative atomic mass, Ar, of 55.8.
+
+[QP 5]
+(d) Complete Table 2.2 to show information about particles in one ion of ⁵⁶Fe³⁺.
+Table 2.2
+particle number of particles present in
+one ion of ⁵⁶Fe³⁺
+electrons
+30
+[2]
+
+[P2 评分标准 · MS 9]
+2(d) 3+ 〔2〕
+species present in an ion of 56-Fe number
+electrons M1 23
+M2 neutrons 30
+
+页图  pages/s25_22/qp04.png  pages/s25_22/qp05.png  pages/s25_22/ms09.png
+
+────────────────────────────────────────────────────────────────────
+s25_22/Q2(e)  |  9701/22 M/J 2025 Q2(e)  |  2 分
+考纲  1.1
+考法  铁失去最外电子层，余电子受吸引更强，离子半径减小
+
+[共用条件 · QP 4]
+2 A sample of iron contains three different isotopes and has a relative atomic mass, Ar, of 55.8.
+
+[QP 5]
+(e) The atomic radius of iron is 1.26 × 10⁻¹⁰ m.
+Suggest the change to the radius, if any, after an iron atom reacts to produce an Fe³⁺ ion.
+Explain your answer.
+… [2]
+
+[P2 评分标准 · MS 9]
+2(e) M1 smaller / decreases 〔2〕
+M2 loss of outer / valence shell (of electrons)
+OR loss of electrons so increase in (force of) attraction from nucleus
+OR loss of electrons so increase nuclear attraction
+
+页图  pages/s25_22/qp04.png  pages/s25_22/qp05.png  pages/s25_22/ms09.png
+
+────────────────────────────────────────────────────────────────────
+s25_22/Q3(a)(i)  |  9701/22 M/J 2025 Q3(a)(i)  |  1 分
+考纲  13.2
+考法  加成反应中两个或更多分子结合，只生成一种产物
+
+[共用条件 · QP 6]
+3 (a) C₃H₆ reacts with HBr(g) in an addition reaction.
+
+[QP 6]
+(i) Define addition reaction.
+… [1]
+
+[P2 评分标准 · MS 9]
+3(a)(i) two (or more) reactants / molecules react to make (only) one product 〔1〕
+
+页图  pages/s25_22/qp06.png  pages/s25_22/ms09.png
+
+────────────────────────────────────────────────────────────────────
+s25_22/Q3(a)(ii)  |  9701/22 M/J 2025 Q3(a)(ii)  |  4 分
+考纲  14.2
+考法  丙烯双键攻Hδ⁺，氢溴键电子归溴，再由溴离子攻仲碳正离子
+
+[共用条件 · QP 6]
+3 (a) C₃H₆ reacts with HBr(g) in an addition reaction.
+
+[QP 6]
+(ii) Complete Fig. 3.1 to show the mechanism for the addition reaction between C₃H₆ and
+HBr to produce 2‑bromopropane. Include charges, dipoles, lone pairs of electrons and
+curly arrows, as appropriate.
+H₃C H CH₃
+C C H C CH₃
+H H
+Br
+H Br
+Fig. 3.1
+[4]
+
+[P2 评分标准 · MS 10]
+3(a)(ii) H₃C H CH₃ CH 〔4〕
+C C + ³
+H H H C CH₃ H C CH₃
+Br
+d+ d- Br⁻
+H Br
+M1 curly arrow from = of C=C to H (of HBr)
+M2 curly arrow from bond of Hd⁺—Brd⁻ to Brd⁻ (dipole is essential)
+M3 correct intermediate
+M4 curly arrow from lone pair of Br⁻ to C⁺ of intermediate drawn
+
+页图  pages/s25_22/qp06.png  pages/s25_22/ms10.png
+
+────────────────────────────────────────────────────────────────────
+s25_22/Q3(a)(iii)  |  9701/22 M/J 2025 Q3(a)(iii)  |  2 分
+考纲  14.2
+考法  仲碳正离子受两个甲基供电子稳定，故主产2-溴丙烷
+
+[共用条件 · QP 6]
+3 (a) C₃H₆ reacts with HBr(g) in an addition reaction.
+
+[QP 6]
+(iii) Explain why the major product of this reaction is 2‑bromopropane rather than
+1‑bromopropane.
+… [2]
+
+[P2 评分标准 · MS 10]
+3(a)(iii) M1(2-bromopropane is made from the) more stable intermediate / carbocation 〔2〕
+M2 (due to positive) inductive effect of more alkyl groups (attached to the C⁺ / central carbon atom)
+OR (due to) greater (positive) inductive effect of 2 methyl groups (rather than 1 ethyl group)
+
+页图  pages/s25_22/qp06.png  pages/s25_22/ms10.png
+
+────────────────────────────────────────────────────────────────────
+s25_22/Q3(b)(i)  |  9701/22 M/J 2025 Q3(b)(i)  |  1 分
+考纲  2.4
+考法  终点仍有烯烃X剩余，说明氢气为限量试剂
+
+[共用条件 · QP 7]
+(b) H₂(g) and nickel are added to alkene X. Fig. 3.2 shows how the concentration of X changes
+with time.
+1.0
+0.8
+concentration 0.6
+of X/moldm⁻³
+0.4
+0.2
+0.0
+0 200 400 600
+time/s
+Fig. 3.2
+
+[QP 7]
+(i) Use Fig. 3.2 to identify the limiting reagent in this reaction. Explain your answer.
+… [1]
+
+[P2 评分标准 · MS 10]
+3(b)(i) H2 / hydrogen AND some X / alkene left(over) / remains (at the end of this reaction) 〔1〕
+
+页图  pages/s25_22/qp07.png  pages/s25_22/ms10.png
+
+────────────────────────────────────────────────────────────────────
+s25_22/Q3(b)(ii)  |  9701/22 M/J 2025 Q3(b)(ii)  |  1 分
+考纲  8.1
+考法  曲线斜率绝对值渐小，速率降低至平台处为零
+
+[共用条件 · QP 7]
+(b) H₂(g) and nickel are added to alkene X. Fig. 3.2 shows how the concentration of X changes
+with time.
+1.0
+0.8
+concentration 0.6
+of X/moldm⁻³
+0.4
+0.2
+0.0
+0 200 400 600
+time/s
+Fig. 3.2
+
+[QP 7]
+(ii) Use Fig. 3.2 to describe how the gradient changes as the reaction proceeds. State what
+this shows about the rate during this reaction.
+… [1]
+
+[P2 评分标准 · MS 10]
+3(b)(ii) link the significance of gradient values to rate AND describe either the decrease in rate or the decrease in gradient 〔1〕
+as the gradient decreases the rate decreases
+OR rate decreases until the reaction stops when gradient = 0
+
+页图  pages/s25_22/qp07.png  pages/s25_22/ms10.png
+
+────────────────────────────────────────────────────────────────────
+s25_22/Q3(c)  |  9701/22 M/J 2025 Q3(c)  |  2 分
+考纲  5.1
+考法  双烯加氢需两份氢按键能估焓
+
+[QP 8]
+(c) Hydrocarbon Y contains two C=C groups. There are no other functional groups present.
+Y reacts with an excess of H₂(g) to produce hexane, C₆H₁₄.
+Table 3.1
+bond energy / kJ mol⁻¹
+C−C 350
+C=C 610
+C≡C 840
+H−H 436
+C−H 410
+Use Table 3.1 to calculate the enthalpy change per mole of C₆H₁₄ produced in this reaction.
+enthalpy change = … kJ mol⁻¹ [2]
+
+[P2 评分标准 · MS 11]
+3(c) method 1 – breaking all bonds in molecules 〔2〕
+(2 × 610) + (2 × 436) + (10 × 410) + (3 × 350) – (14 × 410) – (5 × 350)
+• energy involved when all bonds are broken = (7242)
+• energy involved when all bonds are made = (7490)
+• energy to break bonds – energy to make bonds
+= (7242 – 7490) = –248
+method 2 – ignore any bonds that do not change from reactants to products
+(2 × 610) + (2 × 436) – (4 × 410) – (2 × 350)
+• energy involved when all bonds are broken = (2092)
+• energy involved when all bonds are made = (2340)
+• energy to break bonds – energy to make bonds
+(2092 – 2340) = –248
+
+页图  pages/s25_22/qp08.png  pages/s25_22/ms11.png
+
+────────────────────────────────────────────────────────────────────
+s25_22/Q3(d)(i)  |  9701/22 M/J 2025 Q3(d)(i)  |  1 分
+考纲  8.3
+考法  镍催化后在原活化能左侧另标较低活化能
+
+[共用条件 · QP 9]
+(d) Hydrocarbon Y reacts with H₂(g).
+Fig. 3.3 shows the distribution of energies of H₂(g) at temperature T.
+Area A represents the number of molecules with energy greater than or equal to the activation
+energy, EA, at temperature T.
+number of
+molecules area A
+EA energy
+Fig. 3.3
+
+[QP 9]
+(i) Annotate Fig. 3.3 to show the effect of adding nickel to Y and H₂(g) at temperature T. [1]
+
+[P2 评分标准 · MS 11]
+3(d)(i) EA shown on Fig. 3.3 to the left of original (on the x axis) 〔1〕
+
+页图  pages/s25_22/qp09.png  pages/s25_22/ms11.png
+
+────────────────────────────────────────────────────────────────────
+s25_22/Q3(d)(ii)  |  9701/22 M/J 2025 Q3(d)(ii)  |  2 分
+考纲  8.2
+考法  超过新能垒的面积B增大，有效碰撞比例升高而提速
+
+[共用条件 · QP 9]
+(d) Hydrocarbon Y reacts with H₂(g).
+Fig. 3.3 shows the distribution of energies of H₂(g) at temperature T.
+Area A represents the number of molecules with energy greater than or equal to the activation
+energy, EA, at temperature T.
+number of
+molecules area A
+EA energy
+Fig. 3.3
+
+[QP 9]
+(ii) Area B (not labelled on Fig. 3.3) represents the number of molecules with energy greater
+than or equal to the activation energy when nickel is added at temperature T.
+State the difference, if any, between areas A and B. Explain the significance of your
+answer on the rate of hydrogenation of Y. Give your answer in terms of collisions.
+… [2]
+
+[P2 评分标准 · MS 12]
+3(d)(ii) M1 it / (area) B larger AND rate (reaction / hydrogenation) increases 〔2〕
+OR (area) B identified by shading or labelling on Fig 3.3 AND rate (reaction / hydrogenation) increases in prose
+M2 increase in the frequency of effective / successful collisions
+OR increase in rate of effective / successful collisions
+
+页图  pages/s25_22/qp09.png  pages/s25_22/ms12.png
+
+────────────────────────────────────────────────────────────────────
+s25_22/Q3(e)  |  9701/22 M/J 2025 Q3(e)  |  2 分
+考纲  14.2
+考法  丙酮丙二酸二氧化碳逆推双烯
+
+[QP 9]
+(e) Alkene Z contains two C=C bonds. Z reacts with an excess of hot concentrated acidified
+KMnO₄ to produce only CH₃COCH₃, HOOCCH₂COOH, CO₂ and H₂O.
+Suggest the structure of Z.
+[2]
+
+[P2 评分标准 · MS 12]
+3(e) 〔2〕
+H2C=CHCH2CH=C(CH3)2 ✓✓ ✓✓ H2CCHCH2CHC(CH3)2 ✓✓
+M1 H2C=C…. on one end of their molecule
+OR …C=C(CH3)2 on one end of their molecule
+OR …C=CHCH2CH=C… in the middle of their molecule
+M2 correct structure
+
+页图  pages/s25_22/qp09.png  pages/s25_22/ms12.png
+
+────────────────────────────────────────────────────────────────────
+s25_22/Q4(a)(i)  |  9701/22 M/J 2025 Q4(a)(i)  |  1 分
+考纲  18.1
+考法  丙酸还原成伯醇选LiAlH₄
+
+[共用条件 · QP 10]
+4 (a) Propanoic acid, CH₃CH₂COOH, reacts with reducing agent Q to produce propan‑1‑ol,
+CH₃CH₂CH₂OH.
+
+[QP 10]
+(i) Suggest the formula of reducing agent Q.
+… [1]
+
+[P2 评分标准 · MS 12]
+4(a)(i) LiAlH4 〔1〕
+
+页图  pages/s25_22/qp10.png  pages/s25_22/ms12.png
+
+────────────────────────────────────────────────────────────────────
+s25_22/Q4(a)(ii)  |  9701/22 M/J 2025 Q4(a)(ii)  |  1 分
+考纲  18.1
+考法  丙酸加4[H]得到CH₃CH₂CH₂OH和水
+
+[共用条件 · QP 10]
+4 (a) Propanoic acid, CH₃CH₂COOH, reacts with reducing agent Q to produce propan‑1‑ol,
+CH₃CH₂CH₂OH.
+
+[QP 10]
+(ii) Complete the equation to show the reduction of propanoic acid to propan‑1‑ol.
+Use [H] to represent one atom of hydrogen from Q.
+… CH₃CH₂COOH + … [H] → … [1]
+
+[P2 评分标准 · MS 12]
+4(a)(ii) CH3CH2CO2H + 4[H] → CH3CH2CH2OH + H2O 〔1〕
+
+页图  pages/s25_22/qp10.png  pages/s25_22/ms12.png
+
+────────────────────────────────────────────────────────────────────
+s25_22/Q4(b)(i)  |  9701/22 M/J 2025 Q4(b)(i)  |  1 分
+考纲  16.1
+考法  醇羟基被卤素替代，反应类型为取代
+
+[共用条件 · QP 10]
+(b) Propan‑1‑ol is converted to compound T in a three‑step synthesis.
+In step 1, SOCl₂ is added to propan‑1‑ol to produce compound E.
+In step 2, E reacts with a suitable reagent to produce butanenitrile.
+In step 3, butanenitrile is heated with NaOH(aq).
+
+[QP 10]
+(i) Name the type of reaction that occurs in step 1.
+… [1]
+
+[P2 评分标准 · MS 12]
+4(b)(i) substitution 〔1〕
+
+页图  pages/s25_22/qp10.png  pages/s25_22/ms12.png
+
+────────────────────────────────────────────────────────────────────
+s25_22/Q4(b)(ii)  |  9701/22 M/J 2025 Q4(b)(ii)  |  1 分
+考纲  15.1
+考法  加热卤代烷与氰化钾乙醇溶液，碳链增长一碳
+
+[共用条件 · QP 10]
+(b) Propan‑1‑ol is converted to compound T in a three‑step synthesis.
+In step 1, SOCl₂ is added to propan‑1‑ol to produce compound E.
+In step 2, E reacts with a suitable reagent to produce butanenitrile.
+In step 3, butanenitrile is heated with NaOH(aq).
+
+[QP 10]
+(ii) Identify the reagent and conditions required in step 2.
+… [1]
+
+[P2 评分标准 · MS 12]
+4(b)(ii) KCN / potassium cyanide in ethanol / C2H5OH AND heat 〔1〕
+
+页图  pages/s25_22/qp10.png  pages/s25_22/ms12.png
+
+────────────────────────────────────────────────────────────────────
+s25_22/Q4(b)(iii)  |  9701/22 M/J 2025 Q4(b)(iii)  |  2 分
+考纲  19.2
+考法  丁腈加一份NaOH和一份水，生成丁酸钠与氨
+
+[共用条件 · QP 10]
+(b) Propan‑1‑ol is converted to compound T in a three‑step synthesis.
+In step 1, SOCl₂ is added to propan‑1‑ol to produce compound E.
+In step 2, E reacts with a suitable reagent to produce butanenitrile.
+In step 3, butanenitrile is heated with NaOH(aq).
+
+[QP 10]
+(iii) Construct an equation to describe the reaction of butanenitrile with NaOH(aq) in step 3.
+… [2]
+
+[P2 评分标准 · MS 12]
+4(b)(iii) CH3CH2CH2CN + NaOH + H2O → CH3CH2CH2CO2Na + NH3 〔2〕
+OR
+CH3CH2CH2CN + NaOH + 2H2O → CH3CH2CH2CO2Na + NH4OH
+M1 correct organic product (as molecule or anion)
+M2 rest of equation is correct
+
+页图  pages/s25_22/qp10.png  pages/s25_22/ms12.png
+
+────────────────────────────────────────────────────────────────────
+s25_22/Q4(b)(iv)  |  9701/22 M/J 2025 Q4(b)(iv)  |  1 分
+考纲  19.2
+考法  腈在氢氧化钠中转羧酸盐，类型为碱性水解
+
+[共用条件 · QP 10]
+(b) Propan‑1‑ol is converted to compound T in a three‑step synthesis.
+In step 1, SOCl₂ is added to propan‑1‑ol to produce compound E.
+In step 2, E reacts with a suitable reagent to produce butanenitrile.
+In step 3, butanenitrile is heated with NaOH(aq).
+
+[QP 10]
+(iv) Name the type of reaction that occurs in step 3.
+… [1]
+
+[P2 评分标准 · MS 12]
+4(b)(iv) (alkaline) hydrolysis 〔1〕
+
+页图  pages/s25_22/qp10.png  pages/s25_22/ms12.png
+
+────────────────────────────────────────────────────────────────────
+s25_22/Q4(c)(i)  |  9701/22 M/J 2025 Q4(c)(i)  |  1 分
+考纲  13.3
+考法  饱和醇羟基所连碳为四面体杂化
+
+[共用条件 · QP 11]
+(c) Compounds A, B and C belong to the alcohol homologous series. Each molecule of A, B and C
+contains four saturated carbon atoms.
+
+[QP 11]
+(i) Identify the type of hybridisation shown in the saturated carbon atoms of all alcohols.
+… [1]
+
+[P2 评分标准 · MS 12]
+4(c)(i) sp³ 〔1〕
+
+页图  pages/s25_22/qp11.png  pages/s25_22/ms12.png
+
+────────────────────────────────────────────────────────────────────
+s25_22/Q4(c)(ii)  |  9701/22 M/J 2025 Q4(c)(ii)  |  1 分
+考纲  16.1
+考法  醇与钠反应放出的气体是氢气
+
+[共用条件 · QP 11]
+(c) Compounds A, B and C belong to the alcohol homologous series. Each molecule of A, B and C
+contains four saturated carbon atoms.
+
+[QP 11]
+(ii) Identify the gas produced when Na(s) is added to separate samples of each alcohol.
+… [1]
+
+[P2 评分标准 · MS 13]
+4(c)(ii) hydrogen / H2 〔1〕
+
+页图  pages/s25_22/qp11.png  pages/s25_22/ms13.png
+
+────────────────────────────────────────────────────────────────────
+s25_22/Q4(c)(iii)  |  9701/22 M/J 2025 Q4(c)(iii)  |  1 分
+考纲  6.1
+考法  钠失电子使羟基氢还原，钠为还原剂
+
+[共用条件 · QP 11]
+(c) Compounds A, B and C belong to the alcohol homologous series. Each molecule of A, B and C
+contains four saturated carbon atoms.
+
+[QP 11]
+(iii) Describe the role of Na(s) when it reacts with alcohols.
+… [1]
+
+[P2 评分标准 · MS 13]
+4(c)(iii) (It / Na) reduces A / B / C / the alcohol (group) 〔1〕
+OR (it / Na behaves as) reducing agent
+OR (it / Na) donates electrons to A / B / C / the alcohol (group)
+
+页图  pages/s25_22/qp11.png  pages/s25_22/ms13.png
+
+────────────────────────────────────────────────────────────────────
+s25_22/Q4(d)(i)  |  9701/22 M/J 2025 Q4(d)(i)  |  1 分
+考纲  16.1
+考法  四碳不易被氧化的叔醇写(CH₃)₃COH
+
+[共用条件 · QP 11]
+(d) Table 4.1 shows the results of two tests on separate samples of A, B and C.
+Table 4.1
+compound heat under reflux with warm with
+acidified K₂Cr₂O₇ alkaline I₂(aq)
+A remains orange no visible change
+B orange to green no visible change
+C orange to green pale yellow precipitate
+
+[QP 11]
+(i) Deduce the structure of A.
+[1]
+
+[P2 评分标准 · MS 13]
+4(d)(i) (CH3)3COH 〔1〕
+
+页图  pages/s25_22/qp11.png  pages/s25_22/ms13.png
+
+────────────────────────────────────────────────────────────────────
+s25_22/Q4(d)(ii)  |  9701/22 M/J 2025 Q4(d)(ii)  |  1 分
+考纲  16.1
+考法  四碳伯醇可填丁-1-醇或2-甲基丙-1-醇
+
+[共用条件 · QP 11]
+(d) Table 4.1 shows the results of two tests on separate samples of A, B and C.
+Table 4.1
+compound heat under reflux with warm with
+acidified K₂Cr₂O₇ alkaline I₂(aq)
+A remains orange no visible change
+B orange to green no visible change
+C orange to green pale yellow precipitate
+
+[QP 11]
+(ii) Deduce a possible name for B.
+… [1]
+
+[P2 评分标准 · MS 13]
+4(d)(ii) butan-1-ol OR (2) methylpropan-1-ol 〔1〕
+
+页图  pages/s25_22/qp11.png  pages/s25_22/ms13.png
+
+────────────────────────────────────────────────────────────────────
+s25_22/Q4(d)(iii)  |  9701/22 M/J 2025 Q4(d)(iii)  |  1 分
+考纲  16.1
+考法  四碳仲醇结构唯一，C为CH₃CH₂CH(OH)CH₃
+
+[共用条件 · QP 11]
+(d) Table 4.1 shows the results of two tests on separate samples of A, B and C.
+Table 4.1
+compound heat under reflux with warm with
+acidified K₂Cr₂O₇ alkaline I₂(aq)
+A remains orange no visible change
+B orange to green no visible change
+C orange to green pale yellow precipitate
+
+[QP 11]
+(iii) Deduce the identity of C.
+… [1]
+
+[P2 评分标准 · MS 13]
+4(d)(iii) butan-2-ol OR CH3CH2CH(OH)CH3. 〔1〕
+
+页图  pages/s25_22/qp11.png  pages/s25_22/ms13.png
+
+────────────────────────────────────────────────────────────────────
+s25_22/Q5(a)  |  9701/22 M/J 2025 Q5(a)  |  1 分
+考纲  2.3
+考法  维生素C分子式约简求实验式
+
+[共用条件 · QP 12]
+5 The structure of vitamin C is shown in Fig. 5.1.
+vitamin C
+HO
+O O
+HO
+HO OH
+Fig. 5.1
+
+[QP 12]
+(a) Deduce the empirical formula of vitamin C.
+… [1]
+
+[P2 评分标准 · MS 13]
+5(a) C3H4O3 〔1〕
+
+页图  pages/s25_22/qp12.png  pages/s25_22/ms13.png
+
+────────────────────────────────────────────────────────────────────
+s25_22/Q5(b)(i)  |  9701/22 M/J 2025 Q5(b)(i)  |  1 分
+考纲  2.4
+考法  碘浓度0.005乘36.65毫升再除千得1.8325×10⁻⁴摩尔
+
+[共用条件 · QP 12]
+5 The structure of vitamin C is shown in Fig. 5.1.
+vitamin C
+HO
+O O
+HO
+HO OH
+Fig. 5.1
+(b) The mass of vitamin C present in 150.0 g of lemon is found in an experiment.
+stage 1 All the vitamin C in 150.0 g of lemon is extracted and dissolved in water to make
+100.0 cm³ of solution L.
+stage 2 A 25.0 cm³ sample of solution L is titrated with 5.00 × 10⁻³ mol dm⁻³ I₂(aq).
+vitamin C M
+HO HO
+O O O O
+HO HO + 2I– + 2H+
+I₂ +
+HO OH O O
+Fig. 5.2
+Exactly 36.65 cm³ of I₂(aq) reacts with the 25.0 cm³ sample of solution L.
+[Mr: vitamin C, 176]
+
+[QP 12]
+(i) Calculate the amount, in mol, of I₂(aq) added in the titration.
+amount of I₂(aq) = … mol [1]
+
+[P2 评分标准 · MS 13]
+5(b)(i) 5.00 × 10⁻³ × 36.65 / 1000 〔1〕
+= 1.833 × 10⁻⁴ / 1.8325 × 10⁻⁴
+
+页图  pages/s25_22/qp12.png  pages/s25_22/ms13.png
+
+────────────────────────────────────────────────────────────────────
+s25_22/Q5(b)(ii)  |  9701/22 M/J 2025 Q5(b)(ii)  |  2 分
+考纲  2.4
+考法  碘量乘176和取样倍数4，再除150克得质量分数0.086%
+
+[共用条件 · QP 12]
+5 The structure of vitamin C is shown in Fig. 5.1.
+vitamin C
+HO
+O O
+HO
+HO OH
+Fig. 5.1
+(b) The mass of vitamin C present in 150.0 g of lemon is found in an experiment.
+stage 1 All the vitamin C in 150.0 g of lemon is extracted and dissolved in water to make
+100.0 cm³ of solution L.
+stage 2 A 25.0 cm³ sample of solution L is titrated with 5.00 × 10⁻³ mol dm⁻³ I₂(aq).
+vitamin C M
+HO HO
+O O O O
+HO HO + 2I– + 2H+
+I₂ +
+HO OH O O
+Fig. 5.2
+Exactly 36.65 cm³ of I₂(aq) reacts with the 25.0 cm³ sample of solution L.
+[Mr: vitamin C, 176]
+
+[QP 13]
+(ii) Use your answer to (b)(i) to calculate the percentage by mass of vitamin C present in
+150.0 g of lemon.
+(If you were unable to calculate a value for the amount of I₂(aq) in (b)(i), use the value
+7.65 × 10⁻⁴ mol. This is not the correct value.)
+percentage by mass = … % [2]
+
+[P2 评分标准 · MS 13]
+5(b)(ii) M1 expression and / or correct calculation to show how the amount of vitamin C in 150 g of lemon peel is calculated 〔2〕
+1.8325 × 10⁻⁴ mol × 176 × 4
+M2 correct calculation based on (M1 / 150) × 100 = 0.086(%)
+Using 1.8325 × 10⁻⁴ for M1, M2 = 0.086 OR 0.087(%)
+Alternative answer using 7.65 × 10⁻⁴:
+M1 7.65 × 10⁻⁴ × 176 × 4 = 0.5386 / 0.539
+M2 correct calculation based on (M1 / 150) × 100 = 0.359 / 0.36 (%)
+
+页图  pages/s25_22/qp12.png  pages/s25_22/qp13.png  pages/s25_22/ms13.png
+
+────────────────────────────────────────────────────────────────────
+s25_22/Q5(b)(iii)  |  9701/22 M/J 2025 Q5(b)(iii)  |  1 分
+考纲  22.1
+考法  比较反应前后特征吸收判进度
+
+[共用条件 · QP 12]
+5 The structure of vitamin C is shown in Fig. 5.1.
+vitamin C
+HO
+O O
+HO
+HO OH
+Fig. 5.1
+(b) The mass of vitamin C present in 150.0 g of lemon is found in an experiment.
+stage 1 All the vitamin C in 150.0 g of lemon is extracted and dissolved in water to make
+100.0 cm³ of solution L.
+stage 2 A 25.0 cm³ sample of solution L is titrated with 5.00 × 10⁻³ mol dm⁻³ I₂(aq).
+vitamin C M
+HO HO
+O O O O
+HO HO + 2I– + 2H+
+I₂ +
+HO OH O O
+Fig. 5.2
+Exactly 36.65 cm³ of I₂(aq) reacts with the 25.0 cm³ sample of solution L.
+[Mr: vitamin C, 176]
+
+[QP 13]
+(iii) The progress of the reaction of vitamin C with I₂(aq) to produce M is monitored using
+infrared spectroscopy.
+Table 5.1 indicates the presence of some absorptions in the infrared spectrum of vitamin C.
+Complete Table 5.1 to predict which of these absorptions, if any, are present in the
+infrared spectrum of M.
+Table 5.1
+absorption / cm–1 present in spectrum present in spectrum
+of vitamin C of M
+1500–1680 ✓
+2850–2950 ✓
+3200–3650 ✓
+[1]
+Table 5.2
+bond functional groups containing the bond characteristic infrared absorption range
+(in wavenumbers)/cm⁻¹
+C–O hydroxy, ester 1040–1300
+C=C aromatic compound, alkene 1500–1680
+C=O amide 1640–1690
+carbonyl, carboxyl 1670–1740
+ester 1710–1750
+C≡N nitrile 2200–2250
+C–H alkane 2850–2950
+N–H amine, amide 3300–3500
+O–H carboxyl 2500–3000
+hydroxy 3200–3650
+
+[P2 评分标准 · MS 14]
+5(b)(iii) –1 〔1〕
+absorption / cm present in present in spectrum of M
+spectrum of
+vitamin C
+1500–1680 ✓ ✗ / – / blank
+2850–2950 ✓ ✓
+3200–3650 ✓ ✓
+
+页图  pages/s25_22/qp12.png  pages/s25_22/qp13.png  pages/s25_22/ms14.png

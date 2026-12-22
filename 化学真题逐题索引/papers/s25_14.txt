@@ -1,0 +1,804 @@
+9701/14 M/J 2025  |  P1  |  40 marks on QP
+QP  pdf/9701_s25_qp_14.pdf
+MS  pdf/9701_s25_ms_14.pdf
+题卷与 MS 由 PDF 文本层转写。结构式、弯箭头、上下标、分式、图谱及表格位置请核对页图。
+页码从 1 开始。页图路径相对索引根目录。〔数字〕为 MS 分值栏，题面分数保留原印刷值。
+
+────────────────────────────────────────────────────────────────────
+s25_14/Q1  |  9701/14 M/J 2025 Q1  |  1 分
+考纲  1.4
+考法  对数电离能图第四次后突跃推硅
+
+[QP 2]
+1 The diagram shows the logarithm of the first 13 ionisation energies of an element.
+log
+ionisation
+energy
+1 2 3 4 5 6 7 8 9 10 11 12 13
+number of electrons removed
+Which statement is correct?
+A A proton is lost for each successive ionisation energy.
+B The element is aluminium.
+C The element is silicon.
+D The element has only one outer electron.
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s25_14/qp02.png  pages/s25_14/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s25_14/Q2  |  9701/14 M/J 2025 Q2  |  1 分
+考纲  2.3
+考法  丁酸分子式各下标除二得实验式
+
+[QP 2]
+2 What is the empirical formula of butanoic acid?
+A C2H4O B C3H6O C C4H8O D C5H10O
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s25_14/qp02.png  pages/s25_14/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s25_14/Q3  |  9701/14 M/J 2025 Q3  |  1 分
+考纲  3.5
+考法  水比水合氢多孤对故键角更小
+
+[QP 2]
+3 In which pair is the bond angle in the first species smaller than the smallest bond angle in the
+second species?
+A CH4 and SF6
+B CO2 and BF3
+C H2O and H3O⁺
+D NH4⁺ and NH3
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s25_14/qp02.png  pages/s25_14/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s25_14/Q4  |  9701/14 M/J 2025 Q4  |  1 分
+考纲  4.1
+考法  连通两容器按总体积求共同压强
+
+[QP 3]
+4 Two glass vessels, M and N, are connected by a closed valve.
+M N
+M contains helium at 20°C at a pressure of 1 × 10⁵Pa. N has been evacuated, and has three
+times the volume of M.
+The valve is opened and the temperature of the whole apparatus is raised to 100°C.
+What is the final pressure in the system?
+A 3.18 × 10⁴Pa
+B 4.24 × 10⁴Pa
+C 1.25 × 10⁵Pa
+D 5.09 × 10⁵Pa
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s25_14/qp03.png  pages/s25_14/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s25_14/Q5  |  9701/14 M/J 2025 Q5  |  1 分
+考纲  5.1
+考法  硫八环每分子八键按断键数求键能
+
+[QP 3]
+5 Solid sulfur consists of molecules made up of eight atoms covalently bonded together.
+The bonding in sulfur dioxide is O=S=O.
+enthalpy change of combustion of S8, S8(s) = –2376kJmol⁻¹
+energy required to break 1.0mol S8(s) into gaseous atoms = 2232kJmol⁻¹
+O=O bond enthalpy = 496kJmol⁻¹
+Using these data, what is the value of the S=O bond enthalpy?
+A 239kJmol⁻¹ B 257kJmol⁻¹ C 319kJmol⁻¹ D 536kJmol⁻¹
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s25_14/qp03.png  pages/s25_14/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s25_14/Q6  |  9701/14 M/J 2025 Q6  |  1 分
+考纲  6.1
+考法  硫代硫酸根按硫平均价追踪价变
+
+[QP 3]
+6 In this question, the average oxidation state of sulfur in S2O3²⁻ and sulfur in S2O4²⁻ should be
+used.
+In which reaction does the underlined element have the largest increase in oxidation state?
+A 3CrO4³⁻(aq) + 8H⁺(aq) → 2CrO4²⁻(aq) + Cr³⁺(aq) + 4H2O(l)
+B 2NO2(g) + H2O(l) → HNO3(aq) + HNO2(aq)
+C S2O3²⁻(aq) + 2H⁺(aq) → S(s) + SO2(g) + H2O(l)
+D 2S2O4²⁻(aq) + H2O(l) → S2O3²⁻(aq) + 2HSO3⁻(aq)
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s25_14/qp03.png  pages/s25_14/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s25_14/Q7  |  9701/14 M/J 2025 Q7  |  1 分
+考纲  7.1
+考法  合成甲醇区分催化提速与平衡产率
+
+[QP 4]
+7 Methanol, CH3OH, is made industrially from carbon monoxide and hydrogen in the equilibrium
+reaction shown.
+CO(g) + 2H2(g) CH3OH(g) ΔH = –100kJmol⁻¹
+Which statement about this equilibrium is correct?
+pCH OH
+A Kp for the process is ³ .
+pCO×pH₂
+B An increase in pressure increases the equilibrium yield of methanol.
+C An increase in temperature increases the equilibrium yield of methanol.
+D The addition of an effective catalyst increases the equilibrium yield of methanol.
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s25_14/qp04.png  pages/s25_14/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s25_14/Q8  |  9701/14 M/J 2025 Q8  |  1 分
+考纲  8.2
+考法  恒压升温能量分布峰右移降低
+
+[QP 4]
+8 The distribution of molecular energies in an ideal gas can be represented in a Boltzmann
+distribution.
+Which change in conditions leads to a larger value for the number of molecules that have the
+most probable energy?
+A keeping the temperature constant but decreasing the pressure
+B keeping the pressure constant but decreasing the temperature
+C keeping the temperature constant but increasing the pressure
+D keeping the pressure constant but increasing the temperature
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s25_14/qp04.png  pages/s25_14/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s25_14/Q9  |  9701/14 M/J 2025 Q9  |  1 分
+考纲  1.3
+考法  铝到氩按单占优先画未配对电子图
+
+[QP 5]
+9 Which graph represents the number of unpaired electrons in the atoms of six elements in
+Period 3 of the Periodic Table?
+A B
+number of number of
+unpaired unpaired
+electrons electrons
+0 0
+13 14 15 16 17 18 13 14 15 16 17 18
+proton number proton number
+C D
+number of number of
+unpaired unpaired
+electrons electrons
+0 0
+13 14 15 16 17 18 13 14 15 16 17 18
+proton number proton number
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s25_14/qp05.png  pages/s25_14/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s25_14/Q10  |  9701/14 M/J 2025 Q10  |  1 分
+考纲  2.4
+考法  二氧化氮按时间和转化量求气体质量
+
+[QP 5]
+10 A 69.0g sample of nitrogen dioxide is placed in a reaction vessel.
+The initial pressure of the nitrogen dioxide is P. An effective catalyst is then added and the
+nitrogen dioxide begins to decompose into its elements.
+After ten minutes, the total pressure is 1.1P.
+What is the mass of oxygen molecules in the reaction vessel after ten minutes?
+A 4.80g B 9.60g C 38.4g D 48.0g
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s25_14/qp05.png  pages/s25_14/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s25_14/Q11  |  9701/14 M/J 2025 Q11  |  1 分
+考纲  3.5
+考法  五氟化磷三角双锥含不同键角
+
+[QP 5]
+11 Which statement about the molecule PF5 is correct?
+A Every F–P–F bond angle is 90°.
+B The central atom in the molecule does not have a lone pair of electrons.
+C The molecule has an overall dipole moment.
+D The shape of the molecule is octahedral.
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s25_14/qp05.png  pages/s25_14/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s25_14/Q12  |  9701/14 M/J 2025 Q12  |  1 分
+考纲  3.2
+考法  乙酸钠有离子和共价键无配位键
+
+[QP 5]
+12 Which solid compound has both ionic and covalent bonding but not coordinate bonding?
+A Al2Cl6 B CH3COONa C MgCl2 D NH4Cl
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s25_14/qp05.png  pages/s25_14/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s25_14/Q13  |  9701/14 M/J 2025 Q13  |  1 分
+考纲  5.1
+考法  乙醇标准生成从单质生成液态一摩尔
+
+[QP 6]
+13 Which equation represents the standard enthalpy change of formation, , for ethanol?
+A 2C(s) + 2½H₂(g) + ½O₂(g) → C2H5OH(g)
+B 2C(s) + 2½H₂(g) + ½O₂(g) → C2H5OH(l)
+C 2C(s) + 3H2(g) + ½O₂(g) → C2H5OH(g)
+D 2C(s) + 3H2(g) + ½O₂(g) → C2H5OH(l)
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s25_14/qp06.png  pages/s25_14/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s25_14/Q14  |  9701/14 M/J 2025 Q14  |  1 分
+考纲  6.1
+考法  锰酸钾氧化盐酸按电子转移算氯气
+
+[QP 6]
+14 When K2MnO4 reacts with concentrated hydrochloric acid, the products include chlorine
+molecules and MnCl2. All of the manganese atoms are reduced to MnCl2.
+Both Mn and Cl change their oxidation numbers during the reaction. No other element is oxidised
+or reduced.
+Using these changes in oxidation number, how many moles of chlorine will be produced when
+1.0mol of K2MnO4 reacts with an excess of hydrochloric acid?
+A 2.0mol B 2.5mol C 3.0mol D 4.0mol
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s25_14/qp06.png  pages/s25_14/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s25_14/Q15  |  9701/14 M/J 2025 Q15  |  1 分
+考纲  7.1
+考法  合成氨剩余气体按摩尔分数求分压
+
+[QP 6]
+15 A nitrogen–hydrogen mixture, initially in the mole ratio of 1:3, reaches equilibrium with ammonia
+when 50% of the nitrogen has reacted. The total final pressure is p.
+N2 + 3H2 2NH3
+What is the partial pressure of ammonia in the equilibrium mixture?
+p p p p
+A B C D
+6 4 3 2
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s25_14/qp06.png  pages/s25_14/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s25_14/Q16  |  9701/14 M/J 2025 Q16  |  1 分
+考纲  8.1
+考法  甲酸丙酯碱解得甲酸钠计算平均速率
+
+[QP 7]
+16 Propyl methanoate is hydrolysed with NaOH(aq) at 20°C to form two products, X and Y. Product
+X is an alcohol.
+Data from the experiment is shown.
+time/s [X]/moldm⁻³
+0 0.000
+40 0.004
+80 0.007
+120 0.010
+180 0.015
+240 0.019
+300 0.022
+Which row is correct?
+average rate of reaction product Y
+between 240 and 300s
+A 5.00 × 10⁻⁵moldm⁻³s⁻¹ HCOONa
+B 5.00 × 10⁻⁵moldm⁻³s⁻¹ HCOOH
+C 7.33 × 10⁻⁵moldm⁻³s⁻¹ HCOONa
+D 7.33 × 10⁻⁵moldm⁻³s⁻¹ HCOOH
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s25_14/qp07.png  pages/s25_14/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s25_14/Q17  |  9701/14 M/J 2025 Q17  |  1 分
+考纲  3.7
+考法  铵根四对成键电子无孤对
+
+[QP 8]
+17 The table shows the numbers of bond pairs and lone pairs in four different species.
+Which row is correct?
+species total number total number
+of bond pairs of lone pairs
+A nitrogen molecule 3 1
+B ammonia molecule 4 1
+C ammonium ion 4 0
+D hydroxide ion 1 4
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s25_14/qp08.png  pages/s25_14/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s25_14/Q18  |  9701/14 M/J 2025 Q18  |  1 分
+考纲  11.3
+考法  卤素与卤化银性质及成因配对
+
+[QP 8]
+18 Which row is correct?
+property explanation
+A AgI dissolves in aqueous ammonia AgI reacts with
+more readily than AgCl does aqueous ammonia
+B HCl decomposes Cl is more
+more readily than HI does electronegative than I
+C I2 has a higher I2 has stronger
+melting point than Cl2 van der Waals’ forces than Cl2
+D I2 is a stronger oxidising an I atom loses electrons
+agent than Cl2 more readily than a Cl atom
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s25_14/qp08.png  pages/s25_14/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s25_14/Q19  |  9701/14 M/J 2025 Q19  |  1 分
+考纲  10.1
+考法  钡遇水放氢且氢氧化物强碱
+
+[QP 8]
+19 Substance J reacts with water. A gas is given off and the pH of the solution increases. The
+solution is then reacted with sulfuric acid and a white precipitate forms.
+What could be substance J?
+A barium
+B barium oxide
+C magnesium
+D magnesium oxide
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s25_14/qp08.png  pages/s25_14/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s25_14/Q20  |  9701/14 M/J 2025 Q20  |  1 分
+考纲  7.2
+考法  叠氮化铵按共轭酸碱辨离子
+
+[QP 9]
+20 Compound L has empirical formula NH. It decomposes on gentle heating to produce ammonia
+and compound M only. An aqueous solution of compound L is a good conductor of electricity.
+Which row could be correct?
+identity of M species present
+in L(aq)
+A N2H4 N³⁻ and H⁺
+B N2H4 NH4⁺ and NH2⁻
+C HN3 NH3 and HN3
+D HN3 NH4⁺ and N3⁻
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s25_14/qp09.png  pages/s25_14/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s25_14/Q21  |  9701/14 M/J 2025 Q21  |  1 分
+考纲  9.2
+考法  第三周期三元素由反应结果反推
+
+[QP 9]
+21 X, Y and Z are elements in Period 3 of the Periodic Table. The results of some experiments
+carried out with compounds of these elements are shown.
+result of adding result of adding result of adding
+element the oxide of the the chloride of the the oxide of the
+element to H2O(l) element to H2O(l) element to HCl(aq)
+X no reaction hydrolyses forms chloride salt
+Y forms hydroxide dissolves forms chloride salt
+Z forms acid hydrolyses hydrolyses
+Which statement is correct?
+A Element X is Al and element Y is Mg.
+B Element X is Si and element Y is Na.
+C Element Y is Al and element Z is P.
+D Element Y is Na and element Z is Al.
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s25_14/qp09.png  pages/s25_14/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s25_14/Q22  |  9701/14 M/J 2025 Q22  |  1 分
+考纲  10.1
+考法  钙经两步反应生成氢氧化钙
+
+[QP 9]
+22 The flow diagram shows two successive reactions starting from element Q. Element Q is either
+calcium or barium.
+1
+heat with oxygen
+element Q compound R
+2
+add to water
+Element Q forms a nitrate that is less thermally stable than strontium nitrate.
+What is the identity of compound R?
+A CaO B Ca(OH)2 C BaO D Ba(OH)2
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s25_14/qp09.png  pages/s25_14/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s25_14/Q23  |  9701/14 M/J 2025 Q23  |  1 分
+考纲  11.4
+考法  冷稀碱与氯生成氯离子和次氯酸根
+
+[QP 10]
+23 Which anions are formed when chlorine is passed into cold aqueous potassium hydroxide?
+A Cl⁻ and ClO⁻
+B Cl⁻ and ClO3⁻
+C Cl⁻ and ClO4⁻
+D ClO⁻ and ClO3⁻
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s25_14/qp10.png  pages/s25_14/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s25_14/Q24  |  9701/14 M/J 2025 Q24  |  1 分
+考纲  9.1
+考法  第三周期逐元素辨严格递增量
+
+[QP 10]
+24 What increases for each successive element in Period 3 from sodium to sulfur?
+A the highest oxidation number of the element seen in an oxide
+B the melting point of the elements
+C the number of occupied orbitals in the atom
+D the pH of the solutions of the chlorides in water
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s25_14/qp10.png  pages/s25_14/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s25_14/Q25  |  9701/14 M/J 2025 Q25  |  1 分
+考纲  7.2
+考法  铵离子弱酸遇碱失质子
+
+[QP 10]
+25 Which statement about an ammonium ion is correct?
+A All of the H–N–H bond angles in the ion are 90°.
+B All of the H–N–H bond angles in the ion are 107°.
+C The ion contains a N–H dative covalent bond which is weaker than the other three N–H
+covalent bonds.
+D The ion will react with a base as it is a weak acid.
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s25_14/qp10.png  pages/s25_14/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s25_14/Q26  |  9701/14 M/J 2025 Q26  |  1 分
+考纲  16.1
+考法  热重铬酸盐氧化产物反推伯戊醇
+
+[QP 10]
+26 An alcohol, U, is reacted with hot acidified K2Cr2O7 solution. The organic product of the reaction
+contains 58.8% C, 9.8% H and 31.4% O by mass.
+What is the identity of alcohol U?
+A 2-methylbutan-2-ol
+B 3-methylbutan-2-ol
+C pentan-1-ol
+D propan-1-ol
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s25_14/qp10.png  pages/s25_14/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s25_14/Q27  |  9701/14 M/J 2025 Q27  |  1 分
+考纲  16.1
+考法  羟基所连碳接几个碳辨伯仲叔
+
+[QP 11]
+27 Which row shows a primary, a secondary and a tertiary alcohol?
+primary secondary tertiary
+CH₂OH CH₂OH CH₂OH
+A CH₂ CHOH CHOH
+CH₃ CH₃ CH₂OH
+CH₂OH CH₃ CH₃
+B CH₃ C H CH₃ C OH CH₃ C H
+CH₃ CH₃ CH₂OH
+CH₂OH CH₂OH CH₂OH
+C CH₃ C H CH₃ C CH₂OH CH₃ C CH₂OH
+H H CH₂OH
+H CH₃ CH₃
+D CH₃ C OH CH₃ C OH CH₃ C OH
+H H CH₃
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s25_14/qp11.png  pages/s25_14/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s25_14/Q28  |  9701/14 M/J 2025 Q28  |  1 分
+考纲  15.1 · 19.2
+考法  伯氯代烷氰根取代过渡态两虚键
+
+[QP 11]
+28 1-chloro-2-methylbutane reacts with sodium cyanide in a nucleophilic substitution reaction.
+What is the most likely intermediate or transition state in this reaction?
+A B
+– –
+H H H₃C CH₂CH₃
+NC C Cl NC C Cl
+CH(CH₃)CH₂CH₃ CH₃
+C D
+H₃C CH₂CH₃ H H
++C +C
+CH₃ CH(CH₃)CH₂CH₃
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s25_14/qp11.png  pages/s25_14/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s25_14/Q29  |  9701/14 M/J 2025 Q29  |  1 分
+考纲  14.2
+考法  每摩尔耗三氢找三双键不计环
+
+[QP 12]
+29 When 0.010mol of a hydrocarbon X reacts with 720cm³ of hydrogen at room conditions, an
+alkane is formed.
+What is hydrocarbon X?
+A B
+C D
+
+[P1 官方答案 · MS 3]
+C
+
+页图  pages/s25_14/qp12.png  pages/s25_14/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s25_14/Q30  |  9701/14 M/J 2025 Q30  |  1 分
+考纲  14.2
+考法  单一酮酸接回双键定位五元环支链
+
+[QP 12]
+30 An alkene reacts with hot concentrated acidified KMnO4 to produce a single organic product as
+shown.
+hot concentrated O O
+acidified KMnO₄(aq)
+alkene OH
+What is the structure of the alkene?
+A B C D
+
+[P1 官方答案 · MS 3]
+D
+
+页图  pages/s25_14/qp12.png  pages/s25_14/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s25_14/Q31  |  9701/14 M/J 2025 Q31  |  1 分
+考纲  13.4
+考法  睾酮稠环六个手性中心逐环核查
+
+[QP 13]
+31 Testosterone is an optically active organic molecule.
+testosterone
+OH
+O
+How many chiral centres are there in one molecule of testosterone?
+A 5 B 6 C 7 D 8
+
+[P1 官方答案 · MS 3]
+B
+
+页图  pages/s25_14/qp13.png  pages/s25_14/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s25_14/Q32  |  9701/14 M/J 2025 Q32  |  1 分
+考纲  3.6
+考法  对苯醌平面对称两羰基偶极抵消
+
+[QP 13]
+32 Quinone is an unsaturated molecule.
+quinone
+O O
+Which statement about quinone is correct?
+A Quinone is non-planar and has an overall dipole moment.
+B Quinone is non-planar and does not have an overall dipole moment.
+C Quinone is planar and has an overall dipole moment.
+D Quinone is planar and does not have an overall dipole moment.
+
+[P1 官方答案 · MS 3]
+D
+
+页图  pages/s25_14/qp13.png  pages/s25_14/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s25_14/Q33  |  9701/14 M/J 2025 Q33  |  1 分
+考纲  15.1
+考法  溴丙烷用热醇碱提高消去产率
+
+[QP 13]
+33 Which reagent would react with 1-bromopropane to give the highest yield of propene?
+A ammonia
+B aqueous potassium hydroxide
+C potassium cyanide
+D ethanolic sodium hydroxide
+
+[P1 官方答案 · MS 3]
+D
+
+页图  pages/s25_14/qp13.png  pages/s25_14/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s25_14/Q34  |  9701/14 M/J 2025 Q34  |  1 分
+考纲  16.1 · 17.1 · 19.2 · 21.1
+考法  正丙醇氧化蒸出丙醛再加氰得到四碳羟基腈
+
+[QP 13]
+34 Acidified potassium dichromate(VI), K2Cr2O7, is added to propan-1-ol and the mixture is
+immediately distilled. The distillate is treated with HCN in the presence of KCN.
+What is the organic product?
+A CH3C(CN)(OH)CH3
+B CH3CH2CH2CO2H
+C CH3CH2CH(OH)CN
+D CH3CH2CH2CN
+
+[P1 官方答案 · MS 3]
+C
+
+页图  pages/s25_14/qp13.png  pages/s25_14/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s25_14/Q35  |  9701/14 M/J 2025 Q35  |  1 分
+考纲  17.1
+考法  醛与甲基酮双检验定位酮醛
+
+[QP 14]
+35 Compound Q gives positive results when tested separately with alkaline I2(aq) and with Tollens’
+reagent.
+What is compound Q?
+A CHOCH2CH2CHO
+B CH3CH2COCHO
+C CH3COCH2CHO
+D CH3COCOCH3
+
+[P1 官方答案 · MS 3]
+C
+
+页图  pages/s25_14/qp14.png  pages/s25_14/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s25_14/Q36  |  9701/14 M/J 2025 Q36  |  1 分
+考纲  13.4 · 18.2
+考法  甲酸丁酯四种骨架加仲丁基对映体
+
+[QP 14]
+36 Structural isomerism and stereoisomerism should be considered when answering this question.
+How many isomeric esters of methanoic acid can be made with the molecular formula C5H10O2?
+A 2 B 3 C 4 D 5
+
+[P1 官方答案 · MS 3]
+D
+
+页图  pages/s25_14/qp14.png  pages/s25_14/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s25_14/Q37  |  9701/14 M/J 2025 Q37  |  1 分
+考纲  18.1 · 2.4
+考法  柠檬酸三元按耗碱量除三
+
+[QP 14]
+37 The juice of one lemon reacts completely with 120cm³ of 0.50moldm⁻³ sodium carbonate
+solution.
+The formula of citric acid is HOOCCH2C(OH)(COOH)CH2COOH.
+No sodium carbonate is left unreacted.
+What is the amount of citric acid in one lemon assuming that it is the only acid in the sample?
+A 0.02mol B 0.04mol C 0.06mol D 0.09mol
+
+[P1 官方答案 · MS 3]
+B
+
+页图  pages/s25_14/qp14.png  pages/s25_14/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s25_14/Q38  |  9701/14 M/J 2025 Q38  |  1 分
+考纲  15.1 · 19.1 · 19.2
+考法  溴丙烷与醇氨得胺醇氰根得腈
+
+[QP 14]
+38 Separate samples of 1-bromopropane are used in two different reactions.
+reaction 1 1-bromopropane is converted into compound X by heating it under pressure
+with ammonia in ethanol.
+reaction 2 1-bromopropane is converted into compound Y. Compound Y undergoes
+hydrolysis to form butanoic acid.
+Which row identifies compound X and describes the reagents used in reaction 2 to make
+compound Y?
+identity of compound X reagents for reaction 2
+A CH3CH2CH2NH2 HCN(aq)
+B CH3CH2CH2NH2 KCN dissolved in ethanol
+C CH3CH2CH2OH HCN(aq)
+D CH3CH2CH2OH KCN dissolved in ethanol
+
+[P1 官方答案 · MS 3]
+B
+
+页图  pages/s25_14/qp14.png  pages/s25_14/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s25_14/Q39  |  9701/14 M/J 2025 Q39  |  1 分
+考纲  20.1
+考法  每两碳一腈基反推丙烯腈单体
+
+[QP 15]
+39 The diagram shows part of a polymer chain.
+H H CN H H H CN H
+C C C C C C C C
+CN H H H CN H H H
+Which monomer would form this polymer?
+A B C D
+H H H CN H CN H H H CN H
+C C C C C C C C C C C C
+H CN CN H H CN H CN H
+
+[P1 官方答案 · MS 3]
+A
+
+页图  pages/s25_14/qp15.png  pages/s25_14/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s25_14/Q40  |  9701/14 M/J 2025 Q40  |  1 分
+考纲  22.2 · 2.1
+考法  元素质谱不同峰高按丰度加权
+
+[QP 15]
+40 The mass spectrum of element Z is shown.
+100
+relative
+intensity 50
+0
+30 35 40 45 50 55 60 65 70 75 80
+m/e
+What is element Z?
+A arsenic
+B chlorine
+C gallium
+D tungsten
+
+[P1 官方答案 · MS 3]
+B
+
+页图  pages/s25_14/qp15.png  pages/s25_14/ms03.png

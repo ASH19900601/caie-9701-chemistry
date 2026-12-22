@@ -1,0 +1,1060 @@
+9701/23 O/N 2022  |  P2  |  60 marks on QP
+QP  pdf/9701_w22_qp_23.pdf
+MS  pdf/9701_w22_ms_23.pdf
+题卷与 MS 由 PDF 文本层转写。结构式、弯箭头、上下标、分式、图谱及表格位置请核对页图。
+页码从 1 开始。页图路径相对索引根目录。〔数字〕为 MS 分值栏，题面分数保留原印刷值。
+
+────────────────────────────────────────────────────────────────────
+w22_23/Q1(a)(i)  |  9701/23 O/N 2022 Q1(a)(i)  |  2 分
+考纲  1.1
+考法  镓69与71各31质子31电子，中子分别38和40
+同题  w22_21/Q1(a)(i)
+
+[共用条件 · QP 2]
+1 Atoms with nuclei containing an odd number of protons tend to have fewer isotopes than those with
+an even number of protons.
+(a) Gallium has two stable isotopes, ⁶⁹Ga and ⁷¹Ga.
+
+[QP 2]
+(i) Complete Table 1.1 to show the numbers of protons, neutrons and electrons in the two
+stable isotopes of gallium.
+Table 1.1
+isotope number of protons number of neutrons number of electrons
+⁶⁹Ga
+⁷¹Ga
+[2]
+
+[P2 评分标准 · MS 5]
+1(a)(i) columns 1 & 3 identical 〔1〕
+isotope No of p’s No of n’s No of e’s
+⁶⁹Ga 31 38 31
+⁷¹Ga 31 40 31
+● √ √ 〔1〕
+
+页图  pages/w22_23/qp02.png  pages/w22_23/ms05.png
+
+────────────────────────────────────────────────────────────────────
+w22_23/Q1(a)(ii)  |  9701/23 O/N 2022 Q1(a)(ii)  |  2 分
+考纲  2.1
+考法  相对原子质量为原子平均质量与碳12原子质量十二分之一之比
+同题  w22_21/Q1(a)(ii)
+
+[共用条件 · QP 2]
+1 Atoms with nuclei containing an odd number of protons tend to have fewer isotopes than those with
+an even number of protons.
+(a) Gallium has two stable isotopes, ⁶⁹Ga and ⁷¹Ga.
+
+[QP 2]
+(ii) Define relative atomic mass.
+… [2]
+
+[P2 评分标准 · MS 5]
+1(a)(ii) M1 (weighted) average / mean mass of the isotopes / average mass of the atom(s) (of an element) 〔1〕
+M2 compared to (the mass of) the unified atomic mass unit 〔1〕
+
+页图  pages/w22_23/qp02.png  pages/w22_23/ms05.png
+
+────────────────────────────────────────────────────────────────────
+w22_23/Q1(a)(iii)  |  9701/23 O/N 2022 Q1(a)(iii)  |  2 分
+考纲  2.1
+考法  以x和1−x加权68.926及70.925，得轻镓丰度60.13%
+同题  w22_21/Q1(a)(iii)
+
+[共用条件 · QP 2]
+1 Atoms with nuclei containing an odd number of protons tend to have fewer isotopes than those with
+an even number of protons.
+(a) Gallium has two stable isotopes, ⁶⁹Ga and ⁷¹Ga.
+
+[QP 2]
+(iii) The relative atomic mass of gallium, Ar, is 69.723.
+The relative isotopic masses of ⁶⁹Ga and ⁷¹Ga are:
+⁶⁹Ga, 68.926; ⁷¹Ga, 70.925.
+Use this information to calculate the percentage abundance of ⁶⁹Ga in elemental gallium.
+Show your working.
+Assume that the element contains only the ⁶⁹Ga and ⁷¹Ga isotopes.
+Give your answer to four significant figures.
+percentage abundance of ⁶⁹Ga = … %
+[2]
+
+[P2 评分标准 · MS 5]
+1(a)(iii) 69.723 = 68.926x + 70.925(1– x) ∴ x = 0.6013 〔1〕
+68.926x+70.925(100− x)
+/ 69.723 =
+100
+60.13% 〔1〕
+
+页图  pages/w22_23/qp02.png  pages/w22_23/ms05.png
+
+────────────────────────────────────────────────────────────────────
+w22_23/Q1(b)(i)  |  9701/23 O/N 2022 Q1(b)(i)  |  1 分
+考纲  1.2
+考法  钾同位素电子相同化学性质一致
+同题  w22_21/Q1(b)(i)
+
+[共用条件 · QP 2, 3]
+1 Atoms with nuclei containing an odd number of protons tend to have fewer isotopes than those with
+an even number of protons.
+(b) Potassium also has two stable isotopes. Both isotopes have the same chemical properties.
+
+[QP 3]
+(i) Explain why both isotopes of potassium have the same chemical properties.
+… [1]
+
+[P2 评分标准 · MS 5]
+1(b)(i) they have the same electron arrangement / electronic configuration 〔1〕
+
+页图  pages/w22_23/qp02.png  pages/w22_23/qp03.png  pages/w22_23/ms05.png
+
+────────────────────────────────────────────────────────────────────
+w22_23/Q1(b)(ii)  |  9701/23 O/N 2022 Q1(b)(ii)  |  1 分
+考纲  1.3
+考法  钾完整排布1s²2s²2p⁶3s²3p⁶4s¹
+同题  w22_21/Q1(b)(ii)
+
+[共用条件 · QP 2, 3]
+1 Atoms with nuclei containing an odd number of protons tend to have fewer isotopes than those with
+an even number of protons.
+(b) Potassium also has two stable isotopes. Both isotopes have the same chemical properties.
+
+[QP 3]
+(ii) State the full electronic configuration of an atom of potassium.
+… [1]
+
+[P2 评分标准 · MS 5]
+1(b)(ii) 1s² 2s² 2p⁶ 3s² 3p⁶ 4s¹ 〔1〕
+
+页图  pages/w22_23/qp02.png  pages/w22_23/qp03.png  pages/w22_23/ms05.png
+
+────────────────────────────────────────────────────────────────────
+w22_23/Q1(b)(iii)  |  9701/23 O/N 2022 Q1(b)(iii)  |  2 分
+考纲  1.4
+考法  第一至第二电离陡升，第二电子来自更靠核的内层
+同题  w22_21/Q1(b)(iii)
+
+[共用条件 · QP 2, 3]
+1 Atoms with nuclei containing an odd number of protons tend to have fewer isotopes than those with
+an even number of protons.
+(b) Potassium also has two stable isotopes. Both isotopes have the same chemical properties.
+
+[QP 3]
+(iii) The first, second and third ionisation energies of potassium are 418, 3070 and
+4600 kJ mol⁻¹, respectively.
+Use this information to explain why potassium is in Group 1.
+… [2]
+
+[P2 评分标准 · MS 5]
+1(b)(iii) M1 big increase in IE between first and second 〔2〕
+M2 second (and third) electron(s) is removed from inner shell
+OR
+second (and third) electron(s) is removed from a shell closer to the nucleus
+OR
+second (and third) electron(s) has a stronger nuclear attraction
+ora
+
+页图  pages/w22_23/qp02.png  pages/w22_23/qp03.png  pages/w22_23/ms05.png
+
+────────────────────────────────────────────────────────────────────
+w22_23/Q2(a)  |  9701/23 O/N 2022 Q2(a)  |  2 分
+考纲  3.3
+考法  绘镁正离子晶格与离域电子
+同题  w22_21/Q2(a)
+
+[共用条件 · QP 4]
+2 Magnesium shows reactions typical of a Group 2 metal.
+
+[QP 4]
+(a) Draw a labelled diagram to show the bonding in magnesium metal.
+[2]
+
+[P2 评分标准 · MS 6]
+2(a) ion 〔1〕
+delocalised electrons
+M1 diagram showing minimum of 4 particles (in total in two rows) (circles)
+• circles containing Mgn+ do not have to be labelled
+• must be labelled as ‘ion’ OR empty circles / circles with Mg must be labelled + ion / positive ion / cation / Mgn+
+AND
+• circles surrounded by electrons shown as e⁻ / –
+OR
+in an area around the circles labelled as ‘electrons’ OR little circles
+labelled electrons
+OR
+electrons drawn only on perimeter of structure
+M2 label / legend showing delocalised electrons 〔1〕
+
+页图  pages/w22_23/qp04.png  pages/w22_23/ms06.png
+
+────────────────────────────────────────────────────────────────────
+w22_23/Q2(b)(i)  |  9701/23 O/N 2022 Q2(b)(i)  |  2 分
+考纲  10.1
+考法  金属遇酸另放氢，碳酸盐遇酸另生成二氧化碳和水
+同题  w22_21/Q2(b)(i)
+
+[共用条件 · QP 4]
+2 Magnesium shows reactions typical of a Group 2 metal.
+(b) Fig. 2.1 shows some reactions of magnesium and its compounds.
+Mg reaction 1
+HCl(aq)
+reaction 3
+MgCl₂ Mg(OH)₂
+Ca(OH)₂(aq)
+reaction 2
+MgCO HCl(aq)
+3
+reaction 4
+heat
+MgO
+Fig. 2.1
+
+[QP 4]
+(i) Identify the other products of reactions 1 and 2.
+reaction 1 …
+reaction 2 …
+[2]
+
+[P2 评分标准 · MS 6]
+2(b)(i) reaction 1 = hydrogen / H2 〔1〕
+reaction 2 = carbon dioxide / CO2 AND water / H2O 〔1〕
+
+页图  pages/w22_23/qp04.png  pages/w22_23/ms06.png
+
+────────────────────────────────────────────────────────────────────
+w22_23/Q2(b)(ii)  |  9701/23 O/N 2022 Q2(b)(ii)  |  1 分
+考纲  10.1
+考法  二族氢氧化物溶解度向下增大，氢氧化钡可溶不沉淀
+同题  w22_21/Q2(b)(ii)
+
+[共用条件 · QP 4]
+2 Magnesium shows reactions typical of a Group 2 metal.
+(b) Fig. 2.1 shows some reactions of magnesium and its compounds.
+Mg reaction 1
+HCl(aq)
+reaction 3
+MgCl₂ Mg(OH)₂
+Ca(OH)₂(aq)
+reaction 2
+MgCO HCl(aq)
+3
+reaction 4
+heat
+MgO
+Fig. 2.1
+
+[QP 4]
+(ii) Reaction 3 is used to form a precipitate of Mg(OH)₂ from MgCl₂(aq).
+State why Ca(OH)₂(aq) would not form a precipitate of Ba(OH)₂ from BaCl₂(aq).
+… [1]
+
+[P2 评分标准 · MS 6]
+2(b)(ii) Ba(OH)2 is soluble (in aqueous solution) / solubility of Group 2 hydroxides increases down group 〔1〕
+
+页图  pages/w22_23/qp04.png  pages/w22_23/ms06.png
+
+────────────────────────────────────────────────────────────────────
+w22_23/Q2(b)(iii)  |  9701/23 O/N 2022 Q2(b)(iii)  |  1 分
+考纲  10.1
+考法  由受热后化合物拆为多种产物判断热分解
+同题  w22_21/Q2(b)(iii)
+
+[共用条件 · QP 4]
+2 Magnesium shows reactions typical of a Group 2 metal.
+(b) Fig. 2.1 shows some reactions of magnesium and its compounds.
+Mg reaction 1
+HCl(aq)
+reaction 3
+MgCl₂ Mg(OH)₂
+Ca(OH)₂(aq)
+reaction 2
+MgCO HCl(aq)
+3
+reaction 4
+heat
+MgO
+Fig. 2.1
+
+[QP 4]
+(iii) State the type of reaction that occurs in reaction 4.
+… [1]
+
+[P2 评分标准 · MS 6]
+2(b)(iii) thermal decomposition 〔1〕
+
+页图  pages/w22_23/qp04.png  pages/w22_23/ms06.png
+
+────────────────────────────────────────────────────────────────────
+w22_23/Q2(c)  |  9701/23 O/N 2022 Q2(c)  |  2 分
+考纲  11.3
+考法  白色氯化银沉淀溶于稀氨
+同题  w22_21/Q2(c)
+
+[共用条件 · QP 4]
+2 Magnesium shows reactions typical of a Group 2 metal.
+
+[QP 5]
+(c) 1 cm³ of MgCl₂(aq) is placed in a test-tube. A few drops of AgNO₃(aq) are added, followed by
+1 cm³ of dilute NH₃(aq).
+State in full what is observed in this experiment.
+… [2]
+
+[P2 评分标准 · MS 6]
+2(c) white ppt / solid / 〔1〕
+solid (re)dissolves (on addition of NH3) 〔1〕
+
+页图  pages/w22_23/qp04.png  pages/w22_23/qp05.png  pages/w22_23/ms06.png
+
+────────────────────────────────────────────────────────────────────
+w22_23/Q2(d)  |  9701/23 O/N 2022 Q2(d)  |  1 分
+考纲  11.2
+考法  溴氧化性不足以置换氯
+同题  w22_21/Q2(d)
+
+[共用条件 · QP 4]
+2 Magnesium shows reactions typical of a Group 2 metal.
+
+[QP 5]
+(d) When 1 cm³ of MgCl₂(aq) is added to 1 cm³ of Br₂(aq) in a test-tube, the solution remains
+orange.
+Explain this observation.
+… [1]
+
+[P2 评分标准 · MS 6]
+2(d) bromine / Br2 is not a strong enough / (too) weak as a oxidising agent (to oxidise chloride / Cl⁻) owtte 〔1〕
+/ Bromine / Br2 cannot oxidise chloride (ion) / Cl ⁻
+
+页图  pages/w22_23/qp04.png  pages/w22_23/qp05.png  pages/w22_23/ms06.png
+
+────────────────────────────────────────────────────────────────────
+w22_23/Q3(a)(i)  |  9701/23 O/N 2022 Q3(a)(i)  |  1 分
+考纲  9.2
+考法  在所列氯化物中选NaCl和MgCl₂为巨型离子晶格
+同题  w22_21/Q3(a)(i)
+
+[共用条件 · QP 6]
+3 Some of the common chlorides of Period 3 elements are shown in the list.
+NaCl MgCl₂ Al Cl₃ SiCl₄ PCl₅
+(a) From this list, identify:
+
+[QP 6]
+(i) all the chlorides that have giant ionic structures in the solid state
+… [1]
+
+[P2 评分标准 · MS 7]
+3(a)(i) NaCl AND MgCl2 〔1〕
+
+页图  pages/w22_23/qp06.png  pages/w22_23/ms07.png
+
+────────────────────────────────────────────────────────────────────
+w22_23/Q3(a)(ii)  |  9701/23 O/N 2022 Q3(a)(ii)  |  1 分
+考纲  9.2
+考法  遇水反应剧烈的有AlCl₃、SiCl₄和PCl₅
+同题  w22_21/Q3(a)(ii)
+
+[共用条件 · QP 6]
+3 Some of the common chlorides of Period 3 elements are shown in the list.
+NaCl MgCl₂ Al Cl₃ SiCl₄ PCl₅
+(a) From this list, identify:
+
+[QP 6]
+(ii) all the chlorides that react vigorously with water to form strongly acidic solutions
+… [1]
+
+[P2 评分标准 · MS 7]
+3(a)(ii) AlCl3 AND SiCl4 AND PCl5 〔1〕
+
+页图  pages/w22_23/qp06.png  pages/w22_23/ms07.png
+
+────────────────────────────────────────────────────────────────────
+w22_23/Q3(a)(iii)  |  9701/23 O/N 2022 Q3(a)(iii)  |  1 分
+考纲  9.2
+考法  氯化钠入水解离而不水解，溶液呈中性
+同题  w22_21/Q3(a)(iii)
+
+[共用条件 · QP 6]
+3 Some of the common chlorides of Period 3 elements are shown in the list.
+NaCl MgCl₂ Al Cl₃ SiCl₄ PCl₅
+(a) From this list, identify:
+
+[QP 6]
+(iii) the chloride that dissolves in water to form a neutral solution
+… [1]
+
+[P2 评分标准 · MS 7]
+3(a)(iii) NaCl 〔1〕
+
+页图  pages/w22_23/qp06.png  pages/w22_23/ms07.png
+
+────────────────────────────────────────────────────────────────────
+w22_23/Q3(a)(iv)  |  9701/23 O/N 2022 Q3(a)(iv)  |  1 分
+考纲  9.1
+考法  第三周期熔点最高的是硅，题问其氯化物填SiCl₄
+同题  w22_21/Q3(a)(iv)
+
+[共用条件 · QP 6]
+3 Some of the common chlorides of Period 3 elements are shown in the list.
+NaCl MgCl₂ Al Cl₃ SiCl₄ PCl₅
+(a) From this list, identify:
+
+[QP 6]
+(iv) the chloride formed from the element with the highest melting point.
+… [1]
+
+[P2 评分标准 · MS 7]
+3(a)(iv) SiCl4 〔1〕
+
+页图  pages/w22_23/qp06.png  pages/w22_23/ms07.png
+
+────────────────────────────────────────────────────────────────────
+w22_23/Q3(b)  |  9701/23 O/N 2022 Q3(b)  |  1 分
+考纲  11.4
+考法  氯气与冷碱制次氯酸钠
+同题  w22_21/Q3(b)
+
+[共用条件 · QP 6]
+3 Some of the common chlorides of Period 3 elements are shown in the list.
+NaCl MgCl₂ Al Cl₃ SiCl₄ PCl₅
+
+[QP 6]
+(b) NaCl is one product of the reaction of chlorine gas and cold aqueous sodium hydroxide.
+Identify the other products.
+… [1]
+
+[P2 评分标准 · MS 7]
+3(b) NaClO / sodium hypochlorite / chlorate(I) AND H2O / water 〔1〕
+
+页图  pages/w22_23/qp06.png  pages/w22_23/ms07.png
+
+────────────────────────────────────────────────────────────────────
+w22_23/Q3(c)(i)  |  9701/23 O/N 2022 Q3(c)(i)  |  1 分
+考纲  16.1
+考法  羟基被氯取代，类型填取代反应
+同题  w22_21/Q3(c)(i)
+
+[共用条件 · QP 6]
+3 Some of the common chlorides of Period 3 elements are shown in the list.
+NaCl MgCl₂ Al Cl₃ SiCl₄ PCl₅
+(c) PCl₅ reacts with alcohols to form chloroalkanes.
+
+[QP 6]
+(i) Identify this type of reaction.
+… [1]
+
+[P2 评分标准 · MS 7]
+3(c)(i) substitution 〔1〕
+
+页图  pages/w22_23/qp06.png  pages/w22_23/ms07.png
+
+────────────────────────────────────────────────────────────────────
+w22_23/Q3(c)(ii)  |  9701/23 O/N 2022 Q3(c)(ii)  |  1 分
+考纲  16.1
+考法  保留四碳链在一三位接氯，产物CH₃CHClCH₂CH₂Cl
+同题  w22_21/Q3(c)(ii)
+
+[共用条件 · QP 6]
+3 Some of the common chlorides of Period 3 elements are shown in the list.
+NaCl MgCl₂ Al Cl₃ SiCl₄ PCl₅
+(c) PCl₅ reacts with alcohols to form chloroalkanes.
+
+[QP 6]
+(ii) Draw the structure of the organic product formed in the reaction of an excess of PCl₅ with
+butane-1,3-diol.
+[1]
+
+[P2 评分标准 · MS 7]
+3(c)(ii) 〔1〕
+[答案为图示，见下方 MS 页图。]
+
+页图  pages/w22_23/qp06.png  pages/w22_23/ms07.png
+
+────────────────────────────────────────────────────────────────────
+w22_23/Q3(d)(i)  |  9701/23 O/N 2022 Q3(d)(i)  |  2 分
+考纲  4.2
+考法  由液态推二氯化硫简单分子
+同题  w22_21/Q3(d)(i)
+
+[共用条件 · QP 6, 7]
+3 Some of the common chlorides of Period 3 elements are shown in the list.
+NaCl MgCl₂ Al Cl₃ SiCl₄ PCl₅
+(d) Sulfur, S₈, reacts with chlorine to form several different chlorides. The most common are S₂Cl₂
+and SCl₂. SCl₂ forms when sulfur reacts with an excess of chlorine.
+reaction 1 S₈(s) + 4Cl₂(g) → 4S₂Cl₂(l) ∆Hr = –58.2 kJ mol⁻¹
+reaction 2 S₂Cl₂(l) + Cl₂(g) 2SCl₂(l) ∆Hr = –40.6 kJ mol⁻¹
+
+[QP 7]
+(i) SCl₂ is a cherry-red liquid that reacts vigorously with water to form an acidic solution.
+Use this information to deduce the bonding and structure shown by SCl₂.
+Explain your answer.
+… [2]
+
+[P2 评分标准 · MS 7]
+3(d)(i) M1 (structure =) simple / molecular, because it has a low melting / boiling point 〔1〕
+M2 (bonding =) covalent, because it is hydrolysed 〔1〕
+
+页图  pages/w22_23/qp06.png  pages/w22_23/qp07.png  pages/w22_23/ms07.png
+
+────────────────────────────────────────────────────────────────────
+w22_23/Q3(d)(ii)  |  9701/23 O/N 2022 Q3(d)(ii)  |  2 分
+考纲  5.2
+考法  用已知焓变反推二氯化硫生成焓
+同题  w22_21/Q3(d)(ii)
+
+[共用条件 · QP 6, 7]
+3 Some of the common chlorides of Period 3 elements are shown in the list.
+NaCl MgCl₂ Al Cl₃ SiCl₄ PCl₅
+(d) Sulfur, S₈, reacts with chlorine to form several different chlorides. The most common are S₂Cl₂
+and SCl₂. SCl₂ forms when sulfur reacts with an excess of chlorine.
+reaction 1 S₈(s) + 4Cl₂(g) → 4S₂Cl₂(l) ∆Hr = –58.2 kJ mol⁻¹
+reaction 2 S₂Cl₂(l) + Cl₂(g) 2SCl₂(l) ∆Hr = –40.6 kJ mol⁻¹
+
+[QP 7]
+(ii) Calculate the enthalpy change of formation, ∆Hf, of SCl₂(l). You may find it useful to use
+Hess’s Law to construct an energy cycle.
+enthalpy change of formation of SCl₂(l), ∆Hf = … kJ mol⁻¹
+[2]
+
+[P2 评分标准 · MS 7]
+3(d)(ii) Correct use of enthalpy values / correct direction / use of arrows (with or without an energy cycle) 〔2〕
+M1 ((–58.2) + (–40.6)) OR (–98.8)
+M2 [(–58.2 + 4(–40.6) = 8ΔHf)]
+Correct calculation and correct stoichiometry
+ΔHf = –27.6 (kJ mol⁻¹)
+
+页图  pages/w22_23/qp06.png  pages/w22_23/qp07.png  pages/w22_23/ms07.png
+
+────────────────────────────────────────────────────────────────────
+w22_23/Q3(d)(iii)  |  9701/23 O/N 2022 Q3(d)(iii)  |  1 分
+考纲  7.1
+考法  降压平衡向气体较多侧移动
+同题  w22_21/Q3(d)(iii)
+
+[共用条件 · QP 6, 7]
+3 Some of the common chlorides of Period 3 elements are shown in the list.
+NaCl MgCl₂ Al Cl₃ SiCl₄ PCl₅
+(d) Sulfur, S₈, reacts with chlorine to form several different chlorides. The most common are S₂Cl₂
+and SCl₂. SCl₂ forms when sulfur reacts with an excess of chlorine.
+reaction 1 S₈(s) + 4Cl₂(g) → 4S₂Cl₂(l) ∆Hr = –58.2 kJ mol⁻¹
+reaction 2 S₂Cl₂(l) + Cl₂(g) 2SCl₂(l) ∆Hr = –40.6 kJ mol⁻¹
+
+[QP 7, 8]
+(iii) State the effect of a decrease in pressure on the position of equilibrium in reaction 2.
+Explain your answer.
+… [1]
+Fig. 3.1 shows the two structural isomers of S₂Cl₂.
+isomer I isomer II
+S
+S Cl
+Cl S S
+Cl Cl
+Fig. 3.1
+
+[P2 评分标准 · MS 7]
+3(d)(iii) equilibrium moves to left AND more moles / molecules of gas on LHS 〔1〕
+
+页图  pages/w22_23/qp06.png  pages/w22_23/qp07.png  pages/w22_23/qp08.png  pages/w22_23/ms07.png
+
+────────────────────────────────────────────────────────────────────
+w22_23/Q3(d)(iv)  |  9701/23 O/N 2022 Q3(d)(iv)  |  2 分
+考纲  13.4
+考法  同分子式不同原子连接方式
+同题  w22_21/Q3(d)(iv)
+
+[共用条件 · QP 6, 7]
+3 Some of the common chlorides of Period 3 elements are shown in the list.
+NaCl MgCl₂ Al Cl₃ SiCl₄ PCl₅
+(d) Sulfur, S₈, reacts with chlorine to form several different chlorides. The most common are S₂Cl₂
+and SCl₂. SCl₂ forms when sulfur reacts with an excess of chlorine.
+reaction 1 S₈(s) + 4Cl₂(g) → 4S₂Cl₂(l) ∆Hr = –58.2 kJ mol⁻¹
+reaction 2 S₂Cl₂(l) + Cl₂(g) 2SCl₂(l) ∆Hr = –40.6 kJ mol⁻¹
+
+[QP 8]
+(iv) Define the term structural isomer.
+… [2]
+
+[P2 评分标准 · MS 7]
+3(d)(iv) (molecules / isomers with) the same molecular formula 〔1〕
+but different structural formulae 〔1〕
+
+页图  pages/w22_23/qp06.png  pages/w22_23/qp07.png  pages/w22_23/qp08.png  pages/w22_23/ms07.png
+
+────────────────────────────────────────────────────────────────────
+w22_23/Q3(d)(v)  |  9701/23 O/N 2022 Q3(d)(v)  |  2 分
+考纲  3.5
+考法  硫上孤对压缩氯硫硫键角
+同题  w22_21/Q3(d)(v)
+
+[共用条件 · QP 6, 7]
+3 Some of the common chlorides of Period 3 elements are shown in the list.
+NaCl MgCl₂ Al Cl₃ SiCl₄ PCl₅
+(d) Sulfur, S₈, reacts with chlorine to form several different chlorides. The most common are S₂Cl₂
+and SCl₂. SCl₂ forms when sulfur reacts with an excess of chlorine.
+reaction 1 S₈(s) + 4Cl₂(g) → 4S₂Cl₂(l) ∆Hr = –58.2 kJ mol⁻¹
+reaction 2 S₂Cl₂(l) + Cl₂(g) 2SCl₂(l) ∆Hr = –40.6 kJ mol⁻¹
+
+[QP 8]
+(v) Suggest a value for the Cl –S–S bond angle in isomer I. Explain your answer.
+bond angle = … °
+explanation …
+[2]
+
+[P2 评分标准 · MS 8]
+3(d)(v) M1 90° < Cl—S—S ⩽ 108° 〔1〕
+M2 sulfur has two lone pairs (of e⁻) (and two bonding pairs) 〔1〕
+AND repulsion from lone pairs (greater)
+
+页图  pages/w22_23/qp06.png  pages/w22_23/qp07.png  pages/w22_23/qp08.png  pages/w22_23/ms08.png
+
+────────────────────────────────────────────────────────────────────
+w22_23/Q3(d)(vi)  |  9701/23 O/N 2022 Q3(d)(vi)  |  2 分
+考纲  3.7
+考法  二氯化二硫异构体点叉图
+同题  w22_21/Q3(d)(vi)
+
+[共用条件 · QP 6, 7]
+3 Some of the common chlorides of Period 3 elements are shown in the list.
+NaCl MgCl₂ Al Cl₃ SiCl₄ PCl₅
+(d) Sulfur, S₈, reacts with chlorine to form several different chlorides. The most common are S₂Cl₂
+and SCl₂. SCl₂ forms when sulfur reacts with an excess of chlorine.
+reaction 1 S₈(s) + 4Cl₂(g) → 4S₂Cl₂(l) ∆Hr = –58.2 kJ mol⁻¹
+reaction 2 S₂Cl₂(l) + Cl₂(g) 2SCl₂(l) ∆Hr = –40.6 kJ mol⁻¹
+
+[QP 8, 9]
+(vi) Draw a dot-and-cross diagram to show the bonding in isomer II. Show outer shell electrons
+only.
+[2]
+Question 4 starts on the next page.
+
+[P2 评分标准 · MS 8]
+3(d)(vi) 〔1〕
+S
+S
+Cl Cl
+bonding electrons
+all other electrons correct 〔1〕
+
+页图  pages/w22_23/qp06.png  pages/w22_23/qp07.png  pages/w22_23/qp08.png  pages/w22_23/qp09.png  pages/w22_23/ms08.png
+
+────────────────────────────────────────────────────────────────────
+w22_23/Q4(a)  |  9701/23 O/N 2022 Q4(a)  |  8 分
+考纲  16.1 · 17.1 · 14.2 · 18.1
+考法  四对有机物选不同试剂列阳性现象
+同题  w22_21/Q4(a)
+
+[共用条件 · QP 10]
+4 Organic compounds can be distinguished using chemical tests.
+Table 4.1 shows four pairs of compounds.
+Table 4.1
+positive result of
+organic compounds reagent chemical test on
+identified compound
+A1 A2
+O OH
+O
+B1 B2
+O O
+O
+C1 C2
+D1 D2
+OH O
+HO OH
+HO OH
+
+[QP 10]
+(a) Complete Table 4.1 to:
+● identify a reagent that could distinguish between the compounds in each pair
+● give the positive result of the chemical test and identify which compound shows this
+result.
+Use a different reagent for each test. [8]
+
+[P2 评分标准 · MS 9]
+4(a) K Cr O A2 make solution turn (orange to) green 〔2〕
+2 2 7
+OR OR
+KMnO4 turn colourless
+OR OR
+Na effervescence
+alkaline I (aq) / B1 gives yellow/orange ppt 〔2〕
+2
+OR OR
+2,4-DNPH B1 gives red/yellow/orange ppt
+Br2(aq) C2 turns it (orange to) colourless
+Na2CO3 D2 gives effervescence
+NaHCO3
+
+页图  pages/w22_23/qp10.png  pages/w22_23/ms09.png
+
+────────────────────────────────────────────────────────────────────
+w22_23/Q4(b)  |  9701/23 O/N 2022 Q4(b)  |  2 分
+考纲  3.6
+考法  仅有弱色散力解释低熔沸点
+同题  w22_21/Q4(b)
+
+[共用条件 · QP 10]
+4 Organic compounds can be distinguished using chemical tests.
+Table 4.1 shows four pairs of compounds.
+Table 4.1
+positive result of
+organic compounds reagent chemical test on
+identified compound
+A1 A2
+O OH
+O
+B1 B2
+O O
+O
+C1 C2
+D1 D2
+OH O
+HO OH
+HO OH
+
+[QP 10]
+(b) C1 has melting point – 94 °C and boiling point + 49 °C.
+Explain these properties by referring to the type of van der Waals’ forces between molecules.
+… [2]
+
+[P2 评分标准 · MS 9]
+4(b) 〔1〕
+C1:
+M1 (m.& b.pts are low because) weak intermolecular forces / weak van der Waals
+M2 (only) London / dispersion forces / instantaneous dipole-induced dipole 〔1〕
+
+页图  pages/w22_23/qp10.png  pages/w22_23/ms09.png
+
+────────────────────────────────────────────────────────────────────
+w22_23/Q4(c)  |  9701/23 O/N 2022 Q4(c)  |  1 分
+考纲  13.4
+考法  双键同侧排列画顺式异构体
+同题  w22_21/Q4(c)
+
+[共用条件 · QP 10]
+4 Organic compounds can be distinguished using chemical tests.
+Table 4.1 shows four pairs of compounds.
+Table 4.1
+positive result of
+organic compounds reagent chemical test on
+identified compound
+A1 A2
+O OH
+O
+B1 B2
+O O
+O
+C1 C2
+D1 D2
+OH O
+HO OH
+HO OH
+
+[QP 11]
+(c) Draw the structure of the cis isomer of C2.
+[1]
+
+[P2 评分标准 · MS 9]
+4(c) 〔1〕
+cis or
+
+页图  pages/w22_23/qp10.png  pages/w22_23/qp11.png  pages/w22_23/ms09.png
+
+────────────────────────────────────────────────────────────────────
+w22_23/Q4(d)(i)  |  9701/23 O/N 2022 Q4(d)(i)  |  1 分
+考纲  20.1
+考法  C2双键打开连成长链，所得为加聚物
+同题  w22_21/Q4(d)(i)
+
+[共用条件 · QP 10, 11]
+4 Organic compounds can be distinguished using chemical tests.
+Table 4.1 shows four pairs of compounds.
+Table 4.1
+positive result of
+organic compounds reagent chemical test on
+identified compound
+A1 A2
+O OH
+O
+B1 B2
+O O
+O
+C1 C2
+D1 D2
+OH O
+HO OH
+HO OH
+(d) C2 forms a polymer when heated gently.
+
+[QP 11]
+(i) Identify the type of polymer that forms from C2.
+… [1]
+
+[P2 评分标准 · MS 9]
+4(d)(i) addition 〔1〕
+
+页图  pages/w22_23/qp10.png  pages/w22_23/qp11.png  pages/w22_23/ms09.png
+
+────────────────────────────────────────────────────────────────────
+w22_23/Q4(d)(ii)  |  9701/23 O/N 2022 Q4(d)(ii)  |  2 分
+考纲  20.1
+考法  两个主链碳分别带甲基和正丙基，重复单元两端画伸出键
+同题  w22_21/Q4(d)(ii)
+
+[共用条件 · QP 10, 11]
+4 Organic compounds can be distinguished using chemical tests.
+Table 4.1 shows four pairs of compounds.
+Table 4.1
+positive result of
+organic compounds reagent chemical test on
+identified compound
+A1 A2
+O OH
+O
+B1 B2
+O O
+O
+C1 C2
+D1 D2
+OH O
+HO OH
+HO OH
+(d) C2 forms a polymer when heated gently.
+
+[QP 11]
+(ii) Draw one repeat unit of the polymer formed from C2.
+[2]
+
+[P2 评分标准 · MS 10]
+4(d)(ii) 〔1〕
+correct carbon backbone including ‘dangling’ bonds
+for ONE repeat unit
+rest of structure correct 〔1〕
+
+页图  pages/w22_23/qp10.png  pages/w22_23/qp11.png  pages/w22_23/ms10.png
+
+────────────────────────────────────────────────────────────────────
+w22_23/Q5(a)(i)  |  9701/23 O/N 2022 Q5(a)(i)  |  1 分
+考纲  14.2
+考法  强氧化断裂生成五氧代己酸
+同题  w22_21/Q5(a)(i)
+
+[共用条件 · QP 12]
+5 Lactones are cyclic esters. Under suitable conditions, lactones form from molecules that have both
+an alcohol and a carboxylic acid functional group.
+Equation 1 shows an example of the formation of a lactone.
+a lactone
+O O
+OH
+equation 1 O + H₂O
+OH
+Fig. 5.1 shows the synthesis of lactone P from compound M.
+M 5-hydroxyhexanoic acid
+hot concentrated
+acidified KMnO (aq) NaBH O OH
+4 4
+N P
+reaction 1 reaction 2 HO reaction 3
+Fig. 5.1
+
+[QP 12]
+(a) (i) M reacts with hot concentrated acidified KMnO₄(aq) to form N, C₆H₁₀O₃, in reaction 1.
+Draw the structure of N.
+[1]
+
+[P2 评分标准 · MS 10]
+5(a)(i) 〔1〕
+N =
+
+页图  pages/w22_23/qp12.png  pages/w22_23/ms10.png
+
+────────────────────────────────────────────────────────────────────
+w22_23/Q5(a)(ii)  |  9701/23 O/N 2022 Q5(a)(ii)  |  1 分
+考纲  17.1
+考法  酮酸加2[H]还原羰基，分子式变C₆H₁₂O₃
+同题  w22_21/Q5(a)(ii)
+
+[共用条件 · QP 12]
+5 Lactones are cyclic esters. Under suitable conditions, lactones form from molecules that have both
+an alcohol and a carboxylic acid functional group.
+Equation 1 shows an example of the formation of a lactone.
+a lactone
+O O
+OH
+equation 1 O + H₂O
+OH
+Fig. 5.1 shows the synthesis of lactone P from compound M.
+M 5-hydroxyhexanoic acid
+hot concentrated
+acidified KMnO (aq) NaBH O OH
+4 4
+N P
+reaction 1 reaction 2 HO reaction 3
+Fig. 5.1
+
+[QP 12]
+(ii) N is reduced by NaBH₄ to form 5-hydroxyhexanoic acid in reaction 2.
+Construct an equation for reaction 2 using molecular formulae.
+In the equation, use [H] to represent one atom of hydrogen from the reducing agent.
+… [1]
+
+[P2 评分标准 · MS 10]
+5(a)(ii) C6H10O3 + 2[H] → C6H12O3 〔1〕
+
+页图  pages/w22_23/qp12.png  pages/w22_23/ms10.png
+
+────────────────────────────────────────────────────────────────────
+w22_23/Q5(a)(iii)  |  9701/23 O/N 2022 Q5(a)(iii)  |  2 分
+考纲  13.4
+考法  平面酮羰基可从两面进攻，形成一对对映体
+同题  w22_21/Q5(a)(iii)
+
+[共用条件 · QP 12]
+5 Lactones are cyclic esters. Under suitable conditions, lactones form from molecules that have both
+an alcohol and a carboxylic acid functional group.
+Equation 1 shows an example of the formation of a lactone.
+a lactone
+O O
+OH
+equation 1 O + H₂O
+OH
+Fig. 5.1 shows the synthesis of lactone P from compound M.
+M 5-hydroxyhexanoic acid
+hot concentrated
+acidified KMnO (aq) NaBH O OH
+4 4
+N P
+reaction 1 reaction 2 HO reaction 3
+Fig. 5.1
+
+[QP 12]
+(iii) Reaction 2 is a nucleophilic addition.
+Suggest why reaction 2 creates a mixture of two organic compounds.
+… [2]
+
+[P2 评分标准 · MS 10]
+5(a)(iii) M1 (ketone in) N is planar (so can be attacked from either side) 〔1〕
+M2 because different stereoisomers / optical isomers form 〔1〕
+
+页图  pages/w22_23/qp12.png  pages/w22_23/ms10.png
+
+────────────────────────────────────────────────────────────────────
+w22_23/Q5(a)(iv)  |  9701/23 O/N 2022 Q5(a)(iv)  |  1 分
+考纲  18.2
+考法  五羟基己酸分子内酯化形成六元环
+同题  w22_21/Q5(a)(iv)
+
+[共用条件 · QP 12]
+5 Lactones are cyclic esters. Under suitable conditions, lactones form from molecules that have both
+an alcohol and a carboxylic acid functional group.
+Equation 1 shows an example of the formation of a lactone.
+a lactone
+O O
+OH
+equation 1 O + H₂O
+OH
+Fig. 5.1 shows the synthesis of lactone P from compound M.
+M 5-hydroxyhexanoic acid
+hot concentrated
+acidified KMnO (aq) NaBH O OH
+4 4
+N P
+reaction 1 reaction 2 HO reaction 3
+Fig. 5.1
+
+[QP 13]
+(iv) Draw lactone P, the product of reaction 3.
+[1]
+
+[P2 评分标准 · MS 10]
+5(a)(iv) 〔1〕
+[答案为图示，见下方 MS 页图。]
+
+页图  pages/w22_23/qp12.png  pages/w22_23/qp13.png  pages/w22_23/ms10.png
+
+────────────────────────────────────────────────────────────────────
+w22_23/Q5(b)  |  9701/23 O/N 2022 Q5(b)  |  2 分
+考纲  22.1
+考法  由红外峰跟踪酮酸还原及内酯生成
+同题  w22_21/Q5(b)
+
+[共用条件 · QP 12]
+5 Lactones are cyclic esters. Under suitable conditions, lactones form from molecules that have both
+an alcohol and a carboxylic acid functional group.
+Equation 1 shows an example of the formation of a lactone.
+a lactone
+O O
+OH
+equation 1 O + H₂O
+OH
+Fig. 5.1 shows the synthesis of lactone P from compound M.
+M 5-hydroxyhexanoic acid
+hot concentrated
+acidified KMnO (aq) NaBH O OH
+4 4
+N P
+reaction 1 reaction 2 HO reaction 3
+Fig. 5.1
+
+[QP 13]
+(b) A student monitors the progress of reaction 2 using infrared spectroscopy.
+Use Table 5.1 to suggest why it is difficult to distinguish between N and 5‑hydroxyhexanoic
+acid using infrared spectroscopy.
+… [2]
+Table 5.1
+bond functional group containing the bond characteristic infrared absorption range
+(in wavenumbers) / cm⁻¹
+C–O hydroxy, ester 1040–1300
+C=C aromatic compound, alkene 1500–1680
+C=O amide 1640–1690
+carbonyl, carboxyl 1670–1740
+ester 1710–1750
+C≡N nitrile 2200–2250
+C–H alkane 2850–3100
+N–H amine, amide 3300–3500
+O–H carboxyl 2500–3000
+hydroxy 3200–3650
+
+[P2 评分标准 · MS 11]
+5(b) 〔1〕
+N = ; 5-hh
+------------------------------------------------------------------------------------------------------
+M1 absorptions will overlap / be similar / the same / indistinguishable
+M2 both have some bonds in similar environments owtte 〔1〕
+
+页图  pages/w22_23/qp12.png  pages/w22_23/qp13.png  pages/w22_23/ms11.png
+
+────────────────────────────────────────────────────────────────────
+w22_23/Q5(c)  |  9701/23 O/N 2022 Q5(c)  |  2 分
+考纲  22.2
+考法  利用分子离子相邻峰比推内酯碳数
+同题  w22_21/Q5(c)
+
+[共用条件 · QP 12]
+5 Lactones are cyclic esters. Under suitable conditions, lactones form from molecules that have both
+an alcohol and a carboxylic acid functional group.
+Equation 1 shows an example of the formation of a lactone.
+a lactone
+O O
+OH
+equation 1 O + H₂O
+OH
+Fig. 5.1 shows the synthesis of lactone P from compound M.
+M 5-hydroxyhexanoic acid
+hot concentrated
+acidified KMnO (aq) NaBH O OH
+4 4
+N P
+reaction 1 reaction 2 HO reaction 3
+Fig. 5.1
+
+[QP 14]
+(c) Unknown lactone Q is analysed using mass spectrometry.
+Table 5.2 shows information from the mass spectrum.
+Table 5.2
+peak m/e abundance
+M+ 72 95.5
+M+1 73 3.15
+Use these data to deduce the structure of Q.
+Show your working.
+Q
+[2]
+
+[P2 评分标准 · MS 11]
+5(c) 100 / 1.1 ÷ 95.5 / 3.15 = 3 carbon atoms 〔1〕
+〔1〕
+
+页图  pages/w22_23/qp12.png  pages/w22_23/qp14.png  pages/w22_23/ms11.png

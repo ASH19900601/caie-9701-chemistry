@@ -1,0 +1,912 @@
+9701/22 F/M 2020  |  P2  |  60 marks on QP
+QP  pdf/9701_m20_qp_22.pdf
+MS  pdf/9701_m20_ms_22.pdf
+题卷与 MS 由 PDF 文本层转写。结构式、弯箭头、上下标、分式、图谱及表格位置请核对页图。
+页码从 1 开始。页图路径相对索引根目录。〔数字〕为 MS 分值栏，题面分数保留原印刷值。
+
+────────────────────────────────────────────────────────────────────
+m20_22/Q1(a)(i)  |  9701/22 F/M 2020 Q1(a)(i)  |  1 分
+考纲  10.1
+考法  生石灰加一份水生成氢氧化钙
+
+[共用条件 · QP 2]
+1 Group 2 metals form alkaline solutions in water.
+
+[QP 2]
+(a) (i) Write the equation for the reaction of calcium oxide with water.
+… [1]
+
+[P2 评分标准 · MS 5]
+1(a)(i) CaO + H2O → Ca(OH)2 〔1〕
+
+页图  pages/m20_22/qp02.png  pages/m20_22/ms05.png
+
+────────────────────────────────────────────────────────────────────
+m20_22/Q1(a)(ii)  |  9701/22 F/M 2020 Q1(a)(ii)  |  1 分
+考纲  7.2
+考法  溶液碱性来自氢氧根离子
+
+[共用条件 · QP 2]
+1 Group 2 metals form alkaline solutions in water.
+
+[QP 2]
+(ii) Identify the ion that causes an aqueous solution to be alkaline.
+… [1]
+
+[P2 评分标准 · MS 5]
+1(a)(ii) OH⁻ / hydroxide 〔1〕
+
+页图  pages/m20_22/qp02.png  pages/m20_22/ms05.png
+
+────────────────────────────────────────────────────────────────────
+m20_22/Q1(b)  |  9701/22 F/M 2020 Q1(b)  |  2 分
+考纲  4.2
+考法  二族阳离子半径增大使晶格静电引力减弱熔点降低
+
+[共用条件 · QP 2]
+1 Group 2 metals form alkaline solutions in water.
+
+[QP 2]
+(b) The table shows the melting points of some Group 2 metal oxides.
+compound melting point / °C
+MgO 2825
+CaO 2613
+SrO 2531
+BaO 1923
+Explain the trend in the melting points of the oxides down Group 2.
+… [2]
+
+[P2 评分标准 · MS 5]
+1(b) M1 (decreasing melting point down the group because) lower forces of attraction / weaker bonds (between cations and 〔2〕
+anions / oxide / O²⁻)
+M2 larger cations and constant charge
+OR decreasing charge density of cation (down group)
+
+页图  pages/m20_22/qp02.png  pages/m20_22/ms05.png
+
+────────────────────────────────────────────────────────────────────
+m20_22/Q1(c)  |  9701/22 F/M 2020 Q1(c)  |  1 分
+考纲  8.2
+考法  反应需加热克服高活化能
+
+[共用条件 · QP 2]
+1 Group 2 metals form alkaline solutions in water.
+
+[QP 2]
+(c) Oxygen reacts readily with some metals, but each Group 2 metal requires strong heating to
+start the reaction with oxygen.
+Suggest why strong heating is required to start these reactions.
+… [1]
+
+[P2 评分标准 · MS 5]
+1(c) high(er) activation energy / heating overcomes activation energy 〔1〕
+
+页图  pages/m20_22/qp02.png  pages/m20_22/ms05.png
+
+────────────────────────────────────────────────────────────────────
+m20_22/Q1(d)  |  9701/22 F/M 2020 Q1(d)  |  1 分
+考纲  3.5
+考法  铍中心两对成键电子呈直线
+
+[共用条件 · QP 2]
+1 Group 2 metals form alkaline solutions in water.
+
+[QP 2]
+(d) Beryllium oxide reacts with hydrochloric acid to form molecules of BeCl₂.
+Deduce the bond angle in BeCl₂.
+… [1]
+
+[P2 评分标准 · MS 5]
+1(d) 180(°) 〔1〕
+
+页图  pages/m20_22/qp02.png  pages/m20_22/ms05.png
+
+────────────────────────────────────────────────────────────────────
+m20_22/Q1(e)(i)  |  9701/22 F/M 2020 Q1(e)(i)  |  1 分
+考纲  9.3
+考法  两性物质既可与酸反应也可与碱反应
+
+[共用条件 · QP 2, 3]
+1 Group 2 metals form alkaline solutions in water.
+(e) Unlike the other oxides of Group 2 metals, beryllium oxide is amphoteric.
+
+[QP 3]
+(i) Give the meaning of the term amphoteric.
+… [1]
+
+[P2 评分标准 · MS 5]
+1(e)(i) reacts with / behaves as both acid and base 〔1〕
+
+页图  pages/m20_22/qp02.png  pages/m20_22/qp03.png  pages/m20_22/ms05.png
+
+────────────────────────────────────────────────────────────────────
+m20_22/Q1(e)(ii)  |  9701/22 F/M 2020 Q1(e)(ii)  |  1 分
+考纲  9.3
+考法  BeO加两氢氧根一水生成四羟基合铍二负离子
+
+[共用条件 · QP 2, 3]
+1 Group 2 metals form alkaline solutions in water.
+(e) Unlike the other oxides of Group 2 metals, beryllium oxide is amphoteric.
+
+[QP 3]
+(ii) Beryllium oxide and aluminium oxide have similar chemical properties.
+The Be(OH)₄²⁻ anion is a product of the reaction between beryllium oxide and excess
+concentrated OH⁻(aq).
+Construct an equation for this reaction.
+… [1]
+
+[P2 评分标准 · MS 5]
+1(e)(ii) BeO + 2OH⁻ + H2O → Be(OH)42– 〔1〕
+
+页图  pages/m20_22/qp02.png  pages/m20_22/qp03.png  pages/m20_22/ms05.png
+
+────────────────────────────────────────────────────────────────────
+m20_22/Q1(f)(i)  |  9701/22 F/M 2020 Q1(f)(i)  |  2 分
+考纲  7.1
+考法  密闭体系正逆速率相等且宏观性质恒定
+
+[共用条件 · QP 2, 3]
+1 Group 2 metals form alkaline solutions in water.
+(f) Magnesium oxide reacts reversibly with chlorine according to the following equation.
+2MgO(s) + 2Cl₂(g) 2MgCl₂(s) + O₂(g)
+Under certain conditions, a dynamic equilibrium is established.
+
+[QP 3]
+(i) State two features of a reaction that is in dynamic equilibrium.
+1 …
+2 …
+[2]
+
+[P2 评分标准 · MS 5]
+1(f)(i) M1 equal rates of forward and backward reactions 〔2〕
+M2 closed system OR macroscopic properties unchanging
+
+页图  pages/m20_22/qp02.png  pages/m20_22/qp03.png  pages/m20_22/ms05.png
+
+────────────────────────────────────────────────────────────────────
+m20_22/Q1(f)(ii)  |  9701/22 F/M 2020 Q1(f)(ii)  |  3 分
+考纲  7.1
+考法  氯氧摩尔分数6/13与7/13，代分压得2.53×10⁻⁵ Pa⁻¹
+
+[共用条件 · QP 2, 3]
+1 Group 2 metals form alkaline solutions in water.
+(f) Magnesium oxide reacts reversibly with chlorine according to the following equation.
+2MgO(s) + 2Cl₂(g) 2MgCl₂(s) + O₂(g)
+Under certain conditions, a dynamic equilibrium is established.
+
+[QP 3]
+(ii) The equilibrium constant, Kp, is given by the following expression.
+pO
+Kp = ₂
+pCl
+At 1.00 × 10⁵ Pa and 500 K, 70% of the initial amount of Cl₂(g) has reacted.
+Calculate Kp and state its units.
+Kp = …
+units = …
+[3]
+
+[P2 评分标准 · MS 5]
+1(f)(ii) M1 〔3〕
+Cl2 O2
+initial x 0 mol
+equilibrium 0.3x 0.35x mol
+6 7
+mol fraction
+13 13
+M2
+100000× ⁷
+K = ¹³ = 2.53×10⁻⁵
+p ₆ 2
+(100000×₁₃)
+M3 Pa⁻¹
+
+页图  pages/m20_22/qp02.png  pages/m20_22/qp03.png  pages/m20_22/ms05.png
+
+────────────────────────────────────────────────────────────────────
+m20_22/Q1(g)(i)  |  9701/22 F/M 2020 Q1(g)(i)  |  1 分
+考纲  6.1
+考法  过氧根中氧元素为负一价
+
+[共用条件 · QP 2, 4]
+1 Group 2 metals form alkaline solutions in water.
+(g) Magnesium peroxide, MgO₂, is made in the following reaction.
+MgO(s) + H₂O₂(l) → MgO₂(s) + H₂O(l) ∆H = –96 kJ mol⁻¹
+compound enthalpy change of
+formation, ∆Hf / kJ mol⁻¹
+MgO(s) –602
+H₂O₂(l) –188
+H₂O(l) –286
+
+[QP 4]
+(i) The peroxide ion is O₂²⁻.
+Deduce the average oxidation number of oxygen in the peroxide ion.
+… [1]
+
+[P2 评分标准 · MS 6]
+1(g)(i) –1 〔1〕
+
+页图  pages/m20_22/qp02.png  pages/m20_22/qp04.png  pages/m20_22/ms06.png
+
+────────────────────────────────────────────────────────────────────
+m20_22/Q1(g)(ii)  |  9701/22 F/M 2020 Q1(g)(ii)  |  2 分
+考纲  5.1
+考法  生成焓按标准态单质生成一摩尔化合物定义
+
+[共用条件 · QP 2, 4]
+1 Group 2 metals form alkaline solutions in water.
+(g) Magnesium peroxide, MgO₂, is made in the following reaction.
+MgO(s) + H₂O₂(l) → MgO₂(s) + H₂O(l) ∆H = –96 kJ mol⁻¹
+compound enthalpy change of
+formation, ∆Hf / kJ mol⁻¹
+MgO(s) –602
+H₂O₂(l) –188
+H₂O(l) –286
+
+[QP 4]
+(ii) Define the term enthalpy change of formation.
+… [2]
+
+[P2 评分标准 · MS 6]
+1(g)(ii) M1 (enthalpy / energy change) when one mole of a compound / substance is formed 〔2〕
+M2 from its elements in their standard states
+
+页图  pages/m20_22/qp02.png  pages/m20_22/qp04.png  pages/m20_22/ms06.png
+
+────────────────────────────────────────────────────────────────────
+m20_22/Q1(g)(iii)  |  9701/22 F/M 2020 Q1(g)(iii)  |  2 分
+考纲  5.2
+考法  由生成物焓和减反应物焓和反推MgO₂生成焓负600
+
+[共用条件 · QP 2, 4]
+1 Group 2 metals form alkaline solutions in water.
+(g) Magnesium peroxide, MgO₂, is made in the following reaction.
+MgO(s) + H₂O₂(l) → MgO₂(s) + H₂O(l) ∆H = –96 kJ mol⁻¹
+compound enthalpy change of
+formation, ∆Hf / kJ mol⁻¹
+MgO(s) –602
+H₂O₂(l) –188
+H₂O(l) –286
+
+[QP 4]
+(iii) Use the data given to calculate the enthalpy change of formation of MgO₂(s).
+∆Hf MgO₂(s) = … kJ mol⁻¹ [2]
+
+[P2 评分标准 · MS 6]
+1(g)(iii) –(–602 + –188) + (ΔHf [MgO2] + –286) = –96 〔2〕
+ΔHf[MgO2] = –600 (kJ mol⁻¹)
+
+页图  pages/m20_22/qp02.png  pages/m20_22/qp04.png  pages/m20_22/ms06.png
+
+────────────────────────────────────────────────────────────────────
+m20_22/Q1(g)(iv)  |  9701/22 F/M 2020 Q1(g)(iv)  |  1 分
+考纲  5.2
+考法  氧化镁生成焓减过氧化镁生成焓得负2
+
+[共用条件 · QP 2, 4]
+1 Group 2 metals form alkaline solutions in water.
+(g) Magnesium peroxide, MgO₂, is made in the following reaction.
+MgO(s) + H₂O₂(l) → MgO₂(s) + H₂O(l) ∆H = –96 kJ mol⁻¹
+compound enthalpy change of
+formation, ∆Hf / kJ mol⁻¹
+MgO(s) –602
+H₂O₂(l) –188
+H₂O(l) –286
+
+[QP 5]
+(iv) Magnesium peroxide decomposes slowly to form magnesium oxide and oxygen.
+MgO (s) → MgO(s) + ¹₂O (g)
+2 2
+Use your answer to (g)(iii) and the data in the table to calculate the enthalpy change of
+this reaction.
+If you were unable to obtain an answer to (g)(iii), use the value ∆Hf = –550 kJ mol⁻¹. This
+is not the correct answer.
+enthalpy change of reaction = … kJ mol⁻¹ [1]
+
+[P2 评分标准 · MS 6]
+1(g)(iv) – (–600) – (+602) = –2 (kJ mol⁻¹) 〔1〕
+
+页图  pages/m20_22/qp02.png  pages/m20_22/qp04.png  pages/m20_22/qp05.png  pages/m20_22/ms06.png
+
+────────────────────────────────────────────────────────────────────
+m20_22/Q2(a)  |  9701/22 F/M 2020 Q2(a)  |  1 分
+考纲  11.1
+考法  卤素沿族向下颜色加深
+
+[共用条件 · QP 6]
+2 The Group 17 elements, chlorine, bromine and iodine, are non-metals that show trends in their
+physical and chemical properties.
+
+[QP 6]
+(a) Describe the trend in the colour of the Group 17 elements down the group.
+… [1]
+
+[P2 评分标准 · MS 6]
+2(a) darker / stronger / deeper down the group 〔1〕
+
+页图  pages/m20_22/qp06.png  pages/m20_22/ms06.png
+
+────────────────────────────────────────────────────────────────────
+m20_22/Q2(b)(i)  |  9701/22 F/M 2020 Q2(b)(i)  |  1 分
+考纲  11.2
+考法  卤素氧化能力沿族向下减弱
+
+[共用条件 · QP 6]
+2 The Group 17 elements, chlorine, bromine and iodine, are non-metals that show trends in their
+physical and chemical properties.
+(b) The Group 17 elements can oxidise many metals to form halides.
+
+[QP 6]
+(i) Describe the relative reactivity of the elements in Group 17 as oxidising agents.
+… [1]
+
+[P2 评分标准 · MS 6]
+2(b)(i) weaker oxidising agents / (relative reactivity as oxidising agents) decreases down the group 〔1〕
+
+页图  pages/m20_22/qp06.png  pages/m20_22/ms06.png
+
+────────────────────────────────────────────────────────────────────
+m20_22/Q2(b)(ii)  |  9701/22 F/M 2020 Q2(b)(ii)  |  2 分
+考纲  4.2
+考法  区分分子结构与离子晶格
+
+[共用条件 · QP 6]
+2 The Group 17 elements, chlorine, bromine and iodine, are non-metals that show trends in their
+physical and chemical properties.
+(b) The Group 17 elements can oxidise many metals to form halides.
+
+[QP 6]
+(ii) Chlorine reacts with hot tin metal to form tin(IV) chloride, SnCl₄.
+SnCl₄ is a colourless liquid at room temperature that reacts vigorously with water to form
+an acidic solution.
+Suggest the type of structure and bonding shown by SnCl₄. Explain your answer.
+… [2]
+
+[P2 评分标准 · MS 6]
+2(b)(ii) M1 (structure =) simple / molecular, because it has a low melting / boiling point 〔2〕
+M2 (bonding =) covalent, because it is hydrolysed
+
+页图  pages/m20_22/qp06.png  pages/m20_22/ms06.png
+
+────────────────────────────────────────────────────────────────────
+m20_22/Q2(c)(i)  |  9701/22 F/M 2020 Q2(c)(i)  |  2 分
+考纲  11.3
+考法  乳白色溴化银在稀氨水中部分溶解
+
+[共用条件 · QP 6]
+2 The Group 17 elements, chlorine, bromine and iodine, are non-metals that show trends in their
+physical and chemical properties.
+(c) The Group 17 elements form soluble halides with sodium.
+
+[QP 6]
+(i) Describe what is seen when dilute AgNO₃(aq) is added to NaBr(aq) followed by aqueous
+ammonia.
+… [2]
+
+[P2 评分标准 · MS 6]
+2(c)(i) M1 cream ppt / solid 〔2〕
+M2 (ppt / solid) partially dissolves in (aqueous) ammonia
+
+页图  pages/m20_22/qp06.png  pages/m20_22/ms06.png
+
+────────────────────────────────────────────────────────────────────
+m20_22/Q2(c)(ii)  |  9701/22 F/M 2020 Q2(c)(ii)  |  3 分
+考纲  11.3
+考法  浓硫酸遇氯盐只作酸，遇溴盐又作氧化剂
+
+[共用条件 · QP 6]
+2 The Group 17 elements, chlorine, bromine and iodine, are non-metals that show trends in their
+physical and chemical properties.
+(c) The Group 17 elements form soluble halides with sodium.
+
+[QP 7]
+(ii) NaCl reacts with concentrated H₂SO₄ to form HCl and NaHSO₄.
+Explain the difference between the reactions of concentrated H₂SO₄ with NaCl and with
+NaI. Your answer should refer to the role of the sulfuric acid in each reaction.
+… [3]
+
+[P2 评分标准 · MS 7]
+2(c)(ii) M1 Acid behaviour of H2SO4 〔3〕
+H2SO4 acts as an acid with Cl⁻
+OR acid / base reaction with Cl⁻
+M2 Oxidising behaviour of H2SO4
+H2SO4 acts as an oxidising agent with I⁻
+OR H2SO4 does not oxidise Cl⁻
+M3
+Products formed
+(for iodide reaction) I2 / S / SO2 / H2S is formed
+OR (for chloride reaction) (only) HCl is formed
+OR
+Comparison of oxidising strength
+H2SO4 not strong enough to / cannot oxidise Cl⁻ (to Cl2)
+OR I⁻ more powerful reducing agent than Cl⁻
+
+页图  pages/m20_22/qp06.png  pages/m20_22/qp07.png  pages/m20_22/ms07.png
+
+────────────────────────────────────────────────────────────────────
+m20_22/Q2(d)(i)  |  9701/22 F/M 2020 Q2(d)(i)  |  2 分
+考纲  3.6
+考法  卤化氢电子增多色散力增强沸点升高
+
+[共用条件 · QP 6, 7]
+2 The Group 17 elements, chlorine, bromine and iodine, are non-metals that show trends in their
+physical and chemical properties.
+(d) The hydrogen halides are useful reagents in organic and inorganic reactions.
+
+[QP 7]
+(i) Describe and explain the trend in the boiling points of the hydrogen halides, HCl, HBr and
+HI.
+… [2]
+
+[P2 评分标准 · MS 7]
+2(d)(i) M1 increases (down the group) because of increasing VdW 〔2〕
+M2 because of increasing number of electrons
+
+页图  pages/m20_22/qp06.png  pages/m20_22/qp07.png  pages/m20_22/ms07.png
+
+────────────────────────────────────────────────────────────────────
+m20_22/Q2(d)(ii)  |  9701/22 F/M 2020 Q2(d)(ii)  |  2 分
+考纲  11.2
+考法  向下氢卤键键焓减小热稳定性降低
+
+[共用条件 · QP 6, 7]
+2 The Group 17 elements, chlorine, bromine and iodine, are non-metals that show trends in their
+physical and chemical properties.
+(d) The hydrogen halides are useful reagents in organic and inorganic reactions.
+
+[QP 7]
+(ii) Describe and explain the trend in the thermal stabilities of the hydrogen halides, HCl, HBr
+and HI.
+… [2]
+
+[P2 评分标准 · MS 7]
+2(d)(ii) M1 less stable (down the group) / decreases 〔2〕
+M2 lower H–Hal bond enthalpy / energy
+
+页图  pages/m20_22/qp06.png  pages/m20_22/qp07.png  pages/m20_22/ms07.png
+
+────────────────────────────────────────────────────────────────────
+m20_22/Q2(e)(i)  |  9701/22 F/M 2020 Q2(e)(i)  |  1 分
+考纲  8.3
+考法  均相指催化剂和反应物同相
+
+[共用条件 · QP 6, 8]
+2 The Group 17 elements, chlorine, bromine and iodine, are non-metals that show trends in their
+physical and chemical properties.
+(e) Lucas’s reagent is a mixture of HCl and ZnCl₂. Primary, secondary and tertiary alcohols can
+be distinguished by their reaction with Lucas’s reagent.
+Alcohols react with the HCl in Lucas’s reagent to form halogenoalkanes.
+ZnCl₂ acts as a homogeneous catalyst for these reactions.
+
+[QP 8]
+(i) Explain the meaning of the term homogeneous.
+… [1]
+
+[P2 评分标准 · MS 7]
+2(e)(i) in the same phase / state 〔1〕
+
+页图  pages/m20_22/qp06.png  pages/m20_22/qp08.png  pages/m20_22/ms07.png
+
+────────────────────────────────────────────────────────────────────
+m20_22/Q2(e)(ii)  |  9701/22 F/M 2020 Q2(e)(ii)  |  1 分
+考纲  16.1
+考法  戊-3-醇遇盐酸生成3-氯戊烷与水
+
+[共用条件 · QP 6, 8]
+2 The Group 17 elements, chlorine, bromine and iodine, are non-metals that show trends in their
+physical and chemical properties.
+(e) Lucas’s reagent is a mixture of HCl and ZnCl₂. Primary, secondary and tertiary alcohols can
+be distinguished by their reaction with Lucas’s reagent.
+Alcohols react with the HCl in Lucas’s reagent to form halogenoalkanes.
+ZnCl₂ acts as a homogeneous catalyst for these reactions.
+
+[QP 8]
+(ii) Pentan-3-ol, C₂H₅CH(OH)C₂H₅, reacts slowly with HCl to form a secondary halogenoalkane.
+Complete the equation for this reaction using structural formulae.
+C₂H₅CH(OH)C₂H₅ + … [1]
+
+[P2 评分标准 · MS 7]
+2(e)(ii) C2H5CH(OH)C2H5 + HCl→ C2H5CH(Cl)C2H5 + H2O 〔1〕
+
+页图  pages/m20_22/qp06.png  pages/m20_22/qp08.png  pages/m20_22/ms07.png
+
+────────────────────────────────────────────────────────────────────
+m20_22/Q2(e)(iii)  |  9701/22 F/M 2020 Q2(e)(iii)  |  1 分
+考纲  13.4
+考法  五碳叔醇必为2-甲基丁-2-醇
+
+[共用条件 · QP 6, 8]
+2 The Group 17 elements, chlorine, bromine and iodine, are non-metals that show trends in their
+physical and chemical properties.
+(e) Lucas’s reagent is a mixture of HCl and ZnCl₂. Primary, secondary and tertiary alcohols can
+be distinguished by their reaction with Lucas’s reagent.
+Alcohols react with the HCl in Lucas’s reagent to form halogenoalkanes.
+ZnCl₂ acts as a homogeneous catalyst for these reactions.
+
+[QP 8]
+(iii) The fastest reaction shown by Lucas’s reagent is with a tertiary alcohol.
+Draw the structure of the tertiary alcohol that is an isomer of pentan-3-ol.
+[1]
+
+[P2 评分标准 · MS 7]
+2(e)(iii) 〔1〕
+[答案为图示，见下方 MS 页图。]
+
+页图  pages/m20_22/qp06.png  pages/m20_22/qp08.png  pages/m20_22/ms07.png
+
+────────────────────────────────────────────────────────────────────
+m20_22/Q2(e)(iv)  |  9701/22 F/M 2020 Q2(e)(iv)  |  1 分
+考纲  16.1
+考法  卢卡斯试剂使叔醇羟基被氯取代
+
+[共用条件 · QP 6, 8]
+2 The Group 17 elements, chlorine, bromine and iodine, are non-metals that show trends in their
+physical and chemical properties.
+(e) Lucas’s reagent is a mixture of HCl and ZnCl₂. Primary, secondary and tertiary alcohols can
+be distinguished by their reaction with Lucas’s reagent.
+Alcohols react with the HCl in Lucas’s reagent to form halogenoalkanes.
+ZnCl₂ acts as a homogeneous catalyst for these reactions.
+
+[QP 8]
+(iv) Tertiary alcohols tend to react with Lucas’s reagent using the same mechanism as in their
+reaction with HCl.
+Suggest the type of reaction shown by tertiary alcohols with Lucas’s reagent.
+… [1]
+
+[P2 评分标准 · MS 7]
+2(e)(iv) substitution 〔1〕
+
+页图  pages/m20_22/qp06.png  pages/m20_22/qp08.png  pages/m20_22/ms07.png
+
+────────────────────────────────────────────────────────────────────
+m20_22/Q3(a)(i)  |  9701/22 F/M 2020 Q3(a)(i)  |  2 分
+考纲  16.1
+考法  甘油充分氧化制二羧基酮
+
+[共用条件 · QP 9]
+3 Glycerol, CH₂(OH)CH(OH)CH₂OH, is widely used in the food industry and in pharmaceuticals.
+(a) A series of reactions starting from glycerol is shown.
+P Q
+CH₂OH HOOC COOH
+NaCN and HCN
+H C OH C O NC C OH
+reaction 1 reaction 2
+CH₂OH HOOC COOH
+
+[QP 9]
+(i) Suggest the reagent(s) and conditions for reaction 1.
+… [2]
+
+[P2 评分标准 · MS 8]
+3(a)(i) M1 acidified / H⁺ Cr2O72– / (potassium / sodium) dichromate 〔2〕
+OR manganate(VII) / MnO4– / KMnO4
+M2 (heat under) reflux
+
+页图  pages/m20_22/qp09.png  pages/m20_22/ms08.png
+
+────────────────────────────────────────────────────────────────────
+m20_22/Q3(a)(ii)  |  9701/22 F/M 2020 Q3(a)(ii)  |  1 分
+考纲  17.1
+考法  羰基碳受亲核体进攻属亲核加成
+
+[共用条件 · QP 9]
+3 Glycerol, CH₂(OH)CH(OH)CH₂OH, is widely used in the food industry and in pharmaceuticals.
+(a) A series of reactions starting from glycerol is shown.
+P Q
+CH₂OH HOOC COOH
+NaCN and HCN
+H C OH C O NC C OH
+reaction 1 reaction 2
+CH₂OH HOOC COOH
+
+[QP 9]
+(ii) Name the reaction mechanism for reaction 2.
+… [1]
+
+[P2 评分标准 · MS 8]
+3(a)(ii) nucleophilic addition 〔1〕
+
+页图  pages/m20_22/qp09.png  pages/m20_22/ms08.png
+
+────────────────────────────────────────────────────────────────────
+m20_22/Q3(a)(iii)  |  9701/22 F/M 2020 Q3(a)(iii)  |  1 分
+考纲  17.1
+考法  二硝基苯肼检验须写橙色沉淀
+
+[共用条件 · QP 9]
+3 Glycerol, CH₂(OH)CH(OH)CH₂OH, is widely used in the food industry and in pharmaceuticals.
+(a) A series of reactions starting from glycerol is shown.
+P Q
+CH₂OH HOOC COOH
+NaCN and HCN
+H C OH C O NC C OH
+reaction 1 reaction 2
+CH₂OH HOOC COOH
+
+[QP 9]
+(iii) Give the observation you would make when 2,4-dinitrophenylhydrazine is added to P.
+… [1]
+
+[P2 评分标准 · MS 8]
+3(a)(iii) yellow / orange / red ppt / solid 〔1〕
+
+页图  pages/m20_22/qp09.png  pages/m20_22/ms08.png
+
+────────────────────────────────────────────────────────────────────
+m20_22/Q3(a)(iv)  |  9701/22 F/M 2020 Q3(a)(iv)  |  1 分
+考纲  13.4
+考法  两个相同羧基排除手性
+
+[共用条件 · QP 9]
+3 Glycerol, CH₂(OH)CH(OH)CH₂OH, is widely used in the food industry and in pharmaceuticals.
+(a) A series of reactions starting from glycerol is shown.
+P Q
+CH₂OH HOOC COOH
+NaCN and HCN
+H C OH C O NC C OH
+reaction 1 reaction 2
+CH₂OH HOOC COOH
+
+[QP 9]
+(iv) Q does not show optical isomerism.
+Explain why.
+… [1]
+
+[P2 评分标准 · MS 8]
+3(a)(iv) it does not have four different (groups of) atoms attached to (central) carbon 〔1〕
+OR it does not have a chiral carbon / centre
+OR it has two identical / COOH groups attached to (central) carbon
+OR mirror image is super(im)posable
+
+页图  pages/m20_22/qp09.png  pages/m20_22/ms08.png
+
+────────────────────────────────────────────────────────────────────
+m20_22/Q3(a)(v)  |  9701/22 F/M 2020 Q3(a)(v)  |  2 分
+考纲  19.2 · 18.2
+考法  羟基腈酸中同时水解酯化
+
+[共用条件 · QP 9]
+3 Glycerol, CH₂(OH)CH(OH)CH₂OH, is widely used in the food industry and in pharmaceuticals.
+(a) A series of reactions starting from glycerol is shown.
+P Q
+CH₂OH HOOC COOH
+NaCN and HCN
+H C OH C O NC C OH
+reaction 1 reaction 2
+CH₂OH HOOC COOH
+
+[QP 9]
+(v) When Q is heated with excess aqueous ethanoic acid in the presence of a catalytic amount
+of sulfuric acid, two reactions take place to form compound R.
+R
+COOH
+HOOC C OCOCH₃
+COOH
+Identify the two types of reaction that occur.
+1 …
+2 …
+[2]
+
+[P2 评分标准 · MS 8]
+3(a)(v) M1 hydrolysis 〔2〕
+M2 esterification / condensation
+
+页图  pages/m20_22/qp09.png  pages/m20_22/ms08.png
+
+────────────────────────────────────────────────────────────────────
+m20_22/Q3(b)(i)  |  9701/22 F/M 2020 Q3(b)(i)  |  3 分
+考纲  4.1
+考法  850K由体积求氧气摩尔数，乘四折算硝化甘油质量
+
+[共用条件 · QP 9, 10]
+3 Glycerol, CH₂(OH)CH(OH)CH₂OH, is widely used in the food industry and in pharmaceuticals.
+(b) Glycerol can be used as a starting material in the manufacture of nitroglycerine, C₃H₅N₃O₉.
+Nitroglycerine decomposes rapidly on heating to form a mixture of gases.
+4C₃H₅N₃O₉(l) → 12CO₂(g) + 10H₂O(g) + 6N₂(g) + O₂(g)
+A sample of nitroglycerine decomposes, releasing 1.06 dm³ of O₂(g) at 850 K and 1.00 × 10⁵ Pa.
+
+[QP 10]
+(i) Calculate the mass of nitroglycerine that decomposes.
+mass of nitroglycerine = … g [3]
+
+[P2 评分标准 · MS 8]
+3(b)(i) 1.00×10⁵ ×1.06×10⁻³ 〔3〕
+M1 no. of mol O2 =
+(8.31×850)
+M2 no. of mol of nitroglycerine = 4 × 0.0150 = 0.0600 (mol)
+M3 mass of nitroglycerine = 0.0600 × 227 = 13.6(2) (g)
+
+页图  pages/m20_22/qp09.png  pages/m20_22/qp10.png  pages/m20_22/ms08.png
+
+────────────────────────────────────────────────────────────────────
+m20_22/Q3(b)(ii)  |  9701/22 F/M 2020 Q3(b)(ii)  |  1 分
+考纲  2.4
+考法  总气体系数为氧的29倍，体积30.7升
+
+[共用条件 · QP 9, 10]
+3 Glycerol, CH₂(OH)CH(OH)CH₂OH, is widely used in the food industry and in pharmaceuticals.
+(b) Glycerol can be used as a starting material in the manufacture of nitroglycerine, C₃H₅N₃O₉.
+Nitroglycerine decomposes rapidly on heating to form a mixture of gases.
+4C₃H₅N₃O₉(l) → 12CO₂(g) + 10H₂O(g) + 6N₂(g) + O₂(g)
+A sample of nitroglycerine decomposes, releasing 1.06 dm³ of O₂(g) at 850 K and 1.00 × 10⁵ Pa.
+
+[QP 10]
+(ii) Calculate the total volume of gas released by this decomposition at 850 K and 1.00 × 10⁵ Pa.
+total volume of gas = … dm³ [1]
+
+[P2 评分标准 · MS 8]
+3(b)(ii) 1.06 × 29 = 30.7(4) dm³ 〔1〕
+
+页图  pages/m20_22/qp09.png  pages/m20_22/qp10.png  pages/m20_22/ms08.png
+
+────────────────────────────────────────────────────────────────────
+m20_22/Q3(c)(i)  |  9701/22 F/M 2020 Q3(c)(i)  |  1 分
+考纲  13.1
+考法  数不饱和酸各原子得分子式
+
+[共用条件 · QP 9, 11]
+3 Glycerol, CH₂(OH)CH(OH)CH₂OH, is widely used in the food industry and in pharmaceuticals.
+(c) Fats are compounds made from glycerol and unsaturated carboxylic acids.
+4-pentenoic acid is an example of an unsaturated carboxylic acid.
+4-pentenoic acid
+(CH₂)₂COOH
+H
+H
+H
+
+[QP 11]
+(i) Give the molecular formula of 4-pentenoic acid.
+… [1]
+
+[P2 评分标准 · MS 8]
+3(c)(i) C5H8O2 〔1〕
+
+页图  pages/m20_22/qp09.png  pages/m20_22/qp11.png  pages/m20_22/ms08.png
+
+────────────────────────────────────────────────────────────────────
+m20_22/Q3(c)(ii)  |  9701/22 F/M 2020 Q3(c)(ii)  |  1 分
+考纲  20.1
+考法  打开戊-4-烯酸的烯键，重复单元–CH₂–CH(CH₂CH₂COOH)–。
+
+[共用条件 · QP 9, 11]
+3 Glycerol, CH₂(OH)CH(OH)CH₂OH, is widely used in the food industry and in pharmaceuticals.
+(c) Fats are compounds made from glycerol and unsaturated carboxylic acids.
+4-pentenoic acid is an example of an unsaturated carboxylic acid.
+4-pentenoic acid
+(CH₂)₂COOH
+H
+H
+H
+
+[QP 11]
+(ii) Draw the repeat unit of the addition polymer that can be formed from 4-pentenoic acid.
+[1]
+
+[P2 评分标准 · MS 9]
+3(c)(ii) 〔1〕
+[答案为图示，见下方 MS 页图。]
+
+页图  pages/m20_22/qp09.png  pages/m20_22/qp11.png  pages/m20_22/ms09.png
+
+────────────────────────────────────────────────────────────────────
+m20_22/Q3(c)(iii)  |  9701/22 F/M 2020 Q3(c)(iii)  |  4 分
+考纲  14.2
+考法  不饱和酸双键亲电加成弯箭
+
+[共用条件 · QP 9, 11]
+3 Glycerol, CH₂(OH)CH(OH)CH₂OH, is widely used in the food industry and in pharmaceuticals.
+(c) Fats are compounds made from glycerol and unsaturated carboxylic acids.
+4-pentenoic acid is an example of an unsaturated carboxylic acid.
+4-pentenoic acid
+(CH₂)₂COOH
+H
+H
+H
+
+[QP 11]
+(iii) Unsaturated acids are often brominated before being added to soft drinks.
+Complete the mechanism for the addition of Br₂ to 4-pentenoic acid.
+●● Include the structures of the intermediate and the product of the reaction.
+●● Include all charges, partial charges, lone pairs and curly arrows.
+In the mechanism, R has been used to represent (CH₂)₂COOH.
+R
+H
+H
+H
+Br
+Br
+[4]
+
+[P2 评分标准 · MS 9]
+3(c)(iii) 〔4〕
+M1 curly arrow from C=C double bond to Br
+M2 correct dipole in Br2 AND curly arrow from Br—Br to Brδ–
+M3 correct intermediate AND curly arrow from lone pair on Br⁻ to C⁺
+M4 correct product
+
+页图  pages/m20_22/qp09.png  pages/m20_22/qp11.png  pages/m20_22/ms09.png
+
+────────────────────────────────────────────────────────────────────
+m20_22/Q3(d)(i)  |  9701/22 F/M 2020 Q3(d)(i)  |  3 分
+考纲  13.4
+考法  双键两端各接不同基团才有顺反
+
+[共用条件 · QP 9, 12]
+3 Glycerol, CH₂(OH)CH(OH)CH₂OH, is widely used in the food industry and in pharmaceuticals.
+(d) A reaction of another unsaturated carboxylic acid, T, is shown.
+T U
+C₆H₁₃ C₆H₁₃
+HOOC HOOC
+Br Br
+
+[QP 12]
+(i) T is one of a pair of geometrical (cis-trans) isomers.
+Draw the other geometrical isomer of T and explain why the molecules exhibit this form of
+isomerism.
+[3]
+
+[P2 评分标准 · MS 10]
+3(d)(i) M1 〔3〕
+M2 (two) different groups on each C atom in the C=C / end of the C=C double bond
+M3 no / restricted rotation about C=C
+
+页图  pages/m20_22/qp09.png  pages/m20_22/qp12.png  pages/m20_22/ms10.png
+
+────────────────────────────────────────────────────────────────────
+m20_22/Q3(d)(ii)  |  9701/22 F/M 2020 Q3(d)(ii)  |  1 分
+考纲  14.2
+考法  不饱和脂肪酸加氢所需试剂
+
+[共用条件 · QP 9, 12]
+3 Glycerol, CH₂(OH)CH(OH)CH₂OH, is widely used in the food industry and in pharmaceuticals.
+(d) A reaction of another unsaturated carboxylic acid, T, is shown.
+T U
+C₆H₁₃ C₆H₁₃
+HOOC HOOC
+Br Br
+
+[QP 12]
+(ii) Identify the reagent used to convert T to U.
+… [1]
+
+[P2 评分标准 · MS 10]
+3(d)(ii) H2 / hydrogen 〔1〕
+
+页图  pages/m20_22/qp09.png  pages/m20_22/qp12.png  pages/m20_22/ms10.png
+
+────────────────────────────────────────────────────────────────────
+m20_22/Q3(d)(iii)  |  9701/22 F/M 2020 Q3(d)(iii)  |  3 分
+考纲  22.1
+考法  比较含溴酸官能团共有及差异峰
+
+[共用条件 · QP 9, 12]
+3 Glycerol, CH₂(OH)CH(OH)CH₂OH, is widely used in the food industry and in pharmaceuticals.
+(d) A reaction of another unsaturated carboxylic acid, T, is shown.
+T U
+C₆H₁₃ C₆H₁₃
+HOOC HOOC
+Br Br
+
+[QP 13]
+(iii) The C–Br bond has an absorption between 500 cm⁻¹ and 600 cm⁻¹ in an infrared spectrum.
+The infrared spectra for both T and U have absorptions between 2850 cm⁻¹ and 2950 cm⁻¹.
+These correspond to C–H bonds.
+Identify:
+●● two other absorptions that would be seen in the infrared spectra of both T and U
+●● one other absorption that would only be seen in the infrared spectrum of T.
+For each absorption, give the range of the absorption and the bonds that correspond to
+these absorptions.
+absorption 1 present in both spectra …
+absorption 2 present in both spectra …
+absorption only present in spectrum of T …
+[3]
+
+[P2 评分标准 · MS 10]
+3(d)(iii) M1 / M2 absorptions seen in both spectra (any two): 〔3〕
+(same) both show an absorption at 1680–1730 (cm⁻¹) because of C=O
+(same) both show an absorption at 1040–1300 (cm⁻¹) because of C–O
+(same) both show an absorption at 2500–3000 (cm⁻¹) because of RCO2–H / O–H in RCO2H / carboxyl(ic acid)
+M3 absorption only seen in spectrum of T:
+(different) T shows an absorption at 1500–1680 (cm⁻¹) because of C=C
+(different) T shows an absorption at 3000–3100 (cm⁻¹) because of (C=)C–H
+
+页图  pages/m20_22/qp09.png  pages/m20_22/qp12.png  pages/m20_22/qp13.png  pages/m20_22/ms10.png

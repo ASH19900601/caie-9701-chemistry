@@ -1,0 +1,966 @@
+9701/22 O/N 2023  |  P2  |  60 marks on QP
+QP  pdf/9701_w23_qp_22.pdf
+MS  pdf/9701_w23_ms_22.pdf
+题卷与 MS 由 PDF 文本层转写。结构式、弯箭头、上下标、分式、图谱及表格位置请核对页图。
+页码从 1 开始。页图路径相对索引根目录。〔数字〕为 MS 分值栏，题面分数保留原印刷值。
+
+────────────────────────────────────────────────────────────────────
+w23_22/Q1(a)(i)  |  9701/22 O/N 2023 Q1(a)(i)  |  1 分
+考纲  9.1
+考法  硅到硫同层核电荷增加，原子半径递减
+
+[共用条件 · QP 2]
+1 The elements silicon, phosphorus and sulfur are in Period 3 of the Periodic Table.
+
+[QP 2]
+(a) (i) Describe the variation in atomic radius from silicon to sulfur.
+… [1]
+
+[P2 评分标准 · MS 5]
+1(a)(i) decreases (from Si to S) 〔1〕
+
+页图  pages/w23_22/qp02.png  pages/w23_22/ms05.png
+
+────────────────────────────────────────────────────────────────────
+w23_22/Q1(a)(ii)  |  9701/22 O/N 2023 Q1(a)(ii)  |  3 分
+考纲  4.2
+考法  硅熔化断巨型晶格共价键，硫只需克服分子间力
+
+[共用条件 · QP 2]
+1 The elements silicon, phosphorus and sulfur are in Period 3 of the Periodic Table.
+
+[QP 2]
+(ii) The melting point of silicon is 1410 °C. The melting point of sulfur is 113 °C.
+Explain this difference.
+… [3]
+
+[P2 评分标准 · MS 5]
+1(a)(ii) M1 Si giant covalent AND S is simple molecular 〔1〕
+OR
+Si giant covalent AND S has IMFs
+M2 Si involves breaking covalent bonds AND S involves breaking IMFs 〔1〕
+M3 more energy needed to break covalent bonds than IMFs 〔1〕
+OR
+covalent bonds are strong AND IMFs are weak
+
+页图  pages/w23_22/qp02.png  pages/w23_22/ms05.png
+
+────────────────────────────────────────────────────────────────────
+w23_22/Q1(b)(i)  |  9701/22 O/N 2023 Q1(b)(i)  |  2 分
+考纲  1.3
+考法  硅磷硫各层同类亚层电子总数
+
+[共用条件 · QP 2]
+1 The elements silicon, phosphorus and sulfur are in Period 3 of the Periodic Table.
+(b) Table 1.1 shows some properties of the elements Si to S.
+The first ionisation energy of P is not shown.
+Table 1.1
+property Si P S
+total number of electrons in s subshells
+total number of electrons in p subshells
+first ionisation energy / kJ mol⁻¹ 786 1000
+formula of most common chloride SiCl₄ PCl₅ SCl₂
+
+[QP 2]
+(i) Complete Table 1.1 to show the total number of s and p electrons in an atom of Si, P
+and S.
+[2]
+
+[P2 评分标准 · MS 5]
+1(b)(i) total e⁻ in s subshell 6 6 6 〔1〕
+total e⁻ in p subshell 8 9 10 〔1〕
+
+页图  pages/w23_22/qp02.png  pages/w23_22/ms05.png
+
+────────────────────────────────────────────────────────────────────
+w23_22/Q1(b)(ii)  |  9701/22 O/N 2023 Q1(b)(ii)  |  1 分
+考纲  1.4
+考法  硅第一电离式Si(g)→Si⁺(g)+e⁻
+
+[共用条件 · QP 2]
+1 The elements silicon, phosphorus and sulfur are in Period 3 of the Periodic Table.
+(b) Table 1.1 shows some properties of the elements Si to S.
+The first ionisation energy of P is not shown.
+Table 1.1
+property Si P S
+total number of electrons in s subshells
+total number of electrons in p subshells
+first ionisation energy / kJ mol⁻¹ 786 1000
+formula of most common chloride SiCl₄ PCl₅ SCl₂
+
+[QP 2]
+(ii) Construct an equation to represent the first ionisation energy of Si.
+… [1]
+
+[P2 评分标准 · MS 5]
+1(b)(ii) Si(g) → Si⁺(g) + e⁻ 〔1〕
+
+页图  pages/w23_22/qp02.png  pages/w23_22/ms05.png
+
+────────────────────────────────────────────────────────────────────
+w23_22/Q1(b)(iii)  |  9701/22 O/N 2023 Q1(b)(iii)  |  4 分
+考纲  1.4
+考法  磷核吸引强于硅且无硫的成对排斥，选1060
+
+[共用条件 · QP 2]
+1 The elements silicon, phosphorus and sulfur are in Period 3 of the Periodic Table.
+(b) Table 1.1 shows some properties of the elements Si to S.
+The first ionisation energy of P is not shown.
+Table 1.1
+property Si P S
+total number of electrons in s subshells
+total number of electrons in p subshells
+first ionisation energy / kJ mol⁻¹ 786 1000
+formula of most common chloride SiCl₄ PCl₅ SCl₂
+
+[QP 3]
+(iii) Three possible values for the first ionisation energy of P are given.
+619 kJ mol⁻¹ 893 kJ mol⁻¹ 1060 kJ mol⁻¹
+Circle the correct value.
+Explain your choice, including a comparison of your chosen value to those of Si and S.
+… [4]
+
+[P2 评分标准 · MS 5]
+1(b)(iii) 1060 (is circled) 〔1〕
+P / it has greater attraction of nucleus for outer electrons compared to Si 〔1〕
+ORA
+P / it has greater nuclear charge than Si 〔1〕
+ORA
+S has two electrons in a (3)p orbital 〔1〕
+AND
+resulting in spin-pair repulsion
+
+页图  pages/w23_22/qp02.png  pages/w23_22/qp03.png  pages/w23_22/ms05.png
+
+────────────────────────────────────────────────────────────────────
+w23_22/Q1(b)(iv)  |  9701/22 O/N 2023 Q1(b)(iv)  |  1 分
+考纲  9.2
+考法  硅磷氯化物水解白雾为氯化氢
+
+[共用条件 · QP 2]
+1 The elements silicon, phosphorus and sulfur are in Period 3 of the Periodic Table.
+(b) Table 1.1 shows some properties of the elements Si to S.
+The first ionisation energy of P is not shown.
+Table 1.1
+property Si P S
+total number of electrons in s subshells
+total number of electrons in p subshells
+first ionisation energy / kJ mol⁻¹ 786 1000
+formula of most common chloride SiCl₄ PCl₅ SCl₂
+
+[QP 3]
+(iv) SiCl₄ and PCl₅ each react with water, forming misty fumes.
+Identify the chemical responsible for the misty fumes.
+… [1]
+
+[P2 评分标准 · MS 5]
+1(b)(i)(v) hydrogen chloride / HCl 〔1〕
+
+页图  pages/w23_22/qp02.png  pages/w23_22/qp03.png  pages/w23_22/ms05.png
+
+────────────────────────────────────────────────────────────────────
+w23_22/Q1(b)(v)  |  9701/22 O/N 2023 Q1(b)(v)  |  1 分
+考纲  3.5
+考法  二氯化硫两孤对故弯曲
+
+[共用条件 · QP 2]
+1 The elements silicon, phosphorus and sulfur are in Period 3 of the Periodic Table.
+(b) Table 1.1 shows some properties of the elements Si to S.
+The first ionisation energy of P is not shown.
+Table 1.1
+property Si P S
+total number of electrons in s subshells
+total number of electrons in p subshells
+first ionisation energy / kJ mol⁻¹ 786 1000
+formula of most common chloride SiCl₄ PCl₅ SCl₂
+
+[QP 3]
+(v) Predict the shape of the SCl₂ molecule.
+… [1]
+
+[P2 评分标准 · MS 5]
+1(b)(v) non-linear 〔1〕
+
+页图  pages/w23_22/qp02.png  pages/w23_22/qp03.png  pages/w23_22/ms05.png
+
+────────────────────────────────────────────────────────────────────
+w23_22/Q2(a)  |  9701/22 O/N 2023 Q2(a)  |  1 分
+考纲  7.1
+考法  逆反应速率由零弯曲上升，与正反应达同一平台
+
+[共用条件 · QP 4]
+2 NO and NO₂ react at 25 °C to give N₂O₃ as shown in the equation.
+NO(g) + NO₂(g) ⇌ N₂O₃(g) ΔH = –7.2 kJ mol⁻¹
+The reaction is reversible and reaches equilibrium in a closed system.
+
+[QP 4]
+(a) Fig. 2.1 shows how the rate of the forward reaction changes with time.
+Initially, the rate of the reverse reaction is zero.
+Complete Fig. 2.1 to sketch how the rate of the reverse reaction changes with time.
+rate of
+reaction
+time
+Fig. 2.1
+[1]
+
+[P2 评分标准 · MS 6]
+2(a) curved line from (0,0) to reach same horizontal line 〔1〕
+
+页图  pages/w23_22/qp04.png  pages/w23_22/ms06.png
+
+────────────────────────────────────────────────────────────────────
+w23_22/Q2(b)  |  9701/22 O/N 2023 Q2(b)  |  2 分
+考纲  7.1
+考法  正反应放热，升温使平衡向反应物方向移动
+
+[共用条件 · QP 4]
+2 NO and NO₂ react at 25 °C to give N₂O₃ as shown in the equation.
+NO(g) + NO₂(g) ⇌ N₂O₃(g) ΔH = –7.2 kJ mol⁻¹
+The reaction is reversible and reaches equilibrium in a closed system.
+
+[QP 4]
+(b) State how the position of equilibrium changes, if at all, when the reaction takes place at
+100 °C.
+Explain your answer.
+Assume the pressure remains constant.
+… [2]
+
+[P2 评分标准 · MS 6]
+2(b) equilibrium position would / it moves to left / reactants 〔1〕
+forward reaction is exothermic (so disfavoured by increase in T) 〔1〕
+
+页图  pages/w23_22/qp04.png  pages/w23_22/ms06.png
+
+────────────────────────────────────────────────────────────────────
+w23_22/Q2(c)  |  9701/22 O/N 2023 Q2(c)  |  3 分
+考纲  7.1
+考法  各量除总量1.60得摩尔分数，再乘总压求分压
+
+[共用条件 · QP 4]
+2 NO and NO₂ react at 25 °C to give N₂O₃ as shown in the equation.
+NO(g) + NO₂(g) ⇌ N₂O₃(g) ΔH = –7.2 kJ mol⁻¹
+The reaction is reversible and reaches equilibrium in a closed system.
+
+[QP 5]
+(c) Table 2.1 shows the composition of an equilibrium mixture of NO(g), NO₂(g) and N₂O₃(g) at
+101 kPa.
+Table 2.1
+gas number of moles at
+equilibrium / mol
+NO 0.605
+NO₂ 0.605
+N₂O₃ 0.390
+Calculate Kp , the equilibrium constant with respect to partial pressures.
+Deduce the units of Kp.
+Kp = … units …
+[3]
+
+[P2 评分标准 · MS 6]
+2(c) NO NO2 N2O3 〔1〕
+0.605 0.605 0.390
+mole fraction (= 0.378125) = (= 0.378125) (= 0.24375)
+1.60 1.60 1.60
+(partial pressure / kPa 38.19 38.19 24.62) 〔1〕
+Kp = 24.62 ÷ 38.19² = 0.0169
+kPa⁻¹ 〔1〕
+
+页图  pages/w23_22/qp04.png  pages/w23_22/qp05.png  pages/w23_22/ms06.png
+
+────────────────────────────────────────────────────────────────────
+w23_22/Q2(d)  |  9701/22 O/N 2023 Q2(d)  |  2 分
+考纲  12.1
+考法  天然来源写闪电，人为来源写内燃机高温反应
+
+[共用条件 · QP 4]
+2 NO and NO₂ react at 25 °C to give N₂O₃ as shown in the equation.
+NO(g) + NO₂(g) ⇌ N₂O₃(g) ΔH = –7.2 kJ mol⁻¹
+The reaction is reversible and reaches equilibrium in a closed system.
+
+[QP 5]
+(d) Identify one natural process and one man-made process that cause the formation of
+atmospheric NO and NO₂.
+natural process …
+man-made process …
+[2]
+
+[P2 评分标准 · MS 6]
+2(d) natural process: lightning 〔1〕
+man-made process: internal combustion engines 〔1〕
+
+页图  pages/w23_22/qp04.png  pages/w23_22/qp05.png  pages/w23_22/ms06.png
+
+────────────────────────────────────────────────────────────────────
+w23_22/Q2(e)(i)  |  9701/22 O/N 2023 Q2(e)(i)  |  1 分
+考纲  13.2
+考法  自由基含至少一个未成对电子
+
+[共用条件 · QP 4, 6]
+2 NO and NO₂ react at 25 °C to give N₂O₃ as shown in the equation.
+NO(g) + NO₂(g) ⇌ N₂O₃(g) ΔH = –7.2 kJ mol⁻¹
+The reaction is reversible and reaches equilibrium in a closed system.
+(e) NO₂ is a brown gas that can be used to form nitric acid.
+
+[QP 6]
+(i) NO₂ is a free radical.
+Define free radical.
+… [1]
+
+[P2 评分标准 · MS 6]
+2(e)(i) species with 1 or more unpaired electrons 〔1〕
+
+页图  pages/w23_22/qp04.png  pages/w23_22/qp06.png  pages/w23_22/ms06.png
+
+────────────────────────────────────────────────────────────────────
+w23_22/Q2(e)(ii)  |  9701/22 O/N 2023 Q2(e)(ii)  |  2 分
+考纲  12.1
+考法  NO₂氧化SO₂成SO₃，生成NO再与氧气反应再生NO₂
+
+[共用条件 · QP 4, 6]
+2 NO and NO₂ react at 25 °C to give N₂O₃ as shown in the equation.
+NO(g) + NO₂(g) ⇌ N₂O₃(g) ΔH = –7.2 kJ mol⁻¹
+The reaction is reversible and reaches equilibrium in a closed system.
+(e) NO₂ is a brown gas that can be used to form nitric acid.
+
+[QP 6]
+(ii) NO₂ has a catalytic role in the oxidation of atmospheric sulfur dioxide.
+Write equations to show the catalytic role of NO₂ in this oxidation.
+… [2]
+
+[P2 评分标准 · MS 6]
+2(e)(ii) NO2 + SO2 → SO3 + NO 〔1〕
+NO + ½ O2 → NO2 〔1〕
+
+页图  pages/w23_22/qp04.png  pages/w23_22/qp06.png  pages/w23_22/ms06.png
+
+────────────────────────────────────────────────────────────────────
+w23_22/Q2(e)(iii)  |  9701/22 O/N 2023 Q2(e)(iii)  |  1 分
+考纲  12.1
+考法  三氧化硫遇水形成硫酸导致酸雨
+
+[共用条件 · QP 4, 6]
+2 NO and NO₂ react at 25 °C to give N₂O₃ as shown in the equation.
+NO(g) + NO₂(g) ⇌ N₂O₃(g) ΔH = –7.2 kJ mol⁻¹
+The reaction is reversible and reaches equilibrium in a closed system.
+(e) NO₂ is a brown gas that can be used to form nitric acid.
+
+[QP 6]
+(iii) State one environmental consequence of the oxidation of atmospheric sulfur dioxide.
+… [1]
+
+[P2 评分标准 · MS 6]
+2(e)(iii) (formation of) acid rain 〔1〕
+
+页图  pages/w23_22/qp04.png  pages/w23_22/qp06.png  pages/w23_22/ms06.png
+
+────────────────────────────────────────────────────────────────────
+w23_22/Q2(f)(i)  |  9701/22 O/N 2023 Q2(f)(i)  |  1 分
+考纲  10.1
+考法  用氢氧化镁中和硝酸制镁盐，避免引入别种金属离子
+
+[共用条件 · QP 4, 6]
+2 NO and NO₂ react at 25 °C to give N₂O₃ as shown in the equation.
+NO(g) + NO₂(g) ⇌ N₂O₃(g) ΔH = –7.2 kJ mol⁻¹
+The reaction is reversible and reaches equilibrium in a closed system.
+(f) A student titrates nitric acid with a base to form a solution containing aqueous magnesium
+nitrate.
+
+[QP 6]
+(i) Identify a base that the student could use.
+… [1]
+
+[P2 评分标准 · MS 6]
+2(f)(i) magnesium hydroxide / Mg(OH)2 〔1〕
+
+页图  pages/w23_22/qp04.png  pages/w23_22/qp06.png  pages/w23_22/ms06.png
+
+────────────────────────────────────────────────────────────────────
+w23_22/Q2(f)(ii)  |  9701/22 O/N 2023 Q2(f)(ii)  |  1 分
+考纲  10.1
+考法  一摩尔硝酸镁热解出氧化镁、两摩尔NO₂及半摩尔氧
+
+[共用条件 · QP 4, 6]
+2 NO and NO₂ react at 25 °C to give N₂O₃ as shown in the equation.
+NO(g) + NO₂(g) ⇌ N₂O₃(g) ΔH = –7.2 kJ mol⁻¹
+The reaction is reversible and reaches equilibrium in a closed system.
+(f) A student titrates nitric acid with a base to form a solution containing aqueous magnesium
+nitrate.
+
+[QP 6]
+(ii) The student evaporates the water to obtain magnesium nitrate solid. When this solid is
+heated it decomposes.
+Write an equation for the decomposition of magnesium nitrate.
+… [1]
+
+[P2 评分标准 · MS 6]
+2(f)(ii) Mg(NO3)2 → MgO + 2NO2 + ½O2 〔1〕
+
+页图  pages/w23_22/qp04.png  pages/w23_22/qp06.png  pages/w23_22/ms06.png
+
+────────────────────────────────────────────────────────────────────
+w23_22/Q2(f)(iii)  |  9701/22 O/N 2023 Q2(f)(iii)  |  1 分
+考纲  10.1
+考法  从镁至钡硝酸盐热稳定性增加
+
+[共用条件 · QP 4, 6]
+2 NO and NO₂ react at 25 °C to give N₂O₃ as shown in the equation.
+NO(g) + NO₂(g) ⇌ N₂O₃(g) ΔH = –7.2 kJ mol⁻¹
+The reaction is reversible and reaches equilibrium in a closed system.
+(f) A student titrates nitric acid with a base to form a solution containing aqueous magnesium
+nitrate.
+
+[QP 6]
+(iii) State how the thermal stability of Group 2 nitrates changes down the group.
+… [1]
+
+[P2 评分标准 · MS 6]
+2(f)(iii) increases 〔1〕
+
+页图  pages/w23_22/qp04.png  pages/w23_22/qp06.png  pages/w23_22/ms06.png
+
+────────────────────────────────────────────────────────────────────
+w23_22/Q3(a)(i)  |  9701/22 O/N 2023 Q3(a)(i)  |  2 分
+考纲  9.2
+考法  磷燃烧再水合两步制磷酸
+
+[共用条件 · QP 8]
+3 Phosphoric(V) acid, H₃PO₄, is used in both inorganic and organic reactions.
+(a) H₃PO₄ is made in a two-step process from phosphorus.
+step 1 Phosphorus reacts with an excess of oxygen to form a white solid.
+step 2 The white solid then reacts with water to form H₃PO₄.
+
+[QP 8]
+(i) Write an equation for each step.
+step 1 …
+step 2 …
+[2]
+
+[P2 评分标准 · MS 7]
+3(a)(i) 4P / P4 + 5O2 → P4O10 〔1〕
+P4O10 + 6H2O → 4H3PO4 〔1〕
+
+页图  pages/w23_22/qp08.png  pages/w23_22/ms07.png
+
+────────────────────────────────────────────────────────────────────
+w23_22/Q3(a)(ii)  |  9701/22 O/N 2023 Q3(a)(ii)  |  2 分
+考纲  7.2
+考法  磷酸作为弱酸部分给质子
+
+[共用条件 · QP 8]
+3 Phosphoric(V) acid, H₃PO₄, is used in both inorganic and organic reactions.
+(a) H₃PO₄ is made in a two-step process from phosphorus.
+step 1 Phosphorus reacts with an excess of oxygen to form a white solid.
+step 2 The white solid then reacts with water to form H₃PO₄.
+
+[QP 8]
+(ii) H₃PO₄ is a weak Brønsted–Lowry acid.
+Define weak Brønsted–Lowry acid.
+… [2]
+
+[P2 评分标准 · MS 7]
+3(a)(ii) proton / H⁺ donor 〔1〕
+partially dissociates (in solution / in water / when aqueous) 〔1〕
+
+页图  pages/w23_22/qp08.png  pages/w23_22/ms07.png
+
+────────────────────────────────────────────────────────────────────
+w23_22/Q3(b)(i)  |  9701/22 O/N 2023 Q3(b)(i)  |  2 分
+考纲  5.1
+考法  从各标准态单质生成一摩尔化合物的焓变
+
+[共用条件 · QP 8]
+3 Phosphoric(V) acid, H₃PO₄, is used in both inorganic and organic reactions.
+(b) H₃PO₄ is also formed in the process shown in reaction 1.
+reaction 1 4H₃PO₃ 3H₃PO₄ + PH₃
+Table 3.1 shows some relevant thermodynamic data.
+Table 3.1
+compound enthalpy change of formation,
+ΔHf / kJ mol⁻¹
+H₃PO₃ –972
+H₃PO₄ –1281
+PH₃ +9
+
+[QP 8]
+(i) Define enthalpy change of formation.
+… [2]
+
+[P2 评分标准 · MS 7]
+3(b)(i) enthalpy change when one mole of a compound / substance is formed 〔1〕
+from its constituent elements in their standard states 〔1〕
+
+页图  pages/w23_22/qp08.png  pages/w23_22/ms07.png
+
+────────────────────────────────────────────────────────────────────
+w23_22/Q3(b)(ii)  |  9701/22 O/N 2023 Q3(b)(ii)  |  2 分
+考纲  5.2
+考法  按焓循环9+3×(−1281)−4×(−972)得正54
+
+[共用条件 · QP 8]
+3 Phosphoric(V) acid, H₃PO₄, is used in both inorganic and organic reactions.
+(b) H₃PO₄ is also formed in the process shown in reaction 1.
+reaction 1 4H₃PO₃ 3H₃PO₄ + PH₃
+Table 3.1 shows some relevant thermodynamic data.
+Table 3.1
+compound enthalpy change of formation,
+ΔHf / kJ mol⁻¹
+H₃PO₃ –972
+H₃PO₄ –1281
+PH₃ +9
+
+[QP 9]
+(ii) Use the data in Table 3.1 to calculate the enthalpy change, ΔH r , of reaction 1.
+ΔH r = … kJ mol⁻¹
+[2]
+
+[P2 评分标准 · MS 7]
+3(b)(ii) ΔHf = +9 + 3(–1281) – 4(–972) = (+)54 (kJ mol⁻¹) (1) 〔2〕
+Any two from (1):
+• use correct stoichiometry for all three values
+• use correct expression regardless of stoichiometry for all three values
+• calculated correctly
+
+页图  pages/w23_22/qp08.png  pages/w23_22/qp09.png  pages/w23_22/ms07.png
+
+────────────────────────────────────────────────────────────────────
+w23_22/Q3(b)(iii)  |  9701/22 O/N 2023 Q3(b)(iii)  |  2 分
+考纲  6.1
+考法  亚磷酸歧化标磷氧化数变化
+
+[共用条件 · QP 8]
+3 Phosphoric(V) acid, H₃PO₄, is used in both inorganic and organic reactions.
+(b) H₃PO₄ is also formed in the process shown in reaction 1.
+reaction 1 4H₃PO₃ 3H₃PO₄ + PH₃
+Table 3.1 shows some relevant thermodynamic data.
+Table 3.1
+compound enthalpy change of formation,
+ΔHf / kJ mol⁻¹
+H₃PO₃ –972
+H₃PO₄ –1281
+PH₃ +9
+
+[QP 9]
+(iii) Explain why reaction 1 is a disproportionation reaction.
+Explain your reasoning with reference to relevant oxidation numbers.
+… [2]
+
+[P2 评分标准 · MS 7]
+3(b)(iii) P (in H3PO3) is (both) oxidised and reduced (simultaneously) 〔1〕
+P (is oxidised) from (+)3 / (+)III → (+)5 / (+)V AND (reduced to) –3 / –III 〔1〕
+
+页图  pages/w23_22/qp08.png  pages/w23_22/qp09.png  pages/w23_22/ms07.png
+
+────────────────────────────────────────────────────────────────────
+w23_22/Q3(c)(i)  |  9701/22 O/N 2023 Q3(c)(i)  |  1 分
+考纲  14.2
+考法  丙烯磷酸催化水合所需A为水蒸气
+
+[共用条件 · QP 8, 10]
+3 Phosphoric(V) acid, H₃PO₄, is used in both inorganic and organic reactions.
+(c) Fig. 3.1 shows a reaction scheme that involves H₃PO₄ in several reactions.
+reaction 2 OH oxidation O
+A and H₃PO₄
+KBr and H₃PO₄
+reaction 3
+CH₃COOH
+B
+and H₃PO₄
+O
+O
+Fig. 3.1
+
+[QP 10]
+(i) Identify A, which reacts with propene in the presence of H₃PO₄ in reaction 2.
+… [1]
+
+[P2 评分标准 · MS 7]
+3(c)(i) H2O / steam 〔1〕
+
+页图  pages/w23_22/qp08.png  pages/w23_22/qp10.png  pages/w23_22/ms07.png
+
+────────────────────────────────────────────────────────────────────
+w23_22/Q3(c)(ii)  |  9701/22 O/N 2023 Q3(c)(ii)  |  1 分
+考纲  16.1
+考法  将仲醇羟基换成溴，产物画CH₃CHBrCH₃
+
+[共用条件 · QP 8, 10]
+3 Phosphoric(V) acid, H₃PO₄, is used in both inorganic and organic reactions.
+(c) Fig. 3.1 shows a reaction scheme that involves H₃PO₄ in several reactions.
+reaction 2 OH oxidation O
+A and H₃PO₄
+KBr and H₃PO₄
+reaction 3
+CH₃COOH
+B
+and H₃PO₄
+O
+O
+Fig. 3.1
+
+[QP 10]
+(ii) Draw the structure of B.
+[1]
+
+[P2 评分标准 · MS 7]
+3(c)(ii) 〔1〕
+[答案为图示，见下方 MS 页图。]
+
+页图  pages/w23_22/qp08.png  pages/w23_22/qp10.png  pages/w23_22/ms07.png
+
+────────────────────────────────────────────────────────────────────
+w23_22/Q3(c)(iii)  |  9701/22 O/N 2023 Q3(c)(iii)  |  1 分
+考纲  18.2
+考法  乙酸与醇生成酯为缩合
+
+[共用条件 · QP 8, 10]
+3 Phosphoric(V) acid, H₃PO₄, is used in both inorganic and organic reactions.
+(c) Fig. 3.1 shows a reaction scheme that involves H₃PO₄ in several reactions.
+reaction 2 OH oxidation O
+A and H₃PO₄
+KBr and H₃PO₄
+reaction 3
+CH₃COOH
+B
+and H₃PO₄
+O
+O
+Fig. 3.1
+
+[QP 10]
+(iii) Name the type of reaction that occurs in reaction 3.
+… [1]
+
+[P2 评分标准 · MS 7]
+3(c)(iii) condensation 〔1〕
+
+页图  pages/w23_22/qp08.png  pages/w23_22/qp10.png  pages/w23_22/ms07.png
+
+────────────────────────────────────────────────────────────────────
+w23_22/Q3(c)(iv)  |  9701/22 O/N 2023 Q3(c)(iv)  |  2 分
+考纲  22.1
+考法  酸变酯以羰基峰位移动追踪
+
+[共用条件 · QP 8, 10]
+3 Phosphoric(V) acid, H₃PO₄, is used in both inorganic and organic reactions.
+(c) Fig. 3.1 shows a reaction scheme that involves H₃PO₄ in several reactions.
+reaction 2 OH oxidation O
+A and H₃PO₄
+KBr and H₃PO₄
+reaction 3
+CH₃COOH
+B
+and H₃PO₄
+O
+O
+Fig. 3.1
+
+[QP 11]
+(iv) Reaction 3 is monitored using infrared spectroscopy. It is not possible to use the O—H
+absorption frequency to monitor the reaction.
+Use Table 3.2 to identify a suitable bond whose absorption frequency can be used to
+monitor the progress of reaction 3.
+State the change you would see in the infrared spectrum during reaction 3.
+bond …
+change in infrared spectrum …
+[2]
+Table 3.2
+characteristic infrared absorption range
+bond functional groups containing the bond (in wavenumbers)/cm⁻¹
+C–O hydroxy, ester 1040–1300
+C=C aromatic compound, alkene 1500–1680
+C=O amide 1640–1690
+carbonyl, carboxyl 1670–1740
+ester 1710–1750
+C–H alkane 2850–2950
+
+[P2 评分标准 · MS 7]
+3(c)(iv) C=O 〔1〕
+absorption changes to frequency / wavenumber / from 1670–1740 to 1710–1750 cm⁻¹ 〔1〕
+
+页图  pages/w23_22/qp08.png  pages/w23_22/qp10.png  pages/w23_22/qp11.png  pages/w23_22/ms07.png
+
+────────────────────────────────────────────────────────────────────
+w23_22/Q3(d)(i)  |  9701/22 O/N 2023 Q3(d)(i)  |  1 分
+考纲  18.2
+考法  类推磷酸与甲醇三次酯化
+
+[共用条件 · QP 8, 12]
+3 Phosphoric(V) acid, H₃PO₄, is used in both inorganic and organic reactions.
+(d) H₃PO₄ also reacts with alcohols to form organophosphates.
+Organophosphates are compounds similar to esters. They have the general structure shown
+in Fig. 3.2.
+O
+R P R
+O O O
+R
+R = alkyl group
+Fig. 3.2
+
+[QP 12]
+(i) Complete the equation to suggest the products of the reaction of H₃PO₄ with methanol,
+CH₃OH.
+H₃PO₄ + 3CH₃OH … [1]
+
+[P2 评分标准 · MS 7]
+3(d)(i) H3PO4 + 3CH3OH → (CH3O)3PO + 3H2O 〔1〕
+
+页图  pages/w23_22/qp08.png  pages/w23_22/qp12.png  pages/w23_22/ms07.png
+
+────────────────────────────────────────────────────────────────────
+w23_22/Q3(d)(ii)  |  9701/22 O/N 2023 Q3(d)(ii)  |  3 分
+考纲  22.2
+考法  邻峰强度推六碳磷酸酯分子式
+
+[共用条件 · QP 8, 12]
+3 Phosphoric(V) acid, H₃PO₄, is used in both inorganic and organic reactions.
+(d) H₃PO₄ also reacts with alcohols to form organophosphates.
+Organophosphates are compounds similar to esters. They have the general structure shown
+in Fig. 3.2.
+O
+R P R
+O O O
+R
+R = alkyl group
+Fig. 3.2
+
+[QP 12]
+(ii) Compound T is a simple organophosphate.
+The mass spectrum of T shows a molecular ion peak at m / e = 182. This peak has a
+relative intensity of 12.7.
+The relative intensity of the M +1 peak is 0.84.
+Deduce the number of carbon atoms in T.
+Hence suggest the molecular formula of T.
+Assume that phosphorus and oxygen exist as single isotopes.
+Show your working.
+number of carbon atoms in T = …
+molecular formula of T = …
+[3]
+
+[P2 评分标准 · MS 8]
+3(d)(ii) 0.84 100 〔1〕
+× (= 6.013)
+12.7 1.1
+no. of carbon atoms = 6 〔1〕
+molecular formula = C6H15O4P 〔1〕
+
+页图  pages/w23_22/qp08.png  pages/w23_22/qp12.png  pages/w23_22/ms08.png
+
+────────────────────────────────────────────────────────────────────
+w23_22/Q4(a)(i)  |  9701/22 O/N 2023 Q4(a)(i)  |  1 分
+考纲  13.4
+考法  乳酸中心碳接四种基团，镜像不能重合
+
+[共用条件 · QP 13]
+4 Lactic acid, CH₃CH(OH)COOH, and pyruvic acid, CH₃COCOOH, both contain two functional
+groups.
+lactic acid pyruvic acid
+H
+O H₃C O
+H₃C C C C C
+O H O O H
+O
+H
+Fig. 4.1
+
+[QP 13]
+(a) (i) Explain why lactic acid exists as optical isomers.
+… [1]
+
+[P2 评分标准 · MS 8]
+4(a)(i) (it has molecules that) contain a chiral carbon / centre OR are non-superimposable mirror images 〔1〕
+
+页图  pages/w23_22/qp13.png  pages/w23_22/ms08.png
+
+────────────────────────────────────────────────────────────────────
+w23_22/Q4(a)(ii)  |  9701/22 O/N 2023 Q4(a)(ii)  |  1 分
+考纲  13.1
+考法  羧碳从一编号，乳酸命名2-羟基丙酸
+
+[共用条件 · QP 13]
+4 Lactic acid, CH₃CH(OH)COOH, and pyruvic acid, CH₃COCOOH, both contain two functional
+groups.
+lactic acid pyruvic acid
+H
+O H₃C O
+H₃C C C C C
+O H O O H
+O
+H
+Fig. 4.1
+
+[QP 13]
+(ii) Give the systematic name of lactic acid.
+… [1]
+
+[P2 评分标准 · MS 8]
+4(a)(ii) 2-hydroxypropanoic acid 〔1〕
+
+页图  pages/w23_22/qp13.png  pages/w23_22/ms08.png
+
+────────────────────────────────────────────────────────────────────
+w23_22/Q4(a)(iii)  |  9701/22 O/N 2023 Q4(a)(iii)  |  3 分
+考纲  3.6
+考法  乳酸分子间氢键虚线及部分电荷
+
+[共用条件 · QP 13]
+4 Lactic acid, CH₃CH(OH)COOH, and pyruvic acid, CH₃COCOOH, both contain two functional
+groups.
+lactic acid pyruvic acid
+H
+O H₃C O
+H₃C C C C C
+O H O O H
+O
+H
+Fig. 4.1
+
+[QP 13]
+(iii) Lactic acid forms hydrogen bonds with water.
+Complete Fig. 4.2 to show the formation of a hydrogen bond between one molecule of
+lactic acid and one molecule of water.
+Label the hydrogen bond. Show any relevant dipoles and lone pairs of electrons.
+H
+O
+H₃C C C
+O H
+O
+H
+Fig. 4.2
+[3]
+
+[P2 评分标准 · MS 8]
+4(a)(iii) dashed (or distinctly labelled) bond between O and H in different molecules of H-O-H and propanoic acid 〔1〕
+correct sequence of three partial charges over the H-bond 〔1〕
+Hδ+ Oδ–—Hδ+
+OR Oδ– Hδ+—Oδ–
+lone pair on O in line with H-bond 〔1〕
+
+页图  pages/w23_22/qp13.png  pages/w23_22/ms08.png
+
+────────────────────────────────────────────────────────────────────
+w23_22/Q4(b)(i)  |  9701/22 O/N 2023 Q4(b)(i)  |  3 分
+考纲  14.2
+考法  双键进攻极化溴分子机理
+
+[共用条件 · QP 13, 14]
+4 Lactic acid, CH₃CH(OH)COOH, and pyruvic acid, CH₃COCOOH, both contain two functional
+groups.
+lactic acid pyruvic acid
+H
+O H₃C O
+H₃C C C C C
+O H O O H
+O
+H
+Fig. 4.1
+(b) Two possible syntheses of pyruvic acid are shown in Fig. 4.3 and Fig. 4.4.
+Each synthesis has a total of three steps.
+propene Br₂ Br [O] pyruvic acid
+Br CH COCOOH
+first step second step third step 3
+Fig. 4.3
+ethanal lactic acid [O] pyruvic acid
+first step second step CH₃CH(OH)COOH third step CH₃COCOOH
+O
+Fig. 4.4
+
+[QP 14]
+(i) Complete the diagram in Fig. 4.5 to show the mechanism for the reaction of propene
+with Br₂.
+Include charges, dipoles, lone pairs of electrons and curly arrows, as appropriate.
+Br
+Br
+Br
+Br
+Fig. 4.5
+[3]
+
+[P2 评分标准 · MS 8]
+4(b)(i) 〔1〕
+curly arrow from C=C bond to Brδ+ AND curly arrow from Brδ+—Brδ– bond to Brδ– AND Br δ+ closest to the double bond
+correct intermediate 〔1〕
+curly arrow from lone pair on Br⁻ to C⁽⁺⁾ of the intermediate 〔1〕
+
+页图  pages/w23_22/qp13.png  pages/w23_22/qp14.png  pages/w23_22/ms08.png
+
+────────────────────────────────────────────────────────────────────
+w23_22/Q4(b)(ii)  |  9701/22 O/N 2023 Q4(b)(ii)  |  1 分
+考纲  16.1
+考法  乳酸仲羟基氧化成酮酸
+
+[共用条件 · QP 13, 14]
+4 Lactic acid, CH₃CH(OH)COOH, and pyruvic acid, CH₃COCOOH, both contain two functional
+groups.
+lactic acid pyruvic acid
+H
+O H₃C O
+H₃C C C C C
+O H O O H
+O
+H
+Fig. 4.1
+(b) Two possible syntheses of pyruvic acid are shown in Fig. 4.3 and Fig. 4.4.
+Each synthesis has a total of three steps.
+propene Br₂ Br [O] pyruvic acid
+Br CH COCOOH
+first step second step third step 3
+Fig. 4.3
+ethanal lactic acid [O] pyruvic acid
+first step second step CH₃CH(OH)COOH third step CH₃COCOOH
+O
+Fig. 4.4
+
+[QP 14]
+(ii) Write an equation for the oxidation of lactic acid to pyruvic acid, the third step of Fig. 4.4.
+Use [O] to represent one atom of oxygen from an oxidising agent.
+CH₃CH(OH)COOH + … [1]
+
+[P2 评分标准 · MS 8]
+4(b)(ii) CH3CH(OH)COOH + [O] → CH3COCOOH + H2O 〔1〕
+
+页图  pages/w23_22/qp13.png  pages/w23_22/qp14.png  pages/w23_22/ms08.png
+
+────────────────────────────────────────────────────────────────────
+w23_22/Q4(b)(iii)  |  9701/22 O/N 2023 Q4(b)(iii)  |  4 分
+考纲  21.1 · 19.2
+考法  乳酸合成路线中加氰与水解条件
+
+[共用条件 · QP 13, 14]
+4 Lactic acid, CH₃CH(OH)COOH, and pyruvic acid, CH₃COCOOH, both contain two functional
+groups.
+lactic acid pyruvic acid
+H
+O H₃C O
+H₃C C C C C
+O H O O H
+O
+H
+Fig. 4.1
+(b) Two possible syntheses of pyruvic acid are shown in Fig. 4.3 and Fig. 4.4.
+Each synthesis has a total of three steps.
+propene Br₂ Br [O] pyruvic acid
+Br CH COCOOH
+first step second step third step 3
+Fig. 4.3
+ethanal lactic acid [O] pyruvic acid
+first step second step CH₃CH(OH)COOH third step CH₃COCOOH
+O
+Fig. 4.4
+
+[QP 15]
+(iii) Complete Table 4.1 to give details of the reagents and conditions used in each of the two
+syntheses shown in Fig. 4.3 and Fig. 4.4.
+Table 4.1
+synthesis from propene synthesis from ethanal
+(shown in Fig. 4.3) (shown in Fig. 4.4)
+first step Br₂
+reagents and second step
+conditions used
+third step
+[4]
+
+[P2 评分标准 · MS 9]
+4(b)(iii) HCN&KCN OR NaCN with H2SO4 〔1〕
+NaOH(aq) (1) 〔2〕
+dilute / aq(ueous)HCl / H2SO4 (1)
+acidified K2Cr2O7 〔1〕
+
+页图  pages/w23_22/qp13.png  pages/w23_22/qp14.png  pages/w23_22/qp15.png  pages/w23_22/ms09.png

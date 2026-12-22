@@ -1,0 +1,852 @@
+9701/13 O/N 2025  |  P1  |  40 marks on QP
+QP  pdf/9701_w25_qp_13.pdf
+MS  pdf/9701_w25_ms_13.pdf
+题卷与 MS 由 PDF 文本层转写。结构式、弯箭头、上下标、分式、图谱及表格位置请核对页图。
+页码从 1 开始。页图路径相对索引根目录。〔数字〕为 MS 分值栏，题面分数保留原印刷值。
+
+────────────────────────────────────────────────────────────────────
+w25_13/Q1  |  9701/13 O/N 2025 Q1  |  1 分
+考纲  1.3
+考法  铝一价正离子失最外层单占电子
+同题  w25_11/Q1
+
+[QP 2]
+1 What is the electronic configuration for the particle ²⁷₁₃Al⁺?
+A 1s²2s²2p⁶3s¹3p¹
+B 1s²2s²2p⁶3s²
+C 1s²2s²2p⁶3s²3p²
+D 1s²2s²2p⁶3s²3p⁶3d⁷4s¹
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/w25_13/qp02.png  pages/w25_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w25_13/Q2  |  9701/13 O/N 2025 Q2  |  1 分
+考纲  1.4
+考法  第五至第十电离突跃定位磷硫氯
+同题  w25_11/Q2
+
+[QP 2]
+2 The data in the table gives the 5th to the 10th ionisation energies of three elements from Period 3
+of the Periodic Table.
+ionisation energy/kJmol⁻¹
+element
+5th 6th 7th 8th 9th 10th
+X 6274 21269 25398 29855 35868 40960
+Y 7012 8496 27107 31671 36579 43140
+Z 6542 9362 11018 33606 38601 43963
+What are the correct identities of these three elements?
+element X element Y element Z
+A Na Mg Al
+B Mg Al Si
+C P S Cl
+D S Cl Ar
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/w25_13/qp02.png  pages/w25_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w25_13/Q3  |  9701/13 O/N 2025 Q3  |  1 分
+考纲  2.2
+考法  氧原子数折算一点五摩尔再除下标
+同题  w25_11/Q3
+
+[QP 2]
+3 What contains 9.03 × 10²³ oxygen atoms?
+A 0.25mol aluminium oxide
+B 0.75mol sulfur dioxide
+C 1.5mol sulfur trioxide
+D 3.0mol water
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/w25_13/qp02.png  pages/w25_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w25_13/Q4  |  9701/13 O/N 2025 Q4  |  1 分
+考纲  2.4
+考法  甲烷水蒸气重整按系数算氢体积
+同题  w25_11/Q4
+
+[QP 2]
+4 Methane and steam react to produce hydrogen.
+CH4(g) + 2H2O(g) → CO2(g) + 4H2(g)
+0.80g of methane and 1.35g of steam react. One of the reactants is used up.
+Which volume of hydrogen, measured at room conditions, will be produced?
+A 1.80dm³ B 3.60dm³ C 4.80dm³ D 7.20dm³
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/w25_13/qp02.png  pages/w25_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w25_13/Q5  |  9701/13 O/N 2025 Q5  |  1 分
+考纲  3.3
+考法  钠钾金属键强弱比较离子半径
+同题  w25_11/Q5
+
+[QP 3]
+5 Which statement explains why sodium and potassium have different melting points?
+A The attraction between cations and delocalised electrons is stronger in sodium.
+B The attraction between cations and anions is stronger in sodium.
+C The attraction between atoms is stronger in sodium.
+D The attraction between nuclei and shared electron pairs is stronger in sodium.
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/w25_13/qp03.png  pages/w25_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w25_13/Q6  |  9701/13 O/N 2025 Q6  |  1 分
+考纲  3.4
+考法  氰化铵形成一配位键腈有两派键
+同题  w25_11/Q6
+
+[QP 3]
+6 NH3 and HCN react together to form NH4CN, an ionic compound.
+Which row states the number of coordinate bonds and the number of π bonds in one formula unit
+of NH4CN?
+number of number of
+coordinate bonds π bonds
+A 0 2
+B 1 2
+C 0 3
+D 1 3
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/w25_13/qp03.png  pages/w25_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w25_13/Q7  |  9701/13 O/N 2025 Q7  |  1 分
+考纲  5.1
+考法  乙酸中和放热因成键释能大于断键
+同题  w25_11/Q7
+
+[QP 3]
+7 When 1.0mol of ethanoic acid, CH3COOH, in aqueous solution is neutralised by an excess of
+aqueous sodium hydroxide, 55kJmol⁻¹ of energy is released.
+Which statement about this reaction is correct?
+A The reaction is exothermic because only bond breaking takes place.
+B The reaction is exothermic because only bond forming takes place.
+C The reaction is exothermic because more energy is given out in breaking bonds than is taken
+in to form bonds.
+D The reaction is exothermic because more energy is given out in forming bonds than is taken
+in to break bonds.
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/w25_13/qp03.png  pages/w25_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w25_13/Q8  |  9701/13 O/N 2025 Q8  |  1 分
+考纲  5.1
+考法  量热仅吸收部分能量须除以效率
+同题  w25_11/Q8
+
+[QP 3]
+8 In an experiment, 1.60g of a fuel is burnt. 45.0% of the energy released is absorbed by 200g of
+water. The temperature of the water rises from 18.0°C to 66.0°C.
+What is the total energy released per gram of fuel burnt?
+A 25100J B 55700J C 89200J D 143000J
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/w25_13/qp03.png  pages/w25_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w25_13/Q9  |  9701/13 O/N 2025 Q9  |  1 分
+考纲  6.1
+考法  亚硫酸根反应配平核对硫价变化
+同题  w25_11/Q9
+
+[QP 4]
+9 Sulfite ions, SO3²⁻, react separately with zinc and with manganese dioxide.
+a, b, c, d, w, x, y and z are all whole numbers.
+aSO3²⁻(aq) + bH2O(l) + Zn(s) → Zn²⁺(aq) + cOH⁻(aq) + dS2O4²⁻(aq)
+MnO2(s) + wSO3²⁻(aq) + xH⁺(aq) → Mn²⁺(aq) + yS2O6²⁻(aq) + zH2O(l)
+Which numbers are correct for a, b, w and x?
+a b w x
+A 1 2 2 4
+B 2 2 2 4
+C 1 2 4 2
+D 2 2 4 2
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/w25_13/qp04.png  pages/w25_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w25_13/Q10  |  9701/13 O/N 2025 Q10  |  1 分
+考纲  6.1
+考法  氢气作氧化剂时氢价降至负一
+同题  w25_11/Q10
+
+[QP 4]
+10 Which equation shows hydrogen acting as an oxidising agent?
+A H2 + 2K → 2K⁺H⁻
+B H2 + I2 → 2HI
+C H2 + Cu2S + ZnO → 2Cu + ZnS + H2O
+D 3H2 + N2 → 2NH3
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/w25_13/qp04.png  pages/w25_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w25_13/Q11  |  9701/13 O/N 2025 Q11  |  1 分
+考纲  4.1
+考法  氮气按双原子质量及绝对温度求压
+同题  w25_11/Q11
+
+[QP 4]
+11 1.00g of nitrogen gas is stored in a 2.00dm³ vessel at 40.0°C.
+What is the pressure in the vessel?
+A 5940Pa B 11900Pa C 46400Pa D 92900Pa
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/w25_13/qp04.png  pages/w25_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w25_13/Q12  |  9701/13 O/N 2025 Q12  |  1 分
+考纲  7.1
+考法  血红蛋白两浓度抵消余氧浓度负四次
+同题  w25_11/Q12
+
+[QP 4]
+12 One molecule of haemoglobin, Hb, can bind with four molecules of oxygen according to the
+equation shown.
+Hb(aq) + 4O2(aq) Hb(O2)4(aq)
+When the equilibrium concentration of O2 is 7.6 × 10⁻⁶moldm⁻³, the equilibrium concentrations of
+Hb and Hb(O2)4 are equal.
+What is the numerical value of Kc for this equilibrium?
+A 3.0 × 10²⁰ B 1.3 × 10⁵ C 7.6 × 10⁻⁶ D 3.3 × 10⁻²¹
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/w25_13/qp04.png  pages/w25_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w25_13/Q13  |  9701/13 O/N 2025 Q13  |  1 分
+考纲  7.2
+考法  等浓度盐酸氢氧化钡比较氢氧根倍数
+同题  w25_11/Q13
+
+[QP 5]
+13 Aqueous acid P and aqueous alkali Q have the same concentration.
+20cm³ of P is added to a conical flask.
+Q is slowly added to the flask and the volume of Q and the pH are recorded.
+The pH titration curve is shown.
+14
+12
+10
+8
+pH
+6
+4
+2
+0
+0 2 4 6 8 10 12 14 16 18 20 22 24 26 28 30
+volume of Q added/cm³
+Which row gives the identity of P and Q?
+P Q
+A HCl NaOH
+B H2SO4 NH3
+C HCl Ba(OH)2
+D CH3COOH Sr(OH)2
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/w25_13/qp05.png  pages/w25_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w25_13/Q14  |  9701/13 O/N 2025 Q14  |  1 分
+考纲  6.1
+考法  变色玻璃追踪银离子得电子还原
+同题  w25_11/Q14
+
+[QP 5]
+14 Photochromic glass, used for sunglasses, darkens when exposed to bright light and becomes
+more transparent again when the light is less bright. The darkness of the glass is due to the
+presence of silver atoms.
+The following reactions are involved.
+reaction 1 Ag⁺ + Cl⁻ Ag + Cl
+reaction 2 Cu⁺ + Cl → Cu²⁺ + Cl⁻
+reaction 3 Cu²⁺ + Ag → Cu⁺ + Ag⁺
+Which statement about these reactions is correct?
+A Cu⁺ and Cu²⁺ ions act as catalysts.
+B Cu⁺ ions act as an oxidising agent in reaction 2.
+C Reaction 3 increases the darkness of the glass.
+D Silver atoms are reduced in reaction 3.
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/w25_13/qp05.png  pages/w25_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w25_13/Q15  |  9701/13 O/N 2025 Q15  |  1 分
+考纲  7.1
+考法  甲醇乙酸酯化可逆平衡比较条件
+同题  w25_11/Q15
+
+[QP 6]
+15 The reversible reaction between methanol and ethanoic acid liquids is catalysed by adding a
+small volume of concentrated sulfuric acid.
+Two statements about this reaction are listed.
+1 The sulfuric acid is a homogeneous catalyst.
+2 The sulfuric acid lowers the activation energy of the reverse reaction.
+Which statements are correct?
+A both 1 and 2
+B 1 only
+C 2 only
+D neither 1 nor 2
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/w25_13/qp06.png  pages/w25_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w25_13/Q16  |  9701/13 O/N 2025 Q16  |  1 分
+考纲  9.1
+考法  原子成离子后半径增大辨非金属
+同题  w25_11/Q16
+
+[QP 6]
+16 The atomic radii and ionic radii for three elements in Period 3 are shown.
+atomic radius/nm ionic radius/nm
+element X 0.118 0.053
+element Y 0.099 0.180
+element Z 0.160 0.072
+Using this data, which statement is correct?
+A Element X has lower electrical conductivity than element Y.
+B Element Y has a higher melting point than element X.
+C Element Y and element Z react to form an ionic compound.
+D Element Z forms ionic compounds by gaining electrons.
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/w25_13/qp06.png  pages/w25_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w25_13/Q17  |  9701/13 O/N 2025 Q17  |  1 分
+考纲  9.2
+考法  氧化铝氧化钠金属与产物系数均二比一
+同题  w25_11/Q17
+
+[QP 6]
+17 Three equations are listed. x, y and z are all whole numbers.
+1 xAl + yO2 → zAl2O3
+2 xMg + yO2 → zMgO
+3 xNa + yO2 → zNa2O
+Which equations can be balanced if x = 4 and z = 2?
+A 1 and 3 B 1 only C 2 only D 3 only
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/w25_13/qp06.png  pages/w25_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w25_13/Q18  |  9701/13 O/N 2025 Q18  |  1 分
+考纲  4.2
+考法  五氧化二磷为简单分子结构
+同题  w25_11/Q18
+
+[QP 6]
+18 Which oxide has a simple structure rather than a giant structure?
+A MgO B Al2O3 C SiO2 D P4O10
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/w25_13/qp06.png  pages/w25_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w25_13/Q19  |  9701/13 O/N 2025 Q19  |  1 分
+考纲  10.1
+考法  外推镭与水反应比钡更快
+同题  w25_11/Q19
+
+[QP 7]
+19 The trends seen in Group 2 can be used to predict the properties of radium and its compounds.
+Which statement is correct?
+A Radium has the highest second ionisation energy of the elements in Group 2.
+B Radium hydroxide is the least soluble of the hydroxides of the elements in Group 2.
+C Radium carbonate has the lowest thermal stability of the carbonates of the elements in
+Group 2.
+D Radium reacts faster with water than the other elements in Group 2.
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/w25_13/qp07.png  pages/w25_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w25_13/Q20  |  9701/13 O/N 2025 Q20  |  1 分
+考纲  10.1
+考法  等质量四盐热解硝酸钙产气最多
+同题  w25_11/Q20
+
+[QP 7]
+20 Equal masses of CaCO3, Ca(NO3)2, BaCO3 and Ba(NO3)2 are thermally decomposed. The
+volume of gas produced in each experiment is measured under the same conditions.
+Which compound will produce the greatest volume of gas?
+A CaCO3 B Ca(NO3)2 C BaCO3 D Ba(NO3)2
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/w25_13/qp07.png  pages/w25_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w25_13/Q21  |  9701/13 O/N 2025 Q21  |  1 分
+考纲  11.3
+考法  浓硫酸可氧化溴离子及碘离子
+同题  w25_11/Q21
+
+[QP 7]
+21 Equation 1 and equation 2 show two different reactions of halide ion Q⁻ with concentrated
+sulfuric acid.
+equation 1 H2SO4 + Q⁻ → HSO4⁻ + HQ
+equation 2 H2SO4 + 2Q⁻ + 2H⁺ → SO2 + Q2 + 2H2O
+What is Q?
+A Cl⁻ or Br⁻ B Br⁻ or I⁻ C Cl⁻ only D I⁻ only
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/w25_13/qp07.png  pages/w25_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w25_13/Q22  |  9701/13 O/N 2025 Q22  |  1 分
+考纲  11.2
+考法  碘不能置换活性更高的卤素
+同题  w25_11/Q22
+
+[QP 7]
+22 What happens when iodine solution is added to a solution of sodium bromide?
+A A reaction occurs without changes in oxidation state.
+B Bromide ions are oxidised; iodine atoms are reduced.
+C Bromide ions are reduced; iodine atoms are oxidised.
+D No reaction occurs.
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/w25_13/qp07.png  pages/w25_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w25_13/Q23  |  9701/13 O/N 2025 Q23  |  1 分
+考纲  12.1
+考法  氮气三键稳定及光化学烟雾成因
+同题  w25_11/Q23
+
+[QP 7]
+23 Which statement is correct?
+A Nitrogen is unreactive due to the absence of lone pairs in the molecule.
+B Aqueous ammonia contains both NH3(aq) and NH4⁺(aq). The NH4⁺(aq) ion is a
+Brønsted–Lowry acid.
+C High temperatures are needed to supply the energy to break the strong double bonds in
+nitrogen molecules when they react.
+D Atmospheric SO2 reacts with unburnt hydrocarbons to form a component of photochemical
+smog.
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/w25_13/qp07.png  pages/w25_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w25_13/Q24  |  9701/13 O/N 2025 Q24  |  1 分
+考纲  12.1
+考法  干氨与氯化氢质子转移成铵盐
+同题  w25_11/Q24
+
+[QP 8]
+24 When dry ammonia and hydrogen chloride gases are mixed, a solid white ionic compound is
+formed.
+Two statements are listed.
+1 The formation of the ionic compound is a redox reaction.
+2 During the formation of the ionic compound, the H–N–H bond angle increases.
+Which statements are correct?
+A both 1 and 2
+B 1 only
+C 2 only
+D neither 1 nor 2
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/w25_13/qp08.png  pages/w25_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w25_13/Q25  |  9701/13 O/N 2025 Q25  |  1 分
+考纲  13.4 · 13.1
+考法  醛酮官能团异构且支链处均有手性
+同题  w25_11/Q25
+
+[QP 8]
+25 The diagrams show skeletal formulas of some isomers of C6H12O.
+O
+O
+1 2
+O
+O
+3 4
+Which statement is correct?
+A 1 and 3 are chain isomers of each other and positional isomers of each other.
+B 2 and 3 are functional group isomers of each other and both have a chiral centre.
+C 1 and 4 are functional group isomers of each other and both have a chiral centre.
+D 2 and 4 are positional isomers of each other and functional group isomers of each other.
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/w25_13/qp08.png  pages/w25_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w25_13/Q26  |  9701/13 O/N 2025 Q26  |  1 分
+考纲  13.4
+考法  孕酮睾酮均含酮且手性碳数相等
+同题  w25_11/Q26
+
+[QP 9]
+26 The skeletal formulas of two compounds are shown.
+progesterone testosterone
+O
+OH
+O O
+Which statements about progesterone and testosterone are correct?
+A They both contain a ketone group, and they both have geometrical isomers due to the C=C
+bond.
+B They have the same molecular formula, and they both have geometrical isomers.
+C They have the same number of chiral carbons, and they have the same molecular formula.
+D They have the same number of chiral carbons, and they both contain a ketone group.
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/w25_13/qp09.png  pages/w25_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w25_13/Q27  |  9701/13 O/N 2025 Q27  |  1 分
+考纲  14.2
+考法  丙烯加溴化氢优先形成仲碳正离子
+同题  w25_11/Q27
+
+[QP 9]
+27 Which intermediate ion forms in the greatest amount during the addition of HBr to propene?
+A CH3CH⁺CH3
+B CH3CH2CH2⁺
+C CH3CH⁻CH2Br
+D CH3CHBrCH2⁻
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/w25_13/qp09.png  pages/w25_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w25_13/Q28  |  9701/13 O/N 2025 Q28  |  1 分
+考纲  14.1
+考法  溴代链传递与两自由基偶合终止辨别
+同题  w25_11/Q28
+
+[QP 9]
+28 Two hydrocarbons, R–CH3 and R'–CH3, react separately with bromine in the presence of
+ultraviolet light. One of these hydrocarbons is unsaturated.
+In each case, free radical substitution reactions occur.
+R is CH3CHC(CH3).
+R' is CH3CH(CH3)CH2.
+Which row is correct?
+a propagation stage for a termination stage for
+the saturated hydrocarbon the unsaturated hydrocarbon
+A R–CH2• + Br• → R–CH2Br R'–CH2• + Br• → R'–CH2Br
+B R–CH2• + Br2 → R–CH2Br + Br• R'–CH2• + Br2 → R'–CH2Br + Br•
+C R'–CH3 + Br• → R'–CH2• + HBr 2R–CH2• → R–CH2CH2–R
+D 2R'–CH2• → R'–CH2CH2–R' R–CH3 + Br• → R–CH2• + HBr
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/w25_13/qp09.png  pages/w25_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+w25_13/Q29  |  9701/13 O/N 2025 Q29  |  1 分
+考纲  14.1
+考法  汽油机尾气各污染物及催化转化
+同题  w25_11/Q29
+
+[QP 10]
+29 The fumes from the exhausts of petrol-burning cars contain the following pollutants.
+1 unburnt hydrocarbons
+2 nitrogen dioxide
+3 carbon monoxide
+Which pollutants are removed by oxidation in a catalytic converter?
+A 1, 2 and 3 B 1 and 2 only C 1 and 3 only D 2 and 3 only
+
+[P1 官方答案 · MS 3]
+C
+
+页图  pages/w25_13/qp10.png  pages/w25_13/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w25_13/Q30  |  9701/13 O/N 2025 Q30  |  1 分
+考纲  15.1 · 11.3
+考法  碳碘键先水解析黄银盐保留碳氯键
+同题  w25_11/Q30
+
+[QP 11]
+30 Compound X, C7H11ICl2, is dissolved in ethanol and the solution mixed with warm aqueous
+silver nitrate.
+A precipitate is seen immediately.
+compound X
+CH₂Cl
+Cl
+I
+What is the colour of this precipitate and what is the structural formula of the first organic
+product?
+colour of structural formula of
+the precipitate the first organic product
+CH₂Cl
+HO
+A cream
+OH
+CH₂OH
+HO
+B cream
+OH
+CH₂OH
+HO
+C white
+I
+CH₂Cl
+Cl
+D yellow
+OH
+
+[P1 官方答案 · MS 3]
+D
+
+页图  pages/w25_13/qp11.png  pages/w25_13/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w25_13/Q31  |  9701/13 O/N 2025 Q31  |  1 分
+考纲  15.1
+考法  两端溴双消去成丁二烯质量五十四
+同题  w25_11/Q31
+
+[QP 11]
+31 1,4-dibromobutane reacts with an excess of ethanolic sodium hydroxide until no further reaction
+takes place.
+What is the relative formula mass of the major organic product?
+A 54 B 56 C 74 D 90
+
+[P1 官方答案 · MS 3]
+A
+
+页图  pages/w25_13/qp11.png  pages/w25_13/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w25_13/Q32  |  9701/13 O/N 2025 Q32  |  1 分
+考纲  20.1
+考法  共聚链拆出甲基丙烯和丙烯
+同题  w25_11/Q32
+
+[QP 12]
+32 A small section of a polymer produced from two monomers is shown.
+–CH2–C(CH3)2–CH(CH3)–CH2–
+What are the two monomers?
+A but-1-ene and propene
+B but-2-ene and propene
+C ethene and pent-2-ene
+D methylpropene and propene
+
+[P1 官方答案 · MS 3]
+D
+
+页图  pages/w25_13/qp12.png  pages/w25_13/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w25_13/Q33  |  9701/13 O/N 2025 Q33  |  1 分
+考纲  16.1 · 17.1
+考法  两醛一仲醇共耗三个氧生成一水
+同题  w25_11/Q33
+
+[QP 12]
+33 The balanced equation for the reaction of X with an excess of acidified K2Cr2O7 is shown.
+X + 3[O] → Y + H2O
+Compound Y is the only organic product of the reaction.
+Which compound is X?
+A B
+H H O H H OH
+O C C C H HO C C C H
+CH H H₂C H
+HO CH₃ OH
+C D
+H H OH H H O
+HO C C C H O C C C H
+H OH H C
+O H
+
+[P1 官方答案 · MS 3]
+A
+
+页图  pages/w25_13/qp12.png  pages/w25_13/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w25_13/Q34  |  9701/13 O/N 2025 Q34  |  1 分
+考纲  19.2
+考法  丙腈碱性回流得丙酸钠
+同题  w25_11/Q34
+
+[QP 12]
+34 Three mixtures are heated under reflux.
+Which mixtures will produce sodium propanoate as one product?
+1 CH3CH2CHO + NaBH4(aq)
+2 CH3CH2CH2OH + Na(s)
+3 CH3CH2CN + NaOH(aq)
+A 1, 2 and 3 B 1 and 2 only C 2 and 3 only D 3 only
+
+[P1 官方答案 · MS 3]
+D
+
+页图  pages/w25_13/qp12.png  pages/w25_13/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w25_13/Q35  |  9701/13 O/N 2025 Q35  |  1 分
+考纲  18.2
+考法  乙酸丙酯碱解得丙醇及乙酸盐
+同题  w25_11/Q35
+
+[QP 13]
+35 Which compound is a product of the hydrolysis of CH3CO2CH2C2H5 using aqueous
+sodium hydroxide?
+A CH3CO2⁻Na⁺
+B CH3CO2H
+C C2H5CH2O⁻Na⁺
+D C2H5CH2CO2⁻Na⁺
+
+[P1 官方答案 · MS 3]
+A
+
+页图  pages/w25_13/qp13.png  pages/w25_13/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w25_13/Q36  |  9701/13 O/N 2025 Q36  |  1 分
+考纲  17.1 · 19.2
+考法  丙醛加氰化氢生成四碳氰醇
+同题  w25_11/Q36
+
+[QP 13]
+36 Compound Q reacts when heated with HCN in the presence of a catalyst to produce
+compound R.
+Molecules of compound R each contain four carbon atoms.
+What is compound Q?
+A B C D
+O
+H
+OH
+O Cl O
+
+[P1 官方答案 · MS 3]
+D
+
+页图  pages/w25_13/qp13.png  pages/w25_13/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w25_13/Q37  |  9701/13 O/N 2025 Q37  |  1 分
+考纲  18.1
+考法  乙酸与镁放氢与碳酸盐放二氧化碳
+同题  w25_11/Q37
+
+[QP 13]
+37 The table shows the reagents and products of three reactions.
+reagents products
+1 ethanoic acid + Na2CO3 CH3CO2Na + H2O + CO2
+2 ethanoic acid + Mg (CH3CO2)2Mg + H2O
+3 ethanoic acid + CH3OH CH3CO2CH3 + H2O
+Which rows are correct?
+A 1, 2 and 3 B 1 and 2 only C 1 and 3 only D 2 and 3 only
+
+[P1 官方答案 · MS 3]
+C
+
+页图  pages/w25_13/qp13.png  pages/w25_13/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w25_13/Q38  |  9701/13 O/N 2025 Q38  |  1 分
+考纲  17.1 · 13.4
+考法  四碳以内醛酮中乙醛丙酮和丁酮都给碘仿
+同题  w25_11/Q38
+
+[QP 13]
+38 Seven aldehydes and ketones
+● contain only one oxygen atom per molecule
+● have four or fewer carbon atoms in their structures.
+Alkaline I2(aq) is added to each of these carbonyl compounds separately.
+How many of these carbonyl compounds produce a yellow precipitate with alkaline I2(aq)?
+A 1 B 2 C 3 D 4
+
+[P1 官方答案 · MS 3]
+C
+
+页图  pages/w25_13/qp13.png  pages/w25_13/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w25_13/Q39  |  9701/13 O/N 2025 Q39  |  1 分
+考纲  2.4 · 16.1 · 17.1
+考法  燃烧耗氧量结合抗氧化筛叔醇和酮
+同题  w25_11/Q39
+
+[QP 14]
+39 Some properties of compound X are listed.
+● 1.0mol X reacts with exactly 8.5mol oxygen when completely combusted.
+● X does not react when heated with acidified KMnO4.
+What are the possible identities of X?
+OH HO O
+OH
+1 2 3 4
+A 1 and 3 B 2 and 4 C 3 only D 4 only
+
+[P1 官方答案 · MS 3]
+B
+
+页图  pages/w25_13/qp14.png  pages/w25_13/ms03.png
+
+────────────────────────────────────────────────────────────────────
+w25_13/Q40  |  9701/13 O/N 2025 Q40  |  1 分
+考纲  22.2
+考法  镁三同位素按丰度求平均原子量
+同题  w25_11/Q40
+
+[QP 14]
+40 A sample of magnesium contains the isotopes ²⁴Mg, ²⁵Mg and ²⁶Mg only.
+The percentage abundance of ²⁵Mg and ²⁶Mg is the same.
+The relative atomic mass of magnesium in the sample is 24.3.
+What is the percentage abundance of ²⁴Mg?
+A 10% B 20% C 60% D 80%
+
+[P1 官方答案 · MS 3]
+D
+
+页图  pages/w25_13/qp14.png  pages/w25_13/ms03.png

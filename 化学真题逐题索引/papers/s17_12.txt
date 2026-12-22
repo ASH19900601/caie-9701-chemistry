@@ -1,0 +1,808 @@
+9701/12 M/J 2017  |  P1  |  40 marks on QP
+QP  pdf/9701_s17_qp_12.pdf
+MS  pdf/9701_s17_ms_12.pdf
+题卷与 MS 由 PDF 文本层转写。结构式、弯箭头、上下标、分式、图谱及表格位置请核对页图。
+页码从 1 开始。页图路径相对索引根目录。〔数字〕为 MS 分值栏，题面分数保留原印刷值。
+
+────────────────────────────────────────────────────────────────────
+s17_12/Q1  |  9701/12 M/J 2017 Q1  |  1 分
+考纲  1.1
+考法  钠离子质子中子和电子数各异
+
+[QP 2]
+1 In which species are the numbers of protons, neutrons and electrons all different?
+19 − 23 + 31 32 2 −
+A ₉F B ₁₁Na C ₁₅P D ₁₆S
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s17_12/qp02.png  pages/s17_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s17_12/Q2  |  9701/12 M/J 2017 Q2  |  1 分
+考纲  2.2
+考法  二氧化硫每摩尔含两摩尔氧原子
+
+[QP 2]
+2 Which would contain 9.03 × 10²³ oxygen atoms?
+A 0.25mol aluminium oxide
+B 0.75mol sulfur dioxide
+C 1.5mol sulfur trioxide
+D 3.0mol water
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s17_12/qp02.png  pages/s17_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s17_12/Q3  |  9701/12 M/J 2017 Q3  |  1 分
+考纲  2.3
+考法  烟火中铝与硝酸钡反应按氧氮配平
+
+[QP 2]
+3 In some fireworks there is a reaction between powdered aluminium and powdered barium nitrate.
+Heat is evolved, an unreactive gas is produced, and all nitrogen atoms are reduced.
+What is the equation for this reaction?
+A 2Al + Ba(NO3)2 → Al2O3 + BaO + 2NO
+B 4Al + 4Ba(NO3)2 → 2Al2O3 + 4Ba(NO2)2 + O2
+C 10Al + 3Ba(NO3)2 → 5Al2O3 + 3BaO + 3N2
+D 10Al + 18Ba(NO3)2 → 10Al(NO3)3 + 18BaO + 3N2
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s17_12/qp02.png  pages/s17_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s17_12/Q4  |  9701/12 M/J 2017 Q4  |  1 分
+考纲  3.6
+考法  丁醇能形成分子间氢键沸点最高
+
+[QP 2]
+4 Which organic compound has the highest boiling point?
+A C(CH3)4
+B CH3CH2CH2CH2CH3
+C CH3COCH2CH3
+D CH3CH(OH)CH2CH3
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s17_12/qp02.png  pages/s17_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s17_12/Q5  |  9701/12 M/J 2017 Q5  |  1 分
+考纲  4.1
+考法  高温低压用状态方程推硫为单原子
+
+[QP 2]
+5 At a temperature of 2500K and a pressure of 1.00 × 10⁻⁴Pa a sample of 0.321g of sulfur vapour
+has a volume of 2.08 × 10⁶m³.
+What is the molecular formula of sulfur under these conditions?
+A S B S2 C S4 D S8
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s17_12/qp02.png  pages/s17_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s17_12/Q6  |  9701/12 M/J 2017 Q6  |  1 分
+考纲  13.3
+考法  乙烯加聚平面碳转四面体键角减小
+
+[QP 3]
+6 Which reaction involves a decrease in the bond angle at a carbon atom?
+A bromoethane refluxed with ethanolic sodium hydroxide
+B complete combustion of methane in air
+C ethanol heated with conc. H2SO4
+D polymerisation of ethene
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s17_12/qp03.png  pages/s17_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s17_12/Q7  |  9701/12 M/J 2017 Q7  |  1 分
+考纲  8.2
+考法  发动机制一氧化氮吸热路径标活化能
+
+[QP 3]
+7 In the high temperatures of car engines, nitrogen reacts with oxygen to give nitrogen monoxide.
+½ N2(g) + ½ O2(g) → NO(g) ∆Ho = +90kJmol⁻¹
+This reaction has activation energy Ea.
+Which reaction pathway diagram could correctly represent this reaction?
+A B
+Ea NO(g)
+Ea
+¹N (g) + O¹ (g) ¹N (g) + O¹ (g) ∆Ho
+energy ² 2 ² 2 energy ² 2 ² 2
+∆Ho
+NO(g)
+extent of reaction extent of reaction
+C D
+NO(g) NO(g)
+Ea Ea
+¹N (g) + O¹ (g) ∆Ho ¹N (g) + O¹ (g) ∆Ho
+energy ² 2 ² 2 energy ² 2 ² 2
+extent of reaction extent of reaction
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s17_12/qp03.png  pages/s17_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s17_12/Q8  |  9701/12 M/J 2017 Q8  |  1 分
+考纲  6.1
+考法  硫氧化物至硫化氢逐步追踪硫价态
+
+[QP 4]
+8 A reaction sequence is shown.
+1 2 3 4
+SO2 SO3 H2SO4 H2S SO2
+In each stage of this sequence the sulfur is oxidised, reduced or neither oxidised nor reduced.
+Which row is correct?
+1 2 3 4
+A neither oxidised reduced reduced
+B oxidised neither reduced reduced
+C oxidised neither reduced oxidised
+D oxidised oxidised reduced oxidised
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s17_12/qp04.png  pages/s17_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s17_12/Q9  |  9701/12 M/J 2017 Q9  |  1 分
+考纲  7.1
+考法  氢还原二氧化碳由平衡常数求一氧化碳分压
+
+[QP 4]
+9 Hydrogen and carbon dioxide gases are mixed at 800K. A reversible reaction takes place.
+H2(g) + CO2(g) H2O(g) + CO(g)
+At equilibrium, the partial pressures of H2 and CO2 are both 10.0kPa. Kp is 0.288 at 800K.
+What is the partial pressure of CO in the equilibrium mixture?
+A 5.37kPa B 18.6kPa C 28.8kPa D 347kPa
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s17_12/qp04.png  pages/s17_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s17_12/Q10  |  9701/12 M/J 2017 Q10  |  1 分
+考纲  7.1
+考法  接触法同温改变压强分压常数不变
+
+[QP 4]
+10 A reaction involved in the Contact process is shown.
+2SO2(g) + O2(g) 2SO3(g) ∆Ho = –197kJmol⁻¹
+The reaction is investigated at 200kPa and 700K and the value of the equilibrium constant, Kp, is
+found to be Y. The reaction is then investigated at 1000kPa and 700K and the value of Kp is
+found to be Z.
+Which statement comparing Y and Z is correct?
+A Y and Z are the same.
+B Y is greater than Z.
+C Z is 2.2 times greater than Y.
+D Z is 5.0 times greater than Y.
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s17_12/qp04.png  pages/s17_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s17_12/Q11  |  9701/12 M/J 2017 Q11  |  1 分
+考纲  8.3
+考法  烯烃加氢催化降低能垒不改能量分布
+
+[QP 5]
+11 The Boltzmann distribution for the hydrogenation of an alkene at a particular temperature in the
+absence of a catalyst is shown.
+proportion
+of molecules Ea
+with energy E
+00
+molecular energy E
+Which row correctly describes the effects of adding nickel to the reaction vessel?
+the shape of the activation energy, E
+Boltzmann distribution a
+A changes decreases
+B changes increases
+C does not change decreases
+D does not change increases
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s17_12/qp05.png  pages/s17_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s17_12/Q12  |  9701/12 M/J 2017 Q12  |  1 分
+考纲  9.1
+考法  镁失电子半径缩小硫得电子增大
+
+[QP 5]
+12 The elements magnesium and sulfur each form doubly charged ions.
+How do the atomic radii and ionic radii of these elements compare?
+atomic ionic atomic ionic
+radius radius radius radius
+A Mg > Mg²⁺ S > S²⁻
+B Mg > Mg²⁺ S < S²⁻
+C Mg < Mg²⁺ S > S²⁻
+D Mg < Mg²⁺ S < S²⁻
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s17_12/qp05.png  pages/s17_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s17_12/Q13  |  9701/12 M/J 2017 Q13  |  1 分
+考纲  9.1
+考法  钠至硅半径下降电负性上升
+
+[QP 6]
+13 Which graph correctly shows relative electronegativity plotted against relative atomic radius for
+the elements Na, Mg, Al and Si?
+A B
+Si
+Al Al
+electronegativity Mg electronegativity Mg
+Si Na Na
+atomic radius atomic radius
+C D
+Na Si
+Mg Al
+electronegativity Al electronegativity Mg
+Si Na
+atomic radius atomic radius
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s17_12/qp06.png  pages/s17_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s17_12/Q14  |  9701/12 M/J 2017 Q14  |  1 分
+考纲  10.1
+考法  镁至钡硫酸盐溶解度减小
+
+[QP 6]
+14 Trends are seen in the physical and chemical properties of the elements of Group 2 and their
+compounds.
+Which property shows a decrease from magnesium to barium?
+A the rate of the reaction between the element and dilute hydrochloric acid
+B the solubility of the hydroxides
+C the solubility of the sulfates
+D the temperature of decomposition of the carbonates
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s17_12/qp06.png  pages/s17_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s17_12/Q15  |  9701/12 M/J 2017 Q15  |  1 分
+考纲  10.1
+考法  氧化钙加水滤液通二氧化碳析白沉淀
+
+[QP 7]
+15 Calcium oxide is added to water and the resulting mixture is filtered.
+This filtrate is X.
+When carbon dioxide is bubbled through filtrate X, a white precipitate is formed.
+Which equation for this reaction of filtrate X with carbon dioxide is correct?
+A CaO + CO2 → CaCO3
+B Ca(OH)2 + CO2 → CaO + H2CO3
+C 2CaO + H2O + CO2 → CaCO3 + Ca(OH)2
+D Ca(OH)2 + CO2 → CaCO3 + H2O
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s17_12/qp07.png  pages/s17_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s17_12/Q16  |  9701/12 M/J 2017 Q16  |  1 分
+考纲  11.4
+考法  冷稀碱使氯歧化为负一和正一价
+
+[QP 7]
+16 Element X reacts with cold, dilute, aqueous sodium hydroxide to form two different
+chlorine-containing products, Y and Z.
+What are the oxidation states of chlorine in Y and Z?
+Y Z
+A 0 +1
+B 0 +5
+C –1 +1
+D –1 +5
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s17_12/qp07.png  pages/s17_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s17_12/Q17  |  9701/12 M/J 2017 Q17  |  1 分
+考纲  11.3
+考法  混合银盐氨溶性辨认氯化物和碘化物
+
+[QP 7]
+17 A powder is known to be either a single sodium halide or a mixture of two sodium halides. A
+sample of the powder was dissolved in water.
+Aqueous silver nitrate was added, and a pale yellow precipitate was formed. When concentrated
+aqueous ammonia was then added, this precipitate partly dissolved leaving a darker yellow
+precipitate.
+What might the powder be?
+A sodium bromide only
+B sodium iodide only
+C a mixture of sodium chloride and sodium bromide
+D a mixture of sodium chloride and sodium iodide
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s17_12/qp07.png  pages/s17_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s17_12/Q18  |  9701/12 M/J 2017 Q18  |  1 分
+考纲  3.4
+考法  氨接受质子后氮周围仍八电子
+
+[QP 8]
+18 The ammonium ion is formed by the following reaction.
+NH3 + H⁺ → NH4⁺
+Which statement about the species involved in this reaction is correct?
+A The ammonia molecule contains a dative covalent bond.
+B The ammonium ion is a Brønsted-Lowry base as it has accepted a proton.
+C The H–N–H bond angle changes from 107° in ammonia to 90° in the ammonium ion.
+D The number of electrons surrounding each nitrogen atom does not change.
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s17_12/qp08.png  pages/s17_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s17_12/Q19  |  9701/12 M/J 2017 Q19  |  1 分
+考纲  2.4
+考法  氮气按实际转化比例折算氨质量
+
+[QP 8]
+19 A chemist took 2.00dm³ of nitrogen gas, measured under room conditions, and reacted it with a
+large volume of hydrogen gas to produce ammonia. Only 15.0% of the nitrogen gas reacted to
+produce ammonia.
+Which mass of ammonia was formed?
+A 0.213g B 0.425g C 1.42g D 2.83g
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s17_12/qp08.png  pages/s17_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s17_12/Q20  |  9701/12 M/J 2017 Q20  |  1 分
+考纲  17.1 · 19.2
+考法  羟腈质量减氰化氢再用斐林排醛
+
+[QP 8]
+20 A carbonyl compound X will react with HCN in the presence of NaCN to make a compound with
+Mr 85. Compound X does not react with Fehling’s reagent.
+What is X?
+A butanal
+B butanone
+C propanal
+D propanone
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s17_12/qp08.png  pages/s17_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s17_12/Q21  |  9701/12 M/J 2017 Q21  |  1 分
+考纲  13.4
+考法  香叶醇芳樟醇羟基双键位置不同
+
+[QP 9]
+21 Geraniol and linalool are compounds found in some flower fragrances.
+CH₃ CH₃
+CH OH HO
+C 2 C
+H₂C C H₂C C H
+H₂C H H₂C CH₂
+CH CH
+C C
+H₃C CH₃ H₃C CH₃
+geraniol linalool
+Which statement is correct?
+A They are chain isomers of each other.
+B They are geometrical isomers of each other.
+C They are optical isomers of each other.
+D They are positional isomers of each other.
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s17_12/qp09.png  pages/s17_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s17_12/Q22  |  9701/12 M/J 2017 Q22  |  1 分
+考纲  14.1
+考法  甲烷氯代引发由氯气均裂
+
+[QP 9]
+22 Which equation represents the initiation step of the substitution reaction between methane and
+chlorine?
+A CH4 → CH3• + H•
+B CH4 → CH3⁻ + H⁺
+C Cl2 → 2Cl•
+D Cl2 → Cl⁺ + Cl⁻
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s17_12/qp09.png  pages/s17_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s17_12/Q23  |  9701/12 M/J 2017 Q23  |  1 分
+考纲  15.1
+考法  弯箭从氢氧根孤对指向缺电子碳
+
+[QP 9]
+23 Aqueous sodium hydroxide reacts with 1-bromopropane to give propan-1-ol.
+What should be included in a diagram of the first step in the mechanism?
+A a curly arrow from a lone pair on the OH⁻ ion to the Cδ⁺ atom of 1-bromopropane
+B a curly arrow from the Cδ⁺ atom of 1-bromopropane to the OH⁻ ion
+C a curly arrow from the C–Br bond to the C atom
+D the homolytic fission of the C–Br bond
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s17_12/qp09.png  pages/s17_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s17_12/Q24  |  9701/12 M/J 2017 Q24  |  1 分
+考纲  16.1 · 2.4
+考法  乙醇完全氧化按乙酸理论量乘产率
+
+[QP 10]
+24 A sample of 2.76g of ethanol was mixed with an excess of aqueous acidified potassium
+dichromate(VI). The reaction mixture was then boiled under reflux for one hour. The required
+organic product was then collected by distillation.
+The yield of product was 75.0%.
+Which mass of product was collected?
+A 1.26g B 1.98g C 2.07g D 2.70g
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s17_12/qp10.png  pages/s17_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s17_12/Q25  |  9701/12 M/J 2017 Q25  |  1 分
+考纲  16.1 · 13.4
+考法  手性环醇仅一个可消去邻碳位置
+
+[QP 10]
+25 Compound X is a single, pure, optical isomer. X is heated with an excess of concentrated H2SO4.
+Only one organic product is formed.
+What could X be?
+A B C D
+OH
+HO OH CH₂OH
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s17_12/qp10.png  pages/s17_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s17_12/Q26  |  9701/12 M/J 2017 Q26  |  1 分
+考纲  15.1
+考法  三个甲基供电子稳定叔碳正离子
+
+[QP 10]
+26 2-bromo-2-methylpropane undergoes nucleophilic substitution when heated under reflux with an
+aqueous solution of sodium hydroxide.
+Which row is correct?
+mechanism for reason
+this reaction
+A SN1 the hydroxide ion is helped in its approach to
+the central carbon atom by the methyl groups
+B SN1 the intermediate carbocation is stabilised
+by the inductive effect of the methyl groups
+C SN2 the hydroxide ion is hindered in its approach to
+the central carbon atom by the methyl groups
+D SN2 the intermediate carbocation is destabilised
+by the inductive effect of the methyl groups
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s17_12/qp10.png  pages/s17_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s17_12/Q27  |  9701/12 M/J 2017 Q27  |  1 分
+考纲  17.1 · 13.2
+考法  丙酮与二硝基苯肼在室温即可缩合
+
+[QP 11]
+27 H2NNHC6H3(NO2)2 is the structural formula of 2,4-DNPH.
+Many, but not all, organic reactions need to be heated before reaction occurs.
+Which reaction occurs at a good rate at room temperature (20°C)?
+A C10H22 → C8H18 + C2H4
+B CH3CH2CH2Br + NH3 → CH3CH2CH2NH2 + HBr
+C CH3CH2OH + KBr → CH3CH2Br + KOH
+D (CH3)2CO + H2NNHC6H3(NO2)2 → (CH3)2C=NNHC6H3(NO2)2 + H2O
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s17_12/qp11.png  pages/s17_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s17_12/Q28  |  9701/12 M/J 2017 Q28  |  1 分
+考纲  13.4 · 18.2
+考法  酸醇异构限制反推丙酸丁酯
+
+[QP 11]
+28 A carboxylic acid, P, has no possible chain isomers. It reacts with an alcohol, Q, that has only
+one positional isomer.
+What could be the ester formed from a reaction between P and Q?
+A butyl propanoate
+B ethyl butanoate
+C pentyl ethanoate
+D propyl pentanoate
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s17_12/qp11.png  pages/s17_12/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s17_12/Q29  |  9701/12 M/J 2017 Q29  |  1 分
+考纲  18.1 · 13.4
+考法  兼具手性和遇碳酸钠放气的溴代酸
+
+[QP 11]
+29 Which compound is chiral and reacts with Na2CO3 to give CO2?
+A B C D
+CH₃ OH CH2Br CH(Br)CO₂H
+H CO₂H
+C HCO₂CH
+CH₂
+C CH3
+H CO₂H CH³
+
+[P1 官方答案 · MS 3]
+D
+
+页图  pages/s17_12/qp11.png  pages/s17_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s17_12/Q30  |  9701/12 M/J 2017 Q30  |  1 分
+考纲  18.2
+考法  丙酸异丙酯水解产物逆推连接
+
+[QP 11]
+30 Which compound, when hydrolysed, gives propanoic acid and propan-2-ol?
+A CH3CH2CO2CH2CH(CH3)CH3
+B (CH3)2CHCO2CH2CH3
+C CH3CH2CO2CH(CH3)CH3
+D CH3CH2CH2CO2CH(CH3)CH3
+
+[P1 官方答案 · MS 3]
+C
+
+页图  pages/s17_12/qp11.png  pages/s17_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s17_12/Q31  |  9701/12 M/J 2017 Q31  |  1 分
+考纲  1.3
+考法  铁镓四s全满铜仅一个电子
+
+[共用条件 · QP 12]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 12]
+31 An isolated gaseous atom of element X has paired electrons in at least one of its 3d orbitals and
+has a filled 4s subshell.
+What could be the identity of element X?
+1 iron
+2 gallium
+3 copper
+
+[P1 官方答案 · MS 3]
+B
+
+页图  pages/s17_12/qp12.png  pages/s17_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s17_12/Q32  |  9701/12 M/J 2017 Q32  |  1 分
+考纲  4.2
+考法  金刚石石墨为巨型结构富勒烯为分子
+
+[共用条件 · QP 12]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 12]
+32 Which allotropes of carbon have a giant molecular structure?
+1 buckminsterfullerene
+2 diamond
+3 graphite
+
+[P1 官方答案 · MS 3]
+C
+
+页图  pages/s17_12/qp12.png  pages/s17_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s17_12/Q33  |  9701/12 M/J 2017 Q33  |  1 分
+考纲  5.1
+考法  吸热反应断键所需能量较大
+
+[共用条件 · QP 12]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 12]
+33 Which statements about endothermic reactions are correct?
+1 On the reaction pathway diagram the products of the reaction are lower than the reactants.
+2 There is a net transfer of heat energy from the surroundings to the reacting system.
+3 the total bond energies of the reactants > the total bond energies of the products
+
+[P1 官方答案 · MS 3]
+C
+
+页图  pages/s17_12/qp12.png  pages/s17_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s17_12/Q34  |  9701/12 M/J 2017 Q34  |  1 分
+考纲  8.3
+考法  合成氨接触法尾气均用异相催化剂
+
+[共用条件 · QP 12]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 13]
+34 The rate of chemical reactions can be increased by the addition of a suitable catalyst.
+For which reactions can a heterogeneous catalyst be used?
+1 N2 + 3H2 2NH3
+2 2SO2 + O2 2SO3
+3 2NO + 2CO N2 + 2CO2
+
+[P1 官方答案 · MS 3]
+A
+
+页图  pages/s17_12/qp12.png  pages/s17_12/qp13.png  pages/s17_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s17_12/Q35  |  9701/12 M/J 2017 Q35  |  1 分
+考纲  9.2
+考法  硅铝氯化物水解酸性比氯化镁强
+
+[共用条件 · QP 12]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 13]
+35 Which chlorides, when added to water, can produce a solution with a pH of less than 5?
+1 SiCl4
+2 AlCl3
+3 MgCl2
+
+[P1 官方答案 · MS 3]
+B
+
+页图  pages/s17_12/qp12.png  pages/s17_12/qp13.png  pages/s17_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s17_12/Q36  |  9701/12 M/J 2017 Q36  |  1 分
+考纲  12.1
+考法  二氧化氮催化二氧化硫氧化促酸雨
+
+[共用条件 · QP 12]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 13]
+36 Acid rain continues to be a problem.
+Which statements about acid rain are correct?
+1 Acid rain is formed when oxides of nitrogen or oxides of sulfur react with water in the
+atmosphere.
+2 Acid rain causes an increase in the concentration of heavy metal ions in water courses.
+3 Nitrogen dioxide will catalyse the formation of SO3 from SO2 in the atmosphere.
+
+[P1 官方答案 · MS 3]
+A
+
+页图  pages/s17_12/qp12.png  pages/s17_12/qp13.png  pages/s17_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s17_12/Q37  |  9701/12 M/J 2017 Q37  |  1 分
+考纲  13.4
+考法  羟基丁酸羟基位于中间碳才有手性
+
+[共用条件 · QP 12]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 13]
+37 Which compounds contain a chiral centre?
+1 2-hydroxybutanoic acid
+2 3-hydroxybutanoic acid
+3 4-hydroxybutanoic acid
+
+[P1 官方答案 · MS 3]
+B
+
+页图  pages/s17_12/qp12.png  pages/s17_12/qp13.png  pages/s17_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s17_12/Q38  |  9701/12 M/J 2017 Q38  |  1 分
+考纲  20.1 · 13.4
+考法  聚氯乙烯按重复单元算分子量和手性碳
+
+[共用条件 · QP 12]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 13]
+38 The diagram shows the monomer used to make polyvinyl chloride, PVC.
+H H
+C C
+H Cl
+Assuming that one particular molecule of the polymer forms from n molecules of the monomer
+(where n is many thousands), which statements are correct?
+1 The relative molecular mass of this polymer molecule is approximately 62.5n.
+2 There are n chiral carbon atoms in this polymer molecule.
+3 There are 5n σ bonds in one polymer molecule.
+
+[P1 官方答案 · MS 3]
+B
+
+页图  pages/s17_12/qp12.png  pages/s17_12/qp13.png  pages/s17_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s17_12/Q39  |  9701/12 M/J 2017 Q39  |  1 分
+考纲  16.1
+考法  支链伯醇脱水仅得一种烯烃也能取代
+
+[共用条件 · QP 14]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 14]
+39 An organic compound, X, has the following skeletal formula.
+OH
+X
+Which statements about X are correct?
+1 X is a primary alcohol.
+2 X will dehydrate to give a single alkene.
+3 X will undergo a substitution reaction with chloride ions.
+
+[P1 官方答案 · MS 3]
+A
+
+页图  pages/s17_12/qp14.png  pages/s17_12/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s17_12/Q40  |  9701/12 M/J 2017 Q40  |  1 分
+考纲  17.1
+考法  支链醛银镜和羰基阳性碘仿阴性
+
+[共用条件 · QP 14]
+Section B　A = 1, 2 and 3　|　B = 1 and 2 only　|　C = 2 and 3 only　|　D = 1 only
+
+[QP 14]
+40 2,2,4-trimethylpentanal is used in the manufacture of adhesives.
+Which reagents would 2,2,4-trimethylpentanal react with?
+1 2,4-dinitrophenylhydrazine reagent
+2 Tollens' reagent
+3 alkaline aqueous iodine
+
+[P1 官方答案 · MS 3]
+B
+
+页图  pages/s17_12/qp14.png  pages/s17_12/ms03.png

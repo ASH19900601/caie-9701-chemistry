@@ -1,0 +1,809 @@
+9701/13 M/J 2022  |  P1  |  40 marks on QP
+QP  pdf/9701_s22_qp_13.pdf
+MS  pdf/9701_s22_ms_13.pdf
+题卷与 MS 由 PDF 文本层转写。结构式、弯箭头、上下标、分式、图谱及表格位置请核对页图。
+页码从 1 开始。页图路径相对索引根目录。〔数字〕为 MS 分值栏，题面分数保留原印刷值。
+
+────────────────────────────────────────────────────────────────────
+s22_13/Q1  |  9701/13 M/J 2022 Q1  |  1 分
+考纲  1.3
+考法  磷三个同能轨道各有单电子
+
+[QP 2]
+1 Which atom has exactly three unpaired electrons in the ground state?
+A an isolated gaseous aluminium atom
+B an isolated gaseous carbon atom
+C an isolated gaseous chromium atom
+D an isolated gaseous phosphorus atom
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s22_13/qp02.png  pages/s22_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s22_13/Q2  |  9701/13 M/J 2022 Q2  |  1 分
+考纲  1.1
+考法  同族向下半径增大找第二小
+
+[QP 2]
+2 Which element has the second smallest atomic radius in its group and the second highest
+electrical conductivity in its period?
+A boron
+B calcium
+C magnesium
+D sodium
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s22_13/qp02.png  pages/s22_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s22_13/Q3  |  9701/13 M/J 2022 Q3  |  1 分
+考纲  2.3
+考法  甲状腺素元素分析核对分子量
+
+[QP 2]
+3 Analysis of the hormone thyroxine gives the results shown.
+Heating 0.500g of thyroxine with aqueous silver nitrate produces 0.604g of silver iodide. All of
+the iodine in the thyroxine sample is converted to silver iodide.
+Complete combustion of 0.500g of thyroxine produces 232cm³ of carbon dioxide and 7.72cm³ of
+nitrogen, measured under room conditions.
+Which molecular formula of thyroxine agrees with these values?
+A C15H11NO4I4 Mr = 776.6
+B C15H7NO4I8 Mr = 1280.2
+C C30H25NO6I4 Mr = 1002.6
+D C30H21NO6I8 Mr = 1506.2
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s22_13/qp02.png  pages/s22_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s22_13/Q4  |  9701/13 M/J 2022 Q4  |  1 分
+考纲  2.4
+考法  不完全燃烧只生成碳和水计耗氧
+
+[QP 2]
+4 How many moles of oxygen, O2, are needed to burn 1mol of ethane if the products of the
+reaction are water and carbon only?
+A 1.5 B 3 C 3.5 D 5
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s22_13/qp02.png  pages/s22_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s22_13/Q5  |  9701/13 M/J 2022 Q5  |  1 分
+考纲  3.1
+考法  锂溴电负性差小于其他组合
+
+[QP 2]
+5 Which compound has the smallest difference in electronegativity between its two elements?
+A KF B KBr C LiF D LiBr
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s22_13/qp02.png  pages/s22_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s22_13/Q6  |  9701/13 M/J 2022 Q6  |  1 分
+考纲  3.5
+考法  肼氮孤对使氢氮氢角约一百零七度
+
+[QP 3]
+6 VSEPR theory should be used to answer this question.
+Hydrazine has the following structure.
+hydrazine
+H H
+X N N
+H H
+What is the predicted bond angle X?
+A 90° B 107° C 109.5° D 120°
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s22_13/qp03.png  pages/s22_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s22_13/Q7  |  9701/13 M/J 2022 Q7  |  1 分
+考纲  4.2
+考法  富勒烯与石墨辨分子及巨型结构
+
+[QP 3]
+7 This question is about buckminsterfullerene, graphite, iodine and diamond.
+How many of these substances have a simple molecular structure?
+A 0 B 1 C 2 D 3
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s22_13/qp03.png  pages/s22_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s22_13/Q8  |  9701/13 M/J 2022 Q8  |  1 分
+考纲  4.1
+考法  密闭容器镁耗氧占初始氧比例
+
+[QP 3]
+8 A student reacts 1mol of magnesium powder in a sealed 0.030m³ container of oxygen at a
+pressure of 2.0 × 10⁵Pa and a temperature of 600K. The magnesium reacts completely to form
+MgO.
+Which percentage of the oxygen will be used up?
+A 5.0% B 10% C 42% D 83%
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s22_13/qp03.png  pages/s22_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s22_13/Q9  |  9701/13 M/J 2022 Q9  |  1 分
+考纲  5.1
+考法  平均碳氢键能用完全气化断键均分
+
+[QP 3]
+9 Which equation represents an enthalpy change that is the average bond energy of the C–H bond
+in methane?
+A ¼ C(g) + H(g) → ¼ CH4(g)
+B ¼ CH4(g) → ¼ C(g) + H(g)
+C CH4(g) → C(g) + 4H(g)
+D CH4(g) → CH3(g) + H(g)
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s22_13/qp03.png  pages/s22_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s22_13/Q10  |  9701/13 M/J 2022 Q10  |  1 分
+考纲  5.2
+考法  碳酸镁分解用生成焓按产物减原料
+
+[QP 4]
+10 Magnesium carbonate decomposes when heated in a Bunsen burner flame.
+Values for the standard enthalpies of formation, , of the species involved are shown.
+MgCO3 = –1095.8kJmol⁻¹
+MgO = –601.7kJmol⁻¹
+CO2 = –393.5kJmol⁻¹
+What is the standard enthalpy change for the decomposition of magnesium carbonate?
+A +100.6kJmol⁻¹
+B +887.6kJmol⁻¹
+C +1095.8kJmol⁻¹
+D +2091kJmol⁻¹
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s22_13/qp04.png  pages/s22_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s22_13/Q11  |  9701/13 M/J 2022 Q11  |  1 分
+考纲  6.1
+考法  硝酸铵两种氮价变化方向相反
+
+[QP 4]
+11 NH4NO3 decomposes into N2O and H2O on heating.
+Which statements are correct?
+1 The ammonium ion is behaving as a reducing agent.
+2 The nitrate(V) ion is behaving as an oxidising agent.
+3 It is a redox reaction.
+4 It is a disproportionation reaction.
+A 1, 2, 3 and 4
+B 1, 2 and 3 only
+C 3 and 4 only
+D 3 only
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s22_13/qp04.png  pages/s22_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s22_13/Q12  |  9701/13 M/J 2022 Q12  |  1 分
+考纲  6.1
+考法  重铬酸根与硫代硫酸根按电子配平
+
+[QP 4]
+12 A student adds 3mol of acidified K2Cr2O7 to an excess of I⁻ ions.
+The chromium is all reduced to Cr³⁺ and I⁻ ions are oxidised to I2.
+The I2 released is reduced back to I⁻ ions by Xmol of S2O3²⁻ ions.
+1mol of I2 is reduced by 2mol of S2O3²⁻ ions.
+What is the value of X?
+A 3 B 6 C 9 D 18
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s22_13/qp04.png  pages/s22_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s22_13/Q13  |  9701/13 M/J 2022 Q13  |  1 分
+考纲  7.2
+考法  强弱酸碱取决于电离程度
+
+[QP 5]
+13 Which statement about acids and bases is always correct?
+A An acid with two H atoms per molecule will be stronger than an acid with one H atom per
+molecule.
+B A concentrated solution of a strong acid will have a lower pH than a dilute solution of a weak
+acid.
+C A concentrated solution of a strong base will have a lower pH than a dilute solution of a weak
+base.
+D A strong acid is more dissociated in solution than a strong base.
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s22_13/qp05.png  pages/s22_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s22_13/Q14  |  9701/13 M/J 2022 Q14  |  1 分
+考纲  7.1
+考法  二氧化硫氧化平衡求浓度注意平方
+
+[QP 5]
+14 The reaction between sulfur dioxide and oxygen is reversible.
+2SO2(g) + O2(g) 2SO3(g) Kc = 280mol⁻¹dm³ at 1000K
+In an equilibrium mixture at 1000K the sulfur trioxide concentration is 6.00moldm⁻³.
+The sulfur dioxide concentration is twice the oxygen concentration.
+What is the sulfur dioxide concentration?
+A 0.175moldm⁻³
+B 0.252moldm⁻³
+C 0.318moldm⁻³
+D 0.636moldm⁻³
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s22_13/qp05.png  pages/s22_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s22_13/Q15  |  9701/13 M/J 2022 Q15  |  1 分
+考纲  8.2
+考法  能量分布联系体积随时间曲线
+
+[QP 6]
+15 The Boltzmann distribution of the particles in a mixture of gas X and gas Y is shown in diagram 1.
+diagram 1
+percentage
+of particles
+0
+0 energy
+X and Y react and the reaction causes an increase in gas molecules present. The reaction goes
+to completion.
+In experiment 1, the increase in volume is measured every 10 seconds. During the reaction, the
+temperature and pressure remain constant. The increase in volume is shown in the volume–time
+graph in diagram 2.
+diagram 2
+increase in
+volume/cm³
+0
+0 time/s
+In experiment 2, the experiment is repeated using identical amounts of X and Y. A different
+temperature is used compared to experiment 1. The same pressure is used. The Boltzmann
+distribution of the second mixture of X and Y is shown in diagram 3. During the reaction the
+temperature and pressure remain constant.
+diagram 3
+percentage
+of particles
+0
+0 energy
+Which curve on the volume–time graph would show the increase in volume against time for
+experiment 2? (The original line for experiment 1 is redrawn as a solid line.)
+A
+B
+increase in
+volume/cm³ C
+D
+0
+0 time/s
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s22_13/qp06.png  pages/s22_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s22_13/Q16  |  9701/13 M/J 2022 Q16  |  1 分
+考纲  8.2
+考法  升温增加越过活化能粒子比例
+
+[QP 7]
+16 When the temperature of a particular reaction is increased by 10°C (e.g. from 20°C to 30°C) the
+rate of the reaction approximately doubles.
+What is the most significant reason for this increase?
+A a different mechanism for the reaction
+B an increased collision frequency of the reactant molecules
+C more collisions have energy greater than the activation energy
+D a reduced activation energy for the reaction
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s22_13/qp07.png  pages/s22_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s22_13/Q17  |  9701/13 M/J 2022 Q17  |  1 分
+考纲  1.1
+考法  等电子离子中铝核电荷大半径小
+
+[QP 7]
+17 Which ion has the smallest radius?
+A Al³⁺ B Ba²⁺ C Mg²⁺ D Na⁺
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s22_13/qp07.png  pages/s22_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s22_13/Q18  |  9701/13 M/J 2022 Q18  |  1 分
+考纲  1.4
+考法  第五电离比较是否已进入内层
+
+[QP 7]
+18 Which row is correct?
+element with the greater element with an
+fifth ionisation energy amphoteric oxide
+A aluminium aluminium only
+B aluminium both aluminium and phosphorus
+C phosphorus aluminium only
+D phosphorus both aluminium and phosphorus
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s22_13/qp07.png  pages/s22_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s22_13/Q19  |  9701/13 M/J 2022 Q19  |  1 分
+考纲  9.2
+考法  各周期氯化物入水辨水解酸性
+
+[QP 7]
+19 Each of the chlorides listed is added to water.
+1 aluminium chloride
+2 magnesium chloride
+3 silicon tetrachloride
+4 phosphorus pentachloride
+Which chlorides form an aqueous solution that reacts with sodium carbonate to produce
+carbon dioxide?
+A 1 and 2 only
+B 3 and 4 only
+C 1, 3 and 4 only
+D 1, 2, 3 and 4
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s22_13/qp07.png  pages/s22_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s22_13/Q20  |  9701/13 M/J 2022 Q20  |  1 分
+考纲  10.1
+考法  氯化镁加碱析白色氢氧化物
+
+[QP 8]
+20 NaOH(aq) is added to separate samples of magnesium chloride and barium chloride solutions.
+H2SO4(aq) is then added slowly to each reaction mixture until in excess.
+What is observed at the end of the reaction sequence?
+MgCl2(aq) BaCl2(aq)
+A colourless solution only colourless solution only
+B colourless solution only white precipitate
+C white precipitate colourless solution only
+D white precipitate white precipitate
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s22_13/qp08.png  pages/s22_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s22_13/Q21  |  9701/13 M/J 2022 Q21  |  1 分
+考纲  10.1
+考法  硝酸盐热分解质量损失反推钙盐
+
+[QP 8]
+21 A 4.00g sample of an anhydrous Group 2 metal nitrate, Z, is heated strongly until there is no
+further change of mass. A solid residue of mass 1.37g is formed.
+Which metal is present in Z?
+A barium
+B calcium
+C magnesium
+D strontium
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s22_13/qp08.png  pages/s22_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s22_13/Q22  |  9701/13 M/J 2022 Q22  |  1 分
+考纲  11.2
+考法  通氯气置换卤素观察颜色变化
+
+[QP 9]
+22 Chlorine is bubbled through a cylinder containing aqueous sodium iodide and an immiscible layer
+of hexane.
+excess gas out
+chlorine gas
+hexane
+aqueous
+sodium iodide
+As the bubbles pass through the cylinder, what is observed in the lower and upper layers?
+lower aqueous layer upper hexane layer
+A colourless solution becomes brown colourless liquid becomes coloured
+B colourless solution becomes brown colourless liquid is unchanged
+C brown solution becomes colourless colourless liquid becomes coloured
+D brown solution becomes colourless colourless liquid is unchanged
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s22_13/qp09.png  pages/s22_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s22_13/Q23  |  9701/13 M/J 2022 Q23  |  1 分
+考纲  11.1
+考法  溴分子电子多色散力强挥发性低
+
+[QP 9]
+23 Chlorine and bromine have different volatilities.
+Which row identifies the more volatile of the two elements, and gives the correct explanation?
+identity of the explanation for the
+more volatile element difference in volatility
+A bromine intermolecular forces are greater in
+bromine than they are in chlorine
+B bromine intermolecular forces are greater in
+chlorine than they are in bromine
+C chlorine intermolecular forces are greater in
+bromine than they are in chlorine
+D chlorine intermolecular forces are greater in
+chlorine than they are in bromine
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s22_13/qp09.png  pages/s22_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s22_13/Q24  |  9701/13 M/J 2022 Q24  |  1 分
+考纲  12.1
+考法  氯化铵溶液及放出气体酸碱性
+
+[QP 10]
+24 Ammonium chloride dissolves readily in water.
+Which statement about the colourless solution formed is correct?
+A Ions in the solution can form hydrogen bonds with water molecules.
+B The solution is slightly basic.
+C The solution would smell of chlorine.
+D When sodium hydroxide is added, a gas is formed which turns damp blue litmus paper red.
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s22_13/qp10.png  pages/s22_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s22_13/Q25  |  9701/13 M/J 2022 Q25  |  1 分
+考纲  14.1
+考法  氮氧化物与烃反应按键能判放热
+
+[QP 10]
+25 At 550°C nitrogen dioxide reacts with unburnt hydrocarbon fragments, such as CH3, in the
+catalytic converter of a motor vehicle.
+4CH3 + 7NO2 → 3 ½ N₂ + 4CO2 + 6H2O
+Which row gives the energy change for this reaction and a possible reason for it?
+energy change reason why the reaction is endothermic
+of reaction or exothermic
+A endothermic chemical energy is converted to heat energy
+B endothermic the N≡N bond energy is very high
+C exothermic CO2 and H2O have negative values
+D exothermic double bonds are broken in NO2
+
+[P1 官方答案 · MS 2]
+C
+
+页图  pages/s22_13/qp10.png  pages/s22_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s22_13/Q26  |  9701/13 M/J 2022 Q26  |  1 分
+考纲  13.1
+考法  羟基碳接三碳羰基接两碳辨叔醇酮
+
+[QP 10]
+26 Compound X contains an alcohol group and a carbonyl group.
+compound X
+OH
+O
+Which row is correct?
+type of type of
+alcohol group carbonyl group
+A primary aldehyde
+B primary ketone
+C tertiary aldehyde
+D tertiary ketone
+
+[P1 官方答案 · MS 2]
+D
+
+页图  pages/s22_13/qp10.png  pages/s22_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s22_13/Q27  |  9701/13 M/J 2022 Q27  |  1 分
+考纲  2.3
+考法  吩嗪稠环补氢分子式再约简
+
+[QP 11]
+27 The diagram shows the skeletal formula of phenazine.
+phenazine
+N
+N
+What is the empirical formula of phenazine?
+A C6H4N B C6H6N C C12H8N2 D C12H12N2
+
+[P1 官方答案 · MS 2]
+A
+
+页图  pages/s22_13/qp11.png  pages/s22_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s22_13/Q28  |  9701/13 M/J 2022 Q28  |  1 分
+考纲  16.1 · 13.4
+考法  伯醇氧化为羧基使两侧相同失手性
+
+[QP 11]
+28 The diagram shows the structural formula of mevalonic acid.
+mevalonic acid
+H OH H H
+HO₂C C C C C OH
+H CH₃ H H
+Which reagent and conditions will react with mevalonic acid to produce an organic compound
+without a chiral carbon atom?
+A heat under reflux with CH3OH/H⁺
+B heat under reflux with Cr2O7²⁻/H⁺
+C Na at room temperature
+D PCl5 at room temperature
+
+[P1 官方答案 · MS 2]
+B
+
+页图  pages/s22_13/qp11.png  pages/s22_13/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s22_13/Q29  |  9701/13 M/J 2022 Q29  |  1 分
+考纲  13.4 · 2.4
+考法  气体摩尔质量推戊烯含顺反六种
+
+[QP 11]
+29 Structural isomerism and stereoisomerism should be considered when answering this question.
+Y is a gaseous hydrocarbon which decolourises aqueous bromine.
+10.0g of Y occupies a volume of 3.43dm³ under room conditions.
+How many isomeric structures are possible for Y?
+A 4 B 5 C 6 D 7
+
+[P1 官方答案 · MS 3]
+C
+
+页图  pages/s22_13/qp11.png  pages/s22_13/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s22_13/Q30  |  9701/13 M/J 2022 Q30  |  1 分
+考纲  14.2
+考法  柠檬烯两处双键加氯化氢定向
+
+[QP 12]
+30 Limonene is found in lemon and orange oils.
+limonene
+What is the major product when limonene reacts with an excess of dry hydrogen chloride?
+A B C D
+Cl Cl
+Cl Cl
+Cl
+Cl
+
+[P1 官方答案 · MS 3]
+C
+
+页图  pages/s22_13/qp12.png  pages/s22_13/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s22_13/Q31  |  9701/13 M/J 2022 Q31  |  1 分
+考纲  15.1
+考法  碳氯键强于碳溴键水解较慢
+
+[QP 12]
+31 Which statement concerning the hydrolysis of 1-bromopropane with water is correct?
+A The hydrolysis reaction between water and 1-iodopropane is faster because the C–Br bond
+is less polar than the C–I bond.
+B The hydrolysis reaction with water is very slow because water is a weak electrophile.
+C The mechanism of the reaction involves the formation of a stable carbocation.
+D The reaction is slower with 1-chloropropane because the C–Cl bond is stronger than the
+C–Br bond.
+
+[P1 官方答案 · MS 3]
+D
+
+页图  pages/s22_13/qp12.png  pages/s22_13/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s22_13/Q32  |  9701/13 M/J 2022 Q32  |  1 分
+考纲  15.1
+考法  多环三卤物消去逐一找邻位氢
+
+[QP 13]
+32 Compound J, C15H23Br2Cl, is reacted with an excess of a hot concentrated solution of
+sodium hydroxide in ethanol. One of the products is X.
+compound J
+Cl excess NaOH
+Br in ethanol
+X
+Br
+What could be the skeletal formula of X?
+A B C D
+
+[P1 官方答案 · MS 3]
+A
+
+页图  pages/s22_13/qp13.png  pages/s22_13/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s22_13/Q33  |  9701/13 M/J 2022 Q33  |  1 分
+考纲  17.1 · 13.4
+考法  按碘仿阳性结构计构造异构体
+
+[QP 13]
+33 Structural isomerism only should be considered when answering this question.
+Several compounds with molecular formula C4H8O2 have one carbonyl group and one OH group.
+How many of these compounds produce yellow crystals with alkaline I2(aq) at room temperature?
+A 2 B 3 C 4 D 5
+
+[P1 官方答案 · MS 3]
+B
+
+页图  pages/s22_13/qp13.png  pages/s22_13/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s22_13/Q34  |  9701/13 M/J 2022 Q34  |  1 分
+考纲  16.1
+考法  季戊四醇四羟基遇钠放两摩尔氢
+
+[QP 13]
+34 Pentaerythritol is used as an intermediate in the manufacture of paint.
+pentaerythritol
+HOCH₂ CH₂OH
+C
+HOCH₂ CH₂OH
+Which statement is correct?
+A Pentaerythritol can be dehydrated by concentrated sulfuric acid to form an alkene.
+B The empirical formula and molecular formula of pentaerythritol are different.
+C Pentaerythritol does not react with acidified potassium manganate(VII).
+D One mole of pentaerythritol gives two moles of hydrogen gas on reaction with an excess of
+sodium.
+
+[P1 官方答案 · MS 3]
+D
+
+页图  pages/s22_13/qp13.png  pages/s22_13/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s22_13/Q35  |  9701/13 M/J 2022 Q35  |  1 分
+考纲  17.1 · 19.2
+考法  羰基加氰化氢属亲核加成
+
+[QP 14]
+35 Which reaction has a nucleophilic addition mechanism and gives a good yield of product under
+the stated conditions?
+A 1-bromopropane reacting with hot ethanolic sodium hydroxide
+B 2-iodopropane reacting with hot aqueous sodium hydroxide
+C propanal reacting with hydrogen cyanide under alkaline conditions
+D propanal reacting with hydrogen cyanide under acidic conditions
+
+[P1 官方答案 · MS 3]
+C
+
+页图  pages/s22_13/qp14.png  pages/s22_13/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s22_13/Q36  |  9701/13 M/J 2022 Q36  |  1 分
+考纲  17.1
+考法  醛基分别给橙色腙及砖红沉淀
+
+[QP 14]
+36 A carbonyl compound has the structural formula CH3COCHO.
+Which row is correct for the observations made when this compound is treated with the given
+reagents?
+2,4-DNPH reagent Fehling’s reagent
+A silver mirror red precipitate
+B silver mirror orange precipitate
+C orange precipitate silver mirror
+D orange precipitate red precipitate
+
+[P1 官方答案 · MS 3]
+D
+
+页图  pages/s22_13/qp14.png  pages/s22_13/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s22_13/Q37  |  9701/13 M/J 2022 Q37  |  1 分
+考纲  18.2
+考法  丙酸叔丁酯拆为丙酸与叔丁醇
+
+[QP 14]
+37 An ester is shown.
+H
+H H O
+H C H H
+H C C C
+H H O C C H
+H
+H C H
+H
+Which two compounds react to form this ester?
+A 2-methylpropan-1-ol and propanoic acid
+B 2-methylpropan-2-ol and propanoic acid
+C propan-1-ol and 2-methylpropanoic acid
+D 2-methylpropan-2-ol and ethanoic acid
+
+[P1 官方答案 · MS 3]
+B
+
+页图  pages/s22_13/qp14.png  pages/s22_13/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s22_13/Q38  |  9701/13 M/J 2022 Q38  |  1 分
+考纲  14.2 · 19.2
+考法  端丁烯强氧化可制丙酸丁腈水解得丁酸
+
+[QP 15]
+38 Which compound can be used to make propanoic acid by treatment with a single reagent?
+A CH2=CHCH2CH3
+B CH3CH2CH2CN
+C CH3CH(OH)CN
+D CH3CH(OH)CH3
+
+[P1 官方答案 · MS 3]
+A
+
+页图  pages/s22_13/qp15.png  pages/s22_13/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s22_13/Q39  |  9701/13 M/J 2022 Q39  |  1 分
+考纲  2.1
+考法  硫同位素按丰度加权求相对原子量
+
+[QP 15]
+39 A sample of sulfur consists mostly of ³²S. It also contains 4.2% ³⁴S and 2.8% ³⁶S. No other
+isotopes of sulfur are present.
+What is the relative atomic mass, Ar, of this sample of sulfur?
+A 32.1 B 32.2 C 34.0 D 34.3
+
+[P1 官方答案 · MS 3]
+B
+
+页图  pages/s22_13/qp15.png  pages/s22_13/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s22_13/Q40  |  9701/13 M/J 2022 Q40  |  1 分
+考纲  20.1
+考法  加聚物按重复单元数换分子质量
+
+[QP 15]
+40 One molecule of an addition polymer containing 2000 repeat units has an Mr of 112000.
+The polymer molecule contains chiral centres.
+What is a possible monomer for this polymer?
+A CH2=CHCH3
+B CH2=C(CH3)2
+C CH2=CHCH2CH3
+D CH2=CHCH2CH2CH3
+
+[P1 官方答案 · MS 3]
+C
+
+页图  pages/s22_13/qp15.png  pages/s22_13/ms03.png

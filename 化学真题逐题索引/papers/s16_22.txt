@@ -1,0 +1,936 @@
+9701/22 M/J 2016  |  P2  |  60 marks on QP
+QP  pdf/9701_s16_qp_22.pdf
+MS  pdf/9701_s16_ms_22.pdf
+题卷与 MS 由 PDF 文本层转写。结构式、弯箭头、上下标、分式、图谱及表格位置请核对页图。
+页码从 1 开始。页图路径相对索引根目录。〔数字〕为 MS 分值栏，题面分数保留原印刷值。
+
+────────────────────────────────────────────────────────────────────
+s16_22/Q1(a)  |  9701/22 M/J 2016 Q1(a)  |  4 分
+考纲  1.1
+考法  核素质量数电荷换算粒子数
+
+[QP 2]
+1 (a) Complete the table to show the composition and identity of some atoms and ions.
+name of nucleon atomic number of number of number of overall
+element number number protons neutrons electrons charge
+boron 10 5 … … … 0
+nitrogen … … … 8 10 …
+… 208 82 82 … 80 …
+… … … 3 3 … +1
+[4]
+
+[P2 评分标准 · MS 2]
+1 (a) name of nucleon atomic number of number of number of overall
+element number number protons neutrons electrons charge
+boron 10 5 5 5 5 0 [1]
+nitrogen 15 7 7 8 10 –3 [1]
+lead 208 82 82 126 80 +2 [1]
+lithium 6 3 3 3 2 +1 [1] [4]
+
+页图  pages/s16_22/qp02.png  pages/s16_22/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s16_22/Q1(b)(i)  |  9701/22 M/J 2016 Q1(b)(i)  |  1 分
+考纲  1.4
+考法  第七到第八电离能突跃判卤素
+
+[共用条件 · QP 2]
+(b) The fifth to eighth ionisation energies of three elements in the third period of the Periodic Table
+are given. The symbols used for reference are not the actual symbols of the elements.
+ionisation energies, kJ mol⁻¹
+fifth sixth seventh eighth
+X 7012 8496 27 107 31 671
+Y 6542 9362 11 018 33 606
+Z 7238 8781 11 996 13 842
+
+[QP 2]
+(i) State and explain the group number of element Y.
+group number …
+explanation …
+[1]
+
+[P2 评分标准 · MS 2]
+(b) (i) Group 17/VII/7
+AND
+big (owtte) increase/big difference/big gap/big jump/jump in increase/jump in difference after 7th IE [1] [1]
+
+页图  pages/s16_22/qp02.png  pages/s16_22/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s16_22/Q1(b)(ii)  |  9701/22 M/J 2016 Q1(b)(ii)  |  2 分
+考纲  1.4
+考法  同周期核电荷增大第一电离能总体升高
+
+[共用条件 · QP 2]
+(b) The fifth to eighth ionisation energies of three elements in the third period of the Periodic Table
+are given. The symbols used for reference are not the actual symbols of the elements.
+ionisation energies, kJ mol⁻¹
+fifth sixth seventh eighth
+X 7012 8496 27 107 31 671
+Y 6542 9362 11 018 33 606
+Z 7238 8781 11 996 13 842
+
+[QP 2]
+(ii) State and explain the general trend in first ionisation energies across the third period.
+… [2]
+
+[P2 评分标准 · MS 2]
+(ii) increases across period due to increasing attraction (of nucleus for electrons) [1]
+due to increasing nuclear charge/atomic/proton number AND constant/similar shielding/
+same (outer) shell/energy level [1] [2]
+
+页图  pages/s16_22/qp02.png  pages/s16_22/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s16_22/Q1(b)(iii)  |  9701/22 M/J 2016 Q1(b)(iii)  |  1 分
+考纲  1.3
+考法  写硫原子完整电子排布
+
+[共用条件 · QP 2]
+(b) The fifth to eighth ionisation energies of three elements in the third period of the Periodic Table
+are given. The symbols used for reference are not the actual symbols of the elements.
+ionisation energies, kJ mol⁻¹
+fifth sixth seventh eighth
+X 7012 8496 27 107 31 671
+Y 6542 9362 11 018 33 606
+Z 7238 8781 11 996 13 842
+
+[QP 2]
+(iii) Complete the electronic configuration of element X.
+1s² … [1]
+
+[P2 评分标准 · MS 2]
+(iii) 1s²2s²2p⁶3s²3p⁴ [1] [1]
+
+页图  pages/s16_22/qp02.png  pages/s16_22/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s16_22/Q1(c)(i)  |  9701/22 M/J 2016 Q1(c)(i)  |  1 分
+考纲  1.2
+考法  扣除两种氧丰度余百分之零点二
+
+[共用条件 · QP 3]
+(c) A sample of oxygen exists as a mixture of three isotopes. Information about two of these
+isotopes is given in the table.
+mass number 16 17
+abundance 99.76% 0.04%
+
+[QP 3]
+(i) Calculate the abundance of the third isotope.
+abundance = … % [1]
+
+[P2 评分标准 · MS 2]
+(c) (i) (100 − 99.76 − 0.04=) 0.2 [1] [1]
+
+页图  pages/s16_22/qp03.png  pages/s16_22/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s16_22/Q1(c)(ii)  |  9701/22 M/J 2016 Q1(c)(ii)  |  2 分
+考纲  1.2
+考法  由均值16.0044解未知氧核子数
+
+[共用条件 · QP 3]
+(c) A sample of oxygen exists as a mixture of three isotopes. Information about two of these
+isotopes is given in the table.
+mass number 16 17
+abundance 99.76% 0.04%
+
+[QP 3]
+(ii) The relative atomic mass of this sample of oxygen is 16.0044.
+Calculate the mass number of the third isotope. You must show your working.
+mass number = … [2]
+
+[P2 评分标准 · MS 2]
+(ii)
+0.2x + (99.76 × 16) + (0.04 × 17) = 16.0044 [1]
+100
+x = 18 [1] [2]
+[Total 11]
+
+页图  pages/s16_22/qp03.png  pages/s16_22/ms02.png
+
+────────────────────────────────────────────────────────────────────
+s16_22/Q2(a)(i)  |  9701/22 M/J 2016 Q2(a)(i)  |  3 分
+考纲  5.1
+考法  原子化焓按生成一摩尔气态原子定义
+
+[共用条件 · QP 4]
+2 The elements in Group 17, the halogens, and their compounds, show many similarities and trends
+in their properties. Some data are given for the elements fluorine to iodine.
+standard boiling point boiling point of
+element bond energy enthalpy change of element hydrogen halide
+/ kJ mol⁻¹ of atomisation,
+/ kJ mol–1 / K / K
+fluorine, F–F 158 79 85 293
+chlorine, Cl –Cl 242 121 238 188
+bromine, Br–Br 193 112 332 206
+iodine, I–I 151 107 457 238
+
+[QP 4]
+(a) (i) Explain the meaning of the term standard enthalpy change of atomisation.
+… [3]
+
+[P2 评分标准 · MS 3]
+2 (a) (i) enthalpy/energy/heat change when one mole of gaseous atoms is produced [1]
+from the element in its standard state [1]
+under standard conditions [1] [3]
+
+页图  pages/s16_22/qp04.png  pages/s16_22/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s16_22/Q2(a)(ii)  |  9701/22 M/J 2016 Q2(a)(ii)  |  1 分
+考纲  5.1
+考法  溴液碘固原子化还须克服分子间力
+
+[共用条件 · QP 4]
+2 The elements in Group 17, the halogens, and their compounds, show many similarities and trends
+in their properties. Some data are given for the elements fluorine to iodine.
+standard boiling point boiling point of
+element bond energy enthalpy change of element hydrogen halide
+/ kJ mol⁻¹ of atomisation,
+/ kJ mol–1 / K / K
+fluorine, F–F 158 79 85 293
+chlorine, Cl –Cl 242 121 238 188
+bromine, Br–Br 193 112 332 206
+iodine, I–I 151 107 457 238
+
+[QP 4]
+(ii) For fluorine and chlorine, the enthalpy changes of atomisation are half the value of the
+bond energies.
+For bromine and iodine, the enthalpy changes of atomisation are much more than half the
+value of the bond energies.
+Suggest a reason for this difference.
+… [1]
+
+[P2 评分标准 · MS 3]
+(ii) fluorine and chlorine are gases/bromine liquid and iodine solid
+OR
+as ∆Hat for bromine/iodine also includes changes of state [1] [1]
+
+页图  pages/s16_22/qp04.png  pages/s16_22/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s16_22/Q2(a)(iii)  |  9701/22 M/J 2016 Q2(a)(iii)  |  2 分
+考纲  5.1
+考法  半份氯键与半份碘键能之和减碘氯键能
+
+[共用条件 · QP 4]
+2 The elements in Group 17, the halogens, and their compounds, show many similarities and trends
+in their properties. Some data are given for the elements fluorine to iodine.
+standard boiling point boiling point of
+element bond energy enthalpy change of element hydrogen halide
+/ kJ mol⁻¹ of atomisation,
+/ kJ mol–1 / K / K
+fluorine, F–F 158 79 85 293
+chlorine, Cl –Cl 242 121 238 188
+bromine, Br–Br 193 112 332 206
+iodine, I–I 151 107 457 238
+
+[QP 4]
+(iii) The standard enthalpy of formation of iodine monochloride, ICl, is –24.0 kJ mol⁻¹.
+Use this information and the bond energies of iodine and chlorine to calculate the I–Cl
+bond energy.
+I–Cl bond energy = … kJ mol⁻¹ [2]
+
+[P2 评分标准 · MS 3]
+(iii)
+(½Cl2 + ½I2 → ICl)
+∆Hf = (½E(Cl2) + ½E(I2)) – E(ICl) OR E(ICl) = (151/2) + (242/2) + 24 [1]
+E(ICl) = (+) 220.5/221 [1] [2]
+
+页图  pages/s16_22/qp04.png  pages/s16_22/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s16_22/Q2(b)(i)  |  9701/22 M/J 2016 Q2(b)(i)  |  2 分
+考纲  3.6
+考法  氢卤化物电子数增色散力增强沸点升高
+
+[共用条件 · QP 4]
+2 The elements in Group 17, the halogens, and their compounds, show many similarities and trends
+in their properties. Some data are given for the elements fluorine to iodine.
+standard boiling point boiling point of
+element bond energy enthalpy change of element hydrogen halide
+/ kJ mol⁻¹ of atomisation,
+/ kJ mol–1 / K / K
+fluorine, F–F 158 79 85 293
+chlorine, Cl –Cl 242 121 238 188
+bromine, Br–Br 193 112 332 206
+iodine, I–I 151 107 457 238
+
+[QP 5]
+(b) (i) Explain the trend in the boiling points of the hydrogen halides, HCl, HBr and HI.
+… [2]
+
+[P2 评分标准 · MS 3]
+(b) (i) stronger/more/greater id–id/London/dispersion forces [1]
+due to increasing numbers of electrons [1] [2]
+
+页图  pages/s16_22/qp04.png  pages/s16_22/qp05.png  pages/s16_22/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s16_22/Q2(b)(ii)  |  9701/22 M/J 2016 Q2(b)(ii)  |  2 分
+考纲  3.6
+考法  氟化氢分子间有氢键偏离沸点趋势
+
+[共用条件 · QP 4]
+2 The elements in Group 17, the halogens, and their compounds, show many similarities and trends
+in their properties. Some data are given for the elements fluorine to iodine.
+standard boiling point boiling point of
+element bond energy enthalpy change of element hydrogen halide
+/ kJ mol⁻¹ of atomisation,
+/ kJ mol–1 / K / K
+fluorine, F–F 158 79 85 293
+chlorine, Cl –Cl 242 121 238 188
+bromine, Br–Br 193 112 332 206
+iodine, I–I 151 107 457 238
+
+[QP 5]
+(ii) Suggest why the hydrogen halide HF does not follow the trend in boiling points shown by
+HCl, HBr and HI.
+… [2]
+
+[P2 评分标准 · MS 3]
+(ii) (intermolecular forces in HF are) hydrogen bonds [1]
+(which are) stronger (than vdW)/more energy needed to separate molecules [1]
+[2]
+OR
+HF much more polar / F much more electronegative [1]
+Intermolecular forces in HF stronger (than in HCl, HBr, HI) [1]
+
+页图  pages/s16_22/qp04.png  pages/s16_22/qp05.png  pages/s16_22/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s16_22/Q2(c)(i)  |  9701/22 M/J 2016 Q2(c)(i)  |  1 分
+考纲  11.2
+考法  由氢卤化物性质锁定碘与氯
+
+[共用条件 · QP 4, 5]
+2 The elements in Group 17, the halogens, and their compounds, show many similarities and trends
+in their properties. Some data are given for the elements fluorine to iodine.
+standard boiling point boiling point of
+element bond energy enthalpy change of element hydrogen halide
+/ kJ mol⁻¹ of atomisation,
+/ kJ mol–1 / K / K
+fluorine, F–F 158 79 85 293
+chlorine, Cl –Cl 242 121 238 188
+bromine, Br–Br 193 112 332 206
+iodine, I–I 151 107 457 238
+(c) In an experiment, two of the halogens are represented as P₂ and Q₂.
+P₂ combines with hydrogen on heating to form HP, which can be easily broken down into its
+elements. A solution of HP in water reacts with aqueous silver ions to form a yellow precipitate
+that is insoluble in dilute aqueous ammonia.
+Q₂ combines explosively with hydrogen in sunlight to form HQ, which is stable to heat. A
+solution of HQ in water reacts with aqueous silver ions to form a white precipitate that is soluble
+in dilute aqueous ammonia.
+
+[QP 5]
+(i) Identify the halogens P₂ and Q₂.
+P₂ = … Q₂ = …
+[1]
+
+[P2 评分标准 · MS 3]
+(c) (i) P = iodine/I2 /I; Q = chlorine/Cl2/Cl [1] [1]
+
+页图  pages/s16_22/qp04.png  pages/s16_22/qp05.png  pages/s16_22/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s16_22/Q2(c)(ii)  |  9701/22 M/J 2016 Q2(c)(ii)  |  2 分
+考纲  11.2
+考法  氢碘键弱于氢氯键故更易受热断裂
+
+[共用条件 · QP 4, 5]
+2 The elements in Group 17, the halogens, and their compounds, show many similarities and trends
+in their properties. Some data are given for the elements fluorine to iodine.
+standard boiling point boiling point of
+element bond energy enthalpy change of element hydrogen halide
+/ kJ mol⁻¹ of atomisation,
+/ kJ mol–1 / K / K
+fluorine, F–F 158 79 85 293
+chlorine, Cl –Cl 242 121 238 188
+bromine, Br–Br 193 112 332 206
+iodine, I–I 151 107 457 238
+(c) In an experiment, two of the halogens are represented as P₂ and Q₂.
+P₂ combines with hydrogen on heating to form HP, which can be easily broken down into its
+elements. A solution of HP in water reacts with aqueous silver ions to form a yellow precipitate
+that is insoluble in dilute aqueous ammonia.
+Q₂ combines explosively with hydrogen in sunlight to form HQ, which is stable to heat. A
+solution of HQ in water reacts with aqueous silver ions to form a white precipitate that is soluble
+in dilute aqueous ammonia.
+
+[QP 5]
+(ii) HP readily decomposes into its elements when heated but HQ is stable to heat.
+Explain this with reference to bond energies.
+… [2]
+
+[P2 评分标准 · MS 3]
+(ii) weaker H–P than H–Q bond ORA/easier /less energy to break H–P than H–Q ORA [1]
+due to greater distance/shielding of nucleus from bond pair ORA [1] [2]
+
+页图  pages/s16_22/qp04.png  pages/s16_22/qp05.png  pages/s16_22/ms03.png
+
+────────────────────────────────────────────────────────────────────
+s16_22/Q2(c)(iii)  |  9701/22 M/J 2016 Q2(c)(iii)  |  1 分
+考纲  11.2
+考法  两份碘化氢分解成氢气和碘分子
+
+[共用条件 · QP 4, 5]
+2 The elements in Group 17, the halogens, and their compounds, show many similarities and trends
+in their properties. Some data are given for the elements fluorine to iodine.
+standard boiling point boiling point of
+element bond energy enthalpy change of element hydrogen halide
+/ kJ mol⁻¹ of atomisation,
+/ kJ mol–1 / K / K
+fluorine, F–F 158 79 85 293
+chlorine, Cl –Cl 242 121 238 188
+bromine, Br–Br 193 112 332 206
+iodine, I–I 151 107 457 238
+(c) In an experiment, two of the halogens are represented as P₂ and Q₂.
+P₂ combines with hydrogen on heating to form HP, which can be easily broken down into its
+elements. A solution of HP in water reacts with aqueous silver ions to form a yellow precipitate
+that is insoluble in dilute aqueous ammonia.
+Q₂ combines explosively with hydrogen in sunlight to form HQ, which is stable to heat. A
+solution of HQ in water reacts with aqueous silver ions to form a white precipitate that is soluble
+in dilute aqueous ammonia.
+
+[QP 5]
+(iii) Write an equation for the thermal decomposition of HP.
+… [1]
+
+[P2 评分标准 · MS 4]
+(iii) 2HP (or 2HI) → (or ⇌) H2 + P2 (or I2) [1] [1]
+
+页图  pages/s16_22/qp04.png  pages/s16_22/qp05.png  pages/s16_22/ms04.png
+
+────────────────────────────────────────────────────────────────────
+s16_22/Q2(c)(iv)  |  9701/22 M/J 2016 Q2(c)(iv)  |  2 分
+考纲  11.3
+考法  氯化银沉淀及氨溶解离子方程
+
+[共用条件 · QP 4, 5]
+2 The elements in Group 17, the halogens, and their compounds, show many similarities and trends
+in their properties. Some data are given for the elements fluorine to iodine.
+standard boiling point boiling point of
+element bond energy enthalpy change of element hydrogen halide
+/ kJ mol⁻¹ of atomisation,
+/ kJ mol–1 / K / K
+fluorine, F–F 158 79 85 293
+chlorine, Cl –Cl 242 121 238 188
+bromine, Br–Br 193 112 332 206
+iodine, I–I 151 107 457 238
+(c) In an experiment, two of the halogens are represented as P₂ and Q₂.
+P₂ combines with hydrogen on heating to form HP, which can be easily broken down into its
+elements. A solution of HP in water reacts with aqueous silver ions to form a yellow precipitate
+that is insoluble in dilute aqueous ammonia.
+Q₂ combines explosively with hydrogen in sunlight to form HQ, which is stable to heat. A
+solution of HQ in water reacts with aqueous silver ions to form a white precipitate that is soluble
+in dilute aqueous ammonia.
+
+[QP 6]
+(iv) Write ionic equations, including state symbols, for
+1. the formation of the white precipitate on addition of aqueous silver ions to aqueous
+HQ,
+2. the subsequent dissolving of this precipitate in dilute aqueous ammonia.
+[2]
+
+[P2 评分标准 · MS 4]
+(iv) Ag⁺(aq) + Q⁻(aq) (or Cl ⁻) →AgQ(s) (or AgCl(s)) [1]
+AgQ(s)/AgCl(s) + 2NH3(aq) → Ag(NH3)2⁺(aq) + Q⁻(aq)/Cl ⁻(aq) [1] [2]
+
+页图  pages/s16_22/qp04.png  pages/s16_22/qp05.png  pages/s16_22/qp06.png  pages/s16_22/ms04.png
+
+────────────────────────────────────────────────────────────────────
+s16_22/Q2(d)(i)  |  9701/22 M/J 2016 Q2(d)(i)  |  2 分
+考纲  9.2
+考法  氯化物中氯原子数随价电子数增加
+
+[共用条件 · QP 4, 6]
+2 The elements in Group 17, the halogens, and their compounds, show many similarities and trends
+in their properties. Some data are given for the elements fluorine to iodine.
+standard boiling point boiling point of
+element bond energy enthalpy change of element hydrogen halide
+/ kJ mol⁻¹ of atomisation,
+/ kJ mol–1 / K / K
+fluorine, F–F 158 79 85 293
+chlorine, Cl –Cl 242 121 238 188
+bromine, Br–Br 193 112 332 206
+iodine, I–I 151 107 457 238
+(d) Chlorine reacts directly with many elements to form chlorides. Three such compounds are
+MgCl₂, Al Cl₃ and SiCl₄.
+
+[QP 6]
+(i) State and explain the pattern shown by the formulae of these three chlorides.
+… [2]
+
+[P2 评分标准 · MS 4]
+(d) (i) no of Cl increases by one each time/matches group number [1]
+due to increasing number of valence/outer(most/shell) electrons/oxidation number/valency (of Mg, Al , Si) [1] [2]
+
+页图  pages/s16_22/qp04.png  pages/s16_22/qp06.png  pages/s16_22/ms04.png
+
+────────────────────────────────────────────────────────────────────
+s16_22/Q2(d)(ii)  |  9701/22 M/J 2016 Q2(d)(ii)  |  3 分
+考纲  9.2
+考法  按解离水合水解分别写氯化物遇水方程
+
+[共用条件 · QP 4, 6]
+2 The elements in Group 17, the halogens, and their compounds, show many similarities and trends
+in their properties. Some data are given for the elements fluorine to iodine.
+standard boiling point boiling point of
+element bond energy enthalpy change of element hydrogen halide
+/ kJ mol⁻¹ of atomisation,
+/ kJ mol–1 / K / K
+fluorine, F–F 158 79 85 293
+chlorine, Cl –Cl 242 121 238 188
+bromine, Br–Br 193 112 332 206
+iodine, I–I 151 107 457 238
+(d) Chlorine reacts directly with many elements to form chlorides. Three such compounds are
+MgCl₂, Al Cl₃ and SiCl₄.
+
+[QP 6]
+(ii) Write equations to show the behaviour of each of these chlorides when added to water.
+MgCl₂ …
+Al Cl₃ …
+SiCl₄ …
+[3]
+
+[P2 评分标准 · MS 4]
+(ii) MgCl2 (+aq) → Mg²⁺ + 2Cl ⁻ [1]
+AlCl3 + 6H2O → Al(H2O)6³⁺ + 3Cl ⁻ / Al(H2O)5(OH)²⁺ + H⁺ + 3Cl ⁻ [1]
+SiCl4 + 2H2O → SiO2 + 4H⁺ + 4Cl ⁻ [1] [3]
+[Total 21]
+
+页图  pages/s16_22/qp04.png  pages/s16_22/qp06.png  pages/s16_22/ms04.png
+
+────────────────────────────────────────────────────────────────────
+s16_22/Q3(a)  |  9701/22 M/J 2016 Q3(a)  |  2 分
+考纲  6.1
+考法  酸性重铬酸根氧化草酸配平
+
+[共用条件 · QP 7]
+3 Acidified potassium dichromate(VI) can oxidise ethanedioic acid, H₂C₂O₄.
+The relevant half-equations are shown.
+Cr₂O₇²⁻ + 14H⁺ + 6e⁻ → 2Cr³⁺ + 7H₂O
+H₂C₂O₄ → 2CO₂ + 2H⁺ + 2e⁻
+
+[QP 7]
+(a) State the overall equation for the reaction between acidified dichromate(VI) ions and
+ethanedioic acid.
+… [2]
+
+[P2 评分标准 · MS 4]
+3 (a) Cr2O7²⁻ + 8H⁺ + 3H2C2O4 → 2Cr³⁺ + 6CO2 + 7H2O
+M1 = species [1]
+M2 = balancing [1] [2]
+
+页图  pages/s16_22/qp07.png  pages/s16_22/ms04.png
+
+────────────────────────────────────────────────────────────────────
+s16_22/Q3(b)(i)  |  9701/22 M/J 2016 Q3(b)(i)  |  1 分
+考纲  2.4
+考法  滴定三十二毫升乘浓度先换成立方分米
+
+[共用条件 · QP 7]
+3 Acidified potassium dichromate(VI) can oxidise ethanedioic acid, H₂C₂O₄.
+The relevant half-equations are shown.
+Cr₂O₇²⁻ + 14H⁺ + 6e⁻ → 2Cr³⁺ + 7H₂O
+H₂C₂O₄ → 2CO₂ + 2H⁺ + 2e⁻
+(b) In an experiment a 0.242 g sample of hydrated ethanedioic acid, H₂C₂O₄.xH₂O, was reacted
+with a 0.0200 mol dm⁻³ solution of acidified potassium dichromate(VI).
+32.0 cm³ of the acidified potassium dichromate(VI) solution was required for complete oxidation
+of the ethanedioic acid.
+
+[QP 7]
+(i) Calculate the amount, in moles, of dichromate(VI) ions used to react with the sample of
+ethanedioic acid.
+amount = … mol [1]
+
+[P2 评分标准 · MS 4]
+(b) (i) (0.02 × 32.0/1000 =) 6.40 × 10⁻⁴ [1] [1]
+
+页图  pages/s16_22/qp07.png  pages/s16_22/ms04.png
+
+────────────────────────────────────────────────────────────────────
+s16_22/Q3(b)(ii)  |  9701/22 M/J 2016 Q3(b)(ii)  |  1 分
+考纲  2.4
+考法  草酸量为重铬酸根消耗量三倍
+
+[共用条件 · QP 7]
+3 Acidified potassium dichromate(VI) can oxidise ethanedioic acid, H₂C₂O₄.
+The relevant half-equations are shown.
+Cr₂O₇²⁻ + 14H⁺ + 6e⁻ → 2Cr³⁺ + 7H₂O
+H₂C₂O₄ → 2CO₂ + 2H⁺ + 2e⁻
+(b) In an experiment a 0.242 g sample of hydrated ethanedioic acid, H₂C₂O₄.xH₂O, was reacted
+with a 0.0200 mol dm⁻³ solution of acidified potassium dichromate(VI).
+32.0 cm³ of the acidified potassium dichromate(VI) solution was required for complete oxidation
+of the ethanedioic acid.
+
+[QP 7]
+(ii) Calculate the amount, in moles, of ethanedioic acid in the sample.
+amount = … mol [1]
+
+[P2 评分标准 · MS 4]
+(ii) (6.4 × 10⁻⁴ × 3 = )1.92 × 10⁻³ [1] [1]
+
+页图  pages/s16_22/qp07.png  pages/s16_22/ms04.png
+
+────────────────────────────────────────────────────────────────────
+s16_22/Q3(b)(iii)  |  9701/22 M/J 2016 Q3(b)(iii)  |  1 分
+考纲  2.4
+考法  水合草酸质量除物质的量得式量126
+
+[共用条件 · QP 7]
+3 Acidified potassium dichromate(VI) can oxidise ethanedioic acid, H₂C₂O₄.
+The relevant half-equations are shown.
+Cr₂O₇²⁻ + 14H⁺ + 6e⁻ → 2Cr³⁺ + 7H₂O
+H₂C₂O₄ → 2CO₂ + 2H⁺ + 2e⁻
+(b) In an experiment a 0.242 g sample of hydrated ethanedioic acid, H₂C₂O₄.xH₂O, was reacted
+with a 0.0200 mol dm⁻³ solution of acidified potassium dichromate(VI).
+32.0 cm³ of the acidified potassium dichromate(VI) solution was required for complete oxidation
+of the ethanedioic acid.
+
+[QP 7]
+(iii) Calculate the relative molecular mass, Mr, of the hydrated ethanedioic acid.
+Mr = … [1]
+
+[P2 评分标准 · MS 4]
+(iii) (0.242/1.92 × 10⁻³ =) 126(.0) [1] [1]
+
+页图  pages/s16_22/qp07.png  pages/s16_22/ms04.png
+
+────────────────────────────────────────────────────────────────────
+s16_22/Q3(b)(iv)  |  9701/22 M/J 2016 Q3(b)(iv)  |  1 分
+考纲  2.3
+考法  水合物式量减九十再除十八得两份水
+
+[共用条件 · QP 7]
+3 Acidified potassium dichromate(VI) can oxidise ethanedioic acid, H₂C₂O₄.
+The relevant half-equations are shown.
+Cr₂O₇²⁻ + 14H⁺ + 6e⁻ → 2Cr³⁺ + 7H₂O
+H₂C₂O₄ → 2CO₂ + 2H⁺ + 2e⁻
+(b) In an experiment a 0.242 g sample of hydrated ethanedioic acid, H₂C₂O₄.xH₂O, was reacted
+with a 0.0200 mol dm⁻³ solution of acidified potassium dichromate(VI).
+32.0 cm³ of the acidified potassium dichromate(VI) solution was required for complete oxidation
+of the ethanedioic acid.
+
+[QP 7]
+(iv) Calculate the value of x in H₂C₂O₄.xH₂O.
+x = … [1]
+
+[P2 评分标准 · MS 4]
+(iv) (126 – 90 = 36; 36/18 = 2 hence) x = 2 [1] [1]
+[Total 6]
+
+页图  pages/s16_22/qp07.png  pages/s16_22/ms04.png
+
+────────────────────────────────────────────────────────────────────
+s16_22/Q4(a)  |  9701/22 M/J 2016 Q4(a)  |  2 分
+考纲  13.4
+考法  羧基不动选四碳直链酸和支链酸
+
+[共用条件 · QP 8]
+4 This question is about molecules with molecular formula C₄H₈O₂.
+
+[QP 8]
+(a) Give the structural formulae of the pair of chain isomers with the formula C₄H₈O₂ that are
+carboxylic acids.
+[2]
+
+[P2 评分标准 · MS 5]
+4 (a) CH3CH2CH2COOH [1]
+(CH3)2CHCOOH/CH3CH(CH3)COOH [1] [2]
+
+页图  pages/s16_22/qp08.png  pages/s16_22/ms05.png
+
+────────────────────────────────────────────────────────────────────
+s16_22/Q4(b)(i)  |  9701/22 M/J 2016 Q4(b)(i)  |  2 分
+考纲  18.2 · 13.4
+考法  改变酯键两侧碳数列四碳酯
+
+[共用条件 · QP 8]
+4 This question is about molecules with molecular formula C₄H₈O₂.
+
+[QP 8]
+(b) (i) Give the structural formulae of a pair of positional isomers with the formula C₄H₈O₂ that
+are esters.
+[2]
+
+[P2 评分标准 · MS 5]
+(b) (i) Two from
+1. CH3CH2COOCH3 2. CH3COOCH2CH3 3.HCOOCH2CH2CH3 [1]
+[1] [2]
+
+页图  pages/s16_22/qp08.png  pages/s16_22/ms05.png
+
+────────────────────────────────────────────────────────────────────
+s16_22/Q4(b)(ii)  |  9701/22 M/J 2016 Q4(b)(ii)  |  2 分
+考纲  18.2
+考法  按酯键拆回酸醇并写酯化条件
+
+[共用条件 · QP 8]
+4 This question is about molecules with molecular formula C₄H₈O₂.
+
+[QP 8]
+(ii) Give the reagents and conditions needed to produce one of your esters in (i).
+… [2]
+
+[P2 评分标准 · MS 5]
+(ii) correct acid + alcohol for either ester [1]
+1. methanol + propanoic acid
+2. ethanol + ethanoic acid
+3. propan-1-ol + methanoic acid
+(conc)H2SO4/(conc)H3PO4 AND heat/warm/reflux [1] [2]
+
+页图  pages/s16_22/qp08.png  pages/s16_22/ms05.png
+
+────────────────────────────────────────────────────────────────────
+s16_22/Q4(c)  |  9701/22 M/J 2016 Q4(c)  |  3 分
+考纲  22.1
+考法  用羰基与羟基红外峰区分酸酯
+
+[共用条件 · QP 8]
+4 This question is about molecules with molecular formula C₄H₈O₂.
+
+[QP 9]
+(c) The infra-red spectra of one of the esters and of another isomer, X, are shown.
+X decolourises bromine water and is not an ester or an acid.
+infra-red spectrum of the ester
+100
+transmittance
+50
+0
+4000 3000 2000 1500 1000 500
+wavenumber/cm⁻¹
+infra-red spectrum of X
+100
+transmittance
+50
+0
+4000 3000 2000 1500 1000 500
+wavenumber/cm⁻¹
+Explain the differences between these two spectra, with particular reference to the peaks with
+wavenumbers above 1500 cm⁻¹.
+… [3]
+
+[P2 评分标准 · MS 5]
+(c) Peak at 1710–1750 (for ester) due to C(=)O [1]
+Peak at 1500–1680 (for X) due to C(=)C/alkene [1]
+Peak at 3200–3650 (for X) due to (alcohol) O(–)H [1] [3]
+[Total 9]
+
+页图  pages/s16_22/qp08.png  pages/s16_22/qp09.png  pages/s16_22/ms05.png
+
+────────────────────────────────────────────────────────────────────
+s16_22/Q5(a)(i)  |  9701/22 M/J 2016 Q5(a)(i)  |  1 分
+考纲  16.1
+考法  伯醇两级氧化均用酸化重铬酸盐
+
+[共用条件 · QP 10]
+5 A reaction sequence based on propan-1-ol is shown.
+O
+CH₃CH₂C OH
+reaction 1
+reaction 3 reaction 4
+CH₃CH CH₂ CH₃CH₂CH₂ OH CH₃CH₂CH₂ Br
+propan-1-ol
+reaction 2
+O OH
+reaction 5
+CH₃CH₂C H + CH₃CH₂C CN
+NaCN/H
+H
+(a) Reactions 1 and 2 can both be carried out using the same reagents.
+
+[QP 10]
+(i) Identify suitable reagents for reactions 1 and 2.
+… [1]
+
+[P2 评分标准 · MS 5]
+5 (a) (i) acidified/H⁺
+AND
+potassium/sodium dichromate [1] [1]
+
+页图  pages/s16_22/qp10.png  pages/s16_22/ms05.png
+
+────────────────────────────────────────────────────────────────────
+s16_22/Q5(a)(ii)  |  9701/22 M/J 2016 Q5(a)(ii)  |  2 分
+考纲  16.1
+考法  蒸出丙醛防止继续氧化成丙酸
+
+[共用条件 · QP 10]
+5 A reaction sequence based on propan-1-ol is shown.
+O
+CH₃CH₂C OH
+reaction 1
+reaction 3 reaction 4
+CH₃CH CH₂ CH₃CH₂CH₂ OH CH₃CH₂CH₂ Br
+propan-1-ol
+reaction 2
+O OH
+reaction 5
+CH₃CH₂C H + CH₃CH₂C CN
+NaCN/H
+H
+(a) Reactions 1 and 2 can both be carried out using the same reagents.
+
+[QP 10]
+(ii) State and explain how the reaction should be carried out to ensure that reaction 2 rather
+than reaction 1 occurs.
+… [2]
+
+[P2 评分标准 · MS 5]
+(ii) distillation (rather than reflux) [1]
+(ensures aldehyde escapes) to avoid further oxidation/to avoid forming acid/as reflux causes further oxidation [1] [2]
+
+页图  pages/s16_22/qp10.png  pages/s16_22/ms05.png
+
+────────────────────────────────────────────────────────────────────
+s16_22/Q5(b)  |  9701/22 M/J 2016 Q5(b)  |  2 分
+考纲  16.1 · 15.1
+考法  丙醇脱水及溴代烷转化条件
+
+[共用条件 · QP 10]
+5 A reaction sequence based on propan-1-ol is shown.
+O
+CH₃CH₂C OH
+reaction 1
+reaction 3 reaction 4
+CH₃CH CH₂ CH₃CH₂CH₂ OH CH₃CH₂CH₂ Br
+propan-1-ol
+reaction 2
+O OH
+reaction 5
+CH₃CH₂C H + CH₃CH₂C CN
+NaCN/H
+H
+
+[QP 10]
+(b) Identify the necessary reagents and conditions for each of reactions 3 and 4.
+reaction 3 …
+reaction 4 …
+[2]
+
+[P2 评分标准 · MS 6]
+(b) reaction 3 – (conc) H2SO4/(conc) H3PO4 or Al2O3/pumice/porcelain/porous pot/ceramic
+AND heat
+reaction 4 – KBr/NaBr with (conc) H2SO4 or (red)P and Br2/PBr3 [1]
+AND heat [1] [2]
+
+页图  pages/s16_22/qp10.png  pages/s16_22/ms06.png
+
+────────────────────────────────────────────────────────────────────
+s16_22/Q5(c)(i)  |  9701/22 M/J 2016 Q5(c)(i)  |  4 分
+考纲  17.1
+考法  丙醛与氰根亲核加成机理
+
+[共用条件 · QP 10]
+5 A reaction sequence based on propan-1-ol is shown.
+O
+CH₃CH₂C OH
+reaction 1
+reaction 3 reaction 4
+CH₃CH CH₂ CH₃CH₂CH₂ OH CH₃CH₂CH₂ Br
+propan-1-ol
+reaction 2
+O OH
+reaction 5
+CH₃CH₂C H + CH₃CH₂C CN
+NaCN/H
+H
+
+[QP 11]
+(c) (i) Complete the reaction mechanism for reaction 5. Include all relevant lone pairs, curly
+arrows, charges and partial charges.
+CH₃CH₂ OH
+C O CH₃CH₂ C CN
+H H
+NC⁻
+[4]
+The product of reaction 5 exhibits stereoisomerism.
+
+[P2 评分标准 · MS 6]
+(c) (i) OH
+CH₃CH₂ CH₃CH₂
+δ+C Oδ− H C O- CH₃CH₂ C CN
+H CN + H
+N C⁻ H
+M1 = lone pair on C of CN⁻ AND curly arrow from lone pair to carbonyl carbon [1]
+M2 = dipole on C=O AND curly arrow to O from = [1]
+M3 = intermediate with negative charge [1]
+M4 = lone pair and curly arrow to H⁺ [1] [4]
+
+页图  pages/s16_22/qp10.png  pages/s16_22/qp11.png  pages/s16_22/ms06.png
+
+────────────────────────────────────────────────────────────────────
+s16_22/Q5(c)(ii)  |  9701/22 M/J 2016 Q5(c)(ii)  |  2 分
+考纲  13.4
+考法  羟基腈中心连接氢乙基羟基和腈基
+
+[共用条件 · QP 10]
+5 A reaction sequence based on propan-1-ol is shown.
+O
+CH₃CH₂C OH
+reaction 1
+reaction 3 reaction 4
+CH₃CH CH₂ CH₃CH₂CH₂ OH CH₃CH₂CH₂ Br
+propan-1-ol
+reaction 2
+O OH
+reaction 5
+CH₃CH₂C H + CH₃CH₂C CN
+NaCN/H
+H
+
+[QP 11]
+(ii) Draw the two stereoisomers in the conventional way.
+[2]
+
+[P2 评分标准 · MS 6]
+(ii)
+OH OH
+C C [1+1]
+CN NC
+CH CH H H CH²CH³
+3 2
+[2]
+
+页图  pages/s16_22/qp10.png  pages/s16_22/qp11.png  pages/s16_22/ms06.png
+
+────────────────────────────────────────────────────────────────────
+s16_22/Q5(c)(iii)  |  9701/22 M/J 2016 Q5(c)(iii)  |  2 分
+考纲  13.4
+考法  平面羰基允许两面受进攻得两种构型
+
+[共用条件 · QP 10]
+5 A reaction sequence based on propan-1-ol is shown.
+O
+CH₃CH₂C OH
+reaction 1
+reaction 3 reaction 4
+CH₃CH CH₂ CH₃CH₂CH₂ OH CH₃CH₂CH₂ Br
+propan-1-ol
+reaction 2
+O OH
+reaction 5
+CH₃CH₂C H + CH₃CH₂C CN
+NaCN/H
+H
+
+[QP 11]
+(iii) Suggest why a mixture of the two stereoisomers is formed by reaction 5.
+… [2]
+
+[P2 评分标准 · MS 7]
+(iii) attack/attach from either side/above or below/from two directions because the carbonyl/ molecule is [1]
+planar/trigonal/flat/because of the shape of the molecule [1]
+OR
+product is chiral/has a chiral carbon/has a carbon attached to four different groups/has a chiral centre/is
+asymmetric
+(equal) chance of forming either (of the two optical isomers)/mechanism doesn’t distinguish between the two
+(optical isomers)/able to form either/chance of forming/able to form 50:50
+OR
+because the carbonyl/molecule is planar/trigonal/flat OR
+because of the shape of the molecule (equal) chance of forming either (of the two optical isomers)/mechanism
+doesn’t distinguish between the two (optical isomers)/able to form either/chance of forming/able to form 50:50 [2]
+[Total 13]
+
+页图  pages/s16_22/qp10.png  pages/s16_22/qp11.png  pages/s16_22/ms07.png

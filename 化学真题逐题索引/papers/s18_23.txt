@@ -1,0 +1,750 @@
+9701/23 M/J 2018  |  P2  |  60 marks on QP
+QP  pdf/9701_s18_qp_23.pdf
+MS  pdf/9701_s18_ms_23.pdf
+题卷与 MS 由 PDF 文本层转写。结构式、弯箭头、上下标、分式、图谱及表格位置请核对页图。
+页码从 1 开始。页图路径相对索引根目录。〔数字〕为 MS 分值栏，题面分数保留原印刷值。
+
+────────────────────────────────────────────────────────────────────
+s18_23/Q1(a)  |  9701/23 M/J 2018 Q1(a)  |  4 分
+考纲  3.5 · 3.6
+考法  构型及键偶极抵消判断分子极性
+
+[共用条件 · QP 2]
+1 The elements sodium to chlorine, in the third period, all form oxides.
+
+[QP 2]
+(a) Draw a diagram to show the shape of the molecule of each of the oxides, SO₃ and Cl₂O.
+Name each shape.
+In SO₃ each oxygen atom forms a double bond with the sulfur atom.
+SO₃ Cl₂O
+… …
+[4]
+
+[P2 评分标准 · MS 4]
+1(a) 〔4〕
+O
+S O
+Cl
+O O Cl
+trigonal planar non-linear/bent/V-shaped/angular
+
+页图  pages/s18_23/qp02.png  pages/s18_23/ms04.png
+
+────────────────────────────────────────────────────────────────────
+s18_23/Q1(b)(i)  |  9701/23 M/J 2018 Q1(b)(i)  |  2 分
+考纲  4.2
+考法  镁离子电荷高于钠离子与氧离子吸引更强
+
+[共用条件 · QP 2]
+1 The elements sodium to chlorine, in the third period, all form oxides.
+
+[QP 2]
+(b) (i) Explain why the melting point of MgO is higher than that of Na₂O.
+… [2]
+
+[P2 评分标准 · MS 4]
+1(b)(i) stronger attraction for O²⁻/stronger ionic bonding/more energy needed to overcome ionic bonding/separate ions 〔1〕
+charge density of magnesium (ion) is greater (than sodium ion) ora 〔1〕
+
+页图  pages/s18_23/qp02.png  pages/s18_23/ms04.png
+
+────────────────────────────────────────────────────────────────────
+s18_23/Q1(b)(ii)  |  9701/23 M/J 2018 Q1(b)(ii)  |  2 分
+考纲  4.2
+考法  二氧化硅熔化断共价键三氧化硫克服分子间力
+
+[共用条件 · QP 2]
+1 The elements sodium to chlorine, in the third period, all form oxides.
+
+[QP 2]
+(ii) Explain why the melting point of SiO₂ is much higher than that of SO₃.
+… [2]
+
+[P2 评分标准 · MS 4]
+1(b)(ii) Either: 〔2〕
+M1 SiO2 has a giant (covalent) structure/giant molecular
+M2 Covalent bonds (much) stronger than VdW / id-id/IMFs in SO3
+OR
+M1 SO3 has a (simple) molecular structure/(simple) molecule.
+M2 VdW/id-id/IMFs M2 IMF’s are (much) weaker than covalent bonds (broken in SiO2)
+OR
+M1 Covalent bonds are broken in SiO2 AND VdW/id-id/IMFs in SO3
+M2 Covalent bonds are stronger (than VdW/id-id/IMFs)
+
+页图  pages/s18_23/qp02.png  pages/s18_23/ms04.png
+
+────────────────────────────────────────────────────────────────────
+s18_23/Q1(c)(i)  |  9701/23 M/J 2018 Q1(c)(i)  |  4 分
+考纲  8.1 · 7.1
+考法  加压使碰撞更频且平衡移向气体较少侧
+
+[共用条件 · QP 2, 3]
+1 The elements sodium to chlorine, in the third period, all form oxides.
+(c) SO₃ is produced by the reaction between SO₂ and O₂ in the Contact process. A dynamic
+equilibrium is established.
+2SO₂(g) + O₂(g) 2SO₃(g) ∆H = –196 kJ mol⁻¹
+
+[QP 3]
+(i) Explain why increasing the total pressure, at constant temperature, increases the rate of
+production of SO₃ and increases the yield of SO₃.
+rate …
+yield …
+[4]
+The graph shows how the concentrations of all three species in the system change with time
+for a typical reaction mixture. The gradients of all three lines decrease with time and then level
+off in this dynamic equilibrium.
+concentration of SO₃
+concentration concentration of SO₂
+concentration of O₂
+0
+0 time
+
+[P2 评分标准 · MS 4]
+1(c)(i) molecules/particles/reacting species are closer together 〔1〕
+so frequency of collisions increases 〔1〕
+few(er) moles on right 〔1〕
+so (equilibrium) reaction shifts right/towards products/(as pressure increases to oppose the change) 〔1〕
+
+页图  pages/s18_23/qp02.png  pages/s18_23/qp03.png  pages/s18_23/ms04.png
+
+────────────────────────────────────────────────────────────────────
+s18_23/Q1(c)(ii)  |  9701/23 M/J 2018 Q1(c)(ii)  |  2 分
+考纲  8.1
+考法  反应物浓度下降碰撞减少浓度曲线变缓
+
+[共用条件 · QP 2, 3]
+1 The elements sodium to chlorine, in the third period, all form oxides.
+(c) SO₃ is produced by the reaction between SO₂ and O₂ in the Contact process. A dynamic
+equilibrium is established.
+2SO₂(g) + O₂(g) 2SO₃(g) ∆H = –196 kJ mol⁻¹
+
+[QP 3]
+(ii) Explain why the gradients of the SO₂ and O₂ lines decrease with time.
+… [2]
+
+[P2 评分标准 · MS 5]
+1(c)(ii) Decreasing reactant concentrations (at different time intervals/as reaction progresses) 〔1〕
+So rate decreases OR change in concentration ÷ time taken decreases 〔1〕
+
+页图  pages/s18_23/qp02.png  pages/s18_23/qp03.png  pages/s18_23/ms05.png
+
+────────────────────────────────────────────────────────────────────
+s18_23/Q1(c)(iii)  |  9701/23 M/J 2018 Q1(c)(iii)  |  1 分
+考纲  7.1
+考法  正逆速率相等故三种浓度同时保持恒定
+
+[共用条件 · QP 2, 3]
+1 The elements sodium to chlorine, in the third period, all form oxides.
+(c) SO₃ is produced by the reaction between SO₂ and O₂ in the Contact process. A dynamic
+equilibrium is established.
+2SO₂(g) + O₂(g) 2SO₃(g) ∆H = –196 kJ mol⁻¹
+
+[QP 3]
+(iii) Explain why all three lines become horizontal.
+… [1]
+
+[P2 评分标准 · MS 5]
+1(c)(iii) (line becomes horizontal when) forward and reverse rates equal/equilibrium established 〔1〕
+
+页图  pages/s18_23/qp02.png  pages/s18_23/qp03.png  pages/s18_23/ms05.png
+
+────────────────────────────────────────────────────────────────────
+s18_23/Q1(c)(iv)  |  9701/23 M/J 2018 Q1(c)(iv)  |  1 分
+考纲  8.1
+考法  二氧化硫初始消耗速率为氧气两倍
+
+[共用条件 · QP 2, 3]
+1 The elements sodium to chlorine, in the third period, all form oxides.
+(c) SO₃ is produced by the reaction between SO₂ and O₂ in the Contact process. A dynamic
+equilibrium is established.
+2SO₂(g) + O₂(g) 2SO₃(g) ∆H = –196 kJ mol⁻¹
+
+[QP 3]
+(iv) Suggest a reason why the initial gradient of the SO₂ line is steeper than that of the O₂ line.
+… [1]
+
+[P2 评分标准 · MS 5]
+1(c)(iv) 2:1 ratio in equation/SO2 used up more quickly (than O2)/2 × SO2 react for every 1 × O2 〔1〕
+
+页图  pages/s18_23/qp02.png  pages/s18_23/qp03.png  pages/s18_23/ms05.png
+
+────────────────────────────────────────────────────────────────────
+s18_23/Q1(d)(i)  |  9701/23 M/J 2018 Q1(d)(i)  |  1 分
+考纲  7.1
+考法  三氧化硫浓度平方除二氧化硫平方及氧浓度
+
+[共用条件 · QP 2, 4]
+1 The elements sodium to chlorine, in the third period, all form oxides.
+(d) 2.00 moles of SO₂(g) and 2.00 moles of O₂(g) are sealed in a container with a suitable catalyst,
+at constant temperature and pressure. The resulting equilibrium mixture contains 1.98 moles
+of SO₃(g).
+The total volume of the equilibrium mixture is 40.0 dm³.
+2SO₂(g) + O₂(g) 2SO₃(g)
+
+[QP 4]
+(i) Write the expression for the equilibrium constant, Kc, for the reaction between SO₂(g) and
+O₂(g) to produce SO₃(g).
+Kc =
+[1]
+
+[P2 评分标准 · MS 5]
+1(d)(i) SO ² 〔1〕
+[ ₃]
+Kc = ₂
+[SO₂] ×[O₂]
+
+页图  pages/s18_23/qp02.png  pages/s18_23/qp04.png  pages/s18_23/ms05.png
+
+────────────────────────────────────────────────────────────────────
+s18_23/Q1(d)(ii)  |  9701/23 M/J 2018 Q1(d)(ii)  |  2 分
+考纲  7.1
+考法  由生成量一半扣氧气并求剩余二氧化硫
+
+[共用条件 · QP 2, 4]
+1 The elements sodium to chlorine, in the third period, all form oxides.
+(d) 2.00 moles of SO₂(g) and 2.00 moles of O₂(g) are sealed in a container with a suitable catalyst,
+at constant temperature and pressure. The resulting equilibrium mixture contains 1.98 moles
+of SO₃(g).
+The total volume of the equilibrium mixture is 40.0 dm³.
+2SO₂(g) + O₂(g) 2SO₃(g)
+
+[QP 4]
+(ii) Calculate the amount, in moles, of SO₂(g) and O₂(g) in the equilibrium mixture.
+SO₂(g) = … mol
+O₂(g) = … mol
+[2]
+
+[P2 评分标准 · MS 5]
+1(d)(ii) SO2 = 0.02 (mol) 〔1〕
+〔1〕
+O2 = 1.01 (mol)
+
+页图  pages/s18_23/qp02.png  pages/s18_23/qp04.png  pages/s18_23/ms05.png
+
+────────────────────────────────────────────────────────────────────
+s18_23/Q1(d)(iii)  |  9701/23 M/J 2018 Q1(d)(iii)  |  3 分
+考纲  7.1
+考法  各平衡量分别除四十再代浓度式求常数
+
+[共用条件 · QP 2, 4]
+1 The elements sodium to chlorine, in the third period, all form oxides.
+(d) 2.00 moles of SO₂(g) and 2.00 moles of O₂(g) are sealed in a container with a suitable catalyst,
+at constant temperature and pressure. The resulting equilibrium mixture contains 1.98 moles
+of SO₃(g).
+The total volume of the equilibrium mixture is 40.0 dm³.
+2SO₂(g) + O₂(g) 2SO₃(g)
+
+[QP 4]
+(iii) Use your answers to (d)(i) and (d)(ii) to calculate the value of Kc for this equilibrium mixture.
+Give the units of Kc.
+Kc = …
+units = …
+[3]
+
+[P2 评分标准 · MS 5]
+1(d)(iii) 1.98 / 40 ² 〔3〕
+( )
+Kc = ₂ M1
+(0.02 / 40) (1.01/ 40)
+= 3.88/3.882 × 10⁵ M2
+Units = dm³ mol⁻¹/mol⁻¹ dm³ M3
+
+页图  pages/s18_23/qp02.png  pages/s18_23/qp04.png  pages/s18_23/ms05.png
+
+────────────────────────────────────────────────────────────────────
+s18_23/Q2(a)(i)  |  9701/23 M/J 2018 Q2(a)(i)  |  2 分
+考纲  13.4
+考法  同分子式原子连接不同定义结构异构
+
+[共用条件 · QP 5]
+2 One reason for the wide variety of organic compounds is isomerism, either structural isomerism or
+stereoisomerism.
+
+[QP 5]
+(a) (i) Explain the meaning of the term structural isomerism.
+… [2]
+
+[P2 评分标准 · MS 6]
+2(a)(i) (molecules/isomers with) the same molecular formula/same number of atoms of each element 〔1〕
+different structural formulae/different structures 〔1〕
+
+页图  pages/s18_23/qp05.png  pages/s18_23/ms06.png
+
+────────────────────────────────────────────────────────────────────
+s18_23/Q2(a)(ii)  |  9701/23 M/J 2018 Q2(a)(ii)  |  2 分
+考纲  13.4
+考法  同连接不同空间排列定义立体异构
+
+[共用条件 · QP 5]
+2 One reason for the wide variety of organic compounds is isomerism, either structural isomerism or
+stereoisomerism.
+
+[QP 5]
+(ii) Explain the meaning of the term stereoisomerism.
+… [2]
+
+[P2 评分标准 · MS 6]
+2(a)(ii) (Molecules/isomers) with the same (molecular and) structural formula 〔1〕
+different arrangement of atoms in space/different spatial arrangement of atoms. 〔1〕
+
+页图  pages/s18_23/qp05.png  pages/s18_23/ms06.png
+
+────────────────────────────────────────────────────────────────────
+s18_23/Q2(b)(i)  |  9701/23 M/J 2018 Q2(b)(i)  |  2 分
+考纲  13.4
+考法  一戊烯末端碳连两氢且无手性中心
+
+[共用条件 · QP 5]
+2 One reason for the wide variety of organic compounds is isomerism, either structural isomerism or
+stereoisomerism.
+(b) Pent-1-ene, CH₂=CH(CH₂)₂CH₃, does not show stereoisomerism.
+
+[QP 5]
+(i) Give two reasons why pent-1-ene does not show stereoisomerism.
+reason 1 …
+reason 2 …
+[2]
+
+[P2 评分标准 · MS 6]
+2(b)(i) two Hs on one of the C=C carbons/terminal C/C–1 〔1〕
+no chiral C/no C with 4 different groups/atoms/chains attached has a super(im)posable mirror image 〔1〕
+
+页图  pages/s18_23/qp05.png  pages/s18_23/ms06.png
+
+────────────────────────────────────────────────────────────────────
+s18_23/Q2(b)(ii)  |  9701/23 M/J 2018 Q2(b)(ii)  |  2 分
+考纲  20.1 · 13.1
+考法  重复单元恢复双键命名2-甲基-1-丁烯
+
+[共用条件 · QP 5]
+2 One reason for the wide variety of organic compounds is isomerism, either structural isomerism or
+stereoisomerism.
+(b) Pent-1-ene, CH₂=CH(CH₂)₂CH₃, does not show stereoisomerism.
+
+[QP 6]
+(ii) A structural isomer of pent-1-ene is used as the monomer to form a polymer. The repeat
+unit of this polymer is shown.
+H CH₃
+C C
+H CH₂CH₃
+Draw the displayed formula of the monomer used to make this polymer.
+Give the name of the monomer.
+[2]
+
+[P2 评分标准 · MS 6]
+2(b)(ii) H 〔1〕
+H C H
+H H C H
+H C C
+H C H
+H
+2-methylbut-1-ene 〔1〕
+
+页图  pages/s18_23/qp05.png  pages/s18_23/qp06.png  pages/s18_23/ms06.png
+
+────────────────────────────────────────────────────────────────────
+s18_23/Q2(b)(iii)  |  9701/23 M/J 2018 Q2(b)(iii)  |  2 分
+考纲  13.4
+考法  内双键戊烯画一种构型且命名含顺反
+
+[共用条件 · QP 5]
+2 One reason for the wide variety of organic compounds is isomerism, either structural isomerism or
+stereoisomerism.
+(b) Pent-1-ene, CH₂=CH(CH₂)₂CH₃, does not show stereoisomerism.
+
+[QP 6]
+(iii) A different structural isomer of pent-1-ene shows geometrical isomerism.
+Draw the structure of one of the two geometrical isomers with the formula C₅H₁₀.
+Give the full name of this isomer.
+[2]
+
+[P2 评分标准 · MS 6]
+2(b)(iii) structure 〔1〕
+H₃C H H₃C CH₂CH₃
+C C OR C C
+H CH₂CH₃ H H
+trans–pent–2–ene or cis–pent–2–ene 〔1〕
+or E– or Z–
+
+页图  pages/s18_23/qp05.png  pages/s18_23/qp06.png  pages/s18_23/ms06.png
+
+────────────────────────────────────────────────────────────────────
+s18_23/Q3(a)(i)  |  9701/23 M/J 2018 Q3(a)(i)  |  1 分
+考纲  11.1
+考法  卤素单质沿族向下挥发性递减
+
+[共用条件 · QP 7]
+3 The elements in Group 17, the halogens, show trends in both their chemical and physical properties.
+The elements and their compounds have a wide variety of uses.
+(a) At room temperature fluorine and chlorine are gases, bromine is a liquid and iodine is a solid.
+
+[QP 7]
+(i) State the trend in the volatility of the Group 17 elements down the group.
+… [1]
+
+[P2 评分标准 · MS 7]
+3(a)(i) (volatility) decreases 〔1〕
+
+页图  pages/s18_23/qp07.png  pages/s18_23/ms07.png
+
+────────────────────────────────────────────────────────────────────
+s18_23/Q3(a)(ii)  |  9701/23 M/J 2018 Q3(a)(ii)  |  2 分
+考纲  11.1
+考法  电子数增加使瞬时偶极诱导作用增强
+
+[共用条件 · QP 7]
+3 The elements in Group 17, the halogens, show trends in both their chemical and physical properties.
+The elements and their compounds have a wide variety of uses.
+(a) At room temperature fluorine and chlorine are gases, bromine is a liquid and iodine is a solid.
+
+[QP 7]
+(ii) Explain this trend.
+… [2]
+
+[P2 评分标准 · MS 7]
+3(a)(ii) increasing numbers/more of electrons (in molecules) 〔1〕
+increased strength of id-id/VdW/IMFs 〔1〕
+
+页图  pages/s18_23/qp07.png  pages/s18_23/ms07.png
+
+────────────────────────────────────────────────────────────────────
+s18_23/Q3(b)  |  9701/23 M/J 2018 Q3(b)  |  1 分
+考纲  11.2
+考法  氯气置换碘化钠中的碘
+
+[共用条件 · QP 7]
+3 The elements in Group 17, the halogens, show trends in both their chemical and physical properties.
+The elements and their compounds have a wide variety of uses.
+
+[QP 7]
+(b) Iodine, I₂, can be displaced from NaI(aq), by chlorine, Cl₂.
+Write an equation for this reaction.
+… [1]
+
+[P2 评分标准 · MS 7]
+3(b) Cl2 + 2NaI → 2NaCl + I2 〔1〕
+
+页图  pages/s18_23/qp07.png  pages/s18_23/ms07.png
+
+────────────────────────────────────────────────────────────────────
+s18_23/Q3(c)(i)  |  9701/23 M/J 2018 Q3(c)(i)  |  3 分
+考纲  11.3
+考法  加硝酸银区分碘化银黄与氯化银白
+
+[共用条件 · QP 7]
+3 The elements in Group 17, the halogens, show trends in both their chemical and physical properties.
+The elements and their compounds have a wide variety of uses.
+(c) Silver nitrate solution, AgNO₃(aq), is added to separate solutions of NaI and NaCl.
+Precipitates form. An excess of aqueous ammonia is then added to both precipitates.
+
+[QP 7]
+(i) Complete the table to give the colour and name of the precipitate formed in each reaction
+and the effect of the addition of an excess of aqueous ammonia to each of the precipitates
+formed.
+NaI(aq) + AgNO₃(aq) NaCl (aq) + AgNO₃(aq)
+colour of precipitate
+name of precipitate
+effect of addition of an excess of
+aqueous ammonia to the precipitate
+[3]
+
+[P2 评分标准 · MS 7]
+3(c)(i) 〔3〕
+NaI(aq) + AgNO3(aq) NaCl(aq) + AgNO3(aq)
+colour of ppt yellow white
+name of ppt silver iodide silver chloride
+effect of addition of No (visible) change dissolves/soluble
+aqueous ammonia to
+the precipitate
+
+页图  pages/s18_23/qp07.png  pages/s18_23/ms07.png
+
+────────────────────────────────────────────────────────────────────
+s18_23/Q3(c)(ii)  |  9701/23 M/J 2018 Q3(c)(ii)  |  1 分
+考纲  11.3
+考法  银离子碘离子等量生成固态碘化银
+
+[共用条件 · QP 7]
+3 The elements in Group 17, the halogens, show trends in both their chemical and physical properties.
+The elements and their compounds have a wide variety of uses.
+(c) Silver nitrate solution, AgNO₃(aq), is added to separate solutions of NaI and NaCl.
+Precipitates form. An excess of aqueous ammonia is then added to both precipitates.
+
+[QP 7]
+(ii) Write an ionic equation, including state symbols, to show the reaction occurring when
+AgNO₃(aq) is added to NaI(aq).
+… [1]
+
+[P2 评分标准 · MS 7]
+3(c)(ii) Ag⁺(aq) + I⁻(aq) → AgI(s) 〔1〕
+
+页图  pages/s18_23/qp07.png  pages/s18_23/ms07.png
+
+────────────────────────────────────────────────────────────────────
+s18_23/Q3(d)  |  9701/23 M/J 2018 Q3(d)  |  3 分
+考纲  11.3
+考法  浓硫酸先给质子再氧化碘离子
+
+[共用条件 · QP 7]
+3 The elements in Group 17, the halogens, show trends in both their chemical and physical properties.
+The elements and their compounds have a wide variety of uses.
+
+[QP 8]
+(d) Solid NaI reacts with concentrated sulfuric acid to form purple fumes of I₂(g) and hydrogen sulfide
+gas, H₂S(g).
+However, when solid NaCl reacts with concentrated sulfuric acid the only gas produced is
+HCl (g).
+Explain the difference in the reactions of concentrated sulfuric acid with NaI and with NaCl.
+Your answer should refer to the role of the sulfuric acid in each reaction.
+… [3]
+
+[P2 评分标准 · MS 8]
+3(d) M1 sulfuric acid acts as an acid with NaCl (and NaBr) 〔1〕
+OR
+NaCl + H2SO4 → NaHSO4 + HCl
+OR
+2NaCl + H2SO4 → Na2SO4 + 2HCl
+sulfuric acid acts as an oxidising agent with NaI/I 〔1〕
+OR
+NaI is a reducing agent
+I⁻ more powerful reducing agent than Cl⁻ 〔1〕
+OR
+sulfuric acid can oxidise I⁻ but not Cl⁻
+OR
+sulfuric acid is a stronger oxidising agent than iodide ions
+OR
+sulfuric acid is not as strong an oxidising agent than chloride ions
+
+页图  pages/s18_23/qp07.png  pages/s18_23/qp08.png  pages/s18_23/ms08.png
+
+────────────────────────────────────────────────────────────────────
+s18_23/Q3(e)(i)  |  9701/23 M/J 2018 Q3(e)(i)  |  1 分
+考纲  6.1
+考法  氧化剂定义须写接受电子
+
+[共用条件 · QP 7, 8]
+3 The elements in Group 17, the halogens, show trends in both their chemical and physical properties.
+The elements and their compounds have a wide variety of uses.
+(e) Chlorine is commonly used in water purification. When chlorine is added to water it reacts to
+produce a mixture of acids, one of which is chloric(I) acid, HCl O, a powerful oxidising agent.
+
+[QP 8]
+(i) Explain the meaning of the term oxidising agent, in terms of electron transfer.
+… [1]
+
+[P2 评分标准 · MS 8]
+3(e)(i) (Species that) gains electrons/electron acceptor 〔1〕
+
+页图  pages/s18_23/qp07.png  pages/s18_23/qp08.png  pages/s18_23/ms08.png
+
+────────────────────────────────────────────────────────────────────
+s18_23/Q3(e)(ii)  |  9701/23 M/J 2018 Q3(e)(ii)  |  1 分
+考纲  11.4
+考法  氯气与水等量生成盐酸和次氯酸
+
+[共用条件 · QP 7, 8]
+3 The elements in Group 17, the halogens, show trends in both their chemical and physical properties.
+The elements and their compounds have a wide variety of uses.
+(e) Chlorine is commonly used in water purification. When chlorine is added to water it reacts to
+produce a mixture of acids, one of which is chloric(I) acid, HCl O, a powerful oxidising agent.
+
+[QP 8]
+(ii) Suggest an equation for this reaction of chlorine with water.
+… [1]
+
+[P2 评分标准 · MS 8]
+3(e)(ii) Cl2 + H2O → HCl + HClO 〔1〕
+
+页图  pages/s18_23/qp07.png  pages/s18_23/qp08.png  pages/s18_23/ms08.png
+
+────────────────────────────────────────────────────────────────────
+s18_23/Q3(e)(iii)  |  9701/23 M/J 2018 Q3(e)(iii)  |  2 分
+考纲  11.4
+考法  热碱歧化生成氯化物与氯酸盐五比一
+
+[共用条件 · QP 7, 8]
+3 The elements in Group 17, the halogens, show trends in both their chemical and physical properties.
+The elements and their compounds have a wide variety of uses.
+(e) Chlorine is commonly used in water purification. When chlorine is added to water it reacts to
+produce a mixture of acids, one of which is chloric(I) acid, HCl O, a powerful oxidising agent.
+
+[QP 8, 9]
+(iii) Write an equation for the reaction of chlorine with hot aqueous sodium hydroxide.
+Use oxidation numbers to explain why this is a redox reaction.
+equation …
+… [2]
+Question 4 starts on the next page.
+
+[P2 评分标准 · MS 8]
+3(e)(iii) 3Cl2 + 6NaOH → 5NaCl + NaClO3 + 3H2O 〔1〕
+0 to –1 (+)5 AND chlorine has been oxidised and reduced. 〔1〕
+
+页图  pages/s18_23/qp07.png  pages/s18_23/qp08.png  pages/s18_23/qp09.png  pages/s18_23/ms08.png
+
+────────────────────────────────────────────────────────────────────
+s18_23/Q4(a)(i)  |  9701/23 M/J 2018 Q4(a)(i)  |  1 分
+考纲  13.1
+考法  四碳直链溴在二号碳命名2-溴丁烷
+
+[共用条件 · QP 10]
+4 A is CH₃CHBrCH₂CH₃.
+(a) Some reactions of A are shown.
+reaction 1 H⁺/Cr₂O₇²⁻
+CH₃CHBrCH₂CH₃ CH₃CH(OH)CH₂CH₃ C₄H₈O
+NaOH
+A B
+reaction 2
+NaOH
+C₄H₈
+
+[QP 10]
+(i) Name A.
+… [1]
+
+[P2 评分标准 · MS 9]
+4(a)(i) 2-bromobutane 〔1〕
+
+页图  pages/s18_23/qp10.png  pages/s18_23/ms09.png
+
+────────────────────────────────────────────────────────────────────
+s18_23/Q4(a)(ii)  |  9701/23 M/J 2018 Q4(a)(ii)  |  1 分
+考纲  16.1
+考法  仲丁醇氧化后产物类别为酮
+
+[共用条件 · QP 10]
+4 A is CH₃CHBrCH₂CH₃.
+(a) Some reactions of A are shown.
+reaction 1 H⁺/Cr₂O₇²⁻
+CH₃CHBrCH₂CH₃ CH₃CH(OH)CH₂CH₃ C₄H₈O
+NaOH
+A B
+reaction 2
+NaOH
+C₄H₈
+
+[QP 10]
+(ii) Name the class of compound to which B belongs.
+… [1]
+
+[P2 评分标准 · MS 9]
+4(a)(ii) ketone 〔1〕
+
+页图  pages/s18_23/qp10.png  pages/s18_23/ms09.png
+
+────────────────────────────────────────────────────────────────────
+s18_23/Q4(b)  |  9701/23 M/J 2018 Q4(b)  |  2 分
+考纲  13.4
+考法  枚举其余三种溴丁烷连接方式
+
+[共用条件 · QP 10]
+4 A is CH₃CHBrCH₂CH₃.
+
+[QP 10]
+(b) There are three structural isomers of A.
+Draw the structures of these three isomers of A.
+[2]
+
+[P2 评分标准 · MS 9]
+4(b) 〔2〕
+(CH3)3CBr (CH3)2CHCH2Br CH2BrCH2CH2CH3
+3 correct = 2 marks
+2 correct = 1 mark
+
+页图  pages/s18_23/qp10.png  pages/s18_23/ms09.png
+
+────────────────────────────────────────────────────────────────────
+s18_23/Q4(c)(i)  |  9701/23 M/J 2018 Q4(c)(i)  |  1 分
+考纲  15.1
+考法  机理缩写分别代表取代和亲核
+
+[共用条件 · QP 10, 11]
+4 A is CH₃CHBrCH₂CH₃.
+(c) Reaction 1 occurs by two different mechanisms at the same time.
+These mechanisms are referred to as SN1 and SN2.
+
+[QP 11]
+(i) State what the letters ‘S’ and ‘N’ represent in the abbreviation SN1.
+S …
+N …
+[1]
+
+[P2 评分标准 · MS 9]
+4(c)(i) S = substitution 〔1〕
+N = nucleophilic
+
+页图  pages/s18_23/qp10.png  pages/s18_23/qp11.png  pages/s18_23/ms09.png
+
+────────────────────────────────────────────────────────────────────
+s18_23/Q4(c)(ii)  |  9701/23 M/J 2018 Q4(c)(ii)  |  3 分
+考纲  15.1
+考法  碳溴先异裂再由氢氧根进攻碳正离子
+
+[共用条件 · QP 10, 11]
+4 A is CH₃CHBrCH₂CH₃.
+(c) Reaction 1 occurs by two different mechanisms at the same time.
+These mechanisms are referred to as SN1 and SN2.
+
+[QP 11]
+(ii) Complete the SN1 mechanism for reaction 1.
+Include the structure of the intermediate and all necessary charges, dipoles, lone pairs
+and curly arrows.
+Br OH
+H₃C C CH₂ CH₃ H₃C C CH₂ CH₃
+H H
+[3]
+
+[P2 评分标准 · MS 9]
+4(c)(ii) H H 〔3〕
+δ+ δ− H C C+
+H₃C C Br 3
+H CCH ⁻
+H₃CCH₂ 3 2 HO
+M1 = dipole and curly arrow
+M2 = intermediate carbocation IGNORE CH2CH3 shown as C2H5
+M3 = OH⁻ with lone pair and curly arrow from lone pair to the ‘C’
+
+页图  pages/s18_23/qp10.png  pages/s18_23/qp11.png  pages/s18_23/ms09.png
+
+────────────────────────────────────────────────────────────────────
+s18_23/Q4(d)  |  9701/23 M/J 2018 Q4(d)  |  3 分
+考纲  15.1
+考法  碳氯键更强故换氯代物取代更慢
+
+[共用条件 · QP 10]
+4 A is CH₃CHBrCH₂CH₃.
+
+[QP 11]
+(d) The SN1 mechanism for reaction 1 is repeated using CH₃CHCl CH₂CH₃ or CH₃CHICH₂CH₃ in
+place of the CH₃CHBrCH₂CH₃.
+State and explain how the rates of these two reactions will compare with the rate of the original
+reaction using CH₃CHBrCH₂CH₃.
+… [3]
+
+[P2 评分标准 · MS 9]
+4(d) • C4H9Cl slower (than C4H9Br) 〔3〕
+• C4H9I faster (than C4H9Br)
+• C–Cl bond stronger than C–Br OR C–Cl 340 C–Br 280
+• C–I bond weaker then C–Br OR C–Br 280 C–I 240
+1 mark for each point, max 3
+
+页图  pages/s18_23/qp10.png  pages/s18_23/qp11.png  pages/s18_23/ms09.png
+
+────────────────────────────────────────────────────────────────────
+s18_23/Q4(e)  |  9701/23 M/J 2018 Q4(e)  |  2 分
+考纲  15.1
+考法  同一强碱换乙醇溶剂加热促进消去
+
+[共用条件 · QP 10]
+4 A is CH₃CHBrCH₂CH₃.
+
+[QP 11]
+(e) Reaction 2 uses the same reagent as reaction 1, but under different conditions.
+State two differences in the conditions needed to ensure that reaction 2 is more likely to take
+place than reaction 1 when this reagent is added.
+… [2]
+
+[P2 评分标准 · MS 10]
+4(e) ethanolic (instead of aqueous) 〔1〕
+hotter/higher temperature (heat under) reflux 〔1〕
+
+页图  pages/s18_23/qp10.png  pages/s18_23/qp11.png  pages/s18_23/ms10.png
