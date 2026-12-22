@@ -1,0 +1,3 @@
+Markdown
+PyMuPDF
+playwright>=1.42
