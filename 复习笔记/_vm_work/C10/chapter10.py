@@ -344,24 +344,24 @@ start('10.1   Group 2 metals','10.1     Group 2 metals   从 Mg 到 Ba')
 syl(('1','describe, and write equations for, the reactions of the elements with oxygen, water and dilute hydrochloric and sulfuric acids'),
     ('4','describe, and make predictions from, the trends in physical and chemical properties of the elements involved in the reactions in 10.1.1 and the compounds involved in 10.1.2, 10.1.3 and 10.1.5'))
 tag('Alkaline earth metals   ·   Mg, Ca, Sr, Ba')
-en('The alkaline earth metals are the elements in Group 2 of the Periodic Table.',
-   'Each atom has two outer-shell electrons, ns².     M → M²⁺ + 2e⁻')
+en('Group 2 atoms have two outer-shell electrons, ns².     M → M²⁺ + 2e⁻')
 tag('Explain   ·   Reactivity increases down Group 2')
-en('The outer electrons are in a shell further from the nucleus.',
-   'There is more shielding by inner electrons.',
+en('The outer electrons are further from the nucleus and more shielded by inner shells.',
    'These effects outweigh the increase in nuclear charge.',
    'The attraction between the nucleus and the outer electrons is weaker.',
    'The first and second ionisation energies decrease. The two electrons are lost more easily.',
    'The metals are stronger reducing agents down the group.')
 zh('原子和 M²⁺ 的半径都向下增大。同一元素形成 M²⁺ 时失去最外层，所以离子半径小于原子半径。')
 plots(('Melting point','Mg Ca Sr Ba',[.2,1,.71,.47],[1]),
-      ('Density','Mg Ca Sr Ba',[.25,.16,.61,1],[1]),110)
-tag('Explain   ·   The general decrease in melting point')
-en('The positive ions get larger. Their charge remains +2.',
-   'Each atom still contributes two delocalised electrons.',
-   'Attraction between the positive ions and the delocalised electrons becomes weaker.',
-   'Less energy is needed to overcome the metallic bonds.')
-warn('看图时找 Ca。Mg → Ca 熔点上升、密度下降。Ca → Sr → Ba 熔点下降、密度上升。')
+      ('Density','Mg Ca Sr Ba',[.25,.16,.61,1],[1]),103)
+warn('金属 Mg → Ca 熔点上升、密度下降。Ca → Sr → Ba 熔点下降、密度上升。')
+tag('Explain   ·   Melting points of the metals and their oxides')
+en('Down the group, the positive ions get larger but their charge stays at +2.')
+tbl(['Substance|Why does the melting point fall?',
+     'Metals, M\nCa → Ba|Each atom supplies two delocalised electrons. Their attraction to M²⁺ ions weakens. Less energy is needed to overcome metallic bonds.',
+     'Oxides, MO\nMgO → BaO|The electrostatic attraction between M²⁺ and O²⁻ ions weakens. Less energy is needed to overcome the ionic bonds.'],[24,76],10.9,3.2)
+en('Strong electrostatic attraction between Mg²⁺ and O²⁻ in the giant ionic lattice gives MgO a high melting point.')
+zh('MgO 的巨型离子晶格耐高温，可用作炉衬材料（refractory lining）。')
 h('Burning in oxygen')
 en('2M(s) + O₂(g) → 2MO(s)        A white solid forms.')
 tbl(['Metal|Mg|Ca|Sr|Ba',
@@ -427,6 +427,7 @@ en('Excess CO₂ dissolves the precipitate.     CaCO₃(s) + CO₂(g) + H₂O(l)
 zh('熟石灰是 Ca(OH)₂，石灰水是其澄清水溶液。加水制熟石灰释放大量热。')
 tag('Agriculture')
 en('CaCO₃ or Ca(OH)₂ neutralises acidic soil and raises its pH.',
+   'CaCO₃ is less soluble than Ca(OH)₂, so less is washed away by heavy rain.',
    'Adding lime with an ammonium fertiliser can release NH₃, causing a loss of nitrogen.')
 end()
 
@@ -446,6 +447,8 @@ en('2M(NO₃)₂(s) → 2MO(s) + 4NO₂(g) + O₂(g)',
    'Oxygen relights a glowing splint.',
    'NO₂ dissolves in water to give an acidic solution. Universal indicator turns from green to red.')
 zh('水合硝酸盐先失去结晶水。试管较冷处能看到无色小液滴，强热后才出现棕色气体。')
+tag('Distinguish   ·   MgCO₃, Mg(NO₃)₂ and MgO by heating')
+en('Both salts lose mass. Only the nitrate gives brown fumes. MgO remains unchanged.')
 tag('Describe   ·   Mg → Ca → Sr → Ba')
 en('The thermal stability of both the carbonates and the nitrates increases down the group.',
    'A higher temperature is needed to decompose the salt.')
@@ -456,7 +459,7 @@ tbl(['Salt|Solid left|Gases formed|Total gas|Mass lost',
      'M(NO₃)₂|1 mol MO|2 mol NO₂ + ½ mol O₂|2.5 mol|108 g'],[17,19,32,17,15],10.8,4.8)
 zh('108 g = 2 × 46 g + ½ × 32 g。若只问 O₂，物质的量是硝酸盐的一半。')
 box('由失重反推金属','1.64 g 无水 M(NO₃)₂ 完全分解后剩下 0.56 g 固体。\n气体质量 = 1.64 − 0.56 = 1.08 g，原盐的物质的量 = 1.08 ÷ 108 = 0.0100 mol。\n原盐的摩尔质量 = 1.64 ÷ 0.0100 = 164 g mol⁻¹。扣去两份 NO₃，金属的相对原子质量为 40，故为 Ca。')
-warn('等物质的量的同类盐完全分解，产气量相同。等质量时，摩尔质量越小，产气越多。')
+warn('等物质的量的同类盐完全分解，产气量相同。等质量跨类比较时，用每摩尔产气量除以盐的摩尔质量。')
 end()
 
 start('10.1   Solubility and precipitation','10.1     Solubility and precipitation   溶解度与沉淀')
@@ -482,6 +485,7 @@ en('Ba²⁺ gives a white precipitate. Mg²⁺ gives no visible change.',
 tag('Alternatively, add aqueous sodium hydroxide to fresh samples.')
 en('Mg²⁺ gives a white precipitate, insoluble in excess NaOH. Ba²⁺ gives no visible change.',
    'Mg²⁺(aq) + 2OH⁻(aq) → Mg(OH)₂(s)')
+en('Aqueous ammonia also precipitates Mg(OH)₂.     NH₃ + H₂O ⇌ NH₄⁺ + OH⁻')
 warn('Na₂CO₃ 不能区分这两种离子。两者都形成白色碳酸盐沉淀。')
 tag('Precipitating a carbonate')
 en('M²⁺(aq) + CO₃²⁻(aq) → MCO₃(s)')

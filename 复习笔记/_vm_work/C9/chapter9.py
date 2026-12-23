@@ -371,6 +371,9 @@ syl(('2','explain the variation in melting point and electrical conductivity in 
 plots(('Melting point','Na Mg Al Si P S Cl Ar',[.22,.545,.555,1,.187,.23,.103,.05],[3,5]),
       ('Electrical conductivity','Na Mg Al Si P S Cl Ar',[.49,.64,1,.037,0,0,0,0],[2]),137)
 zh('定性示意。P 取白磷，S 取 S₈。右图放大了 Si 与绝缘体的差别。')
+tag('Lattice structure')
+tbl(['Na, Mg, Al|Si|P₄, S₈, Cl₂|Ar',
+     'giant metallic|giant covalent|simple molecular|monatomic'],[24,24,30,22],10.8,3.3,first=False)
 tag('Describe   ·   Melting point')
 en('It rises from Na to a maximum at Si, falls sharply at P, rises at S, then falls to Ar.')
 tag('Explain   ·   Na, Mg and Al')
@@ -378,15 +381,16 @@ en('Each atom contributes more delocalised electrons, from one in Na to three in
    'The positive ions have a higher charge and a smaller radius.',
    'The electrostatic attraction between positive ions and delocalised electrons is stronger.',
    'More energy is needed to overcome the stronger metallic bonds.')
+en('From Mg to Al the ionic radius decreases less than from Na to Mg, so the melting point rises less.')
 tag('Explain   ·   Si and the sharp fall to P')
-en('Si has a giant covalent structure. Each atom is covalently bonded to four others.',
+en('Si has a giant covalent (giant molecular) lattice. Each atom bonds to four others.',
    'Much energy is required to break many strong covalent bonds.',
    'White phosphorus consists of P₄ molecules. Only weak intermolecular forces are overcome.')
 tag('Explain   ·   S₈, P₄, Cl₂ and Ar')
 en('The number of electrons per particle decreases in the order S₈ > P₄ > Cl₂ > Ar.',
    'Fewer electrons give weaker instantaneous dipole–induced dipole forces.',
    'Less energy is needed to overcome these forces, so the melting point decreases.')
-warn('熔化 S₈ 时，克服的是分子间作用力。环内 S–S 共价键保留。Ar 的粒子是单个原子。')
+warn('熔化 S₈ 时只克服分子间作用力，环内 S–S 键保留。Ar 的粒子是单个原子。')
 h('Electrical conductivity')
 en('Conductivity increases from Na to Al as the number of delocalised electrons per atom increases.',
    'These electrons are free to move through the metal lattice and carry charge.',
@@ -404,7 +408,8 @@ tbl(['Equation|Observation',
      '4Al + 3O₂ → 2Al₂O₃|powder burns brightly, white solid',
      'P₄ + 5O₂ → P₄O₁₀|bright white flame, dense white smoke',
      'S + O₂ → SO₂|yellow solid melts, blue flame, colourless gas'],[43,57],11.1,3.7)
-zh('钠按生成普通氧化物写。铝块有致密氧化膜。硫直接燃烧主要得到 SO₂，进一步氧化才得到 SO₃。')
+zh('Na 按普通氧化物写。铝块有致密氧化膜。S 燃烧主要生成 SO₂，再氧化可得 SO₃。')
+en('White phosphorus ignites readily in air. Silicon needs strong heating to react with oxygen.')
 tag('Heating in chlorine   ·   The yellow-green colour fades as Cl₂ is used up.')
 tbl(['Equation|Observation / product on cooling',
      '2Na + Cl₂ → 2NaCl|yellow flame, white smoke of NaCl',
@@ -421,7 +426,8 @@ en('Mg(s) + 2H₂O(l) → Mg(OH)₂(s) + H₂(g)      very slow',
 zh('冷水只见极少气泡，热镁在水蒸气中发白光，留下白色固体。详见主题 10 第 2 页。')
 tag('Explain   ·   Maximum oxidation number')
 en('The maximum oxidation number rises by one per element, from +1 to +6 in the oxides of Na to S and from +1 to +5 in the chlorides of Na to P.',
-   'Each successive atom has one more outer-shell electron available for bonding.')
+   'Each successive atom has one more outer-shell electron available for bonding.',
+   'Chlorine is reduced from 0 in Cl₂ to −1 in each of these chlorides.')
 warn('SO₂ 中 S 为 +4。SO₃ 中 S 为 +6，才是最高氧化数。')
 end()
 
@@ -432,7 +438,7 @@ tag('Describe   ·   From Na to S')
 tbl(['Oxide|Structure and bonding|Acid / base character',
      'Na₂O, MgO|giant ionic|basic',
      'Al₂O₃|giant ionic, some covalent character|amphoteric',
-     'SiO₂|giant covalent|acidic',
+     'SiO₂|giant covalent, four O around each Si|acidic',
      'P₄O₁₀, SO₂, SO₃|simple molecular, covalent|acidic'],[24,49,27])
 tag('Explain   ·   Why do the oxides become more acidic?')
 en('Electronegativity increases across the period.',
@@ -442,10 +448,10 @@ en('Electronegativity increases across the period.',
    'The molecular oxides of phosphorus and sulfur react with water to form acids.')
 h('Adding the oxides to water')
 tbl(['Equation or change|Observation|Likely pH',
-     'Na₂O + H₂O → 2NaOH|solid disappears, solution gets hot|12–14',
+     'Na₂O + H₂O → 2NaOH\nNaOH   sodium hydroxide|solid disappears, solution gets hot|12–14',
      'MgO + H₂O → Mg(OH)₂|slow, white suspension|8–10',
      'Al₂O₃, SiO₂    no reaction|white solid remains|—',
-     'P₄O₁₀ + 6H₂O → 4H₃PO₄|vigorous, solid disappears, colourless solution|≈ 2',
+     'P₄O₁₀ + 6H₂O → 4H₃PO₄\nH₃PO₄   phosphoric(V) acid|vigorous, solid disappears, colourless solution|≈ 2',
      'SO₂ + H₂O ⇌ H₂SO₃|colourless gas dissolves|≈ 2–3',
      'SO₃ + H₂O → H₂SO₄|very exothermic, acid mist|≈ 1'],[49,37,14],10.6,4)
 zh('pH 是常见量级，随浓度改变。H₃PO₄ 是弱酸，部分电离也能使 pH 降到约 2。')
@@ -470,8 +476,8 @@ tag('Acting as bases   ·   with acid')
 en('Al₂O₃ + 6HCl → 2AlCl₃ + 3H₂O',
    'Al(OH)₃ + 3HCl → AlCl₃ + 3H₂O')
 tag('Acting as acids   ·   with aqueous NaOH')
-en('Al₂O₃ + 2NaOH + 3H₂O → 2Na[Al(OH)₄]',
-   'Al(OH)₃ + NaOH → Na[Al(OH)₄]')
+en('Al₂O₃ + 2NaOH + 3H₂O → 2Na[Al(OH)₄](aq)',
+   'Al(OH)₃ + NaOH → Na[Al(OH)₄](aq)')
 zh('两种白色固体都可溶于酸或过量强碱。若题目指定 NaAlO₂，配成 Al₂O₃ + 2NaOH → 2NaAlO₂ + H₂O。')
 tag('Adding NaOH dropwise, then in excess, to Al³⁺(aq)')
 tbl(['A few drops|In excess',
@@ -483,7 +489,7 @@ en('SiO₂ + 2NaOH → Na₂SiO₃ + H₂O                hot, concentrated NaOH
    'P₄O₁₀ + 12NaOH → 4Na₃PO₄ + 6H₂O',
    'SO₂ + 2NaOH → Na₂SO₃ + H₂O',
    'SO₃ + 2NaOH → Na₂SO₄ + H₂O')
-zh('先定盐再配平。4 个 PO₄³⁻ 共需 12 个 Na⁺。SO₂ 和 SO₃ 中 S 的氧化数在中和前后不变。')
+zh('PO₄³⁻ 为 phosphate(V)。4 个 PO₄³⁻ 需 12 个 Na⁺。SO₂ 和 SO₃ 中 S 的氧化数在中和前后不变。')
 end()
 
 start('9.2   Chlorides in water','9.2     Chlorides and water   溶解、水解与现象')
@@ -493,7 +499,7 @@ tbl(['Chloride|Equation in excess water|Observation|pH ≈',
      'NaCl\nwhite solid|NaCl(s) → Na⁺(aq) + Cl⁻(aq)|solid dissolves, colourless solution|7',
      'MgCl₂\nwhite solid|MgCl₂(s) → Mg²⁺(aq) + 2Cl⁻(aq)|solid dissolves, no misty fumes|6.5–7',
      'AlCl₃\nwhite solid|AlCl₃ + 6H₂O → [Al(H₂O)₆]³⁺ + 3Cl⁻|solid disappears, gets hot, misty fumes with little water|3',
-     'SiCl₄\ncolourless liquid|SiCl₄(l) + 2H₂O(l) →\nSiO₂(s) + 4HCl(aq)|misty fumes and a white precipitate|1–2',
+     'SiCl₄\ncolourless liquid|SiCl₄(l) + 2H₂O(l) →\nSiO₂(s) + 4HCl(aq)\nSiCl₄   silicon(IV) chloride|misty fumes and a white precipitate|1–2',
      'PCl₅\nwhite solid|PCl₅(s) + 4H₂O(l) →\nH₃PO₄(aq) + 5HCl(aq)|misty fumes, colourless solution|1–2'],[17,45,27,11],10.6,5.2)
 zh('pH 随用量改变。白雾在液面上方，白色沉淀或悬浊物在液体里。PCl₅ 固体也可呈淡黄色。')
 h('Why does the pH fall?')
@@ -514,7 +520,7 @@ end()
 
 start('9.2–9.3   Bonding and prediction','9.2–9.3     Bonding and prediction   由性质推结构与元素')
 syl(('9.2.7','suggest the types of chemical bonding present in the chlorides and oxides from observations of their chemical and physical properties'))
-tag('Explain   ·   NaCl and SiCl₄')
+tag('Explain   ·   NaCl and SiCl₄ (silicon tetrachloride)')
 en('The electronegativity difference between Na and Cl is larger than that between Si and Cl.',
    'NaCl has a giant ionic lattice. SiCl₄ consists of discrete covalent molecules.')
 tbl(['Evidence|Particle model|Example',
@@ -524,24 +530,41 @@ tbl(['Evidence|Particle model|Example',
 warn('SiCl₄ 形成的酸性溶液能导电，载流的是反应产生的离子。判断原物质时看纯液体。')
 h('Aluminium chloride   ·   AlCl₃ and Al₂Cl₆')
 en('Small, highly charged Al³⁺ strongly polarises Cl⁻, giving substantial covalent character.')
-frame(94)
-C(147,51,'Al',12.4,'z',nav)
-C(256,51,'Al',12.4,'z',nav)
-for xx,x1 in [(147,111),(256,292)]:
-    for t in (23,72):
-        C(x1,t+4,'Cl',11.7,'a')
-        bond(xx+(-8 if xx==147 else 8),47+(t-47)*.24,x1+(8 if xx==147 else -8),t+(47-t)*.19)
-for z,x0,x1 in [(20,147,256),(74,256,147)]:
-    C(201.5,z+4,'Cl',11.7,'z',teal)
-    sign=1 if x0==147 else -1
-    bond(x0+9*sign,47+(z-47)*.17,201.5-sign*9,z+(47-z)*.17)
-    arr(201.5+sign*9,y+z+(47-z)*.17,x1-10*sign,y+47+(z-47)*.19,teal,1.4)
-ln(315,y+10,315,y+84,linecol,.7)
-for i,u in enumerate(['Each bridging Cl donates a lone pair','to an electron-deficient Al atom.','Two coordinate bonds form.','Each Al now has four neighbours.']):
-    fmt(329,y+22+17.2*i,u,11.3,'r',ink)
-close(94)
+# The dots show lone pairs only. Each bond uses a line or an arrow.
+def lone_pair(x, t, vertical=False, colour=ink):
+    for d in (-1.93, 1.93):
+        ell(x if vertical else x+d, y+t+d if vertical else y+t, 1.03, 1.03,
+            colour, colour, .18)
+
+frame(107)
+for x,terminal,side in [(148,109,-1),(257,296,1)]:
+    C(x,57,'Al',12.4,'z',nav)
+    for t in (24,81):
+        C(terminal,t+4,'Cl',11.7,'a')
+        bond(x+side*8,53+(t-53)*.20,terminal-side*9,t+(53-t)*.19)
+        lone_pair(terminal,t-9)
+        lone_pair(terminal,t+9)
+        lone_pair(terminal+side*10,t,True)
+for t,side in [(22,1),(84,-1)]:
+    C(202.5,t+4,'Cl',11.7,'z',teal)
+    bond(202.5-side*46,53+(t-53)*.17,202.5-side*9,t+(53-t)*.17)
+    arr(202.5+side*9,y+t+(53-t)*.17,202.5+side*45,y+53+(t-53)*.19,teal,1.4)
+    for dx in (-5.1,5.1):
+        lone_pair(202.5+dx,t-side*9,False,teal)
+ln(318,y+9,318,y+98,linecol,.7)
+for i,u in enumerate(['Each bridging Cl donates a lone pair',
+                      'to an electron-deficient Al atom.',
+                      'Each Al is tetrahedrally coordinated.']):
+    fmt(331,y+18+15.4*i,u,11.4,'r',ink)
+ln(331,y+59,535,y+59,linecol,.5)
+fmt(331,y+76,'4 terminal Cl × 3 lone pairs',11.3,'b',ink)
+fmt(331,y+94,'2 bridging Cl × 2 lone pairs',11.3,'b',teal)
+close(107)
+en('Al₂Cl₆ has six ordinary covalent bonds, two coordinate bonds and 4 × 3 + 2 × 2 = 16 lone pairs.')
+zh('点叉图中，普通键的两个电子由 Al 和 Cl 各提供一个。配位键的两个电子都由桥上的 Cl 提供。')
 zh('固态无水 AlCl₃ 为层状晶格。升华后的蒸气中有 Al₂Cl₆，升至更高温度可解离成平面三角形的 AlCl₃。')
-zh('PCl₅ 气态分子为三角双锥。若给出固态的 [PCl₄]⁺ 和 [PCl₆]⁻，两种离子分别为四面体和八面体。')
+en('Liquid PCl₅ is described as simple molecular, with covalent P–Cl bonds.')
+zh('气态 PCl₅ 为三角双锥。固态若给出 [PCl₄]⁺ 和 [PCl₆]⁻，两种离子分别为四面体和八面体。')
 h('9.3     Chemical periodicity of other elements')
 syl(('1','predict the characteristic properties of an element in a given group by using knowledge of chemical periodicity'),
     ('2','deduce the nature, possible position in the Periodic Table and identity of unknown elements from given information about physical and chemical properties'))
@@ -549,7 +572,7 @@ tag('Predict   ·   Al → Ga')
 en('Elements in the same group have similar outer-shell electronic configurations.',
    'Ga forms Ga₂O₃. Like Al₂O₃, it reacts with both acids and strong bases.',
    'Ga₂O₃ + 2NaOH + 3H₂O → 2Na[Ga(OH)₄]')
-zh('反推时先用化学式推价态，再交叉看物性。第三周期最高熔点和半导体指向 Si，导电性最强且氧化物两性指向 Al。')
+zh('由化学式推价态，再看物性。第三周期熔点最高且为半导体的是 Si，导电性最强且氧化物两性的是 Al。')
 end()
 
 if __name__ == '__main__':
