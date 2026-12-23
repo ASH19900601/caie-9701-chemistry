@@ -1,0 +1,460 @@
+key	question_id	coverage	guides	pages	result	flag	analysis	offline_images
+T001	s15_11/Q16	tag	w	5	A	0	氯与水生成等量的 HCl 和 HOCl，另三式把 +1 的氯换成了更高氧化态。	
+T002	s15_11/Q17	tag	xda	4,2,3	A	0	按同族趋势外推，At⁻ 比 I⁻ 更易还原浓硫酸，生成 At₂。AgAt 难溶于稀氨水，At₂ 不能置换 Cl⁻，稀酸水溶液条件也不能推出有 HAt 气体逸出。	
+T003	s15_12/Q19	tag	k	5	A	0	生成 1 个 ClO₃⁻ 时有 5 个 Cl 得电子，共用 3Cl₂。按 v、x、y 的位置填 3、5、1，勿把 OH⁻ 的系数 6 填入。	
+T004	s15_13/Q19	tag	a	3	C	0	黄沉淀是 AgI，白沉淀是 BaSO₄。两次另取原液，P 中留下 Ba²⁺，Q 中留下 I⁻。还需第 10 章的硫酸盐溶解度。	
+T005	s15_13/Q36	tag	hdv	3,2,1	A	0	从 I 向下外推，At₂ 和氢反应更慢，I₂ 可氧化 At⁻，单质是深色固体。三项均成立。	
+T006	w15_11/Q17	tag	vs	1,2	A	0	Br₂ 的相对分子质量约 160，大于空气的平均值约 29。溴能挥发、能溶于非极性溶剂，蒸气呈红棕色。	
+T007	w15_11/Q18	tag	a	3	A	0	稀氨水溶解 AgCl 后，过量 HNO₃ 消耗 NH₃，AgCl 重新析出。其余列出的钡盐和铵盐均可溶。	
+T008	w15_12/Q17	tag	x	4	A	0	只有浓硫酸能把 I⁻ 氧化成紫色 I₂，因而在该条件下比 I₂ 氧化性强。两种酸均未把 Cl⁻ 氧化成 Cl₂。	
+T009	w15_12/Q18	tag	a	3	A	0	X 同时有白色 AgCl 和黄色 AgI。过量浓氨水溶去 AgCl，Y 为黄色 AgI。	
+T010	w15_12/Q38	tag	a	3	A	0	关键词是 some or all remains。稀氨水能完全溶解 AgCl，AgBr 和 AgI 均可留下固体，故取 2、3。	
+T011	w15_21/Q4(b)(ii)	tag	a	3	C	0	乙醇中 NaOH 使氯乙烷消去，释放 Cl⁻。酸化后加 AgNO₃，观察写 white precipitate。消去反应属第 15 章。	
+T012	w15_21/Q4(b)(iii)	tag	a	3	A	0	只保留成沉淀的离子。Ag⁺(aq) + Cl⁻(aq) → AgCl(s)，三个物态一起写。	
+T013	m16_12/Q14	tag	w	5	A	0	在给出的含氯粒子中选 ClO⁻，也可写 OCl⁻。ClO₂⁻ 多一个氧，Cl⁻ 与 HCl 都不是题问的杀菌粒子。	
+T014	m16_12/Q16	tag	t	3	A	0	HCl 更耐热，因为断开 H–Cl 比 H–I 需要更多能量。Cl–Cl 和 I–I 属于分解产物中的键。	
+T015	s16_11/Q15	tag	x	4	A	0	先生成 HX，只有 I⁻ 还原性足以使硫降价。产品差异由电子转移造成，挥发性与脱水性均解释不了 I₂ 的出现。	
+T016	s16_11/Q35	tag	vot	1,2,3	A	0	At₂ 可预测为深色固体。它比 I₂ 更难得电子，H–At 也更弱，故只取 1。	
+T017	s16_12/Q9	tag	w	5	A	0	Cl₂ 中 Cl 为 0。ClO⁻ 中两元素合计为 −1，故 Cl 为 +1，变化量为 +1。	
+T018	s16_12/Q18	tag	k	5	A	0	NaOH 限量，n = 0.060 × 0.100 = 0.006 mol。热碱得 0.005 mol NaCl，冷碱得 0.003 mol，相减为 0.002 mol。	
+T019	s16_12/Q19	tag	v	1	A	0	I₂ 电子更多，分子间吸引更强，熔点更高。两列都是 F₂ 较小。	
+T020	s16_12/Q36	tag	tr	3,2	A	0	从 HCl 到 HI，键更长、更弱，热稳定性下降，卤离子更容易失电子。上升的是 2、3。	
+T021	s16_13/Q17	tag	ah	3	A	1	P 把氨水中溶解度顺序画反了。Q 纵轴负值向下，从 Cl₂ 到 I₂，生成气态 HX 的反应放热减少，只有 Q 正确。	pages/s16_13/qp07.png
+T022	s16_13/Q18	tag	sd	2	A	0	第 3、6 管置换出 I₂，第 7、8、9 管原有 I₂ 仍在。五管的上层己烷呈紫色，别漏计未反应的三管。	pages/s16_13/qp07.png
+T023	s16_22/Q2(c)(i)	tag	ah	3	A	0	黄沉淀不溶、氢化物易分解对应 P = iodine。白沉淀溶于稀氨水、光照爆炸对应 Q = chlorine。	pages/s16_22/qp04.png,pages/s16_22/qp05.png,pages/s16_22/ms03.png
+T024	s16_22/Q2(c)(ii)	tag	t	3	A	0	I 原子较大，成键电子对离核更远，H–I 比 H–Cl 弱，断开所需能量更少。	pages/s16_22/qp04.png,pages/s16_22/qp05.png,pages/s16_22/ms03.png
+T025	s16_22/Q2(c)(iii)	tag	t	3	A	0	写分解方向 2HI → H₂ + I₂，题中用代号 2HP → H₂ + P₂ 也可。两种单质均为双原子分子。	pages/s16_22/qp04.png,pages/s16_22/qp05.png,pages/s16_22/ms04.png
+T026	s16_22/Q2(c)(iv)	tag	a	3	D	1	第一步沉淀要写物态。旧题第二步要求 AgCl(s) + 2NH₃(aq) → [Ag(NH₃)₂]⁺(aq) + Cl⁻(aq)，现行 11.3.2(a) 明确免记配离子式。	pages/s16_22/qp04.png,pages/s16_22/qp05.png,pages/s16_22/qp06.png,pages/s16_22/ms04.png
+T027	w16_11/Q14	tag	vat	1,3	A	0	只有分子间色散力是 Cl₂ 较弱。H–Cl 键、Cl 的第一电离能及 AgCl 在氨水中的溶解度均较大。	
+T028	w16_11/Q19	tag	d	2	A	0	Y₂ 能置换另外两种，Z₂ 只能置换 X⁻。卤离子的还原性顺序反过来，为 X⁻、Z⁻、Y⁻。	pages/w16_11/qp08.png
+T029	w16_12/Q15	tag	k	5	A	0	热碱中被氧化的 Cl 为 +5。四个含氧阴离子依次为 +1、+3、+5、+7，选 ClO₃⁻。	pages/w16_12/qp07.png
+T030	w16_12/Q16	tag	a	3	A	0	过量稀氨水使沉淀完全消失，加酸再沉淀，锁定 Cl⁻。Br⁻、I⁻ 和推测的 At⁻ 都不满足第一步。	pages/w16_12/qp07.png
+T031	w16_12/Q18	tag	v	1	A	0	Br₂ 电子更多，色散力较强，故较易挥发的是 Cl₂。两列比较的方向相反。	
+T032	m17_12/Q8	tag	w	5	A	0	由 0 变为 HOCl 中的 +1 和 Cl⁻ 中的 −1。Cl 同时被氧化、被还原，氢的氧化数不变。	
+T033	m17_12/Q17	tag	k	5	A	0	热碱过量，3 mol Cl₂ 仅得 1 mol NaClO₃。0.600 ÷ 3 × 106.5 = 21.3 g。	
+T034	m17_12/Q36	tag	xf	4	A	0	Cl⁻ 只接受质子，无氧化也不生成有色单质。I⁻ 被氧化，三句均成立。	
+T035	m17_22/Q2(a)(iii)	tag	t	3	A	0	依次说明热稳定性下降、半径或屏蔽增加、H–X 键能下降。表中沸点与题问无关。	
+T036	m17_22/Q2(b)(ii)	tag	x	4	A	0	浓硫酸的氧化性足以氧化 HI，生成 I₂。要说明具体副产物，不能只写发生副反应。	
+T037	s17_11/Q17	tag	x	4	A	0	S 从 +6 降至 H₂S 中的 −2，故 H₂S 是还原产物。生成 SO₂ 和 S 也都是还原，被氧化的是 I⁻。	
+T038	s17_11/Q18	tag	k	5	A	0	5 mol NaCl 对应 5 mol 电子转移。剩下 1 mol 氯必须为 +5，故 X = NaClO₃。	
+T039	s17_11/Q19	tag	od	2	A	0	Br⁻ 能把 Cl₂ 还原为 Cl⁻，却不能还原 I₂。Cl₂ 也能氧化 I⁻，F₂ 的氧化性和 I⁻ 的还原性都最强。	
+T040	s17_12/Q16	tag	k	5	A	0	冷稀碱生成 Cl⁻、ClO⁻，氧化数分别为 −1、+1。0 属于反应物，+5 属于热碱产物。	
+T041	s17_12/Q17	tag	a	3	A	0	加浓氨水后仍有黄色 AgI，所以必须含 I⁻。沉淀质量减少又要求有可溶部分，选项中只有 NaCl 和 NaI 的混合物符合。	
+T042	s17_13/Q16	tag	k	5	A	0	两反应都从 0 起，均有 −1，冷碱另有 +1，热碱另有 +5，四个值缺一不可。	
+T043	s17_13/Q17	tag	tv	3,1	A	0	同温下 HI 较易分解，可见紫色碘蒸气而 HBr 无明显变化。棕色来自 Br₂。	
+T044	s17_21/Q3(a)(iv)	tag	v	1	A	1	图中第 17 族同时有气、液、固三态。标出的位置中 B 在该族最上方，挥发性最高。	pages/s17_21/qp06.png
+T045	s17_22/Q3(b)(iv)	tag	t	3	A	0	HI 分解比例较大。I 半径更大，和 H 的轨道重叠较少，所以 H–I 键弱，断键耗能较少。	pages/s17_22/qp04.png,pages/s17_22/qp05.png
+T046	s17_23/Q2(a)(i)	tag	v	1	A	0	逐一配对 green gas、red-brown liquid、grey solid。这里问常温，紫色属于碘蒸气。	pages/s17_23/qp04.png,pages/s17_23/ms04.png
+T047	s17_23/Q2(a)(ii)	tag	v	1	A	0	两点因果写全，分子电子数增加，分子间瞬时偶极–诱导偶极作用增强。	pages/s17_23/qp04.png,pages/s17_23/ms04.png
+T048	s17_23/Q2(b)	tag	o	2	A	0	先说氧化性下降、得电子能力下降，再用外层距核更远或屏蔽增大解释。	pages/s17_23/qp04.png,pages/s17_23/ms04.png
+T049	s17_23/Q2(c)(i)	tag	f	4	A	1	观察分两管写，固体 NaCl 产生白雾，NaI 产生紫色蒸气。单写 HCl 和 I₂ 名称不能描述现象。	pages/s17_23/qp04.png,pages/s17_23/ms04.png
+T050	s17_23/Q2(c)(ii)	tag	x	4	A	0	Cl⁻ 还原性太弱，不能还原浓硫酸。I⁻ 能还原浓硫酸，自身被氧化成 I₂。	pages/s17_23/qp04.png,pages/s17_23/qp05.png,pages/s17_23/ms04.png
+T051	s17_23/Q2(c)(iii)	tag	x	4	A	1	使酸性高锰酸钾褪色的酸性气体为 SO₂。先写 NaBr 生成 HBr，再写 2HBr 被浓硫酸氧化的配平式，两个反应一起交代。	pages/s17_23/qp04.png,pages/s17_23/qp05.png,pages/s17_23/ms05.png
+T052	s17_23/Q2(d)(i)	tag	a	3	A	0	混合物中 Ag⁺ 与 I⁻ 生成黄色 AgI，即使同时有 AgCl 也能看到黄色。	pages/s17_23/qp04.png,pages/s17_23/qp05.png,pages/s17_23/ms05.png
+T053	s17_23/Q2(d)(ii)	tag	a	3	A	0	AgCl 在氨水中溶解，AgI 保留，所以固体质量减小而不会降至零。	pages/s17_23/qp04.png,pages/s17_23/qp05.png,pages/s17_23/ms05.png
+T054	w17_11/Q17	tag	k	5	A	0	71.0 g 是 1 mol Cl₂。热碱生成 ⅓ mol NaClO₃，质量 106.5 ÷ 3 = 35.5 g。冷碱的 NaClO 为 74.5 g。	
+T055	w17_11/Q18	tag	af	3,4	A	0	白雾溶于水后产生 Cl⁻，白色 AgCl 又能溶于稀氨水。原盐易溶，排除 AgCl 和两种溴化物。	
+T056	w17_11/Q19	tag	bv	1	A	0	分子内 X–X 变长变弱，分子间色散力却随电子数增加而变强。	
+T057	w17_12/Q16	tag	k	5	A	0	冷碱生成 NaClO，和 Cl₂ 的量相同。0.125 × 74.5 = 9.31 g。	
+T058	w17_12/Q17	tag	x	4	A	0	Br⁻ 被氧化，生成红棕色 Br₂ 蒸气。H₂S 和黄色 S 对应 I⁻ 还原浓硫酸。	
+T059	w17_12/Q25	tag	a	3	A	0	溴代烷给 cream AgBr。比较同类卤代烷，C–I 键比 C–Br 弱，故相应碘代烷更快产生沉淀。	
+T060	w17_22/Q3(b)(i)	tag	v	1	A	0	熔点升高。分子电子更多，分子间色散力更强，熔化需要更多能量。	
+T061	m18_12/Q16	tag	v	1	A	0	同为双原子分子，电子数决定电子云变形难易。键长、键能和电负性都不能直接解释汽化。	
+T062	m18_12/Q17	tag	d	2	A	0	Cl₂ 能氧化 Br⁻，Br₂ 又能氧化 SO₂。由两步电子转移确定题中氧化剂最强为 Cl₂，最弱为 SO₂。	
+T063	m18_12/Q35	tag	k	5	A	0	热碱产物中的 Cl 为 −1、+5。给出的三个数中仅 1 出现，+5 没列出。	
+T064	m18_12/Q38	tag	a	3	A	0	浓氨水能溶 AgBr 和 AgCl，不能溶 AgI。故保留 1、2，排除 3。	
+T065	m18_22/Q3(c)(i)	tag	k	5	A	0	钙盐也含 ClO⁻。题目求家用用途，写 bleach。	
+T066	m18_22/Q3(c)(ii)	tag	k	5	A	0	冷碱的净离子式为 Cl₂ + 2OH⁻ → Cl⁻ + ClO⁻ + H₂O，删去 Na⁺，两边电荷均为 −2。	
+T067	s18_11/Q14	tag	k	5	A	0	X、Y 指的是 NaCl 以外的两种盐，Cl 在 NaClO 中为 +1，在 NaClO₃ 中为 +5。	
+T068	s18_11/Q16	tag	a	3	A	0	KI 释放 I⁻，得黄色 AgI。加氨水后仍有黄色沉淀，cream 对应 AgBr。	
+T069	s18_12/Q14	tag	v	1	A	0	同核分子无永久偶极。向下增强的是分子间色散力，电离能与分子内键能都不是汽化的直接原因。	
+T070	s18_12/Q17	tag	x	4	A	0	Br⁻ 比 Cl⁻ 更易失电子，浓硫酸能把 Br⁻ 氧化成 Br₂。挥发性不能决定是否发生氧化。	
+T071	s18_12/Q25	tag	a	3	C	0	黄色 AgI 指向碘代烷。还需用 SN1 优先经三级碳正离子，选 2-iodo-2-methylpropane。	
+T072	s18_12/Q35	tag	hk	3,5	A	0	各取 0.0100 mol Cl₂。HCl、冷碱 NaCl、热碱 NaCl 的量依次乘 2、1、5/3，质量为 0.730、0.585、0.975 g，三项全对。	
+T073	s18_13/Q16	tag	x	4	A	0	浓硫酸是氧化剂，I⁻ 比 Cl⁻ 更易被氧化，故只有 NaI 给出有色单质。	
+T074	s18_13/Q17	tag	a	3	C	0	题给配合平衡靠右，K₃ 最大。AgCl 比 AgI 更易溶，故 K₁ 大于 K₂。还需第 7 章平衡常数。	
+T075	s18_13/Q23	tag	a	3	A	1	看原图，C 具有 C–I 键。比较相同类型碳上的 C–X 键能，C–I 最弱，先释放 I⁻ 并生成 AgI。	pages/s18_13/qp09.png
+T076	s18_23/Q3(a)(i)	tag	v	1	A	0	直接写 volatility decreases down the group。别把沸点上升写成挥发性上升。	pages/s18_23/qp07.png
+T077	s18_23/Q3(a)(ii)	tag	v	1	A	0	先写每个分子的电子变多，再写分子间色散力增强。前一问已给趋势。	pages/s18_23/qp07.png
+T078	s18_23/Q3(b)	tag	d	2	A	0	题目用 NaI，补上旁观离子可写 Cl₂ + 2NaI → 2NaCl + I₂，两个 I⁻ 形成一个 I₂。	pages/s18_23/qp07.png
+T079	s18_23/Q3(c)(i)	tag	a	3	A	0	表格按颜色、全名、加氨水现象填。AgI 黄色且不变，AgCl 白色且溶解，名称用 silver iodide 和 silver chloride。	pages/s18_23/qp07.png
+T080	s18_23/Q3(c)(ii)	tag	a	3	A	0	Ag⁺(aq) + I⁻(aq) → AgI(s)。钠和硝酸根都是旁观离子。	pages/s18_23/qp07.png
+T081	s18_23/Q3(d)	tag	fx	4	A	0	分三点写，浓硫酸遇 NaCl 只供质子，遇 NaI 还作氧化剂，原因是 I⁻ 比 Cl⁻ 还原性强。	pages/s18_23/qp07.png
+T082	s18_23/Q3(e)(ii)	tag	w	5	A	0	水中生成 HCl 与 HOCl，氯原子各占一个，勿写成两种钠盐。	pages/s18_23/qp07.png
+T083	s18_23/Q3(e)(iii)	tag	k	5	A	0	写完整热碱分子式并标出 0 → −1 和 0 → +5，说明 chlorine is both oxidised and reduced。	pages/s18_23/qp07.png
+T084	w18_11/Q16	tag	vo	1,2	A	0	从 Cl₂ 到 I₂，分子间力增强，得电子能力减弱。挥发性和氧化性都下降。	
+T085	w18_11/Q17	tag	k	5	A	0	先冷碱得 ClO⁻。再加热时 3ClO⁻ → ClO₃⁻ + 2Cl⁻，还原与氧化的氯原子数为 2 比 1。	
+T086	w18_12/Q16	tag	hvx	3,1,4	A	0	等物质的量 H₂ 与 Cl₂ 完全反应只生成 HCl。I₂ 仍可作氧化剂，向下挥发性降低，NaBr 遇浓硫酸不生成 H₂S。	
+T087	w18_12/Q17	tag	k	5	A	0	冷碱中 X 为 +1，热碱中 Y 为 +5，所以 Y = X + 4。	
+T088	w18_12/Q32	tag	v	1	A	0	只有第 1 句解释熔点差。两种分子都无永久偶极，熔化不需断开 X–X 键。	
+T089	m19_12/Q17	tag	xa	4,3	A	0	不溶于氨水的卤化银与能将硫酸还原到 H₂S 两条证据都指向 I⁻，故为 NaI。	
+T090	m19_12/Q18	tag	d	2	A	0	Cl₂ 接收 Br⁻ 的电子。Cl⁻ 不能反向还原 Br₂，也不会把 Br₂ 氧化。	
+T091	m19_22/Q2(b)(ii)	tag	ov	2,1	A	0	先写 purple vapour disappears，再说明 I₂ 氧化性不够强，无法把铁氧化到 +3。	
+T092	m19_22/Q2(b)(iii)	tag	a	3	A	0	只要求一种试剂，写 AgNO₃(aq)，并指明生成 yellow precipitate。	
+T093	m19_22/Q2(b)(iv)	tag	a	3	A	0	用 NH₃(aq) 复验。浓氨水能溶去混入的 AgBr，AgI 仍留下。	
+T094	s19_11/Q16	tag	x	4	A	0	只看硫是否从 +6 降价。NaBr 和 NaI 能还原硫酸，NaCl 只发生质子转移。	
+T095	s19_11/Q17	tag	k	5	A	0	题给同热碱计量，30.2 ÷ 151 = 0.200 mol NaBrO₃，需 6 倍 NaOH，质量 1.20 × 40.0 = 48.0 g。	
+T096	s19_12/Q17	tag	k	5	A	0	限量 NaOH 为 0.100 × 6.0 = 0.600 mol，热碱按 6 比 5 换算得 0.500 mol NaCl。	
+T097	s19_12/Q36	tag	x	4	A	0	阳离子改成 K⁺ 不影响还原性。KI 和 KBr 会生成 X₂，KCl 只生成 HCl。	
+T098	s19_13/Q16	tag	x	4	A	0	先生成 HX，只有 I⁻ 还原性足以使硫降价。产品差异由电子转移造成，挥发性与脱水性均解释不了 I₂ 的出现。	
+T099	s19_13/Q17	tag	a	3	A	0	白色沉淀能溶于稀氨水，确定 Cl⁻。与 Ca²⁺ 配对得 CaCl₂，式量 40.1 + 2 × 35.5 = 111.1。	
+T100	s19_13/Q35	tag	kd	5,2	A	0	冷碱、热碱均生成 NaCl，Cl₂ 置换 NaBr 也生成 NaCl，故三项都选。	
+T101	s19_22/Q2(a)	tag	v	1	A	0	三点分别是挥发性降低、分子间瞬时偶极–诱导偶极作用增强、分子电子数增加。	
+T102	s19_22/Q2(b)(i)	tag	h	3	A	0	题目限定室温，写 ultraviolet light 或 UV，单写加热不符合条件。	
+T103	s19_22/Q2(b)(ii)	tag	h	3	A	0	H₂(g) + I₂(g) ⇌ 2HI(g)。配平后还要同时检查物态和可逆箭头。	
+T104	s19_22/Q3(b)(i)	tag	w	5	A	0	按 Cl₂、HCl、HOCl 的顺序写 0、−1、+1。三个都正确才得满分。	pages/s19_22/qp05.png,pages/s19_22/qp06.png
+T105	s19_22/Q3(b)(ii)	tag	w	5	A	0	同一个反应中 Cl 同时升价、降价，名称用 disproportionation。	pages/s19_22/qp05.png,pages/s19_22/qp06.png
+T106	s19_22/Q3(b)(iii)	tag	w	5	A	0	问净水目的就说 kills micro-organisms，单提使水变干净不够具体。	pages/s19_22/qp05.png,pages/s19_22/qp06.png
+T107	s19_22/Q3(c)	tag	wk	5	A	0	HCl 和 HOCl 各中和一份 NaOH。合并生成 NaCl、NaClO 和 2H₂O，起始物已经是酸。	pages/s19_22/qp05.png,pages/s19_22/qp06.png
+T108	s19_23/Q2(c)(i)	tag	x	4	A	1	把生成 S 与 H₂S 的两式相加。6 + 8 = 14 个 I⁻ 失电子，故 2H₂SO₄ + 14HI → S + H₂S + 7I₂ + 8H₂O。	pages/s19_23/qp04.png,pages/s19_23/qp05.png
+T109	w19_11/Q16	tag	v	1	A	0	Br₂ 电子更多，色散力较强，故较易挥发的是 Cl₂。两列比较的方向相反。	
+T110	w19_11/Q17	tag	a	3	A	0	N₃⁻ 是一价整体，生成 AgN₃。题给性质类似 Cl⁻，故加氨水后沉淀消失得到无色溶液。	
+T111	w19_11/Q35	tag	fkw	4,5	A	0	NaCl 遇浓硫酸时 Cl⁻ 未升价。冷碱中氯发生歧化，氯水呈酸性，取 2、3。	
+T112	w19_12/Q15	tag	k	5	A	0	生成 1 个 ClO₃⁻ 时有 5 个 Cl 得电子，共用 3Cl₂。按 v、x、y 的位置填 3、5、1，勿把 OH⁻ 的系数 6 填入。	
+T113	w19_12/Q16	tag	vat	1,3	A	0	只有分子间色散力是 Cl₂ 较弱。H–Cl 键、Cl 的第一电离能及 AgCl 在氨水中的溶解度均较大。	
+T114	w19_12/Q17	tag	x	4	A	0	SO₂、S、H₂S 中 S 分别为 +4、0、−2，最低为 H₂S 中的 −2。	
+T115	w19_21/Q1(a)(ii)	tag	v	1	A	0	从给出的反应式读出生成 Cl₂，可写 green gas formed。选写气泡也可，现象写一项即可。	
+T116	w19_21/Q1(b)	tag	v	1	A	0	挥发性向下减小。每个分子的电子更多，诱导偶极间的作用增强，三处相扣。	
+T117	w19_21/Q1(c)(i)	tag	k	5	A	0	冷碱写出 NaCl 和 NaClO 两种盐，配平后说明同一元素 Cl 既被氧化又被还原。	
+T118	w19_21/Q1(c)(ii)	tag	k	5	A	0	两式共有 NaCl 和 H₂O。只在热碱中出现的是 sodium chlorate(V)，NaClO₃。	
+T119	w19_21/Q1(d)	tag	w	5	A	0	用制水过程回答，氯与水形成 HOCl，HOCl 杀灭细菌。写出中间粒子才能同时回答怎么起作用。	
+T120	w19_22/Q3(c)(iii)	tag	x	4	A	0	可以选一条完整路径，浓硫酸能氧化 HI，得到 I₂。另一条是说明磷酸在这里不氧化 I⁻。	
+T121	m20_12/Q14	tag	k	5	A	0	冷却改生成 NaClO。热碱中氯为 −1 和 +5，Na、H 均未改变氧化数。	
+T122	m20_12/Q18	tag	f	4	A	0	NaCl 接受质子生成 HCl，硫仍为 +6，浓硫酸仅作酸。	
+T123	m20_12/Q35	tag	vot	1,2,3	A	0	At₂ 可预测为深色固体。它比 I₂ 更难得电子，H–At 也更弱，故只取 1。	
+T124	m20_22/Q2(a)	tag	v	1	A	0	写 colours become darker down the group，描述颜色深浅即可。	pages/m20_22/qp06.png,pages/m20_22/ms06.png
+T125	m20_22/Q2(b)(i)	tag	o	2	A	0	答 oxidising power decreases down the group。卤离子的还原性趋势与此相反。	pages/m20_22/qp06.png,pages/m20_22/ms06.png
+T126	m20_22/Q2(c)(i)	tag	a	3	A	1	首先出现 cream precipitate。此题评分写 partially dissolves，不能把稀氨水中仍有固体说成完全溶解。	pages/m20_22/qp06.png,pages/m20_22/ms06.png
+T127	m20_22/Q2(c)(ii)	tag	xf	4	A	0	先说明浓硫酸在 NaCl 中作酸，在 NaI 中还作氧化剂。第三点用生成 I₂ 或 I⁻ 的还原性更强补齐。	pages/m20_22/qp06.png
+T128	m20_22/Q2(d)(ii)	tag	t	3	A	0	HCl 到 HI 热稳定性下降，原因是 H–X 键焓降低。别换成 X–X 键。	pages/m20_22/qp06.png
+T129	s20_11/Q12	tag	a	3	A	0	X 同时有白色 AgCl 和黄色 AgI。过量浓氨水溶去 AgCl，Y 为黄色 AgI。	
+T130	s20_11/Q18	tag	xda	4,2,3	A	0	按同族趋势外推，At⁻ 比 I⁻ 更易还原浓硫酸，生成 At₂。AgAt 难溶于稀氨水，At₂ 不能置换 Cl⁻，稀酸水溶液条件也不能推出有 HAt 气体逸出。	
+T131	s20_11/Q36	tag	k	5	A	0	反应 2 需要高温，反应 1 氯有 −1、+1 两价。反应 2 中 O 均为 −2，故取 1、2。	
+T132	s20_12/Q14	tag	v	1	A	0	I₂ 电子多，瞬时偶极引起的分子间吸引强。I₂ 无永久偶极，I–I 键强弱不能解释挥发性。	
+T133	s20_12/Q18	tag	tv	3,1	A	0	同温下 HI 较易分解，可见紫色碘蒸气而 HBr 无明显变化。棕色来自 Br₂。	
+T134	s20_12/Q36	tag	t	3	A	0	H–Br 比 H–I 键能大、键长短，Br 电负性较大使键极性也较大，三项均成立。	
+T135	s20_13/Q13	tag	v	1	A	0	挥发性取决于克服分子间吸引的难易。向下色散力增强，不能用共价键强度作答。	
+T136	s20_13/Q17	tag	a	3	A	0	稀氨水溶解 AgCl 后，过量 HNO₃ 消耗 NH₃，AgCl 重新析出。其余列出的钡盐和铵盐均可溶。	
+T137	s20_22/Q4(a)(i)	tag	a	3	A	0	题中乳白色沉淀指向 AgBr，故卤素 X 是 bromine。	pages/s20_22/qp08.png,pages/s20_22/ms09.png
+T138	s20_22/Q4(a)(ii)	tag	a	3	A	0	乳白色的是固体，写 Ag⁺(aq) + Br⁻(aq) → AgBr(s)。以 X⁻ 代 Br⁻ 也需保留物态。	pages/s20_22/qp08.png,pages/s20_22/ms09.png
+T139	s20_22/Q4(a)(iii)	tag	a	3	A	1	写出试剂浓度并匹配现象。加浓氨水沉淀溶解，或加稀氨水只有少量溶解。	pages/s20_22/qp08.png,pages/s20_22/ms09.png
+T140	w20_11/Q14	tag	o	2	A	0	ns²np⁵ 对应卤素。A 为 F，C 为 Cl，F₂ 氧化性强于 Cl₂。另两项为第 2 族。	
+T141	w20_11/Q16	tag	fx	4	A	0	NaBr 先接受质子，再把硫从 +6 还原到 +4。KCl 和碳酸盐仅表现酸碱反应。	
+T142	w20_11/Q23	tag	a	3	C	0	碘代烷发生亲核取代释放 I⁻，AgI 为黄色。取代的类别要用第 15 章判断。	
+T143	w20_12/Q14	tag	a	3	C	1	加氨使配合平衡右移，游离 Ag⁺ 减少，题图的沉淀平衡左移。Ag 仍为 +1，固定温度下第二式的 K 不取决于 X⁻。	pages/w20_12/qp06.png
+T144	w20_12/Q17	tag	xkat	4,5,3	A	0	浓硫酸把 I⁻ 氧化成 I₂。NaClO₃ 需热碱，Cl 电负性高于 Br，AgI 不溶于稀氨水。	pages/w20_12/qp06.png
+T145	w20_21/Q4(a)(i)	tag	v	1	A	0	由 Cl₂ 到 I₂ 挥发性下降。解释要把电子数增加与分子间作用增强连起来。	pages/w20_21/ms10.png
+T146	w20_21/Q4(a)(ii)	tag	t	3	A	0	直接比较 H–X 键焓，三者中 H–I 最低，最容易受热断裂。	pages/w20_21/ms10.png
+T147	w20_21/Q4(a)(iv)	tag	k	5	A	0	按题给的氯类比，用 I 替换全部 Cl，写 3I₂ + 6NaOH → 5NaI + NaIO₃ + 3H₂O。	pages/w20_21/ms10.png
+T148	m21_12/Q16	tag	ka	5,3	A	0	0 → −1 和 +1 锁定冷稀碱，−1 的氯与 Ag⁺ 形成白色 AgCl。	
+T149	m21_12/Q17	tag	x	4	A	0	S 从 +6 降至 H₂S 中的 −2，故 H₂S 是还原产物。生成 SO₂ 和 S 也都是还原，被氧化的是 I⁻。	
+T150	m21_22/Q2(a)	tag	w	5	A	0	写出实际用途 kills bacteria。净水是题干已经给出的场景。	pages/m21_22/qp04.png
+T151	m21_22/Q2(c)(i)	tag	t	3	A	0	从 HCl 到 HI，热稳定性下降，具体原因用 H–X bond energy decreases。	pages/m21_22/qp04.png,pages/m21_22/qp05.png,pages/m21_22/ms07.png
+T152	m21_22/Q2(c)(ii)	tag	x	4	A	0	HSO₄⁻、SO₂、H₂S 中 S 依次为 +6、+4、−2。第一项的总电荷为 −1。	pages/m21_22/qp04.png,pages/m21_22/qp05.png,pages/m21_22/ms07.png
+T153	m21_22/Q2(c)(iii)	tag	r	2	A	0	越向下卤离子越易被氧化，还原性越强，硫就能降到更低的氧化态。	pages/m21_22/qp04.png,pages/m21_22/qp05.png,pages/m21_22/ms07.png
+T154	m21_22/Q2(d)(ii)	tag	k	5	A	0	冷碱产物是 NaCl 和 NaClO。补上 H₂O 后，NaOH 的系数为 2。	pages/m21_22/qp04.png,pages/m21_22/qp05.png,pages/m21_22/ms07.png
+T155	s21_11/Q16	tag	a	3	A	0	Cl⁻、I⁻ 各 0.25 mmol，Ag⁺ 共 0.50 mmol。两种银盐都形成，浓氨水只溶去 AgCl，留下黄色 AgI。	
+T156	s21_11/Q17	tag	v	1	A	0	同为双原子分子，电子数决定电子云变形难易。键长、键能和电负性都不能直接解释汽化。	
+T157	s21_12/Q16	tag	dx	2,4	A	0	两管要各有 X⁻ 升价。Br₂ 氧化 I⁻，浓硫酸氧化 Br⁻。生成 AgCl 或有机消去都没有氧化卤离子。	
+T158	s21_12/Q17	tag	w	5	A	0	在给出的含氯粒子中选 ClO⁻，也可写 OCl⁻。ClO₂⁻ 多一个氧，Cl⁻ 与 HCl 都不是题问的杀菌粒子。	
+T159	s21_12/Q24	tag	a	3	A	0	溴代烷给 cream AgBr。比较同类卤代烷，C–I 键比 C–Br 弱，故相应碘代烷更快产生沉淀。	
+T160	s21_13/Q15	tag	vt	1,3	A	0	越向下分子间作用越强，挥发性下降。HX 的热稳定性降低，同时还原性增强。	
+T161	s21_13/Q16	tag	a	3	A	0	加浓氨水后仍有黄色 AgI，所以必须含 I⁻。沉淀质量减少又要求有可溶部分，选项中只有 NaCl 和 NaI 的混合物符合。	
+T162	s21_13/Q35	tag	kw	5	A	0	NaClO₃ 只由热浓 NaOH 路线生成。冷碱得 NaClO，水中得 HOCl，取 1。	
+T163	s21_21/Q3(a)(i)	tag	f	4	A	0	NaCl + H₂SO₄ → NaHSO₄ + HCl。若用 Na₂SO₄ 写产物，NaCl 和 HCl 均需配 2。	
+T164	s21_21/Q3(a)(ii)	tag	f	4	A	0	氯离子接受质子，类型写 acid–base reaction。无需引入氧化还原。	
+T165	s21_21/Q3(b)(i)	tag	f	4	A	0	NaI 第一步生成 HI，潮湿空气中的白雾来自 hydrogen iodide，紫色蒸气才是 I₂。	
+T166	s21_21/Q3(b)(ii)	tag	x	4	A	0	深灰色固体是 I₂，另一个产物可写 sulfur 或 hydrogen sulfide。题问的是后续反应。	
+T167	s21_21/Q3(c)	tag	x	4	A	0	I⁻ 比 Cl⁻ 还原性强。前者被氧化成有色的 I₂，后者没有被氧化。	
+T168	s21_21/Q3(d)	tag	x	4	A	0	把 2HBr 换成离子，2Br⁻ + 2H⁺ + H₂SO₄ → Br₂ + 2H₂O + SO₂。电荷总和为零。	
+T169	s21_21/Q4(b)	tag	s	2	A	0	题给 Br₂ 转为 HBr，橙棕色褪去。直接写 bromine is decolourised。	
+T170	s21_22/Q1(a)	tag	a	3	A	0	MBr₂ 释放 Br⁻，银盐式为 AgBr，颜色 cream。两项都要写。	
+T171	s21_22/Q1(b)	tag	a	3	A	0	一份 MBr₂ 含两个 Br⁻，故需 2AgNO₃，生成 2AgBr 和 M(NO₃)₂。	
+T172	s21_22/Q1(d)(i)	tag	d	2	A	0	Cl₂ 置换出 Br₂，原本无色的水溶液变橙棕色。写溶液的颜色变化。	
+T173	s21_22/Q1(d)(ii)	tag	d	2	A	0	更强的氧化剂 Cl₂ 置换 Br₂，题目要的反应名称是 displacement。	
+T174	s21_22/Q1(e)	tag	x	4	A	0	不溶固体、直接加一种试剂这两个限制指向浓硫酸。若含 Br⁻，应有红棕色蒸气。	
+T175	s21_23/Q1(a)(i)	tag	v	1	A	0	问的是分子间作用的强度，写 increases，方向与挥发性相反。	
+T176	s21_23/Q1(a)(ii)	tag	v	1	A	0	按 Cl₂、Br₂、I₂ 的顺序填 gas、liquid、solid。题目只问物态。	
+T177	s21_23/Q1(b)	tag	d	2	A	0	氯水变橙棕色，碘水无可见变化。第三点必须同时比较，Cl₂ 的氧化性强于 Br₂，I₂ 则弱于 Br₂。	
+T178	s21_23/Q1(c)	tag	k	5	A	0	漂白液需要 ClO⁻。Cl₂ + 2NaOH → NaCl + NaClO + H₂O，注意氯化钠也要写。	
+T179	w21_11/Q16	tag	sd	2	A	0	第 3、6 管置换出 I₂，第 7、8、9 管原有 I₂ 仍在。五管的上层己烷呈紫色，别漏计未反应的三管。	
+T180	w21_11/Q17	tag	k	5	A	0	NaClO₃ 的氧质量分数为 48 ÷ 106.5 = 45.1%，故用热浓碱，Cl 为 +5。	
+T181	w21_12/Q15	tag	d	2	A	0	还原 Cl₂ 要 Br⁻ 供电子，I₂ 则不能氧化 Br⁻。Cl₂ 还能氧化 I⁻，F₂ 也不是最弱氧化剂。	
+T182	w21_12/Q17	tag	x	4	C	0	还原到 H₂S 确定 I⁻。另一条线索要用锶盐的红色焰色，故为 SrI₂。	
+T183	m22_12/Q6	tag	t	3	A	0	HCl 到 HI 电子数增多，分子间色散力增强。键极性反而减小，三者没有 HF 型氢键。	
+T184	m22_12/Q22	tag	had	3,2	A	0	H₂ 与 Cl₂ 生成无色 HCl。Br₂ 氧化 I⁻，AgI 和 AgBr 分别为黄和乳白色，均非白色。	
+T185	m22_12/Q23	tag	k	5	A	0	NaOH 为 0.100 × 6.0 = 0.60 mol，每 6 mol 碱生成 5 mol NaCl，得 0.50 mol。	
+T186	m22_22/Q3(a)	tag	ho	3,2	A	1	先写反应越来越不剧烈。解释须给两点，可写电负性下降、吸引外来电子的能力减弱。评分页末项把核电荷和屏蔽的相对影响写反，勿照抄。	pages/m22_22/qp08.png,pages/m22_22/ms06.png
+T187	m22_22/Q3(b)(ii)	tag	fx	4	A	0	两行都要填 acid–base，只有 NaBr 还填 redox。浓硫酸能氧化 Br⁻，不能氧化 Cl⁻。	pages/m22_22/qp08.png,pages/m22_22/qp09.png,pages/m22_22/ms06.png
+T188	m22_22/Q3(c)	tag	t	3	A	0	直接比较 H–Cl 与 H–I 两条键。H–Cl 键更强，同样加热条件下更难分解。	pages/m22_22/qp08.png,pages/m22_22/qp09.png
+T189	s22_11/Q17	tag	x	4	A	0	找还原程度最深的含硫产物 H₂S。两个 H 共 +2，S 为 −2。	
+T190	s22_11/Q25	tag	f	4	A	0	KCl 被浓硫酸质子化产生酸性 HCl 气体。其余路线分别给 NH₃、H₂ 或不放气。	
+T191	s22_12/Q22	tag	bvo	1,2	A	0	X 的分子内键更弱、分子间力更强，位置低于 Y 和 Z。Y 氧化性较强，故 X、Y、Z 为 I、Cl、Br。	
+T192	s22_12/Q23	tag	k	5	A	0	热碱产生 Cl⁻ 和 ClO₃⁻，Cl 为 −1、+5。冷碱应为 −1、+1，没有 +3。	
+T193	s22_13/Q22	tag	sd	2	A	0	氯气氧化 I⁻，下层水相先变棕。I₂ 也溶于上层己烷，使其显紫色，两层均有变化。	
+T194	s22_13/Q23	tag	v	1	A	0	Cl₂ 较易挥发。Br₂ 分子电子更多，分子间吸引更强，蒸发更难。	
+T195	s22_22/Q2(d)	tag	a	3	A	1	两步分别写 AgNO₃(aq)、稀 NH₃(aq)。白、乳白、黄三种沉淀依次完全溶解、少量溶解、不溶。若选浓氨水须同步改写 AgBr 的现象。	pages/s22_22/qp04.png,pages/s22_22/qp05.png,pages/s22_22/ms08.png
+T196	s22_22/Q3(d)(i)	tag	f	4	A	0	题干限定生成 HI 这一步，I⁻ 接受质子，属于 acid–base reaction。	pages/s22_22/qp07.png
+T197	s22_22/Q3(d)(ii)	tag	x	4	A	1	这份评分表列出生成 H₂S 的路径。S 得 8e⁻，故 8HI + H₂SO₄ → 4I₂ + H₂S + 4H₂O。	pages/s22_22/qp07.png,pages/s22_22/ms10.png
+T198	s22_22/Q3(d)(iii)	tag	r	2	A	0	HI 是比 HCl 更强的还原剂，能继续还原浓硫酸。把比较对象写明。	pages/s22_22/qp07.png,pages/s22_22/ms10.png
+T199	s22_23/Q4(b)(ii)	tag	a	3	A	0	黄沉淀确定 I⁻。只写沉淀步骤 Ag⁺ + I⁻ → AgI，略去有机物和乙醇。	pages/s22_23/qp10.png,pages/s22_23/qp11.png
+T200	w22_11/Q21	tag	xd	4,2	A	0	浓硫酸能氧化 Br⁻，不能氧化 Cl⁻。Br₂ 不能置换 Cl⁻，I₂ 也不能置换 Br⁻。	pages/w22_11/qp08.png,pages/w22_11/ms02.png
+T201	w22_11/Q22	tag	k	5	D	1	热碱配平得 x = 3。官方键 B 还取钠离子浓度下降。Na⁺ 的量守恒，只有最终体积增大时浓度才会下降。题面没有给出最终体积。	pages/w22_11/qp08.png,pages/w22_11/ms02.png
+T202	w22_12/Q21	tag	w	5	A	0	HOCl 和 ClO⁻ 中的 Cl 均为 +1。不要用 Cl⁻ 的 −1 或离子总电荷作答。	
+T203	w22_12/Q22	tag	af	3,4	A	0	白雾提供的氯离子生成白色 AgCl，可溶于稀氨水。原样品易溶，故为 NaCl。	
+T204	w22_21/Q2(c)	tag	a	3	A	0	写全先后两次现象，形成白色沉淀，再加稀氨水后沉淀溶解。	
+T205	w22_21/Q2(d)	tag	d	2	A	0	MgCl₂ 提供 Cl⁻。Br₂ 的氧化性不足以氧化 Cl⁻，所以原来的橙色保留。	
+T206	w22_21/Q3(b)	tag	k	5	A	0	已给出 NaCl，须同时补 sodium chlorate(I) 和 water。只写含氯产物会漏水。	
+T207	w22_22/Q2(e)(i)	tag	d	2	A	0	观察为橙色保留，解释为 Br₂ 不能氧化 Cl⁻。即使 Cl⁻ 过量，氧化性顺序也不改变。	
+T208	m23_12/Q18	tag	ax	3,4	A	0	稀氨水后黄色残渣 Q 为 AgI。滤液加酸重新得到白色 R 为 AgCl。按题意加热后分别见紫色蒸气和白雾。	
+T209	m23_22/Q2(d)(i)	tag	x	4	A	1	可写紫色碘蒸气和气泡，两种不同现象均见评分表。若写白色 SrSO₄ 沉淀，还用到了第 10 章。	pages/m23_22/qp06.png,pages/m23_22/qp07.png,pages/m23_22/ms07.png
+T210	m23_22/Q4(b)(i)	tag	a	3	A	0	顺着反应 2 的 AgNO₃ 路线看 2-溴丁烷，产生乳白色 AgBr。黄色沉淀属于另一条反应线。	pages/m23_22/qp12.png,pages/m23_22/qp13.png
+T211	s23_11/Q17	tag	x	4	A	0	I⁻ 还原性比 Cl⁻ 强，能继续把硫酸还原出不同含硫产物。两个盐第一步都生成 HX。	
+T212	s23_11/Q22	tag	i	1	A	0	Br₂ 和 ICl 都有 70 个电子，ICl 另有永久偶极。IBr 与 ICl 都有极性，前者电子更多，色散力更强。	pages/s23_11/qp09.png
+T213	s23_12/Q22	tag	a	3	C	0	白色 AgCl 说明有 Cl⁻。还需第 12 章的铵根检验，碱加热放出 NH₃，使湿润指示纸变蓝，故为 NH₄Cl。	
+T214	s23_13/Q17	tag	vo	1,2	A	0	从 I 到 At，距核更远、屏蔽更强，电负性下降。分子电子更多，挥发性也下降。	
+T215	s23_13/Q24	tag	hvo	3,1,2	A	0	等量 H₂ 和 Cl₂ 化合只得 HCl。I₂ 氧化性弱但仍可作氧化剂，挥发性向下下降，Br⁻ 只把硫酸还原到 SO₂。	
+T216	s23_13/Q25	tag	x	4	A	0	比较两种阴离子失电子能力。Br⁻ 比 Cl⁻ 强，能还原浓硫酸而产生 Br₂。	
+T217	s23_21/Q3(c)(i)	tag	k	5	A	0	目标是 chlorate(V)，写 hot aqueous sodium hydroxide，勿漏温度或水溶液条件。	
+T218	s23_22/Q2(d)(i)	tag	w	5	A	0	Cl₂ + H₂O ⇌ HOCl + HCl。用可逆箭头，两个含氯产物不能少。	
+T219	s23_22/Q2(d)(ii)	tag	k	5	A	0	三个 Cl₂ 共六个 Cl 原子，其中五个进入 NaCl，一个进入 NaClO₃。配上 6NaOH 和 3H₂O。	
+T220	s23_22/Q2(e)(i)	tag	w	5	A	0	题目限定 ion，写 ClO⁻。HOCl 是中性分子，Cl⁻ 不起此作用。	
+T221	s23_23/Q4(a)(i)	tag	f	4	A	0	把钠盐中的阳离子改为 K⁺ 即得 KCl + H₂SO₄ → KHSO₄ + HCl。另一条硫酸盐写法也获分。	
+T222	s23_23/Q4(a)(ii)	tag	x	4	A	0	既要说 HI 被浓硫酸氧化，也要指出气体不纯。例如 SO₂ 或 H₂S 也会生成。	
+T223	w23_11/Q22	tag	v	1	A	0	X₂ 没有永久偶极，向下色散力增强。X–X 键能和原子电离能都不能解释挥发性。	
+T224	w23_11/Q23	tag	da	2,3	A	0	Br₂ 不能氧化 Cl⁻。AgBr 为乳白色，F 得电子形成阴离子，I⁻ 比 Cl⁻ 更易还原别的物质。	
+T225	w23_12/Q24	tag	v	1	A	0	I₂ 分子间色散力更强，所以熔点高。分子没有永久偶极，且 I–I 共价键比 Cl–Cl 弱。	
+T226	w23_12/Q25	tag	x	4	A	0	I⁻ 比 Cl⁻ 易被氧化。浓硫酸接受电子，作氧化剂，得到 I₂ 的是 NaI 一管。	
+T227	w23_21/Q1(c)	tag	dfa	2,4,3	A	1	三管原液均为 NaCl(aq)。加溴水保留橙色，加浓硫酸仍无色，加 AgNO₃ 得白色沉淀。不能套固体盐的白雾。	pages/w23_21/qp02.png,pages/w23_21/qp03.png
+T228	m24_12/Q21	tag	xa	4,3	A	0	NaI 能生成 H₂S，另一份 NaI 生成的 AgI 不溶于浓氨水，最终仍有黄色固体。	
+T229	m24_12/Q23	tag	k	5	A	0	式 2 中 Cl 从 +5 到 +7 和 −1，式 3 从 0 到 +5 和 −1。式 1 中 Cl 只降价，氧升价，属于一般氧化还原。	
+T230	m24_22/Q2(b)(i)	tag	k	5	A	0	题干强调同一物种既被氧化又被还原，术语是 disproportionation。	pages/m24_22/ms06.png
+T231	m24_22/Q2(b)(ii)	tag	k	5	A	0	冷碱已给 NaCl 与水，另一种含氯产物 G 为 NaClO。	pages/m24_22/ms06.png
+T232	m24_22/Q2(b)(iii)	tag	k	5	A	0	产物按 NaClO₃、NaCl、H₂O 的次序配 1、5、3，反应物为 3Cl₂ 和 6NaOH。	pages/m24_22/ms06.png
+T233	m24_22/Q2(b)(iv)	tag	a	3	A	0	白色 AgCl 沉淀先出现，后溶于稀氨水。用 white precipitate 和 dissolves 各交代一步。	pages/m24_22/ms06.png
+T234	s24_11/Q21	tag	xv	4,1	A	0	最低硫价 +4 对应 Br⁻，若是 I⁻ 可到 −2。比 Br₂ 挥发性低的是 I₂。	
+T235	s24_11/Q22	tag	a	3	C	0	与稀硫酸无沉淀，按第 10 章排除 Ba²⁺。银盐在氨水中部分溶解指向 Br⁻，故为 MgBr₂。	
+T236	s24_12/Q19	tag	k	5	A	0	冷碱中 Cl 从 0 同时变为 −1 和 +1，既被氧化又被还原。	
+T237	s24_12/Q21	tag	xsv	4,2,1	A	0	KI 遇浓硫酸生成紫色 I₂ 蒸气。碘水溶液呈棕色，固态靠分子间力维持，HI 的分解也比 HCl 容易。	
+T238	s24_13/Q21	tag	xta	4,3	A	0	HBr 把浓硫酸还原成 SO₂。它比 HCl 易分解，AgBr 为乳白色，Br⁻ 不能使碘水褪色。	
+T239	s24_21/Q1(a)	tag	v	1	A	0	293 K 的三种颜色按评分表可写 green、brown、dark grey。一个空错就会丢掉这一分。	pages/s24_21/qp02.png
+T240	s24_21/Q1(b)	tag	v	1	A	0	分子电子更多，瞬时偶极–诱导偶极作用更强，挥发性下降。题问趋势和原因，要有三层。	pages/s24_21/qp02.png
+T241	s24_21/Q1(c)(i)	tag	d	2	A	0	Br₂ + 2I⁻ → 2Br⁻ + I₂。净离子式不保留 Na⁺，两边电荷均为 −2。	pages/s24_21/qp02.png
+T242	s24_21/Q1(c)(ii)	tag	o	2	A	0	角色和解释连写，Br₂ is an oxidising agent because it removes electrons from I⁻ ions。	pages/s24_21/qp02.png
+T243	s24_21/Q1(d)(i)	tag	f	4	A	0	只写质子转移，NaBr + H₂SO₄ → NaHSO₄ + HBr。氧化生成 Br₂ 属下一步。	
+T244	s24_21/Q1(d)(ii)	tag	x	4	A	0	选 NaCl。Cl⁻ 还原性太弱，HCl 不被消耗。Br⁻ 和 I⁻ 均能还原浓硫酸，导致相应 HX 收率降低。	
+T245	w24_11/Q21	tag	fa	4,3	A	0	第一管得到 HCl 而非 Cl₂，不能氧化 KI。第二管已有氨水，AgCl 溶解，最终两管都无色。	
+T246	w24_11/Q22	tag	rt	2,3	A	0	向下 HX 更易被氧化，H–X 键变弱使热稳定性下降。两列趋势相反。	
+T247	w24_12/Q22	tag	a	3	A	0	AgBr 为 cream，最易溶于氨水的是 AgCl，分别比较颜色和溶解程度。	
+T248	w24_12/Q23	tag	k	5	A	0	ICl 中 Cl 为 −1，I 为 +1。x 与冷碱中 ClO⁻ 的氯相同，y 与两种 chlorate 均不同。	
+T249	w24_21/Q2(a)(i)	tag	v	1	A	0	三个颜色按顺序写 yellow-green、red-brown、dark grey。常温碘看晶体的颜色。	
+T250	w24_21/Q2(a)(ii)	tag	o	2	A	0	写出从 Cl₂ 到 I₂ 氧化性下降。题目比较单质得电子能力。	
+T251	w24_21/Q2(a)(iii)	tag	h	3	A	0	氯气被消耗，写 the green colour disappears。单写生成 HCl 没说明观察。	
+T252	w24_21/Q2(a)(iv)	tag	t	3	A	0	在解释中点明 H–X covalent bond strength decreases，不能只重复热稳定性降低。	
+T253	w24_21/Q2(c)(i)	tag	k	5	A	0	目标 NaClO 需要 cold aqueous NaOH。升高温度会改生成 NaClO₃。	
+T254	w24_21/Q2(c)(iv)	tag	a	3	A	0	先写可见白色沉淀，再说明释出的 Cl⁻ 与 Ag⁺ 生成 AgCl。评分也接受写出 AgCl 的名称或化学式作为解释。	
+T255	m25_12/Q19	tag	d	2	A	0	V₂ 置换 U⁻、W⁻，W₂ 只置换 U⁻。被氧化最容易的是 U⁻，还原性依次 U⁻、W⁻、V⁻。	pages/m25_12/qp08.png
+T256	m25_12/Q23	tag	bvt	1,3	A	1	B 中色散力随族向下增强。A 的键长、C 的沸点都应上升，D 的 H–X 键能应下降。图中从 Cl 开始。	pages/m25_12/qp09.png
+T257	m25_12/Q32	tag	a	3	C	1	稀氨水溶解完全，锁定 C 或 D 的氯代烷。第 15 章消去需相邻碳有氢，D 的相邻碳连四个碳，排除 D。	pages/m25_12/qp12.png
+T258	m25_22/Q3(a)(i)	tag	v	1	A	0	表中两格各需颜色和状态，Br₂ 为 red-brown liquid，I₂ 为 grey solid。	pages/m25_22/qp08.png
+T259	m25_22/Q3(a)(ii)	tag	b	1	A	0	向下原子变大，键长增加，轨道重叠减小，核对成键电子对的吸引变弱。这里全程讨论 X–X。	pages/m25_22/qp08.png
+T260	m25_22/Q3(b)	tag	w	5	A	0	写氯与水生成 HCl 和 HOCl 的方程式，再点明 HOCl 或 ClO⁻ 杀灭细菌。	pages/m25_22/qp08.png
+T261	m25_22/Q3(c)(i)	tag	x	4	A	0	H₂S 代表硫降至 −2，要求还原性最强的 I⁻。题问钠盐，写 NaI。	pages/m25_22/qp08.png
+T262	m25_22/Q3(c)(ii)	tag	f	4	A	0	限定 only acid–base，不能再有氧化还原，三种盐中只有 NaCl 符合。	pages/m25_22/qp08.png
+T263	m25_22/Q3(c)(iii)	tag	a	3	A	0	NaBr 溶液加 AgNO₃ 产生 cream precipitate，颜色和固体状态同时写。	pages/m25_22/qp08.png
+T264	s25_11/Q18	tag	vht	1,3	A	0	最高沸点和最强色散力都指 I₂，但 HI 最不稳定，前两项错。Cl₂ 最易挥发且与氢反应最快，只取 3。	
+T265	s25_11/Q19	tag	k	5	A	0	要将部分氯从 0 变成 +5，选 hot concentrated NaOH(aq)。冷稀碱只能给 +1。	
+T266	s25_12/Q17	tag	v	1	A	0	每个分子电子数上升，色散力增强使挥发性降低。分子内共价键变化不能直接解释。	
+T267	s25_12/Q20	tag	x	4	A	0	Br⁻ 被氧化成 Br₂，作还原剂。硫从硫酸的 +6 降至 SO₂ 的 +4。	
+T268	s25_13/Q17	tag	a	3	A	0	生成的 AgCl 在氨水中溶解，得无色溶液。KI 会给 AgI，加酸不能使 AgCl 这样溶解。	
+T269	s25_13/Q19	tag	tvr	3,1,2	A	0	H–Br 比 H–I 键强，所以 HBr 更耐热。I⁻ 还原性更强，Cl₂ 分子间力更弱，单质氧化性要看得电子能力。	
+T270	s25_14/Q18	tag	vao	1,3,2	A	0	I₂ 分子间作用较强，熔点较高。AgI 更难溶，HCl 更稳定，I₂ 氧化性更弱。	
+T271	s25_14/Q23	tag	k	5	A	0	冷碱中的 K⁺ 是旁观离子。两种阴离子为 Cl⁻ 和 ClO⁻。	
+T272	s25_23/Q6(a)(ii)	tag	w	5	A	0	说明制法即可，把 Cl₂ 通入水中。加 NaOH 会生成盐。	
+T273	s25_23/Q6(a)(iii)	tag	w	5	A	0	写一种用途，如 killing bacteria in drinking water。	
+T274	s25_24/Q3(d)(ii)	tag	t	3	A	1	HCl 更稳定先与 Cl 半径更小相连，再说明轨道重叠较大或原子核对共用电子对吸引更强。单写键强容易漏分。	pages/s25_24/qp06.png,pages/s25_24/qp07.png,pages/s25_24/ms09.png
+T275	w25_11/Q21	tag	x	4	A	0	两式同时满足要求先得 HX 再能还原硫酸至 SO₂。Br⁻ 和 I⁻ 均可，I⁻ 还能继续还原。	
+T276	w25_11/Q22	tag	d	2	A	0	I₂ 比 Br₂ 氧化性弱，不能氧化 Br⁻，所以不发生置换。	
+T277	w25_11/Q30	tag	a	3	C	1	先断更弱的 C–I，I⁻ 生成黄色 AgI。看第一个有机产物，只将 I 换为 OH，环上 Cl 和 CH₂Cl 均保留。	pages/w25_11/qp11.png
+T278	w25_12/Q21	tag	k	5	A	0	NaOH 过量，热碱的 Cl₂ 与 NaClO₃ 按 3 比 1 计，0.600 ÷ 3 × 106.5 = 21.3 g。	
+T279	w25_12/Q22	tag	xd	4,2	A	0	X 给 H₂S，确定为 NaI，能还原 Br₂。Y 对应氯化物。硫从 +6 到 −2 要 8 个 I⁻，6 个只能到 S。	
+T280	w25_14/Q21	tag	d	2	A	0	唯一反应是 X 氧化 Z 中的 Br⁻，故 X 为 Cl₂、Z 为 HBr，Y 为不能氧化 Br⁻ 的 I₂。	
+T281	w25_14/Q22	tag	k	5	A	0	热 KOH 的离子式与热 NaOH 相同，含氯阴离子是 Cl⁻ 和 ClO₃⁻，两种都要保留。	
+T282	w25_24/Q1(a)(i)	tag	o	2	A	0	把电子来源说完整，halogens remove electrons from another reactant。只说自己活泼没有解释作用。	pages/w25_24/qp02.png,pages/w25_24/ms07.png
+T283	w25_24/Q1(a)(iii)	tag	h	3	A	1	题目包括冷却，观察写 purple vapour disappears。高温平衡中仍有 I₂，冷却时紫色消失不证明完全反应。	pages/w25_24/qp02.png,pages/w25_24/ms07.png
+T284	w25_24/Q1(b)(i)	tag	b	1	A	0	第一分把 Br–Br 较弱和 Br 原子较大写在一起。第二分明确 Br 原子轨道重叠较少。	pages/w25_24/qp02.png,pages/w25_24/ms07.png
+T285	w25_24/Q1(b)(ii)	tag	t	3	A	0	只比较 HCl 和 HBr，写 HCl is more thermally stable 即可。题中的 NH₃ 不改变比较对象。	pages/w25_24/qp02.png,pages/w25_24/ms07.png
+T286	w25_24/Q1(c)(i)	tag	ax	3,4	A	1	银盐空格分别填 cream precipitate 和 yellow precipitate。浓酸两格填 NaCl 产生白雾、NaBr 产生棕色液体。反应类型与 NaI 现象已印出。	pages/w25_24/qp02.png,pages/w25_24/qp04.png,pages/w25_24/ms07.png
+T287	w25_24/Q1(c)(ii)	tag	x	4	A	1	两种固体要同时答对，黑色为 I₂，黄色为 S。题表的气泡按评分要求归于 H₂S。	pages/w25_24/qp02.png,pages/w25_24/qp04.png,pages/w25_24/ms08.png
+X089	m16_12/Q10	cross	v	1	C	0	标准态从 Cl₂(g) 开始，原子化按生成 1 mol 气态原子计，故 ½Cl₂(g) → Cl(g)。	pages/m16_12/qp04.png
+X096	s16_11/Q1	cross	v	1	C	0	溴的标准态是液体，反应物写 ½Br₂(l)，产物是 Br(g)。不要用气态分子起算。	
+X110	s16_13/Q13	cross	b	1	C	0	S₈ 与 Cl₂ 的分子内均有共价键。另两种金属有金属键，Ar 是单原子。	
+X142	s16_22/Q2(a)(ii)	cross	vb	1	C	0	F₂、Cl₂ 已是气体。液溴和固碘原子化还要克服分子间力，原子化焓不能直接取键能的一半。	pages/s16_22/qp04.png,pages/s16_22/ms03.png
+X143	s16_22/Q2(a)(iii)	cross	i	1	D	1	本题按题给键能及评分算法，½(242 + 151) − E(I–Cl) = −24，得 220.5 kJ mol⁻¹。严格按标准态计算还要处理物态变化。	pages/s16_22/qp04.png,pages/s16_22/ms03.png
+X282	s18_11/Q6	cross	vb	1	A	0	I₂ 分子内有共价键，晶格中分子之间有色散力。另三种各为单一的巨型结构。	
+X366	m19_22/Q2(a)(ii)	cross	it	1,3	A	0	F₂ 只有色散力。HCl 分子有永久偶极，分子间吸引总的更强，沸点更高。	
+X424	s19_23/Q2(a)(i)	cross	v	1	A	0	固体碘中的 I₂ 分子按规则排列，得分词是 regular arrangement。	pages/s19_23/qp04.png
+X425	s19_23/Q2(a)(ii)	cross	vb	1	A	0	先列 I–I 共价键和分子间色散力，升华只克服后一种，气体中仍是 I₂。	pages/s19_23/qp04.png
+X523	w20_11/Q4	cross	v	1	A	0	液溴由非极性 Br₂ 组成，只有瞬时偶极作用。水、乙醇能形成氢键，HCl 有永久偶极。	
+X630	w21_11/Q8	cross	v	1	C	0	固态碘按 ½I₂(s) → I(g) 写，必须从标准态生成一摩尔气态原子。	
+X714	s22_23/Q2(b)(ii)	cross	v	1	D	1	题设指定按金属预测 Ts，选 giant metallic 和高于 250 °C。固氯、固溴填 simple molecular。此预测不能当实测值。	pages/s22_23/qp04.png,pages/s22_23/qp05.png,pages/s22_23/ms08.png
+X915	w24_22/Q3(e)	cross	v	1	A	0	固氮与固碘都是双原子分子规则排列，晶格名称为 simple molecular。	
+X1018	w15_22/Q1(c)(i)	cross	v	1	A	0	Ar 和 F₂ 都有 18 个电子，色散力相近，分开粒子所需能量相近。	
+X1019	w15_22/Q1(c)(ii)	cross	it	1,3	A	0	F₂ 非极性，HCl 有永久偶极。要比较吸引力强弱并指出分开 HCl 分子更费能量。	
+X1614	w24_12/Q6	cross	i	1	A	0	Br₂ 和 ICl 等电子，区别是 ICl 有永久偶极。沸腾时不需要断分子内的共价键。	
+X001	s15_11/Q2	cross	t	3	A	0	汽化时主要克服分子间力，故比较汽化焓。断键焓量度的是分子内共价键。	
+X144	s16_22/Q2(b)(i)	cross	t	3	A	0	从 HCl 到 HI 分子电子数增多，色散力增强。别用 H–X 键能解释沸点。	pages/s16_22/qp04.png,pages/s16_22/qp05.png,pages/s16_22/ms03.png
+X145	s16_22/Q2(b)(ii)	cross	t	3	A	0	HF 分子之间有氢键，分开它们需要更多能量，故偏离其余三者的趋势。	pages/s16_22/qp04.png,pages/s16_22/qp05.png,pages/s16_22/ms03.png
+X176	m17_22/Q2(a)(ii)	cross	t	3	A	0	H–F 高度极性，HF 分子之间能形成较强氢键，汽化需要更多能量。	
+X471	m20_22/Q2(d)(i)	cross	t	3	A	0	先写沸点升高，再连到电子数增多和色散力增强。	pages/m20_22/qp06.png
+X550	w20_21/Q4(a)(iii)	cross	t	3	A	1	HF 形成氢键。HI 虽然电子更多，整体分子间吸引仍较弱，因此沸点更低。	pages/w20_21/ms10.png
+X647	w21_22/Q1(a)(i)	cross	t	3	A	0	HI 分子的电子比 HCl 和 HBr 更多，电子云更易变形，色散力更强。	pages/w21_22/qp02.png,pages/w21_22/ms05.png
+X1375	w21_22/Q1(a)(ii)	cross	t	3	A	1	HF 的柱要高于 HI。氢键使 HF 的分子间总吸引更强，不能按相对分子质量外推。	pages/w21_22/qp02.png,pages/w21_22/ms05.png
+X007	s15_12/Q10	cross	r	2	C	0	Cu⁺ 与 Cu²⁺ 循环再生。第二步 Cu⁺ 失电子，第三步 Ag 被氧化，银原子减少使镜片变浅。	
+X022	s15_21/Q1(d)(i)	cross	v	1	C	0	写黄绿色氯气褪去，再补第 9 章的黄色火焰或白色 NaCl 固体，任两项。	
+X026	s15_22/Q1(c)(i)	cross	r	2	C	0	阳极 2Cl⁻ → Cl₂ + 2e⁻，阴极 Mg²⁺ + 2e⁻ → Mg。熔盐中没有水竞争放电。	
+X061	w15_12/Q34	cross	o	2	A	0	只有进入 N₂ 的氮被氧化，其余进入 NH₄⁺。全部 Cl 降至 −1，部分 NH₃ 接受质子，取 2、3。	
+X157	w16_12/Q31	cross	r	2	A	0	题给产物是原子，Ag 和 Cl 均为 0。Cl⁻ 失电子，Ag⁺ 得电子，三句全对。	
+X173	m17_22/Q1(b)(ii)	cross	v	1	C	0	绿色消失说明 Cl₂ 被消耗。还需磷燃烧的白色火焰或白色固体补第二个现象。	
+X276	m18_12/Q33	cross	o	2	A	0	NH₃ 一部分还原 Cl₂，另一部分作碱，氢始终 +1，取 1、2。	
+X296	s18_13/Q33	cross	o	2	A	0	只有进入 N₂ 的氮被氧化，其余进入 NH₄⁺。全部 Cl 降至 −1，部分 NH₃ 接受质子，取 2、3。	
+X326	s18_23/Q3(e)(i)	cross	o	2	A	0	直接用 electron acceptor 定义氧化剂，写明得到电子。	pages/s18_23/qp07.png
+X450	w19_21/Q1(a)(i)	cross	r	2	A	0	Cl 由 −1 变为 0，MnO₂ 使 Cl⁻ 氧化，因此是氧化剂。	
+X481	s20_12/Q7	cross	s	2	A	0	Br₂ 非极性，优先溶入上层环己烷，水层颜色变浅。这是萃取，不需要生成新物质。	
+X494	s20_21/Q2(a)(i)	cross	r	2	C	0	每两个 Cu²⁺ 共需四个 I⁻，两个留在 CuI(s)，另两个被氧化成 I₂(aq)。其余三种盐写 aq。	
+X496	s20_21/Q2(a)(iii)	cross	r	2	A	0	类型为 redox。I⁻ 失电子，Cu²⁺ 得电子，得失双方均须交代。	
+X524	w20_11/Q9	cross	o	2	A	0	生成 TiCl₄ 时 Cl 从 0 降为 −1，Ti 仍为 +4。碳被氧化，选 Cl₂。	
+X574	m21_12/Q8	cross	r	2	A	0	I⁻ 升到 0，钒从 +5 降到 +4，依次是钒被还原、碘被氧化。	
+X612	s21_21/Q4(a)	cross	o	2	A	0	Br₂ 中 Br 从 0 降至 −1，因此 Br₂ 是氧化剂。也可用甲酸中 C 从 +2 升至 +4 说明。	
+X651	w21_22/Q3(e)(ii)	cross	o	2	A	0	追踪碘由单质进入产物，氧化数从 0 降低。问被还原的反应物，写 I₂。	
+X713	s22_23/Q2(b)(i)	cross	d	2	A	0	按题设沿族外推，Ts⁻ 还原性较强。Br₂ + 2Ts⁻ → 2Br⁻ + Ts₂，说明 Ts⁻ 还原了 Br₂。	pages/s22_23/qp04.png,pages/s22_23/ms08.png
+X924	m25_22/Q1(b)(i)	cross	v	1	A	0	氯气被磷消耗，直接描述 green colour disappears。	
+X955	s25_14/Q14	cross	r	2	A	0	K₂MnO₄ 的 Mn 是 +6，降到 +2 接收 4e⁻。每生成一份 Cl₂ 放出 2e⁻，故得 2 mol。	
+X963	w25_11/Q14	cross	r	2	C	0	Cu⁺ 与 Cu²⁺ 循环再生。第二步 Cu⁺ 失电子，第三步 Ag 被氧化，银原子减少使镜片变浅。	
+X1165	s18_13/Q19	cross	o	2	C	0	铵盐与碱给 NH₃，Cl₂ 将它氧化成 N₂，同时生成 HCl。剩余氨结合 HCl 得 NH₄Cl。	
+X1250	w19_22/Q3(a)(i)	cross	v	1	A	0	可用绿色氯气褪去作答。若用另一种观察，也可写白烟或白色固体。	
+X1492	s23_13/Q2	cross	r	2	A	0	Mn 从 +7 降到 +2 需 5e⁻，每个 I₂ 放出 2e⁻。最小公倍数为 10，两个 MnO₄⁻ 要 16H⁺。	
+X1505	s23_23/Q1(d)(i)	cross	r	2	A	0	让两个 I⁻ 供电子，另两个与 Cu⁺ 结合。净式为 2Cu²⁺ + 4I⁻ → 2CuI + I₂。	
+X1506	s23_23/Q1(d)(ii)	cross	r	2	A	0	Cu²⁺ 接受来自 I⁻ 的电子，故为氧化剂。题目指定用 electron transfer 解释。	
+X1527	w23_12/Q13	cross	r	2	A	0	CuI 中 I 是 −1，故 Cu 由 +2 降为 +1。系数 2 不改变单个铜的氧化数。	
+X1666	s25_21/Q4(b)(iii)	cross	o	2	A	0	碘分子在滴定中得到电子，氧化维生素 C，因此 I₂ 是 oxidising agent。	pages/s25_21/qp08.png,pages/s25_21/qp09.png
+X090	m16_12/Q11	cross	h	3	C	0	I₂ 消耗 0.60 mol，H₂ 剩 1.40 mol，HI 生成 1.20 mol。Kc = 1.20²/(1.40 × 2.40) = 0.429。	pages/m16_12/qp04.png
+X214	s17_22/Q3(a)	cross	t	3	C	0	断两条 H–Br 键，形成 H–H 与 Br–Br。ΔH = 2 × 366 − 436 − 193 = +103 kJ mol⁻¹。	pages/s17_22/qp04.png
+X217	s17_22/Q3(b)(iii)	cross	t	3	C	0	HBr 分解吸热。升温使平衡右移，吸收部分增加的热量，分解百分率上升。	pages/s17_22/qp04.png,pages/s17_22/qp05.png
+X218	s17_22/Q3(c)(i)	cross	t	3	A	0	Cl₂ 和 H₂ 各 0.015 mol。HCl 消耗 0.030 mol，剩 0.270 mol。	pages/s17_22/qp04.png
+X243	w17_11/Q9	cross	t	3	C	0	解离 x mol HI 时两种产物各 x/2，HI 余 b − x。总压因子抵消，Kp = x²/[4(b − x)²]。	pages/w17_11/qp04.png
+X288	s18_11/Q35	cross	hfa	3,4	A	0	溴和氢化合有电子转移。NaCl 遇浓酸只接受质子，KI 与 AgNO₃ 只形成沉淀。仅 1 正确。	
+X377	s19_11/Q10	cross	t	3	C	0	分解两侧气体系数相等，加压不移。题给正向吸热，升温右移。	
+X603	s21_12/Q10	cross	h	3	C	0	消耗 H₂ 0.40 mol，I₂ 剩 1.60 mol，HI 有 0.80 mol。Kp = 0.80²/(3.20 × 1.60) = 0.125。	
+X606	s21_12/Q34	cross	h	3	C	0	氢氯反应中粒子平均动能取决于温度。1、2 改变温度，3 只改催化剂与浓度。	
+X649	w21_22/Q1(d)(i)	cross	r	2	A	0	O₂ 变成水接受 4e⁻。配四个 I⁻ 供电子，4HI + O₂ → 2I₂ + 2H₂O。	pages/w21_22/qp02.png,pages/w21_22/ms05.png
+X652	m22_12/Q12	cross	h	3	C	0	定容且总物质的量不变，压强翻倍源于升温。生成 HI 放热，升温左移，Kp 降低。	
+X675	s22_12/Q14	cross	h	3	C	0	生成 2 mol HI 各消耗 1 mol H₂ 和 I₂。4.0 = 2²/[3(X − 1)]，所以初始 X = 1.33 mol。	
+X779	s23_12/Q14	cross	t	3	C	0	两种单质各占 4000 Pa，HI 占 112000 Pa。因此 Kp = (4000/112000)² = 1.28 × 10⁻³。	
+X853	m24_12/Q14	cross	h	3	C	0	恒温恒容通入 Ar，三种反应气体的分压都不变，正反应速率与 HI 分压均不变。	
+X896	w24_11/Q13	cross	h	3	C	0	0.26 mol HI 消耗两反应物各 0.13 mol。以剩余量作分母，得 0.26²/(0.07 × 0.02)。	pages/w24_11/qp06.png
+X903	w24_12/Q14	cross	h	3	C	0	设生成 x mol HI。两单质各余 2 − x/2，开方得 x/(2 − x/2) = 3，解得 2.4 mol。	
+X993	s15_12/Q9	cross	t	3	C	0	HI 解离生成等量的 H₂ 和 I₂。Kp = 1/28² = 1.28 × 10⁻³，勿把 28 只除一次。	
+X1318	m21_12/Q31	cross	h	3	C	0	两边总系数相同，常数无单位且 Kc = Kp = 17.15²/(2.27 × 2.84) ≈ 45.6。取 1、2。	
+X1350	w21_11/Q10	cross	h	3	C	1	降温使初速减小，同时放热正反应更有利。曲线开始较平，I₂ 最终摩尔分数低于 0.23。	pages/w21_11/qp04.png
+X1377	w21_22/Q1(c)(i)	cross	h	3	C	0	正向生成 2HI，故 Kp = p(HI)²/[p(H₂)p(I₂)]，两种单质均为一次方。	pages/w21_22/qp02.png,pages/w21_22/ms05.png
+X1431	s22_22/Q3(a)(ii)	cross	t	3	A	0	初始 HI 无色，平衡时有 I₂(g)，变为紫色。题问的是外观。	
+X1432	s22_22/Q3(a)(iii)	cross	t	3	C	0	正向为解离，Kp = p(H₂)p(I₂)/p(HI)²。先辨认方程式方向再写指数。	
+X1433	s22_22/Q3(a)(iv)	cross	t	3	C	0	总气体仍有 0.025 mol。HI 分压分数为 86.4/100，平衡量为 0.0216 mol。	
+X1434	s22_22/Q3(b)	cross	t	3	C	0	题问每摩尔 HI，断一条 H–I，两种单质各形成半摩尔。299 − (436 + 151)/2 = +5.5 kJ mol⁻¹。	pages/s22_22/qp07.png
+X1435	s22_22/Q3(c)	cross	t	3	C	0	2HI 与 H₂ + I₂ 的气体总系数相等，加压不改变平衡组成。	pages/s22_22/qp07.png
+X1483	s23_11/Q4	cross	h	3	C	0	唯有 H₂ + I₂ ⇌ 2HI 两侧气体总系数相等，故 Kc、Kp 的单位均抵消。	
+X1514	s23_23/Q4(b)(i)	cross	t	3	A	0	受热从无色变紫，来自生成的 I₂(g)。这里起始物是 HI。	
+X1515	s23_23/Q4(b)(ii)	cross	t	3	C	0	解离式用 Kc = [H₂][I₂]/[HI]²。HI 前的 2 变成指数。	
+X1516	s23_23/Q4(b)(iii)	cross	t	3	C	0	[HI] = 1.7/2 = 0.85 mol dm⁻³。两种单质等量，故 [I₂] = 0.85√0.0217 = 0.125 mol dm⁻³。	
+X1517	s23_23/Q4(c)(i)	cross	t	3	C	0	读两温度下的平衡组成。降到 500 K 后 H₂ 和 I₂ 的量都较少，两者应同时点名。	
+X1518	s23_23/Q4(c)(ii)	cross	t	3	C	0	降温有利于放热方向，题给降温后分解减少，故分解 HI 的正反应吸热。	
+X1520	w23_11/Q13	cross	h	3	C	0	HI 的摩尔分数为 x，两种单质各为 (1 − x)/2。代入得到 Kp = 4x²/(1 − x)²。	pages/w23_11/qp05.png
+X1696	s25_24/Q3(b)	cross	h	3	A	0	I₂ 消耗 0.046 mol，H₂ 余 0.054 mol，HI 在原来 0.300 mol 上增加 0.092 mol，得 0.392 mol。	pages/s25_24/qp06.png
+X1697	s25_24/Q3(c)	cross	h	3	C	0	体积项抵消。平衡时 n(HI) = √(794 × 0.0772 × 0.0986) = 2.46 mol。	pages/s25_24/qp06.png,pages/s25_24/qp07.png
+X1699	s25_24/Q3(d)(iii)	cross	t	3	C	1	先取 HI 合成常数的倒数，得解离常数 1.26 × 10⁻³。HBr 的解离常数介于 5.50 × 10⁻³⁴ 与该值之间，可取 10⁻¹⁵。	pages/s25_24/qp06.png,pages/s25_24/qp07.png,pages/s25_24/ms09.png
+X005	s15_11/Q26	cross	a	3	A	0	四个结构中只有 C 有 C–I。它最先水解释放 I⁻，随即出现 AgI。同类型的 C–F、C–Cl、C–Br 都比 C–I 强。	pages/s15_11/qp09.png
+X018	s15_13/Q29	cross	a	3	C	0	同类一级卤代烷，C–Cl 到 C–I 键能递减，卤离子释放加快。AgX 溶解度不能解释断键快慢。	
+X092	m16_12/Q19	cross	a	3	A	0	题给络合反应使银进入溶液，Ag 仍为 +1，Br 仍为 −1。作用同氨使某些银盐溶解。	
+X459	m20_12/Q6	cross	a	3	C	0	固体 AgCl 不写入 Kc。分子两个水溶离子浓度相乘，分母为 [NH₃]²，单位抵消。	
+X587	m21_22/Q2(f)(ii)	cross	a	3	A	0	11.54 ÷ 143.4 = 0.0805 mol AgCl，即相同量的 Cl⁻。除以题给 Z 的量，n = 4。	pages/m21_22/qp04.png
+X618	s21_22/Q1(c)	cross	a	3	A	0	0.250 ÷ (8.415 × 10⁻⁴) ≈ 297.1，减去两个 Br 的 159.8 得 137.3，对应 Ba。已给 MBr₂ 的量，无需再除二。	
+X638	w21_12/Q16	cross	a	3	C	0	此题要求从小到大排列。AgI 最难溶，AgCl 次之，配合反应偏右，所以 K₂、K₁、K₃ 依次增大。	
+X669	s22_11/Q22	cross	a	3	C	0	白色沉淀能溶于氨水锁定 Cl⁻。另取样用碱加热放出气体，结合第 12 章可确定 NH₄Cl。	
+X671	s22_11/Q32	cross	a	3	A	0	四个结构中只有 C 有 C–I。它最先水解释放 I⁻，随即出现 AgI。同类型的 C–F、C–Cl、C–Br 都比 C–I 强。	pages/s22_11/qp11.png
+X717	s22_23/Q4(b)(iii)	cross	a	3	A	0	M 的 C–I 键更弱，更快释放卤离子。写 M 的同时说明断键原因。	pages/s22_23/qp10.png,pages/s22_23/qp11.png
+X750	m23_12/Q31	cross	a	3	C	0	SN1 需要稳定的碳正离子。选三级碘代烷，C–I 较弱，易产生 I⁻ 和黄色沉淀。	
+X757	m23_22/Q2(d)(ii)	cross	a	3	A	0	0.03365 × 0.0500 mol 银离子对应一半物质的量的 MBr₂。式量约 297.2，扣除 159.8 得 Ba，盐为 BaBr₂。	pages/m23_22/qp06.png,pages/m23_22/qp07.png,pages/m23_22/ms07.png
+X890	s24_22/Q4(c)	cross	a	3	C	1	原表只填六格。避光溴只被烯烃褪色，PCl₅ 遇醇有白雾，银盐检验中溴代烷给乳白色沉淀。其余可填格打叉。	pages/s24_22/qp10.png,pages/s24_22/ms12.png
+X919	m25_12/Q35	cross	a	3	C	0	一级氯代烷以 SN2 为主，三级溴代烷易经 SN1。前者出现 AgCl 较慢，T₁ 大于 T₂。	
+X946	s25_12/Q33	cross	a	3	C	0	同类一级卤代烷，C–Cl 到 C–I 键能递减，卤离子释放加快。AgX 溶解度不能解释断键快慢。	
+X428	s19_23/Q2(c)(ii)	cross	x	4	A	0	I 从 −1 升到 0，硫从 +6 降到 0 和 −2。按题给的两个含硫产物分别写数值。	pages/s19_23/qp04.png,pages/s19_23/qp05.png
+X595	s21_11/Q9	cross	x	4	A	0	每个 I 的氧化数变化为 +1，S 从 +6 到 −2，变化为 −8。题问变化量，不能直接填终值。	
+X645	w21_12/Q36	cross	af	3,4	C	0	NH₄⁺ 遇热碱放氨，Cl⁻ 遇 Ag⁺ 得白色沉淀。浓硫酸与固体氯化铵给 HCl，不给 Cl₂，所以取 1、2。	
+X010	s15_12/Q16	cross	k	5	C	1	原图 P 是阳极气体 Cl₂，S 为阴极侧的 NaOH 溶液。两者在冷条件下制得 NaClO。	pages/s15_12/qp07.png
+X056	w15_11/Q33	cross	k	5	A	0	NaClO₃ 中 Cl 从 +5 到 −1 和 +7，兼作氧化剂和还原剂。第三句的两个正价都算高了，选 1、2。	
+X105	s16_11/Q33	cross	w	5	A	0	类比氯水，Br₂ 与水可逆反应。平衡仍有 0 价 Br₂，HBr 中为 −1，HOBr 中为 +1。给出的只有 2、3 正确。	
+X118	s16_13/Q34	cross	k	5	A	0	KClO₃ 中 Cl 为 +5，降到 −1 时减少 6，另一些升到 +7。同一物种歧化，三项都对。	
+X169	m17_12/Q33	cross	k	5	A	0	中性化合物氧化数之和为零，钠盐中 Na 为正。NaClO 中的 Cl 为 +1，推翻第 3 项。	
+X190	s17_11/Q8	cross	k	5	A	0	三个阴离子各带一个负电荷。依次计算得 ClO⁻ 中 +1，ClO₃⁻ 中 +5，Cl⁻ 中 −1。	
+X280	m18_22/Q3(c)(iii)	cross	k	5	A	0	由 ClO⁻ 的 +1 算到 Cl⁻ 的 −1 和 ClO₃⁻ 的 +5，按题框的顺序填写。	
+X281	m18_22/Q3(c)(iv)	cross	k	5	A	0	两个氯各得 2e⁻，另一个失 4e⁻。按要求用 gains and loses electrons。	
+X385	s19_12/Q9	cross	k	5	A	0	由氯元素守恒和电子守恒求平均初价，(−1 + 5 × 5)/6 = +4，对应 ClO₂。	
+X490	s20_13/Q10	cross	k	5	A	0	初始 +5，三份各升 2 到 +7，一份降 6 到 −1，电子总数相等。	
+X500	s20_22/Q2(c)(ii)	cross	k	5	A	0	NO₂ 中 N 从 +4 到 HNO₃ 的 +5 时失电子，到 NO 的 +2 时得电子。两条路径都要指明。	
+X531	w20_12/Q9	cross	k	5	A	0	ClO₂ 中 Cl 是 +4，两个产物中分别为 +3 和 +5。氧不变，氯同时被氧化、还原。	
+X546	w20_21/Q2(d)(ii)	cross	k	5	A	0	NaClO₂ 中已给 +3。按反应式补 Cl₂ 的 0、ClO₂ 的 +4 和 NaCl 的 −1。	
+X570	w20_22/Q3(d)(ii)	cross	w	5	A	0	HOCl 是质子供体，在水中仅部分电离。两点分别解释 acid 与 weak。	
+X583	m21_22/Q2(d)(i)	cross	k	5	A	0	定义中把同一反应、同一物种、同时发生氧化和还原写在一起。	pages/m21_22/qp04.png,pages/m21_22/qp05.png,pages/m21_22/ms07.png
+X611	s21_21/Q1(b)(ii)	cross	k	5	A	0	草酸根的碳为 +3，产物中碳分别为 +2 和 +4，可写 disproportionation。评分也接受 decomposition。	
+X625	s21_23/Q1(d)(ii)	cross	w	5	A	0	ClO⁻ 作碱接受质子。ClO⁻ + H₂O ⇌ HOCl + OH⁻，右侧保留一个单位负电荷。	
+X626	s21_23/Q1(e)	cross	k	5	C	0	24.0 cm³ O₂ 在室温下为 0.00100 mol，等于 5.00 cm³ 中的 NaClO。0.200 × 74.5 = 14.9 g dm⁻³。	
+X627	s21_23/Q1(f)	cross	k	5	A	0	按题面保留 HCl，ClO⁻ + 2HCl → Cl⁻ + H₂O + Cl₂。两端电荷均为 −1，勿漏题目指定的 Cl⁻。	
+X665	s22_11/Q12	cross	w	5	A	0	Cl₂ 中为 0，ClO⁻ 中为 +1，变化量为 +1。负电荷是整个离子的电荷。	
+X674	s22_12/Q11	cross	w	5	D	1	题目明确规定 N 的氧化数不变。按此前提 N 均为 −3，Cl 均为 +1，故此式不属氧化还原。	
+X685	s22_13/Q11	cross	k	5	A	0	NH₄⁺ 中的 N 从 −3 升高，NO₃⁻ 中的 N 从 +5 降低。初始为两种不同物种，故只有 1、2、3 成立。	
+X742	m23_12/Q1	cross	k	5	A	0	NO₂ 中同一 +4 价的 N 分别到 +5 和 +3。另几式或未变价，或由不同元素得失电子。	
+X768	s23_11/Q9	cross	k	5	A	0	两式均为歧化。先由 Br 的 0 变为 −1 和 +1，再由 +1 变为 −1 和 +5。	
+X770	s23_11/Q14	cross	k	5	A	0	Cl 的初价为 +4，变成 +3 或 +5 均相差 1，故两盐的量之比为 1 比 1。	
+X786	s23_13/Q6	cross	k	5	A	0	C 中同一 Mn 从 +6 到 +4 和 +7。B 的两种氢起点不同，A 和 D 没有价态变化。	pages/s23_13/qp03.png
+X792	s23_21/Q3(c)(ii)	cross	k	5	A	0	明确写 Cl 从 0 同时升至 +5、降至 −1。题目指定了氧化数，不能只给定义。	
+X811	s23_22/Q2(e)(ii)	cross	k	5	A	0	配平后 NaClO + H₂O₂ → O₂ + NaCl + H₂O，每种物质系数都是 1。	
+X812	s23_22/Q2(e)(iii)	cross	k	5	C	0	42/24000 = 0.00175 mol O₂。放大 4 倍得到 10.0 cm³ 原液中有 0.00700 mol NaClO，浓度为 52.2 g dm⁻³。	
+X816	w23_11/Q11	cross	w	5	A	0	HOCl 中 Cl 为 +1，Cl⁻ 中为 −1，两者都来自同一 Cl₂。氢的价态没有变化。	pages/w23_11/qp05.png
+X823	w23_12/Q12	cross	dk	2,5	A	0	氯气氧化溴离子，既是置换又是氧化还原。升降价的元素不同，故只选 1、2。	
+X843	w23_21/Q3(c)	cross	k	5	A	0	同一 KClO₃ 中的 Cl 由 +5 分别变到 +7 与 −1，明确指出 Cl 既被氧化又被还原。	
+X852	w23_22/Q3(b)(iii)	cross	k	5	A	0	H₃PO₃ 的 P 为 +3。一部分升到 +5，另一部分降至 −3。必须指出两个终值。	
+X873	s24_12/Q11	cross	k	5	A	0	N 从 +4 到 +3 和 +5，是 N 的歧化。H 和 O 的氧化数都没有变化。	
+X878	s24_13/Q11	cross	k	5	A	0	A 的 Cl 从 +5 到 −1，单个原子改变 6，超过其他三式。无需再乘系数。	
+X879	s24_13/Q13	cross	k	5	A	0	N 从 +3 到 +5 失 2e⁻，到 +2 得 1e⁻。每一份 HNO₃ 配两份 NO，W、U、V 为 3、1、2。	
+X909	w24_21/Q2(c)(ii)	cross	k	5	A	0	用 same species 和 in the same reaction 限定，接 both oxidised and reduced。	
+X910	w24_21/Q2(c)(iii)	cross	k	5	A	0	CHCl₃ 中有三个 Cl，需 3NaClO。一个 Na 进入 CH₃COONa，另两个进入 2NaOH。	
+X918	m25_12/Q11	cross	k	5	A	0	KClO₄ 中 Cl 为 +7，KCl 中为 −1，两者来自同一 +5 价的氯，所以属于歧化。	
+X998	s15_13/Q9	cross	k	5	C	0	电解盐水时要隔开阳极的 Cl₂ 与阴极侧 NaOH，否则会反应消耗这两种产品。	
+X1004	s15_13/Q33	cross	k	5	A	0	NO₂⁻ 中 N 由 +3 到 +2 和 +4，只有 1 成立。H⁺ 的价态没变，且反应中被消耗。	
+X1021	m16_12/Q1	cross	w	5	A	0	HOCl 中 H 和 Cl 都是 +1。另三种化合物没有两种元素处于相同氧化态。	
+X1109	s17_11/Q9	cross	k	5	A	0	Mn 从 +6 到 +7 失 1e⁻，到 +4 得 2e⁻，需两个升价、一个降价，a = 3，c = 2。	
+X1273	s20_12/Q5	cross	k	5	A	0	Mn 从 +4 到 +2 得 2e⁻，到 +7 失 3e⁻，故 Mn²⁺ 与 MnO₄⁻ 的量之比为 3 比 2。	
+X1274	s20_12/Q10	cross	k	5	A	0	热碱中 Cl 从 0 到 +5 改变 5。其余三式最大变幅依次为 1、3、2。	
+X1641	s25_11/Q1	cross	k	5	A	0	令 z = 1，则 y = v − 1，x = 3v − 1。由 6H₂O 提供的 12 个 H 配平得 v = 3、x = 8。	
+X140	s16_22/Q1(b)(i)	cross	v	1	C	0	第七次到第八次电离能突跃，表明有七个价电子，故属第 17 族。	
+X334	w18_12/Q3	cross	r	2	C	0	Rb 失去最外层电子后半径变小，Br 得电子后电子间排斥增大，阴离子半径更大。	
+X371	m19_22/Q2(c)(ii)	cross	w	5	A	0	按题给与冷水反应类比，用 F 替换 Cl 得 F₂ + H₂O → HF + HOF。只类比配平，不据此推定 F 为正价。	
+X1398	m22_12/Q11	cross	r	2	C	0	第一步 Br⁻ 变成 Br₂，被氧化，第二步再生。各反应物与催化剂在同一水相，属于均相催化。	
+X216	s17_22/Q3(b)(ii)	cross	t	3	C	0	升温使碰撞更频繁。曲线上 Eₐ 右侧面积更大，单位时间内成功碰撞更多，HBr 分解速率增加。	pages/s17_22/qp04.png,pages/s17_22/qp05.png
+X408	s19_21/Q3(d)(ii)	cross	v	1	A	0	每个 Cl₂ 有两个 Cl，原子数为 2 × 3.263 × 10⁻³ × 6.02 × 10²³ ≈ 3.93 × 10²¹。	
+X561	w20_22/Q3(a)(i)	cross	v	1	C	0	白磷写 P₄，氯单质写 Cl₂，得到 P₄ + 10Cl₂ → 4PCl₅。白磷的组成用第 9 章。	
+X1598	s24_23/Q1(b)(i)	cross	o	2	C	0	过量 Cl₂ 与铝形成 AlCl₃，三个 Cl 共 −3，所以 Al 为 +3。	
+X1723	w25_22/Q2(d)(i)	cross	v	1	A	0	铝按 Al、氯按 Cl₂ 写，氯原子数最小公倍数为 6，得到 2Al + 3Cl₂ → 2AlCl₃。	
+X1231	s19_13/Q9	cross	o	2	C	0	I₂ 被还原为两个 I⁻。Kc = [I⁻]²[Fe³⁺]²/([I₂][Fe²⁺]²)，分子碘只有一次方。	pages/s19_13/qp06.png
+X407	s19_21/Q3(d)(i)	cross	v	1	C	0	用 404000 Pa、20 × 10⁻⁶ m³、298 K 代入 pV = nRT，得 0.003263 mol。乘 Cl₂ 摩尔质量 71.0 得 0.23 g。	
+X894	w24_11/Q1	cross	b	1	C	0	Cl–Cl 键能比 Br–Br 大。再用 Mg 第一电离能高于 Ca，取 MgCl₂。	
+X726	w22_11/Q23	cross	a	3	C	0	AgI 在浓氨水中也不溶，排除 B。正确项靠电子计数，NH₄⁺ 和 CH₄ 都有 10 个电子。	pages/w22_11/qp08.png,pages/w22_11/ms02.png
+X996	s15_13/Q5	cross	k	5	A	0	ClO⁻ 中 Cl 从 +1 到 +5 最多变 4。高锰酸根中的 Mn 从 +7 降至 +2 改变 5，幅度最大。	
+X1208	m19_12/Q33	cross	k	5	A	1	看原图下划线。NaClO 中 Cl 从 +1 降至 −1。第二式 N 仍为 −3，第三式乙醇被氧化，故只取 1。	pages/m19_12/qp12.png,pages/m19_12/ms03.png
+X120	s16_13/Q37	cross	vt	1,3	C	0	从氯乙烷到碘乙烷，C–X 键极性减小，分子间色散力增强且 C–X 变弱。沸点与取代速率上升，取 2、3。	
+X457	w19_22/Q3(c)(iv)	cross	a	3	C	0	对同类型卤代烃，C–I 最弱，C–Cl 最强。水解最快的是碘乙烷，最慢的是氯乙烷，速率依据属第 15 章。	
+X865	s24_11/Q7	cross	v	1	C	0	氟气为 F₂，摩尔质量为 38.0 g mol⁻¹。ρ = pM/RT，取 305 K 并换算体积单位，约 1.5 g dm⁻³。	
+X1628	w24_22/Q4(b)	cross	v	1	C	0	Br₂(l) 是标准态单质，生成焓为零。二溴乙烷生成焓为 −90.0 + 52.2 = −37.8 kJ mol⁻¹。	
+X177	m17_22/Q2(b)(i)	cross	f	4	A	0	Cl⁻ 接受一个质子生成 HCl。两者分别为碱及其共轭酸，另写出接受质子这一依据。	
+X412	s19_22/Q2(c)(ii)	cross	f	4	A	0	HCl 给水一个质子，余下 Cl⁻。酸、共轭碱依次是 HCl、Cl⁻。	
