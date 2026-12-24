@@ -1,0 +1,31 @@
+页.序	文字	依据	独立卷数	题号	补充出处	范围
+1.1	In a secondary halogenoalkane, the C bearing X is bonded to two other C atoms.	SME	0		S15b5	2026 年 3 月 P2 22 Q3(a) 另有直接支持，未计入主库年份。
+1.2	In (CH₃)₃CBr, the carbon bonded to Br is bonded to three other carbon atoms.	MS	1	w22_22/Q1(e)(ii)	S15b5	—
+2.1	A nucleophile is an electron pair donor.	MS	2	s19_21/Q5(a) s19_23/Q5(a)(ii)	S15d1	—
+2.2	In nucleophilic substitution, a nucleophile replaces the halogen atom.	SME	0		S15d1 B327	—
+2.3	In this reaction, CN replaces the Br atom.	MS	1	s19_23/Q5(a)(iv)	S15e2	MS 支持替换的基团。换用其他溴代烃时，保留原有碳骨架。
+2.4	Excess ammonia reduces further substitution of the amine.	课本	0		B329 S15e2	—
+2.5	OH⁻ is negatively charged and is more strongly attracted to the δ⁺ carbon than NH₃.	MS	1	s24_23/Q4(c)(ii)		这是评分标准允许的一条比较思路，题中也允许从 N 的电负性解释另一种选择。
+3.1	A hydrogen atom and a bromine atom are removed from adjacent carbon atoms.	SME	0		S15a1 B332	—
+3.2	A double bond forms between these two carbon atoms.	SME	0		S15a1 B332	—
+4.1	A primary carbocation is unstable.	MS	3	w17_21/Q3(c)(ii) w17_22/Q4(c)(ii) s20_22/Q4(b)(ii)	S15d3	—
+4.2	Only one alkyl group donates electron density by the positive inductive effect.	MS	3	w17_21/Q3(c)(ii) w17_22/Q4(c)(ii) s20_22/Q4(b)(ii)	S15d3	—
+4.3	The nucleophile donates a lone pair to the δ⁺ carbon atom.	SME	0		S15d1 B330	—
+4.4	At the same time, the C–X bond breaks heterolytically and X leaves as X⁻.	SME	0		S15d2 B330	—
+5.1	A tertiary carbocation is more stable than a primary carbocation.	MS	2	w16_21/Q4(c)(iii) w17_21/Q3(c)(ii)	S15d3	—
+5.2	Three alkyl groups donate electron density by the positive inductive effect.	MS	5	w16_21/Q4(c)(iii) w17_21/Q3(c)(ii) s19_23/Q5(c)(ii) s22_21/Q3(c)(iii) s24_23/Q4(f)(ii)	S15d3	其他反应中就三个烷基的正诱导效应明确给分时也计入。
+5.3	This reduces the positive charge density on the carbon atom.	MS	3	w16_21/Q4(c)(iii) w17_21/Q3(c)(ii) w18_22/Q4(d)(i)	S15d3	仅指正电荷密度降低这一作用，不限定碳正离子级别。
+5.4	The C–Br bond breaks heterolytically to form a carbocation and Br⁻. This is the slow step.	SME	0		S15d2 B331	—
+5.5	The nucleophile donates a lone pair to the carbocation.	SME	0		S15d2 B331	—
+5.6	Secondary halogenoalkanes react by a mixture of SN1 and SN2, depending on structure.	SME	0		S15d4	—
+6.1	Water acts as the nucleophile. Hydrolysis releases bromide ions.	SME	0		S15e3 B328	—
+6.2	A cream precipitate of silver bromide forms.	MS	7	m20_22/Q2(c)(i) s21_22/Q1(a) s22_22/Q2(d) m23_22/Q4(b)(i) s24_22/Q4(c) m25_22/Q3(c)(iii) w25_24/Q1(c)(i)	S15c2	只计 Br⁻ 与 Ag⁺ 所成沉淀的外观，含主题 11。
+6.3	Chloride ions give a white precipitate of AgCl.	MS	7	w15_21/Q4(b)(ii) s18_23/Q3(c)(i) s22_22/Q2(d) w22_21/Q2(c) w23_21/Q1(c) m24_22/Q2(b)(iv) w24_21/Q2(c)(iv)	S15c2	只计 AgCl 的白色沉淀。2025 年冬季 24 卷 Q1(c)(i) 已预填白色，未计。
+6.4	Iodide ions give a yellow precipitate of AgI.	MS	4	s18_23/Q3(c)(i) m19_22/Q2(b)(iii) s22_22/Q2(d) w25_24/Q1(c)(i)	S15c2	计 AgI 的颜色，含主题 11 的游离卤离子检验。
+6.5	The rate of hydrolysis increases from RCl to RBr to RI.	MS	3	s18_23/Q4(d) s19_23/Q5(c)(i) w19_22/Q3(c)(iv)	S15c1	—
+6.6	Of these three bonds, C–Cl is the strongest and C–I is the weakest.	MS	3	s18_23/Q4(d) s19_23/Q5(c)(i) w19_22/Q3(c)(iv)	S15c1	—
+6.7	The C–I bond is weaker than the C–Br bond.	MS	4	s18_23/Q4(d) s19_23/Q5(c)(i) w19_22/Q3(c)(iv) s22_22/Q5(b)	S15c1	—
+6.8	The activation energy for hydrolysis of the iodoalkane is lower.	MS	1	s22_22/Q5(b)		—
+6.9	Of the four C–X bonds, C–F requires the most energy to break, so fluoroalkanes are the least reactive.	SME	0		S15c1	—
+6.10	The C–Cl bond is stronger than the C–Br bond, so hydrolysis is slower.	MS	5	s18_23/Q4(d) s19_23/Q5(c)(i) w19_22/Q3(c)(iv) s21_22/Q3(d) w25_24/Q3(b)(iii)		—
+6.11	OH⁻ is a better nucleophile than water because it has a full negative charge.	SME	0		S15e3	—
