@@ -1,6 +1,8 @@
 编号	仓库路径	PDF页
 B100	教材/04_p074-108.pdf	27
 B101	教材/04_p074-108.pdf	28
+B145	教材/06_p133-152.pdf	13
+B172	教材/08_p169-207.pdf	4
 B174	教材/08_p169-207.pdf	6
 B228	教材/10_p225-246.pdf	4
 B229	教材/10_p225-246.pdf	5
@@ -18,6 +20,7 @@ B253	教材/11_p247-259.pdf	7
 B254	教材/11_p247-259.pdf	8
 B255	教材/11_p247-259.pdf	9
 B256	教材/11_p247-259.pdf	10
+B262	教材/12_p260-271.pdf	3
 B263	教材/12_p260-271.pdf	4
 B264	教材/12_p260-271.pdf	5
 B265	教材/12_p260-271.pdf	6
@@ -41,6 +44,7 @@ B308	教材/15_p303-323.pdf	6
 B389	教材/20_p380-401.pdf	10
 B390	教材/20_p380-401.pdf	11
 B477	教材/23_p463-491.pdf	15
+B572	教材/28_p569-584.pdf	4
 B643	教材/33_p641-644.pdf	3
 B644	教材/33_p641-644.pdf	4
 B651	教材/34_p645-654.pdf	7
@@ -69,8 +73,10 @@ S11c6	SME_Chem_Notes/11-group-17/reactions-of-the-halide-ions.pdf	6
 S11c7	SME_Chem_Notes/11-group-17/reactions-of-the-halide-ions.pdf	7
 S11d1	SME_Chem_Notes/11-group-17/the-reactions-of-chlorine.pdf	1
 S11d2	SME_Chem_Notes/11-group-17/the-reactions-of-chlorine.pdf	2
+S11d3	SME_Chem_Notes/11-group-17/the-reactions-of-chlorine.pdf	3
 S12a2	SME_Chem_Notes/12-nitrogen-and-sulfur/nitrogen-and-its-compounds.pdf	2
 S12a3	SME_Chem_Notes/12-nitrogen-and-sulfur/nitrogen-and-its-compounds.pdf	3
+S12a4	SME_Chem_Notes/12-nitrogen-and-sulfur/nitrogen-and-its-compounds.pdf	4
 S12b1	SME_Chem_Notes/12-nitrogen-and-sulfur/nitrogen-oxides.pdf	1
 S12b2	SME_Chem_Notes/12-nitrogen-and-sulfur/nitrogen-oxides.pdf	2
 S12b3	SME_Chem_Notes/12-nitrogen-and-sulfur/nitrogen-oxides.pdf	3
@@ -108,12 +114,14 @@ S14i1	SME_Chem_Notes/14-hydrocarbons/producing-alkenes.pdf	1
 S17c1	SME_Chem_Notes/17-carbonyl-compounds/reactions-of-aldehydes-and-ketones-with-hcn.pdf	1
 S1k2	SME_Chem_Notes/1-atomic-structure/variations-in-atomic-and-ionic-radius.pdf	2
 S1k3	SME_Chem_Notes/1-atomic-structure/variations-in-atomic-and-ionic-radius.pdf	3
+S2g2	SME_Chem_Notes/2-atoms-molecules-and-stoichiometry/water-of-crystallisation.pdf	2
 S3a1	SME_Chem_Notes/3-chemical-bonding/bond-energy-and-length.pdf	1
 S3h6	SME_Chem_Notes/3-chemical-bonding/hybridisation.pdf	6
 S3h7	SME_Chem_Notes/3-chemical-bonding/hybridisation.pdf	7
 S3h8	SME_Chem_Notes/3-chemical-bonding/hybridisation.pdf	8
 S3n1	SME_Chem_Notes/3-chemical-bonding/shapes-of-molecules.pdf	1
 S3p3	SME_Chem_Notes/3-chemical-bonding/van-der-waals-forces.pdf	3
+S7m6	SME_Chem_Notes/7-equilibria/strength-of-acids-and-bases.pdf	6
 S9a1	SME_Chem_Notes/9-the-periodic-table-chemical-periodicity/acidbase-behaviour-of-the-period-3-oxides-and-hydroxides.pdf	1
 S9a3	SME_Chem_Notes/9-the-periodic-table-chemical-periodicity/acidbase-behaviour-of-the-period-3-oxides-and-hydroxides.pdf	3
 S9a4	SME_Chem_Notes/9-the-periodic-table-chemical-periodicity/acidbase-behaviour-of-the-period-3-oxides-and-hydroxides.pdf	4
@@ -121,6 +129,7 @@ S9c1	SME_Chem_Notes/9-the-periodic-table-chemical-periodicity/electronegativity-
 S9d2	SME_Chem_Notes/9-the-periodic-table-chemical-periodicity/period-3-chlorides-and-oxides.pdf	2
 S9e1	SME_Chem_Notes/9-the-periodic-table-chemical-periodicity/period-3-chlorides.pdf	1
 S9e3	SME_Chem_Notes/9-the-periodic-table-chemical-periodicity/period-3-chlorides.pdf	3
+S9e4	SME_Chem_Notes/9-the-periodic-table-chemical-periodicity/period-3-chlorides.pdf	4
 S9f6	SME_Chem_Notes/9-the-periodic-table-chemical-periodicity/physical-properties-of-the-period-3-elements.pdf	6
 S9g1	SME_Chem_Notes/9-the-periodic-table-chemical-periodicity/reactions-of-the-period-3-elements.pdf	1
 S9g2	SME_Chem_Notes/9-the-periodic-table-chemical-periodicity/reactions-of-the-period-3-elements.pdf	2

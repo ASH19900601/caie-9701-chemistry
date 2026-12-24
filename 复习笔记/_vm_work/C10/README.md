@@ -1,6 +1,6 @@
 # 主题 10　第2族
 
-[MS 出处](../../主题10_MS出处.html) · [角标对照表](../MS/C10.tsv) · [重建和验证](../MS/README.md)。本轮仅增加评分标记，原复核数据为之前的记录。生成底稿后请运行下列角标步骤，避免把未标注版当作成稿。
+[MS 出处](../../主题10_MS出处.html) · [角标对照表](../MS/C10.tsv) · [重建和验证](../MS/README.md)。第 2 页区分了水蒸气反应的白色固体和白光，第 4 页分开写水滴与棕色气体。见[原 15 处逐项复核](../MS/原15处自拟复核.md)。原逐题数据不变。
 
 [背诵笔记](../../主题10_第2族.pdf) · [逐题分析](../../主题10_逐题分析.html) · [第 13–22 章改稿建议](../../9701-背诵笔记批注分析与第13-22章改稿建议.pdf)
 
@@ -24,12 +24,12 @@
 
 使用 Python 3.12。PDF 需要 Liberation Sans、Liberation Serif、DejaVu Sans 及 Noto Sans CJK 的常规与粗体字体。默认从 Linux 的 `/usr/share/fonts` 读取。其他系统可用 `CHEM_FONT_ROOT` 指定包含相同子目录的字体根目录。生成 HTML 需要完整仓库中的题库和相应的 PNG 文件。
 
-在本目录运行以下命令。两个生成脚本分别覆盖对应的 PDF 和 HTML。
+在本目录运行以下命令。标注脚本会调用 chapter10.py 在临时目录生成底稿，核查后更新带角标的 PDF、出处及五章总表。单独生成未标注底稿时请用 python3 chapter10.py --output /tmp/C10.pdf，避免覆盖带标记版本。
 
 ```bash
 python3 -m pip install -r requirements.txt
-python3 chapter10.py
-python3 ../MS/edition.py 10 --rebuild --input ../../主题10_第2族.pdf
+python3 ../MS/edition.py 10 --rebuild
+python3 ../MS/audit.py --rebuild
 python3 analysis.py
 python3 check.py
 ```

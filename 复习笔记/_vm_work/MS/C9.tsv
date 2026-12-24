@@ -35,7 +35,7 @@
 2.55	These electrons are free to move through the metal lattice and carry charge.			m16_22/Q1(a)(iii) w24_21/Q3(a)(iii) s25_21/Q1(a)(ii) s25_24/Q1(b)	0	These electrons are free to move through the metal lattice and carry charge.		MS
 2.56	Si is a semiconductor with very few mobile charge carriers at room temperature.		以课本对硅是半导体的说明为准。		0	Si is a semiconductor with very few mobile charge carriers at room temperature.	B231	课本
 2.57	P₄, S₈, Cl₂ and Ar have no mobile ions or delocalised electrons.			s25_24/Q1(b) w25_22/Q2(a)(ii)	0	P₄, S₈, Cl₂ and Ar have no mobile ions or delocalised electrons.		MS
-3.25	White phosphorus ignites readily in air. Silicon needs strong heating to react with oxygen.	air.	课本写磷与氧气剧烈反应。旧稿还限定白磷容易在空气中着火，三类材料中未找到这一整句的直接依据。		0	White phosphorus ignites readily in air.	自拟 B235	自拟
+3.25	White phosphorus ignites readily in air. Silicon needs strong heating to react with oxygen.	air.	课本和 SME 写磷在氧气中剧烈燃烧。w21_21/Q3(a) 讨论白磷和红磷的结构及转化，均未说明白磷在空气中容易着火。		0	White phosphorus ignites readily in air.	自拟 B235 S9g1	自拟
 3.25	White phosphorus ignites readily in air. Silicon needs strong heating to react with oxygen.				40	Silicon needs strong heating to react with oxygen.	S9g1	SME
 3.26	Heating in chlorine   ·   The yellow-green colour fades as Cl₂ is used up.			s15_21/Q1(d)(i) m17_22/Q1(b)(ii) w19_22/Q3(a)(i) m25_22/Q1(b)(i)	0	Heating in chlorine   ·   The yellow-green colour fades as Cl₂ is used up.		MS
 3.42	Sodium floats, melts into a ball, fizzes and disappears, leaving a colourless solution.	floats,			0	Sodium in cold water · floats	B235 S9g2	课本
@@ -84,8 +84,8 @@
 6.52	Hydrated Mg²⁺ undergoes slight hydrolysis, so the solution can be slightly acidic.		表列 pH 6.5。弱酸性来自轻微水解。只给数值的表格不计说明题。		42	so the solution can be slightly acidic.	S9e1	SME
 6.54	Al³⁺ is smaller and more highly charged than Mg²⁺. It has a higher charge density.	Mg²⁺.	课本直接指出 Al³⁺ 半径小、电荷高。电荷密度表述合并这两个性质。	s24_22/Q1(b) s25_23/Q2(c)(ii)	0	Al³⁺ is smaller and more highly charged than Mg²⁺.	B241	MS
 6.54	Al³⁺ is smaller and more highly charged than Mg²⁺. It has a higher charge density.		电荷密度的通用原因见课本第 389 页，离子大小与电荷见第 241 页。		50	It has a higher charge density.	B389 B241	课本
-6.55	It attracts electron density from the oxygen atoms of the surrounding water molecules.		三类材料中查到小而高电荷的 Al³⁺ 使配位水失去质子。电子密度变化和 O–H 键削弱是旧稿补充机理，未找到这一步的直接文字。		0	It attracts electron density from the oxygen atoms of the surrounding water molecules.	自拟 B241 S9e3	自拟
-6.56	This weakens the O–H bonds, so a proton is released.	bonds,	三类材料中查到小而高电荷的 Al³⁺ 使配位水失去质子。电子密度变化和 O–H 键削弱是旧稿补充机理，未找到这一步的直接文字。		0	Hydrated Al³⁺ · This weakens the O–H bonds.	自拟 B241 S9e3	自拟
+6.55	It attracts electron density from the oxygen atoms of the surrounding water molecules.		课本及 SME 图示小而高电荷的 Al³⁺ 使配位水失去 H⁺。课本第 390 页举的是阴离子极化，未直接写配位水氧原子的电子密度被吸引。		0	It attracts electron density from the oxygen atoms of the surrounding water molecules.	自拟 B241 S9e3 S9e4 B390	自拟
+6.56	This weakens the O–H bonds, so a proton is released.	bonds,	原页直接支持配位水失去 H⁺。对 Al³⁺ 削弱配位水 O–H 键这一步，未查到直接文字。后半句另标 SME。		0	Hydrated Al³⁺ · This weakens the O–H bonds.	自拟 B241 S9e3 S9e4	自拟
 6.56	This weakens the O–H bonds, so a proton is released.				27	so a proton is released.	S9e3 B241	SME
 6.59	These covalent chlorides react vigorously with water, producing hydrogen chloride.	water,			0	These covalent chlorides react vigorously with water,	B241 S9d2	课本
 6.59	These covalent chlorides react vigorously with water, producing hydrogen chloride.			w17_21/Q2(b)(ii)	53	producing hydrogen chloride.	B241	MS

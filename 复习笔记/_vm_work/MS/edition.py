@@ -1,5 +1,5 @@
 """Rebuild and/or validate the annotated edition of topics 9 to 13."""
-import argparse, hashlib, re, subprocess, tempfile
+import argparse, hashlib, re, subprocess, sys, tempfile
 from pathlib import Path
 import fitz
 from lxml import html
@@ -14,6 +14,11 @@ def source(c, filename, folder, custom):
     if c==12:
         return HERE.parent/'C12/v3.pdf'
     path=folder/filename
+    if c==10:
+        # The hydrated nitrate explanation has changed since the archived draft.
+        subprocess.run([sys.executable, str(HERE.parent/'C10/chapter10.py'),
+                        '--output', str(path)], check=True, stdout=subprocess.DEVNULL)
+        return path
     path.write_bytes(subprocess.check_output(
         ['git','show',f'{BASE_COMMIT}:{BASE.name}/{filename}'],cwd=BASE))
     return path

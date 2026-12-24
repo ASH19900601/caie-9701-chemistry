@@ -446,7 +446,7 @@ en('2M(NO₃)₂(s) → 2MO(s) + 4NO₂(g) + O₂(g)',
    'A white solid remains and a brown gas, NO₂, is evolved.',
    'Oxygen relights a glowing splint.',
    'NO₂ dissolves in water to give an acidic solution. Universal indicator turns from green to red.')
-zh('水合硝酸盐先失去结晶水。试管较冷处能看到无色小液滴，强热后才出现棕色气体。')
+zh('加热水合硝酸盐时，结晶水可先在试管较冷处凝成无色小液滴。强热分解时放出棕色气体。')
 tag('Distinguish   ·   MgCO₃, Mg(NO₃)₂ and MgO by heating')
 en('Both salts lose mass. Only the nitrate gives brown fumes. MgO remains unchanged.')
 tag('Describe   ·   Mg → Ca → Sr → Ba')
@@ -493,4 +493,8 @@ zh('制备难溶盐时，过滤收集沉淀，用蒸馏水洗去可溶性杂质�
 end()
 
 if __name__ == '__main__':
+    import argparse
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--output', type=Path, default=P, help='unmarked PDF destination')
+    P = parser.parse_args().output
     gen()
