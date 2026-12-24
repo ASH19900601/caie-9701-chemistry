@@ -1,5 +1,7 @@
 # 主题 10　第2族
 
+[MS 出处](../../主题10_MS出处.html) · [角标对照表](../MS/C10.tsv) · [重建和验证](../MS/README.md)。本轮仅增加评分标记，原复核数据为之前的记录。生成底稿后请运行下列角标步骤，避免把未标注版当作成稿。
+
 [背诵笔记](../../主题10_第2族.pdf) · [逐题分析](../../主题10_逐题分析.html) · [第 13–22 章改稿建议](../../9701-背诵笔记批注分析与第13-22章改稿建议.pdf)
 
 背诵稿按 2025–2027 考纲 10.1 编排，共 5 页。逐题分析下载后用浏览器打开，可离线搜索，题面与评分页的 GitHub 链接需要联网。
@@ -27,6 +29,7 @@
 ```bash
 python3 -m pip install -r requirements.txt
 python3 chapter10.py
+python3 ../MS/edition.py 10 --rebuild --input ../../主题10_第2族.pdf
 python3 analysis.py
 python3 check.py
 ```

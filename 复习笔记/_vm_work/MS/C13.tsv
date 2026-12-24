@@ -2,6 +2,7 @@
 1.12	A hydrocarbon is a compound containing carbon and hydrogen only.			m18_22/Q2(b)(i) s21_21/Q5(a)(i)
 1.13	An alkane is a saturated, open-chain hydrocarbon with no functional group.			
 1.15	An atom or group of atoms responsible for the characteristic reactions of a compound.			
+1.16	官能团也影响物理性质。例如醇分子间能形成氢键，所以沸点通常比相近 Mᵣ 的烷烃高。	官能团也影响物理性质。		
 1.16	官能团也影响物理性质。例如醇分子间能形成氢键，所以沸点通常比相近 Mᵣ 的烷烃高。	形成氢键		w15_21/Q4(c)(ii) w15_22/Q1(c)(iii)
 1.16	官能团也影响物理性质。例如醇分子间能形成氢键，所以沸点通常比相近 Mᵣ 的烷烃高。			
 1.23	none			
@@ -16,7 +17,7 @@
 1.35	hydroxyl			s16_22/Q4(c) w19_21/Q4(c)(v) s20_22/Q5(b)(ii) s20_23/Q5(b)(i) w21_21/Q4(b) s22_23/Q4(b)(i) s23_22/Q5(d)(iv) s24_22/Q5(b)(i) s24_22/Q5(c)(i) s25_21/Q4(c)
 1.36	R–OH			s20_23/Q5(b)(i) s22_23/Q5(a)(ii)
 1.37	CH₃CH₂CH₂OH			s19_22/Q5(a)(iii) s20_21/Q6(f)(i) w21_21/Q3(c)(iii) m22_22/Q3(e)(iii) w22_22/Q3(d) s25_22/Q4(a)(ii) s25_24/Q4(c)(ii) w25_22/Q4(c)(ii)
-1.39	carbonyl			s20_21/Q5(c)(i) s22_21/Q4(c)(i) s23_22/Q5(b)(i) s25_21/Q6(a)
+1.39	carbonyl			s20_21/Q5(c)(i) s21_22/Q4(d)(ii) s22_21/Q4(c)(i) s23_22/Q5(b)(i) s25_21/Q6(a)
 1.40	R–C(=O)H			s15_22/Q4(a)(i) s17_22/Q4(c)(ii) s18_22/Q4(b)
 1.41	CH₃CH₂CHO			s22_23/Q3(c)
 1.43	carbonyl			s20_21/Q5(c)(i) s21_23/Q4(a)(ii) s22_21/Q4(c)(i) s23_22/Q5(b)(i) s24_21/Q6(a)(iv) s24_22/Q5(b)(i) s25_21/Q6(a)
@@ -35,12 +36,15 @@
 1.60	R–C≡N			s23_23/Q6(b)(iv)
 1.61	CH₃CH₂C≡N			w21_21/Q2(d)(ii)
 1.62	¹ 烷烃只有单键，甲烷只有 C–H。X 代表卤素。R、R′ 通常为烷基，可以相同或不同。	单键，		s19_22/Q4(d)(v) s20_23/Q4(d)(ii)
+1.62	¹ 烷烃只有单键，甲烷只有 C–H。X 代表卤素。R、R′ 通常为烷基，可以相同或不同。	只有 C–H。		
+1.62	¹ 烷烃只有单键，甲烷只有 C–H。X 代表卤素。R、R′ 通常为烷基，可以相同或不同。	代表卤素。		
 1.62	¹ 烷烃只有单键，甲烷只有 C–H。X 代表卤素。R、R′ 通常为烷基，可以相同或不同。			
 1.63	醛、羧酸和酯的羰基碳还可直接连 H，例如 HCHO、HCOOH、HCOOCH₃。			
 1.65	An aldehyde has at least one H bonded to its carbonyl carbon.			
 1.66	A ketone has two carbon atoms bonded to its carbonyl carbon.			
 1.68	先看羰基碳是否还以单键连 O。若连 –OH，整个 –COOH 是羧基。若连 –OR′，整个 –COOR′ 是酯基。	羧基。		s20_23/Q5(b)(i) s21_21/Q5(c)(i) s21_22/Q5(b)(iv)
 1.68	先看羰基碳是否还以单键连 O。若连 –OH，整个 –COOH 是羧基。若连 –OR′，整个 –COOR′ 是酯基。			s20_23/Q5(b)(i) m24_22/Q4(c)(ii)
+1.69	两者都不另算一个酮，羧酸中的 –OH 也不另算醇。	一个酮，	酯内羰基不另算酮，同题另有独立酮羰基	s24_21/Q6(a)(iv)
 1.69	两者都不另算一个酮，羧酸中的 –OH 也不另算醇。			
 1.71	只写 contains carbon and hydrogen 会把乙醇也包括进去。定义必须有 only。			m18_22/Q2(b)(i) s21_21/Q5(a)(i)
 2.11	A general formula represents all members of a homologous series.		同系物共用通式	w25_22/Q3(a)
@@ -62,9 +66,9 @@
 2.33	Skeletal formula			
 2.54	How the atoms are connected.			
 2.55	CH₃CH₂CH₂COOH			s16_22/Q4(a)
-2.58	molecule.			
+2.58	molecule.		Molecular formula 的定义	
 2.59	C₄H₈O₂		丁酸分子式	m23_22/Q3(b)(iii)
-2.62	each element.			s22_21/Q4(a) s25_24/Q6(a)(i) w25_21/Q3(a)
+2.62	each element.		Empirical formula 的定义	s22_21/Q4(a) s25_24/Q6(a)(i) w25_21/Q3(a)
 2.63	C₂H₄O			
 2.65	Each unlabelled end or vertex represents a carbon atom.			
 2.66	Add enough H atoms to give each carbon a total bond order of four.			
@@ -116,6 +120,7 @@
 4.13	A saturated hydrocarbon contains only single bonds.			s19_22/Q4(d)(v) s20_23/Q4(d)(ii)
 4.14	An unsaturated hydrocarbon contains at least one C=C or C≡C bond.			s16_23/Q3(b)(ii) m25_22/Q1(c)(i)
 4.17	要看碳与碳之间的键，单看分子式不够。			
+4.19	Homolytic fission		均裂名称	s19_22/Q4(d)(ii) s20_21/Q5(b)(ii)
 4.20	The covalent bond breaks and each atom takes one electron from the bonding pair.			s19_22/Q4(d)(ii)
 4.22	The covalent bond breaks and one atom takes both electrons from the bonding pair.			
 4.27	CH₃•  +  Br•			
@@ -125,7 +130,7 @@
 4.33	A free radical is a species with one or more unpaired electrons.			s19_22/Q4(d)(i) w23_22/Q2(e)(i) w24_21/Q2(b)(i)
 4.35	未成对电子写作 •。CH₃•、CH₃⁺ 和 CH₃⁻ 分别有 9、8 和 10 个电子，不能把点写成电荷。			
 4.36	Free-radical substitution   以甲烷取代为例			w15_21/Q3(c)(i) w18_21/Q4(b)(iii) s20_23/Q4(b)(i) m21_22/Q2(g)(i) w25_22/Q4(a)(i)
-4.42	UV light.		光照条件	s15_22/Q3(a)(ii) m18_22/Q4(a)(i) w18_21/Q4(b)(iv) m19_22/Q4(b)(i) s20_21/Q5(b)(i) m21_22/Q2(g)(ii) s23_21/Q3(d)(i) w24_21/Q2(b)(ii)
+4.42	UV light.		自由基取代的引发条件。光照条件	s15_22/Q3(a)(ii) m18_22/Q4(a)(i) w18_21/Q4(b)(iv) m19_22/Q4(b)(i) s20_21/Q5(b)(i) m21_22/Q2(g)(ii) s23_21/Q3(d)(i) w24_21/Q2(b)(ii)
 4.43	Cl₂ → 2Cl•			s15_22/Q3(a)(iii) w15_21/Q3(c)(ii) s23_21/Q3(d)(ii)
 4.45	A radical reacts to form a new radical.		传递过程中消耗并产生自由基	s15_22/Q3(a)(iii) w15_21/Q3(c)(ii) m18_22/Q4(a)(ii) s19_22/Q4(d)(iii) s19_22/Q4(d)(iv) s20_23/Q4(b)(ii) s20_23/Q4(b)(iii) m21_22/Q2(g)(iv) s23_21/Q3(d)(ii) w24_21/Q2(b)(iii) w25_21/Q3(c)(ii) w25_22/Q4(a)(ii)
 4.46	Cl• + CH₄ → HCl + CH₃•			s19_22/Q4(d)(iv)
@@ -140,15 +145,16 @@
 5.10	Addition			w16_22/Q5(b)(iv) m17_22/Q3(c)(i) s17_21/Q4(b)(ii) w17_22/Q4(a) m18_22/Q2(c)(i) s20_23/Q4(d)(i) s21_21/Q6(a) s21_23/Q4(c) m22_22/Q4(b)(iv) w22_22/Q3(b)(i)
 5.11	Two or more molecules combine to form a single product.			m23_22/Q3(a)(i) w24_21/Q1(d)(iii) s25_22/Q3(a)(i) s25_23/Q6(a)(i)
 5.12	CH₂=CH₂ + HBr → CH₃CH₂Br			
-5.13	Substitution			w17_22/Q4(a) w19_22/Q3(c)(ii) m20_22/Q2(e)(iv) s21_22/Q5(b)(ii) s21_23/Q4(c) w21_21/Q3(c)(ii) w21_21/Q4(a)(iii) s22_22/Q5(a) s22_23/Q4(b)(i) w22_21/Q3(c)(i) m23_22/Q4(c)(i) s23_23/Q6(f)(i) s25_22/Q4(b)(i)
+5.13	Substitution			w17_21/Q3(a) w17_22/Q4(a) w19_22/Q3(c)(ii) m20_22/Q2(e)(iv) s21_22/Q5(b)(ii) s21_23/Q4(c) w21_21/Q3(c)(ii) w21_21/Q4(a)(iii) s22_22/Q5(a) s22_23/Q4(b)(i) w22_21/Q3(c)(i) m23_22/Q4(c)(i) s23_23/Q6(f)(i) s25_22/Q4(b)(i)
 5.14	An atom or group of atoms is replaced by another atom or group.			s19_23/Q5(a)(iv)
 5.15	CH₃CH₂Br + OH⁻ → CH₃CH₂OH + Br⁻			
-5.16	Elimination			w15_22/Q4(a)(iv) w16_22/Q4(c)(ii) m18_22/Q4(b) s20_22/Q4(c)(i) s21_21/Q6(e)(i) m22_22/Q4(b)(iv) s22_22/Q5(a) s24_22/Q4(d)(i) w25_24/Q3(a)(iii)
+5.16	Elimination			w15_22/Q4(a)(iv) w16_22/Q4(c)(ii) w17_21/Q3(a) m18_22/Q4(b) s20_22/Q4(c)(i) s21_21/Q6(e)(i) m22_22/Q4(b)(iv) s22_22/Q5(a) s24_22/Q4(d)(i) w25_24/Q3(a)(iii)
 5.17	Atoms or groups are removed from a molecule, forming a multiple bond.			
 5.18	CH₃CH₂Br + OH⁻ → CH₂=CH₂ + Br⁻ + H₂O			
-5.19	同一种卤代烃遇水溶碱，以取代为主。用热乙醇碱时，Br 和邻碳上的 H 被消去，形成 C=C。	取代为主。		w17_22/Q4(a) m22_22/Q3(e)(iii) s22_22/Q5(a)
-5.19	同一种卤代烃遇水溶碱，以取代为主。用热乙醇碱时，Br 和邻碳上的 H 被消去，形成 C=C。		醇碱消去的溶剂或加热条件	s15_22/Q3(b)(ii) m17_22/Q3(a)(ii) m22_22/Q3(e)(iii) s22_22/Q5(a) m24_22/Q2(d)(ii) s24_22/Q4(d)(ii) m25_22/Q1(c)(ii) w25_21/Q4(a)(iii)
-5.20	Hydrolysis			w17_22/Q4(a) m18_22/Q3(d)(iii) w19_22/Q4(e)(iii) m20_22/Q3(a)(v) s20_22/Q3(a) s20_23/Q3(a)(i) s21_23/Q4(c) m22_22/Q4(b)(iv) s23_22/Q3(a)(iii) s25_21/Q5(b) s25_22/Q4(b)(iv) s25_23/Q6(c)(ii)
+5.19	同一种卤代烃遇水溶碱，以取代为主。用热乙醇碱时，Br 和邻碳上的 H 被消去，形成 C=C。	取代为主。		m16_22/Q4(e) s16_21/Q5(c)(i) w17_21/Q3(a) w17_22/Q4(a) m22_22/Q3(e)(iii) s22_22/Q5(a) w25_22/Q4(b)
+5.19	同一种卤代烃遇水溶碱，以取代为主。用热乙醇碱时，Br 和邻碳上的 H 被消去，形成 C=C。	用热乙醇碱时，		s15_22/Q3(b)(ii) s16_21/Q5(c)(ii) m17_22/Q3(a)(ii) w17_21/Q3(a) s18_23/Q4(e) s21_21/Q6(e)(ii) m22_22/Q3(e)(iii) s22_22/Q5(a) m23_22/Q4(a)(i) m24_22/Q2(d)(ii) s24_22/Q4(d)(ii) m25_22/Q1(c)(ii) w25_21/Q4(a)(iii)
+5.19	同一种卤代烃遇水溶碱，以取代为主。用热乙醇碱时，Br 和邻碳上的 H 被消去，形成 C=C。		消去生成碳碳双键	w17_21/Q3(a) m22_22/Q3(e)(iii) s22_22/Q5(a) w25_21/Q4(a)(iii)
+5.20	Hydrolysis			w17_21/Q3(a) w17_22/Q4(a) m18_22/Q3(d)(iii) w19_22/Q4(e)(iii) m20_22/Q3(a)(v) s20_22/Q3(a) s20_23/Q3(a)(i) s21_23/Q4(c) m22_22/Q4(b)(iv) s23_22/Q3(a)(iii) s25_21/Q5(b) s25_22/Q4(b)(iv) s25_23/Q6(c)(ii)
 5.21	A bond is broken by reaction with water.			
 5.22	CH₃COOCH₃ + H₂O ⇌ CH₃COOH + CH₃OH			
 5.23	Condensation			w16_22/Q5(b)(ii) m20_22/Q3(a)(v) s23_21/Q5(c)(iii) s23_22/Q5(d)(ii) w23_22/Q3(c)(iii) s25_24/Q4(c)(i) w25_22/Q4(d)(i) w25_24/Q4(b)(iii)
@@ -156,9 +162,9 @@
 5.25	CH₃COOH + CH₃OH ⇌ CH₃COOCH₃ + H₂O			
 5.26	分子内也能缩合。若一个羟基酸的 –OH 与自身的 –COOH 成酯并失水，就得到环酯。			
 5.32	gain of O or loss of H			
-5.33	oxidation number increases			
+5.33	oxidation number increases		甲酸中 C 的氧化数上升	s21_21/Q4(a)
 5.35	loss of O or gain of H			
-5.36	oxidation number decreases			
+5.36	oxidation number decreases		此栏特指碳原子，其他元素被还原不计	
 5.38	CH₃CH₂OH + [O] → CH₃CHO + H₂O			
 5.39	CH₃CHO + [O] → CH₃COOH			
 5.40	CH₃CHO + 2[H] → CH₃CH₂OH			m24_22/Q1(d)(iv)
@@ -202,21 +208,22 @@
 7.14	Atomic orbitals on the same atom mix to form an equal number of hybrid orbitals.	mix		s17_21/Q4(a)(ii) w21_21/Q2(c)(i)
 7.14	Atomic orbitals on the same atom mix to form an equal number of hybrid orbitals.			
 7.20	one 2s + one 2p			w21_21/Q2(c)(i)
-7.21	two sp			
-7.22	two			
+7.21	two sp		sp 杂化轨道数目	
+7.22	two		sp 剩余未杂化 p 轨道数目	
 7.24	one 2s + two 2p			s17_21/Q4(a)(ii)
-7.25	three sp²			
-7.26	one			
+7.25	three sp²		sp² 杂化轨道数目	
+7.26	one		sp² 剩余未杂化 p 轨道数目	
 7.28	one 2s + three 2p			s17_21/Q4(a)(ii)
-7.29	four sp³			
-7.30	none			
-7.46	sp     linear			
-7.47	180°			
+7.29	four sp³		sp³ 杂化轨道数目	
+7.30	none		sp³ 剩余未杂化 p 轨道数目	
+7.46	sp     linear	sp	sp 的成轨方式	w21_21/Q2(c)(i)
+7.46	sp     linear		中心碳有两个成键方向的通用构型，例为 CO₂	s20_21/Q4(c)
+7.47	180°		中心碳两个成键方向的键角，例为 CO₂ 和 CS₂	s20_21/Q4(c) w21_21/Q1(a)(iii)
 7.48	sp²     trigonal planar	sp²		w19_21/Q4(a)(ii) w21_22/Q3(c)(ii) s23_21/Q4(b)(iii) s23_23/Q5(c) s24_21/Q5(b)(i) s24_22/Q4(e)(i)
 7.48	sp²     trigonal planar		羰基碳所在平面	s15_21/Q3(b)(ii) s16_22/Q5(c)(iii) w22_21/Q5(a)(iii)
 7.49	120°			s17_21/Q4(a)(iii) s19_21/Q4(b) m21_22/Q4(a)
 7.50	sp³     tetrahedral	sp³		s23_21/Q4(b)(iii) s23_23/Q5(c) s24_22/Q4(e)(i) s25_22/Q4(c)(i)
-7.50	sp³     tetrahedral			
+7.50	sp³     tetrahedral		甲烷和手性碳的四面体构型	s17_22/Q4(c)(iii) s17_23/Q4(d)(i) s19_21/Q2(d)(ii)
 7.51	109.5°			s17_21/Q4(a)(iii) s19_21/Q4(b) m21_22/Q4(a)
 7.53	There are three regions of electron density around each carbon in ethene.			
 7.54	They repel one another and arrange themselves as far apart as possible.			
@@ -235,14 +242,14 @@
 8.18	p–p  in  H₂C=CH₂			s23_22/Q4(d)
 8.19	Electrophiles are attracted to the high electron density of the π bond.			s19_22/Q4(d)(v) s25_23/Q5(c)
 8.20	上下两片电子云合起来是一根 π 键。π 电子离核间轴较远，受原子核的吸引较弱。			s24_21/Q5(c)(i)
-8.27	1			s19_22/Q4(d)(v) s20_23/Q4(d)(ii)
-8.28	0			s19_22/Q4(d)(v) s20_23/Q4(d)(ii)
+8.27	1		乙烷 C–C 的 σ 键数	s19_22/Q4(d)(v) s20_23/Q4(d)(ii)
+8.28	0		乙烷 C–C 的 π 键数	s19_22/Q4(d)(v) s20_23/Q4(d)(ii)
 8.29	sp³ with sp³			
-8.31	1			s19_22/Q4(d)(v) s20_23/Q4(d)(ii) s23_22/Q4(d) s25_21/Q4(b)(iv)
-8.32	1			s19_22/Q4(d)(v) s20_23/Q4(d)(ii) s23_22/Q4(d) s25_21/Q4(b)(iv)
+8.31	1		乙烯 C=C 的 σ 键数	s19_22/Q4(d)(v) s20_23/Q4(d)(ii) s23_22/Q4(d) s25_21/Q4(b)(iv)
+8.32	1		乙烯 C=C 的 π 键数	s19_22/Q4(d)(v) s20_23/Q4(d)(ii) s23_22/Q4(d) s25_21/Q4(b)(iv)
 8.33	sp² with sp²			s23_22/Q4(d)
-8.35	1			
-8.36	2			
+8.35	1		乙炔 C≡C 的 σ 键数	
+8.36	2		乙炔 C≡C 的 π 键数	
 8.37	sp with sp			w21_21/Q2(c)(ii)
 8.38	C–H 的 σ 键由碳的杂化轨道和 H 的 1s 轨道重叠形成。三键中的两套 p 轨道互相垂直。			
 8.39	CH₂=CH–C≡N   has 6 σ bonds and 3 π bonds.			

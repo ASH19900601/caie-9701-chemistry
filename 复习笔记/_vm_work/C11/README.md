@@ -1,5 +1,7 @@
 # 主题 11　第 17 族
 
+[MS 出处](../../主题11_MS出处.html) · [角标对照表](../MS/C11.tsv) · [重建和验证](../MS/README.md)。本轮仅增加评分标记，原复核数据为之前的记录。生成底稿后请运行下列角标步骤，避免把未标注版当作成稿。
+
 [背诵笔记](../../主题11_第17族.pdf) · [逐题分析](../../主题11_逐题分析.html) · [逐题复核记录](questions.tsv) · [考点及页码](guides.tsv)
 
 背诵稿沿用主题 9、10 的版式。英文给出可直接作答的表述，中文解释比较依据和实验条件。逐题分析下载后用浏览器打开，可检索题号、题干和解析。展开题目可查看题干、选项或评分条目。85 张原页内嵌在文件中，其他原页以项目链接提供。
@@ -44,6 +46,7 @@
 ```bash
 python -m pip install -r requirements.txt
 python chapter11.py
+python3 ../MS/edition.py 11 --rebuild --input ../../主题11_第17族.pdf
 python analysis.py
 python check.py
 ```

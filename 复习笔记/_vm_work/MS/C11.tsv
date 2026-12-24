@@ -1,7 +1,7 @@
 位置	原行	标到	说明	支持小题
 1.11	Halogen atoms have seven outer electrons (ns²np⁵). They form non-polar diatomic molecules, X₂.	electrons	第七次电离后突跃对应七个外层电子	s16_22/Q1(b)(i)
 1.11	Halogen atoms have seven outer electrons (ns²np⁵). They form non-polar diatomic molecules, X₂.	(ns²np⁵).		
-1.11	Halogen atoms have seven outer electrons (ns²np⁵). They form non-polar diatomic molecules, X₂.		F₂ 的非极性	w15_22/Q1(c)(ii)
+1.11	Halogen atoms have seven outer electrons (ns²np⁵). They form non-polar diatomic molecules, X₂.		F₂ 仅具诱导偶极作用	w15_22/Q1(c)(ii) m19_22/Q2(a)(ii)
 1.16	yellow-green gas	yellow-green	氯气的颜色	s15_21/Q1(d)(i) m17_22/Q1(b)(ii) s17_23/Q2(a)(i) w19_21/Q1(a)(ii) w19_22/Q3(a)(i) s24_21/Q1(a) w24_21/Q2(a)(i) w24_21/Q2(a)(iii) m25_22/Q1(b)(i)
 1.16	yellow-green gas		常温气态。m25_22 这格已给出，不计。	s16_22/Q2(a)(ii) s17_23/Q2(a)(i) s21_23/Q1(a)(ii)
 1.17	yellow-green		氯气的颜色	s15_21/Q1(d)(i) m17_22/Q1(b)(ii) s17_23/Q2(a)(i) w19_21/Q1(a)(ii) w19_22/Q3(a)(i) s24_21/Q1(a) w24_21/Q2(a)(i) w24_21/Q2(a)(iii) m25_22/Q1(b)(i)
@@ -56,9 +56,9 @@
 2.17	向下电负性降低。F₂ 氧化性最强。I₂ 仍能作氧化剂，但与热铁反应时只生成 FeI₂，氧化性不足以生成 FeI₃。	作氧化剂		w21_22/Q3(e)(ii) s25_21/Q4(b)(iii)
 2.17	向下电负性降低。F₂ 氧化性最强。I₂ 仍能作氧化剂，但与热铁反应时只生成 FeI₂，氧化性不足以生成 FeI₃。			m19_22/Q2(b)(ii)
 2.19	Reducing agent   ·   donates electrons and is oxidised	electrons		s18_22/Q2(d)(ii) s19_23/Q2(c)(ii) s20_21/Q2(a)(iii) m22_22/Q2(a)(i) s25_22/Q4(c)(iii)
-2.19	Reducing agent   ·   donates electrons and is oxidised			s18_22/Q2(d)(ii) s19_23/Q2(c)(ii)
+2.19	Reducing agent   ·   donates electrons and is oxidised			s18_22/Q2(d)(ii) s19_23/Q2(c)(ii) w21_22/Q1(d)(ii)
 2.20	2X⁻ → X₂ + 2e⁻                       Oxidation number of X changes from −1 to 0.	2e⁻		s15_22/Q1(c)(i)
-2.20	2X⁻ → X₂ + 2e⁻                       Oxidation number of X changes from −1 to 0.			s19_23/Q2(c)(ii) w19_21/Q1(a)(i)
+2.20	2X⁻ → X₂ + 2e⁻                       Oxidation number of X changes from −1 to 0.			s19_23/Q2(c)(ii) w19_21/Q1(a)(i) w21_22/Q1(d)(ii)
 2.21	Describe   ·   Reducing power increases down the group			s18_23/Q3(d) w19_22/Q3(c)(iii) m20_22/Q2(c)(ii) m21_22/Q2(c)(iii) s21_21/Q3(c) s22_22/Q3(d)(iii) s22_23/Q2(b)(i) s24_21/Q1(d)(ii)
 2.22	Cl⁻  <  Br⁻  <  I⁻			s18_23/Q3(d) w19_22/Q3(c)(iii) m20_22/Q2(c)(ii) m21_22/Q2(c)(iii) s21_21/Q3(c) s22_22/Q3(d)(iii) s22_23/Q2(b)(i) s24_21/Q1(d)(ii)
 2.23	The outer electrons are further from the nucleus and more shielded. They are lost more easily.	shielded.		
@@ -75,12 +75,12 @@
 2.34	brown iodine solution forms			
 2.35	Br₂ removes electrons from I⁻ ions. It is too weak an oxidising agent to oxidise Cl⁻ ions.	ions.		s24_21/Q1(c)(ii)
 2.35	Br₂ removes electrons from I⁻ ions. It is too weak an oxidising agent to oxidise Cl⁻ ions.			w22_21/Q2(d) w22_22/Q2(e)(i)
-2.42	pale green		括号内为可接受的起始颜色	s21_23/Q1(b)
-2.43	orange-brown			s21_21/Q4(b) s21_22/Q1(d)(i) s21_23/Q1(b) w22_22/Q2(e)(i) w23_21/Q1(c) s24_22/Q4(c)
-2.44	brown			
-2.46	very pale green			
-2.47	orange			
-2.48	purple			
+2.42	pale green		水中的氯。括号内为可接受的起始颜色	s21_23/Q1(b)
+2.43	orange-brown		水中的溴	s21_21/Q4(b) s21_22/Q1(d)(i) s21_23/Q1(b) w22_22/Q2(e)(i) w23_21/Q1(c) s24_22/Q4(c)
+2.44	brown		水中的碘	
+2.46	very pale green		己烷中的氯	
+2.47	orange		己烷中的溴	
+2.48	purple		己烷中的碘	
 2.49	Cl⁻、Br⁻、I⁻ 均无色。没有置换时，原来的卤素仍在。例如向 NaCl 溶液加入溴水，橙色保留。	均无色。	氯化物、溴化物溶液起始颜色	s21_22/Q1(d)(i) w23_21/Q1(c)
 2.49	Cl⁻、Br⁻、I⁻ 均无色。没有置换时，原来的卤素仍在。例如向 NaCl 溶液加入溴水，橙色保留。			w22_22/Q2(e)(i) w23_21/Q1(c)
 2.50	己烷或环己烷与水不互溶，密度较小，形成上层。非极性的卤素分子易溶于这层有机溶剂。	上层。		
@@ -127,14 +127,14 @@
 3.37	稀 HNO₃ 除去 CO₃²⁻ 等干扰离子，避免形成 Ag₂CO₃ 沉淀。HCl 会引入 Cl⁻，造成假阳性。	沉淀。		
 3.37	稀 HNO₃ 除去 CO₃²⁻ 等干扰离子，避免形成 Ag₂CO₃ 沉淀。HCl 会引入 Cl⁻，造成假阳性。			
 3.43	white silver chloride, AgCl		w25_24 的白色沉淀为预填	w15_21/Q4(b)(ii) s18_23/Q3(c)(i) s22_22/Q2(d) w22_21/Q2(c) w23_21/Q1(c) m24_22/Q2(b)(iv) w24_21/Q2(c)(iv)
-3.44	dissolves completely			s17_23/Q2(d)(ii) s18_23/Q3(c)(i) s22_22/Q2(d) w22_21/Q2(c) m24_22/Q2(b)(iv)
-3.45	dissolves			s22_22/Q2(d)
+3.44	dissolves completely		AgCl 与稀氨水	s17_23/Q2(d)(ii) s18_23/Q3(c)(i) s22_22/Q2(d) w22_21/Q2(c) m24_22/Q2(b)(iv)
+3.45	dissolves		AgCl 与浓氨水	s22_22/Q2(d)
 3.47	cream silver bromide, AgBr			m20_22/Q2(c)(i) s21_22/Q1(a) s22_22/Q2(d) m23_22/Q4(b)(i) s24_22/Q4(c) m25_22/Q3(c)(iii) w25_24/Q1(c)(i)
-3.48	partially dissolves			m20_22/Q2(c)(i) s20_22/Q4(a)(iii) s22_22/Q2(d)
-3.49	dissolves			s20_22/Q4(a)(iii) s22_22/Q2(d)
+3.48	partially dissolves		AgBr 与稀氨水	m20_22/Q2(c)(i) s20_22/Q4(a)(iii) s22_22/Q2(d)
+3.49	dissolves		AgBr 与浓氨水	s20_22/Q4(a)(iii) s22_22/Q2(d)
 3.51	yellow silver iodide, AgI			s18_23/Q3(c)(i) m19_22/Q2(b)(iii) s22_22/Q2(d) w25_24/Q1(c)(i)
-3.52	insoluble			s18_23/Q3(c)(i) s22_22/Q2(d)
-3.53	insoluble			s22_22/Q2(d)
+3.52	insoluble		AgI 与稀氨水	s18_23/Q3(c)(i) s22_22/Q2(d)
+3.53	insoluble		AgI 与浓氨水	s22_22/Q2(d)
 3.54	氨与 Ag⁺ 形成可溶性配合物。AgBr 在稀氨水中只溶少量，大部分仍留在管底。	配合物。		s16_22/Q2(c)(iv)
 3.54	氨与 Ag⁺ 形成可溶性配合物。AgBr 在稀氨水中只溶少量，大部分仍留在管底。			m20_22/Q2(c)(i) s20_22/Q4(a)(iii) s22_22/Q2(d)
 3.55	过量稀氨水仍是稀氨水。用足量浓氨水才能完全溶去 AgBr，混合物中剩下的黄色固体是 AgI。	仍是稀氨水。		

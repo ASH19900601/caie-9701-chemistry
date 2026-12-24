@@ -53,7 +53,7 @@ def layout(p,rows):
         for pt in pts:
             pt['extra']=17.7 if not pt['n'] else (13.6 if pt['n']<10 else 16.6)
             if pt['stop']<len(chars):pt['extra']+=1.3
-            assert before<pt['stop']
+            assert before<pt["stop"],pt
             pt['part']=s[before:pt['stop']].strip()
             before=pt['stop']
         need=sum(r['extra'] for r in pts)

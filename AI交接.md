@@ -1,6 +1,14 @@
 # 9701 化学笔记项目统一交接文档
 
-[下载同版 PDF](https://github.com/ASH19900601/caie-9701-chemistry/blob/main/%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0/9701-%E5%8C%96%E5%AD%A6%E7%AC%94%E8%AE%B0%E9%A1%B9%E7%9B%AE%E7%BB%9F%E4%B8%80%E4%BA%A4%E6%8E%A5%E6%96%87%E6%A1%A3.pdf)  ·  [README.md](https://github.com/ASH19900601/caie-9701-chemistry/blob/main/README.md)
+[下载交接 PDF（首页含更新）](https://github.com/ASH19900601/caie-9701-chemistry/blob/main/%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0/9701-%E5%8C%96%E5%AD%A6%E7%AC%94%E8%AE%B0%E9%A1%B9%E7%9B%AE%E7%BB%9F%E4%B8%80%E4%BA%A4%E6%8E%A5%E6%96%87%E6%A1%A3.pdf)  ·  [README.md](https://github.com/ASH19900601/caie-9701-chemistry/blob/main/README.md)
+
+## 续接更新　主题 9–13 的 P2 评分角标
+
+已按用户后续指示在原 PDF 的可背点旁加小角标，主题 12 v3 已从历史分支迁入主库。详见[标注、证据表和重建说明](复习笔记/_vm_work/MS/README.md)。正文保留定义、必要条件、中文解释和原图。题号、原页、给分路径仍在独立文件。
+
+- **本轮依据**　用户指定本次只查既有索引和逐题分析，不必重新人工回卷。沿用 2015–2025 年主库，未加 2026 补卷。原逐题复核范围及未决项原样保留。这次核对的是标注和文件，不新增逐题通过率。新写、实质改写知识内容时，仍按后文的检查流程与用户最新指示执行。
+- **标记**　MS³ 代表三份独立 P2 评分文件支持同一点，同一卷的多题、多个得分项或补页只计一次。无 MS 只表示当前留痕里未找到直接评分，不代表可以删掉。P1 字母、题干给定、撤题、重复题、空白栏不计。检索时也要看跨章。
+- **已有进度**　9–13 共 39 页、1,283 处标记，其中 811 处有 P2 记录。13 已有正式稿，14 只有审阅记录。2、14–22 尚待按新标准整合。后文的旧数量和复盘均按当时版本理解。
 
 <a id="s01"></a>
 
@@ -298,7 +306,7 @@ A 从 92.5% 增至 94.9%。13 项 B 补齐，另有 2 道 P1 因补入氨水提�
 | 答案与假设 | O/N 2022 · 11 Q22 官方选 B。Na⁺ 的量守恒，要推出浓度下降还需末体积增大，题面未给末体积。保留答案键，明确额外假设。 |
 | 预填与实际得分 | O/N 2025 · 24 Q1(c)(i) 的反应类型已印好，四个空是两项沉淀及两项浓酸反应现象。F/M 2022 · 22 Q3(a) 的一条屏蔽解释有争议，应保留原页并选用相容路径。 |
 
-### 主题 12    /    修订版是选材样稿，仍在历史分支
+### 主题 12    /    修订版 v3 已收入主库，保留历史逐题分析
 
 23 页压到 8 页后又补成 10 页 v3。174 条标签内题加 144 条跨章题，共 192 道 P1 和 126 个 P2 小问。原记录称补入 16 个缺项、完善 15 项，新增知识涉及 73 条。重点保留 NH₄⁺ 弱酸方程式、NH₃ 的孤对来源，以及 NOₓ、CO、未燃烃分别怎样转化。
 
@@ -331,7 +339,7 @@ A 从 92.5% 增至 94.9%。13 项 B 补齐，另有 2 道 P1 因补入氨水提�
 | [09 周期性](https://github.com/ASH19900601/caie-9701-chemistry/blob/main/%E5%8C%96%E5%AD%A6%E7%9C%9F%E9%A2%98%E9%80%90%E9%A2%98%E7%B4%A2%E5%BC%95/topics/T09.md) | 26 | [225–246](https://github.com/ASH19900601/caie-9701-chemistry/blob/main/%E6%95%99%E6%9D%90/10_p225-246.pdf) | [8](https://github.com/ASH19900601/caie-9701-chemistry/blob/main/%E8%AE%B2%E4%B9%89%E6%A3%80%E7%B4%A2/T09.md) | [162](https://github.com/ASH19900601/caie-9701-chemistry/blob/main/%E9%80%90%E9%A2%98%E9%98%85%E8%AF%BB/T09/P1.md) | [199](https://github.com/ASH19900601/caie-9701-chemistry/blob/main/%E9%80%90%E9%A2%98%E9%98%85%E8%AF%BB/T09/P2.md) | [现行 7 页](https://github.com/ASH19900601/caie-9701-chemistry/blob/main/%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0/%E4%B8%BB%E9%A2%989_%E5%91%A8%E6%9C%9F%E6%80%A7.pdf) |
 | [10 第 2 族](https://github.com/ASH19900601/caie-9701-chemistry/blob/main/%E5%8C%96%E5%AD%A6%E7%9C%9F%E9%A2%98%E9%80%90%E9%A2%98%E7%B4%A2%E5%BC%95/topics/T10.md) | 27 | [247–259](https://github.com/ASH19900601/caie-9701-chemistry/blob/main/%E6%95%99%E6%9D%90/11_p247-259.pdf) | [5](https://github.com/ASH19900601/caie-9701-chemistry/blob/main/%E8%AE%B2%E4%B9%89%E6%A3%80%E7%B4%A2/T10.md) | [149](https://github.com/ASH19900601/caie-9701-chemistry/blob/main/%E9%80%90%E9%A2%98%E9%98%85%E8%AF%BB/T10/P1.md) | [116](https://github.com/ASH19900601/caie-9701-chemistry/blob/main/%E9%80%90%E9%A2%98%E9%98%85%E8%AF%BB/T10/P2.md) | [现行 5 页](https://github.com/ASH19900601/caie-9701-chemistry/blob/main/%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0/%E4%B8%BB%E9%A2%9810_%E7%AC%AC2%E6%97%8F.pdf) |
 | [11 第 17 族](https://github.com/ASH19900601/caie-9701-chemistry/blob/main/%E5%8C%96%E5%AD%A6%E7%9C%9F%E9%A2%98%E9%80%90%E9%A2%98%E7%B4%A2%E5%BC%95/topics/T11.md) | 27–28 | [260–271](https://github.com/ASH19900601/caie-9701-chemistry/blob/main/%E6%95%99%E6%9D%90/12_p260-271.pdf) | [4](https://github.com/ASH19900601/caie-9701-chemistry/blob/main/%E8%AE%B2%E4%B9%89%E6%A3%80%E7%B4%A2/T11.md) | [157](https://github.com/ASH19900601/caie-9701-chemistry/blob/main/%E9%80%90%E9%A2%98%E9%98%85%E8%AF%BB/T11/P1.md) | [130](https://github.com/ASH19900601/caie-9701-chemistry/blob/main/%E9%80%90%E9%A2%98%E9%98%85%E8%AF%BB/T11/P2.md) | [现行 5 页](https://github.com/ASH19900601/caie-9701-chemistry/blob/main/%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0/%E4%B8%BB%E9%A2%9811_%E7%AC%AC17%E6%97%8F.pdf) |
-| [12 氮与硫](https://github.com/ASH19900601/caie-9701-chemistry/blob/main/%E5%8C%96%E5%AD%A6%E7%9C%9F%E9%A2%98%E9%80%90%E9%A2%98%E7%B4%A2%E5%BC%95/topics/T12.md) | 28 | [272–280](https://github.com/ASH19900601/caie-9701-chemistry/blob/main/%E6%95%99%E6%9D%90/13_p272-280.pdf) / [225–246](https://github.com/ASH19900601/caie-9701-chemistry/blob/main/%E6%95%99%E6%9D%90/10_p225-246.pdf) | [2](https://github.com/ASH19900601/caie-9701-chemistry/blob/main/%E8%AE%B2%E4%B9%89%E6%A3%80%E7%B4%A2/T12.md) | [92](https://github.com/ASH19900601/caie-9701-chemistry/blob/main/%E9%80%90%E9%A2%98%E9%98%85%E8%AF%BB/T12/P1.md) | [82](https://github.com/ASH19900601/caie-9701-chemistry/blob/main/%E9%80%90%E9%A2%98%E9%98%85%E8%AF%BB/T12/P2.md) | [参考 v3](https://github.com/Origami0410/Chem/blob/8bb689dadcb0acc96079cccb62917be0901ce9cb/%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0/%E4%B8%BB%E9%A2%9812_%E6%B0%AE%E4%B8%8E%E7%A1%AB.pdf) |
+| [12 氮与硫](https://github.com/ASH19900601/caie-9701-chemistry/blob/main/%E5%8C%96%E5%AD%A6%E7%9C%9F%E9%A2%98%E9%80%90%E9%A2%98%E7%B4%A2%E5%BC%95/topics/T12.md) | 28 | [272–280](https://github.com/ASH19900601/caie-9701-chemistry/blob/main/%E6%95%99%E6%9D%90/13_p272-280.pdf) / [225–246](https://github.com/ASH19900601/caie-9701-chemistry/blob/main/%E6%95%99%E6%9D%90/10_p225-246.pdf) | [2](https://github.com/ASH19900601/caie-9701-chemistry/blob/main/%E8%AE%B2%E4%B9%89%E6%A3%80%E7%B4%A2/T12.md) | [92](https://github.com/ASH19900601/caie-9701-chemistry/blob/main/%E9%80%90%E9%A2%98%E9%98%85%E8%AF%BB/T12/P1.md) | [82](https://github.com/ASH19900601/caie-9701-chemistry/blob/main/%E9%80%90%E9%A2%98%E9%98%85%E8%AF%BB/T12/P2.md) | [主库 v3](复习笔记/主题12_氮与硫.pdf) · [MS 出处](复习笔记/主题12_MS出处.html) |
 | [13 有机基础](https://github.com/ASH19900601/caie-9701-chemistry/blob/main/%E5%8C%96%E5%AD%A6%E7%9C%9F%E9%A2%98%E9%80%90%E9%A2%98%E7%B4%A2%E5%BC%95/topics/T13.md) | 29–32 | [281–302](https://github.com/ASH19900601/caie-9701-chemistry/blob/main/%E6%95%99%E6%9D%90/14_p281-302.pdf) | [13](https://github.com/ASH19900601/caie-9701-chemistry/blob/main/%E8%AE%B2%E4%B9%89%E6%A3%80%E7%B4%A2/T13.md) | [251](https://github.com/ASH19900601/caie-9701-chemistry/blob/main/%E9%80%90%E9%A2%98%E9%98%85%E8%AF%BB/T13/P1.md) | [235](https://github.com/ASH19900601/caie-9701-chemistry/blob/main/%E9%80%90%E9%A2%98%E9%98%85%E8%AF%BB/T13/P2.md) | [现行 12 页](https://github.com/ASH19900601/caie-9701-chemistry/blob/main/%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0/%E4%B8%BB%E9%A2%9813_%E6%9C%89%E6%9C%BA%E5%8C%96%E5%AD%A6%E5%9F%BA%E7%A1%80.pdf) |
 | [14 烃](https://github.com/ASH19900601/caie-9701-chemistry/blob/main/%E5%8C%96%E5%AD%A6%E7%9C%9F%E9%A2%98%E9%80%90%E9%A2%98%E7%B4%A2%E5%BC%95/topics/T14.md) | 33–34 | [303–323](https://github.com/ASH19900601/caie-9701-chemistry/blob/main/%E6%95%99%E6%9D%90/15_p303-323.pdf) | [11](https://github.com/ASH19900601/caie-9701-chemistry/blob/main/%E8%AE%B2%E4%B9%89%E6%A3%80%E7%B4%A2/T14.md) | [187](https://github.com/ASH19900601/caie-9701-chemistry/blob/main/%E9%80%90%E9%A2%98%E9%98%85%E8%AF%BB/T14/P1.md) | [191](https://github.com/ASH19900601/caie-9701-chemistry/blob/main/%E9%80%90%E9%A2%98%E9%98%85%E8%AF%BB/T14/P2.md) | [历史 v1](https://github.com/Origami0410/Chem/blob/8bb689dadcb0acc96079cccb62917be0901ce9cb/%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0/_vm_work/C14/chem_topic14_v1.md) |
 | [15 卤代烃](https://github.com/ASH19900601/caie-9701-chemistry/blob/main/%E5%8C%96%E5%AD%A6%E7%9C%9F%E9%A2%98%E9%80%90%E9%A2%98%E7%B4%A2%E5%BC%95/topics/T15.md) | 34 | [324–334](https://github.com/ASH19900601/caie-9701-chemistry/blob/main/%E6%95%99%E6%9D%90/16_p324-334.pdf) | [5](https://github.com/ASH19900601/caie-9701-chemistry/blob/main/%E8%AE%B2%E4%B9%89%E6%A3%80%E7%B4%A2/T15.md) | [163](https://github.com/ASH19900601/caie-9701-chemistry/blob/main/%E9%80%90%E9%A2%98%E9%98%85%E8%AF%BB/T15/P1.md) | [101](https://github.com/ASH19900601/caie-9701-chemistry/blob/main/%E9%80%90%E9%A2%98%E9%98%85%E8%AF%BB/T15/P2.md) | [历史 v1](https://github.com/Origami0410/Chem/blob/8bb689dadcb0acc96079cccb62917be0901ce9cb/%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0/_vm_work/C15/chem_topic15_v1.md) |
@@ -345,7 +353,7 @@ A 从 92.5% 增至 94.9%。13 项 B 补齐，另有 2 道 P1 因补入氨水提�
 
 ### 怎样理解表里的版本
 
-主题 1、3 已有早期 HTML 与源稿，4–8 另有 PDF。9、10、11、13 已有新版 PDF、独立逐题分析和源稿。主仓库待制作栏中的 2、12、14–22 在历史分支另有稿件。12 的修订版可作样稿，其余 v1 待按新标准重审。
+主题 1、3 已有早期 HTML 与源稿，4–8 另有 PDF。9–13 已有新版 PDF、独立逐题分析、MS 出处和源稿。主仓库待制作栏中的 2、14–22 在历史分支另有稿件，原 v1 待按新标准重审。
 
 按 topics 查全，一题可出现在多章，整表不得求和。19 的教材要跨卤代烃、羧酸及羰基化合物查阅，21 见教材第 14–18 章。12 的硫氧化物要回查教材第 10 章。页码与优先级以后续考纲和仓库为准。
 
@@ -399,6 +407,7 @@ A 从 92.5% 增至 94.9%。13 项 B 补齐，另有 2 道 P1 因补入氨水提�
 cd 复习笔记/_vm_work/C11
 python3 -m pip install -r requirements.txt
 python3 chapter11.py
+python3 ../MS/edition.py 11 --rebuild --input ../../主题11_第17族.pdf
 python3 analysis.py
 python3 check.py
 ```

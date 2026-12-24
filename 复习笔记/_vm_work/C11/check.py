@@ -12,7 +12,7 @@ def table(n):
 def norm(v):return re.sub(r'\s+','',unicodedata.normalize('NFKC',v).lower())
 pdf=out/'主题11_第17族.pdf'
 pdfhash=hashlib.sha256(pdf.read_bytes()).hexdigest()
-assert pdfhash=='3787557125c5f65c26c587afc36337a85a7c541d2296d48b657446e59f884df8','PDF changed. Review the individual answers against the new version before updating the fingerprint.'
+assert pdfhash=='f005b9d8e16846959232ba61c1efc8a05983d885a16d1e56d19100ab0f4d7e63','PDF changed. Review the individual answers against the new version before updating the fingerprint.'
 with fitz.open(pdf) as d:
  assert len(d)==len(d.get_toc())==5
  pg={i:norm(p.get_text()) for i,p in enumerate(d,1)}
