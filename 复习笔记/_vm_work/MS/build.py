@@ -9,13 +9,27 @@ HERE=Path(__file__).resolve().parent
 BASE=HERE.parents[1]
 BANK=BASE.parent/'化学真题逐题索引'
 DB={q['id']:q for q in map(json.loads,(BANK/'questions.jsonl').open()) if q['canonical_id']==q['id'] and q['answer_kind'] in ('ms','external_ms') and q['paper_type']=='P2'}
+SOURCES={key:(path,int(i)) for key,path,i in list(csv.reader((HERE/'资料页.tsv').open(),delimiter='\t'))[1:]}
 def read(c):
     out=[]
-    for line,raw,end,note,refs in list(csv.reader((HERE/f'C{c}.tsv').open(),delimiter='\t'))[1:]:
+    for line,raw,end,note,refs,start,prompt,source,origin in list(csv.reader((HERE/f'C{c}.tsv').open(),delimiter='\t'))[1:]:
         refs=refs.split()
         pages={DB[q]['paper'] for q in refs}
         p,j=map(int,line.split('.'))
-        out.append(dict(c=c,p=p,j=j,raw=raw,stop=raw.index(end)+len(end) if end else len(raw),n=len(pages),refs=refs,note=note))
+        source=source.split()
+        assert origin in ('MS','SME','课本','自拟') and bool(refs)==(origin=='MS')
+        assert prompt and (refs or source)
+        assert len(source)==len(set(source))
+        if refs:assert '自拟' not in source
+        assert len(set(refs))==len(refs)
+        if origin=='自拟':
+            assert note and source[0]=='自拟'
+        elif not refs:
+            assert source[0].startswith('S' if origin=='SME' else 'B')
+        for code in source:
+            if code!='自拟':assert (BASE.parent/SOURCES[code][0]).is_file()
+        assert 0<=int(start)<(raw.index(end)+len(end) if end else len(raw))
+        out.append(dict(c=c,start=int(start),prompt=prompt,origin=origin,src=source,p=p,j=j,raw=raw,stop=raw.index(end)+len(end) if end else len(raw),n=len(pages),refs=refs,note=note))
     return out
 
 def extract(p):
@@ -51,7 +65,7 @@ def layout(p,rows):
         if right>555:limit=max(limit,right+19)
         before=0
         for pt in pts:
-            pt['extra']=17.7 if not pt['n'] else (13.6 if pt['n']<10 else 16.6)
+            pt['extra']=30.0 if not pt['n'] else (13.6 if pt['n']<10 else 16.6)
             if pt['stop']<len(chars):pt['extra']+=1.3
             assert before<pt["stop"],pt
             pt['part']=s[before:pt['stop']].strip()
@@ -69,7 +83,7 @@ def layout(p,rows):
             x=chars[pt['stop']-1]['bbox'][2]
             pt['x']=left+scale*(x-left)+xshift+1.9
             pt['y']=y-1.6
-            pt['size']=.85 if pt['extra']<(17 if not pt['n'] else (13.5 if pt['n']<10 else 16.5)) else 1
+            pt['size']=.85 if pt['extra']<(29.9 if not pt['n'] else (13.5 if pt['n']<10 else 16.5)) else 1
             xshift+=pt['extra']
         if scale<.99999 or len(pts)>1 or pts[-1]['stop']<len(chars):
             moves.append((left,y,right,scale,[(chars[pt['stop']-1]['bbox'][2],pt['extra']) for pt in pts],chars))
@@ -122,10 +136,10 @@ def adjust(p,moves,chrome):
             ops.append(f'{sc:.6f} 0 0 1 {new:.5f} {y:.5f} Tm [<{glyph}>]TJ')
         p.parent.update_stream(ref,(r[:m.start()]+'\n'.join(ops)+r[m.end():]).encode('latin1'))
 
-legend='2015–25  P2   MS 上标为独立评分文件数     无 MS  未见直接给分'
+legend='仅文字题   MS 上标为 P2 卷数（2015–25）  无 MS 见所标来源'
 def cjk():
     f=TTFont(io.BytesIO(fitz.Font('cjk').buffer))
-    sub=subset.Subsetter();sub.populate(text=legend+'无草稿待核');sub.subset(f)
+    sub=subset.Subsetter();sub.populate(text=legend+'无草稿待核课本自拟');sub.subset(f)
     buf=io.BytesIO();f.save(buf);return buf.getvalue()
 font=cjk()
 yes=(.005,.364,.367)
@@ -133,11 +147,15 @@ no=(.675,.229,.045)
 def stamp(p,rows,draft):
     p.insert_font(fontname='Hanzi',fontbuffer=font)
     if p.number==0:
-        p.insert_text((275,91 if rows[0]['c']==12 else 76),('待核稿    ' if draft else '')+legend,fontname='Hanzi',fontsize=8.1,color=(.23,.29,.37))
+        p.insert_text((275,91 if rows[0]['c']==12 else 76),('待核稿    ' if draft else '')+legend,fontname='Hanzi',fontsize=7.55,color=(.23,.29,.37))
     for pt in rows:
         x,y,k,num=[pt[f] for f in ('x','y','size','n')]
-        if not num:p.insert_text((x,y),'无',fontname='Hanzi',fontsize=6.25*k,color=no)
-        p.insert_text((x+(0 if num else 7.0*k),y),'MS',fontname='hebo',fontsize=6.05*k,color=yes if num else no)
+        if not num:
+            origin=pt['origin']
+            if origin=='SME':p.insert_text((x,y),'SME',fontname='hebo',fontsize=5.5*k,color=(.12,.32,.59))
+            else:p.insert_text((x,y),origin,fontname='Hanzi',fontsize=6.1*k,color=(.18,.32,.56) if origin=='课本' else (.72,.14,.11))
+            p.insert_text((x+13.3*k,y),'无',fontname='Hanzi',fontsize=6*k,color=no)
+        p.insert_text((x+(0 if num else 20*k),y),'MS',fontname='hebo',fontsize=5.65*k if not num else 6.05*k,color=yes if num else no)
         if num:p.insert_text((x+9.25*k,y-2.25*k),str(num),fontname='hebo',fontsize=5.2*k,color=yes)
 def generate(c,source,dest,draft=True):
     rows=read(c)

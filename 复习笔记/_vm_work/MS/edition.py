@@ -3,7 +3,7 @@ import argparse, hashlib, re, subprocess, tempfile
 from pathlib import Path
 import fitz
 from lxml import html
-from build import BASE, HERE, DB, read, generate, layout, legend
+from build import SOURCES, BASE, HERE, DB, read, generate, layout, legend
 from evidence import index
 
 BASE_COMMIT='32061108682a870ded90c21b2690443a2242ea2b'
@@ -40,7 +40,7 @@ def inspect_pdf(c, before, pdf, rows):
                 tags.append(text)
             expected=[legend] if n==1 else []
             for r in pts:
-                expected.extend(['MS',str(r['n'])] if r['n'] else ['无','MS'])
+                expected.extend(['MS',str(r['n'])] if r['n'] else [r['origin'],'无','MS'])
             assert tags==expected,(c,n,tags[:5],expected[:5])
             new=visible(''.join(s['text'] for block in b.get_text('dict')['blocks']
                 for l in block.get('lines',[]) for s in l['spans']
@@ -52,10 +52,18 @@ def inspect_html(c, htmlpath, rows):
     h=html.fromstring(htmlpath.read_text(encoding='utf-8'))
     cards=h.xpath('//main/details')
     assert len(cards)==len(rows)
-    for d,r in zip(cards,rows):
+    for i,(d,r) in enumerate(zip(cards,rows),1):
+        assert d.get('data-origin')==r['origin'] and d.get('id')==f'p{i}'
         assert d.get('data-p')==str(r['p'])
-        assert d.xpath('./summary/b')[0].text_content()==('MS'+str(r['n']) if r['n'] else '无 MS')
+        assert d.xpath('./summary/b')[0].text_content()==('MS'+str(r['n']) if r['n'] else r['origin']+' · 无 MS')
         assert d.get('data-k')==('y' if r['n'] else 'n')
+        assert r['prompt'] in d.xpath('./summary')[0].text_content()
+        assert len(d.xpath('./section/div[@class="book"]'))==len([k for k in r['src'] if k!='自拟'])
+        from urllib.parse import unquote
+        for block,src in zip(d.xpath('./section/div[@class="book"]'),[z for z in r['src'] if z!='自拟']):
+            path,page=SOURCES[src]
+            assert unquote(block.xpath('./a/@href')[0]).endswith('/main/'+path)
+            assert f'第 {page} 页' in block.text_content()
         refs=r['refs']
         assert len(set(refs))==len(refs)
         assert all(DB[key]['answer'].strip() and DB[key]['paper_type']=='P2' for key in refs)
@@ -76,6 +84,9 @@ def main():
     ap.add_argument('--input',type=Path,help='provide unmarked PDF instead of git or archived v3')
     args=ap.parse_args()
     if args.input and len(args.topics)!=1:ap.error('use --input with one topic')
+    for path in set(f for f,_ in SOURCES.values()):
+        with fitz.open(BASE.parent/path) as doc:
+            assert all(1<=page<=len(doc) for f,page in SOURCES.values() if f==path)
     for c in args.topics or NAMES:
         name=f'主题{c}_{NAMES[c]}.pdf'
         htmlname=f'主题{c}_MS出处.html'

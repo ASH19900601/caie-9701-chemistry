@@ -1,237 +1,83 @@
-位置	原行	标到	说明	支持小题
-1.11	Halogen atoms have seven outer electrons (ns²np⁵). They form non-polar diatomic molecules, X₂.	electrons	第七次电离后突跃对应七个外层电子	s16_22/Q1(b)(i)
-1.11	Halogen atoms have seven outer electrons (ns²np⁵). They form non-polar diatomic molecules, X₂.	(ns²np⁵).		
-1.11	Halogen atoms have seven outer electrons (ns²np⁵). They form non-polar diatomic molecules, X₂.		F₂ 仅具诱导偶极作用	w15_22/Q1(c)(ii) m19_22/Q2(a)(ii)
-1.16	yellow-green gas	yellow-green	氯气的颜色	s15_21/Q1(d)(i) m17_22/Q1(b)(ii) s17_23/Q2(a)(i) w19_21/Q1(a)(ii) w19_22/Q3(a)(i) s24_21/Q1(a) w24_21/Q2(a)(i) w24_21/Q2(a)(iii) m25_22/Q1(b)(i)
-1.16	yellow-green gas		常温气态。m25_22 这格已给出，不计。	s16_22/Q2(a)(ii) s17_23/Q2(a)(i) s21_23/Q1(a)(ii)
-1.17	yellow-green		氯气的颜色	s15_21/Q1(d)(i) m17_22/Q1(b)(ii) s17_23/Q2(a)(i) w19_21/Q1(a)(ii) w19_22/Q3(a)(i) s24_21/Q1(a) w24_21/Q2(a)(i) w24_21/Q2(a)(iii) m25_22/Q1(b)(i)
-1.19	red-brown liquid	red-brown		s17_23/Q2(a)(i) s24_21/Q1(a) w24_21/Q2(a)(i) m25_22/Q3(a)(i)
-1.19	red-brown liquid		常温液态	s16_22/Q2(a)(ii) s17_23/Q2(a)(i) s21_23/Q1(a)(ii) m25_22/Q3(a)(i)
-1.20	red-brown			s21_22/Q1(e)
-1.22	dark grey solid	grey		s17_23/Q2(a)(i) s21_21/Q3(b)(ii) m23_22/Q2(d)(i) s24_21/Q1(a) w24_21/Q2(a)(i) m25_22/Q3(a)(i) w25_24/Q1(c)(ii)
-1.22	dark grey solid		固态	s16_22/Q2(a)(ii) s17_23/Q2(a)(i) s21_21/Q3(b)(ii) s21_23/Q1(a)(ii) m23_22/Q2(d)(i) m25_22/Q3(a)(i) w25_24/Q1(c)(ii)
-1.23	purple			s17_23/Q2(c)(i) m19_22/Q2(b)(ii) s22_22/Q3(a)(ii) m23_22/Q2(d)(i) s23_23/Q4(b)(i) w25_24/Q1(a)(iii)
-1.24	Colours darken down the group. In a solid, X₂ molecules form a simple molecular lattice.	group.		m20_22/Q2(a)
-1.24	Colours darken down the group. In a solid, X₂ molecules form a simple molecular lattice.			s22_23/Q2(b)(ii) w24_22/Q3(e)
-1.25	固体中，X₂ 分子规则排列。向下推到砹（astatine, At），可预测 At₂ 在室温下为深色固体。	规则排列。		s19_23/Q2(a)(i)
-1.25	固体中，X₂ 分子规则排列。向下推到砹（astatine, At），可预测 At₂ 在室温下为深色固体。			
-1.28	Volatility is the ease with which a substance evaporates.			
-1.30	Volatility decreases. Melting points and boiling points increase.	decreases.		s18_23/Q3(a)(i) s19_22/Q2(a) w19_21/Q1(b) w20_21/Q4(a)(i) s24_21/Q1(b)
-1.30	Volatility decreases. Melting points and boiling points increase.	Melting points	熔点升高	w17_22/Q3(b)(i)
-1.30	Volatility decreases. Melting points and boiling points increase.			
-1.32	There are more electrons per molecule. The electron cloud is more easily distorted.	molecule.		s17_23/Q2(a)(ii) w17_22/Q3(b)(i) s18_23/Q3(a)(ii) s19_22/Q2(a) w19_21/Q1(b) w20_21/Q4(a)(i) s24_21/Q1(b)
-1.32	There are more electrons per molecule. The electron cloud is more easily distorted.		更多电子使电子云更易变形，跨题依据来自 Ar 与 Ne 的比较	s15_23/Q1(e)(ii)
-1.33	The instantaneous dipole–induced dipole forces between molecules are stronger.			s17_23/Q2(a)(ii) w17_22/Q3(b)(i) s18_23/Q3(a)(ii) s19_22/Q2(a) w19_21/Q1(b) w20_21/Q4(a)(i) s21_23/Q1(a)(i) s24_21/Q1(b)
-1.34	More energy is needed to overcome these forces and separate the molecules.		克服更强分子间作用力需要更多能量	w15_22/Q1(c)(ii) s16_22/Q2(b)(ii) m17_22/Q2(a)(ii) s17_22/Q4(a)(ii)
-1.36	碘升华时，克服的是 I₂ 分子之间的作用力。紫色蒸气中仍有完整的 I₂ 分子。	作用力。		s19_23/Q2(a)(ii)
-1.36	碘升华时，克服的是 I₂ 分子之间的作用力。紫色蒸气中仍有完整的 I₂ 分子。			
-1.38	Describe   ·   Cl–Cl > Br–Br > I–I		Cl₂ 与 Br₂ 的比较，表中已给的键能不计	w25_24/Q1(b)(i)
-1.39	The X–X covalent bond becomes longer and weaker down the group.	longer		m25_22/Q3(a)(ii)
-1.39	The X–X covalent bond becomes longer and weaker down the group.			w25_24/Q1(b)(i)
-1.41	The atoms are larger. The bonding orbitals overlap less effectively.	larger.		m25_22/Q3(a)(ii) w25_24/Q1(b)(i)
-1.41	The atoms are larger. The bonding orbitals overlap less effectively.			m25_22/Q3(a)(ii) w25_24/Q1(b)(i)
-1.42	The bonding pair is further from the nuclei and is attracted less strongly.	nuclei		m25_22/Q3(a)(ii)
-1.42	The bonding pair is further from the nuclei and is attracted less strongly.			m25_22/Q3(a)(ii)
-1.43	F 原子很小，两个 F 上的孤对电子相距近、排斥强，F–F 比 Cl–Cl 弱。含 F₂ 时看题给键能。	排斥强，		
-1.43	F 原子很小，两个 F 上的孤对电子相距近、排斥强，F–F 比 Cl–Cl 弱。含 F₂ 时看题给键能。			
-1.44	理解   比较沸点   Br₂ (59 °C)  <  ICl (97 °C)  <  IBr (116 °C)			
-1.45	Br₂ 和 ICl 均有 70 个电子。ICl 还有永久偶极间作用力（permanent dipole–permanent dipole forces）。	个电子。		
-1.45	Br₂ 和 ICl 均有 70 个电子。ICl 还有永久偶极间作用力（permanent dipole–permanent dipole forces）。			
-1.46	ICl 和 IBr 都有极性。IBr 有 88 个电子，电子云更易变形，瞬时偶极–诱导偶极作用更强。	极性。		
-1.46	ICl 和 IBr 都有极性。IBr 有 88 个电子，电子云更易变形，瞬时偶极–诱导偶极作用更强。	个电子，		
-1.46	ICl 和 IBr 都有极性。IBr 有 88 个电子，电子云更易变形，瞬时偶极–诱导偶极作用更强。			
-2.9	Oxidising agent   ·   accepts electrons and is reduced	electrons		s17_23/Q2(b) s18_23/Q3(e)(i) s23_23/Q1(d)(ii) m24_22/Q1(d)(i) s24_21/Q1(c)(ii) w25_21/Q1(c)(i) w25_22/Q1(c)(i) w25_24/Q1(a)(i)
-2.9	Oxidising agent   ·   accepts electrons and is reduced		氧化剂自身氧化数降低	s21_21/Q4(a)
-2.10	X₂ + 2e⁻ → 2X⁻                       Oxidation number of X changes from 0 to −1.	2X⁻		
-2.10	X₂ + 2e⁻ → 2X⁻                       Oxidation number of X changes from 0 to −1.			s18_23/Q3(e)(iii) s19_22/Q3(b)(i) s21_21/Q4(a) s23_21/Q3(c)(ii)
-2.11	Describe   ·   Oxidising power decreases down the group			s17_23/Q2(b) m20_22/Q2(b)(i) s21_23/Q1(b) m22_22/Q3(a) w24_21/Q2(a)(ii)
-2.12	Cl₂  >  Br₂  >  I₂			s17_23/Q2(b) m20_22/Q2(b)(i) s21_23/Q1(b) m22_22/Q3(a) w24_21/Q2(a)(ii)
-2.14	The outer shell is further from the nucleus. There is more shielding by inner shells.	nucleus.		s17_23/Q2(b)
-2.14	The outer shell is further from the nucleus. There is more shielding by inner shells.			s17_23/Q2(b)
-2.15	These effects outweigh the increase in nuclear charge.			s17_23/Q2(b)
-2.16	The attraction for an incoming electron is weaker. The halogen gains electrons less readily.	weaker.		s17_23/Q2(b) m22_22/Q3(a)
-2.16	The attraction for an incoming electron is weaker. The halogen gains electrons less readily.			s17_23/Q2(b) m22_22/Q3(a)
-2.17	向下电负性降低。F₂ 氧化性最强。I₂ 仍能作氧化剂，但与热铁反应时只生成 FeI₂，氧化性不足以生成 FeI₃。	电负性降低。		m22_22/Q3(a)
-2.17	向下电负性降低。F₂ 氧化性最强。I₂ 仍能作氧化剂，但与热铁反应时只生成 FeI₂，氧化性不足以生成 FeI₃。	最强。		
-2.17	向下电负性降低。F₂ 氧化性最强。I₂ 仍能作氧化剂，但与热铁反应时只生成 FeI₂，氧化性不足以生成 FeI₃。	作氧化剂		w21_22/Q3(e)(ii) s25_21/Q4(b)(iii)
-2.17	向下电负性降低。F₂ 氧化性最强。I₂ 仍能作氧化剂，但与热铁反应时只生成 FeI₂，氧化性不足以生成 FeI₃。			m19_22/Q2(b)(ii)
-2.19	Reducing agent   ·   donates electrons and is oxidised	electrons		s18_22/Q2(d)(ii) s19_23/Q2(c)(ii) s20_21/Q2(a)(iii) m22_22/Q2(a)(i) s25_22/Q4(c)(iii)
-2.19	Reducing agent   ·   donates electrons and is oxidised			s18_22/Q2(d)(ii) s19_23/Q2(c)(ii) w21_22/Q1(d)(ii)
-2.20	2X⁻ → X₂ + 2e⁻                       Oxidation number of X changes from −1 to 0.	2e⁻		s15_22/Q1(c)(i)
-2.20	2X⁻ → X₂ + 2e⁻                       Oxidation number of X changes from −1 to 0.			s19_23/Q2(c)(ii) w19_21/Q1(a)(i) w21_22/Q1(d)(ii)
-2.21	Describe   ·   Reducing power increases down the group			s18_23/Q3(d) w19_22/Q3(c)(iii) m20_22/Q2(c)(ii) m21_22/Q2(c)(iii) s21_21/Q3(c) s22_22/Q3(d)(iii) s22_23/Q2(b)(i) s24_21/Q1(d)(ii)
-2.22	Cl⁻  <  Br⁻  <  I⁻			s18_23/Q3(d) w19_22/Q3(c)(iii) m20_22/Q2(c)(ii) m21_22/Q2(c)(iii) s21_21/Q3(c) s22_22/Q3(d)(iii) s22_23/Q2(b)(i) s24_21/Q1(d)(ii)
-2.23	The outer electrons are further from the nucleus and more shielded. They are lost more easily.	shielded.		
-2.23	The outer electrons are further from the nucleus and more shielded. They are lost more easily.			m21_22/Q2(c)(iii)
-2.24	在 Cl、Br、I 中，I₂ 最难夺取电子，I⁻ 最易失去电子。若包括 F⁻，它的还原性最弱。	夺取电子，		s17_23/Q2(b) s21_23/Q1(b) m22_22/Q3(a) w24_21/Q2(a)(ii)
-2.24	在 Cl、Br、I 中，I₂ 最难夺取电子，I⁻ 最易失去电子。若包括 F⁻，它的还原性最弱。	失去电子。		s18_23/Q3(d) w19_22/Q3(c)(iii) m20_22/Q2(c)(ii) m21_22/Q2(c)(iii) s21_21/Q3(c) s22_22/Q3(d)(iii) s22_23/Q2(b)(i) s24_21/Q1(d)(ii)
-2.24	在 Cl、Br、I 中，I₂ 最难夺取电子，I⁻ 最易失去电子。若包括 F⁻，它的还原性最弱。			
-2.26	A more reactive halogen displaces a less reactive halogen from a solution of its halide.			s18_23/Q3(b) s21_22/Q1(d)(ii) s21_23/Q1(b) s22_23/Q2(b)(i) w22_21/Q2(d) w22_22/Q2(e)(i) s24_21/Q1(c)(i)
-2.29	Cl₂(aq) + 2Br⁻(aq) → 2Cl⁻(aq) + Br₂(aq)		有置换现象的评分，但未找到此完整净离子式	
-2.30	colourless to orange-brown			s21_22/Q1(d)(i) s21_23/Q1(b)
-2.31	Cl₂(aq) + 2I⁻(aq) → 2Cl⁻(aq) + I₂(aq)		给分式以钠盐写出同一置换反应，未单独要求离子形式	s18_23/Q3(b)
-2.32	colourless to brown			
-2.33	Br₂(aq) + 2I⁻(aq) → 2Br⁻(aq) + I₂(aq)			s24_21/Q1(c)(i)
-2.34	brown iodine solution forms			
-2.35	Br₂ removes electrons from I⁻ ions. It is too weak an oxidising agent to oxidise Cl⁻ ions.	ions.		s24_21/Q1(c)(ii)
-2.35	Br₂ removes electrons from I⁻ ions. It is too weak an oxidising agent to oxidise Cl⁻ ions.			w22_21/Q2(d) w22_22/Q2(e)(i)
-2.42	pale green		水中的氯。括号内为可接受的起始颜色	s21_23/Q1(b)
-2.43	orange-brown		水中的溴	s21_21/Q4(b) s21_22/Q1(d)(i) s21_23/Q1(b) w22_22/Q2(e)(i) w23_21/Q1(c) s24_22/Q4(c)
-2.44	brown		水中的碘	
-2.46	very pale green		己烷中的氯	
-2.47	orange		己烷中的溴	
-2.48	purple		己烷中的碘	
-2.49	Cl⁻、Br⁻、I⁻ 均无色。没有置换时，原来的卤素仍在。例如向 NaCl 溶液加入溴水，橙色保留。	均无色。	氯化物、溴化物溶液起始颜色	s21_22/Q1(d)(i) w23_21/Q1(c)
-2.49	Cl⁻、Br⁻、I⁻ 均无色。没有置换时，原来的卤素仍在。例如向 NaCl 溶液加入溴水，橙色保留。			w22_22/Q2(e)(i) w23_21/Q1(c)
-2.50	己烷或环己烷与水不互溶，密度较小，形成上层。非极性的卤素分子易溶于这层有机溶剂。	上层。		
-2.50	己烷或环己烷与水不互溶，密度较小，形成上层。非极性的卤素分子易溶于这层有机溶剂。			
-2.52	上层呈紫色只能说明此时有 I₂。它可能由 I⁻ 被氧化而来，也可能是原先加入的 I₂。	I₂。		
-2.52	上层呈紫色只能说明此时有 I₂。它可能由 I⁻ 被氧化而来，也可能是原先加入的 I₂。			
-3.8	Reactions with hydrogen   ·   Cl₂ reacts at room temperature in UV light			s19_22/Q2(b)(i)
-3.11	H₂(g) + Cl₂(g) → 2HCl(g)			
-3.12	Explodes in sunlight. The green colour disappears.	sunlight.		
-3.12	Explodes in sunlight. The green colour disappears.			w24_21/Q2(a)(iii)
-3.13	H₂(g) + Br₂(g) → 2HBr(g)			
-3.14	Slow on heating. The red-brown colour fades.	heating.		
-3.14	Slow on heating. The red-brown colour fades.			
-3.15	H₂(g) + I₂(g) ⇌ 2HI(g)			s19_22/Q2(b)(ii)
-3.16	Reversible on heating. Purple iodine vapour remains.	heating.		s19_22/Q2(b)(ii)
-3.16	Reversible on heating. Purple iodine vapour remains.			
-3.17	HCl、HBr、HI 都是无色气体。密闭瓶冷却时碘凝华，紫色蒸气消失，不能据此推断反应完全。	无色气体。	HCl、HBr、HI 三者无色是部分题目的给定信息	
-3.17	HCl、HBr、HI 都是无色气体。密闭瓶冷却时碘凝华，紫色蒸气消失，不能据此推断反应完全。	消失，		w25_24/Q1(a)(iii)
-3.17	HCl、HBr、HI 都是无色气体。密闭瓶冷却时碘凝华，紫色蒸气消失，不能据此推断反应完全。			
-3.18	Explain   ·   Reactions become less vigorous from Cl₂ to I₂			m22_22/Q3(a)
-3.19	Electronegativity decreases. The halogens attract incoming electrons less strongly.	decreases.		m22_22/Q3(a)
-3.19	Electronegativity decreases. The halogens attract incoming electrons less strongly.			m22_22/Q3(a)
-3.20	They are weaker oxidising agents and oxidise hydrogen less readily.			m22_22/Q3(a)
-3.21	从 Cl₂(g) 到 I₂(g)，形成 H–X 键释放的能量越来越少，气态卤素与氢气化合时的放热量也减小。	越来越少，	形成 H–X 键的能量大小对应键能趋势	m17_22/Q2(a)(iii) s17_22/Q3(b)(iv) m20_22/Q2(d)(ii) w20_21/Q4(a)(ii) m21_22/Q2(c)(i) m22_22/Q3(c) w24_21/Q2(a)(iv)
-3.21	从 Cl₂(g) 到 I₂(g)，形成 H–X 键释放的能量越来越少，气态卤素与氢气化合时的放热量也减小。			
-3.22	Thermal stability   ·   resistance to decomposition on heating			
-3.23	Thermal stability decreases in the order HF > HCl > HBr > HI.			m17_22/Q2(a)(iii) m20_22/Q2(d)(ii) m21_22/Q2(c)(i) s25_24/Q3(d)(ii) w25_24/Q1(b)(ii)
-3.24	The halogen atom gets larger. Its orbital overlaps less effectively with the H 1s orbital.	larger.		m17_22/Q2(a)(iii) s17_22/Q3(b)(iv) s25_24/Q3(d)(ii)
-3.24	The halogen atom gets larger. Its orbital overlaps less effectively with the H 1s orbital.			s17_22/Q3(b)(iv) s25_24/Q3(d)(ii)
-3.25	The bonding pair is further from the halogen nucleus and is attracted less strongly.			s16_22/Q2(c)(ii) s17_22/Q3(b)(iv) s25_24/Q3(d)(ii)
-3.26	The H–X bond is longer and weaker. Less energy is needed to break it.	longer		s25_24/Q3(d)(ii)
-3.26	The H–X bond is longer and weaker. Less energy is needed to break it.	weaker.		s16_22/Q2(c)(ii) m17_22/Q2(a)(iii) s17_22/Q3(b)(iv) m20_22/Q2(d)(ii) w20_21/Q4(a)(ii) m21_22/Q2(c)(i) m22_22/Q3(c) w24_21/Q2(a)(iv)
-3.26	The H–X bond is longer and weaker. Less energy is needed to break it.			s16_22/Q2(c)(ii) m17_22/Q2(a)(iii) s17_22/Q3(b)(iv)
-3.27	2HI(g) ⇌ H₂(g) + I₂(g)              Purple iodine vapour appears on heating HI.	I₂(g)		s16_22/Q2(c)(iii)
-3.27	2HI(g) ⇌ H₂(g) + I₂(g)              Purple iodine vapour appears on heating HI.			s22_22/Q3(a)(ii) s23_23/Q4(b)(i)
-3.29	HCl 到 HI，键的极性减小，电子数增加、色散力增强，沸点升高。HF 有分子间氢键，沸点最高。	极性减小，		
-3.29	HCl 到 HI，键的极性减小，电子数增加、色散力增强，沸点升高。HF 有分子间氢键，沸点最高。	力增强，		s16_22/Q2(b)(i) m20_22/Q2(d)(i) w21_22/Q1(a)(i)
-3.29	HCl 到 HI，键的极性减小，电子数增加、色散力增强，沸点升高。HF 有分子间氢键，沸点最高。	沸点升高。		m20_22/Q2(d)(i)
-3.29	HCl 到 HI，键的极性减小，电子数增加、色散力增强，沸点升高。HF 有分子间氢键，沸点最高。			s16_22/Q2(b)(ii) m17_22/Q2(a)(ii) w21_22/Q1(a)(ii)
-3.35	Acidify the solution with dilute nitric acid, then add aqueous silver nitrate.	acid,	可选酸化步骤，非所有题必写	s22_22/Q2(d)
-3.35	Acidify the solution with dilute nitric acid, then add aqueous silver nitrate.			m19_22/Q2(b)(iii) s22_22/Q2(d)
-3.36	Ag⁺(aq) + X⁻(aq) → AgX(s)            Add aqueous ammonia to the precipitate.	AgX(s)		w15_21/Q4(b)(iii) s16_22/Q2(c)(iv) s18_23/Q3(c)(ii) s20_22/Q4(a)(ii) s22_23/Q4(b)(ii)
-3.36	Ag⁺(aq) + X⁻(aq) → AgX(s)            Add aqueous ammonia to the precipitate.			m19_22/Q2(b)(iv) s20_22/Q4(a)(iii) s22_22/Q2(d)
-3.37	稀 HNO₃ 除去 CO₃²⁻ 等干扰离子，避免形成 Ag₂CO₃ 沉淀。HCl 会引入 Cl⁻，造成假阳性。	沉淀。		
-3.37	稀 HNO₃ 除去 CO₃²⁻ 等干扰离子，避免形成 Ag₂CO₃ 沉淀。HCl 会引入 Cl⁻，造成假阳性。			
-3.43	white silver chloride, AgCl		w25_24 的白色沉淀为预填	w15_21/Q4(b)(ii) s18_23/Q3(c)(i) s22_22/Q2(d) w22_21/Q2(c) w23_21/Q1(c) m24_22/Q2(b)(iv) w24_21/Q2(c)(iv)
-3.44	dissolves completely		AgCl 与稀氨水	s17_23/Q2(d)(ii) s18_23/Q3(c)(i) s22_22/Q2(d) w22_21/Q2(c) m24_22/Q2(b)(iv)
-3.45	dissolves		AgCl 与浓氨水	s22_22/Q2(d)
-3.47	cream silver bromide, AgBr			m20_22/Q2(c)(i) s21_22/Q1(a) s22_22/Q2(d) m23_22/Q4(b)(i) s24_22/Q4(c) m25_22/Q3(c)(iii) w25_24/Q1(c)(i)
-3.48	partially dissolves		AgBr 与稀氨水	m20_22/Q2(c)(i) s20_22/Q4(a)(iii) s22_22/Q2(d)
-3.49	dissolves		AgBr 与浓氨水	s20_22/Q4(a)(iii) s22_22/Q2(d)
-3.51	yellow silver iodide, AgI			s18_23/Q3(c)(i) m19_22/Q2(b)(iii) s22_22/Q2(d) w25_24/Q1(c)(i)
-3.52	insoluble		AgI 与稀氨水	s18_23/Q3(c)(i) s22_22/Q2(d)
-3.53	insoluble		AgI 与浓氨水	s22_22/Q2(d)
-3.54	氨与 Ag⁺ 形成可溶性配合物。AgBr 在稀氨水中只溶少量，大部分仍留在管底。	配合物。		s16_22/Q2(c)(iv)
-3.54	氨与 Ag⁺ 形成可溶性配合物。AgBr 在稀氨水中只溶少量，大部分仍留在管底。			m20_22/Q2(c)(i) s20_22/Q4(a)(iii) s22_22/Q2(d)
-3.55	过量稀氨水仍是稀氨水。用足量浓氨水才能完全溶去 AgBr，混合物中剩下的黄色固体是 AgI。	仍是稀氨水。		
-3.55	过量稀氨水仍是稀氨水。用足量浓氨水才能完全溶去 AgBr，混合物中剩下的黄色固体是 AgI。	AgBr，		s20_22/Q4(a)(iii) s22_22/Q2(d)
-3.55	过量稀氨水仍是稀氨水。用足量浓氨水才能完全溶去 AgBr，混合物中剩下的黄色固体是 AgI。			s22_22/Q2(d)
-3.56	AgCl 溶于氨水后再加过量稀硝酸，NH₃ 转化成 NH₄⁺，白色 AgCl 重新析出。	NH₄⁺，		
-3.56	AgCl 溶于氨水后再加过量稀硝酸，NH₃ 转化成 NH₄⁺，白色 AgCl 重新析出。			
-3.58	若卤代烷只有卤素不同，C–I 比 C–Br、C–Cl 弱，碘代烷水解最快，最先出现沉淀。	C–Cl 弱，		s18_23/Q4(d) s19_23/Q5(c)(i) w19_22/Q3(c)(iv) s22_22/Q5(b) s22_23/Q4(b)(iii)
-3.58	若卤代烷只有卤素不同，C–I 比 C–Br、C–Cl 弱，碘代烷水解最快，最先出现沉淀。	水解最快，		s18_23/Q4(d) s19_23/Q5(c)(i) w19_22/Q3(c)(iv) s22_22/Q5(b) s22_23/Q4(b)(iii)
-3.58	若卤代烷只有卤素不同，C–I 比 C–Br、C–Cl 弱，碘代烷水解最快，最先出现沉淀。			
-4.7	1     Acid–base reaction   ·   all three solid salts			m17_22/Q2(b)(i) s18_23/Q3(d) m20_22/Q2(c)(ii) s21_21/Q3(a)(ii) m22_22/Q3(b)(ii) s22_22/Q3(d)(i)
-4.8	Concentrated sulfuric acid donates a proton to the halide ion.			m17_22/Q2(b)(i) s18_23/Q3(d) m20_22/Q2(c)(ii) s21_21/Q3(a)(ii) m22_22/Q3(b)(ii) s22_22/Q3(d)(i)
-4.9	X⁻ + H₂SO₄ → HX + HSO₄⁻			
-4.14	NaCl + H₂SO₄ → NaHSO₄ + HCl			s18_23/Q3(d) s21_21/Q3(a)(i)
-4.15	hydrogen chloride			s18_23/Q3(d) m20_22/Q2(c)(ii) s21_21/Q3(a)(i) s23_23/Q4(a)(i)
-4.17	NaBr + H₂SO₄ → NaHSO₄ + HBr			s17_23/Q2(c)(iii) s24_21/Q1(d)(i)
-4.18	hydrogen bromide			s17_23/Q2(c)(iii) s24_21/Q1(d)(i)
-4.20	NaI + H₂SO₄ → NaHSO₄ + HI			
-4.21	hydrogen iodide			s21_21/Q3(b)(i)
-4.22	只有质子转移，卤素仍为 −1，硫仍为 +6。HX 是无色酸性气体，在潮湿空气中形成白雾。	质子转移，		m17_22/Q2(b)(i) s18_23/Q3(d) m20_22/Q2(c)(ii) s21_21/Q3(a)(ii) m22_22/Q3(b)(ii) s22_22/Q3(d)(i)
-4.22	只有质子转移，卤素仍为 −1，硫仍为 +6。HX 是无色酸性气体，在潮湿空气中形成白雾。	−1，		
-4.22	只有质子转移，卤素仍为 −1，硫仍为 +6。HX 是无色酸性气体，在潮湿空气中形成白雾。	+6。		m21_22/Q2(c)(ii)
-4.22	只有质子转移，卤素仍为 −1，硫仍为 +6。HX 是无色酸性气体，在潮湿空气中形成白雾。	酸性气体，		
-4.22	只有质子转移，卤素仍为 −1，硫仍为 +6。HX 是无色酸性气体，在潮湿空气中形成白雾。			s17_23/Q2(c)(i) w25_24/Q1(c)(i)
-4.24	Br⁻ and I⁻ can reduce concentrated sulfuric acid, which acts as an oxidising agent.	acid,		m17_22/Q2(b)(ii) s17_23/Q2(c)(ii) s17_23/Q2(c)(iii) s18_23/Q3(d) s19_23/Q2(c)(ii) w19_22/Q3(c)(iii) m20_22/Q2(c)(ii) s21_21/Q3(c) s21_21/Q3(d) m22_22/Q3(b)(ii) s22_22/Q3(d)(ii) s22_22/Q3(d)(iii) s23_23/Q4(a)(ii) s24_21/Q1(d)(ii)
-4.24	Br⁻ and I⁻ can reduce concentrated sulfuric acid, which acts as an oxidising agent.			m17_22/Q2(b)(ii) s17_23/Q2(c)(ii) s18_23/Q3(d) s19_23/Q2(c)(ii) w19_22/Q3(c)(iii) m20_22/Q2(c)(ii) m22_22/Q3(b)(ii) s23_23/Q4(a)(ii)
-4.25	The halide ion is the reducing agent. It is oxidised to the halogen.	agent.		s18_23/Q3(d) s19_23/Q2(c)(ii) w19_22/Q3(c)(iii) m20_22/Q2(c)(ii) s21_21/Q3(c) s22_22/Q3(d)(iii) s23_23/Q4(a)(ii) s24_21/Q1(d)(ii)
-4.25	The halide ion is the reducing agent. It is oxidised to the halogen.			m17_22/Q2(b)(ii) s17_23/Q2(c)(ii) s17_23/Q2(c)(iii) s19_23/Q2(c)(i) s19_23/Q2(c)(ii) w19_22/Q3(c)(iii) m20_22/Q2(c)(ii) s21_21/Q3(b)(ii) s21_21/Q3(c) s21_21/Q3(d) s22_22/Q3(d)(ii) s23_23/Q4(a)(ii)
-4.30	No further reaction			s17_23/Q2(c)(ii) s18_23/Q3(d) m20_22/Q2(c)(ii) s21_21/Q3(c) m22_22/Q3(b)(ii) s24_21/Q1(d)(ii) m25_22/Q3(c)(ii)
-4.31	stays at +6			m21_22/Q2(c)(ii)
-4.33	2HBr + H₂SO₄ → Br₂ + SO₂ + 2H₂O			s17_23/Q2(c)(iii) s21_21/Q3(d)
-4.34	+6 → +4		SO₂ 中的硫	m21_22/Q2(c)(ii)
-4.36	2HI + H₂SO₄ → I₂ + SO₂ + 2H₂O		只给出产物或合并方程的记录不计作这一独立配平方程	
-4.37	+6 → +4		SO₂ 中的硫	m21_22/Q2(c)(ii)
-4.39	6HI + H₂SO₄ → 3I₂ + S + 4H₂O		只给出产物或合并方程的记录不计作这一独立配平方程	
-4.40	+6 → 0			s19_23/Q2(c)(ii)
-4.42	8HI + H₂SO₄ → 4I₂ + H₂S + 4H₂O			s22_22/Q3(d)(ii)
-4.43	+6 → −2			s19_23/Q2(c)(ii) m21_22/Q2(c)(ii)
-4.45	每个 I⁻ 失去一个电子。S 从 +6 降到 +4、0、−2，依次得到 2、6、8 个电子。若生成的 S 和 H₂S 各	一个电子。		s19_23/Q2(c)(ii) s20_21/Q2(a)(iii)
-4.45	每个 I⁻ 失去一个电子。S 从 +6 降到 +4、0、−2，依次得到 2、6、8 个电子。若生成的 S 和 H₂S 各	8 个电子。		
-4.46	有 1 mol，合并后两式共需 6 + 8 = 14 mol HI。			s19_23/Q2(c)(i)
-4.52	steamy white fumes			s17_23/Q2(c)(i) w25_24/Q1(c)(i)
-4.53	HCl in moist air			
-4.55	red-brown vapour or brown liquid			s21_22/Q1(e) w25_24/Q1(c)(i)
-4.56	Br₂			s17_23/Q2(c)(iii) s21_21/Q3(d)
-4.58	purple vapour or a grey-black solid			s17_23/Q2(c)(i) s21_21/Q3(b)(ii) m23_22/Q2(d)(i)
-4.59	I₂			m17_22/Q2(b)(ii) s19_23/Q2(c)(i) w19_22/Q3(c)(iii) m20_22/Q2(c)(ii) s21_21/Q3(b)(ii) s22_22/Q3(d)(ii) s23_23/Q4(a)(ii) w25_24/Q1(c)(ii)
-4.61	yellow solid		w25_24 给定黄色固体，另问物种	m23_22/Q2(d)(i)
-4.62	S			s19_23/Q2(c)(i) m20_22/Q2(c)(ii) s21_21/Q3(b)(ii) w25_24/Q1(c)(ii)
-4.64	effervescence (rotten-egg smell)			m23_22/Q2(d)(i)
-4.65	H₂S			s19_23/Q2(c)(i) m20_22/Q2(c)(ii) s21_21/Q3(b)(ii) s22_22/Q3(d)(ii) s23_23/Q4(a)(ii) w25_24/Q1(c)(ii)
-4.66	SO₂ 无色、有刺激性气味。若起始物为 NaCl(aq)，滴加浓硫酸后溶液仍无色。	气味。		
-4.66	SO₂ 无色、有刺激性气味。若起始物为 NaCl(aq)，滴加浓硫酸后溶液仍无色。			w23_21/Q1(c)
-4.68	Cl⁻ is too weak a reducing agent to reduce concentrated H₂SO₄.			s17_23/Q2(c)(ii) s18_23/Q3(d) m20_22/Q2(c)(ii) s21_21/Q3(c) s24_21/Q1(d)(ii)
-4.69	HBr and HI are oxidised to Br₂ and I₂. Other gases such as SO₂ can also form.	I₂.		m17_22/Q2(b)(ii) s17_23/Q2(c)(ii) s17_23/Q2(c)(iii) s19_23/Q2(c)(i) s19_23/Q2(c)(ii) w19_22/Q3(c)(iii) m20_22/Q2(c)(ii) s21_21/Q3(b)(ii) s21_21/Q3(c) s21_21/Q3(d) s22_22/Q3(d)(ii) s23_23/Q4(a)(ii)
-4.69	HBr and HI are oxidised to Br₂ and I₂. Other gases such as SO₂ can also form.			s17_23/Q2(c)(iii) m20_22/Q2(c)(ii) s21_21/Q3(d) s23_23/Q4(a)(ii)
-4.70	浓磷酸能提供 H⁺，在这里不会氧化 I⁻，因此可用来制取 HI。	H⁺，		
-4.70	浓磷酸能提供 H⁺，在这里不会氧化 I⁻，因此可用来制取 HI。			w19_22/Q3(c)(iii)
-5.11	The same species is both oxidised and reduced in the same reaction.			s18_23/Q3(e)(iii) w19_21/Q1(c)(i) s20_22/Q2(c)(ii) m21_22/Q2(d)(i) w23_21/Q3(c) w23_22/Q3(b)(iii) w24_21/Q2(c)(ii)
-5.13	Cold, dilute NaOH(aq)   ·   sodium chlorate(I), NaClO	NaOH(aq)		w24_21/Q2(c)(i)
-5.13	Cold, dilute NaOH(aq)   ·   sodium chlorate(I), NaClO			w19_21/Q1(c)(i) m21_22/Q2(d)(ii) s21_23/Q1(c) w22_21/Q3(b) m24_22/Q2(b)(ii)
-5.14	Cl₂ + 2NaOH → NaCl + NaClO + H₂O			w19_21/Q1(c)(i) m21_22/Q2(d)(ii) s21_23/Q1(c)
-5.15	Cl₂ + 2OH⁻ → Cl⁻ + ClO⁻ + H₂O			m18_22/Q3(c)(ii)
-5.16	Hot, concentrated NaOH(aq)   ·   sodium chlorate(V), NaClO₃	NaOH(aq)	热 NaOH，浓度未单列给分	s23_21/Q3(c)(i)
-5.16	Hot, concentrated NaOH(aq)   ·   sodium chlorate(V), NaClO₃			s18_23/Q3(e)(iii) w19_21/Q1(c)(ii) s23_22/Q2(d)(ii) m24_22/Q2(b)(iii)
-5.17	3Cl₂ + 6NaOH → 5NaCl + NaClO₃ + 3H₂O			s18_23/Q3(e)(iii) s23_22/Q2(d)(ii) m24_22/Q2(b)(iii)
-5.18	3Cl₂ + 6OH⁻ → 5Cl⁻ + ClO₃⁻ + 3H₂O			
-5.24	0 → −1 in Cl⁻		冷碱情境。氯水的氧化数见下方，不能把其他反应的给分移到冷碱	
-5.25	0 → +1 in ClO⁻		冷碱情境。氯水的氧化数见下方，不能把其他反应的给分移到冷碱	
-5.26	1 : 1		冷碱情境。氯水的氧化数见下方，不能把其他反应的给分移到冷碱	
-5.28	0 → −1 in Cl⁻			s18_23/Q3(e)(iii) s23_21/Q3(c)(ii)
-5.29	0 → +5 in ClO₃⁻			s18_23/Q3(e)(iii) s23_21/Q3(c)(ii)
-5.30	5 : 1		给分式中的两种盐的计量比	s18_23/Q3(e)(iii) s23_22/Q2(d)(ii) m24_22/Q2(b)(iii)
-5.31	In both reactions, chlorine is oxidised and reduced. Both are disproportionation reactions.	reduced.		s18_23/Q3(e)(iii) w19_21/Q1(c)(i) s23_21/Q3(c)(ii)
-5.31	In both reactions, chlorine is oxidised and reduced. Both are disproportionation reactions.			m24_22/Q2(b)(i) w24_21/Q2(c)(ii)
-5.33	一个 Cl 从 0 升至 +5，失去 5 个电子。每个被还原的 Cl 只得到 1 个电子，所以需要另外 5 个 Cl。共	5 个电子。		
-5.33	一个 Cl 从 0 升至 +5，失去 5 个电子。每个被还原的 Cl 只得到 1 个电子，所以需要另外 5 个 Cl。共	1 个电子，		
-5.34	6 个 Cl，来自 3 个 Cl₂。		热碱反应配平	s18_23/Q3(e)(iii) s23_22/Q2(d)(ii) m24_22/Q2(b)(iii)
-5.35	若 Cl₂ 过量，每 1 mol NaOH 在冷、热条件下分别生成 ½ mol 和 5/6 mol NaCl。			
-5.36	Sodium chlorate(I) is the active ingredient in household bleach.			
-5.37	On heating, chlorate(I) ions disproportionate.       3ClO⁻ → 2Cl⁻ + ClO₃⁻	disproportionate.		m18_22/Q3(c)(iii) m18_22/Q3(c)(iv)
-5.37	On heating, chlorate(I) ions disproportionate.       3ClO⁻ → 2Cl⁻ + ClO₃⁻			
-5.38	NaClO 也叫 sodium hypochlorite。ClO⁻ 也可写作 OCl⁻。若换成 KOH，净离子方程式不变。	hypochlorite。		w22_21/Q3(b)
-5.38	NaClO 也叫 sodium hypochlorite。ClO⁻ 也可写作 OCl⁻。若换成 KOH，净离子方程式不变。	OCl⁻。		
-5.38	NaClO 也叫 sodium hypochlorite。ClO⁻ 也可写作 OCl⁻。若换成 KOH，净离子方程式不变。			
-5.41	Chlorine disproportionates in water to form hydrochloric acid and chloric(I) acid.	water		s19_22/Q3(b)(ii)
-5.41	Chlorine disproportionates in water to form hydrochloric acid and chloric(I) acid.			s18_23/Q3(e)(ii) s23_22/Q2(d)(i) m25_22/Q3(b)
-5.42	Cl₂(aq) + H₂O(l) ⇌ HCl(aq) + HOCl(aq)		涉及平衡符号时以具体题目为准	s18_23/Q3(e)(ii) s23_22/Q2(d)(i) m25_22/Q3(b)
-5.43	Cl 从 0 变成 HCl 中的 −1 和 HOCl 中的 +1。氯水呈酸性，HCl 也可写成 H⁺(aq) + Cl⁻(aq)。	+1。		s19_22/Q3(b)(i)
-5.43	Cl 从 0 变成 HCl 中的 −1 和 HOCl 中的 +1。氯水呈酸性，HCl 也可写成 H⁺(aq) + Cl⁻(aq)。	呈酸性，		
-5.43	Cl 从 0 变成 HCl 中的 −1 和 HOCl 中的 +1。氯水呈酸性，HCl 也可写成 H⁺(aq) + Cl⁻(aq)。			
-5.45	Chloric(I) acid (hypochlorous acid) is a weak acid. It partially dissociates in water.	acid.		
-5.45	Chloric(I) acid (hypochlorous acid) is a weak acid. It partially dissociates in water.			w20_22/Q3(d)(ii)
-5.46	HOCl(aq) ⇌ H⁺(aq) + ClO⁻(aq)			
-5.47	Both HOCl and ClO⁻ kill bacteria by oxidation.	bacteria		s19_22/Q3(b)(iii) w19_21/Q1(d) m21_22/Q2(a) s23_22/Q2(e)(i) m25_22/Q3(b) s25_23/Q6(a)(iii)
-5.47	Both HOCl and ClO⁻ kill bacteria by oxidation.			
-5.49	问活性分子写 HOCl，问活性离子写 ClO⁻。两者中 Cl 都是 +1。Cl⁻ 是氯离子。	HOCl，		w19_21/Q1(d) m25_22/Q3(b)
-5.49	问活性分子写 HOCl，问活性离子写 ClO⁻。两者中 Cl 都是 +1。Cl⁻ 是氯离子。	ClO⁻。		s23_22/Q2(e)(i) m25_22/Q3(b)
-5.49	问活性分子写 HOCl，问活性离子写 ClO⁻。两者中 Cl 都是 +1。Cl⁻ 是氯离子。	+1。	HOCl 中的 Cl	s19_22/Q3(b)(i)
-5.49	问活性分子写 HOCl，问活性离子写 ClO⁻。两者中 Cl 都是 +1。Cl⁻ 是氯离子。			
+位置	原行	标到	说明	支持小题	起始偏移	作答文字	资料页	主依据
+1.24	Colours darken down the group. In a solid, X₂ molecules form a simple molecular lattice.	group.		m20_22/Q2(a)	0	Colours darken down the group.	S11b1	MS
+1.28	Volatility is the ease with which a substance evaporates.				0	Volatility is the ease with which a substance evaporates.	B263 S11b2	课本
+1.30	Volatility decreases. Melting points and boiling points increase.	decreases.		s18_23/Q3(a)(i) s19_22/Q2(a) w19_21/Q1(b) w20_21/Q4(a)(i) s24_21/Q1(b)	0	Volatility decreases.	S11b2	MS
+1.30	Volatility decreases. Melting points and boiling points increase.	Melting points		w17_22/Q3(b)(i)	21	Melting points increase down Group 17.	S11b2	MS
+1.30	Volatility decreases. Melting points and boiling points increase.				36	Boiling points increase down Group 17.	S11b2	SME
+1.32	There are more electrons per molecule. The electron cloud is more easily distorted.	molecule.		s17_23/Q2(a)(ii) w17_22/Q3(b)(i) s18_23/Q3(a)(ii) s19_22/Q2(a) w19_21/Q1(b) w20_21/Q4(a)(i) s24_21/Q1(b)	0	There are more electrons per molecule.	S11b5	MS
+1.32	There are more electrons per molecule. The electron cloud is more easily distorted.			s15_23/Q1(e)(ii)	38	The electron cloud is more easily distorted.	S11b5	MS
+1.33	The instantaneous dipole–induced dipole forces between molecules are stronger.			s17_23/Q2(a)(ii) w17_22/Q3(b)(i) s18_23/Q3(a)(ii) s19_22/Q2(a) w19_21/Q1(b) w20_21/Q4(a)(i) s21_23/Q1(a)(i) s24_21/Q1(b)	0	The instantaneous dipole–induced dipole forces between molecules are stronger.	S11b5	MS
+1.34	More energy is needed to overcome these forces and separate the molecules.			w15_22/Q1(c)(ii) s16_22/Q2(b)(ii) m17_22/Q2(a)(ii) s17_22/Q4(a)(ii)	0	More energy is needed to overcome these forces and separate the molecules.	S11b5	MS
+1.36	碘升华时，克服的是 I₂ 分子之间的作用力。紫色蒸气中仍有完整的 I₂ 分子。	作用力。		s19_23/Q2(a)(ii)	0	碘升华时，克服的是 I₂ 分子之间的作用力。		MS
+1.39	The X–X covalent bond becomes longer and weaker down the group.	longer		m25_22/Q3(a)(ii)	0	The X–X covalent bond becomes longer		MS
+1.39	The X–X covalent bond becomes longer and weaker down the group.			w25_24/Q1(b)(i)	36	and weaker down the group.		MS
+1.41	The atoms are larger. The bonding orbitals overlap less effectively.	larger.		m25_22/Q3(a)(ii) w25_24/Q1(b)(i)	0	The atoms are larger.		MS
+1.41	The atoms are larger. The bonding orbitals overlap less effectively.			m25_22/Q3(a)(ii) w25_24/Q1(b)(i)	21	The bonding orbitals overlap less effectively.		MS
+1.42	The bonding pair is further from the nuclei and is attracted less strongly.	nuclei		m25_22/Q3(a)(ii)	0	The bonding pair is further from the nuclei		MS
+1.42	The bonding pair is further from the nuclei and is attracted less strongly.			m25_22/Q3(a)(ii)	43	and is attracted less strongly.		MS
+1.43	F 原子很小，两个 F 上的孤对电子相距近、排斥强，F–F 比 Cl–Cl 弱。含 F₂ 时看题给键能。	排斥强，			0	F–F · F 原子很小，两个 F 上的孤对电子相距近、排斥强。	S11b4	SME
+1.46	ICl 和 IBr 都有极性。IBr 有 88 个电子，电子云更易变形，瞬时偶极–诱导偶极作用更强。			s15_23/Q1(e)(ii)	28	IBr · 电子云更易变形，瞬时偶极–诱导偶极作用更强。		MS
+2.9	Oxidising agent   ·   accepts electrons and is reduced	electrons		s17_23/Q2(b) s18_23/Q3(e)(i) s23_23/Q1(d)(ii) m24_22/Q1(d)(i) s24_21/Q1(c)(ii) w25_21/Q1(c)(i) w25_22/Q1(c)(i) w25_24/Q1(a)(i)	0	Oxidising agent   ·   accepts electrons		MS
+2.9	Oxidising agent   ·   accepts electrons and is reduced			s19_23/Q2(c)(ii) s21_21/Q4(a) w21_21/Q1(c)(iii)	39	Oxidising agent · is reduced		MS
+2.11	Describe   ·   Oxidising power decreases down the group			s17_23/Q2(b) m20_22/Q2(b)(i) s21_23/Q1(b) m22_22/Q3(a) w24_21/Q2(a)(ii)	0	Describe   ·   Oxidising power decreases down the group	S11a2	MS
+2.14	The outer shell is further from the nucleus. There is more shielding by inner shells.	nucleus.		s17_23/Q2(b)	0	The outer shell is further from the nucleus.	S11a2	MS
+2.14	The outer shell is further from the nucleus. There is more shielding by inner shells.			s17_23/Q2(b)	44	There is more shielding by inner shells.	S11a2	MS
+2.15	These effects outweigh the increase in nuclear charge.			s17_23/Q2(b)	0	These effects outweigh the increase in nuclear charge.	S11a2	MS
+2.16	The attraction for an incoming electron is weaker. The halogen gains electrons less readily.	weaker.		s17_23/Q2(b) m22_22/Q3(a)	0	The attraction for an incoming electron is weaker.	S11a2	MS
+2.16	The attraction for an incoming electron is weaker. The halogen gains electrons less readily.			s17_23/Q2(b) m22_22/Q3(a)	50	The halogen gains electrons less readily.	S11a2	MS
+2.17	向下电负性降低。F₂ 氧化性最强。I₂ 仍能作氧化剂，但与热铁反应时只生成 FeI₂，氧化性不足以生成 FeI₃。			m19_22/Q2(b)(ii)	26	与热铁反应时碘只生成 FeI₂，氧化性不足以生成 FeI₃。		MS
+2.19	Reducing agent   ·   donates electrons and is oxidised	electrons		s18_22/Q2(d)(ii) s19_23/Q2(c)(ii) s20_21/Q2(a)(iii) m22_22/Q2(a)(i) s25_22/Q4(c)(iii)	0	Reducing agent   ·   donates electrons		MS
+2.19	Reducing agent   ·   donates electrons and is oxidised			s18_22/Q2(d)(ii) s19_23/Q2(c)(ii) w21_21/Q1(c)(iii) w21_22/Q1(d)(ii)	38	Reducing agent · is oxidised		MS
+2.21	Describe   ·   Reducing power increases down the group			s18_23/Q3(d) w19_22/Q3(c)(iii) m20_22/Q2(c)(ii) m21_22/Q2(c)(iii) s21_21/Q3(c) s22_22/Q3(d)(iii) s22_23/Q2(b)(i) s24_21/Q1(d)(ii)	0	Describe   ·   Reducing power increases down the group	S11c1	MS
+2.23	The outer electrons are further from the nucleus and more shielded. They are lost more easily.	shielded.			0	The outer electrons are further from the nucleus and more shielded.	S11c1	SME
+2.23	The outer electrons are further from the nucleus and more shielded. They are lost more easily.			m21_22/Q2(c)(iii)	67	They are lost more easily.	S11c1	MS
+2.26	A more reactive halogen displaces a less reactive halogen from a solution of its halide.		课本明确写出置换的一般规律。仅写 displacement、方程式或某种卤素的相对氧化性不计作该句。		0	A more reactive halogen displaces a less reactive halogen from a solution of its halide.	B264	课本
+2.30	colourless to orange-brown		给分的是溴离子溶液中观察到的颜色变化。单独列卤素的颜色不计。	s21_22/Q1(d)(i) s21_23/Q1(b)	0	Cl₂(aq) and Br⁻(aq) · colourless to orange-brown	B264	MS
+2.32	colourless to brown		课本第 264 页讲水中的卤素置换，第 477 页写出碘溶液呈棕色。观察对象是水层，勿套用有机层的紫色。		0	Cl₂(aq) and I⁻(aq) · colourless to brown	B264 B477	课本
+2.34	brown iodine solution forms		课本第 264 页讲水中的卤素置换，第 477 页写出碘溶液呈棕色。观察对象是水层，勿套用有机层的紫色。		0	Br₂(aq) and I⁻(aq) · brown iodine solution forms	B264 B477	课本
+2.35	Br₂ removes electrons from I⁻ ions. It is too weak an oxidising agent to oxidise Cl⁻ ions.	ions.		s24_21/Q1(c)(ii)	0	Br₂ removes electrons from I⁻ ions.		MS
+2.35	Br₂ removes electrons from I⁻ ions. It is too weak an oxidising agent to oxidise Cl⁻ ions.			w22_21/Q2(d) w22_22/Q2(e)(i)	35	It is too weak an oxidising agent to oxidise Cl⁻ ions.		MS
+2.49	Cl⁻、Br⁻、I⁻ 均无色。没有置换时，原来的卤素仍在。例如向 NaCl 溶液加入溴水，橙色保留。			w22_22/Q2(e)(i) w23_21/Q1(c)	15	没有置换时，原来的卤素仍在。例如向 NaCl 溶液加入溴水，橙色保留。		MS
+3.12	Explodes in sunlight. The green colour disappears.	sunlight.			0	Cl₂ with H₂ · Explodes in sunlight.	S11a4 B265	SME
+3.12	Explodes in sunlight. The green colour disappears.			w24_21/Q2(a)(iii)	21	The green colour disappears.		MS
+3.14	Slow on heating. The red-brown colour fades.	heating.			0	Br₂ with H₂ · Slow on heating.	S11a4 B265	SME
+3.14	Slow on heating. The red-brown colour fades.		讲义说明溴与氢气加热缓慢反应。旧稿进一步写出颜色减退，未见这一特定反应的颜色变化被直接描述。		16	Br₂ with H₂ · The red-brown colour fades.	自拟 S11a4	自拟
+3.16	Reversible on heating. Purple iodine vapour remains.	heating.			0	I₂ with H₂ · Reversible on heating.	S11a4 B265	SME
+3.16	Reversible on heating. Purple iodine vapour remains.		第 174 页写明紫色逐渐变浅、达到平衡时仍有 I₂。讲义列出加热时生成平衡混合物。		22	I₂ with H₂ · Purple iodine vapour remains.	B174 S11a4	课本
+3.17	HCl、HBr、HI 都是无色气体。密闭瓶冷却时碘凝华，紫色蒸气消失，不能据此推断反应完全。	消失，		w25_24/Q1(a)(iii)	18	密闭瓶冷却时碘凝华，紫色蒸气消失，		MS
+3.18	Explain   ·   Reactions become less vigorous from Cl₂ to I₂			m22_22/Q3(a)	0	Explain   ·   Reactions become less vigorous from Cl₂ to I₂	S11a3	MS
+3.19	Electronegativity decreases. The halogens attract incoming electrons less strongly.	decreases.		m22_22/Q3(a)	0	Electronegativity decreases.	S11a3	MS
+3.19	Electronegativity decreases. The halogens attract incoming electrons less strongly.			m22_22/Q3(a)	28	The halogens attract incoming electrons less strongly.	S11a3	MS
+3.20	They are weaker oxidising agents and oxidise hydrogen less readily.			m22_22/Q3(a)	0	They are weaker oxidising agents and oxidise hydrogen less readily.	S11a3	MS
+3.22	Thermal stability   ·   resistance to decomposition on heating				0	Thermal stability   ·   resistance to decomposition on heating	B265 S11a4	课本
+3.23	Thermal stability decreases in the order HF > HCl > HBr > HI.			m17_22/Q2(a)(iii) m20_22/Q2(d)(ii) m21_22/Q2(c)(i) s25_24/Q3(d)(ii) w25_24/Q1(b)(ii)	0	Thermal stability decreases in the order HF > HCl > HBr > HI.	S11a4	MS
+3.24	The halogen atom gets larger. Its orbital overlaps less effectively with the H 1s orbital.	larger.		m17_22/Q2(a)(iii) s17_22/Q3(b)(iv) s25_24/Q3(d)(ii)	0	The halogen atom gets larger.	S11a4	MS
+3.24	The halogen atom gets larger. Its orbital overlaps less effectively with the H 1s orbital.			s17_22/Q3(b)(iv) s25_24/Q3(d)(ii)	29	Its orbital overlaps less effectively with the H 1s orbital.	S11a4	MS
+3.25	The bonding pair is further from the halogen nucleus and is attracted less strongly.			s16_22/Q2(c)(ii) s17_22/Q3(b)(iv) s25_24/Q3(d)(ii)	0	The bonding pair is further from the halogen nucleus and is attracted less strongly.	S11a4	MS
+3.26	The H–X bond is longer and weaker. Less energy is needed to break it.	longer		s25_24/Q3(d)(ii)	0	The H–X bond is longer	S11a4	MS
+3.26	The H–X bond is longer and weaker. Less energy is needed to break it.	weaker.		s16_22/Q2(c)(ii) m17_22/Q2(a)(iii) s17_22/Q3(b)(iv) m20_22/Q2(d)(ii) w20_21/Q4(a)(ii) m21_22/Q2(c)(i) m22_22/Q3(c) w24_21/Q2(a)(iv)	22	The H–X bond becomes weaker.	S11a4	MS
+3.26	The H–X bond is longer and weaker. Less energy is needed to break it.			s16_22/Q2(c)(ii) m17_22/Q2(a)(iii) s17_22/Q3(b)(iv)	34	Less energy is needed to break it.	S11a4	MS
+3.27	2HI(g) ⇌ H₂(g) + I₂(g)              Purple iodine vapour appears on heating HI.	2HI(g) ⇌ H₂(g) + I₂(g)              Purple iodine vapour appears on heating HI.		s22_22/Q3(a)(ii) s23_23/Q4(b)(i)	36	Purple iodine vapour appears on heating HI.	B265	MS
+3.29	HCl 到 HI，键的极性减小，电子数增加、色散力增强，沸点升高。HF 有分子间氢键，沸点最高。	力增强，		s16_22/Q2(b)(i) m20_22/Q2(d)(i) w21_22/Q1(a)(i)	16	HCl → HI · 电子数增加、色散力增强。		MS
+3.29	HCl 到 HI，键的极性减小，电子数增加、色散力增强，沸点升高。HF 有分子间氢键，沸点最高。	沸点升高。		m20_22/Q2(d)(i)	28	HCl → HI · 沸点升高。		MS
+3.29	HCl 到 HI，键的极性减小，电子数增加、色散力增强，沸点升高。HF 有分子间氢键，沸点最高。			s16_22/Q2(b)(ii) m17_22/Q2(a)(ii) w21_22/Q1(a)(ii)	33	HF 有分子间氢键，沸点最高。		MS
+3.58	若卤代烷只有卤素不同，C–I 比 C–Br、C–Cl 弱，碘代烷水解最快，最先出现沉淀。	C–Cl 弱，		s18_23/Q4(d) s19_23/Q5(c)(i) w19_22/Q3(c)(iv) s22_22/Q5(b) s22_23/Q4(b)(iii)	0	若卤代烷只有卤素不同，C–I 比 C–Br、C–Cl 弱，		MS
+3.58	若卤代烷只有卤素不同，C–I 比 C–Br、C–Cl 弱，碘代烷水解最快，最先出现沉淀。	水解最快，		s18_23/Q4(d) s19_23/Q5(c)(i) w19_22/Q3(c)(iv)	29	碘代烷水解最快，		MS
+4.8	Concentrated sulfuric acid donates a proton to the halide ion.		计的是 H₂SO₄ 表现酸性。只填 acid–base 反应类别的题不计。	s18_23/Q3(d) m20_22/Q2(c)(ii)	0	Concentrated sulfuric acid donates a proton to the halide ion.	S11c6	MS
+4.22	只有质子转移，卤素仍为 −1，硫仍为 +6。HX 是无色酸性气体，在潮湿空气中形成白雾。			s17_23/Q2(c)(i) w25_24/Q1(c)(i)	33	HX 在潮湿空气中形成白雾。	S11c6	MS
+4.24	Br⁻ and I⁻ can reduce concentrated sulfuric acid, which acts as an oxidising agent.	acid,	按所标氧化还原角色或产物的文字证据计卷。溴化物和碘化物的具体还原产物要分开记忆。	m17_22/Q2(b)(ii) s17_23/Q2(c)(ii) s18_23/Q3(d) s19_23/Q2(c)(ii) w19_22/Q3(c)(iii) m20_22/Q2(c)(ii) s21_21/Q3(c) m22_22/Q3(b)(ii) s23_23/Q4(a)(ii) s24_21/Q1(d)(ii)	0	Br⁻ and I⁻ can reduce concentrated sulfuric acid,	S11c7 B267	MS
+4.24	Br⁻ and I⁻ can reduce concentrated sulfuric acid, which acts as an oxidising agent.		按所标氧化还原角色或产物的文字证据计卷。溴化物和碘化物的具体还原产物要分开记忆。	m17_22/Q2(b)(ii) s17_23/Q2(c)(ii) s18_23/Q3(d) s19_23/Q2(c)(ii) w19_22/Q3(c)(iii) m20_22/Q2(c)(ii) m22_22/Q3(b)(ii) s23_23/Q4(a)(ii)	49	which acts as an oxidising agent.	S11c7 B267	MS
+4.25	The halide ion is the reducing agent. It is oxidised to the halogen.	agent.	按所标氧化还原角色或产物的文字证据计卷。溴化物和碘化物的具体还原产物要分开记忆。	s18_23/Q3(d) s19_23/Q2(c)(ii) w19_22/Q3(c)(iii) m20_22/Q2(c)(ii) s21_21/Q3(c) s22_22/Q3(d)(iii) s23_23/Q4(a)(ii) s24_21/Q1(d)(ii)	0	The halide ion is the reducing agent.	S11c7 B267	MS
+4.25	The halide ion is the reducing agent. It is oxidised to the halogen.		按所标氧化还原角色或产物的文字证据计卷。溴化物和碘化物的具体还原产物要分开记忆。	m17_22/Q2(b)(ii) s17_23/Q2(c)(ii) s19_23/Q2(c)(ii) w19_22/Q3(c)(iii) m20_22/Q2(c)(ii) s21_21/Q3(c) s23_23/Q4(a)(ii)	37	It is oxidised to the halogen.	S11c7 B267	MS
+4.68	Cl⁻ is too weak a reducing agent to reduce concentrated H₂SO₄.		按所标氧化还原角色或产物的文字证据计卷。溴化物和碘化物的具体还原产物要分开记忆。	s17_23/Q2(c)(ii) s18_23/Q3(d) m20_22/Q2(c)(ii) s21_21/Q3(c) s24_21/Q1(d)(ii)	0	Cl⁻ is too weak a reducing agent to reduce concentrated H₂SO₄.	S11c7 B267	MS
+4.69	HBr and HI are oxidised to Br₂ and I₂. Other gases such as SO₂ can also form.	I₂.	按所标氧化还原角色或产物的文字证据计卷。溴化物和碘化物的具体还原产物要分开记忆。	m17_22/Q2(b)(ii) s17_23/Q2(c)(ii) s19_23/Q2(c)(ii) w19_22/Q3(c)(iii) m20_22/Q2(c)(ii) s21_21/Q3(c) s23_23/Q4(a)(ii)	0	HBr and HI are oxidised to Br₂ and I₂.	S11c7 B267	MS
+4.69	HBr and HI are oxidised to Br₂ and I₂. Other gases such as SO₂ can also form.		按所标氧化还原角色或产物的文字证据计卷。溴化物和碘化物的具体还原产物要分开记忆。	m20_22/Q2(c)(ii) s23_23/Q4(a)(ii)	38	Other gases such as SO₂ can also form.	S11c7 B267	MS
+4.70	浓磷酸能提供 H⁺，在这里不会氧化 I⁻，因此可用来制取 HI。			w19_22/Q3(c)(iii)	10	浓磷酸在这里不会氧化 I⁻，因此可用来制取 HI。		MS
+5.11	The same species is both oxidised and reduced in the same reaction.			s18_23/Q3(e)(iii) w19_21/Q1(c)(i) s20_22/Q2(c)(ii) m21_22/Q2(d)(i) w23_21/Q3(c) w23_22/Q3(b)(iii) w24_21/Q2(c)(ii)	0	The same species is both oxidised and reduced in the same reaction.	S11d1	MS
+5.31	In both reactions, chlorine is oxidised and reduced. Both are disproportionation reactions.	reduced.		s18_23/Q3(e)(iii) w19_21/Q1(c)(i) s23_21/Q3(c)(ii)	0	In both reactions, chlorine is oxidised and reduced.		MS
+5.31	In both reactions, chlorine is oxidised and reduced. Both are disproportionation reactions.			w24_21/Q2(c)(ii)	52	Both are disproportionation reactions.		MS
+5.41	Chlorine disproportionates in water to form hydrochloric acid and chloric(I) acid.	water	课本明确描述氯在水中歧化。只填反应名称、只写平衡式的小问不算完整文字说明。		0	Chlorine disproportionates in water	B269 S11d2	课本
+5.41	Chlorine disproportionates in water to form hydrochloric acid and chloric(I) acid.		课本明确描述氯在水中歧化。只填反应名称、只写平衡式的小问不算完整文字说明。		35	Chlorine in water · to form hydrochloric acid and chloric(I) acid.	B269 S11d2	课本
+5.45	Chloric(I) acid (hypochlorous acid) is a weak acid. It partially dissociates in water.		课本明确说明 HClO 部分电离，HClO、ClO⁻ 均可杀菌。MS 对杀菌作用的给分不等于指定两种物质都必须写。	w20_22/Q3(d)(ii)	51	Chloric(I) acid · It partially dissociates in water.	B269	MS
+5.47	Both HOCl and ClO⁻ kill bacteria by oxidation.	bacteria	课本明确说明 HClO 部分电离，HClO、ClO⁻ 均可杀菌。MS 对杀菌作用的给分不等于指定两种物质都必须写。	s19_22/Q3(b)(iii) w19_21/Q1(d) m21_22/Q2(a) m25_22/Q3(b) s25_23/Q6(a)(iii)	0	Both HOCl and ClO⁻ kill bacteria	B269	MS
+5.47	Both HOCl and ClO⁻ kill bacteria by oxidation.		课本及评分依据明确说明杀菌作用，未见在此题下直接给出 by oxidation 这一机制。不可当成 MS 必需措辞。		32	HOCl and ClO⁻ · by oxidation.	自拟 B269	自拟

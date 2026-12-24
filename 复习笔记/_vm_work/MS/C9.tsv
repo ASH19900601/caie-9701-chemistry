@@ -1,298 +1,102 @@
-位置	原行	标到	说明	支持小题
-1.9	number.		Periodicity 的定义	
-1.10	同族元素的最外层电子排布相似。每逢新的一周期，电子开始填入更外一层，半径又增大。	排布相似。		
-1.10	同族元素的最外层电子排布相似。每逢新的一周期，电子开始填入更外一层，半径又增大。			
-1.27	Atomic radius decreases across the period.		只取需画趋势或描述趋势的记录	m18_22/Q1(b) w23_22/Q1(a)(i)
-1.28	Ionic radius decreases from Na⁺ to Al³⁺, increases sharply to P³⁻, then decreases to Cl⁻.	Al³⁺,	分别比较 Na⁺ 到 Mg²⁺、Mg²⁺ 到 Al³⁺	w16_22/Q3(b)(i) w16_22/Q3(b)(ii) s24_22/Q1(b)
-1.28	Ionic radius decreases from Na⁺ to Al³⁺, increases sharply to P³⁻, then decreases to Cl⁻.	P³⁻,		w25_21/Q2(a)(ii)
-1.28	Ionic radius decreases from Na⁺ to Al³⁺, increases sharply to P³⁻, then decreases to Cl⁻.			w23_21/Q1(b)(ii)
-1.30	Nuclear charge increases.		同周期或等电子比较的核电荷项	s15_23/Q1(b)(ii) m16_22/Q1(a)(i) s16_21/Q1(c)(ii) s16_22/Q1(b)(ii) w16_22/Q3(a)(i) m17_22/Q1(a)(ii) w17_21/Q2(a)(i) m18_22/Q1(b) s18_21/Q3(a)(i) w19_22/Q1(a)(iii) m21_22/Q2(b)(ii) w21_22/Q2(a)(ii) w21_22/Q2(a)(v) m22_22/Q1(b)(i) s23_22/Q1(b)(ii) w23_21/Q1(b)(ii) s24_22/Q1(b) s25_23/Q1(b)(iii) w25_21/Q2(a)(i)
-1.31	The number of occupied electron shells stays the same and shielding is similar.	same		s15_23/Q1(b)(ii) m16_22/Q1(a)(i) s16_21/Q1(c)(ii) s16_22/Q1(b)(ii) w16_22/Q3(a)(i) m17_22/Q1(a)(ii) w17_21/Q2(a)(i) m18_22/Q1(b) s18_21/Q3(a)(i)
-1.31	The number of occupied electron shells stays the same and shielding is similar.			s15_23/Q1(b)(ii) m16_22/Q1(a)(i) s16_21/Q1(c)(ii) s16_22/Q1(b)(ii) w16_22/Q3(a)(i) m17_22/Q1(a)(ii) w17_21/Q2(a)(i) s18_21/Q3(a)(i) w19_22/Q1(a)(iii) m21_22/Q2(b)(ii) w21_22/Q2(a)(ii) m22_22/Q1(b)(i) s23_22/Q1(b)(ii) w23_21/Q1(b)(ii) s24_22/Q1(b) w25_21/Q2(a)(i)
-1.32	The nucleus attracts the outer electrons more strongly.			m16_22/Q1(a)(i) s16_21/Q1(c)(ii) s16_22/Q1(b)(ii) w16_22/Q3(a)(i) m17_22/Q1(a)(ii) w17_21/Q2(a)(i) m18_22/Q1(b) s18_21/Q3(a)(i) w19_22/Q1(a)(iii) m21_22/Q2(b)(ii) w21_22/Q2(a)(ii) w21_22/Q2(a)(v) m22_22/Q1(b)(i) s23_22/Q1(b)(ii) w23_21/Q1(b)(ii) s24_22/Q1(b) w25_21/Q2(a)(i)
-1.38	10   (2, 8)		Na⁺、Mg²⁺、Al³⁺ 的电子数和排布	s21_22/Q1(f)(ii) s24_22/Q1(a)
-1.39	2		等电子阳离子的占据层数	s21_22/Q1(f)(ii)
-1.40	Na⁺  >  Mg²⁺  >  Al³⁺			w16_22/Q3(b)(i) w16_22/Q3(b)(ii) s24_22/Q1(b)
-1.42	18   (2, 8, 8)		P³⁻、S²⁻、Cl⁻ 的电子数和排布	w23_21/Q1(b)(i)
-1.43	3		等电子阴离子的占据层数	w23_21/Q1(b)(i)
-1.44	P³⁻  >  S²⁻  >  Cl⁻			w23_21/Q1(b)(ii)
-1.46	Al³⁺ 失去了整个第三层，P³⁻ 却有完整的第三层。两组各自等电子，跨组时要先数电子层。Si 通常形	第三层，		s18_21/Q3(a)(ii) w25_21/Q2(a)(ii)
-1.46	Al³⁺ 失去了整个第三层，P³⁻ 却有完整的第三层。两组各自等电子，跨组时要先数电子层。Si 通常形	完整的第三层。		w23_21/Q1(b)(i) w25_21/Q2(a)(ii)
-1.46	Al³⁺ 失去了整个第三层，P³⁻ 却有完整的第三层。两组各自等电子，跨组时要先数电子层。Si 通常形	等电子，		w21_22/Q2(a)(v) s24_22/Q1(a)
-1.46	Al³⁺ 失去了整个第三层，P³⁻ 却有完整的第三层。两组各自等电子，跨组时要先数电子层。Si 通常形	电子层。		m17_22/Q1(a)(iii) w25_21/Q2(a)(ii)
-1.47	成共价键，常见简单离子的图中跳过 Si。			
-1.49	Mg²⁺ is smaller than Mg because the atom loses its entire outer shell.			w16_21/Q3(a)(ii) s18_21/Q3(a)(ii)
-1.50	S²⁻ is larger than S because two extra electrons increase repulsion within the same shell.			s18_21/Q3(a)(iii)
-1.51	The nuclear charge is unchanged in each case.			
-1.53	Na 原子比 S 大，形成离子后却是 Na⁺ 比 S²⁻ 小。			
-1.54	同主题 1。Na 至 Cl 电负性逐项增大。第一电离能整体上升，Al 和 S 处各有一次回落。	增大。		
-1.54	同主题 1。Na 至 Cl 电负性逐项增大。第一电离能整体上升，Al 和 S 处各有一次回落。	整体上升，		s16_21/Q1(c)(ii) s16_22/Q1(b)(ii)
-1.54	同主题 1。Na 至 Cl 电负性逐项增大。第一电离能整体上升，Al 和 S 处各有一次回落。	Al		w16_22/Q3(a)(ii) w17_21/Q2(a)(iii) s18_21/Q3(b)(i) w18_22/Q2(f)
-1.54	同主题 1。Na 至 Cl 电负性逐项增大。第一电离能整体上升，Al 和 S 处各有一次回落。			m16_22/Q1(a)(ii) s18_21/Q3(b)(ii) w18_22/Q2(f) w21_22/Q2(a)(iii) w23_21/Q1(a)(iii)
-2.25	定性示意。P 取白磷，S 取 S₈。右图放大了 Si 与绝缘体的差别。	S₈。	P₄、S₈ 的分子组成	w16_22/Q3(b)(iii) s23_22/Q1(a)(iii)
-2.31	giant metallic		金属键或巨型金属晶格	w18_22/Q2(a) w21_22/Q2(a)(i) s23_22/Q1(a)(i) s25_21/Q1(a)(i) s25_24/Q1(a)
-2.32	giant covalent			w16_22/Q3(b)(iv) m18_22/Q2(d)(i) w18_22/Q2(c)(ii) w23_22/Q1(a)(ii) s24_22/Q1(d)(i) s25_24/Q1(a)
-2.33	simple molecular			m16_22/Q1(a)(iii) w21_21/Q3(a)(i) s22_23/Q2(b)(ii) w23_22/Q1(a)(ii) w24_22/Q3(d) s25_24/Q1(a)
-2.34	monatomic			w16_22/Q3(b)(iii)
-2.36	It rises from Na to a maximum at Si, falls sharply at P, rises at S, then falls to Ar.	Si,		w18_22/Q2(c)(i) w18_22/Q2(c)(ii) w21_22/Q2(b) s22_23/Q2(a)(i)
-2.36	It rises from Na to a maximum at Si, falls sharply at P, rises at S, then falls to Ar.	P,		w18_22/Q2(c)(i) w18_22/Q2(c)(ii) w21_22/Q2(b) s22_23/Q2(a)(i)
-2.36	It rises from Na to a maximum at Si, falls sharply at P, rises at S, then falls to Ar.	S,		w16_22/Q3(b)(iii) w18_22/Q2(c)(ii) w21_22/Q2(b) s24_22/Q1(d)(ii)
-2.36	It rises from Na to a maximum at Si, falls sharply at P, rises at S, then falls to Ar.		后两题只比较至 Cl	w16_22/Q3(b)(iii) w21_22/Q2(b) s24_22/Q1(d)(ii)
-2.38	Each atom contributes more delocalised electrons, from one in Na to three in Al.	electrons,		m16_22/Q1(a)(iv) w16_22/Q3(b)(i) m23_22/Q2(a)(ii)
-2.38	Each atom contributes more delocalised electrons, from one in Na to three in Al.			
-2.39	The positive ions have a higher charge and a smaller radius.	charge		w16_22/Q3(b)(i)
-2.39	The positive ions have a higher charge and a smaller radius.			w16_22/Q3(b)(i) w16_22/Q3(b)(ii) s24_22/Q1(b)
-2.40	The electrostatic attraction between positive ions and delocalised electrons is stronger.			w16_22/Q3(b)(i) w18_22/Q2(c)(ii)
-2.41	More energy is needed to overcome the stronger metallic bonds.		熔化时克服金属键	w16_22/Q3(b)(i) s22_22/Q1(a) s22_23/Q1(f)(ii)
-2.42	From Mg to Al the ionic radius decreases less than from Na to Mg, so the melting point rises less.			w16_22/Q3(b)(ii)
-2.44	Si has a giant covalent (giant molecular) lattice. Each atom bonds to four others.	lattice.		w16_22/Q3(b)(iv) m18_22/Q2(d)(i) w18_22/Q2(c)(ii) w23_22/Q1(a)(ii) s24_22/Q1(d)(i) s25_24/Q1(a)
-2.44	Si has a giant covalent (giant molecular) lattice. Each atom bonds to four others.			m18_22/Q2(d)(i)
-2.45	Much energy is required to break many strong covalent bonds.			w16_22/Q3(b)(iv) w18_22/Q2(c)(ii) w23_22/Q1(a)(ii) s24_22/Q1(d)(i) w25_22/Q2(b)
-2.46	White phosphorus consists of P₄ molecules. Only weak intermolecular forces are overcome.	molecules.		m16_22/Q1(a)(iii) w16_22/Q3(b)(iii) w21_21/Q3(a)(i) s23_22/Q1(a)(iii) s25_24/Q1(a)
-2.46	White phosphorus consists of P₄ molecules. Only weak intermolecular forces are overcome.			w18_22/Q2(c)(ii) w21_21/Q3(a)(i) w25_22/Q2(b)
-2.48	The number of electrons per particle decreases in the order S₈ > P₄ > Cl₂ > Ar.		比较 S₈ 与 P₄，完整排列在 w16_22	w16_22/Q3(b)(iii) s23_22/Q1(a)(iii)
-2.49	Fewer electrons give weaker instantaneous dipole–induced dipole forces.		电子数与瞬时偶极作用强度的关系	w16_22/Q3(b)(iii) s17_23/Q2(a)(ii) w17_22/Q1(b)(ii) w17_22/Q3(b)(i) s18_23/Q3(a)(ii) s19_22/Q2(a) w19_21/Q1(b) w20_21/Q4(a)(i) s23_22/Q1(a)(iii) s24_21/Q1(b) w24_22/Q2(c)(i)
-2.50	Less energy is needed to overcome these forces, so the melting point decreases.	forces,		w15_21/Q1(c)(i) w23_22/Q1(a)(ii) w24_21/Q3(e)(iii)
-2.50	Less energy is needed to overcome these forces, so the melting point decreases.			w16_22/Q3(b)(iii) w17_22/Q3(b)(i) w18_22/Q2(c)(ii) s23_22/Q1(a)(iii) w23_22/Q1(a)(ii)
-2.52	熔化 S₈ 时只克服分子间作用力，环内 S–S 键保留。Ar 的粒子是单个原子。	作用力，		w23_22/Q1(a)(ii) w25_22/Q2(b)
-2.52	熔化 S₈ 时只克服分子间作用力，环内 S–S 键保留。Ar 的粒子是单个原子。	保留。		
-2.52	熔化 S₈ 时只克服分子间作用力，环内 S–S 键保留。Ar 的粒子是单个原子。			w16_22/Q3(b)(iii)
-2.54	Conductivity increases from Na to Al as the number of delocalised electrons per atom increases.	Al	评分比较 Mg 与 Na 的导电性原因	m16_22/Q1(a)(iv) m23_22/Q2(a)(ii)
-2.54	Conductivity increases from Na to Al as the number of delocalised electrons per atom increases.			m16_22/Q1(a)(iv) m23_22/Q2(a)(ii)
-2.55	These electrons are free to move through the metal lattice and carry charge.			m16_22/Q1(a)(iii) w24_21/Q3(a)(iii) s25_21/Q1(a)(ii) s25_24/Q1(b)
-2.56	Si is a semiconductor with very few mobile charge carriers at room temperature.			
-2.57	P₄, S₈, Cl₂ and Ar have no mobile ions or delocalised electrons.		给分涉及 P、S、Cl，未单列 Ar	s25_24/Q1(b) w25_22/Q2(a)(ii)
-3.14	4Na + O₂ → 2Na₂O			w15_22/Q3(a)(ii) w24_22/Q2(a)(i)
-3.15	yellow flame, white solid	flame,		w15_22/Q3(a)(ii)
-3.15	yellow flame, white solid			w15_22/Q3(a)(ii)
-3.16	2Mg + O₂ → 2MgO			s18_22/Q1(b)(ii)
-3.17	brilliant white light, white ash	light,		s17_21/Q3(b)(ii) s18_22/Q1(b)(ii) s19_23/Q3(a) s22_21/Q1(f)(i)
-3.17	brilliant white light, white ash			s17_21/Q3(b)(ii) s18_22/Q1(b)(ii) s19_23/Q3(a) s22_21/Q1(f)(i)
-3.18	4Al + 3O₂ → 2Al₂O₃			
-3.19	powder burns brightly, white solid	brightly,		
-3.19	powder burns brightly, white solid			
-3.20	P₄ + 5O₂ → P₄O₁₀			m17_22/Q1(b)(i) w20_21/Q2(a)(i) w23_22/Q3(a)(i) m25_22/Q1(b)(iii) s25_24/Q1(d)(i)
-3.21	bright white flame, dense white smoke	flame,		
-3.21	bright white flame, dense white smoke			
-3.22	S + O₂ → SO₂			w15_22/Q3(a)(ii) w24_22/Q2(a)(i)
-3.23	yellow solid melts, blue flame, colourless gas	melts,		w15_22/Q3(a)(ii)
-3.23	yellow solid melts, blue flame, colourless gas	flame,		w15_22/Q3(a)(ii)
-3.23	yellow solid melts, blue flame, colourless gas			
-3.24	Na 按普通氧化物写。铝块有致密氧化膜。S 燃烧主要生成 SO₂，再氧化可得 SO₃。	普通氧化物写。		w15_22/Q3(a)(i) w15_22/Q3(a)(ii) w24_22/Q2(a)(i)
-3.24	Na 按普通氧化物写。铝块有致密氧化膜。S 燃烧主要生成 SO₂，再氧化可得 SO₃。	氧化膜。	保护膜在 s23_23 题干给出	
-3.24	Na 按普通氧化物写。铝块有致密氧化膜。S 燃烧主要生成 SO₂，再氧化可得 SO₃。	生成 SO₂，		w15_22/Q3(a)(i) w15_22/Q3(a)(ii) w24_22/Q2(a)(i)
-3.24	Na 按普通氧化物写。铝块有致密氧化膜。S 燃烧主要生成 SO₂，再氧化可得 SO₃。		SO₂ 氧化成 SO₃，氧化剂按题设	s15_21/Q2(c)(v) w15_21/Q2(d)(ii) s16_23/Q3(c)(iii) s17_22/Q2(b)(iii) s18_22/Q3(d)(ii) s20_21/Q3(e)(ii) s23_21/Q5(b)(ii) w23_22/Q2(e)(ii) s24_23/Q2(d)(i)
-3.25	White phosphorus ignites readily in air. Silicon needs strong heating to react with oxygen.	air.		
-3.25	White phosphorus ignites readily in air. Silicon needs strong heating to react with oxygen.			
-3.26	Heating in chlorine   ·   The yellow-green colour fades as Cl₂ is used up.			s15_21/Q1(d)(i) m17_22/Q1(b)(ii) w19_22/Q3(a)(i) m25_22/Q1(b)(i)
-3.29	2Na + Cl₂ → 2NaCl			
-3.30	yellow flame, white smoke of NaCl	flame,		s15_21/Q1(d)(i)
-3.30	yellow flame, white smoke of NaCl			s15_21/Q1(d)(i)
-3.31	Mg + Cl₂ → MgCl₂			
-3.32	white solid		镁在氯气中反应	
-3.33	2Al + 3Cl₂ → 2AlCl₃			w25_22/Q2(d)(i) w25_24/Q1(a)(ii)
-3.34	white fumes condense to a white solid			
-3.35	Si + 2Cl₂ → SiCl₄			w24_21/Q3(e)(i)
-3.36	colourless liquid			s23_21/Q3(a) s25_22/Q1(b)(ii)
-3.37	P₄ + 10Cl₂ → 4PCl₅			w20_22/Q3(a)(i)
-3.38	white fumes, white or pale yellow solid	fumes,		w19_22/Q3(a)(i)
-3.38	white fumes, white or pale yellow solid			m17_22/Q1(b)(ii) w19_22/Q3(a)(i) s23_21/Q3(b) s25_22/Q1(b)(ii)
-3.39	磷用过量 Cl₂，生成 PCl₅。白磷在反应式里写 P₄。	PCl₅。		w18_22/Q2(a) w20_22/Q3(a)(i)
-3.39	磷用过量 Cl₂，生成 PCl₅。白磷在反应式里写 P₄。			m17_22/Q1(b)(i) w20_21/Q2(a)(i) w20_22/Q3(a)(i) w23_22/Q3(a)(i) m25_22/Q1(b)(iii) s25_24/Q1(d)(i)
-3.41	2Na(s) + 2H₂O(l) → 2NaOH(aq) + H₂(g)			s25_21/Q1(b)(i)
-3.42	Sodium floats, melts into a ball, fizzes and disappears, leaving a colourless solution.	floats,		
-3.42	Sodium floats, melts into a ball, fizzes and disappears, leaving a colourless solution.	ball,		
-3.42	Sodium floats, melts into a ball, fizzes and disappears, leaving a colourless solution.	fizzes		s23_23/Q2(a)(iii) s25_21/Q1(b)(iii)
-3.42	Sodium floats, melts into a ball, fizzes and disappears, leaving a colourless solution.	disappears,		s25_21/Q1(b)(iii)
-3.42	Sodium floats, melts into a ball, fizzes and disappears, leaving a colourless solution.			s25_21/Q1(b)(iii)
-3.43	Mg(s) + 2H₂O(l) → Mg(OH)₂(s) + H₂(g)      very slow	H₂(g)		s15_23/Q2(a)(ii) s17_21/Q3(b)(iii) s18_22/Q1(a)(i) m23_22/Q2(b)
-3.43	Mg(s) + 2H₂O(l) → Mg(OH)₂(s) + H₂(g)      very slow			
-3.44	Mg(s) + H₂O(g) → MgO(s) + H₂(g)                vigorous on heating	H₂(g)		s15_23/Q2(a)(iv)
-3.44	Mg(s) + H₂O(g) → MgO(s) + H₂(g)                vigorous on heating			
-3.45	冷水只见极少气泡，热镁在水蒸气中发白光，留下白色固体。详见主题 10 第 2 页。	极少气泡，		
-3.45	冷水只见极少气泡，热镁在水蒸气中发白光，留下白色固体。详见主题 10 第 2 页。	发白光，		
-3.45	冷水只见极少气泡，热镁在水蒸气中发白光，留下白色固体。详见主题 10 第 2 页。	白色固体。		
-3.47	The maximum oxidation number rises by one per element, from +1 to +6 in the oxides of Na to S			m17_22/Q1(a)(i) w20_22/Q2(b) w21_22/Q2(a)(iv) w24_22/Q2(a)(iii) w25_21/Q2(b)(i)
-3.48	and from +1 to +5 in the chlorides of Na to P.			s16_22/Q2(d)(i) s18_21/Q3(c)(i) w22_22/Q2(a) s23_22/Q2(a)(i) s25_21/Q1(c) w25_22/Q2(c)
-3.49	Each successive atom has one more outer-shell electron available for bonding.			s16_22/Q2(d)(i) s18_21/Q3(c)(i) w20_22/Q2(b) s23_22/Q2(a)(ii) s23_23/Q2(c)(ii) s24_23/Q1(b)(ii) w24_22/Q2(a)(iii) s25_21/Q1(c)
-3.50	Chlorine is reduced from 0 in Cl₂ to −1 in each of these chlorides.		PCl₃ 和 PCl₅ 中氯的氧化数	m25_22/Q1(a)(i)
-3.52	SO₂ 中 S 为 +4。SO₃ 中 S 为 +6，才是最高氧化数。	+4。		
-3.52	SO₂ 中 S 为 +4。SO₃ 中 S 为 +6，才是最高氧化数。			m17_22/Q1(a)(i) w21_22/Q2(a)(iv) s25_23/Q2(c)(i) w25_21/Q2(b)(i)
-4.9	Describe   ·   From Na to S		从 Na 到 S 的氧化物越来越偏酸性	w20_22/Q2(a)
-4.14	giant ionic			s15_22/Q1(d)(i) s15_23/Q2(c) w15_22/Q3(b)(ii) w19_21/Q2(a) s25_21/Q1(a)(i) s25_22/Q1(d)(i)
-4.15	basic			s15_22/Q1(d)(i) w15_22/Q3(b)(i) s16_21/Q3(b)(iv) w19_22/Q2(a)
-4.17	giant ionic, some covalent character	ionic,		w19_21/Q2(a) w24_22/Q2(a)(ii) w25_24/Q2(a)
-4.17	giant ionic, some covalent character			
-4.18	amphoteric			s15_22/Q1(d)(i) w15_22/Q3(b)(i) w19_21/Q2(b)(ii) w19_22/Q2(a) s25_22/Q1(c)(ii)
-4.20	giant covalent, four O around each Si	covalent,		s18_23/Q1(b)(ii) w19_21/Q2(a) w19_21/Q2(b)(i) w20_22/Q2(f) w24_21/Q3(e)(iii) s25_22/Q1(d)(i)
-4.20	giant covalent, four O around each Si			w20_22/Q2(f)
-4.21	acidic			s19_21/Q2(f)(ii) w19_22/Q2(a)
-4.23	simple molecular, covalent			s15_22/Q1(d)(i) w15_22/Q3(b)(ii) s18_23/Q1(b)(ii) w19_21/Q2(a) w20_21/Q2(a)(iii) w25_24/Q2(a)
-4.24	acidic			s15_22/Q1(d)(i) w15_22/Q3(b)(i) w19_22/Q2(a) w20_21/Q2(a)(ii)
-4.26	Electronegativity increases across the period.		电负性递增在 s23_22 的题干给出	
-4.27	The difference in electronegativity between the element and oxygen decreases.		电负性递增在 s23_22 的题干给出	
-4.28	Bonding changes from predominantly ionic to covalent.			s15_22/Q1(d)(i) w15_22/Q3(b)(ii) w19_21/Q2(a) s25_22/Q1(d)(i) w25_24/Q2(a)
-4.29	In basic ionic oxides, oxide ions accept protons.     O²⁻ + 2H⁺ → H₂O	protons.		
-4.29	In basic ionic oxides, oxide ions accept protons.     O²⁻ + 2H⁺ → H₂O			
-4.30	The molecular oxides of phosphorus and sulfur react with water to form acids.			w15_21/Q2(d)(ii) s16_23/Q3(c)(iii) s18_22/Q3(d)(ii) w18_22/Q2(d) w20_21/Q2(a)(ii) w20_21/Q2(b)(ii) w20_22/Q2(c) w21_21/Q3(b)(ii) m22_22/Q2(c)(iv) m23_22/Q1(d)(i) s23_21/Q5(b)(ii) w23_22/Q3(a)(i) s24_22/Q1(e)(iii) s24_23/Q2(d)(i) w24_22/Q2(b)(i) s25_23/Q4(a)(v) w25_24/Q2(c)(iii)
-4.35	Na₂O + H₂O → 2NaOH			m22_22/Q2(a)(ii) s25_21/Q1(b)(ii)
-4.36	NaOH   sodium hydroxide			w20_22/Q2(c) m22_22/Q2(a)(ii) s25_21/Q1(b)(ii)
-4.37	solid disappears, solution gets hot	disappears,		w19_21/Q2(b)(iii) s25_21/Q1(b)(iii)
-4.37	solid disappears, solution gets hot			w19_21/Q2(b)(iii)
-4.38	12–14		Na₂O 加水的 pH	s24_22/Q1(e)(i) w25_21/Q2(b)(i)
-4.39	MgO + H₂O → Mg(OH)₂		评分格要求生成物 Mg(OH)₂	w24_22/Q2(b)(i)
-4.40	slow, white suspension	slow,		
-4.40	slow, white suspension			
-4.41	8–10		MgO 加水的 pH	w24_22/Q2(b)(i) w25_21/Q2(b)(i)
-4.42	Al₂O₃, SiO₂    no reaction		直接给分是 Al₂O₃。不溶与不反应有区别	s23_23/Q2(a)(i)
-4.43	white solid remains			
-4.45	P₄O₁₀ + 6H₂O → 4H₃PO₄			w18_22/Q2(d) w21_21/Q3(b)(ii) m22_22/Q2(c)(iv) w23_22/Q3(a)(i) s24_22/Q1(e)(iii) w25_24/Q2(c)(iii)
-4.46	H₃PO₄   phosphoric(V) acid			m17_22/Q1(b)(iii) w20_22/Q2(c) s21_23/Q3(a)(iii) m25_22/Q1(b)(iv)
-4.47	vigorous, solid disappears,	vigorous,		w20_21/Q2(a)(ii)
-4.47	vigorous, solid disappears,			w20_21/Q2(a)(ii)
-4.48	colourless solution			w20_21/Q2(a)(ii)
-4.49	≈ 2		P₄O₁₀ 加水的 pH	w24_22/Q2(b)(i) w25_21/Q2(b)(i)
-4.50	SO₂ + H₂O ⇌ H₂SO₃			w20_21/Q2(b)(ii) m23_22/Q1(d)(i) s25_23/Q4(a)(v)
-4.51	colourless gas dissolves	colourless gas		
-4.51	colourless gas dissolves			w19_22/Q1(c)(ii) s25_23/Q4(a)(v)
-4.52	≈ 2–3		SO₂ 溶于水的 pH	s24_22/Q1(e)(i)
-4.53	SO₃ + H₂O → H₂SO₄			w15_21/Q2(d)(ii) s16_23/Q3(c)(iii) s17_22/Q2(b)(iii) s18_22/Q3(d)(ii) s23_21/Q5(b)(ii) s24_23/Q2(d)(i)
-4.54	very exothermic, acid mist	exothermic,		s15_22/Q2(c)(i)
-4.54	very exothermic, acid mist			s15_22/Q2(c)(i)
-4.55	≈ 1		SO₃ 加水的 pH	w25_21/Q2(b)(i)
-4.56	pH 是常见量级，随浓度改变。H₃PO₄ 是弱酸，部分电离也能使 pH 降到约 2。	随浓度改变。		
-4.56	pH 是常见量级，随浓度改变。H₃PO₄ 是弱酸，部分电离也能使 pH 降到约 2。	是弱酸，		
-4.56	pH 是常见量级，随浓度改变。H₃PO₄ 是弱酸，部分电离也能使 pH 降到约 2。		只计 pH 范围	w24_22/Q2(b)(i) w25_21/Q2(b)(i)
-4.57	Explain   ·   MgO gives a lower pH than Na₂O			w25_21/Q2(b)(i)
-4.58	Mg(OH)₂ is only sparingly soluble in water.			s15_23/Q2(a)(iii) w17_21/Q2(b)(i) s18_22/Q1(a)(ii) m23_22/Q2(c)
-4.59	The concentration of OH⁻ ions is lower than in the solution formed from Na₂O.			
-4.61	Al₂O₃ 和 SiO₂ 都不溶，也不与水反应。问水的 pH 有何变化，答 no change。问所得溶液的 pH，说	都不溶，		s23_23/Q2(a)(i) w25_21/Q2(b)(ii)
-4.61	Al₂O₃ 和 SiO₂ 都不溶，也不与水反应。问水的 pH 有何变化，答 no change。问所得溶液的 pH，说	不与水反应。		s23_23/Q2(a)(i)
-4.61	Al₂O₃ 和 SiO₂ 都不溶，也不与水反应。问水的 pH 有何变化，答 no change。问所得溶液的 pH，说	no change。		
-4.62	明没有形成这种氧化物的溶液。SiO₂ 能与热浓碱反应，因此仍属酸性氧化物。	溶液。		w25_21/Q2(b)(ii)
-4.62	明没有形成这种氧化物的溶液。SiO₂ 能与热浓碱反应，因此仍属酸性氧化物。	热浓碱反应，	给分点为与 NaOH 反应生成硅酸钠和水	s19_21/Q2(f)(i)
-4.62	明没有形成这种氧化物的溶液。SiO₂ 能与热浓碱反应，因此仍属酸性氧化物。			s19_21/Q2(f)(ii) w19_22/Q2(a)
-5.9	An amphoteric substance can react with both acids and bases.			w19_21/Q2(b)(ii) w19_22/Q2(b)(i) m20_22/Q1(e)(i) m22_22/Q2(b)(i) s24_22/Q1(f)(i) s25_22/Q1(c)(i)
-5.13	Na₂O + 2HCl → 2NaCl + H₂O			s15_22/Q1(d)(ii) w25_21/Q2(c)(i)
-5.14	NaOH + HCl → NaCl + H₂O			w16_21/Q1(b) s19_22/Q3(c)
-5.15	MgO + 2HCl → MgCl₂ + H₂O			s19_23/Q3(b)(i)
-5.16	Mg(OH)₂ + 2HCl → MgCl₂ + 2H₂O			
-5.17	The white solids dissolve in excess acid. No gas is evolved.	acid.		s21_22/Q1(g) m25_22/Q2(d)(i)
-5.17	The white solids dissolve in excess acid. No gas is evolved.			s21_22/Q1(g)
-5.18	Na、Mg 的氧化物和氢氧化物都呈碱性，与 NaOH 无中和反应。	呈碱性，		s15_22/Q1(d)(i) w15_22/Q3(b)(i) s16_21/Q3(b)(iv) w19_22/Q2(a) m22_22/Q2(a)(ii) w24_22/Q2(b)(i) s25_21/Q1(b)(ii)
-5.18	Na、Mg 的氧化物和氢氧化物都呈碱性，与 NaOH 无中和反应。			
-5.19	Al₂O₃ and Al(OH)₃   ·   amphoteric			s15_22/Q1(d)(i) w15_22/Q3(b)(i) w19_21/Q2(b)(ii) w19_22/Q2(a) s24_22/Q1(f)(i) s24_22/Q1(f)(ii) s25_22/Q1(c)(ii)
-5.21	Al₂O₃ + 6HCl → 2AlCl₃ + 3H₂O			s15_22/Q1(d)(ii) w15_22/Q3(b)(iii) w19_21/Q2(b)(ii) w20_22/Q2(e)(i)
-5.22	Al(OH)₃ + 3HCl → AlCl₃ + 3H₂O			
-5.24	Al₂O₃ + 2NaOH + 3H₂O → 2Na[Al(OH)₄](aq)			s15_22/Q1(d)(ii) w15_22/Q3(b)(iii) w19_21/Q2(b)(ii) w20_22/Q2(e)(ii) m22_22/Q2(b)(ii) s23_23/Q2(a)(ii) s24_23/Q1(c)(ii) s25_24/Q1(d)(ii)
-5.25	Al(OH)₃ + NaOH → Na[Al(OH)₄](aq)			s24_22/Q1(f)(ii)
-5.26	两种白色固体都可溶于酸或过量强碱。若题目指定 NaAlO₂，配成 Al₂O₃ + 2NaOH → 2NaAlO₂ + H₂O。	过量强碱。		w19_21/Q2(b)(ii) s24_22/Q1(f)(i) s24_22/Q1(f)(ii)
-5.26	两种白色固体都可溶于酸或过量强碱。若题目指定 NaAlO₂，配成 Al₂O₃ + 2NaOH → 2NaAlO₂ + H₂O。			s15_22/Q1(d)(ii) w15_22/Q3(b)(iii) s23_23/Q2(a)(ii) w25_21/Q2(c)(ii)
-5.30	Al³⁺(aq) + 3OH⁻(aq) → Al(OH)₃(s)		w20_21 中白色沉淀及其溶解性已给，问的是物质身份	
-5.31	Al(OH)₃(s) + OH⁻(aq) → [Al(OH)₄]⁻(aq)		w20_21 中白色沉淀及其溶解性已给，问的是物质身份	
-5.32	A white precipitate forms.		w20_21 中白色沉淀及其溶解性已给，问的是物质身份	
-5.33	It dissolves to give a colourless solution.		w20_21 中白色沉淀及其溶解性已给，问的是物质身份	
-5.35	换成过量氨水，Al(OH)₃ 不溶。换成 Mg²⁺，白色 Mg(OH)₂ 也不溶于过量 NaOH。	不溶。		
-5.35	换成过量氨水，Al(OH)₃ 不溶。换成 Mg²⁺，白色 Mg(OH)₂ 也不溶于过量 NaOH。			
-5.37	SiO₂ + 2NaOH → Na₂SiO₃ + H₂O                hot, concentrated NaOH	H₂O	产物	s19_21/Q2(f)(i)
-5.37	SiO₂ + 2NaOH → Na₂SiO₃ + H₂O                hot, concentrated NaOH			
-5.38	P₄O₁₀ + 12NaOH → 4Na₃PO₄ + 6H₂O			s24_23/Q1(c)(ii) s25_23/Q2(b)
-5.39	SO₂ + 2NaOH → Na₂SO₃ + H₂O			w21_21/Q1(d)(iii) m23_22/Q1(d)(ii)
-5.40	SO₃ + 2NaOH → Na₂SO₄ + H₂O			s15_22/Q1(d)(ii)
-5.41	PO₄³⁻ 为 phosphate(V)。4 个 PO₄³⁻ 需 12 个 Na⁺。SO₂ 和 SO₃ 中 S 的氧化数在中和前后不变。	phosphate(V)。		
-5.41	PO₄³⁻ 为 phosphate(V)。4 个 PO₄³⁻ 需 12 个 Na⁺。SO₂ 和 SO₃ 中 S 的氧化数在中和前后不变。	Na⁺。		s24_23/Q1(c)(ii) s25_23/Q2(b)
-5.41	PO₄³⁻ 为 phosphate(V)。4 个 PO₄³⁻ 需 12 个 Na⁺。SO₂ 和 SO₃ 中 S 的氧化数在中和前后不变。			
-6.13	white solid		白色 NaCl	s15_21/Q1(d)(i) s22_23/Q2(a)(ii)
-6.14	NaCl(s) → Na⁺(aq) + Cl⁻(aq)			s18_21/Q3(c)(ii) w22_22/Q2(b)
-6.15	solid dissolves, colourless	dissolves,		s22_23/Q2(a)(ii) w22_21/Q3(a)(iii)
-6.16	solution			
-6.17	7		NaCl 溶液的 pH	s22_23/Q2(a)(ii) w22_21/Q3(a)(iii) m24_22/Q2(a) w25_22/Q2(c)
-6.19	white solid			s23_21/Q3(b)
-6.20	MgCl₂(s) → Mg²⁺(aq) + 2Cl⁻(aq)			s16_22/Q2(d)(ii)
-6.21	solid dissolves, no misty	dissolves,		s23_21/Q3(b)
-6.22	fumes			s23_21/Q3(b)
-6.23	6.5–7		MgCl₂ 溶液的 pH。w25_22 与 m24_22 的镁盐 pH 已给，不计	s23_21/Q3(b) w25_24/Q1(d)(ii)
-6.25	white solid			
-6.26	AlCl₃ + 6H₂O → [Al(H₂O)₆]³⁺ + 3Cl⁻		六水合铝离子或其水解式获准，单列可逆符号未单独计分	s16_22/Q2(d)(ii)
-6.27	solid disappears, gets hot,	disappears,		m21_22/Q2(e)(ii)
-6.27	solid disappears, gets hot,			m21_22/Q2(e)(ii)
-6.29	water			m21_22/Q2(e)(ii)
-6.30	3		AlCl₃ 溶液的 pH	w25_22/Q2(c)
-6.33	liquid			s23_21/Q3(a) s25_22/Q1(b)(ii)
-6.35	SiO₂(s) + 4HCl(aq)		SiCl₄ + 2H₂O 的产物	s16_22/Q2(d)(ii) w17_21/Q2(b)(ii) s18_21/Q3(c)(ii) s19_22/Q3(a)(i) m22_22/Q3(b)(i) s23_22/Q2(b)(i) s25_22/Q1(b)(i)
-6.36	SiCl₄   silicon(IV) chloride			w17_21/Q2(b)(ii) s21_23/Q3(a)(i) s24_21/Q2(a)(ii)
-6.37	misty fumes and a white	fumes		w17_21/Q2(b)(ii) w24_21/Q3(e)(ii)
-6.38	precipitate			w17_21/Q2(b)(ii) s25_22/Q1(b)(iii)
-6.39	1–2		SiCl₄ 水解的 pH	s23_22/Q2(b)(ii) m24_22/Q2(a) w25_22/Q2(c) w25_24/Q1(d)(ii)
-6.41	white solid			s22_23/Q2(a)(ii) s23_21/Q3(b) s25_22/Q1(b)(ii)
-6.43	H₃PO₄(aq) + 5HCl(aq)		PCl₅ + 4H₂O 的产物	w20_22/Q3(b)(ii) w21_21/Q3(b)(ii) s22_21/Q3(d)(iii) w22_22/Q2(b) s23_22/Q2(c)(i) s23_23/Q2(c)(iii) s25_22/Q1(b)(i) w25_22/Q2(d)(ii)
-6.44	misty fumes, colourless	fumes,		w20_22/Q3(b)(i) s23_21/Q3(b)
-6.45	solution			s23_21/Q3(b) s25_22/Q1(b)(iii)
-6.46	1–2		PCl₅ 水解的 pH	w20_22/Q3(b)(iii) s22_23/Q2(a)(ii) s23_21/Q3(b) s23_22/Q2(c)(ii) w25_22/Q2(c)
-6.47	pH 随用量改变。白雾在液面上方，白色沉淀或悬浊物在液体里。PCl₅ 固体也可呈淡黄色。	用量改变。		
-6.47	pH 随用量改变。白雾在液面上方，白色沉淀或悬浊物在液体里。PCl₅ 固体也可呈淡黄色。	液体里。		
-6.47	pH 随用量改变。白雾在液面上方，白色沉淀或悬浊物在液体里。PCl₅ 固体也可呈淡黄色。			s23_21/Q3(b) s25_22/Q1(b)(ii)
-6.49	NaCl and MgCl₂   ·   dissociation			s16_22/Q2(d)(ii) s18_21/Q3(c)(ii) s22_23/Q2(a)(ii) w22_22/Q2(b)
-6.50	Water separates and hydrates the ions in the ionic lattice.			
-6.51	Na⁺ and Cl⁻ do not hydrolyse appreciably, so the solution is neutral.	appreciably,		s18_21/Q3(c)(ii) s22_23/Q2(a)(ii) w22_22/Q2(b)
-6.51	Na⁺ and Cl⁻ do not hydrolyse appreciably, so the solution is neutral.			s22_23/Q2(a)(ii) w22_21/Q3(a)(iii) m24_22/Q2(a) w25_22/Q2(c)
-6.52	Hydrated Mg²⁺ undergoes slight hydrolysis, so the solution can be slightly acidic.	hydrolysis,		w17_21/Q2(b)(i)
-6.52	Hydrated Mg²⁺ undergoes slight hydrolysis, so the solution can be slightly acidic.			s23_21/Q3(b)
-6.53	AlCl₃   ·   hydrolysis of the hydrated aluminium ion			s16_22/Q2(d)(ii) m21_22/Q2(e)(ii) s23_23/Q2(c)(iv)
-6.54	Al³⁺ is smaller and more highly charged than Mg²⁺. It has a higher charge density.	Mg²⁺.		s24_22/Q1(a) s24_22/Q1(b) s25_23/Q2(c)(ii)
-6.54	Al³⁺ is smaller and more highly charged than Mg²⁺. It has a higher charge density.			
-6.55	It attracts electron density from the oxygen atoms of the surrounding water molecules.			
-6.56	This weakens the O–H bonds, so a proton is released.	bonds,		
-6.56	This weakens the O–H bonds, so a proton is released.			s16_22/Q2(d)(ii)
-6.57	[Al(H₂O)₆]³⁺(aq) ⇌ [Al(H₂O)₅(OH)]²⁺(aq) + H⁺(aq)		六水合铝离子或其水解式获准，单列可逆符号未单独计分	s16_22/Q2(d)(ii)
-6.58	SiCl₄ and PCl₅   ·   hydrolysis of covalent chlorides			w17_21/Q2(b)(ii) s19_22/Q3(a)(ii) w19_22/Q3(a)(ii) s22_21/Q3(d)(iii) s22_23/Q2(a)(ii) m24_22/Q2(c)(ii)
-6.59	These covalent chlorides react vigorously with water, producing hydrogen chloride.	water,		w22_21/Q3(a)(ii)
-6.59	These covalent chlorides react vigorously with water, producing hydrogen chloride.			s16_22/Q2(d)(ii) w17_21/Q2(b)(ii) s18_21/Q3(c)(ii) s19_22/Q3(a)(i) w20_22/Q3(b)(ii) w21_21/Q3(b)(ii) m22_22/Q3(b)(i) s22_21/Q3(d)(iii) w22_22/Q2(b) s23_22/Q2(b)(i) s23_22/Q2(c)(i) s23_23/Q2(c)(iii) w23_22/Q1(b)(iv) s25_22/Q1(b)(i) w25_22/Q2(d)(ii)
-6.60	HCl dissolves and ionises in water to give a strongly acidic solution.			s23_23/Q2(c)(v)
-6.62	HCl 气体本身无色，遇湿空气中的水形成盐酸小液滴，看到的是白雾。SiCl₄ 水解还会生成不溶的	本身无色，		
-6.62	HCl 气体本身无色，遇湿空气中的水形成盐酸小液滴，看到的是白雾。SiCl₄ 水解还会生成不溶的	小液滴，		
-6.62	HCl 气体本身无色，遇湿空气中的水形成盐酸小液滴，看到的是白雾。SiCl₄ 水解还会生成不溶的	白雾。		w17_21/Q2(b)(ii) w23_22/Q1(b)(iv)
-6.63	SiO₂。PCl₅ 完全水解生成的两种酸都留在溶液中。	SiO₂。		w17_21/Q2(b)(ii) s19_22/Q3(a)(i) s21_23/Q3(a)(ii) s25_22/Q1(b)(iii)
-6.63	SiO₂。PCl₅ 完全水解生成的两种酸都留在溶液中。			w22_22/Q2(b) s25_22/Q1(b)(iii)
-7.8	The electronegativity difference between Na and Cl is larger than that between Si and Cl.			s15_21/Q1(d)(ii) s19_22/Q3(a)(iv)
-7.9	NaCl has a giant ionic lattice. SiCl₄ consists of discrete covalent molecules.	lattice.		s15_21/Q1(d)(ii) w17_22/Q1(b)(i) s18_21/Q3(c)(iii) s19_22/Q3(a)(iii) w22_21/Q3(a)(i) w22_22/Q2(a) s23_22/Q1(a)(i) m24_22/Q2(a)
-7.9	NaCl has a giant ionic lattice. SiCl₄ consists of discrete covalent molecules.			s15_21/Q1(d)(ii) w17_21/Q2(b)(ii) w17_22/Q1(b)(i) s18_21/Q3(c)(iii) s19_22/Q3(a)(iii) w22_22/Q2(a) s23_21/Q3(a) m24_22/Q2(a) w24_21/Q3(e)(iii) w25_22/Q2(c) w25_24/Q1(d)(i)
-7.14	molten			w20_21/Q2(e)(i) m24_22/Q1(b)(ii) s25_21/Q1(a)(iii) w25_24/Q1(d)(i)
-7.15	Ions are fixed in the solid but mobile in the melt.			w20_21/Q2(e)(i) m24_22/Q1(b)(ii) s25_21/Q1(a)(iii) w25_24/Q1(d)(i)
-7.16	NaCl, MgO			s15_21/Q1(d)(ii) s15_23/Q2(c) w19_21/Q2(a) s23_22/Q1(a)(i) s25_22/Q1(d)(i)
-7.18	not conduct			m17_22/Q1(c)(ii) w19_22/Q1(b)(ii)
-7.19	Many strong covalent bonds must be broken.			w16_22/Q3(b)(iv) w18_22/Q2(c)(ii) w19_21/Q2(b)(i) w19_22/Q1(b)(ii) w23_22/Q1(a)(ii) s24_22/Q1(d)(i) w24_21/Q3(e)(iii) w25_22/Q2(b)
-7.20	There are no mobile charges.			w19_22/Q1(b)(ii) s25_22/Q1(a)(iii)
-7.21	SiO₂			s18_23/Q1(b)(ii) w19_21/Q2(a) w19_21/Q2(b)(i) w20_22/Q2(f) w24_21/Q3(e)(iii) s25_22/Q1(d)(i)
-7.23	conduct		低熔点提示简单分子结构。SiCl₄ 无载流子见 w25_24	s15_21/Q1(c)(ii) m20_22/Q2(b)(ii) m22_22/Q2(c)(i) w22_21/Q3(d)(i) w22_22/Q2(f)(ii) w23_21/Q1(d)(i) m25_22/Q1(a)(iv) w25_24/Q1(d)(i)
-7.24	Weak forces between molecules. No mobile ions	molecules.		w15_21/Q1(c)(i) w17_22/Q1(b)(i) s18_23/Q1(b)(ii) s19_21/Q2(c) w19_21/Q2(b)(i) w23_21/Q1(d)(i) w24_21/Q3(e)(iii) m25_22/Q1(a)(iv)
-7.25	or delocalised electrons.			w25_24/Q1(d)(i)
-7.26	SiCl₄			s15_21/Q1(d)(ii) w17_21/Q2(b)(ii) w17_22/Q1(b)(i) s18_21/Q3(c)(iii) s19_22/Q3(a)(iii) w22_22/Q2(a) s23_21/Q3(a) m24_22/Q2(a) w24_21/Q3(e)(iii) w25_22/Q2(c) w25_24/Q1(d)(i)
-7.28	SiCl₄ 形成的酸性溶液能导电，载流的是反应产生的离子。判断原物质时看纯液体。	离子。		
-7.28	SiCl₄ 形成的酸性溶液能导电，载流的是反应产生的离子。判断原物质时看纯液体。			
-7.30	Small, highly charged Al³⁺ strongly polarises Cl⁻, giving substantial covalent character.	Cl⁻,		
-7.30	Small, highly charged Al³⁺ strongly polarises Cl⁻, giving substantial covalent character.			
-7.40	to an electron-deficient Al atom.			w20_21/Q3(a)(i) m21_22/Q2(e)(i) w22_22/Q2(c)(i)
-7.41	Each Al is tetrahedrally coordinated.			
-7.42	4 terminal Cl × 3 lone pairs			w22_22/Q2(c)(i)
-7.43	2 bridging Cl × 2 lone pairs			w22_22/Q2(c)(i)
-7.44	Al₂Cl₆ has six ordinary covalent bonds, two coordinate bonds and 4 × 3 + 2 × 2 = 16 lone pairs.	bonds,		w20_21/Q3(a)(i) m21_22/Q2(e)(i) w22_22/Q2(c)(i)
-7.44	Al₂Cl₆ has six ordinary covalent bonds, two coordinate bonds and 4 × 3 + 2 × 2 = 16 lone pairs.	coordinate bonds		w20_21/Q3(a)(i) m21_22/Q2(e)(i) w22_22/Q2(c)(i)
-7.44	Al₂Cl₆ has six ordinary covalent bonds, two coordinate bonds and 4 × 3 + 2 × 2 = 16 lone pairs.		点叉图考各原子上的非成键电子，未找到要求给出总数 16 的评分项。	
-7.45	点叉图中，普通键的两个电子由 Al 和 Cl 各提供一个。配位键的两个电子都由桥上的 Cl 提供。	各提供一个。		w22_22/Q2(c)(i)
-7.45	点叉图中，普通键的两个电子由 Al 和 Cl 各提供一个。配位键的两个电子都由桥上的 Cl 提供。			w22_22/Q2(c)(i)
-7.46	固态无水 AlCl₃ 为层状晶格。升华后的蒸气中有 Al₂Cl₆，升至更高温度可解离成平面三角形的 AlCl₃。	层状晶格。		
-7.46	固态无水 AlCl₃ 为层状晶格。升华后的蒸气中有 Al₂Cl₆，升至更高温度可解离成平面三角形的 AlCl₃。	Al₂Cl₆，		w15_21/Q1(c)(iv)
-7.46	固态无水 AlCl₃ 为层状晶格。升华后的蒸气中有 Al₂Cl₆，升至更高温度可解离成平面三角形的 AlCl₃。		高温单体键角 120°	w20_21/Q3(a)(ii)
-7.47	Liquid PCl₅ is described as simple molecular, with covalent P–Cl bonds.			w20_22/Q3(a)(ii) w22_22/Q2(a) w25_22/Q2(c)
-7.48	气态 PCl₅ 为三角双锥。固态若给出 [PCl₄]⁺ 和 [PCl₆]⁻，两种离子分别为四面体和八面体。	三角双锥。		m24_22/Q2(c)(i) m25_22/Q1(b)(ii)
-7.48	气态 PCl₅ 为三角双锥。固态若给出 [PCl₄]⁺ 和 [PCl₆]⁻，两种离子分别为四面体和八面体。	四面体		
-7.48	气态 PCl₅ 为三角双锥。固态若给出 [PCl₄]⁺ 和 [PCl₆]⁻，两种离子分别为四面体和八面体。			m24_22/Q2(c)(i)
-7.56	Elements in the same group have similar outer-shell electronic configurations.			
-7.57	Ga forms Ga₂O₃. Like Al₂O₃, it reacts with both acids and strong bases.	Ga₂O₃.		s16_21/Q2(b)(i) s16_21/Q2(b)(ii) s20_21/Q1(c)(i) s20_23/Q1(c)(i)
-7.57	Ga forms Ga₂O₃. Like Al₂O₃, it reacts with both acids and strong bases.			s16_21/Q2(b)(i) s16_21/Q2(b)(ii) s20_21/Q1(c)(ii) s20_22/Q1(e)(i) s20_22/Q1(e)(ii) s20_23/Q1(c)(iii)
-7.58	Ga₂O₃ + 2NaOH + 3H₂O → 2Na[Ga(OH)₄]			s16_21/Q2(b)(ii) s20_22/Q1(e)(ii)
-7.59	由化学式推价态，再看物性。第三周期熔点最高且为半导体的是 Si，导电性最强且氧化物两性的是 Al。	半导体		
-7.59	由化学式推价态，再看物性。第三周期熔点最高且为半导体的是 Si，导电性最强且氧化物两性的是 Al。	的是 Si，	熔点最高	w18_22/Q2(c)(i) w18_22/Q2(c)(ii) w21_22/Q2(b) s22_23/Q2(a)(i) w22_21/Q3(a)(iv)
-7.59	由化学式推价态，再看物性。第三周期熔点最高且为半导体的是 Si，导电性最强且氧化物两性的是 Al。	导电性最强		
-7.59	由化学式推价态，再看物性。第三周期熔点最高且为半导体的是 Si，导电性最强且氧化物两性的是 Al。			s15_22/Q1(d)(i) w15_22/Q3(b)(i) w19_21/Q2(b)(ii) w19_22/Q2(a) s25_22/Q1(c)(ii)
+位置	原行	标到	说明	支持小题	起始偏移	作答文字	资料页	主依据
+1.9	number.		课本用各周期元素物理和化学性质重复出现的规律定义周期性。		0	Periodicity · The regular repetition of properties as elements are arranged in order of increasing atomic number.	B228 B651	课本
+1.10	同族元素的最外层电子排布相似。每逢新的一周期，电子开始填入更外一层，半径又增大。				15	每逢新的一周期，电子开始填入更外一层，半径又增大。	S1k2 B229	SME
+1.27	Atomic radius decreases across the period.			w23_22/Q1(a)(i)	0	Atomic radius decreases across the period.	B229	MS
+1.28	Ionic radius decreases from Na⁺ to Al³⁺, increases sharply to P³⁻, then decreases to Cl⁻.	Al³⁺,		w16_22/Q3(b)(i) w16_22/Q3(b)(ii) s24_22/Q1(b)	0	Ionic radius decreases from Na⁺ to Al³⁺,		MS
+1.28	Ionic radius decreases from Na⁺ to Al³⁺, increases sharply to P³⁻, then decreases to Cl⁻.	P³⁻,		w25_21/Q2(a)(ii)	40	increases sharply to P³⁻,		MS
+1.28	Ionic radius decreases from Na⁺ to Al³⁺, increases sharply to P³⁻, then decreases to Cl⁻.			w23_21/Q1(b)(ii)	66	then decreases to Cl⁻.		MS
+1.30	Nuclear charge increases.			s15_23/Q1(b)(ii) m16_22/Q1(a)(i) s16_21/Q1(c)(ii) s16_22/Q1(b)(ii) w16_22/Q3(a)(i) m17_22/Q1(a)(ii) w17_21/Q2(a)(i) m18_22/Q1(b) s18_21/Q3(a)(i) w19_22/Q1(a)(iii) m21_22/Q2(b)(ii) w21_22/Q2(a)(ii) w21_22/Q2(a)(v) m22_22/Q1(b)(i) s23_22/Q1(b)(ii) w23_21/Q1(b)(ii) s24_22/Q1(b) s25_23/Q1(b)(iii) w25_21/Q2(a)(i)	0	Nuclear charge increases.	B229	MS
+1.31	The number of occupied electron shells stays the same and shielding is similar.	same		s15_23/Q1(b)(ii) m16_22/Q1(a)(i) s16_21/Q1(c)(ii) s16_22/Q1(b)(ii) w16_22/Q3(a)(i) m17_22/Q1(a)(ii) w17_21/Q2(a)(i) m18_22/Q1(b) s18_21/Q3(a)(i)	0	The number of occupied electron shells stays the same	B229	MS
+1.31	The number of occupied electron shells stays the same and shielding is similar.			s15_23/Q1(b)(ii) m16_22/Q1(a)(i) s16_21/Q1(c)(ii) s16_22/Q1(b)(ii) w16_22/Q3(a)(i) m17_22/Q1(a)(ii) w17_21/Q2(a)(i) s18_21/Q3(a)(i) w19_22/Q1(a)(iii) m21_22/Q2(b)(ii) w21_22/Q2(a)(ii) m22_22/Q1(b)(i) s23_22/Q1(b)(ii) w23_21/Q1(b)(ii) s24_22/Q1(b) w25_21/Q2(a)(i)	53	and shielding is similar.	B229	MS
+1.32	The nucleus attracts the outer electrons more strongly.			m16_22/Q1(a)(i) s16_21/Q1(c)(ii) s16_22/Q1(b)(ii) w16_22/Q3(a)(i) m17_22/Q1(a)(ii) w17_21/Q2(a)(i) m18_22/Q1(b) s18_21/Q3(a)(i) w19_22/Q1(a)(iii) m21_22/Q2(b)(ii) w21_22/Q2(a)(ii) w21_22/Q2(a)(v) m22_22/Q1(b)(i) s23_22/Q1(b)(ii) w23_21/Q1(b)(ii) s24_22/Q1(b) w25_21/Q2(a)(i)	0	The nucleus attracts the outer electrons more strongly.	B229	MS
+1.46	Al³⁺ 失去了整个第三层，P³⁻ 却有完整的第三层。两组各自等电子，跨组时要先数电子层。Si 通常形	第三层，		s18_21/Q3(a)(ii) w25_21/Q2(a)(ii)	0	Al³⁺ 失去了整个第三层，		MS
+1.46	Al³⁺ 失去了整个第三层，P³⁻ 却有完整的第三层。两组各自等电子，跨组时要先数电子层。Si 通常形	完整的第三层。		w25_21/Q2(a)(ii)	14	P³⁻ 却有完整的第三层。		MS
+1.49	Mg²⁺ is smaller than Mg because the atom loses its entire outer shell.			w16_21/Q3(a)(ii) s18_21/Q3(a)(ii)	0	Mg²⁺ is smaller than Mg because the atom loses its entire outer shell.	S1k3	MS
+1.50	S²⁻ is larger than S because two extra electrons increase repulsion within the same shell.			s18_21/Q3(a)(iii)	0	S²⁻ is larger than S because two extra electrons increase repulsion within the same shell.	S1k3	MS
+1.51	The nuclear charge is unchanged in each case.				0	The nuclear charge is unchanged in each case.	S1k3	SME
+2.36	It rises from Na to a maximum at Si, falls sharply at P, rises at S, then falls to Ar.	Si,	只在图上描点的小问不计为描述趋势的 MS。	w18_22/Q2(c)(ii)	0	Melting point · rises from Na to a maximum at Si	B231 S9f6	MS
+2.36	It rises from Na to a maximum at Si, falls sharply at P, rises at S, then falls to Ar.	P,	只在图上描点的小问不计为描述趋势的 MS。		36	Melting point · falls sharply at P	B231 S9f6	课本
+2.36	It rises from Na to a maximum at Si, falls sharply at P, rises at S, then falls to Ar.	S,	只在图上描点的小问不计为描述趋势的 MS。	w16_22/Q3(b)(iii)	56	Melting point · rises at S	B231 S9f6	MS
+2.36	It rises from Na to a maximum at Si, falls sharply at P, rises at S, then falls to Ar.		只在图上描点的小问不计为描述趋势的 MS。	w16_22/Q3(b)(iii)	68	Melting point · then falls to Ar	B231 S9f6	MS
+2.38	Each atom contributes more delocalised electrons, from one in Na to three in Al.	electrons,		m16_22/Q1(a)(iv) w16_22/Q3(b)(i) m23_22/Q2(a)(ii)	0	Each atom contributes more delocalised electrons,		MS
+2.39	The positive ions have a higher charge and a smaller radius.	charge		w16_22/Q3(b)(i)	0	The positive ions have a higher charge		MS
+2.39	The positive ions have a higher charge and a smaller radius.			w16_22/Q3(b)(i) w16_22/Q3(b)(ii) s24_22/Q1(b)	38	and a smaller radius.		MS
+2.40	The electrostatic attraction between positive ions and delocalised electrons is stronger.			w16_22/Q3(b)(i) w18_22/Q2(c)(ii)	0	The electrostatic attraction between positive ions and delocalised electrons is stronger.		MS
+2.41	More energy is needed to overcome the stronger metallic bonds.			w16_22/Q3(b)(i) s22_22/Q1(a) s22_23/Q1(f)(ii)	0	More energy is needed to overcome the stronger metallic bonds.		MS
+2.42	From Mg to Al the ionic radius decreases less than from Na to Mg, so the melting point rises less.			w16_22/Q3(b)(ii)	0	From Mg to Al the ionic radius decreases less than from Na to Mg, so the melting point rises less.		MS
+2.45	Much energy is required to break many strong covalent bonds.			w16_22/Q3(b)(iv) w18_22/Q2(c)(ii) w23_22/Q1(a)(ii) s24_22/Q1(d)(i) w25_22/Q2(b)	0	Much energy is required to break many strong covalent bonds.		MS
+2.46	White phosphorus consists of P₄ molecules. Only weak intermolecular forces are overcome.			w18_22/Q2(c)(ii) w21_21/Q3(a)(i) w25_22/Q2(b)	42	Only weak intermolecular forces are overcome.		MS
+2.49	Fewer electrons give weaker instantaneous dipole–induced dipole forces.			w16_22/Q3(b)(iii) s17_23/Q2(a)(ii) w17_22/Q1(b)(ii) w17_22/Q3(b)(i) s18_23/Q3(a)(ii) s19_22/Q2(a) w19_21/Q1(b) w20_21/Q4(a)(i) s23_22/Q1(a)(iii) s24_21/Q1(b) w24_22/Q2(c)(i)	0	Fewer electrons give weaker instantaneous dipole–induced dipole forces.		MS
+2.50	Less energy is needed to overcome these forces, so the melting point decreases.	forces,		w15_21/Q1(c)(i) w23_22/Q1(a)(ii) w24_21/Q3(e)(iii)	0	Less energy is needed to overcome these forces,		MS
+2.50	Less energy is needed to overcome these forces, so the melting point decreases.			w16_22/Q3(b)(iii) w17_22/Q3(b)(i) w18_22/Q2(c)(ii) s23_22/Q1(a)(iii) w23_22/Q1(a)(ii)	47	so the melting point decreases.		MS
+2.52	熔化 S₈ 时只克服分子间作用力，环内 S–S 键保留。Ar 的粒子是单个原子。	作用力，		w23_22/Q1(a)(ii) w25_22/Q2(b)	0	熔化 S₈ 时只克服分子间作用力，		MS
+2.54	Conductivity increases from Na to Al as the number of delocalised electrons per atom increases.	Al	只说离域电子数目变化不等于直接给电导率变化这句话评分。		0	Conductivity increases from Na to Al	S9f6 B231	SME
+2.54	Conductivity increases from Na to Al as the number of delocalised electrons per atom increases.			m16_22/Q1(a)(iv) m23_22/Q2(a)(ii) s25_24/Q1(b)	36	as the number of delocalised electrons per atom increases.		MS
+2.55	These electrons are free to move through the metal lattice and carry charge.			m16_22/Q1(a)(iii) w24_21/Q3(a)(iii) s25_21/Q1(a)(ii) s25_24/Q1(b)	0	These electrons are free to move through the metal lattice and carry charge.		MS
+2.56	Si is a semiconductor with very few mobile charge carriers at room temperature.		以课本对硅是半导体的说明为准。		0	Si is a semiconductor with very few mobile charge carriers at room temperature.	B231	课本
+2.57	P₄, S₈, Cl₂ and Ar have no mobile ions or delocalised electrons.			s25_24/Q1(b) w25_22/Q2(a)(ii)	0	P₄, S₈, Cl₂ and Ar have no mobile ions or delocalised electrons.		MS
+3.25	White phosphorus ignites readily in air. Silicon needs strong heating to react with oxygen.	air.	课本写磷与氧气剧烈反应。旧稿还限定白磷容易在空气中着火，三类材料中未找到这一整句的直接依据。		0	White phosphorus ignites readily in air.	自拟 B235	自拟
+3.25	White phosphorus ignites readily in air. Silicon needs strong heating to react with oxygen.				40	Silicon needs strong heating to react with oxygen.	S9g1	SME
+3.26	Heating in chlorine   ·   The yellow-green colour fades as Cl₂ is used up.			s15_21/Q1(d)(i) m17_22/Q1(b)(ii) w19_22/Q3(a)(i) m25_22/Q1(b)(i)	0	Heating in chlorine   ·   The yellow-green colour fades as Cl₂ is used up.		MS
+3.42	Sodium floats, melts into a ball, fizzes and disappears, leaving a colourless solution.	floats,			0	Sodium in cold water · floats	B235 S9g2	课本
+3.42	Sodium floats, melts into a ball, fizzes and disappears, leaving a colourless solution.	ball,			14	Sodium in cold water · melts into a ball	B235 S9g2	课本
+3.42	Sodium floats, melts into a ball, fizzes and disappears, leaving a colourless solution.	fizzes		s25_21/Q1(b)(iii)	33	Sodium in cold water · fizzes		MS
+3.42	Sodium floats, melts into a ball, fizzes and disappears, leaving a colourless solution.	disappears,		s25_21/Q1(b)(iii)	40	Sodium in cold water · disappears		MS
+3.42	Sodium floats, melts into a ball, fizzes and disappears, leaving a colourless solution.			s25_21/Q1(b)(iii)	56	Sodium in cold water · leaves a colourless solution		MS
+3.47	The maximum oxidation number rises by one per element, from +1 to +6 in the oxides of Na to S		所计的是递增趋势或外层电子数变化。单独填写数值的表格不计。	w20_22/Q2(b) w24_22/Q2(a)(iii)	0	The maximum oxidation number rises by one per element, from +1 to +6 in the oxides of Na to S	S9g4	MS
+3.48	and from +1 to +5 in the chlorides of Na to P.		所计的是递增趋势或外层电子数变化。单独填写数值的表格不计。	s16_22/Q2(d)(i) s18_21/Q3(c)(i)	0	Maximum oxidation number · increases from +1 to +5 in the chlorides of Na to P.	S9g4	MS
+3.49	Each successive atom has one more outer-shell electron available for bonding.		所计的是递增趋势或外层电子数变化。单独填写数值的表格不计。	s16_22/Q2(d)(i) s18_21/Q3(c)(i) w20_22/Q2(b) s23_22/Q2(a)(ii) s23_23/Q2(c)(ii) s24_23/Q1(b)(ii) w24_22/Q2(a)(iii) s25_21/Q1(c)	0	Each successive atom has one more outer-shell electron available for bonding.	S9g4	MS
+4.26	Electronegativity increases across the period.				0	Electronegativity increases across the period.	S9c1	SME
+4.27	The difference in electronegativity between the element and oxygen decreases.				0	The difference in electronegativity between the element and oxygen decreases.	B239 S9a3	课本
+4.28	Bonding changes from predominantly ionic to covalent.			s15_22/Q1(d)(i) w15_22/Q3(b)(ii)	0	Bonding changes from predominantly ionic to covalent.	B239 S9a3	MS
+4.29	In basic ionic oxides, oxide ions accept protons.     O²⁻ + 2H⁺ → H₂O	protons.			0	In basic ionic oxides, oxide ions accept protons.	B239 S9a3	课本
+4.30	The molecular oxides of phosphorus and sulfur react with water to form acids.			w19_22/Q1(c)(ii) w20_21/Q2(a)(ii) s23_21/Q5(b)(ii) s24_23/Q2(d)(i) s25_23/Q4(a)(v)	0	The molecular oxides of phosphorus and sulfur react with water to form acids.	B239 S9a3	MS
+4.37	solid disappears, solution gets hot	disappears,		w19_21/Q2(b)(iii) s25_21/Q1(b)(iii)	0	Na₂O and water · solid disappears		MS
+4.37	solid disappears, solution gets hot			w19_21/Q2(b)(iii)	17	Na₂O and water · solution gets hot		MS
+4.47	vigorous, solid disappears,	vigorous,		w20_21/Q2(a)(ii)	0	P₄O₁₀ and water · vigorous		MS
+4.47	vigorous, solid disappears,			w20_21/Q2(a)(ii)	9	P₄O₁₀ and water · solid disappears		MS
+4.51	colourless gas dissolves			w19_22/Q1(c)(ii) s25_23/Q4(a)(v)	14	SO₂ in water · dissolves		MS
+4.54	very exothermic, acid mist	exothermic,		s15_22/Q2(c)(i)	0	SO₃ and water · very exothermic		MS
+4.54	very exothermic, acid mist			s15_22/Q2(c)(i)	16	SO₃ and water · acid mist		MS
+4.58	Mg(OH)₂ is only sparingly soluble in water.		课本同页说明 Mg(OH)₂ 微溶使 OH⁻ 浓度低于 NaOH 溶液。这里比较的是这两种氢氧化物对应的氧化物。	s15_23/Q2(a)(iii) w17_21/Q2(b)(i) s18_22/Q1(a)(ii) m23_22/Q2(c)	0	Mg(OH)₂ is only sparingly soluble in water.	B236 S9g7	MS
+4.59	The concentration of OH⁻ ions is lower than in the solution formed from Na₂O.		课本说明 Mg(OH)₂ 微溶使 OH⁻ 浓度低于 NaOH 溶液，讲义将此规律用于氧化物与水的反应。		0	The concentration of OH⁻ ions is lower than in the solution formed from Na₂O.	B236 S10c1	课本
+4.61	Al₂O₃ 和 SiO₂ 都不溶，也不与水反应。问水的 pH 有何变化，答 no change。问所得溶液的 pH，说	都不溶，		s23_23/Q2(a)(i) w25_21/Q2(b)(ii)	0	Al₂O₃ 和 SiO₂ 都不溶，		MS
+4.61	Al₂O₃ 和 SiO₂ 都不溶，也不与水反应。问水的 pH 有何变化，答 no change。问所得溶液的 pH，说	不与水反应。		s23_23/Q2(a)(i)	17	也不与水反应。		MS
+5.9	An amphoteric substance can react with both acids and bases.			w19_21/Q2(b)(ii) w19_22/Q2(b)(i) m20_22/Q1(e)(i) m22_22/Q2(b)(i) s24_22/Q1(f)(i) s25_22/Q1(c)(i)	0	An amphoteric substance can react with both acids and bases.	B237 S9a1	MS
+5.17	The white solids dissolve in excess acid. No gas is evolved.	acid.		s21_22/Q1(g) m25_22/Q2(d)(i)	0	The white solids dissolve in excess acid.		MS
+5.17	The white solids dissolve in excess acid. No gas is evolved.			s21_22/Q1(g)	41	No gas is evolved.		MS
+5.32	A white precipitate forms.		见附录 3 铝离子与 NaOH 一栏的 white precipitate。		0	Al³⁺ with OH⁻ · a white precipitate forms.	B643	课本
+5.33	It dissolves to give a colourless solution.	It dissolves	课本写明 soluble in excess，讲义说明 Al(OH)₃ 的两性。这里标的是沉淀在过量 NaOH 中溶解，附表未单列溶液颜色。		0	Al(OH)₃ in excess NaOH · It dissolves.	B643 S9a4	课本
+6.15	solid dissolves, colourless	dissolves,		s22_23/Q2(a)(ii)	0	NaCl in water · solid dissolves		MS
+6.21	solid dissolves, no misty	dissolves,			0	MgCl₂ in water · solid dissolves	S9e1 B240	SME
+6.22	fumes			s23_21/Q3(b)	0	MgCl₂ in water · no misty fumes		MS
+6.27	solid disappears, gets hot,	disappears,		m21_22/Q2(e)(ii)	0	AlCl₃ in water · solid disappears		MS
+6.27	solid disappears, gets hot,			m21_22/Q2(e)(ii)	17	AlCl₃ in water · gets hot		MS
+6.29	water			m21_22/Q2(e)(ii)	0	AlCl₃ · misty fumes with little water		MS
+6.37	misty fumes and a white	fumes		w17_21/Q2(b)(ii) w24_21/Q3(e)(ii)	0	SiCl₄ in water · misty fumes		MS
+6.38	precipitate			w17_21/Q2(b)(ii) s25_22/Q1(b)(iii)	0	SiCl₄ in water · white precipitate		MS
+6.44	misty fumes, colourless	fumes,		w20_22/Q3(b)(i) s23_21/Q3(b)	0	PCl₅ in water · misty fumes		MS
+6.45	solution			s23_21/Q3(b) s25_22/Q1(b)(iii)	0	PCl₅ in water · colourless solution		MS
+6.50	Water separates and hydrates the ions in the ionic lattice.				0	Water separates and hydrates the ions in the ionic lattice.	S9e1 B240	SME
+6.51	Na⁺ and Cl⁻ do not hydrolyse appreciably, so the solution is neutral.	appreciably,			0	Na⁺ and Cl⁻ do not hydrolyse appreciably,	S9e1 B240	SME
+6.51	Na⁺ and Cl⁻ do not hydrolyse appreciably, so the solution is neutral.		pH 数据表可用于判断，但只填写数字不计文字解释。		41	so the solution is neutral.	B241 S9e1	课本
+6.52	Hydrated Mg²⁺ undergoes slight hydrolysis, so the solution can be slightly acidic.	hydrolysis,		w17_21/Q2(b)(i)	0	Hydrated Mg²⁺ undergoes slight hydrolysis,		MS
+6.52	Hydrated Mg²⁺ undergoes slight hydrolysis, so the solution can be slightly acidic.		表列 pH 6.5。弱酸性来自轻微水解。只给数值的表格不计说明题。		42	so the solution can be slightly acidic.	S9e1	SME
+6.54	Al³⁺ is smaller and more highly charged than Mg²⁺. It has a higher charge density.	Mg²⁺.	课本直接指出 Al³⁺ 半径小、电荷高。电荷密度表述合并这两个性质。	s24_22/Q1(b) s25_23/Q2(c)(ii)	0	Al³⁺ is smaller and more highly charged than Mg²⁺.	B241	MS
+6.54	Al³⁺ is smaller and more highly charged than Mg²⁺. It has a higher charge density.		电荷密度的通用原因见课本第 389 页，离子大小与电荷见第 241 页。		50	It has a higher charge density.	B389 B241	课本
+6.55	It attracts electron density from the oxygen atoms of the surrounding water molecules.		三类材料中查到小而高电荷的 Al³⁺ 使配位水失去质子。电子密度变化和 O–H 键削弱是旧稿补充机理，未找到这一步的直接文字。		0	It attracts electron density from the oxygen atoms of the surrounding water molecules.	自拟 B241 S9e3	自拟
+6.56	This weakens the O–H bonds, so a proton is released.	bonds,	三类材料中查到小而高电荷的 Al³⁺ 使配位水失去质子。电子密度变化和 O–H 键削弱是旧稿补充机理，未找到这一步的直接文字。		0	Hydrated Al³⁺ · This weakens the O–H bonds.	自拟 B241 S9e3	自拟
+6.56	This weakens the O–H bonds, so a proton is released.				27	so a proton is released.	S9e3 B241	SME
+6.59	These covalent chlorides react vigorously with water, producing hydrogen chloride.	water,			0	These covalent chlorides react vigorously with water,	B241 S9d2	课本
+6.59	These covalent chlorides react vigorously with water, producing hydrogen chloride.			w17_21/Q2(b)(ii)	53	producing hydrogen chloride.	B241	MS
+6.60	HCl dissolves and ionises in water to give a strongly acidic solution.			s23_23/Q2(c)(v)	0	HCl dissolves and ionises in water to give a strongly acidic solution.	B241	MS
+6.62	HCl 气体本身无色，遇湿空气中的水形成盐酸小液滴，看到的是白雾。SiCl₄ 水解还会生成不溶的	白雾。		w17_21/Q2(b)(ii) m21_22/Q2(e)(ii) w24_21/Q3(e)(ii) w20_22/Q3(b)(i) s23_21/Q3(b)	26	氯化物水解 · 看到的是白雾。		MS
+7.8	The electronegativity difference between Na and Cl is larger than that between Si and Cl.			s15_21/Q1(d)(ii) s19_22/Q3(a)(iv)	0	The electronegativity difference between Na and Cl is larger than that between Si and Cl.		MS
+7.15	Ions are fixed in the solid but mobile in the melt.			w20_21/Q2(e)(i) s25_21/Q1(a)(iii) w25_24/Q1(d)(i)	0	Ions are fixed in the solid but mobile in the melt.		MS
+7.19	Many strong covalent bonds must be broken.			w16_22/Q3(b)(iv) w18_22/Q2(c)(ii) w19_21/Q2(b)(i) w19_22/Q1(b)(ii) w23_22/Q1(a)(ii) s24_22/Q1(d)(i) w24_21/Q3(e)(iii) w25_22/Q2(b)	0	Many strong covalent bonds must be broken.		MS
+7.20	There are no mobile charges.			w19_22/Q1(b)(ii) s25_22/Q1(a)(iii)	0	There are no mobile charges.		MS
+7.24	Weak forces between molecules. No mobile ions	molecules.		w15_21/Q1(c)(i) w17_22/Q1(b)(i) s18_23/Q1(b)(ii) s19_21/Q2(c) w19_21/Q2(b)(i) w23_21/Q1(d)(i) w24_21/Q3(e)(iii) m25_22/Q1(a)(iv)	0	Weak forces between molecules.		MS
+7.25	or delocalised electrons.			w25_24/Q1(d)(i)	0	No mobile ions or delocalised electrons.		MS
+7.28	SiCl₄ 形成的酸性溶液能导电，载流的是反应产生的离子。判断原物质时看纯液体。	离子。	第 241 页说明 SiCl₄ 水解生成盐酸，第 101 页指出盐酸导电，第 100 页解释溶液中的离子导电。		0	SiCl₄ 形成的酸性溶液能导电，载流的是反应产生的离子。	B241 B101 B100	课本
+7.30	Small, highly charged Al³⁺ strongly polarises Cl⁻, giving substantial covalent character.	Cl⁻,	课本第 389–390 页讲小而电荷高的阳离子使阴离子电子云变形、增强共价性。这里应用于铝离子和氯离子，不扩展 AS 考纲。		0	Small, highly charged Al³⁺ strongly polarises Cl⁻,	B390 B389 B240	课本
+7.30	Small, highly charged Al³⁺ strongly polarises Cl⁻, giving substantial covalent character.		课本第 389–390 页讲小而电荷高的阳离子使阴离子电子云变形、增强共价性。这里应用于铝离子和氯离子，不扩展 AS 考纲。		50	giving substantial covalent character.	B390 B389 B240	课本
