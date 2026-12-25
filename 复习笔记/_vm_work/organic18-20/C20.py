@@ -73,7 +73,16 @@ zh('两个烯碳之间由双键变单键，原来绕环相连的另外四个碳�
 tag('What changes in the infrared spectrum when CH₂=C(CH₃)COOCH₃ polymerises?')
 point('The C=C absorption disappears because the polymer no longer contains a C=C bond.', '1454','见题给数据表。酯的 C=O 保留。')
 tag('Draw two repeat units of poly(propene).')
-en('–CH₂–CH(CH₃)–CH₂–CH(CH₃)–')
+b=y+27
+for j in range(4):
+    x=214+70*j
+    text_at(x,b+4,'CH' if j%2 else 'CH₂',11.7)
+    ln(x-54 if j==0 else x-56,b,x-14,b)
+    if j%2:
+        ln(x,b-6,x,b-11,teal)
+        text_at(x,b-13,'CH₃',10.8,teal)
+ln(x+14,b,x+54,b)
+adv(36);gap(3)
 point('Optical isomerism is possible if the carbon bearing the methyl group is bonded to four different groups.', '2332','限试题中沿两侧链追踪得到不同基团的碳，不能把每个连甲基的碳直接判为手性碳。')
 zh('问光学异构时，应沿两侧碳链分别追踪。只有左链和右链不同，再加上 H 和 CH₃，才是四个不同的基团。问两个单元须实际画出四个主链碳。')
 end()
@@ -103,8 +112,8 @@ zh('按图中边界，第一组得 CH₂=CCl₂，第二组得 CCl₂=CH₂。�
 section([('CH₂','CH(CH₃)'),('CH₂','C(CH₃)₂'),('CH₂','CH(CH₃)'),('CH₂','CH(CH₃)')])
 zh('第二段可由 CH₂=CHCH₃ 与 CH₂=C(CH₃)₂ 两种单体形成。题图若没划边界，要试两种起点，用题给单体、原子数和整段结构排除错误分法。')
 zh('若截到 –CH₂–CH₂–CCl₂–CCl₂–CH₂–CH₂–，可把首尾看作不完整的单元。从第二个碳起分出 –CH₂–CCl₂– 和 –CCl₂–CH₂–，两组均符合 CH₂=CCl₂。')
-zh('若题图要求判断 cis 或 trans，沿残留双键两端各找出接回主链的键。同侧为 cis，异侧为 trans。')
-zh('若给出的链段仍含 C=C，先圈出残留双键。题给二烯选项时，可把 –CH₂–CH=CH–CH₂– 与 CH₂=CH–CH=CH₂ 对照。不能把残留双键的两端再接成一个新单体。')
+zh('若给出的链段仍含 C=C，先圈出残留双键。题给二烯选项时，可把 –CH₂–CH=CH–CH₂– 与 CH₂=CH–CH=CH₂ 对照。若题目另问顺反，观察残留双键两端接回主链的键，同侧为 cis，异侧为 trans。')
+zh('骨架式计数例，若链段为 –CH₂–CH(COOH)– 的连续重复，每个 –COOH 对应一个单元。数出 8 个羧基时应有 16 个主链碳，另外 8 个羧基碳不在主链上。')
 box('从长链计算单体数','一种单体加聚时没有小分子脱出，单元与单体的 Mᵣ 相同。忽略端基，n ≈ Mᵣ(聚合物) ÷ Mᵣ(单体)。PVC 单元 C₂H₃Cl 的 Mᵣ 为 62.5，若整链 Mᵣ 为 125 000，约含 2000 个单元和 4000 个主链碳。')
 end()
 
@@ -126,7 +135,7 @@ point('Incomplete combustion can produce carbon monoxide, which is toxic.', '127
 point('Burning a chlorine-containing polymer such as PVC can release harmful hydrogen chloride gas.', '1517 B317')
 point('Burning PTFE can release harmful gases such as hydrogen fluoride.', '703','限题给的含氟材料。')
 zh('供氧充足也没有消除含氯材料生成酸性气体的风险。HCl(g) 是 hydrogen chloride，溶于水形成酸。只有 C、H 的聚乙烯不能产生 HCl 或 HF。')
-tag('Why is PTFE useful where chemical resistance is needed?')
+tag('Why is PTFE suitable for coating equipment exposed to chemicals?')
 point('PTFE is chemically inert.', '702')
 h('主链不变时，侧基还能不能反应？')
 en('–CH₂–CH(COOH)–  +  NaOH  →  –CH₂–CH(COONa)–  +  H₂O','–CH₂–CH(COOCH₃)–  +  NaOH  →  –CH₂–CH(COONa)–  +  CH₃OH')

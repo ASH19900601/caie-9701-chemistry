@@ -1,0 +1,236 @@
+[
+ {
+  "773": "m19_22/Q3(d)",
+  "1145": "w20_21/Q3(c)(v)",
+  "1228": "m21_22/Q3(c)",
+  "1316": "s21_22/Q5(b)(v)",
+  "1666": "m23_22/Q4(d)(i)",
+  "2055": "w24_21/Q4(f)(ii)",
+  "2054": "w24_21/Q4(f)(i)",
+  "1381": "w21_21/Q4(b)",
+  "1900": "m24_22/Q4(c)(ii)",
+  "212": "s16_21/Q5(b)(ii)",
+  "1938": "s24_21/Q6(c)(iv)",
+  "1747": "s23_22/Q5(d)(iv)",
+  "1856": "w23_22/Q3(c)(iv)",
+  "2": "s15_21/Q1(b)(i)",
+  "716": "w18_22/Q1(c)(i)",
+  "1165": "w20_22/Q1(c)",
+  "2141": "s25_21/Q2(a)",
+  "2338": "w25_22/Q1(a)(ii)",
+  "58": "s15_23/Q1(c)(i)",
+  "1049": "s20_22/Q1(a)",
+  "1562": "w22_21/Q1(a)(ii)",
+  "1751": "s23_23/Q1(b)(ii)",
+  "2183": "s25_22/Q2(a)(i)",
+  "2339": "w25_22/Q1(a)(iii)",
+  "393": "s17_21/Q1(a)",
+  "756": "m19_22/Q2(a)(i)",
+  "1240": "s21_21/Q1(a)(i)",
+  "1559": "s22_23/Q5(b)(ii)",
+  "2107": "m25_22/Q1(d)(i)",
+  "1667": "m23_22/Q4(d)(ii)",
+  "209": "s16_21/Q4(d)",
+  "421": "s17_21/Q4(b)(ii)",
+  "549": "m18_22/Q2(b)(ii)",
+  "889": "s19_23/Q6(a)(i)",
+  "965": "w19_22/Q4(c)(i)",
+  "1269": "s21_21/Q5(c)(ii)",
+  "1524": "s22_22/Q6(a)",
+  "1586": "w22_21/Q4(a)",
+  "1961": "s24_22/Q4(c)",
+  "2240": "s25_23/Q5(a)(ii)",
+  "704": "w18_21/Q4(a)",
+  "1032": "s20_21/Q5(a)(iii)",
+  "1195": "w20_22/Q4(c)",
+  "1341": "s21_23/Q4(b)",
+  "1484": "s22_21/Q4(b)(i)",
+  "1782": "s23_23/Q5(d)",
+  "770": "m19_22/Q3(a)",
+  "811": "s19_21/Q4(d)(ii)",
+  "1450": "m22_22/Q4(a)(i)",
+  "2129": "m25_22/Q4(a)",
+  "119": "w15_21/Q4(c)(ii)",
+  "54": "s15_22/Q4(b)(ii)",
+  "182": "m16_22/Q5(a)(iii)",
+  "924": "w19_21/Q4(c)(i)",
+  "1000": "m20_22/Q3(a)(iii)",
+  "1043": "s20_21/Q6(d)",
+  "1234": "m21_22/Q4(b)",
+  "1416": "w21_22/Q3(d)(ii)",
+  "1616": "w22_22/Q3(a)(i)",
+  "1872": "m24_22/Q1(d)(iii)",
+  "1936": "s24_21/Q6(c)(ii)",
+  "2052": "w24_21/Q4(d)",
+  "2093": "w24_22/Q4(d)(iii)",
+  "2169": "s25_21/Q6(b)",
+  "53": "s15_22/Q4(b)(i)",
+  "78": "s15_23/Q3(a)(iii)",
+  "1189": "w20_22/Q4(a)(iv)",
+  "1819": "w23_21/Q3(e)(ii)",
+  "2053": "w24_21/Q4(e)",
+  "1158": "w20_21/Q4(c)(vii)",
+  "1192": "w20_22/Q4(b)(ii)",
+  "1418": "w21_22/Q3(e)(i)",
+  "2395": "w25_24/Q3(a)(ii)",
+  "990": "m20_22/Q2(c)(i)",
+  "1280": "s21_22/Q1(a)",
+  "1501": "s22_22/Q2(d)",
+  "1662": "m23_22/Q4(b)(i)",
+  "2123": "m25_22/Q3(c)(iii)",
+  "2383": "w25_24/Q1(c)(i)",
+  "116": "w15_21/Q4(b)(ii)",
+  "665": "s18_23/Q3(c)(i)",
+  "1571": "w22_21/Q2(c)",
+  "1799": "w23_21/Q1(c)",
+  "1879": "m24_22/Q2(b)(iv)",
+  "2032": "w24_21/Q2(c)(iv)",
+  "762": "m19_22/Q2(b)(iii)",
+  "1737": "s23_22/Q4(c)(vi)",
+  "388": "m17_22/Q3(c)(iii)",
+  "1038": "s20_21/Q5(d)(ii)",
+  "1276": "s21_21/Q6(d)(i)",
+  "1399": "w21_22/Q1(g)(i)",
+  "1448": "m22_22/Q3(e)(ii)",
+  "247": "s16_22/Q5(a)(ii)",
+  "894": "s19_23/Q6(b)(iii)",
+  "1480": "s22_21/Q3(d)(i)",
+  "2370": "w25_22/Q4(c)(i)",
+  "777": "m19_22/Q4(b)(iii)",
+  "1933": "s24_21/Q6(b)(i)"
+ },
+ {
+  "S22a3": [
+   "SME_Chem_Notes/22-analytical-techniques/infrared-spectroscopy.pdf",
+   3
+  ],
+  "B360": [
+   "教材/18_p350-366.pdf",
+   11
+  ],
+  "B361": [
+   "教材/18_p350-366.pdf",
+   12
+  ],
+  "S22a4": [
+   "SME_Chem_Notes/22-analytical-techniques/infrared-spectroscopy.pdf",
+   4
+  ],
+  "B42": [
+   "教材/03_p036-073.pdf",
+   7
+  ],
+  "S22c2": [
+   "SME_Chem_Notes/22-analytical-techniques/mass-spectrometry.pdf",
+   2
+  ],
+  "B39": [
+   "教材/03_p036-073.pdf",
+   4
+  ],
+  "B40": [
+   "教材/03_p036-073.pdf",
+   5
+  ],
+  "B43": [
+   "教材/03_p036-073.pdf",
+   8
+  ],
+  "S22d1": [
+   "SME_Chem_Notes/22-analytical-techniques/molecular-ion-peak-and-fragmentation.pdf",
+   1
+  ],
+  "S22d2": [
+   "SME_Chem_Notes/22-analytical-techniques/molecular-ion-peak-and-fragmentation.pdf",
+   2
+  ],
+  "B44": [
+   "教材/03_p036-073.pdf",
+   9
+  ],
+  "S22c1": [
+   "SME_Chem_Notes/22-analytical-techniques/mass-spectrometry.pdf",
+   1
+  ],
+  "S22e1": [
+   "SME_Chem_Notes/22-analytical-techniques/the-m-and-1-and-m-and-2-peaks.pdf",
+   1
+  ],
+  "B45": [
+   "教材/03_p036-073.pdf",
+   10
+  ],
+  "S22e3": [
+   "SME_Chem_Notes/22-analytical-techniques/the-m-and-1-and-m-and-2-peaks.pdf",
+   3
+  ],
+  "B46": [
+   "教材/03_p036-073.pdf",
+   11
+  ],
+  "S22e2": [
+   "SME_Chem_Notes/22-analytical-techniques/the-m-and-1-and-m-and-2-peaks.pdf",
+   2
+  ],
+  "S22e4": [
+   "SME_Chem_Notes/22-analytical-techniques/the-m-and-1-and-m-and-2-peaks.pdf",
+   4
+  ],
+  "S21b7": [
+   "SME_Chem_Notes/21-organic-synthesis/organic-synthesis.pdf",
+   7
+  ],
+  "S21b2": [
+   "SME_Chem_Notes/21-organic-synthesis/organic-synthesis.pdf",
+   2
+  ],
+  "S16d2": [
+   "SME_Chem_Notes/16-hydroxy-compounds/reactions-of-alcohols.pdf",
+   2
+  ],
+  "B338": [
+   "教材/17_p335-349.pdf",
+   4
+  ],
+  "S17e3": [
+   "SME_Chem_Notes/17-carbonyl-compounds/testing-for-carbonyl-compounds.pdf",
+   3
+  ],
+  "S17e2": [
+   "SME_Chem_Notes/17-carbonyl-compounds/testing-for-carbonyl-compounds.pdf",
+   2
+  ],
+  "S17a1": [
+   "SME_Chem_Notes/17-carbonyl-compounds/iodoform-reaction.pdf",
+   1
+  ],
+  "S15c2": [
+   "SME_Chem_Notes/15-halogen-compounds/reactivity-of-halogenoalkanes.pdf",
+   2
+  ],
+  "B341": [
+   "教材/17_p335-349.pdf",
+   7
+  ],
+  "B312": [
+   "教材/15_p303-323.pdf",
+   10
+  ],
+  "S16d3": [
+   "SME_Chem_Notes/16-hydroxy-compounds/reactions-of-alcohols.pdf",
+   3
+  ],
+  "S21b5": [
+   "SME_Chem_Notes/21-organic-synthesis/organic-synthesis.pdf",
+   5
+  ],
+  "S16b3": [
+   "SME_Chem_Notes/16-hydroxy-compounds/classifying-and-testing-for-alcohols.pdf",
+   3
+  ],
+  "B309": [
+   "教材/15_p303-323.pdf",
+   7
+  ]
+ }
+]
