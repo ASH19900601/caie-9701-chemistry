@@ -2,6 +2,7 @@ const $=id=>document.getElementById(id)
 function esc(t){return String(t??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')}
 function rich(s){return esc(s).replace(/ ?MS(\d+)\b/g,' <span class="ms">MS<sup>$1</sup></span>').replace(/(SME|课本)? ?无\s*MS/g,'<span class="ms">$&</span>')}
 const glyphs={
+ label:'M3 4h9l9 9-8 8-10-10z M8 8a1 1 0 1 1-2 0 1 1 0 0 1 2 0',
  network:'M6 7 12 4 19 8 M6 7v9l6 4 7-4V8 M6 7l6 5 7-4 M12 12v8',
  route:'M5 7v9a4 4 0 0 0 8 0V8a4 4 0 1 1 8 0v8m-3-3 3 3 2-3 M2 5a3 3 0 1 0 6 0 3 3 0 1 0-6 0',
  flask:'M9 3h6m-5 0v7L4 19q-1 2 2 2h12q3 0 2-2l-6-9V3M8 14h8',
@@ -22,7 +23,7 @@ const ib=(k,icon,label,on=false)=>btn(k,ico(icon),'icon'+(on?' active':''),label
 const tag=(s,x='')=>'<span class="tag '+x+'">'+esc(s)+'</span>'
 const titles=['','Atomic structure','Atoms, molecules and stoichiometry','Chemical bonding','','','','Equilibria','','','','Group 17','Nitrogen and sulfur','Introduction to organic chemistry','Hydrocarbons','Halogen compounds','Hydroxy compounds','Carbonyl compounds','Carboxylic acids and derivatives','Nitrogen compounds','Polymerisation','Organic synthesis','Analytical techniques']
 const tabs={map:['network','反应网络'],paths:['route','合成路径'],tests:['flask','Chemical tests'],quiz:['quiz','自测']}
-const defaults=()=>({mode:'map',node:'',edge:'',test:'',query:'',topic:'',type:'',reagent:'',ext:false,display:false,panel:'',last:'',big:false,from:'ene',to:'ac',start:'',goal:'',route:0,quiz:[],qi:0,known:0,reveal:false})
+const defaults=()=>({mode:'map',labels:false,locate:false,prevLocate:false,node:'',edge:'',test:'',query:'',topic:'',type:'',reagent:'',ext:false,display:false,panel:'',last:'',big:false,from:'ene',to:'ac',start:'',goal:'',route:0,quiz:[],qi:0,known:0,reveal:false})
 let state=defaults(),saved=[]
 try{saved=JSON.parse(localStorage.getItem('atlas:9701:saved')||'[]').filter(id=>R[id])}catch{}
 let timer
@@ -260,7 +261,7 @@ function controls(){
  document.querySelectorAll('nav button').forEach(el=>{let active=el.dataset.do==='mode:'+state.mode;el.classList.toggle('on',active);el.setAttribute('aria-pressed',active)})
  $('ext').setAttribute('aria-checked',String(state.ext))
  for(let key of ['displayed','condensed']){
-  let active=state.display===(key==='displayed')
+  let active=(state.display&&focusOn()!=='steps')===(key==='displayed')
   $(key).classList.toggle('on',active);$(key).setAttribute('aria-pressed',active)
  }
  const testMode=state.mode==='tests'
@@ -280,14 +281,21 @@ function controls(){
  $('typeBox').hidden=isTests
  let amount=isTests?testMatch().length:matches().length
  $('list').innerHTML=ico('list')+(isTests?'检验清单':'反应清单')+'<span class="count">'+amount+'</span>'
- $('context').textContent=state.mode==='paths'?'示例结构 · 最多 6 步':isTests?'点击物质查看相关检验':state.mode==='quiz'?'先回忆，再核对':state.display?'Displayed formula · 示例结构':state.node?'点击箭头查看条件':state.ext?'全部反应 · 含引申':''
+ const local=focusKind()
+ const shortNote=state.mode==='paths'?'示例结构 · 最多 6 步':isTests?'点击物质查看相关检验':state.mode==='quiz'?'先回忆，再核对':state.display?'Displayed formula · 示例结构':''
+ $('context').innerHTML=local?
+   '<div class="view-switch" role="group" aria-label="局部和全图切换"><button data-do="locate" aria-pressed="'+!state.locate+'" '+(!state.locate?'disabled':'')+'>'+(local==='compound'?'只看相关':local==='steps'?'逐步路线':'单步反应')+'</button><button data-do="locate" aria-pressed="'+state.locate+'" '+(state.locate?'disabled':'')+'>全图位置</button></div>':
+   state.mode==='map'&&!filtered()?'<button class="card-button labels" aria-pressed="'+state.labels+'" data-do="labels">'+ico('label')+(state.labels?'隐藏标签':'显示标签')+'</button>':esc(shortNote)
  let group=(k,v)=>'<span class="'+k+'"><em></em>'+v+'</span>'
  $('legend').innerHTML=state.node&&!isTests&&!state.edge?'<span style="color:#275ee7">'+ico('arrow')+'制备</span><span style="color:#c8427b">'+ico('arrow')+'反应</span>':group('blue','Hydrocarbons / R–X')+group('pink','O-containing')+group('violet','N-containing')
- if(!isTests)$('legend').innerHTML+='<span><b></b>Alcohol 分类</span><span style="color:#b63970">⇌ 可逆</span>'
+ if(focusOn()==='reaction')$('legend').innerHTML='<span>点物质看相关反应</span>'
+ if(focusOn()==='steps')$('legend').innerHTML='<span>逐步路线使用具体简式</span><span>点箭头查条件</span>'
+ else if(state.display)$('legend').innerHTML+='<span class="independent">展开式为各类物质的独立示例</span>'
+ if(!isTests&&!focusOn())$('legend').innerHTML+='<span><b></b>Alcohol 分类</span><span style="color:#b63970">⇌ 可逆</span>'
 }
 function panel(){
  let p=state.panel,k=state.edge
- $('panel').hidden=!p;$('panel').classList.toggle('big',state.big)
+ $('panel').hidden=!p;$('panel').dataset.kind=p;$('panel').classList.toggle('big',state.big)
  if(!p){$('detail').innerHTML='';return}
  let back=(p==='edge'&&state.last)||(p==='tests'&&state.test)
  $('panelhead').innerHTML=(back?ib('back','prev','返回'):'')+'<strong>'+panelLabels[p]+'</strong>'+
@@ -297,15 +305,15 @@ function panel(){
  $('detail').scrollTop=0
 }
 function paint(reset=false){
- const before=[view.clientWidth,view.clientHeight]
+ const prev=layoutKey,before=[view.clientWidth,view.clientHeight]
  controls();graph();panel()
- if(reset||before[0]!==view.clientWidth||before[1]!==view.clientHeight)reframe()
+ if(reset||prev!==layoutKey||before[0]!==view.clientWidth||before[1]!==view.clientHeight)reframe()
 }
 function clean(){
  state.topic=state.type=state.reagent=state.query=''
 }
 function cancel(){
- state.edge=state.test=state.node=state.last=state.panel='';state.big=false
+ state.edge=state.test=state.node=state.last=state.panel='';state.big=state.locate=state.prevLocate=false
 }
 function mode(m){
  if(state.mode==='tests'&&m!=='tests'&&state.reagent&&!rx.some(r=>r.methods.some(x=>reagentOK(x))))state.reagent=''
@@ -318,11 +326,11 @@ function mode(m){
  else if(m!=='map')state.panel=m
  paint()
 }
-function chooseNode(k){
+function chooseNode(k,c=''){
  if(state.mode==='tests'){
   state.node=state.node===k?'':k;state.test='';state.panel='tests'
  }else if(state.mode==='paths'&&state.panel==='paths'){
-  state.from=k;state.start='';state.route=0;toast('起点已设为 '+name(k))
+  state.from=k;state.start=c;state.route=0;toast('起点已设为 '+(c?formula(c):name(k)))
  }else{
   let clear=state.node===k&&!state.edge
   cancel();state.mode='map';state.node=clear?'':k;state.panel=clear?'':'node'
@@ -339,7 +347,9 @@ function edge(k){
   state.edge=k;state.reveal=false;paint();return
  }
  if(!R[k])return
- if(state.panel!=='edge')state.last=state.panel
+ state.big=false
+ if(state.panel!=='edge'){state.last=state.panel;state.prevLocate=state.locate}
+ state.locate=false
  const adjust=R[k].ext&&!state.ext
  if(adjust)state.ext=true
  state.panel='edge';state.edge=k
@@ -347,7 +357,7 @@ function edge(k){
 }
 function pick(el){
  const n=el.closest('[data-node]'),e=el.closest('[data-edge]')
- if(n){if(state.mode==='quiz')return;chooseNode(n.dataset.node)}
+ if(n){if(state.mode==='quiz')return;chooseNode(n.dataset.node,n.dataset.compound)}
  else if(e)edge(e.dataset.edge)
  else if(state.mode==='map'){cancel();paint()}
 }
@@ -397,9 +407,10 @@ function help(){
  modalReturn='help'
  dialog('使用说明与核查记录','<h1>Reaction Atlas</h1><p>CAIE AS Chemistry 9701 · 2025–2027</p>'+
  '<div class="row">'+tag(Object.keys(N).length+' 类物质')+tag(rx.length+' 条反应')+tag(D.tests.length+' 项检验')+'</div>'+
- '<h3>怎样读图</h3><p>点物质看制备与反应，点箭头或小标签看完整条件。双指缩放、单指拖动。按 / 搜索，Esc 返回。“恢复全图”清空筛选并回到基础视图。</p>'+
- '<p>虚线连接 Alcohol 与三种类别。平行的相反箭头各有自己的条件，详情标有 ⇌ 的反应可逆。+ ROH 表示共同参与的 alcohol。M 表示 reactive metal。C=C cleavage 按两端结构决定产物。选中后显示关联分支。箭头短标签仅供定位。</p>'+
- '<p>简式中 R 可代表相应的有机部分，具体范围见原页。部分节点展示代表式，如 poly(ethene)。展开式显示具体例子，每条键单独画出。颜色按学习分组，多官能团结构可能跨组。</p>'+
+ '<h3>怎样读图</h3><p>总览只保留少量标记。点「显示标签」查看箭头提示，点箭头或标签看单步反应及完整条件。双指缩放、单指拖动。查看详情后返回原图时保留手动放大的位置。点百分比重新适应屏幕。按 / 搜索，Esc 返回。「恢复全图」清空筛选并回到基础视图。</p>'+
+ '<p>点物质进入「只看相关」。左侧蓝色箭头显示制备，右侧粉色箭头显示该物质的反应。每行可以单独点开。切换到「全图位置」可在原图定位，其余物质淡出，无关连线隐藏。</p>'+
+ '<p>虚线连接 Alcohol 与三种类别。平行的相反箭头各有自己的条件，详情标有 ⇌ 的反应可逆。+ ROH 表示共同参与的 alcohol。M 表示 reactive metal。C=C cleavage 的不同产物归在 Alkene 旁的虚线框，按两端结构分别判断。点开可见各类产物和条件。短标签仅供定位。</p>'+
+ '<p>简式中 R 可代表相应的有机部分，具体范围见原页。部分节点展示代表式，如 poly(ethene)。展开式为各类物质独立的结构示例。逐步合成用路线中的实际简式，点物质可将其设为起点。颜色按学习分组，多官能团结构可能跨组。</p>'+
  '<h3>考纲与来源</h3><p>基础图收录 AS 核心转换及必要中间步骤。引申开放笔记中的应用实例。详情按学习用途折叠补充说明，考纲条款与原页分别可查。AS 未指定的机制不作必背推导。</p>'+
  '<p>MS 上标沿用笔记各句所列独立 P2 评分文件数，不能用作全库题频。例如 T21 p.1 的 bromine water 颜色句保留 MS¹⁰，旧清单未列 w22_22/Q3(a)(i) 的同类答案。未计数的简表和条件不补造上标。</p>'+
  '<p>路径按结构匹配示例，配套来源可能是通则。使用代表性试剂，并明确并行制备、额外底物及副产物。题目指定底物时请限定具体结构。筛选应用于反应清单及自测，合成路径独立按起终点与引申开关查找。</p>'+
@@ -411,15 +422,21 @@ function act(action){
  case 'mode':mode(k);return
  case 'node':chooseNode(k);return
  case 'edge':edge(k);return
+ case 'labels':state.labels=!state.labels;paint();return
+ case 'locate':state.locate=!state.locate;paint(true);return
  case 'help':help();return
  case 'book':book();return
  case 'favorite':updateSaved();return
  case 'saveList':cancel();state.mode='map';state.panel='saved';break
- case 'fit':frame();return
+ case 'fit':if(overviewKey())overviewCamera=null;frame();return
  case 'plus':zoom(1.26);return
  case 'minus':zoom(1/1.26);return
- case 'reset':state=defaults();paint(true);return
- case 'displayed':case 'condensed':state.display=a==='displayed';paint(true);return
+ case 'reset':overviewCamera=null;state=defaults();paint(true);return
+ case 'displayed':case 'condensed':
+  if(a==='displayed'&&focusOn()==='steps'){
+   state.locate=true;toast('全图显示各类物质的展开式示例，逐步路线使用具体结构简式')
+  }
+  state.display=a==='displayed';paint(true);return
  case 'ext':
   state.ext=!state.ext
   if(!state.ext){
@@ -448,7 +465,7 @@ function act(action){
   state.reveal=false;state.qi++;state.edge=state.quiz[state.qi]||'';break
  case 'back':
   if(state.test)state.test=''
-  else{state.edge='';state.panel=state.last;state.last=''}
+  else{state.edge='';state.panel=state.last;state.last='';state.locate=state.prevLocate;state.big=false}
   break
  case 'close':mode('map');return
  case 'expand':state.big=!state.big;$('panel').classList.toggle('big',state.big);$('panelhead').querySelector('[data-do=expand]').innerHTML=ico(state.big?'collapse':'expand');return

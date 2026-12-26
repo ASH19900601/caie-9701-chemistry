@@ -28,37 +28,16 @@ point_js="""id=>{
  }
  return best
 }"""
-layout_js="""()=>{
- const errors=[],vs=[...document.querySelectorAll('.node .box,.edge-label rect')],bounds=svg.getBoundingClientRect()
- for(let [i,el]of vs.entries()){
-  let v=el.getBoundingClientRect(),name=el.parentElement.dataset.edge||el.parentElement.dataset.node
-  if(v.left<bounds.left-.1||v.right>bounds.right+.1||v.top<bounds.top-.1||v.bottom>bounds.bottom+.1)errors.push('border '+name)
-  for(let other of vs.slice(i+1)){
-    let w=other.getBoundingClientRect()
-    if(Math.min(w.right,v.right)-Math.max(w.x,v.x)>.5&&Math.min(w.bottom,v.bottom)-Math.max(w.y,v.y)>.5)errors.push('collision '+name+' '+(other.parentElement.dataset.edge||other.parentElement.dataset.node))
-  }
- }
- let cards=[...document.querySelectorAll('.node .box')].map(el=>[el.getBoundingClientRect(),el.parentElement.dataset.node])
- for(let el of document.querySelectorAll('.wire .line')){
-  let n=el.getTotalLength(),m=el.getScreenCTM()
-  for(let i=0;i<=60;i++){
-   const pt=el.getPointAtLength(n*i/60).matrixTransform(m)
-   let hit=cards.find(([r])=>pt.x>r.left+1&&pt.x<r.right-1&&pt.y>r.top+1&&pt.y<r.bottom-1)
-   if(hit){errors.push('through '+el.parentElement.dataset.edge+' '+hit[1]);break}
-  }
- }
- for(let el of [document.querySelector('header'),$('filters'),document.body]){
-  if(el.scrollWidth>el.clientWidth+2)errors.push('overflow '+el.id+' '+el.scrollWidth+' / '+el.clientWidth)
- }
- return errors
-}"""
+layout_js=Path(__file__).with_name('layout-check.js').read_text()
+
 def launch(p,engine,size):
     opts={}
     if engine=='chromium' and os.environ.get('CHROMIUM'):
         opts['executable_path']=os.environ['CHROMIUM']
     b=getattr(p,engine).launch(**opts)
     tab=b.new_page(viewport={'width':size[0],'height':size[1]},has_touch=True,is_mobile=True,offline=engine!='webkit',device_scale_factor=1)
-    tab.set_default_timeout(4500)
+    tab.set_default_timeout(10000)
+    tab.set_default_navigation_timeout(35000)
     errors=[]
     tab.on('pageerror',lambda ex:errors.append(str(ex)))
     tab.on('request',lambda req: errors.append(req.url[:160]) if req.url.startswith('http') else None)
@@ -70,15 +49,62 @@ def launch(p,engine,size):
 
 def check_layout(t):
     findings=[]
+    def evaluate(scope):
+        err=t.evaluate(layout_js)
+        if err:findings.append((scope,err))
+    n=0
     for w,h in ((1440,900),(1366,1024),(1194,834),(1024,768),(834,1194),(768,1024),(390,844)):
         t.set_viewport_size(dict(width=w,height=h))
-        t.wait_for_timeout(170)
+        t.wait_for_timeout(110)
         for expanded in (False,True):
             for extra in (False,True):
-                t.evaluate('([d,e])=>{state=defaults();state.display=d;state.ext=e;paint(true)}',[expanded,extra])
-                err=t.evaluate(layout_js)
-                if err:findings.append([w,h,expanded,extra,err])
-    print('28 viewport/formula/scope layouts:',findings or 'OK',flush=True)
+                for labels in (False,True):
+                    t.evaluate('([d,e,l])=>{state=defaults();state.display=d;state.ext=e;state.labels=l;paint(true)}',[expanded,extra,labels])
+                    evaluate((w,h,expanded,extra,labels))
+                    count=t.evaluate("new Set([...scene.querySelectorAll('.wire[data-edge]')].map(el=>el.dataset.edge)).size")
+                    assert count==(47 if extra else 38),count
+                    n+=1
+    print(n,'map layouts, all bounds, labels, line intersections and clearances:',findings[:6] or 'OK',flush=True)
+    test_views="""idList=>{
+     const test=CHECK
+     const failed=[]
+     for(let [p,id,display,locate] of idList){
+      state=defaults();state.ext=true;state.display=display;state.locate=locate;state.panel=p;state[p]=id
+      paint(true)
+      const e=test()
+      if(e.length)failed.push([p,id,display,locate,e])
+     }
+     return failed
+    }""".replace('CHECK',layout_js)
+    ids=t.evaluate("[Object.keys(N),Object.keys(R)]")
+    n=0
+    for size in [(1194,834),(834,1194)]:
+        t.set_viewport_size(dict(zip(('width','height'),size)))
+        t.wait_for_timeout(130)
+        cases=[[p,k,d,loc] for p,keys in zip(('node','edge'),ids) for k in keys for d in (False,True) for loc in (False,True)]
+        n+=len(cases)
+        err=t.evaluate(test_views,cases)
+        if err:findings.append((size,err[:7]))
+    print(n,'compound and single-step views including positions on map:',findings[-2:] or 'OK',flush=True)
+    # Exercise every concrete step with the exact compound strings, including
+    # examples that occur only as one possible route for a class pair.
+    check_steps="""()=>{
+     const check=CHECK,failed=[]
+     state=defaults();state.mode=state.panel='paths';state.ext=true;paint(true)
+     for(const step of steps){
+      let g=graphic()
+      pathView(g,[step]);frame()
+      const hits=check()
+      const els=scene.querySelectorAll('.step-card'),forms=scene.querySelectorAll('.step-formula')
+      if(els.length!==2||els[0].dataset.compound!==step[0]||els[1].dataset.compound!==step[1]
+       ||forms[0].textContent!==formula(step[0])||forms[1].textContent!==formula(step[1]))hits.push('wrong endpoint')
+      if(hits.length)failed.push([step[0],step[1],step[2],hits])
+     }
+     return failed
+    }""".replace('CHECK',layout_js)
+    step_errors=t.evaluate(check_steps)
+    if step_errors:findings.append(('steps',step_errors[:10]))
+    print(t.evaluate('steps.length'),'concrete step layouts and formulas:',step_errors[:4] or 'OK',flush=True)
     return findings
 
 def interact(t,errors):
@@ -99,6 +125,11 @@ def interact(t,errors):
         pick(k)
         assert e("id=>state.node===id&&$('detail').innerText.includes('Reactions of this compound')&&$('detail').innerText.includes('How to prepare this compound')",k),k
         assert e("()=>[...document.querySelectorAll('.wire:not(.family):not(.faded)')].every(el=>related(R[el.dataset.edge],state.node))")
+        assert e('''()=>{const ids=[...scene.querySelectorAll('.wire[data-edge]')].map(el=>el.dataset.edge)
+          return matches().filter(r=>related(r,state.node)).every(r=>ids.includes(r.id))&&focusOn()==='compound'
+        }''')
+        idle()
+        act('close')
         idle()
     print('Tap and verify each of 26 nodes: OK',flush=True)
     e('cancel();paint(true)')
@@ -115,10 +146,37 @@ def interact(t,errors):
             touch('summary:has-text("Mechanism")')
             t.wait_for_function("()=>[...$('detail').querySelectorAll('details[open] img')].every(x=>x.naturalWidth)")
         assert not errors,errors
+        assert e("focusOn()==='reaction'&&scene.querySelectorAll('.wire').length===1")
         idle()
+        if k!=ids[-1]:
+            act('close')
+            idle()
     print('47 reactions, all methods, all mechanism sections: OK',flush=True)
     act('favorite');act('saveList')
     assert e("saved.includes('hacid')") and t.locator('#detail .entry').count()==1
+    act('reset');act('ext');act('labels')
+    for k in ids:
+        pick(k)
+        assert e('state.edge')==k,(k,e('state.edge'))
+        act('close')
+        idle()
+    print('47 reactions independently tapped again with labels: OK',flush=True)
+    for k in ['ene','rx','oh','ac','es','p','t','ha','hn']:
+        pick(k)
+        assert e("focusOn()==='compound'")
+        touch('[data-do=locate]:not([disabled])')
+        assert e("state.locate && !focusOn()")
+        assert e("()=>[...scene.querySelectorAll('.wire:not(.family)')].every(el=>related(R[el.dataset.edge],state.node))")
+        touch('[data-do=locate]:not([disabled])')
+        row=t.locator('.row-hit').first
+        kid=row.get_attribute('data-edge')
+        row.tap()
+        assert e('state.edge')==kid
+        act('back')
+        assert e('state.node')==k
+        act('close')
+        idle()
+    print('Focus, alternate locations, reaction rows and back navigation: OK',flush=True)
     act('reset');act('mode:tests')
     assert e("document.querySelectorAll('.wire').length")==0
     for tid in e('D.tests.map(t=>t.id)'):
@@ -144,10 +202,20 @@ def interact(t,errors):
     assert e("matches().length===0")
     act('clear');act('reset');act('mode:paths')
     assert e("routes.length>2")
+    assert e("scene.querySelectorAll('.step-number').length===currentRoute().length")
+    touch('[data-do=locate]:not([disabled])')
+    assert e("currentRoute().every(s=>[...scene.querySelectorAll('.wire')].some(w=>s[2]===w.dataset.edge))")
+    touch('[data-do=locate]:not([disabled])')
+    touch('.row-hit')
+    assert e("state.edge===currentRoute()[0][2]&&focusOn()==='reaction'")
+    act('back')
+    assert e("focusOn()==='steps'")
     act('routeNext');assert e("state.route===1")
     act('routePrev');assert e("state.route===0")
     t.select_option('#from','al');t.select_option('#to','es')
     assert e("!!currentRoute().split")
+    assert e("scene.querySelectorAll('.step-card').length===7&&scene.querySelectorAll('.wire').length===3")
+    assert not e(layout_js),e(layout_js)
     t.select_option('#from','ene');t.select_option('#to','ac')
     t.locator('summary').first.tap()
     t.select_option('#start','ethene');t.select_option('#goal','pracid')
@@ -167,7 +235,15 @@ def interact(t,errors):
     print('Search, routes, bookmarks, self-test, all 92 offline images: OK',flush=True)
     act('reset')
     k=e('cam.k')
-    act('plus');assert e('cam.k')>k;act('fit')
+    act('plus');assert e('cam.k')>k
+    saved_camera=e('[cam.x,cam.y,cam.k]')
+    pick('oh')
+    assert e("focusOn()==='compound'&&state.node==='oh'")
+    act('close')
+    t.wait_for_function("()=>state.panel===''&&cam.k>1.25*fitScale")
+    assert all(abs(a-b)<.03 for a,b in zip(saved_camera,e('[cam.x,cam.y,cam.k]')))
+    act('fit')
+    assert abs(e('cam.k')-k)<.02
     # Pointer drag and multi-touch pinch. Pinch is delivered as two pointer streams.
     t.mouse.move(110,250);t.mouse.down();t.mouse.move(240,330,steps=5);t.mouse.up()
     assert e('cam.x')>65
@@ -176,7 +252,7 @@ def interact(t,errors):
       dispatch('up',501,100,330);dispatch('up',502,290,330)}""")
     assert e('cam.k')>k*1.6
     act('reset');assert abs(e('cam.k')-k)<.02
-    print('Zoom, drag, pinch simulation, reset: OK',flush=True)
+    print('Zoom, return to zoomed position, drag, pinch simulation, reset: OK',flush=True)
 
 if __name__=='__main__':
     parser=argparse.ArgumentParser()
