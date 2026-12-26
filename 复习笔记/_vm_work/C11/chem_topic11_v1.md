@@ -54,7 +54,7 @@
 |---|---|---|---|---|
 | chlorine, Cl₂ | **yellow-green gas** | −101 | −35 | chlorine water 很淡，常写 pale green |
 | bromine, Br₂ | **red-brown liquid** | −7 | 59 | reddish-brown vapour，水溶液 orange / brown |
-| iodine, I₂ | **dark grey solid** | 114 | 184 | purple vapour，水层 brown，有机层 purple |
+| iodine, I₂ | **dark grey solid** | 114 | 184 | purple vapour，aqueous layer brown，organic layer purple |
 
 数值取 Coursebook Table 12.1。**At 293 K** 即约 20 °C。Cl₂ 已高于 b.p.，Br₂ 在 m.p. 与 b.p. 之间，I₂ 尚低于 m.p.。题设温度一变，重新把温度放入这两个界限之间判断。Br₂ 是液体也能不断蒸发，沸点以下照样可有棕色蒸气。〔9701/11 O/N 2015 Q17，B〕
 
@@ -64,7 +64,7 @@
 
 来源：〔9701/23 M/J 2017 Q2(a)(i)；9701/22 Mar 2020 Q2(a)；9701/23 M/J 2021 Q1(a)(ii)；9701/21 M/J 2024 Q1(a)；9701/21 O/N 2024 Q2(a)(i)；9701/22 Mar 2025 Q3(a)(i)〕
 
-2024 夏季表格只问 *colour at 293 K*，MS 给 **green、brown、(dark) grey**，三格全对才有 [1]。秋季写 **yellow-green、orange / brown / red、silver grey / black**。2025 年表头又加回了 *state*，只填两个颜色就少了一半信息。**purple** 留给 iodine vapour 或下面要讲的有机层。
+2024 夏季表格只问 *colour at 293 K*，MS 给 **green、brown、(dark) grey**，三格全对才有 [1]。秋季写 **yellow-green、orange / brown / red、silver grey / black**。2025 年表头又加回了 *state*，只填两个颜色就少了一半信息。**purple** 留给 iodine vapour 或下面要讲的 organic layer。
 </div>
 
 <figure>
@@ -254,7 +254,7 @@ Coursebook p. 263 右栏把电子印在了生成物一边。Cl 的氧化数从 0
 <div class="box tip" markdown="1">
 <span class="label">COMMON ERROR — “An excess of Cl⁻ is added to Br₂(aq)” 与 “Cl₂ is added to Br⁻(aq)”</span>
 
-- 过量 **Cl⁻** 加入溴水，**The orange colour remains. Bromine is not a strong enough oxidising agent to oxidise chloride ions.** [2]　把 Cl⁻ 装在 MgCl₂(aq) 里，仍是同样的解释。〔9701/22 O/N 2022 Q2(e)(i)；9701/21 O/N 2022 Q2(d)〕
+- 过量 **Cl⁻** 加入 bromine water，**The orange colour remains. Bromine is not a strong enough oxidising agent to oxidise chloride ions.** [2]　把 Cl⁻ 装在 MgCl₂(aq) 里，仍是同样的解释。〔9701/22 O/N 2022 Q2(e)(i)；9701/21 O/N 2022 Q2(d)〕
 - **Cl₂** 通入无色溴化物溶液，**The colourless solution turns orange / brown.** 氧化产物 Br₂ 带来颜色。若只问 *type of reaction*，写 **displacement**。〔9701/22 M/J 2021 Q1(d)(i)(ii)〕
 - **Br₂** 与 methanoic acid 反应，题干给出 `Br₂ + HCO₂H → 2HBr + CO₂`。这里有色的 Br₂ 被消耗，写 **the orange colour fades**。相同试剂，颜色变化要由 Br₂ 在方程式哪一边决定。〔9701/21 M/J 2021 Q4(b)〕
 </div>
@@ -266,7 +266,7 @@ Coursebook p. 263 右栏把电子印在了生成物一边。Cl 的氧化数从 0
 <figcaption>Figure 11.6 — Halogens in cyclohexane（Coursebook Figure 12.3, p. 264）。看上层从左到右，<strong>very pale green、orange、purple</strong>。下层是水。题目用 hexane 时同样看上层。</figcaption>
 </figure>
 
-**Hexane and cyclohexane are immiscible with water and less dense than water.** 两种溶剂分成上下两层。非极性的 X₂ 分子容易进入非极性有机层。Na⁺、K⁺、Cl⁻ 等离子主要留在水层。先判断发生了什么反应，再判断哪些分子进入有机层。
+**Hexane and cyclohexane are immiscible with water and less dense than water.** 两种溶剂分成上下两层。非极性的 X₂ 分子容易进入非极性 organic layer。Na⁺、K⁺、Cl⁻ 等离子主要留在 aqueous layer。先判断发生了什么反应，再判断哪些分子进入 organic layer。
 
 <figure>
 <img src="figs/extract.png" width="245" alt="Chlorine enters an aqueous sodium iodide layer below a hexane layer">
@@ -291,7 +291,7 @@ Coursebook p. 263 右栏把电子印在了生成物一边。Cl 的氧化数从 0
 | I₂ is **formed** by displacement. | 3、6 | 2 |
 | I₂ is **present** before extraction. | 3、6、7、8、9 | **5** |
 
-实验 2 生成 Br₂，有颜色却不是紫色。3 和 6 原先是 I⁻，分别被 Cl₂ 和 Br₂ 氧化。第 3 行加入的试剂本来就是 iodine solution，即使在 7、8、9 没发生置换，碘仍能进入有机层。**2 + 3 = 5**。
+实验 2 生成 Br₂，有颜色却不是紫色。3 和 6 原先是 I⁻，分别被 Cl₂ 和 Br₂ 氧化。第 3 行加入的试剂本来就是 iodine solution，即使在 7、8、9 没发生置换，碘仍能进入 organic layer。**2 + 3 = 5**。
 
 若问有几支 *a reaction occurs*，才选 3。若问有几支 *iodide ions are oxidised*，选 2。同一张表三个答案，差在动词。
 </div>
@@ -583,14 +583,14 @@ Z 含 NaCl 和 NaI。加 excess AgNO₃ 后，AgCl、AgI 都已沉淀。**The ye
 2021 夏季直接给了 0.250 g 中有 8.415 × 10⁻⁴ mol MBr₂，省掉第 1 步，最后问 identify **M**，只写 **Ba**。〔9701/22 M/J 2021 Q1(a)–(c)〕
 </div>
 
-#### C. Halide ions in organic compounds — 卤代烃中的卤素怎样检验？（接主题 15.1）
+#### C. Halide ions in organic compounds — 怎样检验 halogenoalkane 中的 halogen？（接主题 15.1）
 
-**A halogenoalkane contains a covalent C–X bond. Hydrolysis releases halide ions, which react with aqueous silver ions to form a silver halide precipitate.** NaCl(aq) 原本就有 Cl⁻(aq)，CH₃CH₂Cl 中的 Cl 则先要以 Cl⁻ 的形式离开有机分子。读题时注意下面两种操作。
+**A halogenoalkane contains a covalent C–X bond. Hydrolysis releases halide ions, which react with aqueous silver ions to form a silver halide precipitate.** NaCl(aq) 原本就有 Cl⁻(aq)，CH₃CH₂Cl 中的 Cl 则先要以 Cl⁻ 的形式离开 organic molecule。读题时注意下面两种操作。
 
 | Procedure in the question | Purpose of each step |
 |---|---|
-| Warm with NaOH(aq), add dilute HNO₃, then AgNO₃(aq). | `R–X + OH⁻ → R–OH + X⁻`。先水解，硝酸中和剩余 OH⁻，最后 Ag⁺ 沉淀 X⁻。 |
-| Warm with aqueous AgNO₃ in ethanol. | ethanol 作共溶剂，水参与水解。X⁻ 一释放就与 Ag⁺ 结合。可以比较出现沉淀所需时间。 |
+| Warm with NaOH(aq), add dilute HNO₃, then AgNO₃(aq). | `R–X + OH⁻ → R–OH + X⁻`。先进行 hydrolysis，硝酸中和剩余 OH⁻，最后 Ag⁺ 沉淀 X⁻。 |
+| Warm with aqueous AgNO₃ in ethanol. | ethanol 作 co-solvent，水参与 hydrolysis。X⁻ 一释放就与 Ag⁺ 结合。可以比较出现沉淀所需时间。 |
 
 <div class="box standard" markdown="1">
 <span class="label">MS 万能背诵方案 — State what is observed and explain your answer. [2]</span>
@@ -598,31 +598,31 @@ Z 含 NaCl 和 NaI。加 excess AgNO₃ 后，AgCl、AgI 都已沉淀。**The ye
 
 来源：〔9701/21 O/N 2024 Q2(c)(iv)，题给 CHCl₃；9701/22 M/J 2020 Q4(a)(i)–(iii)，题给 C₅H₁₁X〕
 
-若是 **cream precipitate** 就改 Br⁻、AgBr。问 *identity of X*，C₅H₁₁X 里的 X 是 **Br**。问 *ionic equation for the formation of the precipitate*，只写 **`Ag⁺(aq) + Br⁻(aq) → AgBr(s)`**。即使前一步是消去反应，释放出来的卤离子也能被检出。〔9701/21 O/N 2015 Q4(b)(ii)(iii)〕
+若是 **cream precipitate** 就改 Br⁻、AgBr。问 *identity of X*，C₅H₁₁X 里的 X 是 **Br**。问 *ionic equation for the formation of the precipitate*，只写 **`Ag⁺(aq) + Br⁻(aq) → AgBr(s)`**。即使前一步是 elimination，释放出来的 halide ions 也能被检出。〔9701/21 O/N 2015 Q4(b)(ii)(iii)〕
 </div>
 
-**同一碳骨架、同样条件下比速率**　C–I 键比 C–Br 弱，较易断，I⁻ 较快释放。**Iodoethane gives a yellow precipitate more rapidly than bromoethane gives a cream precipitate.** 题目若指定填 *for bromoethane*，要答 **cream, slower than for iodoethane**。换成 2-bromopropane 和 2-iodopropane，颜色和快慢次序一样。〔9701/12 O/N 2017 Q25，B；9701/11 O/N 2020 Q23，D；9701/12 M/J 2021 Q24，C〕
+**相同的 carbon skeleton、同样条件下比速率**　C–I 键比 C–Br 弱，较易断，I⁻ 较快释放。**Iodoethane gives a yellow precipitate more rapidly than bromoethane gives a cream precipitate.** 题目若指定填 *for bromoethane*，要答 **cream, slower than for iodoethane**。换成 2-bromopropane 和 2-iodopropane，颜色和快慢次序一样。〔9701/12 O/N 2017 Q25，B；9701/11 O/N 2020 Q23，D；9701/12 M/J 2021 Q24，C〕
 
 <figure>
 <img src="figs/isomer.png" width="480" alt="Four skeletal formulae including two chloroalkanes with different substitution at the adjacent carbon">
-<figcaption>Figure 11.15 — Two independent clues（9701/12 Mar 2025 Q32，C）。先按银盐排去 A 和 B。再在 C、D 上圈出连 Cl 的碳，检查与它相邻的碳有没有 H。</figcaption>
+<figcaption>Figure 11.15 — Two independent clues（9701/12 Mar 2025 Q32，C）。先按银盐排去 A 和 B。再在 C、D 上圈出连 Cl 的 C，检查相邻的 C 有没有 H。</figcaption>
 </figure>
 
 <div class="box example" markdown="1">
 <span class="label">WORKED EXAMPLE — Soluble in dilute NH₃ AND undergoes elimination</span>
-**第一条线索**　Y 水解产生的沉淀溶于稀氨水，说明它是 AgCl，Y 含 C–Cl。C、D 都能通过这一关。
+**第一条线索**　Y 经 hydrolysis 产生的沉淀溶于稀氨水，说明它是 AgCl，Y 含 C–Cl。C、D 都能通过这一关。
 
-**第二条线索**　消去 HCl 形成 C=C，连 Cl 的碳旁边必须有一个碳带 H。C 为 **CH₃CH₂CH₂CH₂Cl**，能形成 but-1-ene。D 为 **(CH₃)₃CCH₂Cl**，相邻的中心碳已经连了四个碳，没有 H 可脱，排除 D。
+**第二条线索**　经 elimination 脱去 HCl 形成 C=C，与带 Cl 的 C 相邻的 C 必须有 H。C 为 **CH₃CH₂CH₂CH₂Cl**，能形成 but-1-ene。D 为 **(CH₃)₃CCH₂Cl**，相邻的中央 C 已经连了四个 C，没有 H 可脱，排除 D。
 
-另一种组合是 **yellow precipitate + S<sub>N</sub>1**。先定 iodoalkane，再选能形成稳定三级碳正离子的 **2-iodo-2-methylpropane**。只看颜色会把 1-iodobutane 也留下。〔9701/12 M/J 2018 Q25，D〕
+另一种组合是 **yellow precipitate + S<sub>N</sub>1**。先定 iodoalkane，再选能形成稳定的 tertiary carbocation 的 **2-iodo-2-methylpropane**。只看颜色会把 1-iodobutane 也留下。〔9701/12 M/J 2018 Q25，D〕
 </div>
 
 <figure>
 <img src="figs/multi.png" width="168" alt="Cyclohexane bearing a chlorine, an iodine and a chloromethyl group">
-<figcaption>Figure 11.16 — Compound X（9701/11 O/N 2025 Q30，D）。环上直接连一个 Cl 和一个 I，另一个 Cl 连在支链 CH₂ 上。题目特意写 <strong>immediately</strong> 和 <strong>first organic product</strong>。</figcaption>
+<figcaption>Figure 11.16 — Compound X（9701/11 O/N 2025 Q30，D）。环上直接连一个 Cl 和一个 I，另一个 Cl 连在 side chain 的 CH₂ 上。题目特意写 <strong>immediately</strong> 和 <strong>first organic product</strong>。</figcaption>
 </figure>
 
-**先断哪一根键？**　本题先断较弱的 C–I，I⁻ 给 **yellow AgI**。在原式上只把 I 换成 OH，保留 **环上的 Cl 和支链 CH₂Cl**。B 把所有卤素一次换完，C 则把两个 C–Cl 先换了。对照 2018 年四个多卤代烃的骨架式，*quickest to produce a precipitate* 也要先找有 C–I 的一项。〔9701/13 M/J 2018 Q23，C〕
+**先断哪一根键？**　本题先断较弱的 C–I，I⁻ 给 **yellow AgI**。在原式上只把 I 换成 OH，保留 **环上的 Cl 和 side chain 的 CH₂Cl**。B 把所有卤素一次换完，C 则把两个 C–Cl 先换了。对照 2018 年四种 polyhalogenoalkanes 的 skeletal formulae，*quickest to produce a precipitate* 也要先找有 C–I 的一项。〔9701/13 M/J 2018 Q23，C〕
 
 <div class="box tip" markdown="1">
 <span class="label">COMMON ERROR — 看清题目要留下还是溶掉，哪一种 ammonia？</span>
@@ -949,7 +949,7 @@ SME《The Reactions of Chlorine》p. 2 的热碱氧化半方程式把右边写�
 
 来源：〔9701/23 M/J 2018 Q3(e)(ii)；9701/22 M/J 2019 Q3(b)(i)–(iii)；9701/21 O/N 2019 Q1(d)；9701/22 Mar 2021 Q2(a)；9701/22 M/J 2023 Q2(d)(i)、(e)(i)；9701/22 Mar 2025 Q3(b)；9701/23 M/J 2025 Q6(a)(ii)(iii)〕
 
-2025 年 3 月 [2]，Cl₂ 与水的方程式 [1]，**HOCl or ClO⁻ kills bacteria** [1]。本章考纲点名两种 active species，所以整段背时把两种都带上。若只问 *how to produce HOCl from Cl₂*，一句 **add chlorine to water** 即可。2025 夏季这两小问放在 ethene 与 HOCl 的有机加成反应前面。
+2025 年 3 月 [2]，Cl₂ 与水的方程式 [1]，**HOCl or ClO⁻ kills bacteria** [1]。本章考纲点名两种 active species，所以整段背时把两种都带上。若只问 *how to produce HOCl from Cl₂*，一句 **add chlorine to water** 即可。2025 夏季这两小问放在 ethene 与 HOCl 的 addition reaction前面。
 </div>
 
 <div class="box tip" markdown="1">
@@ -1077,7 +1077,7 @@ SME《The Reactions of Chlorine》p. 2 的热碱氧化半方程式把右边写�
 2. Cl₂ → I₂，**X–X longer and weaker**，原子变大，轨道重叠减小。F–F 有 lone pair repulsion 的例外。
 3. 向下 **more electrons per molecule → stronger id–id**，m.p.、b.p. 上升，volatility 下降。
 4. **Oxidising power　Cl₂ > Br₂ > I₂**。**Reducing power　I⁻ > Br⁻ > Cl⁻**。单质和离子方向相反。
-5. 九支试管，发生置换 3 支，新生成 I₂ 2 支，最终有紫色有机层 **5 支**。
+5. 九支试管，发生置换 3 支，新生成 I₂ 2 支，最终有紫色 organic layer **5 支**。
 6. H₂ + Cl₂ 需 UV / sunlight，绿色消失。Br₂ 加热反应较慢。**`H₂(g) + I₂(g) ⇌ 2HI(g)`**。
 7. **H–Cl > H–Br > H–I** 键能、热稳定性依次下降。HCl 到 HI 沸点反而升高。
 8. AgCl **white**，稀氨水溶。AgBr **cream**，稀氨水只溶少量、浓氨水溶。AgI **yellow**，浓氨水仍不溶。

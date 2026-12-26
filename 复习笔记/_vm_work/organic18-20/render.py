@@ -226,7 +226,7 @@ def start(name, t):
     y = 35
     key = name
     if not pages:
-        fmt(X, y + 19, f'主题 {topic}    {eng}   {cn}', 18.2, 'b', nav)
+        fmt(X, y + 19, f'主题 {topic}    {eng}', 18.2, 'b', nav)
         fmt(X, y + 41, 'CAIE AS Chemistry 9701   ｜   考纲 2025–2027', 10.1, 'r', gray)
         fmt(R, y+41, '文字题   MS 上标计独立 P2 卷数   /   2015–2025',8.1,'a',teal,'r')
         ln(X, y + 51, R, y + 51, nav, 1.55)
@@ -296,7 +296,7 @@ def gen():
                 a, b, c, d, col = v
                 p.draw_bezier(*[(x, yy + offset) for x, yy in [a, b, c, d]], color=rgb(col), width=1.45)
     doc.set_toc(toc)
-    doc.set_metadata({'title':f'主题 {topic}   {cn} | AS Chemistry 9701','subject':f'2025–2027 · {eng}'})
+    doc.set_metadata({'title':f'主题 {topic}   {eng} | AS Chemistry 9701','subject':f'2025–2027 · {eng}'})
     data = doc.tobytes(deflate=True, garbage=4)
     doc.close()
     P.write_bytes(data)

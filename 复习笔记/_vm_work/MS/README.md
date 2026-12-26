@@ -35,12 +35,12 @@
 
 ## 重建和验证
 
-使用 Python 3.12 和 [章节依赖](../C13/requirements.txt)。从本目录运行，须保留主库题库、页图、SME_Chem_Notes 和教材分卷。无章号时检查全部五章。未标注版 9、11、13 从主库提交 32061108682a870ded90c21b2690443a2242ea2b 读取，主题 12 从 C12/v3.pdf 读取。主题 10 已修改水合硝酸盐的原文，检查和重建时由 C10/chapter10.py 在临时目录生成底稿，需要 [C10 所列字体](../C10/README.md)。浅克隆如缺少底稿提交，可用 --input 指定本地未标注版。
+使用 Python 3.12 和 [章节依赖](../C13/requirements.txt)。从本目录运行，须保留主库题库、页图、SME_Chem_Notes 和教材分卷。无章号时检查全部五章。主题 9 的未标注版从主库提交 `32061108682a870ded90c21b2690443a2242ea2b` 读取，主题 12 取自 `C12/v3.pdf`。主题 10、11、13 在检查与重建时使用各章当前的 `chapterN.py` 在临时目录生成底稿，需要 [C10 所列字体](../C10/README.md)。若浅克隆缺少主题 9 的历史提交，可用 `--input` 指定本地未标注版。
 
 ```bash
 python3 edition.py
 python3 edition.py 12 --rebuild
-python3 edition.py 13 --rebuild --input /path/to/original.pdf
+python3 edition.py 13 --rebuild
 python3 audit.py --rebuild
 python3 audit.py
 ```

@@ -12,10 +12,12 @@ def table(n):
 def norm(v):return re.sub(r'\s+','',unicodedata.normalize('NFKC',v).lower())
 pdf=out/'主题11_第17族.pdf'
 pdfhash=hashlib.sha256(pdf.read_bytes()).hexdigest()
-assert pdfhash=='f6235c73197bd1cf43027aa9e21c1d105cfa7375129d826b77b3e21e7c5027c4','PDF changed. Review the individual answers against the new version before updating the fingerprint.'
+assert pdfhash=='9f55889e8780f72f6f1a966353b0a1bc96b8ec61949e6ad5320ecb5800131518','PDF changed. Review the individual answers against the new version before updating the fingerprint.'
 with fitz.open(pdf) as d:
  assert len(d)==len(d.get_toc())==5
- pg={i:norm(p.get_text()) for i,p in enumerate(d,1)}
+ pg={i:norm(''.join(s['text'] for b in p.get_text('dict')['blocks'] for l in b.get('lines',[])
+                  for s in l['spans'] if 'Droid' not in s['font'] and s['font']!='Helvetica-Bold'))
+     for i,p in enumerate(d,1)}
  for i,p in enumerate(d,1):
   assert '�' not in pg[i] and '□' not in pg[i]
   for w in p.get_text('words'):assert w[0]>42 and w[2]<555 and w[3]<828,(i,w)

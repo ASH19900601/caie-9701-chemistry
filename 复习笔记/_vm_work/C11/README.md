@@ -1,6 +1,6 @@
 # 主题 11　第 17 族
 
-[MS 出处](../../主题11_MS出处.html) · [角标对照表](../MS/C11.tsv) · [重建和验证](../MS/README.md)。本轮仅增加评分标记，原复核数据为之前的记录。生成底稿后请运行下列角标步骤，避免把未标注版当作成稿。
+[MS 出处](../../主题11_MS出处.html) · [角标对照表](../MS/C11.tsv) · [重建和验证](../MS/README.md)。有机化学术语已统一为英文。原有评分依据未改，已按最新排版调整角标位置。下方命令会从可编辑稿生成底稿，再输出带角标的 PDF。
 
 [背诵笔记](../../主题11_第17族.pdf) · [逐题分析](../../主题11_逐题分析.html) · [逐题复核记录](questions.tsv) · [考点及页码](guides.tsv)
 
@@ -44,11 +44,11 @@
 在本目录运行下列命令。字体使用 Noto Sans CJK、DejaVu Sans 和 Liberation，默认读取 /usr/share/fonts，可通过 CHEM_FONT_ROOT 指向相同目录结构。
 
 ```bash
-python -m pip install -r requirements.txt
-python chapter11.py
-python3 ../MS/edition.py 11 --rebuild --input ../../主题11_第17族.pdf
-python analysis.py
-python check.py
+python3 -m pip install -r requirements.txt
+python3 ../MS/edition.py 11 --rebuild
+python3 ../MS/audit.py --rebuild
+python3 analysis.py
+python3 check.py
 ```
 
 [check.py](check.py) 检查成稿摘要、页数、考点对应、记录去重、题干答案和离线页图。每次改稿后先用最新 PDF 逐题核对题面与评分依据，更新复核记录，再更新校验脚本里的文件摘要。重建时若只有 PDF 内部标识改变，逐页比较渲染与正文，确认无差异后更新摘要。

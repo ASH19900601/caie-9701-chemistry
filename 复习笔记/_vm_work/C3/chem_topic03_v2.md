@@ -331,7 +331,7 @@ AlCl₃ is electron deficient. Two AlCl₃ molecules dimerise; a lone pair on ea
 
 <figure>
 <img src="figs/ethene_pi_used.png" alt="coursebook diagram showing unhybridised p orbitals on the two carbon atoms in ethene overlapping sideways to form a pi bond and bond angles of 120 degrees">
-<figcaption>Figure 3.10 — C₂H₄：每个 C 为 sp²，未杂化 p orbitals sideways overlap；平面结构和 120° 使 overlap 最大。（Coursebook Figure 4.26）</figcaption>
+<figcaption>Figure 3.10 — C₂H₄：每个 C 为 sp²，unhybridised p orbitals 发生 sideways overlap；planar 结构与 120° 键角使 overlap 最大。（Coursebook Figure 4.26）</figcaption>
 </figure>
 
 <figure>

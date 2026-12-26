@@ -2,13 +2,13 @@
 1.1	Different bonds absorb infrared radiation at characteristic wavenumbers.	SME	0		S22a3 B360	—
 1.2	The O–H absorption is broad because of hydrogen bonding.	课本	0		B361 S22a3	—
 1.3	The C=O absorption is strong and sharp.	SME	0		S22a3 B361	—
-2.1	The absorption at 2200–2250 cm⁻¹ is due to a C≡N bond.	MS	6	m19_22/Q3(d) w20_21/Q3(c)(v) m21_22/Q3(c) s21_22/Q5(b)(v) m23_22/Q4(d)(i) w24_21/Q4(f)(ii)	S22a4	包括按题图读取 2250 的小问。只认已标字母或只填官能团没有计入。
-2.2	There is no absorption due to C=O, so the compound is not the carboxylic acid.	MS	1	w20_21/Q3(c)(v)		本句按羟基腈与羟基酸二选一的题意作答。
+2.1	The absorption at 2200–2250 cm⁻¹ is due to a C≡N bond.	MS	6	m19_22/Q3(d) w20_21/Q3(c)(v) m21_22/Q3(c) s21_22/Q5(b)(v) m23_22/Q4(d)(i) w24_21/Q4(f)(ii)	S22a4	包括按题图读取 2250 的小问。只认已标字母或只填 functional group 的题没有计入。
+2.2	There is no absorption due to C=O, so the compound is not the carboxylic acid.	MS	1	w20_21/Q3(c)(v)		本句按 hydroxynitrile 与 hydroxy acid 二选一的题意作答。
 2.3	All three compounds contain C–H bonds.	MS	1	w24_21/Q4(f)(i)		共同吸收不能用来区分候选物。
 2.4	Absorptions at 1040–1300 cm⁻¹ and 1710–1750 cm⁻¹ are due to C–O and C=O in an ester.	MS	2	w21_21/Q4(b) m24_22/Q4(c)(ii)		两个吸收必须同时与键配对。另一卷直接取 1100 和 1720。
-2.5	The ketone shows a C=O absorption at 1670–1740 cm⁻¹ which is absent in the alcohol.	MS	2	s16_21/Q5(b)(ii) s24_21/Q6(c)(iv)		对照羰基被还原的变化。较早的试题表取 1680–1730。
+2.5	The ketone shows a C=O absorption at 1670–1740 cm⁻¹ which is absent in the alcohol.	MS	2	s16_21/Q5(b)(ii) s24_21/Q6(c)(iv)		对照 C=O 被还原的变化。较早的试题表取 1680–1730。
 2.6	The alcohol shows an O–H absorption at 3200–3600 cm⁻¹ which is absent in the ketone.	MS	2	s16_21/Q5(b)(ii) s24_21/Q6(c)(iv)		旧卷按题给 3200–3650。
-2.7	On esterification, the C=O absorption changes from 1670–1740 to 1710–1750 cm⁻¹.	MS	2	s23_22/Q5(d)(iv) w23_22/Q3(c)(iv)		两类羰基范围重叠。只有图中确有变化或题表可区分时才据此比较。
+2.7	On esterification, the C=O absorption changes from 1670–1740 to 1710–1750 cm⁻¹.	MS	2	s23_22/Q5(d)(iv) w23_22/Q3(c)(iv)		两类 C=O 的范围重叠。只有图中确有变化或题表可区分时才据此比较。
 3.1	The horizontal axis shows the mass-to-charge ratio, m/e. Peak heights show relative abundances.	课本	0		B42 S22c2	—
 3.2	The base peak is the peak of the most abundant ion.	SME	0		S22c2	—
 3.3	Isotopes are atoms of the same element with the same number of protons but different numbers of neutrons.	MS	5	s15_21/Q1(b)(i) w18_22/Q1(c)(i) w20_22/Q1(c) s25_21/Q2(a) w25_22/Q1(a)(ii)	S22c2	—
@@ -16,7 +16,7 @@
 3.5	The relative isotopic masses and the relative abundances of the isotopes are needed.	MS	1	w25_22/Q1(a)(iii)	B42	仅问另一项数据的题可另见 s20_21/Q1(a)(ii) 和 w25_21/Q1(a)(iii)。
 4.1	A molecular ion is formed when a complete molecule loses one electron.	课本	0		B43 S22d1	—
 4.2	Relative molecular mass is the weighted mean mass of a molecule relative to one twelfth of the mass of a carbon-12 atom.	MS	3	s17_21/Q1(a) m19_22/Q2(a)(i) s21_21/Q1(a)(i)	B40	—
-4.3	The molecular ion peak gives the relative molecular mass of the compound.	课本	0		B43 S22d2	限题设通常的单正电荷。含卤素时须先分清同位素峰。
+4.3	The molecular ion peak gives the relative molecular mass of the compound.	课本	0		B43 S22d2	限通常的单正电荷。含 halogen 时须先分清 isotope peaks。
 4.4	A molecular ion can break up to form a positive ion and a radical.	课本	0		B43 B44 S22c1	—
 5.1	The [M+1]⁺ peak arises mainly from molecules containing one ¹³C atom in place of a ¹²C atom.	SME	0		S22e1 B45	—
 5.2	Chlorine has two isotopes, ³⁵Cl and ³⁷Cl, with relative abundances of about 3 : 1.	MS	2	s22_23/Q5(b)(ii) m25_22/Q1(d)(i)	S22e3 B46	—

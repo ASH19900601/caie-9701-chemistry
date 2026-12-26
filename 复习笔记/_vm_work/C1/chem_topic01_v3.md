@@ -394,7 +394,7 @@ MS 原文即为 *type of orbital: s p d — number of orbitals:* **4 9 5**　〔
 - 题目若问 "s orbital"，就是**一个圆**——别画成哑铃。
 </div>
 
-### Free radicals — 自由基（考纲 1.3.9）
+### Free radicals（考纲 1.3.9）
 
 <div class="box definition" markdown="1">
 <span class="label">FREE RADICAL ｜ 定义（考纲 1.3.9）— MS 措辞已融进定义</span>
@@ -402,14 +402,14 @@ MS 原文即为 *type of orbital: s p d — number of orbitals:* **4 9 5**　〔
 
 **MS 万能背诵方案（背这一句）**：**A free radical is a species with one or more unpaired electrons.**　〔9701/22 M/J 2019 Q4(d)(i)；9701/22 O/N 2023 Q2(e)(i)；9701/21 & 9701/23 O/N 2024 Q2(b)(i)〕
 
-- 写法：用一个点表示那个未配对电子，如 **Cl•**、**•CH₃**（MS 原文即 *Cl● and ●CH₃*　〔9701/22 O/N 2016 Q5(a)(i)〕）。
-- 产生方式：**homolytic fission**（共价键两个电子各归一方）。这部分机理在 **主题 14 Hydrocarbons（free-radical substitution）** 详讲，此处只需掌握定义与写法。
+- 写法：用一个点表示这个 unpaired electron，如 **Cl•**、**•CH₃**（MS 原文即 *Cl● and ●CH₃*　〔9701/22 O/N 2016 Q5(a)(i)〕）。
+- 产生方式：**homolytic fission**（共价键两个电子各归一方）。该 mechanism 在 **主题 14 Hydrocarbons（free-radical substitution）** 详讲，此处只需掌握定义与写法。
 - 例：Cl• 的排布 1s²2s²2p⁶3s²3p⁵，3p 中有 **1 个 unpaired electron**。
 </div>
 
 <div class="box tip" markdown="1">
 <span class="label">COMMON ERROR — 定义里的 "one or more" 不能漏</span>
-MS 写的是 *one **or more** unpaired electrons*。只写 "a species with an unpaired electron" 通常也接受，但**写全更保险**——因为有些物种（如 O 原子、某些双自由基）有 2 个未配对电子。另外**别把 radical 说成 ion**：radical 通常 **electrically neutral**，它的特征是"电子未配对"，不是"带电"。
+MS 写的是 *one **or more** unpaired electrons*。只写 "a species with an unpaired electron" 通常也接受，但**写全更保险**——因为有些物种（如 O 原子、某些 diradicals）有 2 个 unpaired electrons。另外**别把 radical 说成 ion**：radical 通常 **electrically neutral**，它的特征是"电子未配对"，不是"带电"。
 </div>
 
 ---

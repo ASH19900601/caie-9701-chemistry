@@ -1,6 +1,6 @@
-# 主题 13　有机化学基础
+# 主题 13　Introduction to organic chemistry
 
-[MS 出处](../../主题13_MS出处.html) · [角标对照表](../MS/C13.tsv) · [重建和验证](../MS/README.md)。本轮仅增加评分标记，原复核数据为之前的记录。生成底稿后请运行下列角标步骤，避免把未标注版当作成稿。
+[MS 出处](../../主题13_MS出处.html) · [角标对照表](../MS/C13.tsv) · [重建和验证](../MS/README.md)。有机化学术语已统一为英文。原有评分依据未改，已按最新排版调整角标位置。下方命令会从可编辑稿生成底稿，再输出带角标的 PDF。
 
 [背诵笔记](../../主题13_有机化学基础.pdf) · [逐题分析](../../主题13_逐题分析.html) · [第 13–22 章改稿建议](../../9701-背诵笔记批注分析与第13-22章改稿建议.pdf)
 
@@ -22,12 +22,12 @@
 
 使用 Python 3.12。PDF 需要 Liberation Sans、Liberation Serif、DejaVu Sans 及 Noto Sans CJK 的常规与粗体字体。默认从 Linux 的 `/usr/share/fonts` 读取。其他系统可用 `CHEM_FONT_ROOT` 指定包含相同子目录的字体根目录。生成 HTML 需要完整仓库中的题库和相应的 PNG 文件。
 
-在本目录运行以下命令。两个生成脚本分别覆盖对应的 PDF 和 HTML。
+在本目录运行以下命令。将同步更新带角标的 PDF、出处页、总表及逐题 HTML。
 
 ```bash
 python3 -m pip install -r requirements.txt
-python3 chapter13.py
-python3 ../MS/edition.py 13 --rebuild --input ../../主题13_有机化学基础.pdf
+python3 ../MS/edition.py 13 --rebuild
+python3 ../MS/audit.py --rebuild
 python3 analysis.py
 python3 check.py
 ```

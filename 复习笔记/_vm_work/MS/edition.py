@@ -14,9 +14,9 @@ def source(c, filename, folder, custom):
     if c==12:
         return HERE.parent/'C12/v3.pdf'
     path=folder/filename
-    if c==10:
-        # The hydrated nitrate explanation has changed since the archived draft.
-        subprocess.run([sys.executable, str(HERE.parent/'C10/chapter10.py'),
+    if c in (10,11,13):
+        # These chapters have edited source drafts and new marker locations.
+        subprocess.run([sys.executable, str(HERE.parent/f'C{c}/chapter{c}.py'),
                         '--output', str(path)], check=True, stdout=subprocess.DEVNULL)
         return path
     path.write_bytes(subprocess.check_output(

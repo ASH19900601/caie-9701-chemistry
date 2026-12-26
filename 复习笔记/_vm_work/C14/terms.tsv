@@ -1,0 +1,84 @@
+page	first	last	style	text
+1	0	2	title	主题 14    Hydrocarbons
+1	10	11	band	14.1    Alkanes   Properties and preparation
+1	31	40	text	Saturated 只含 single bonds，unsaturated 有 C=C 或 C≡C。CₙH₂ₙ 可为 open-chain alkene 或 cycloalkane。
+1	45	51	text	Alkane 只含 σ bonds。C=C 的 π bond 富电子，吸引 electrophiles。Hydrogenation 保留 carbon skeleton。
+1	76	76	text	Cracking 断 C–C，隔绝空气可避免 combustion。Crude oil 加热汽化后，按沸点进行 fractional distillation。
+1	81	82	text	Straight-chain alkanes 越长，电子越多，London forces 越强，沸点越高。Heavy fractions 较黏、难挥发。\n比较互为 isomers 的 alkanes，branching 越多，分子间接触面积一般越小，沸点越低。
+1	85	87	explain	理解   什么时候要从两分子 alkane 配起？
+1	88	100	box	若只得 alkanes 和 open-chain monoalkenes，前者比 CₙH₂ₙ 多 2H，故两边 alkane 分子数须相同。\n2C₇H₁₆ → C₆H₁₄ + C₄H₁₀ + 2C₂H₄。剩余的 C 要够用，每个 monoalkene 至少有两个 C。
+2	3	4	band	14.1    Combustion, exhaust gases and catalytic converters
+2	39	43	text	两式假定 C 只生成 CO 或只生成 C。尾气可含多种含 C 产物。Unburnt hydrocarbons 来自未燃的 fuel。
+2	46	49	explain	理解   由 combustion 反推 CₓHᵧ
+2	50	69	box	1 mol CₓHᵧ 经 complete combustion 消耗 (x + y/4) mol O₂，生成 x mol CO₂ 和 y/2 mol H₂O。\n冷至室温，水凝结。O₂ 过量时剩 CO₂ 和 O₂。过量 KOH(aq) 吸收 CO₂，体积减小量即 V(CO₂)。
+2	76	82	text	N≡N 很强，高温提供 activation energy。NO₂ 可形成 HNO₃，也参与 NO₂ + SO₂ → NO + SO₃。
+3	3	4	band	14.1    Free-radical substitution
+3	17	23	text	Br₂ 的 mechanism 相同。CH₃CH₃ + Br₂ → CH₃CH₂Br + HBr。一次 substitution 耗一分子 X₂。
+3	26	35	text	Cl• 是中性 Cl 原子，有 17 个电子，最外层 3s²3p⁵，有一个 unpaired electron。Cl⁻ 多一个电子。
+3	36	37	sub	Initiation
+3	41	45	text	室温暗处能量不足以使 Br–Br 发生 homolytic fission，Br• 不足，hexane 与 Br₂ 混合后仍呈橙色。
+3	46	47	sub	Propagation
+3	64	75	text	第一步移走一个 H 原子，直接生成 HCl。第二步用 Cl₂，另一个 Cl 以 Cl• 的形式留下。\n将两式相加并约去两边相同的 free radicals，就得到净反应。
+3	76	77	sub	Termination
+3	101	103	explain	理解   生成 chloroethane，怎样判断是哪一步？
+3	104	114	box	Ethyl radical 遇 Cl₂，生成 chloroethane 后还剩 Cl•，属 propagation。若遇 Cl•，两个 free radicals\n都被消耗，属 termination。若指定生成 organic product，须选含 C 的 free radical 参与的这一步。
+4	3	4	band	14.1    Substitution products   从反应位置推产物
+4	9	9	text	Alkane 的 H 即使等价，仍可继续 substitution。过量 alkane、限量 X₂ 可提高 monohalogenoalkane 比例。
+4	30	39	text	Propane 的两端等价。要制 1-chloropropane，先移去末端 C 上的 H。若指定 2-chloropropane，\nunpaired electron 就要留在中间 C 上。仅写 C₃H₇• 看不出 free radical 的位置。
+4	69	72	text	保留原有 C–C。倒推时断开新键，两侧应各得到一个可能的 free radical。对简单 alkyl radicals，\n带 unpaired electron 的 C 直接相连的 alkyl groups 越多，通常越稳定。
+4	76	86	text	继续 substitution 可得 CHCl₃、CCl₄。两个 •CH₂Cl 结合得 ClCH₂CH₂Cl。每轮重新找 C–H。
+4	89	91	explain	理解   Ethane 经多次 substitution 后，怎样去掉重复结构？
+4	92	124	box	用一对数表示两个 C 上的 Cl 数，每端可有 0 至 3 个。两端等价，(1, 2) 和 (2, 1) 是同一种。\n按左端不多于右端排列。左端为 0、1、2、3 时各有 4、3、2、1 种。扣掉未反应的 (0, 0)，\n共 9 种含 Cl 的二碳产物。若计 stereoisomers，还须逐个检查新形成的 chiral centres。
+4	126	134	warn	若指定 alkene 发生 free-radical substitution，可从与 C=C 相邻的 saturated carbon 移去 H。\n例如 CH₂=CHCH₃ 可形成 CH₂=CHCH₂•，原 C=C 保留。
+5	43	58	text	热浓 ethanolic NaOH 有利于 elimination，也可用 KOH。脱去 H 和 X 相当于失去 HX，\n但碱性条件下方程式应写 H₂O 和盐。水溶液中 OH⁻ 主要作 nucleophile，替换 X。
+5	63	71	text	Al₂O₃ 是 catalyst。浓 H₂SO₄ 作 dehydrating agent，也可用浓 H₃PO₄。若通过热 Al₂O₃ 的是\nlong-chain alkane，发生的就是 cracking，产物碳数减少。
+5	105	116	text	先固定与 X 或 –OH 相连的 C，在左右找带 H 的相邻 C，分别形成 C=C。连接方式只有两种，\n计入 cis–trans isomers 后共三种。Terminal alkene 的 =CH₂ 上有两个相同的 H。
+5	119	121	explain	理解   相邻 C 上没有 H，或两侧等价
+5	122	136	box	(CH₃)₃CCH₂Br 的相邻 C 已有四个 C–C，无 H 可脱。Pentan-3-ol 两侧等价，往任一侧发生\nelimination 都得 pent-2-ene，仍分 cis 和 trans。环上还要查 side chain，C=C 也可在环外。
+6	3	4	band	14.2    Addition reactions   Conditions and the bromine water test
+6	16	19	text	以 CH₃CH=CH₂ 为例，无论从哪个方向发生 addition，试剂的两部分都接在原 C=C 两端。\n两个方向可产生不同的 isomers。每次 addition 都没有小分子 by-product。
+6	60	83	text	Hydration 用 steam，工业制 ethanol 约 300 °C、60 atm。HCl(g)、HI(g) 与 HBr(g) 类似。\nX₂ 使相邻 C 各接一个 X，HX 只引入一个 X。两者与 alkene 的反应均为 electrophilic addition。
+6	108	118	text	褪色表明 Br₂ 被消耗，过量时仍有颜色。Clear 只指透明，观察要写 colourless。有 C=O 不等于有 C=C。\n若有 reducing agent，褪色也可来自 redox。例如 methanoic acid 能还原 Br₂。
+6	124	140	box	Ethene 遇 Br₂，在惰性 organic solvent 中得 BrCH₂CH₂Br。在 bromine water 中 H₂O 可进攻\nintermediate，失 H⁺ 得 HOCH₂CH₂Br。热 NaOH(aq) 使两者发生 hydrolysis，均得 ethane-1,2-diol。
+6	142	146	warn	倒推时，两个 Br 必须在相邻 C 上，才可能由普通 monoalkene 直接加一分子 Br₂ 得到。
+7	3	4	band	14.2    How many C=C bonds react?   Stoichiometry of addition
+7	7	8	text	确认试剂恰好用完或已知实际消耗量，并排除其他会消耗试剂的 functional groups。\n每个分子的 C=C 数等于消耗的试剂与原分子的物质的量之比。
+7	11	13	explain	理解   由 Br₂ 的质量求 C=C 数
+7	14	34	box	2.800 g unsaturated acid 的 Mᵣ 为 280，恰好消耗 3.196 g Br₂。\nn(Br₂) = 3.196 ÷ 159.8 = 0.0200 mol，n(acid) = 2.800 ÷ 280 = 0.0100 mol。\n每分子有 0.0200 ÷ 0.0100 = 2 个 C=C。若只给加入量，先扣除剩余的 Br₂。
+7	75	94	text	C₁₀H₁₆ 比 C₁₀H₂₂ 少 6 个 H。扣去 ring 对应的 2 个，余下 4 个对应两个 C=C。加 Br₂ 时两端各接 Br，\n加 HBr 时每个 C=C 只接一个 Br，分别判断 major product。图中只表示连接方式。
+7	97	103	text	1 mol limonene 需 2 mol H₂，室温常压下为 2 × 24.0 = 48.0 dm³。Six-membered ring 本身不算 C=C。\n若 addition 后要数 chiral centres，逐个比较四个 groups，包括沿环两侧走出的两条路径。
+7	143	154	text	还原 aldehyde 或 ketone 并保留 C=C，选 NaBH₄。与过量 HBr 共热，查 alcohol 的 –OH 能否换成 Br。\nFats 和 oils 的链经 hydrogenation 后，cis C=C 减少，链较易紧密排列，熔点通常升高。
+8	3	4	band	14.2    Mechanism of electrophilic addition
+8	14	16	text	C=C 的 π electrons 先供给 electrophile。Heterolytic fission 时，原键的两个电子都归同一原子。
+8	67	91	text	从 C=C 指向近端 Br，从 Br–Br 指向远端 Br。一个 C 接 Br，另一个成 C⁺。再从 Br⁻ 的 lone pair 指向\nC⁺，得 1,2-dibromoethane。图为简化模型。若画 bridged bromonium ion，Br⁺ 同时连两个 C。
+8	139	157	text	H 接末端 CH₂，中央 C 成为 C⁺。Br⁻ 作 nucleophile，给出电子对形成 C–Br，得 2-bromopropane。\n换 HCl 或 HI 时，须同时更换对应的 anion 和产物。
+8	159	174	warn	每支完整的 curly arrow 代表一对电子，起点在键或 lone pair 上。δ⁺、δ⁻ 标在完整试剂上。\nIntermediate 用完整的 + 和 −。仅有三个 single bonds 的 C⁺ 上不画 lone pair。
+9	3	4	band	14.2    Markovnikov addition   哪条途径生成 major product？
+9	56	65	text	绿色直箭头表示沿 σ bond 供电子的方向。整个离子仍带 +1 电荷。\n要数与 C⁺ 直接相连的 alkyl groups，不能按 carbon chain 的总长度比较。
+9	98	116	text	先画出可能的 carbocations，再比较稳定性。2-Methylpropene 加 HCl 时，(CH₃)₃C⁺ 比 (CH₃)₂CHCH₂⁺\n稳定，major product 是 (CH₃)₃CCl。不能用最终 halogenoalkane 的稳定性解释比例。
+9	119	121	explain	理解   C=C 两端 H 数相同
+9	122	135	box	But-2-ene 两端等价，加 HBr 接法唯一。Pent-2-ene 两端各有一个 H 却不等价，得 2-bromopentane\n和 3-bromopentane。前者有一对 enantiomers，后者连两个 ethyl groups，计 stereoisomers 共三种。
+10	3	4	band	14.2    Applying the mechanism   换试剂后怎样画 curly arrows？
+10	7	30	text	试剂写成 Aδ⁺–Bδ⁻。先由 C=C 指向 A，另从 A–B 指向 B。A 接在哪一端，另一端就成为 C⁺。\n最后从 B⁻ 上参与成键的 lone pair 起笔。
+10	60	71	text	I 先接末端，留下较稳定的 secondary carbocation。Br⁻ 再进攻中央 C。换成 ICl 仍是 I 先接。
+10	109	121	text	如 HOCl 按所给极性发生 heterolytic fission，O–Cl 的电子归 O。若有 N=O 和 N–Cl，只断 N–Cl。
+10	131	144	text	H₃PO₄ 先给 H⁺，作 Brønsted–Lowry acid。再由 H₂O 的 O 用 lone pair 进攻 C⁺，得带三条键的 O⁺。
+10	171	184	text	从 O⁻ 的 lone pair 指向移走的 H，同时从该 O–H 指回 alcohol 的 O。Propene 发生 hydration 时，\n先形成的 secondary carbocation 更稳定，所以 major product 是 propan-2-ol。
+11	3	4	band	14.2    Oxidation   两组 KMnO₄ 反应条件
+11	19	23	text	酸性时 MnO₄⁻ 耗尽才褪色。Oxidising agent 过量可仍显紫色。褪色不能说明 carbon chain 已断。
+11	27	42	text	只打开 π bond。用 H₂O + [O] 提供两个 O 和两个 H，每个 C=C 使 Mᵣ 增加 34。\n原有的 alcohol 的 –OH 也要计入产物。
+11	73	79	text	断开后逐端判断，只数与原 C=C 各端直接相连的 H。R 表示 hydrocarbon group，= 代表另一端。
+11	116	126	text	RCH= 先生成 aldehyde，再氧化为 carboxylic acid。末端 CH₂= 可依次生成 HCHO、HCOOH，\n再氧化为 CO₂ 和 H₂O。若问气体，可用 limewater 检验，出现白色沉淀。
+11	130	140	text	第一式两端分别需 1 和 2 个 O。第二式需 3 和 2 个。若其他 functional groups 也被氧化，须另计 O。
+11	142	144	warn	一种 organic product 不代表只有一种含 C 产物。CO₂ 含 C，却不属于 organic compounds。
+12	3	4	band	14.2    Locating C=C bonds   从 oxidation products 接回原结构
+12	8	20	text	标出新形成的 carbonyl carbons。Ketone 写回 R₂C=，–COOH 去两个 O 并补 H，写回 RCH=。\nCO₂ 对应末端 CH₂=。同一 fragment 有两个断点时，先检查能否接回原 ring。
+12	43	46	text	若只得一种 carboxylic acid，两种都可能。还要看总碳数、有无 CO₂、是否只有一种含 C 产物。\nOxidative cleavage 后通常无法恢复原来的 cis–trans configuration。
+12	74	81	text	原 C=C 两端仍由三个 C 连着。左图两端各有一个 H，得 pentanedioic acid。右图连 CH₃ 的一端无 H，\n形成 ketone，另一端形成 carboxylic acid。倒推环大小时，side chain 的 CH₃ 不算入环。
+12	84	94	text	Propanedioic acid 给出中段 =CH–CH₂–CH=。左接 CH₂=，右接 =C(CH₃)₂，共 1 + 3 + 3 = 7 个 C，\nO 共 3 + 4 + 1 = 8 个。若有多种配对，都要正向再切一次。
+12	98	107	text	(CH₃)₂C=C(CH₃)CH₂OH 先在断点给出 propanone 和 CH₃COCH₂OH，后者的 –CH₂OH 继续氧化，\n最终得到 CH₃COCOOH。在酸性水溶液中加热也可能发生 ester hydrolysis。
+12	109	109	warn	数含 ketone 的产物分子时，同一分子即使有两个 ketone groups 也只计一次。
+13	3	4	band	14.2    Addition polymerisation   Monomers, repeat units and chains
+13	57	58	text	将 C=C 横放，两端的 groups 留在原位。改为 C–C，再从两端各伸出一条 single bond 穿过括号。\nPropene 的第三个 C 成为 side group，不能画入 backbone。
+13	75	78	text	画两个 repeat units，用四个 backbone carbons，两端留键。倒推 monomer 时，每次取原 C=C 的两个 C，\n去掉伸出键，恢复 C=C。Cycloalkenes 成链后环仍保留。n 表示 degree of polymerisation。
+13	111	123	text	忽略 end groups，n ≈ Mᵣ(polymer) ÷ Mᵣ(monomer)。反应完全后 C=C 吸收（1500–1680 cm⁻¹）消失。

@@ -1,10 +1,13 @@
 """AS Chemistry 9701 · Topic 11. Layout, vector diagrams and editable pages."""
 import fitz, re, io, math, os, collections
+import argparse
 from pathlib import Path
 from fontTools.ttLib import TTFont
 from fontTools import subset
 from functools import lru_cache
-P = Path(__file__).resolve().parents[2] / '主题11_第17族.pdf'
+cli = argparse.ArgumentParser(description=__doc__)
+cli.add_argument('--output', type=Path, help='Path to the unmarked PDF before the MS step')
+P = cli.parse_args().output or Path(__file__).resolve().parents[2] / '主题11_第17族.pdf'
 FONT_HOME = Path(os.environ.get('CHEM_FONT_ROOT', '/usr/share/fonts'))
 nav = '064F93'
 blue = '1653BC'
@@ -354,8 +357,8 @@ tag('Identifying the halogen   ·   water and hexane')
 tbl(['Halogen present|Cl₂|Br₂|I₂',
      'In water|pale green|orange-brown|brown',
      'In hexane|very pale green|orange|purple'],[28,24,25,23],10.9,4.3)
-zh('Cl⁻、Br⁻、I⁻ 均无色。没有置换时，原来的卤素仍在。例如向 NaCl 溶液加入溴水，橙色保留。')
-zh('己烷或环己烷与水不互溶，密度较小，形成上层。非极性的卤素分子易溶于这层有机溶剂。')
+zh('Cl⁻、Br⁻、I⁻ 均无色。没有置换时，原来的卤素仍在。向 NaCl(aq) 加 bromine water，橙色保留。')
+zh('Hexane 和 cyclohexane 均与水不互溶，密度较小，形成上层。非极性卤素分子易溶于此 organic layer。')
 warn('上层呈紫色只能说明此时有 I₂。它可能由 I⁻ 被氧化而来，也可能是原先加入的 I₂。')
 end()
 
@@ -392,7 +395,7 @@ tbl(['Ion|Precipitate|Dilute NH₃(aq)|Conc. NH₃(aq)',
 zh('氨与 Ag⁺ 形成可溶性配合物。AgBr 在稀氨水中只溶少量，大部分仍留在管底。')
 zh('过量稀氨水仍是稀氨水。用足量浓氨水才能完全溶去 AgBr，混合物中剩下的黄色固体是 AgI。')
 zh('AgCl 溶于氨水后再加过量稀硝酸，NH₃ 转化成 NH₄⁺，白色 AgCl 重新析出。')
-warn('若卤代烷只有卤素不同，C–I 比 C–Br、C–Cl 弱，碘代烷水解最快，最先出现沉淀。')
+warn('对同一 R 的 R–X，C–I 比 C–Br、C–Cl 弱，iodoalkane 的 hydrolysis 最快，最先出现沉淀。')
 end()
 
 start('11.3   Concentrated sulfuric acid','11.3     Halides and concentrated sulfuric acid   卤化物与浓硫酸')
@@ -463,4 +466,5 @@ en('Chloric(I) acid (hypochlorous acid) is a weak acid. It partially dissociates
 warn('问活性分子写 HOCl，问活性离子写 ClO⁻。两者中 Cl 都是 +1。Cl⁻ 是氯离子。')
 end()
 
-gen()
+if not os.getenv('LAYOUT_ONLY'):
+    gen()

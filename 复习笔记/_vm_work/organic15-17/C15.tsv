@@ -3,7 +3,7 @@
 1.2	In (CH₃)₃CBr, the carbon bonded to Br is bonded to three other carbon atoms.	MS	1	w22_22/Q1(e)(ii)	S15b5	—
 2.1	A nucleophile is an electron pair donor.	MS	2	s19_21/Q5(a) s19_23/Q5(a)(ii)	S15d1	—
 2.2	In nucleophilic substitution, a nucleophile replaces the halogen atom.	SME	0		S15d1 B327	—
-2.3	In this reaction, CN replaces the Br atom.	MS	1	s19_23/Q5(a)(iv)	S15e2	MS 支持替换的基团。换用其他溴代烃时，保留原有碳骨架。
+2.3	In this reaction, CN replaces the Br atom.	MS	1	s19_23/Q5(a)(iv)	S15e2	MS 支持换入的 group。换用其他 bromoalkanes 时，保留原 carbon skeleton。
 2.4	Excess ammonia reduces further substitution of the amine.	课本	0		B329 S15e2	—
 2.5	OH⁻ is negatively charged and is more strongly attracted to the δ⁺ carbon than NH₃.	MS	1	s24_23/Q4(c)(ii)		这是评分标准允许的一条比较思路，题中也允许从 N 的电负性解释另一种选择。
 3.1	A hydrogen atom and a bromine atom are removed from adjacent carbon atoms.	SME	0		S15a1 B332	—
@@ -13,8 +13,8 @@
 4.3	The nucleophile donates a lone pair to the δ⁺ carbon atom.	SME	0		S15d1 B330	—
 4.4	At the same time, the C–X bond breaks heterolytically and X leaves as X⁻.	SME	0		S15d2 B330	—
 5.1	A tertiary carbocation is more stable than a primary carbocation.	MS	2	w16_21/Q4(c)(iii) w17_21/Q3(c)(ii)	S15d3	—
-5.2	Three alkyl groups donate electron density by the positive inductive effect.	MS	5	w16_21/Q4(c)(iii) w17_21/Q3(c)(ii) s19_23/Q5(c)(ii) s22_21/Q3(c)(iii) s24_23/Q4(f)(ii)	S15d3	其他反应中就三个烷基的正诱导效应明确给分时也计入。
-5.3	This reduces the positive charge density on the carbon atom.	MS	3	w16_21/Q4(c)(iii) w17_21/Q3(c)(ii) w18_22/Q4(d)(i)	S15d3	仅指正电荷密度降低这一作用，不限定碳正离子级别。
+5.2	Three alkyl groups donate electron density by the positive inductive effect.	MS	5	w16_21/Q4(c)(iii) w17_21/Q3(c)(ii) s19_23/Q5(c)(ii) s22_21/Q3(c)(iii) s24_23/Q4(f)(ii)	S15d3	若其他反应的 MS 明确给出三个 alkyl groups 的 positive inductive effect，也计入。
+5.3	This reduces the positive charge density on the carbon atom.	MS	3	w16_21/Q4(c)(iii) w17_21/Q3(c)(ii) w18_22/Q4(d)(i)	S15d3	仅指降低 positive charge density 这一作用，不限定 carbocation 的类别。
 5.4	The C–Br bond breaks heterolytically to form a carbocation and Br⁻. This is the slow step.	SME	0		S15d2 B331	—
 5.5	The nucleophile donates a lone pair to the carbocation.	SME	0		S15d2 B331	—
 5.6	Secondary halogenoalkanes react by a mixture of SN1 and SN2, depending on structure.	SME	0		S15d4	—

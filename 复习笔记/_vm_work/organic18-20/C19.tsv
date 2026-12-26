@@ -10,8 +10,8 @@
 3.2	The cyanide ion attacks the carbonyl carbon, forming a negatively charged intermediate.	SME	0		S19b3 S17c1 B355	—
 3.3	The negatively charged oxygen accepts a proton from HCN.	SME	0		S17c1 B355 S19b3	—
 3.4	The carbonyl group is planar, so CN⁻ can attack from either side.	MS	3	s15_21/Q3(b)(ii) s16_22/Q5(c)(iii) w22_21/Q5(a)(iii)		—
-3.5	The product has a carbon atom bonded to four different groups.	MS	2	s16_22/Q5(c)(iii) s18_22/Q4(d)(iii)		限生成新手性中心的例子。
-3.6	There is an equal chance of forming either optical isomer.	MS	2	s15_21/Q3(b)(ii) s16_22/Q5(c)(iii)		限无其他手性影响的体系。
+3.5	The product has a carbon atom bonded to four different groups.	MS	2	s16_22/Q5(c)(iii) s18_22/Q4(d)(iii)		仅限形成新 chiral centre 的例子。
+3.6	There is an equal chance of forming either optical isomer.	MS	2	s15_21/Q3(b)(ii) s16_22/Q5(c)(iii)		仅限没有其他 chiral influence 的体系。
 3.7	In the product from propanone, the central carbon is not bonded to four different groups.	MS	1	w24_21/Q4(a)(ii)		—
 4.1	Hydrolysis is the breakdown of a compound using water.	SME	0		S19b4	—
 4.2	Heating a nitrile under reflux with dilute hydrochloric acid produces a carboxylic acid and an ammonium salt.	SME	0		S19b4 B345 B346	—
