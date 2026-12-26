@@ -102,6 +102,9 @@ main{min-height:0;display:flex;flex:1}
 .edge-label text{fill:#465f87;font-weight:560}
 .growth rect{fill:#f2efff;stroke:#ded3f8}.growth text{fill:#6743b1}
 .equilibrium rect{fill:#ffeff6;stroke:#fad1e6}.equilibrium text{fill:#a33c69}
+.reaction-type text{font-family:Arial,sans-serif;font-weight:600}
+.reaction-type.idle:not(.equilibrium) rect{fill:#f8fbff;stroke:#e4ebf7}
+.reaction-type.idle:not(.equilibrium) text{fill:#344e77}
 .edge-label:not(.idle) rect{fill:var(--line);stroke:var(--line)}
 .edge-label:not(.idle) text{fill:white}
 .faded{opacity:.135}
@@ -258,9 +261,10 @@ details[open]>summary::before{transform:rotate(45deg) translateY(-1px)}
 
 /* A listing of aligned, orthogonal in/out arrows for the chosen compound. */
 .view-switch{background:#fff;display:inline-flex;align-items:center;border:1px solid #dce5f2;padding:3px;border-radius:12px}
-.view-switch button{min-height:31px;font-size:13px;white-space:nowrap;color:#52688c;padding:0 14px}
-.view-switch button[aria-pressed=true],.labels[aria-pressed=true]{color:#275bd4;background:#e9f1ff;font-weight:650;opacity:1;cursor:default}
-.labels[aria-pressed=true]{cursor:pointer}
+.view-switch button{gap:0;min-height:31px;font-size:13px;white-space:nowrap;color:#52688c;padding:0 14px}
+.view-switch button[aria-pressed=true]{color:#275bd4;background:#e9f1ff;font-weight:650;opacity:1;cursor:default}
+@media(max-width:460px){.label-switch button span{display:none}.label-switch button{padding:0 6px}}
+@media(max-width:360px){#list .count{display:none}.label-switch button{padding:0 4px}}
 .row-hit{cursor:pointer}
 .bank-title,.flow-label{fill:#274985;font-weight:630}
 .in.bank-title,.in.flow-label,.selected.flow-label{fill:#205dd2}

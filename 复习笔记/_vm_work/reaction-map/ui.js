@@ -23,7 +23,7 @@ const ib=(k,icon,label,on=false)=>btn(k,ico(icon),'icon'+(on?' active':''),label
 const tag=(s,x='')=>'<span class="tag '+x+'">'+esc(s)+'</span>'
 const titles=['','Atomic structure','Atoms, molecules and stoichiometry','Chemical bonding','','','','Equilibria','','','','Group 17','Nitrogen and sulfur','Introduction to organic chemistry','Hydrocarbons','Halogen compounds','Hydroxy compounds','Carbonyl compounds','Carboxylic acids and derivatives','Nitrogen compounds','Polymerisation','Organic synthesis','Analytical techniques']
 const tabs={map:['network','反应网络'],paths:['route','合成路径'],tests:['flask','Chemical tests'],quiz:['quiz','自测']}
-const defaults=()=>({mode:'map',labels:false,locate:false,prevLocate:false,node:'',edge:'',test:'',query:'',topic:'',type:'',reagent:'',ext:false,display:false,panel:'',last:'',big:false,from:'ene',to:'ac',start:'',goal:'',route:0,quiz:[],qi:0,known:0,reveal:false})
+const defaults=()=>({mode:'map',labels:'types',locate:false,prevLocate:false,node:'',edge:'',test:'',query:'',topic:'',type:'',reagent:'',ext:false,display:false,panel:'',last:'',big:false,from:'ene',to:'ac',start:'',goal:'',route:0,quiz:[],qi:0,known:0,reveal:false})
 let state=defaults(),saved=[]
 try{saved=JSON.parse(localStorage.getItem('atlas:9701:saved')||'[]').filter(id=>R[id])}catch{}
 let timer
@@ -285,7 +285,11 @@ function controls(){
  const shortNote=state.mode==='paths'?'示例结构 · 最多 6 步':isTests?'点击物质查看相关检验':state.mode==='quiz'?'先回忆，再核对':state.display?'Displayed formula · 示例结构':''
  $('context').innerHTML=local?
    '<div class="view-switch" role="group" aria-label="局部和全图切换"><button data-do="locate" aria-pressed="'+!state.locate+'" '+(!state.locate?'disabled':'')+'>'+(local==='compound'?'只看相关':local==='steps'?'逐步路线':'单步反应')+'</button><button data-do="locate" aria-pressed="'+state.locate+'" '+(state.locate?'disabled':'')+'>全图位置</button></div>':
-   state.mode==='map'&&!filtered()?'<button class="card-button labels" aria-pressed="'+state.labels+'" data-do="labels">'+ico('label')+(state.labels?'隐藏标签':'显示标签')+'</button>':esc(shortNote)
+   state.mode==='map'?
+   '<div class="view-switch label-switch" role="group" aria-label="箭头标签">'+
+   [['types','反应类型'],['tips','试剂提示'],['none','隐藏']].map(([key,label])=>
+    '<button data-do="labels:'+key+'" aria-pressed="'+(state.labels===key)+'" aria-label="'+label+'"><span>'+label.slice(0,-2)+'</span>'+label.slice(-2)+'</button>'
+   ).join('')+'</div>':esc(shortNote)
  let group=(k,v)=>'<span class="'+k+'"><em></em>'+v+'</span>'
  $('legend').innerHTML=state.node&&!isTests&&!state.edge?'<span style="color:#275ee7">'+ico('arrow')+'制备</span><span style="color:#c8427b">'+ico('arrow')+'反应</span>':group('blue','Hydrocarbons / R–X')+group('pink','O-containing')+group('violet','N-containing')
  if(focusOn()==='reaction')$('legend').innerHTML='<span>点物质看相关反应</span>'
@@ -407,7 +411,7 @@ function help(){
  modalReturn='help'
  dialog('使用说明与核查记录','<h1>Reaction Atlas</h1><p>CAIE AS Chemistry 9701 · 2025–2027</p>'+
  '<div class="row">'+tag(Object.keys(N).length+' 类物质')+tag(rx.length+' 条反应')+tag(D.tests.length+' 项检验')+'</div>'+
- '<h3>怎样读图</h3><p>总览只保留少量标记。点「显示标签」查看箭头提示，点箭头或标签看单步反应及完整条件。双指缩放、单指拖动。查看详情后返回原图时保留手动放大的位置。点百分比重新适应屏幕。按 / 搜索，Esc 返回。「恢复全图」清空筛选并回到基础视图。</p>'+
+ '<h3>怎样读图</h3><p>总览默认在每条反应箭头上显示英文 reaction type。点「试剂提示」切换为简短提示，点「隐藏」收起标签。点箭头或标签看单步反应及完整条件。灰色虚线仅连接 Alcohol 和它的三个类别。双指缩放、单指拖动。查看详情后返回原图时保留手动放大的位置。点百分比重新适应屏幕。按 / 搜索，Esc 返回。「恢复全图」清空筛选并回到基础视图。</p>'+
  '<p>点物质进入「只看相关」。左侧蓝色箭头显示制备，右侧粉色箭头显示该物质的反应。每行可以单独点开。切换到「全图位置」可在原图定位，其余物质淡出，无关连线隐藏。</p>'+
  '<p>虚线连接 Alcohol 与三种类别。平行的相反箭头各有自己的条件，详情标有 ⇌ 的反应可逆。+ ROH 表示共同参与的 alcohol。M 表示 reactive metal。C=C cleavage 的不同产物归在 Alkene 旁的虚线框，按两端结构分别判断。点开可见各类产物和条件。短标签仅供定位。</p>'+
  '<p>简式中 R 可代表相应的有机部分，具体范围见原页。部分节点展示代表式，如 poly(ethene)。展开式为各类物质独立的结构示例。逐步合成用路线中的实际简式，点物质可将其设为起点。颜色按学习分组，多官能团结构可能跨组。</p>'+
@@ -422,7 +426,7 @@ function act(action){
  case 'mode':mode(k);return
  case 'node':chooseNode(k);return
  case 'edge':edge(k);return
- case 'labels':state.labels=!state.labels;paint();return
+ case 'labels':state.labels=k;paint();return
  case 'locate':state.locate=!state.locate;paint(true);return
  case 'help':help();return
  case 'book':book();return

@@ -19,7 +19,10 @@ function slot(id){
     getBBox(){return {x:0,y:0,width:1000,height:500}}}
 }
 for (const m of html.matchAll(/\bid="([\w-]+)"/g)) blocks[m[1]]=slot(m[1])
-const document={getElementById(id){assert(blocks[id],'Missing element '+id);return blocks[id]},
+const document={createElement(tag){
+  assert.equal(tag,'canvas')
+  return {getContext(){return {measureText(t){return {width:t.length*10}}}}}
+},getElementById(id){assert(blocks[id],'Missing element '+id);return blocks[id]},
   querySelectorAll(){return []},addEventListener(){},createElementNS(){return slot('virtual')}}
 const env=vm.createContext({document,assert,console,window:{addEventListener(){}},ResizeObserver:class {observe(){}},setTimeout(){},clearTimeout(){}})
 const checks=String.raw`
@@ -28,9 +31,22 @@ for(const [width,height] of [[1194,574],[834,910],[1024,520],[768,752]]){
  act('reset')
  assert.equal(tall,height>width*.97)
  assert.equal(visibleNodes.length,20);assert.equal(matches().length,38)
+ assert.equal(state.labels,'types')
+ assert.equal(scene.innerHTML.split('edge-label reaction-type ').length-1,38)
  act('ext')
+ assert.equal(scene.innerHTML.split('edge-label reaction-type ').length-1,47)
+ for(const r of rx){
+  const html=scene.innerHTML.split('edge-label reaction-type ').slice(1).find(g=>g.split('>')[0].includes('data-edge="'+r.id+'"'))
+  assert(html,r.id)
+  const label=html.split('</g>')[0].split('<text ').slice(1).map(s=>s.split('>')[1].split('<')[0]).join(' ').toLowerCase()
+  assert(label.includes(r.type.toLowerCase()),r.id)
+  if(r.type==='Esterification')assert(label.includes('condensation'))
+  if(r.type==='Hydrolysis')assert(label.includes(r.title.toLowerCase()))
+ }
  assert.equal(visibleNodes.length,26);assert.equal(matches().length,47)
- act('labels');act('displayed')
+ act('labels:none');assert(!scene.innerHTML.includes('edge-label'))
+ act('labels:tips');assert(scene.innerHTML.includes('growth')&&!scene.innerHTML.includes('reaction-type'))
+ act('labels:types');act('displayed')
  const pattern=new RegExp('data-edge="([^"]+)"','g')
  assert.equal(new Set([...scene.innerHTML.matchAll(pattern)].map(x=>x[1])).size,47)
  assert(!/NaN|Infinity/.test(scene.innerHTML))
@@ -66,7 +82,7 @@ for(const [width,height] of [[1194,574],[834,910],[1024,520],[768,752]]){
  assert(routes.length>2);act('routeNext');assert.equal(state.route,1)
  state.from='al';state.to='es';state.route=0;paint(true)
  assert(currentRoute().split);assert(scene.innerHTML.includes("A + B"))
- act('reset');act('mode:quiz');assert(!$('detail').innerHTML.includes('class="method"'))
+ act('reset');act('mode:quiz');assert(!scene.innerHTML.includes('edge-label'));assert(!$('detail').innerHTML.includes('class="method"'))
  act('show');assert($('detail').innerHTML.includes('class="method"'));act('knew');assert.equal(state.known,1)
  act('reset');act('book')
  for(const [k,v] of Object.entries(D.images)){

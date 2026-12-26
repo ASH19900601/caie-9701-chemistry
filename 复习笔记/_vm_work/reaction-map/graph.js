@@ -100,14 +100,14 @@ const orient=()=>view.clientHeight>view.clientWidth*.97
 // Position ports in the logical orientation before transposing the network.
 function board(){
  const w=tall?cardH():W,h=tall?W:cardH()
- const X=w+(tall?117:104),Y=h+(tall?142:118)
+ const X=w+(tall?164:172),Y=h+(tall?187:174)
  const plus=state.ext
  const places={
   am:[0,0],cn:[1.05,0],ac:[2.18,0],al:[4.24,0],hn:[5.29,0],
   cut:[0,1.06],rx:[1.05,1.06],salt:[2.18,1.06],es:[3.19,1.06],p:[3.19,0],
-  vic:[plus?-.2:0,2.24],ene:[1.05,2.24],alk:[2.18,2.24],oh:[3.29,2.24],s:[4.30,2.24],ke:[4.30,1.06],
-  di:[plus?-.43:0,3.24],pol:[1.58,3.24],gas:[2.61,3.24],t:[3.87,3.24],ox:plus?[4.77,3.24]:[5.29,2.24],
-  br:[.47,3.24],dn:[-1.14,2.24],da:[-1.14,1.06],ha:[5.64,1.06],cy:[5.64,2.24],hs:[5.64,3.24]
+  vic:[plus?-.30:0,2.24],ene:[1.05,2.24],alk:[2.18,2.24],oh:[3.29,2.24],s:[4.30,2.24],ke:[4.30,1.06],
+  di:[plus?-.57:0,3.24],pol:[1.58,3.24],gas:[2.61,3.24],t:[3.87,3.24],ox:plus?[4.77,3.24]:[5.29,2.24],
+  br:[.47,3.24],dn:[-1.35,2.24],da:[-1.35,1.06],ha:[5.64,1.06],cy:[5.64,2.24],hs:[5.64,3.24]
  }
  const point=([a,b])=>[a*X,b*Y]
  let loc=Object.fromEntries(Object.entries(places).map(([k,p])=>[k,point(p)]))
@@ -135,8 +135,8 @@ function board(){
  // Reducible groups
  wire('opal','p','R',-.42,'al','L',-.42,'[O]')
  wire('rap','al','L',.42,'p','R',.42,'2[H]')
- wire('sok','s','T',-.36,'ke','B',-.36,'[O]')
- wire('rks','ke','B',.36,'s','T',.36,'2[H]')
+ wire('sok','s','T',-.56,'ke','B',-.56,'[O]')
+ wire('rks','ke','B',.56,'s','T',.56,'2[H]')
  wire('pac','p','L',-.44,'ac','R',-.44,'2[O]')
  wire('rac','ac','R',.32,'p','L',.32,'4[H]')
  // Separate neutralisation, metal, carbonate and acidification routes.
@@ -144,17 +144,17 @@ function board(){
   if(id==='acidify')wire(id,'salt','T',offset,'ac','B',offset,txt)
   else wire(id,'ac','B',offset,'salt','T',offset,txt)
  }
- wire('est','ac','B',.82,'es','T',-.66,'+ ROH',[],.58)
- wire('acid','es','T',.38,'ac','R',.84,'H⁺')
+ wire('est','ac','B',.82,'es','T',-.62,'+ ROH',[[loc.ac[0]+.56*w,.73*Y],[loc.es[0]-.56*w,.73*Y]],.54)
+ wire('acid','es','T',.51,'ac','R',.84,'H⁺',[[loc.es[0]+.255*w,.48*Y],[loc.es[0]-.29*w,.48*Y]],.42)
  wire('est','oh','T',-.53,'es','B',-.53,'',[],.5,true)
  wire('acid','es','B',-.09,'oh','T',-.09,'',[],.5,true)
  wire('base','es','B',.35,'oh','T',.35,'',[],.5,true)
  // Hydrocarbons, halogen and hydroxy compounds
- wire('hx','ene','T',-.34,'rx','B',-.34,'HX')
- wire('elim','rx','B',.34,'ene','T',.34,'− HX')
+ wire('hx','ene','T',-.44,'rx','B',-.44,'HX')
+ wire('elim','rx','B',.21,'ene','T',.21,'− HX')
  wire('x2','ene','L',0,'vic','R',0,'X₂')
- wire('vdi','vic','B',0,'di','T',0,'OH⁻')
- wire('cold','ene','L',.75,'di','T',.60,'[O]')
+ wire('vdi','vic','B',-.13,'di','T',-.15,'OH⁻')
+ wire('cold','ene','L',.75,'di','T',.75,'[O]')
  wire('hot','ene','T',-.78,'cut','B',.40,'')
  wire('hydrogen','ene','R',-.44,'alk','L',-.44,'H₂')
  wire('crack','alk','L',.44,'ene','R',.44,'Cracking')
@@ -186,8 +186,8 @@ function board(){
  wire('bwater','ene','B',-.65,'br','T',.26,'Br₂(aq)')
  wire('bdi','br','L',0,'di','R',0)
  wire('hac','hn','B',.4,'ha','T',-.25,'H⁺')
- wire('cyc','ha','B',-.34,'cy','T',-.34,'− H₂O')
- wire('ring','cy','T',.34,'ha','B',.34,'+ H₂O')
+ wire('cyc','ha','B',-.52,'cy','T',-.52,'− H₂O')
+ wire('ring','cy','T',.49,'ha','B',.49,'+ H₂O')
  wire('rbase','cy','B',0,'hs','T',0,'OH⁻')
  let side=loc.hs[0]+w/2+54
  wire('hacid','hs','R',0,'ha','R',0,'H⁺',[[side,loc.hs[1]],[side,loc.ha[1]]])
@@ -209,7 +209,7 @@ function bend(pts){
 function card(k,at,extra='',opts={}){
  const [x,y]=at,n=N[k],typeView=state.display,h=opts.h||cardH(),w=W,cut=k==='cut'
  const title=opts.alias||(cut?'C=C cleavage':n.name)
- const sz=Math.min(22.7,(w-16)/Math.max(1,title.length*.51))
+ const sz=Math.min(focusOn()?22.7:24,(w-16)/Math.max(1,title.length*.51))
  const attrs=cut?'data-edge="hot"':'data-node="'+k+'"'
  const classes=(cut?'outcome violet':'node '+n.family)+' '+extra
  let yName=typeView&&!cut&&!opts.complete?-Math.min(50,h/2-23):-8
@@ -220,7 +220,7 @@ function card(k,at,extra='',opts={}){
  else if(typeView){
   const area=Math.min(102,h-42)
   lines=display(k,'x="-108" y="'+(yName+8)+'" width="216" height="'+area+'"')
- }else lines=svgLabel(0,23,n.formula,'formula',21)
+ }else lines=svgLabel(0,23,n.formula,'formula',focusOn()?21:23)
  if(opts.hub&&h>245){
   // Anchor the central functional group while the banks grow independently.
   nameTag=svgLabel(0,-70,title,'node-name',sz)
@@ -228,18 +228,44 @@ function card(k,at,extra='',opts={}){
  }
  return '<g transform="translate('+x+' '+y+')" class="'+classes+'" '+attrs+' tabindex="0" role="button" aria-label="'+esc(cut?short(R.hot):title)+'"><rect class="box" x="'+-w/2+'" y="'+-h/2+'" width="'+w+'" height="'+h+'" rx="16"/>'+nameTag+lines+'</g>'
 }
+// The board names each conversion once. Use the same terms as the detail
+// cards, splitting long names only at word boundaries. Multiple reactants
+// and co-products on the locator map do not create additional reactions.
+function typeLines(r){
+ if(r.type==='Esterification')return [r.type,'(condensation)']
+ if(r.type==='Hydrolysis')return r.title.split(' ')
+ if(r.id==='hydrogen')return ['Addition /','reduction']
+ if(r.id==='sub')return [r.type+' (hydrolysis)']
+ if(r.id==='hydrate')return [r.type]
+ const lines=r.type.split(' ')
+ if(['vdi','bdi'].includes(r.id))lines.push('(hydrolysis)')
+ return lines
+}
+const labelMetrics=document.createElement('canvas').getContext('2d')
+function typeMark(id,x,y,role,attr){
+ const r=R[id],rows=typeLines(r)
+ const turn=tall?['hydrate','dry','sub','hal','aac'].includes(id):
+   ['metal','neutral','carb','acidify','hacid'].includes(id)
+ const size=id==='neutral'?20:21
+ labelMetrics.font='bold '+size+'px Arial, sans-serif'
+ let wide=Math.ceil(Math.max(...rows.map(t=>labelMetrics.measureText(t).width)))+12
+ const step=size*1.08,h=step*rows.length+6
+ const text=rows.map((t,i)=>'<text y="'+((i-(rows.length-1)/2)*step+size*.34)+'" font-size="'+size+'">'+esc(t)+'</text>').join('')
+ return '<g class="edge-label reaction-type '+role+(r.rev?' equilibrium':'')+'"'+attr+' transform="translate('+x+' '+y+')'+(turn?' rotate(-90)':'')+'"><rect x="'+(-wide/2)+'" y="'+(-h/2)+'" rx="7" width="'+wide+'" height="'+h+'"/>'+text+'</g>'
+}
 function graphic(){
  let lines=[],labels=[],cards=[]
- const link=({id,route,txt,f,aux},role='idle',flags='')=>{
+ const link=({id,route,txt,f,aux,showType},role='idle',flags='')=>{
   const family=id==='family'
   const cls='wire '+role+(family?' family':'')+(aux?' aux':'')+(R[id]?.ext?' extension':'')+flags
   const attr=family?'':' data-edge="'+id+'"'
   const path=bend(route)
-  lines.push('<g class="'+cls+'"'+attr+(family?'':' tabindex="0" role="button" aria-label="'+esc(short(R[id]))+'"')+'><path class="under" d="'+path+'"/><path d="'+path+'" class="line" '+(family?'':'marker-end="url(#arrow-'+role+')"')+' />'+(family?'':'<path d="'+path+'" class="target"/>')+'</g>')
-  if(!txt||state.mode==='quiz')return
+  lines.push('<g class="'+cls+'"'+attr+(family?'':' tabindex="0" role="button" aria-label="'+esc(short(R[id])+(showType?' · '+typeLines(R[id]).join(' '):''))+'"')+'><path class="under" d="'+path+'"/><path d="'+path+'" class="line" '+(family?'':'marker-end="url(#arrow-'+role+')"')+' />'+(family?'':'<path d="'+path+'" class="target"/>')+'</g>')
+  if((!txt&&!showType)||state.mode==='quiz')return
   const el=document.createElementNS('http://www.w3.org/2000/svg','path')
   el.setAttribute('d',path)
   let {x,y}=el.getPointAtLength(el.getTotalLength()*f)
+  if(showType){labels.push(typeMark(id,x,y,role,attr));return}
   const sz=16.6,wide=Math.max(32,txt.length*sz*.515+12)
   const badge=txt.includes('+1')||txt.includes('+2')?' growth':R[id].rev?' equilibrium':''
   labels.push('<g transform="translate('+x+' '+y+')" class="edge-label '+role+badge+'"'+attr+'><rect x="'+(-wide/2)+'" y="-13" rx="10" width="'+wide+'" height="26"/><text y="5" font-size="'+sz+'">'+txt+'</text></g>')
@@ -425,7 +451,15 @@ function graph(){
   if(!hit&&!(qz&&!family&&active.some(r=>r.id===id)))continue
   if(aux&&(!dim||(!walk&&!nav&&!focus)||qz))continue
   let role=hit&&dim&&!family?(nav&&!focus&&!walk?(linked(nav,R[id].a)?'out':'in'):'selected'):'idle'
-  if(!state.labels&&!dim&&!['ahcn','khcn','cyan','diCN','est'].includes(id))w.txt=''
+  if(!tall&&['hx','elim','cyc','ring'].includes(id))w.f=.33
+  if(tall&&id==='base')w.f=.38
+  if(!tall&&id==='dispose')w.f=.47
+  if(id==='neutral')w.f=.47
+  if(tall&&['opal','rap','pac','rac','crack','hydrogen'].includes(id))w.f=.34
+  if(tall&&id==='rad')w.f=.705
+  if(tall&&id==='vdi'&&state.ext)w.f=.46
+  w.showType=!qz&&!family&&!aux&&state.labels==='types'
+  if(state.labels!=='tips')w.txt=''
   drawing.link(w,role,hit?'':' faded')
  }
  for(let k of visibleNodes){

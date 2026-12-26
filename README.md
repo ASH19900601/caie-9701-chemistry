@@ -8,7 +8,7 @@
 
 [直接打开公开网站](https://reaction-atlas-9701.cjw19900601.chatgpt.site) · [下载离线 ZIP](https://raw.githubusercontent.com/ASH19900601/caie-9701-chemistry/main/%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0/9701_Reaction_Map.zip) · [单文件 HTML](复习笔记/9701_Reaction_Map.html) · [使用说明与源码](复习笔记/_vm_work/reaction-map/) · [P2 / MS 核查](复习笔记/_vm_work/reaction-map/evidence.md)
 
-按 Topic 13–21 组织，含 T22 的 IR 交叉例子。iPad 可直接用 Safari 访问网站，也可从分享菜单添加到主屏幕。离线版解压后用支持 JavaScript 的浏览器打开。点物质看左右分列的制备与反应，点箭头查单步条件和原笔记。可切回全图定位，或按具体结构逐步查看合成路径。另有展开式、Chemical tests 和自测。
+按 Topic 13–21 组织，含 T22 的 IR 交叉例子。iPad 可直接用 Safari 访问网站，也可从分享菜单添加到主屏幕。离线版解压后用支持 JavaScript 的浏览器打开。总览默认在每条反应箭头上显示英文 reaction type，也可切换到试剂提示或隐藏标签。点物质看左右分列的制备与反应，点箭头查单步条件和原笔记。可切回全图定位，或按具体结构逐步查看合成路径。另有展开式、Chemical tests 和自测。
 
 ## AS 背诵笔记
 

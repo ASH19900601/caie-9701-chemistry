@@ -16,6 +16,31 @@
   return {x,y,r,b}
  }
  function separated(v,w,gap){return v.r+gap<w.x||w.r+gap<v.x||v.b+gap<w.y||w.b+gap<v.y}
+ // Check the actual text on every visible arrow before any selection.
+ if(state.mode==='map'&&!focusOn()){
+  const labels=[...scene.querySelectorAll('.edge-label')]
+  const wires=[...scene.querySelectorAll('.wire[data-edge]:not(.aux)')]
+  if(state.labels==='none'&&labels.length)err.push('unexpected arrow label')
+  if(state.labels==='types'){
+   if(labels.length!==wires.length)err.push('missing or duplicate type labels')
+   for(const w of wires){
+    const id=w.dataset.edge,r=R[id]
+    const lbl=labels.find(el=>el.dataset.edge===id)
+    if(!lbl){err.push('missing type '+id);continue}
+    const words=[...lbl.querySelectorAll('text')].map(el=>el.textContent).join(' ').toLowerCase()
+    if(!words.includes(r.type.toLowerCase())||
+       (r.type==='Hydrolysis'&&!words.includes(r.title.toLowerCase()))||
+       (r.type==='Esterification'&&!words.includes('condensation'))||
+       (r.title?.startsWith('Hydrolysis')&&!words.includes('hydrolysis')))
+     err.push('wrong reaction type '+id+' '+words)
+    // Require a visible section at both ends, especially the marker tip.
+    const path=w.querySelector('.line'),labelBox=box(lbl.querySelector('rect'))
+    if(close(path.getPointAtLength(0),labelBox)<6||
+       close(path.getPointAtLength(path.getTotalLength()),labelBox)<12)
+      err.push('arrow end hidden '+id)
+   }
+  }
+ }
  const objects=[...scene.querySelectorAll('.box,.edge-label rect')].map(e=>{
   const group=e.parentElement,isLabel=group.classList.contains('edge-label')
   const id=group.dataset.edge||group.dataset.node||group.getAttribute('class')

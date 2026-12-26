@@ -58,7 +58,7 @@ def check_layout(t):
         t.wait_for_timeout(110)
         for expanded in (False,True):
             for extra in (False,True):
-                for labels in (False,True):
+                for labels in ('types','tips','none'):
                     t.evaluate('([d,e,l])=>{state=defaults();state.display=d;state.ext=e;state.labels=l;paint(true)}',[expanded,extra,labels])
                     evaluate((w,h,expanded,extra,labels))
                     count=t.evaluate("new Set([...scene.querySelectorAll('.wire[data-edge]')].map(el=>el.dataset.edge)).size")
@@ -118,7 +118,14 @@ def interact(t,errors):
     def idle():
         t.wait_for_function('''()=>{const r=scene.getBoundingClientRect(), v=svg.getBoundingClientRect()
         return r.left>=v.left-2 && r.right<=v.right+2 && r.top>=v.top-2 && r.bottom<=v.bottom+2}''')
+    assert e("state.labels==='types'&&scene.querySelectorAll('.reaction-type').length===38&&!state.panel")
+    act('labels:none')
+    assert not e("scene.querySelector('.edge-label')!==null")
+    act('labels:tips')
+    assert e("!!scene.querySelector('.growth')&&!scene.querySelector('.reaction-type')")
+    act('labels:types')
     act('ext')
+    assert e("scene.querySelectorAll('.reaction-type').length===47")
     ids=e('visibleNodes.slice()')
     assert len(ids)==26
     for k in ids:
@@ -136,7 +143,7 @@ def interact(t,errors):
     ids=e('rx.map(r=>r.id)')
     assert len(ids)==47
     for k in ids:
-        pick(k)
+        touch('.reaction-type[data-edge="'+k+'"] rect')
         assert e("state.edge")==k,(k,e('state.edge'))
         assert e("""k=>{let root=$('detail'),r=R[k]
          if(!r.methods.every(m=>[m.reagent,m.conditions,m.solvent,m.cat,m.after].every(v=>!v||root.textContent.includes(v))))return false
@@ -151,16 +158,16 @@ def interact(t,errors):
         if k!=ids[-1]:
             act('close')
             idle()
-    print('47 reactions, all methods, all mechanism sections: OK',flush=True)
+    print('47 reaction type labels tapped, all methods, all mechanism sections: OK',flush=True)
     act('favorite');act('saveList')
     assert e("saved.includes('hacid')") and t.locator('#detail .entry').count()==1
-    act('reset');act('ext');act('labels')
+    act('reset');act('ext');act('labels:tips')
     for k in ids:
         pick(k)
         assert e('state.edge')==k,(k,e('state.edge'))
         act('close')
         idle()
-    print('47 reactions independently tapped again with labels: OK',flush=True)
+    print('47 reactions independently tapped again with short hints: OK',flush=True)
     for k in ['ene','rx','oh','ac','es','p','t','ha','hn']:
         pick(k)
         assert e("focusOn()==='compound'")
@@ -193,6 +200,8 @@ def interact(t,errors):
                 t.select_option('#'+key,value)
                 actual=e("state.mode==='tests'?testMatch().length:matches().length")
                 assert actual,(mode,key,value)
+                if mode=='map':
+                    assert e("scene.querySelectorAll('.reaction-type').length===matches().length"),(key,value)
             t.select_option('#'+key,'')
             print(mode,key,len(options),'options OK',flush=True)
     for text,expected in [('aldehyde','opal'),('hydroxyl','sok'),('KCN','cyan'),('Cl2','rad'),('AgNO3','silver'),('NaBH4','rap'),('2,4-DNPH','dnph'),('H2','hydrogen'),('C=O','aac'),('primary alcohol','sub'),('Tertiary alcohol','hal'),('nucleophilic addition','khcn'),('ethanol','elim'),('C≡N','cyan'),('LiAlH4','rac'),('potassium dichromate','sok')]:
