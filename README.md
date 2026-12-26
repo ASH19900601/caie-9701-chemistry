@@ -4,6 +4,12 @@
 
 [考纲 PDF](664563-2025-2027-syllabus%20%281%29.pdf) · [考纲文本](syllabus_AS_clean.txt) · [教材 677 页](教材/README.md) · [新版题库说明](化学真题逐题索引/README.md) · [考法对照](化学真题逐题索引/考法对照.md) · [校勘说明](化学真题逐题索引/校勘说明.md) · [渲染与选题工具](tools/README.md)
 
+## Reaction Atlas · 有机反应网络
+
+[下载离线 ZIP](https://raw.githubusercontent.com/ASH19900601/caie-9701-chemistry/main/%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0/9701_Reaction_Map.zip) · [单文件 HTML](复习笔记/9701_Reaction_Map.html) · [使用说明与源码](复习笔记/_vm_work/reaction-map/) · [P2 / MS 核查](复习笔记/_vm_work/reaction-map/evidence.md)
+
+按 Topic 13–21 组织，含 T22 的 IR 交叉例子。解压后用支持 JavaScript 的浏览器打开。点物质看制备与反应，点箭头查条件和原笔记。可切换展开式、合成路径、Chemical tests 和自测。
+
 ## AS 背诵笔记
 
 - **主题 1–22 均可下载 PDF**。表内同时列出可编辑稿、逐题分析及出处。主题 1–3 由 HTML 导出，主题 2 从历史分支收回，保留原稿体例，见[早期笔记的出处和导出说明](复习笔记/_vm_work/early-pdf/)。

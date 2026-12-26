@@ -1,0 +1,36 @@
+<!doctype html><html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f7faff"><title>Reaction Atlas · CAIE 9701 AS Chemistry</title>
+<style>/*STYLE*/</style></head><body>
+<header>
+<div class="brand"><svg viewBox="0 0 44 44" width="43" height="43" fill="none" aria-hidden="true"><g stroke="#396bea" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 16 22 8l14 8v14l-14 8-14-8z M22 8V3 M8 30l-5 3 M36 16l4-3"/><path d="m14 27 8 4.5 M21 15l-7 4"/></g><circle cx="35" cy="29" r="6" fill="#ec81b1" stroke="white" stroke-width="1.7"/></svg><div>Reaction <span>Atlas</span><small>CAIE 9701 · AS CHEMISTRY</small></div></div>
+<nav id="nav" aria-label="学习模式"></nav>
+<div class="tools"><button data-do="book" class="plain" aria-label="原笔记与考纲"><i data-icon="book"></i><span>原笔记</span></button><button class="icon" data-do="saveList" aria-label="我的收藏" title="我的收藏"><i data-icon="star"></i></button><button class="icon" data-do="help" title="使用说明与核查记录" aria-label="使用说明与核查记录"><i data-icon="help"></i></button></div>
+</header>
+<div id="filters">
+<label class="search"><i data-icon="search"></i><input type="search" id="query" placeholder="搜索物质、试剂或反应…" aria-label="搜索" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"><kbd>/</kbd></label>
+<div class="filters-group"><label class="select" id="topicBox"><i data-icon="book"></i><select id="topic" aria-label="Topic"></select><i data-icon="down"></i></label>
+<label class="select" id="typeBox"><i data-icon="filter"></i><select id="type" aria-label="Reaction type"></select><i data-icon="down"></i></label>
+<label class="select" id="reagentBox"><i data-icon="flask"></i><select id="reagent" aria-label="Reagent"></select><i data-icon="down"></i></label></div>
+<div class="switches"><button id="ext" data-do="ext" role="switch" aria-checked="false"><span class="knob"></span>显示引申</button>
+<div class="segment"><button data-do="condensed" id="condensed" title="General structural formula">简式</button><button data-do="displayed" id="displayed" title="Displayed formula · 笔记中的实例"><i data-icon="bond"></i>展开式</button></div></div>
+</div>
+<main>
+<section id="stage">
+<div class="stage-top"><button class="card-button" data-do="list" id="list"></button><div class="context" id="context"></div><button data-do="reset" class="card-button reset"><i data-icon="undo"></i>恢复全图</button></div>
+<div id="viewport">
+<svg id="atlas" xmlns="http://www.w3.org/2000/svg" aria-label="有机反应网络图"><defs id="defs"></defs><g id="scene"></g></svg>
+</div>
+<div class="stage-bottom"><div id="legend"></div><div class="zooms"><button data-do="minus" class="icon" aria-label="缩小"><i data-icon="minus"></i></button><button data-do="fit" id="percent" aria-label="适应屏幕">100%</button><button data-do="plus" class="icon" aria-label="放大"><i data-icon="plus"></i></button><b></b><button data-do="fit" class="icon" title="适应屏幕" aria-label="适应屏幕"><i data-icon="fit"></i></button></div></div>
+</section>
+<aside id="panel" hidden><div class="panelhead" id="panelhead"></div><div id="detail"></div></aside>
+</main>
+<dialog id="modal"><div class="panelhead" id="modalhead"></div><div id="modalbody"></div></dialog>
+<div role="status" id="toast"></div>
+<noscript>请用支持 JavaScript 的浏览器打开本文件。</noscript>
+<script>
+'use strict';
+const D=/*DATA*/;
+const N=D.nodes,rx=D.rx,R=Object.fromEntries(rx.map(r=>[r.id,r]));
+/*LOGIC*/
+</script></body></html>

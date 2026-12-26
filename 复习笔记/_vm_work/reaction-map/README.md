@@ -1,0 +1,56 @@
+# Reaction Atlas · CAIE 9701 AS Chemistry
+
+[下载离线版 ZIP](https://raw.githubusercontent.com/ASH19900601/caie-9701-chemistry/main/%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0/9701_Reaction_Map.zip) · [单文件 HTML](../../9701_Reaction_Map.html) · [P2 与 MS 核查记录](evidence.md)
+
+解压后在能运行 JavaScript 的浏览器中打开 HTML。资料、公式、图和检索均在本地运行，无须账号、网络或安装依赖。GitHub 代码页和部分 iPad「文件」快速预览只显示静态内容。遇到这种情况可用支持本地 HTML 和 JavaScript 的浏览器或阅读器打开文件。
+
+## 复习用法
+
+- **反应网络**　点物质看制备和反应。点箭头或标签查试剂、条件、各备选方法、方程、机理和来源。支持单指平移、双指缩放、鼠标滚轮及触控板。点原页按钮查看 PDF 原图，点右上方问号查看核查记录。
+- **合成路径**　用类别查可行的例子，也可以限定具体起点和终点。试选 Alkene → Carboxylic acid，再将起点限定为 CH₂=CH₂，比对保留 C 数和多一个 C 的路线。选 Aldehyde → Ester 可看 T21 p.4 从两份 propanal 制 propyl propanoate 的分支路线。
+- **Chemical tests**　与合成图分开。点节点看有关检验，含阴性对照和干扰，结果以具体结构和条件为准。T17 p.5 对照表可展开。
+- **自测**　可以先按 Topic、reaction type 或 reagent 筛选。隐藏标签后，先回忆再点查看答案。星标仅保存在浏览器允许的本地储存中。
+- **简式 / 展开式**　简式用通式、特征结构或代表例。展开式显示具体例子和每条键，示例名称见节点详情。Alcohol 是共用反应入口，三类 alcohol 以虚线连接。Alcohol 共用箭头依实际底物的结构选用，尤其要核对相邻 C 上的 H、–OH 的位置及 major / minor products。
+- **显示引申**　默认 20 个节点、38 条转换。打开后共 26 个节点、47 条转换、74 个方法记录。按制备方向和化学转化计数，换催化剂、溶剂等的备选方案放在同一详情中。共反应物、共同产物和按底物决定的多个终点用同一记录的关联线表示。另有 11 项检验。
+
+## 范围与核对
+
+依据主库 `c867ae9` 的 Topic 13–22 共 65 页、2025–2027 syllabus pp.29–38，附 T1、2、3、7、11、12 的 8 个交叉页。83 页和 9 张原稿插图均内嵌。图中保留笔记 MS 计数范围，未给方法、表格或结构式补造评分统计。评分依据、历史索引差异和例题见 [evidence.md](evidence.md)。
+
+| 条款 | 网络入口及核对结果 |
+|---|---|
+| 13.1–13.4 | 物质结构、位置与分类，reaction types、电子移动、[O] / [H]、产物的 cis/trans 与 optical isomerism。仅索引与反应有关的部分。 |
+| 14.1、14.2 | Cracking、hydrogenation、combustion、free-radical substitution、addition、oxidation、polymerisation。分开保留 Br₂ 的 organic solvent 反应与 bromine water 检验。C=C cleavage 按每端 H 数判断。 |
+| 15.1 | Halogenoalkane 的制备、四条路线、AgNO₃ 检验、C–X 强度、SN1 / SN2。NaOH 是考纲点名的例子。KOH 另列为笔记与特定 MS 支持的选项。 |
+| 16.1 | Alcohol 共用反应及 1° / 2° / 3° 差异，diol、sodium alkoxide、acidity 与 iodoform。T21 p.3 简表的 heat 与 T16 p.3、T17 p.1 的 distillation 并列核对，制备 ketone 保留 distillation。 |
+| 17.1 | Aldehyde 和 ketone 制备、reduction、HCN addition 与 mechanism。DNPH、Tollens’、Fehling’s、iodoform 及易氧化性在检验模式。 |
+| 18.1、18.2 | Acid 的制备、还原和成盐。Esterification 与 acid hydrolysis 分方向列条件。Alkaline hydrolysis 先生成 salt，另点 acidification。 |
+| 19.1、19.2 | Amine、nitrile、hydroxynitrile、酸碱两条 hydrolysis 路线。只在引入 –CN 时增加一个 C，每个 –CN 各算一次。 |
+| 20.1 | Addition polymer、monomer、repeat unit、side group 与 disposal，包含 poly(ethene) 和 PVC。 |
+| 21.1 | 多 functional groups、路径、共反应物与副产物。T22 相关 IR 例子附在 reduction 和 esterification。 |
+
+考纲明确的 mechanisms 按 14.1.3、14.2.4、15.1.5–6、17.1.3 处理。Br₂ addition 原图是原笔记注明的简化模型。T18 p.6 的 cyclic ester 为引申，其试剂条件回引 T18 一般规则。T19 的 2-hydroxy acid 和成五元环的 4-hydroxy acid 在计算中是不同结构。讲义表格拆成字段，部分结构图转录为简式，原页可核对。未收录的条件留空。
+
+路径检索使用 82 个例子、164 个定向步骤，按同一具体结构衔接。包括按笔记通则推演的例子，来源可能是通则所在页。每条路线展示代表方法。限制为六步、最多 30 个线性示例，另有明确的分支实例。额外底物须另行具备。少量副产物和 esterification 不继续自动串接。结果不能代表任意底物、唯一产物、全部可行路线或实验操作规程。
+
+## 文件与复现
+
+- `hydro.py`、`oxygen.py` 保存反应，`tests.py` 保存检验，`guide.py` 保存节点、机制、逐页引用和差异说明，`paths.py` 保存实例。
+- `shell.html`、`atlas.css`、`graph.js`、`ui.js` 分别负责外壳、样式、SVG 与交互。布局固定，横屏五列、竖屏四列，打开面板时按可用区域适配。
+- `build.py` 用 PyMuPDF 读取主库 PDF。形如 `@16.3:20-21` 代表 T16 第 3 页文本层第 20–21 行。换源稿后应重新核对换行、页码和图框，重新构建，检查所有引文。
+- `verify.py` 用 Playwright 对实际界面执行点击、触摸与布局测试。Chromium 采用离线文档注入，WebKit 直接打开本地文件，测试阻止外网依赖。尺寸模拟不能替代真机测试。
+
+从本目录运行，开发机需要 Python、PyMuPDF、Pillow、Playwright 及其浏览器。可用环境变量 CHROMIUM 指向系统 Chromium。
+
+```sh
+python3 build.py
+python3 verify.py --engine chromium --layout
+python3 verify.py --engine webkit --layout
+python3 verify.py --engine chromium
+python3 verify.py --engine chromium --portrait
+python3 verify.py --engine webkit
+python3 verify.py --engine webkit --portrait
+python3 -m zipfile -c ../../9701_Reaction_Map.zip ../../9701_Reaction_Map.html
+```
+
+每个引擎检查 7 种窗口尺寸 × 2 种结构显示 × 2 种范围。检查节点、标签、线段和可视区域。1194 × 834 与 834 × 1194 两种触控窗口逐个点击物质、反应和检验，遍历筛选选项，检查搜索、典型路线、结构位置反例、自测、查看原文、放大、拖动及双指事件。

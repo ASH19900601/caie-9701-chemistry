@@ -2,6 +2,14 @@
 
 [下载交接 PDF（历史快照）](https://github.com/ASH19900601/caie-9701-chemistry/blob/main/%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0/9701-%E5%8C%96%E5%AD%A6%E7%AC%94%E8%AE%B0%E9%A1%B9%E7%9B%AE%E7%BB%9F%E4%B8%80%E4%BA%A4%E6%8E%A5%E6%96%87%E6%A1%A3.pdf)  ·  [README.md](https://github.com/ASH19900601/caie-9701-chemistry/blob/main/README.md)
 
+## 最新交付　Reaction Atlas 有机反应网络
+
+[离线 HTML](复习笔记/9701_Reaction_Map.html) · [ZIP](复习笔记/9701_Reaction_Map.zip) · [源码、范围与复现](复习笔记/_vm_work/reaction-map/) · [P2 / MS 核查](复习笔记/_vm_work/reaction-map/evidence.md)
+
+以 main 的 c867ae9 为底稿。考纲 pp.29–38、T13–22 全部 65 页及 8 个交叉页内嵌。未修改 PDF。含 26 个节点、47 条转换（38 基础、9 引申）、74 个方法记录、11 项独立检验。路径按具体结构衔接，82 个例子、164 个步骤，保留需另加的底物及位置限制。默认只显示核心图。沿用笔记选取的独立 P2 计数，T21 p.1 bromine water 同类答案未全部列入，见核查文档。依据既有逐题分析和索引，未重做全部试卷。
+
+后续须从 reaction-map 目录的 Python 数据与 JS 源文件改动并重新构建，原文按 PDF 页内行号取用。变更源稿后重新核对每条引用、结构图和条件。验证 HTML 与 ZIP 中的文件一致。保留原有交接要求。用户本次对子代理的许可仅限本项目。
+
 ## 最新要求　有机化学术语用英文
 
 所有单元均适用。标题、表格、图注、命名例题、跨章例子及中文解释中，化合物名称、functional groups、substituents、反应名称、mechanisms 和 isomerism 的具体类别都直接写英文。保留原有化学式与上下标。中文解释条件、原因、例外和易错点。用 primary alcohol、secondary alcohol、tertiary alcohol、aldehyde、ketone、carboxylic acid、ester 等表达。区分 functional group 和化合物类别，例如 –OH 是 hydroxyl group，含 –COOH 的结构不据此另计 alcohol。英文得分句和出处仍按后文规定执行。
