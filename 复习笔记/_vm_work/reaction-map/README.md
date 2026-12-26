@@ -1,8 +1,10 @@
 # Reaction Atlas · CAIE 9701 AS Chemistry
 
-[下载离线版 ZIP](https://raw.githubusercontent.com/ASH19900601/caie-9701-chemistry/main/%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0/9701_Reaction_Map.zip) · [单文件 HTML](../../9701_Reaction_Map.html) · [P2 与 MS 核查记录](evidence.md)
+[直接打开网页版](https://reaction-atlas-9701.cjw19900601.chatgpt.site) · [下载离线版 ZIP](https://raw.githubusercontent.com/ASH19900601/caie-9701-chemistry/main/%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0/9701_Reaction_Map.zip) · [单文件 HTML](../../9701_Reaction_Map.html) · [P2 与 MS 核查记录](evidence.md)
 
-解压后在能运行 JavaScript 的浏览器中打开 HTML。资料、公式、图和检索均在本地运行，无须账号、网络或安装依赖。GitHub 代码页和部分 iPad「文件」快速预览只显示静态内容。遇到这种情况可用支持本地 HTML 和 JavaScript 的浏览器或阅读器打开文件。
+**iPad**　用 Safari 打开上面的网页版，无需登录。点分享菜单里的「添加到主屏幕」可保留入口。原页和机制图在首次查看时联网加载。
+
+**离线版**　解压后在能运行 JavaScript 的浏览器中打开 HTML。资料、公式、图和检索均在本地运行，无须账号、网络或安装依赖。GitHub 代码页和部分 iPad「文件」快速预览只显示静态内容。遇到这种情况可用支持本地 HTML 和 JavaScript 的浏览器或阅读器打开文件。
 
 ## 读图
 
@@ -77,3 +79,16 @@ Chromium、WebKit 各验收下列项目。尺寸和触摸事件采用浏览器�
 - 26 种物质和 47 条转换 × 2 个方向 × 2 种结构显示 × 局部或全图，共 584 种详情布局。
 - 164 条具体步骤的结构简式、起点、终点和排版，以及 T21 分两份制备的实例。
 - 1194 × 834、834 × 1194 两种触控窗口分别点击全部物质和检验，箭头在两种标签状态下各点一遍。核对详情中的方法、机制和原图，遍历筛选项，检查搜索、路径、结构限制、自测、收藏、缩放、拖动及关闭详情后回到原视野。
+
+## 网页版维护
+
+网页版和离线版使用同一份已核对的化学数据。更新后先构建和核验离线版，再用下列命令生成网页。将输出目录换成新的空目录。
+
+~~~sh
+python3 build_site.py /tmp/atlas-web/dist
+node verify_site.cjs /tmp/atlas-web/dist/index.html
+~~~
+
+- 构建脚本将 WebP 图像拆为同源静态资源，用文件内容的摘要命名。将这些文件重新嵌入后，完整数据对象必须与离线版一致。网页另有主屏幕图标、原图加载失败重试和旧版对话框兼容处理。
+- Node 脚本直接测试应用逻辑，使用模拟对象检查两种方向的布局计算、物质、反应、方法、原页引用、搜索、路径、检验和自测。它不验证浏览器排版、触控或 Safari 真机表现。
+- 更新 Sites 中原有的 Reaction Atlas 站点。保留站点标识和访问范围，替换静态目录 dist 的完整内容。发布后从公开网址匿名核对首页、图标和所有图像，并检查页面显示和主要交互。

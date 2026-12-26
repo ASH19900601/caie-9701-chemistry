@@ -4,6 +4,8 @@
 
 ## 最新交付　Reaction Atlas 有机反应网络
 
+[公开站点](https://reaction-atlas-9701.cjw19900601.chatgpt.site) 已通过 Sites 发布。iPad 用户优先使用这个链接，无需下载或登录。网站以主库 bbed7cc 的离线 HTML 为底稿，92 张图片按需加载。流程见 [网页版维护说明](复习笔记/_vm_work/reaction-map/README.md#网页版维护)。更新时复用现有站点，保留网址、公开权限和离线入口。推送主库后还需单独更新 Sites，并确认公开网址可匿名访问。
+
 [离线 HTML](复习笔记/9701_Reaction_Map.html) · [ZIP](复习笔记/9701_Reaction_Map.zip) · [源码、范围与复现](复习笔记/_vm_work/reaction-map/) · [P2 / MS 核查](复习笔记/_vm_work/reaction-map/evidence.md)
 
 以 main 的 c867ae9 为底稿。考纲 pp.29–38、T13–22 全部 65 页及 8 个交叉页内嵌。未修改 PDF。含 26 个节点、47 条转换（38 基础、9 引申）、74 个方法记录、11 项独立检验。路径按具体结构衔接，82 个例子、164 个步骤，保留需另加的底物及位置限制。默认只显示核心图。沿用笔记选取的独立 P2 计数，T21 p.1 bromine water 同类答案未全部列入，见核查文档。依据既有逐题分析和索引，未重做全部试卷。
